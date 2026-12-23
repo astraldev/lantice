@@ -1,0 +1,109 @@
+@import 'tailwindcss';
+
+:root {
+  --surface-page-light: #faf8f4;
+  --surface-page-dark: #141311;
+  --surface-elevated-light: #f2efe8;
+  --surface-elevated-dark: #1d1b18;
+  --border-subtle-light: #d9d2c4;
+  --border-subtle-dark: #35312b;
+  --ink-primary-light: #1e1b18;
+  --ink-primary-dark: #efece6;
+  --ink-secondary-light: #5c564d;
+  --ink-secondary-dark: #aba499;
+  --ink-muted-light: #756e64;
+  --ink-muted-dark: #857f75;
+  --accent-primary-light: #a64b2a;
+  --accent-primary-dark: #e0835c;
+  --accent-ink-light: #ffffff;
+  --accent-ink-dark: #141311;
+  --state-correct-light: #2b654a;
+  --state-correct-dark: #6eb894;
+  --state-skipped-light: #8f5f00;
+  --state-skipped-dark: #e0b052;
+  --state-error-light: #b42318;
+  --state-error-dark: #f2756b;
+
+  --surface-page: var(--surface-page-light);
+  --surface-elevated: var(--surface-elevated-light);
+  --border-subtle: var(--border-subtle-light);
+  --ink-primary: var(--ink-primary-light);
+  --ink-secondary: var(--ink-secondary-light);
+  --ink-muted: var(--ink-muted-light);
+  --accent-primary: var(--accent-primary-light);
+  --accent-ink: var(--accent-ink-light);
+  --state-correct: var(--state-correct-light);
+  --state-skipped: var(--state-skipped-light);
+  --state-error: var(--state-error-light);
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-page: var(--surface-page-dark);
+    --surface-elevated: var(--surface-elevated-dark);
+    --border-subtle: var(--border-subtle-dark);
+    --ink-primary: var(--ink-primary-dark);
+    --ink-secondary: var(--ink-secondary-dark);
+    --ink-muted: var(--ink-muted-dark);
+    --accent-primary: var(--accent-primary-dark);
+    --accent-ink: var(--accent-ink-dark);
+    --state-correct: var(--state-correct-dark);
+    --state-skipped: var(--state-skipped-dark);
+    --state-error: var(--state-error-dark);
+  }
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --surface-page: light-dark(var(--surface-page-light), var(--surface-page-dark));
+    --surface-elevated: light-dark(
+      var(--surface-elevated-light),
+      var(--surface-elevated-dark)
+    );
+    --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+    --ink-primary: light-dark(var(--ink-primary-light), var(--ink-primary-dark));
+    --ink-secondary: light-dark(var(--ink-secondary-light), var(--ink-secondary-dark));
+    --ink-muted: light-dark(var(--ink-muted-light), var(--ink-muted-dark));
+    --accent-primary: light-dark(var(--accent-primary-light), var(--accent-primary-dark));
+    --accent-ink: light-dark(var(--accent-ink-light), var(--accent-ink-dark));
+    --state-correct: light-dark(var(--state-correct-light), var(--state-correct-dark));
+    --state-skipped: light-dark(var(--state-skipped-light), var(--state-skipped-dark));
+    --state-error: light-dark(var(--state-error-light), var(--state-error-dark));
+  }
+}
+
+:root:has(> head > meta[name='color-scheme'][content='dark']) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name='color-scheme'][content='light']) {
+  color-scheme: light;
+}
+
+@media (forced-colors: active) {
+  :root {
+    --surface-page: Canvas;
+    --surface-elevated: Canvas;
+    --border-subtle: ButtonBorder;
+    --ink-primary: CanvasText;
+    --ink-secondary: CanvasText;
+    --ink-muted: GrayText;
+    --accent-primary: Highlight;
+    --accent-ink: HighlightText;
+    --state-correct: CanvasText;
+    --state-skipped: GrayText;
+    --state-error: LinkText;
+  }
+}
+
+html {
+  background-color: var(--surface-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  accent-color: var(--accent-primary);
+}

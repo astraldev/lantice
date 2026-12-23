@@ -1,0 +1,19 @@
+pre-commit:
+  parallel: false
+  commands:
+    lint-fix:
+      glob: '*.{js,ts,vue,mjs,mts}'
+      run: pnpm oxlint --fix {staged_files}
+      stage_fixed: true
+    format:
+      glob: '*.{js,ts,vue,mjs,mts,css,json,md}'
+      run: pnpm oxfmt --write {staged_files}
+      stage_fixed: true
+
+pre-push:
+  parallel: false
+  commands:
+    typecheck:
+      run: pnpm run typecheck
+    test:
+      run: pnpm run test
