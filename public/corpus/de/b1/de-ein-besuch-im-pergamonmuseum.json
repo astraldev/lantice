@@ -1,15 +1,20 @@
 {
   "id": "de-ein-besuch-im-pergamonmuseum",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B1",
   "title": "Ein Besuch im Pergamonmuseum",
   "sourceTitle": "Ein Besuch im Pergamonmuseum",
+  "summary": "Felix wanders through the Pergamon Museum, savoring history's whispers and leaving with a deeper respect for the silent stories of artifacts.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/ein-besuch-im-pergamonmuseum"
+  },
+  "dir": "ltr",
+  "wordCount": 179,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Felix entered the Pergamon Museum on a gloomy Thursday, not because TikTok recommended it, but because he wanted to experience history as a living space rather than cramming it like a dry footnote.",
       "targetText": "Felix betrat an einem düsteren Donnerstag das Pergamonmuseum, nicht weil TikTok es empfahl, sondern weil er Geschichte als lebendigen Raum erleben wollte, statt sie wie eine trockene Fußnote zu pauken.",
       "tokens": [
@@ -142,7 +147,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "In front of the imposing altar, he heard voices echoing between explanation and admiration, and decided to study the bilingual panels slowly instead of frantically snapping photos with his phone.",
       "targetText": "Vor dem imposanten Altar hörte er Stimmen, die wie ein Echo zwischen Erklärung und Bewunderung schwankten, und entschied sich, die zweisprachigen Texttafeln langsam zu studieren, anstatt mit dem Handy hektisch Fotos zu schießen.",
       "tokens": [
@@ -288,7 +292,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "In his notebook, precise data mingled with sketches, as he realized that terms like \"relief\" only stick when you trace their depth with your eyes.",
       "targetText": "In seinem Notizbuch vermischten sich präzise Daten mit Skizzen, denn er erkannte, dass Begriffe wie „Relief“ erst dann haften bleiben, wenn man ihre Tiefe mit den Augen nachzeichnet.",
       "tokens": [
@@ -415,7 +418,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "When a group loudly argued about restitution, he retreated to a quieter part of the exhibit and listened to footsteps echoing like muted metronomes over the stone.",
       "targetText": "Als eine Gruppe laut über Restitution stritt, zog er sich in einen ruhigeren Teil der Ausstellung zurück und lauschte, wie Schritte wie gedämpfte Metronome über den Stein hallten.",
       "tokens": [
@@ -541,7 +543,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Felix left the museum with fewer photos than he had expected, but with the feeling that taking time with art is not old-fashioned; it shows genuine respect.",
       "targetText": "Felix verließ das Museum mit weniger Fotos, als er erwartet hatte, aber mit dem Gefühl, dass Geduld vor Kunst nicht altmodisch ist, sondern ehrlichen Respekt zeigt.",
       "tokens": [
@@ -658,7 +659,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "In the museum café, he organized his notes and wrote down three questions he still wanted to research.",
       "targetText": "Im Museumscafé ordnete er seine Notizen und schrieb drei Fragen auf, die er noch recherchieren wollte.",
       "tokens": [
@@ -732,7 +732,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "On the way home, he decided to return soon with a friend and take even more time on his next visit.",
       "targetText": "Auf dem Heimweg beschloss er, bald mit einer Freundin wiederzukommen und sich diesmal noch mehr Zeit zu nehmen.",
       "tokens": [
@@ -812,19 +811,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 179,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/ein-besuch-im-pergamonmuseum"
-  },
-  "summary": "Felix wanders through the Pergamon Museum, savoring history's whispers and leaving with a deeper respect for the silent stories of artifacts.",
-  "readingMinutes": 2,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0030-feelings",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A1",
   "title": "Følelser",
   "sourceTitle": "Feelings",
   "summary": "My heart feels a lot of things.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 50,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "My heart feels a lot of things.",
       "targetText": "Hjertet mitt føler mange ting.",
       "tokens": [
@@ -40,7 +43,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I feel happy when my granny tells us stories in the evening.",
       "targetText": "Jeg blir glad når bestemor forteller oss historier om kvelden.",
       "tokens": [
@@ -89,7 +91,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I feel silly when I play with my friend.",
       "targetText": "Jeg føler meg tøysete når jeg leker med vennene mine.",
       "tokens": [
@@ -138,7 +139,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I feel bad when my dad says he does not have money.",
       "targetText": "Jeg blir trist når pappa sier at han ikke har penger.",
       "tokens": [
@@ -191,7 +191,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I feel loved when my mom gives me a hug.",
       "targetText": "Jeg føler at mamma er glad i meg når hun gir meg en klem.",
       "tokens": [
@@ -254,16 +253,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 50,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

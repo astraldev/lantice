@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0030-feelings",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "المشاعر",
   "sourceTitle": "Feelings",
   "summary": "My heart feels a lot of things.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 36,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "My heart feels a lot of things.",
       "targetText": "قلبي لديه مشاعرللعديد من الأشياء",
       "tokens": [
@@ -39,7 +42,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I feel happy when my granny tells us stories in the evening.",
       "targetText": "أنا أشعر بالسعادة عندما تحكي لنا جدتي القصص كل ليلة",
       "tokens": [
@@ -87,7 +89,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I feel silly when I play with my friend.",
       "targetText": "أنا أشعر بالطيش عندما ألعب مع أصدقائي",
       "tokens": [
@@ -123,7 +124,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I feel bad when my dad says he does not have money.",
       "targetText": "أنا أشغر بالإنزعاج عندما يقول أبي أنه لايملك المال",
       "tokens": [
@@ -167,7 +167,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I feel loved when my mom gives me a hug.",
       "targetText": "أنا أشعر بالحب عندما تعانقني",
       "tokens": [
@@ -193,21 +192,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 36,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

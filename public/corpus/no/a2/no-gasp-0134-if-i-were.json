@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0134-if-i-were",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Hvis jeg var ...",
   "sourceTitle": "If I were............",
   "summary": "If I were a bank manager, I would be giving money to everybody.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 131,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "If I were a bank manager, I would be giving money to everybody.",
       "targetText": "Hvis jeg var en bankdirektør, ville jeg gitt penger til alle.",
       "tokens": [
@@ -65,7 +68,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "If I were a vehicle, I would transport people free of charge.",
       "targetText": "Hvis jeg var et kjøretøy, ville jeg brakt folk rundt uten betaling.",
       "tokens": [
@@ -123,7 +125,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "If I were a hunter, I would hunt for animals which have no hair.",
       "targetText": "Hvis jeg var en jeger, ville jeg jaktet på dyr uten hår.",
       "tokens": [
@@ -181,7 +182,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "If I were a rat , I would grow fat and chase the cat.",
       "targetText": "Hvis jeg var en rotte, ville jeg vokst meg stor og jaget katten.",
       "tokens": [
@@ -243,7 +243,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "If I were a baby, I would cry for only expensive things.",
       "targetText": "Hvis jeg var en baby, ville jeg skreket etter bare dyre ting.",
       "tokens": [
@@ -301,7 +300,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "If I were a cat, I would be eating rats to grow fatter.",
       "targetText": "Hvis jeg var en katt, ville jeg spist rotter for å bli tjukkere.",
       "tokens": [
@@ -363,7 +361,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "If I were a hen, I would be laying golden eggs to people.",
       "targetText": "Hvis jeg var en høne ville jeg lagt gullegg for folk.",
       "tokens": [
@@ -416,7 +413,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "If I were a beggar, I would not accept coins.",
       "targetText": "Hvis jeg var en tigger, ville jeg ikke godtatt mynter.",
       "tokens": [
@@ -466,7 +462,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "If I were a doctor, I would treat people with slaps.",
       "targetText": "Hvis jeg var en lege, ville jeg behandlet folk med klaps på kinnet.",
       "tokens": [
@@ -528,7 +523,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "If I were a priest, I would be taking all people to heaven.",
       "targetText": "Hvis jeg var en prest, ville jeg tatt med meg alle til himmelen.",
       "tokens": [
@@ -590,7 +584,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "If I were a mosquito, I would be sleeping under a mosquito net.",
       "targetText": "Hvis jeg var en mygg, ville jeg sovet under et myggnett.",
       "tokens": [
@@ -642,16 +635,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 131,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

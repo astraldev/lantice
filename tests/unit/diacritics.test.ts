@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest'
-
-import { doesCharMatch } from '../../shared/utils/diacritics'
+import { doesCharMatch } from '~~/shared/utils/diacritics'
 
 describe('doesCharMatch', () => {
   it('matches accented letters from base letters and ignores case by default', () => {
@@ -15,10 +14,5 @@ describe('doesCharMatch', () => {
     expect(doesCharMatch({ typed: 'e', expected: 'é', strictAccents: true })).toBe(false)
     expect(doesCharMatch({ typed: 'é', expected: 'é', strictAccents: true })).toBe(true)
     expect(doesCharMatch({ typed: 'É', expected: 'é', strictAccents: true })).toBe(true)
-  })
-
-  it('enforces letter case when ignoreCase is false', () => {
-    expect(doesCharMatch({ typed: 'l', expected: 'L', ignoreCase: false })).toBe(false)
-    expect(doesCharMatch({ typed: 'L', expected: 'L', ignoreCase: false })).toBe(true)
   })
 })

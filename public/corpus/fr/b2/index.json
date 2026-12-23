@@ -1,93 +1,62 @@
-{
-  "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
-  "level": "B2",
-  "storyCount": 6,
-  "stories": [
-    {
-      "id": "fr-la-carte-postale",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "La carte postale",
-      "sourceTitle": "La carte postale",
-      "summary": "A misdelivered postcard from 1985 leads a postal worker in a small Normandy town to unravel a love story the town forgot.",
-      "sentenceCount": 11,
-      "wordCount": 340,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/b2/fr-la-carte-postale.json"
-    },
-    {
-      "id": "fr-la-fabrique-du-souvenir",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "La fabrique du souvenir",
-      "sourceTitle": "La fabrique du souvenir",
-      "summary": "A granddaughter discovers that her grandmother's paintings in a Montmartre workshop hide a coded family history spanning two generations.",
-      "sentenceCount": 10,
-      "wordCount": 300,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/b2/fr-la-fabrique-du-souvenir.json"
-    },
-    {
-      "id": "fr-le-debat-en-classe",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Le débat en classe",
-      "sourceTitle": "Le débat en classe",
-      "summary": "A heated classroom debate about secularism forces a quiet student in a French university seminar to take a public stand for the first time.",
-      "sentenceCount": 10,
-      "wordCount": 277,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/fr/b2/fr-le-debat-en-classe.json"
-    },
-    {
-      "id": "fr-le-diner-de-la-discorde",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Le dîner de la discorde",
-      "sourceTitle": "Le dîner de la discorde",
-      "summary": "A wine choice at a family dinner in a bourgeois Parisian home escalates into a confrontation about an old betrayal.",
-      "sentenceCount": 12,
-      "wordCount": 344,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/b2/fr-le-diner-de-la-discorde.json"
-    },
-    {
-      "id": "fr-le-stage-qui-change-tout",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Le stage qui change tout",
-      "sourceTitle": "Le stage qui change tout",
-      "summary": "A routine internship evaluation reveals a hidden tension between a mentor's advice and the CEO's expectations at a Paris startup.",
-      "sentenceCount": 13,
-      "wordCount": 373,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/b2/fr-le-stage-qui-change-tout.json"
-    },
-    {
-      "id": "fr-les-coulisses-du-journal",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Les coulisses du journal",
-      "sourceTitle": "Les coulisses du journal",
-      "summary": "A junior reporter at a regional newspaper must decide whether to publish a story that implicates her editor's close friend.",
-      "sentenceCount": 11,
-      "wordCount": 316,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/b2/fr-les-coulisses-du-journal.json"
-    }
-  ]
-}
+[
+  {
+    "id": "fr-la-carte-postale",
+    "language": "fr",
+    "level": "B2",
+    "title": "La carte postale",
+    "summary": "A misdelivered postcard from 1985 leads a postal worker in a small Normandy town to unravel a love story the town forgot.",
+    "dir": "ltr",
+    "wordCount": 340,
+    "sentenceCount": 11
+  },
+  {
+    "id": "fr-la-fabrique-du-souvenir",
+    "language": "fr",
+    "level": "B2",
+    "title": "La fabrique du souvenir",
+    "summary": "A granddaughter discovers that her grandmother's paintings in a Montmartre workshop hide a coded family history spanning two generations.",
+    "dir": "ltr",
+    "wordCount": 300,
+    "sentenceCount": 10
+  },
+  {
+    "id": "fr-le-debat-en-classe",
+    "language": "fr",
+    "level": "B2",
+    "title": "Le débat en classe",
+    "summary": "A heated classroom debate about secularism forces a quiet student in a French university seminar to take a public stand for the first time.",
+    "dir": "ltr",
+    "wordCount": 277,
+    "sentenceCount": 10
+  },
+  {
+    "id": "fr-le-diner-de-la-discorde",
+    "language": "fr",
+    "level": "B2",
+    "title": "Le dîner de la discorde",
+    "summary": "A wine choice at a family dinner in a bourgeois Parisian home escalates into a confrontation about an old betrayal.",
+    "dir": "ltr",
+    "wordCount": 344,
+    "sentenceCount": 12
+  },
+  {
+    "id": "fr-le-stage-qui-change-tout",
+    "language": "fr",
+    "level": "B2",
+    "title": "Le stage qui change tout",
+    "summary": "A routine internship evaluation reveals a hidden tension between a mentor's advice and the CEO's expectations at a Paris startup.",
+    "dir": "ltr",
+    "wordCount": 373,
+    "sentenceCount": 13
+  },
+  {
+    "id": "fr-les-coulisses-du-journal",
+    "language": "fr",
+    "level": "B2",
+    "title": "Les coulisses du journal",
+    "summary": "A junior reporter at a regional newspaper must decide whether to publish a story that implicates her editor's close friend.",
+    "dir": "ltr",
+    "wordCount": 316,
+    "sentenceCount": 11
+  }
+]

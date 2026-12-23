@@ -1,93 +1,62 @@
-{
-  "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
-  "level": "A1",
-  "storyCount": 6,
-  "stories": [
-    {
-      "id": "fr-le-bus-du-matin",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "A1",
-      "title": "Le bus du matin",
-      "sourceTitle": "Le bus du matin",
-      "summary": "Sophie boards the early bus, hunts for coins in one pocket, and still keeps her window seat ritual before school.",
-      "sentenceCount": 6,
-      "wordCount": 99,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/fr/a1/fr-le-bus-du-matin.json"
-    },
-    {
-      "id": "fr-le-fromager-du-quartier",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "A1",
-      "title": "Le fromager du quartier",
-      "sourceTitle": "Le fromager du quartier",
-      "summary": "Noah follows the aroma of cheese, tastes a nutty slice, and learns to wrap cheese like a local.",
-      "sentenceCount": 6,
-      "wordCount": 90,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/fr/a1/fr-le-fromager-du-quartier.json"
-    },
-    {
-      "id": "fr-le-matin-a-la-boulangerie",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "A1",
-      "title": "Le matin à la boulangerie",
-      "sourceTitle": "Le matin à la boulangerie",
-      "summary": "Sophie starts her day at the neighborhood bakery, where fresh bread, warm butter, and a familiar welcome await her.",
-      "sentenceCount": 8,
-      "wordCount": 100,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/fr/a1/fr-le-matin-a-la-boulangerie.json"
-    },
-    {
-      "id": "fr-le-pique-nique-au-parc",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "A1",
-      "title": "Le pique-nique au parc",
-      "sourceTitle": "Le pique-nique au parc",
-      "summary": "Two friends share a simple Sunday picnic in a Paris park and learn that politeness shapes how food is offered and received in French.",
-      "sentenceCount": 8,
-      "wordCount": 125,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/a1/fr-le-pique-nique-au-parc.json"
-    },
-    {
-      "id": "fr-une-promenade-le-long-de-la-seine",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "A1",
-      "title": "Une promenade le long de la Seine",
-      "sourceTitle": "Une promenade le long de la Seine",
-      "summary": "Lucas follows the Seine past bouquiniste boxes and a quiet bateau-mouche before finding a bench beneath the trees.",
-      "sentenceCount": 8,
-      "wordCount": 125,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/a1/fr-une-promenade-le-long-de-la-seine.json"
-    },
-    {
-      "id": "fr-une-rencontre-au-cafe",
-      "language": "fr",
-      "languageLabel": "French",
-      "dir": "ltr",
-      "level": "A1",
-      "title": "Une rencontre au café",
-      "sourceTitle": "Une rencontre au café",
-      "summary": "Marie is sitting at the terrace of a café. She is drinking a coffee with cream and reading the newspaper.",
-      "sentenceCount": 8,
-      "wordCount": 101,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/fr/a1/fr-une-rencontre-au-cafe.json"
-    }
-  ]
-}
+[
+  {
+    "id": "fr-le-bus-du-matin",
+    "language": "fr",
+    "level": "A1",
+    "title": "Le bus du matin",
+    "summary": "Sophie boards the early bus, hunts for coins in one pocket, and still keeps her window seat ritual before school.",
+    "dir": "ltr",
+    "wordCount": 99,
+    "sentenceCount": 6
+  },
+  {
+    "id": "fr-le-fromager-du-quartier",
+    "language": "fr",
+    "level": "A1",
+    "title": "Le fromager du quartier",
+    "summary": "Noah follows the aroma of cheese, tastes a nutty slice, and learns to wrap cheese like a local.",
+    "dir": "ltr",
+    "wordCount": 90,
+    "sentenceCount": 6
+  },
+  {
+    "id": "fr-le-matin-a-la-boulangerie",
+    "language": "fr",
+    "level": "A1",
+    "title": "Le matin à la boulangerie",
+    "summary": "Sophie starts her day at the neighborhood bakery, where fresh bread, warm butter, and a familiar welcome await her.",
+    "dir": "ltr",
+    "wordCount": 100,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-le-pique-nique-au-parc",
+    "language": "fr",
+    "level": "A1",
+    "title": "Le pique-nique au parc",
+    "summary": "Two friends share a simple Sunday picnic in a Paris park and learn that politeness shapes how food is offered and received in French.",
+    "dir": "ltr",
+    "wordCount": 125,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-une-promenade-le-long-de-la-seine",
+    "language": "fr",
+    "level": "A1",
+    "title": "Une promenade le long de la Seine",
+    "summary": "Lucas follows the Seine past bouquiniste boxes and a quiet bateau-mouche before finding a bench beneath the trees.",
+    "dir": "ltr",
+    "wordCount": 125,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-une-rencontre-au-cafe",
+    "language": "fr",
+    "level": "A1",
+    "title": "Une rencontre au café",
+    "summary": "Marie is sitting at the terrace of a café. She is drinking a coffee with cream and reading the newspaper.",
+    "dir": "ltr",
+    "wordCount": 101,
+    "sentenceCount": 8
+  }
+]

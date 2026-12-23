@@ -1,15 +1,20 @@
 {
   "id": "fr-le-bus-du-matin",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "A1",
   "title": "Le bus du matin",
   "sourceTitle": "Le bus du matin",
+  "summary": "Sophie boards the early bus, hunts for coins in one pocket, and still keeps her window seat ritual before school.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-bus-du-matin"
+  },
+  "dir": "ltr",
+  "wordCount": 99,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Sophie boards the bus at seven, while the city still slumbers under a grey sky.",
       "targetText": "Sophie monte dans le bus à sept heures, quand la ville dort encore sous un ciel gris.",
       "tokens": [
@@ -87,7 +92,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The driver closes the door quickly, so she looks for three coins at the bottom of her pocket.",
       "targetText": "Le chauffeur ferme la porte rapidement, alors elle cherche trois pièces au fond de sa poche.",
       "tokens": [
@@ -163,7 +167,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "She says hello to a woman with a large shopping bag that smells of fresh bread.",
       "targetText": "Elle dit bonjour à une dame avec un grand sac de courses qui sent le pain frais.",
       "tokens": [
@@ -240,7 +243,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "She sits by the window and watches the drizzle dance on the glass.",
       "targetText": "Elle s'assoit près de la fenêtre et regarde la bruine danser sur la vitre.",
       "tokens": [
@@ -308,7 +310,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Sophie thinks about the fruit she needs to buy after French class at the market.",
       "targetText": "Sophie pense aux fruits qu'elle doit acheter après le cours de français au marché.",
       "tokens": [
@@ -375,7 +376,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "When she gets off, she thanks the driver. She runs towards the school. Her shoes are wet from the light rain.",
       "targetText": "Quand elle descend, elle dit merci au chauffeur. Elle court vers le collège. Ses chaussures sont mouillées par la pluie fine.",
       "tokens": [
@@ -471,28 +471,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 99,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-bus-du-matin"
-  },
-  "summary": "Sophie boards the early bus, hunts for coins in one pocket, and still keeps her window seat ritual before school.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

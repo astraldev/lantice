@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0002-look-at-the-animals",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A1",
   "title": "Se på dyrene",
   "sourceTitle": "Look at the animals",
   "summary": "Look at the animals.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 26,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Look at the animals.",
       "targetText": "Se på dyrene.",
       "tokens": [
@@ -32,7 +35,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The cow says, \"Moo.\"",
       "targetText": "Kua sier «mø».",
       "tokens": [
@@ -54,7 +56,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The goat says, \"Meh, meh.\"",
       "targetText": "Geita sier «mæ, mæ».",
       "tokens": [
@@ -81,7 +82,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The horse says, \"Neigh.\"",
       "targetText": "Hesten sier «vrinsk».",
       "tokens": [
@@ -103,7 +103,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The pig says, \"Grunt.\"",
       "targetText": "Grisen sier «nøff».",
       "tokens": [
@@ -125,7 +124,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The chicken says, \"Cluck.\"",
       "targetText": "Høna sier «klukk, klukk».",
       "tokens": [
@@ -152,7 +150,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The dog says, \"Woof.\"",
       "targetText": "Hunden sier «voff».",
       "tokens": [
@@ -174,7 +171,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The farmer says, \"Shhh!\"",
       "targetText": "Bonden sier «hysj!»",
       "tokens": [
@@ -194,16 +190,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 26,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

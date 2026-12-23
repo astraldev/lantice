@@ -1,15 +1,20 @@
 {
   "id": "es-el-cafe-de-la-manana",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A1",
   "title": "El Café de la Mañana",
   "sourceTitle": "El Café de la Mañana",
+  "summary": "María’s seven-o’clock coffee, toast with jam, and open window turn an ordinary morning into a small ritual before work.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-cafe-de-la-manana"
+  },
+  "dir": "ltr",
+  "wordCount": 114,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Every morning, María wakes up at seven with the aroma of coffee.",
       "targetText": "Cada mañana, María se despierta a las siete con el aroma del café.",
       "tokens": [
@@ -73,7 +78,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She goes to the kitchen, where the coffee gently bubbles.",
       "targetText": "Ella va a la cocina, donde el café burbujea suavemente.",
       "tokens": [
@@ -125,7 +129,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The coffee is strong and hot, filling the air with its fragrance.",
       "targetText": "El café es fuerte y caliente, llenando el aire con su fragancia.",
       "tokens": [
@@ -184,7 +187,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "María sits at the table and looks through the open window. Today, the sun shines brightly in the blue sky.",
       "targetText": "María se sienta en la mesa y mira por la ventana abierta. Hoy, el sol brilla intensamente en el cielo azul.",
       "tokens": [
@@ -280,7 +282,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She smiles, enjoying her coffee and the day that begins.",
       "targetText": "Ella sonríe, disfrutando de su café y del día que comienza.",
       "tokens": [
@@ -335,7 +336,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "“Today is going to be a good day,” María thinks optimistically. She eats crunchy toast with sweet jam.",
       "targetText": "«Hoy va a ser un buen día», piensa María con optimismo. Ella come una tostada crujiente con mermelada dulce.",
       "tokens": [
@@ -424,7 +424,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Afterwards, she showers with warm water and dresses in comfortable clothes.",
       "targetText": "Después, se ducha con agua tibia y se viste con ropa cómoda.",
       "tokens": [
@@ -482,7 +481,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "At eight, María leaves her house and walks to work, feeling the fresh air.",
       "targetText": "A las ocho, María sale de su casa y camina al trabajo, sintiendo el aire fresco.",
       "tokens": [
@@ -556,22 +554,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 114,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-cafe-de-la-manana"
-  },
-  "summary": "María’s seven-o’clock coffee, toast with jam, and open window turn an ordinary morning into a small ritual before work.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

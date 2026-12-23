@@ -1,15 +1,20 @@
 {
   "id": "de-der-baecker-an-der-ecke",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A2",
   "title": "Der Bäcker an der Ecke",
   "sourceTitle": "Der Bäcker an der Ecke",
+  "summary": "Tim steht in der Schlange für warme Brötchen, erkennt ein Roggenbrot am Geruch und verlässt die Bäckerei mit Krümeln auf dem Schal und besserem Deutsch.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/der-baecker-an-der-ecke"
+  },
+  "dir": "ltr",
+  "wordCount": 116,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "After work, Tim stands outside the quaint corner bakery. Inside, it smells of warm bread and sweet cinnamon, a scent that awakens the senses.",
       "targetText": "Tim steht nach der Arbeit vor der kleinen Bäckerei an der Ecke. Drinnen riecht es nach warmem Brot und süßem Zimt, ein Duft, der die Sinne weckt.",
       "tokens": [
@@ -130,7 +135,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The assistant smiles and asks with a friendly \"Guten Tag\" if he wants his usual two rolls.",
       "targetText": "Die Verkäuferin lächelt und fragt mit einem freundlichen „Guten Tag“, ob er wie immer zwei Brötchen möchte.",
       "tokens": [
@@ -211,7 +215,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Tim nods, points at a dark rye loaf, and slowly says, \"Another half loaf, please.\"",
       "targetText": "Tim nickt, zeigt auf ein dunkles Roggenbrot und sagt langsam: „Noch ein halbes, bitte.“",
       "tokens": [
@@ -281,7 +284,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "He pays by card and puts the bag in his backpack.",
       "targetText": "Er zahlt mit Karte und steckt die Tüte in seinen Rucksack.",
       "tokens": [
@@ -335,7 +337,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Outside the door, Tim deliberately smells the warm crust once more.",
       "targetText": "Vor der Tür riecht Tim noch einmal bewusst an der warmen Kruste.",
       "tokens": [
@@ -394,7 +395,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The saleswoman waves to him and wishes him a pleasant evening.",
       "targetText": "Die Verkäuferin winkt ihm zu und wünscht ihm einen schönen Abend.",
       "tokens": [
@@ -448,7 +448,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Outside, a pigeon nearly flutters against his shoe, but he chuckles softly and heads home, where the kitchen soon smells of fresh bread.",
       "targetText": "Draußen flattert eine Taube fast gegen seinen Schuh, aber er lacht leise und geht nach Hause, wo die Küche bald nach frischem Brot duftet.",
       "tokens": [
@@ -553,19 +552,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 116,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/der-baecker-an-der-ecke"
-  },
-  "summary": "Tim steht in der Schlange für warme Brötchen, erkennt ein Roggenbrot am Geruch und verlässt die Bäckerei mit Krümeln auf dem Schal und besserem Deutsch.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

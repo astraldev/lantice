@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0337-children-of-wax",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Voksbarna",
   "sourceTitle": "Children of wax",
   "summary": "Once upon a time, there lived a happy family.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 118,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Once upon a time, there lived a happy family.",
       "targetText": "Det var en gang en lykkelig familie.",
       "tokens": [
@@ -48,7 +51,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "They never fought with each other. They helped their parents at home and in the fields.",
       "targetText": "De kranglet aldri. Barna hjalp foreldrene sine hjemme og i åkeren.",
       "tokens": [
@@ -102,7 +104,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "But they were not allowed to go near a fire.",
       "targetText": "Men de fikk ikke lov til å gå nær ilden.",
       "tokens": [
@@ -151,7 +152,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "They had to do all their work during the night. Because they were made of wax!",
       "targetText": "De måtte gjøre alt arbeid om natten. Fordi de var lagd av voks!",
       "tokens": [
@@ -213,7 +213,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "But one of the boys longed to go out in the sunlight.",
       "targetText": "Men én av guttene lengtet etter å gå ut i sollyset.",
       "tokens": [
@@ -266,7 +265,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "One day the longing was too strong. His brothers warned him...",
       "targetText": "En dag ble lengselen for sterk. Brødrene hans advarte ham.",
       "tokens": [
@@ -316,7 +314,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "But it was too late! He melted in the hot sun.",
       "targetText": "Men det var for sent! Han smeltet i den varme sola.",
       "tokens": [
@@ -370,7 +367,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The wax children were so sad to see their brother melting away.",
       "targetText": "Voksbarna ble lei seg av å se broren sin smelte bort.",
       "tokens": [
@@ -423,7 +419,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "But they made a plan. They shaped the lump of melted wax into a bird.",
       "targetText": "Men de la en plan. De formet en fugl av den smeltede voksklumpen.",
       "tokens": [
@@ -485,7 +480,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "They took their bird brother up to a high mountain.",
       "targetText": "De tok med seg fuglebroren sin opp på et høyt fjell.",
       "tokens": [
@@ -538,7 +532,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "And as the sun rose, he flew away singing into the morning light.",
       "targetText": "Og da sola steg, fløy han syngende inn i morgenlyset.",
       "tokens": [
@@ -586,16 +579,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 118,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0067-cooking",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "الطبخ",
   "sourceTitle": "Cooking",
   "summary": "I peel the potatoes.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 26,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I peel the potatoes.",
       "targetText": "أنا أقشر البطاطا",
       "tokens": [
@@ -31,7 +34,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I chop a cabbage.",
       "targetText": "أنا أقطع الملفوف",
       "tokens": [
@@ -51,7 +53,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I grate the carrots.",
       "targetText": "أنا أبشر الجزر",
       "tokens": [
@@ -71,7 +72,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I wash the beans.",
       "targetText": "أنا أغسل الفاصوليا",
       "tokens": [
@@ -91,7 +91,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I cut the butternut.",
       "targetText": "أنا أقطع الجوز",
       "tokens": [
@@ -111,7 +110,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I chop the spinach.",
       "targetText": "أنا أفرم السبانخ",
       "tokens": [
@@ -131,7 +129,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "My mom chops the onions.",
       "targetText": "أمي تفرم البصل",
       "tokens": [
@@ -151,7 +148,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Onions make me cry when they are chopped.",
       "targetText": "البصل يجعلني أبكي عندما يبشرونه",
       "tokens": [
@@ -177,21 +173,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 26,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

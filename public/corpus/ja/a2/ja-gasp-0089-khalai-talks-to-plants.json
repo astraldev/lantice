@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0089-khalai-talks-to-plants",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A2",
   "title": "草木に話しかけるカライ",
   "sourceTitle": "Khalai talks to plants",
   "summary": "This is Khalai. She is seven years old. Her name means 'the good one' in her language, Lubukusu.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 259,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "This is Khalai. She is seven years old. Her name means 'the good one' in her language, Lubukusu.",
       "targetText": "この子はカライ、７歳の女の子です。カライの名前は彼女の国の言葉のブクス語で「良いもの」という意味です。",
       "tokens": [
@@ -132,7 +135,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Khalai wakes up and talks to the orange tree. \"Please orange tree, grow big and give us lots of ripe oranges.\"",
       "targetText": "カライは起きるとオレンジの木に話しかけます。「お願い、オレンジの木。大きく育って、私たちにたくさんの熟れたオレンジをちょうだいな。」",
       "tokens": [
@@ -270,7 +272,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Khalai walks to school. On the way she talks to the grass. \"Please grass, grow greener and don't dry up.\"",
       "targetText": "カライは学校まで歩いて行きます。道すがら、カライは草に話しかけます。「お願い、草たち、もっと濃い緑になってね。カラカラに乾いたりしないでね。」",
       "tokens": [
@@ -430,7 +431,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Khalai passes wild flowers. \"Please flowers, keep blooming so I can put you in my hair.\"",
       "targetText": "カライは野の花のそばを通ります。「お願い、花たち、ずっと咲いていてね。私が髪に飾れるように。」",
       "tokens": [
@@ -548,7 +548,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "At school, Khalai talks to the tree in the middle of the compound. \"Please tree, put out big branches so we can read under your shade.\"",
       "targetText": "学校では、カライは校庭の真ん中にある木に話しかけます。「お願い、樹木さん、枝を大きく広げてね。私たちが木陰で本を読めるように。」",
       "tokens": [
@@ -703,7 +702,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Khalai talks to the hedge around her school. \"Please grow strong and stop bad people from coming in.\"",
       "targetText": "カライは学校の周りをめぐる生け垣にも話します。「お願い、強く育ってね。悪い人たちが中に入ってこられないように。」",
       "tokens": [
@@ -840,7 +838,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "When Khalai returns home from school, she visits the orange tree. \"Are your oranges ripe yet?\" asks Khalai.",
       "targetText": "カライは学校から家に帰ると、オレンジの木のところへ行きたずねます。「オレンジの木さん、あなたの実は熟れたかしら？」",
       "tokens": [
@@ -973,7 +970,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "\"The oranges are still green,\" sighs Khalai. \"I will see you tomorrow orange tree,\" says Khalai. \"Perhaps then you will have a ripe orange for me!\"",
       "targetText": "「オレンジの実はまだ青いわ」と、カライはため息をつきます。「また明日ね、オレンジの木さん」とカライは言います。「多分その時には私のために熟したオレンジを用意してくれるわよね！」",
       "tokens": [
@@ -1161,11 +1157,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 259,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0002-look-at-the-animals",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "انظر إلى الحيونات",
   "sourceTitle": "Look at the animals",
   "summary": "Look at the animals.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 20,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Look at the animals.",
       "targetText": "انظر إلى الحيونات",
       "tokens": [
@@ -31,7 +34,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The cow says, \"Moo.\"",
       "targetText": "البقرة تخور",
       "tokens": [
@@ -47,7 +49,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The goat says, \"Meh, meh.\"",
       "targetText": "الجدي يقول بـ مييه ميه",
       "tokens": [
@@ -75,7 +76,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The horse says, \"Neigh.\"",
       "targetText": "الحصان يصهل",
       "tokens": [
@@ -91,7 +91,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The pig says, \"Grunt.\"",
       "targetText": "الخنزيرينخر",
       "tokens": [
@@ -103,7 +102,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The chicken says, \"Cluck.\"",
       "targetText": "الدجاجة تقرقر",
       "tokens": [
@@ -119,7 +117,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The dog says, \"Woof.\"",
       "targetText": "الكلب ينبح",
       "tokens": [
@@ -135,7 +132,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The farmer says, \"Shhh!\"",
       "targetText": "المزارع يقول شششش!",
       "tokens": [
@@ -154,21 +150,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 20,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

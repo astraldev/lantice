@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0004-goat-dog-and-cow",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A2",
   "title": "ヤギと犬と牛",
   "sourceTitle": "Goat, Dog, and Cow",
   "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 199,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
       "targetText": "ヤギと犬と牛はとても仲良しです。ある日、みんなでタクシーに乗って旅行に出かけました。",
       "tokens": [
@@ -114,7 +117,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "When they reached the end of their journey, the driver asked them to pay their fares. Cow paid her fare.",
       "targetText": "旅行が終わり、運転手さんはタクシー代を払うように言いました。牛は自分の分を払いました。",
       "tokens": [
@@ -225,7 +227,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Dog paid a bit extra, because he did not have the correct money.",
       "targetText": "犬はピッタリのお金を持っていなかったので、少し多めに払いました。",
       "tokens": [
@@ -299,7 +300,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The driver was about to give Dog his change when Goat ran away without paying anything.",
       "targetText": "運転手さんが犬におつりを渡そうとしたとき、ヤギがお金を払わず逃げ出しました。",
       "tokens": [
@@ -405,7 +405,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The driver was very annoyed. He drove away without giving Dog his change.",
       "targetText": "運転手さんはとても怒って、犬におつりをあげないまま、立ち去ってしまいました。",
       "tokens": [
@@ -500,7 +499,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "That is why, even today, Dog runs towards a car to peep inside and find the driver who owes him his change.",
       "targetText": "だから今でも犬は車を見ると走ってそばに行き、中をのぞいておつりが未払いの運転手さんを探します。",
       "tokens": [
@@ -630,7 +628,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Goat runs away from the sound of a car. She is afraid she will be arrested for not paying her fare.",
       "targetText": "ヤギは車の音を聞くと逃げ出します。タクシー代を払わなかったので、捕まってしまうのではないかと心配しているのです。",
       "tokens": [
@@ -773,7 +770,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "And Cow is not bothered when a car is coming. Cow takes her time crossing the road because she knows she paid her fare in full.",
       "targetText": "牛は車が来ても平気です。自分の分のタクシー代ちゃんとを払ったので、のんびりと道路を渡っていきます。",
       "tokens": [
@@ -890,11 +886,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 199,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

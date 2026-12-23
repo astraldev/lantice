@@ -1,15 +1,20 @@
 {
   "id": "de-das-dorf-im-schwarzwald",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B2",
   "title": "Das Dorf im Schwarzwald",
   "sourceTitle": "Das Dorf im Schwarzwald",
+  "summary": "A historian discovers that an annual village festival commemorates an event the town would prefer to keep buried — and must decide whether to reveal the truth.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/das-dorf-im-schwarzwald"
+  },
+  "dir": "ltr",
+  "wordCount": 556,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Deep in the Black Forest, where the firs stand so dense that even in high summer only half-light reaches the ground, lies a village that seemed to have forgotten time. The houses were made of dark wood, the shutters painted blue, and once a year the inhabitants celebrated the \"Festival of Silent Lights.\"",
       "targetText": "Tief im Schwarzwald, dort wo die Tannen so dicht stehen, dass selbst im Hochsommer nur halbes Licht den Boden erreicht, liegt ein Dorf, das die Zeit vergessen zu haben schien. Die Häuser waren aus dunklem Holz, die Fensterläden blau gestrichen, und einmal im Jahr feierten die Bewohner das „Fest der stillen Lichter.“",
       "tokens": [
@@ -236,7 +241,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Dr. Albrecht, a historian from Freiburg, had come across the festival while researching the region's church records. The date was unusual — November 17, no saint's day, no traditional holiday. So he had traveled there to get to the bottom of the mystery.",
       "targetText": "Dr. Albrecht, ein Historiker aus Freiburg, war auf das Fest gestoßen, als er in den Kirchenbüchern der Region forschte. Das Datum war ungewöhnlich — der 17. November, kein Heiligenfest, kein traditioneller Feiertag. Also war er angereist, um dem Geheimnis auf den Grund zu gehen.",
       "tokens": [
@@ -429,7 +433,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "In the village inn \"Zum wilden Eber\" he met the oldest inhabitant of the village: Mrs. Mösle, a woman over ninety who sat at the same table every evening and watched the young guests. Dr. Albrecht sat down with her and ordered two glasses of kirsch.",
       "targetText": "Im Dorfgasthof „Zum wilden Eber“ traf er die älteste Bewohnerin des Ortes: Frau Mösle, eine Frau von über neunzig Jahren, die jeden Abend am selben Tisch saß und den jungen Gästen zusah. Dr. Albrecht setzte sich zu ihr und bestellte zwei Gläser Kirschwasser.",
       "tokens": [
@@ -617,7 +620,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "\"So you want to know why we light the candles,\" said Mrs. Mösle without looking at him. \"People tell each other it's a harvest festival. But that's only half the truth, isn't it?\" Dr. Albrecht was silent and waited.",
       "targetText": "„Sie wollen also wissen, warum wir Lichter anzünden“, sagte Frau Mösle, ohne ihn anzusehen. „Die Leute erzählen sich, es sei ein Erntedankfest. Aber das ist nur die halbe Wahrheit, nicht wahr?“ Dr. Albrecht schwieg und wartete.",
       "tokens": [
@@ -782,7 +784,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She took a sip of kirsch and began to tell. \"Two hundred years ago, in the cold November, something happened that people don't talk about. An avalanche back then buried the old path through the valley — not by snow, but by rocks. An entire farm collapsed. Seven people died. But the mayor back then — his name was Mösle, like mine — forbade talking about it. He feared people would leave the village.\"",
       "targetText": "Sie trank einen Schluck Kirschwasser und begann zu erzählen. „Vor zweihundert Jahren, im kalten November, geschah etwas, worüber man nicht spricht. Eine Lawine verschüttete damals den alten Weg durchs Tal — nicht durch Schnee, sondern durch Steine. Ein ganzer Hof stürzte ein. Sieben Menschen starben. Aber der Bürgermeister damals — er hieß Mösle, wie ich — verbot, darüber zu reden. Er fürchtete, die Leute würden das Dorf verlassen.",
       "tokens": [
@@ -1068,7 +1069,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Mrs. Mösle paused. \"So he invented the festival. Light candles to comfort the souls, he said. But really — the festival was introduced so that no one would ask why the path was blocked and the farm had disappeared.\"",
       "targetText": "Frau Mösle machte eine Pause. „Also erfand er das Fest. Lichter anzünden, um die Seelen zu trösten, sagte er. Aber wirklich — das Fest wurde eingeführt, damit niemand fragt, warum der Weg gesperrt und der Hof verschwunden war.“",
       "tokens": [
@@ -1236,7 +1236,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Dr. Albrecht was stunned. The festival, which now attracted tourists from all over Germany, was a cover-up tactic? An invention to conceal a catastrophe? \"Does anyone else know?\" he asked quietly.",
       "targetText": "Dr. Albrecht war fassungslos. Das Fest, das inzwischen Touristen aus ganz Deutschland anzog, war eine Verschleierungstaktik? Eine Erfindung, um eine Katastrophe zu vertuschen? „Weiß das sonst jemand?“, fragte er leise.",
       "tokens": [
@@ -1375,7 +1374,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "\"My grandfather told me, and I haven't passed it on to anyone. But now I'm the last one. When I die, the truth dies with me. Or you tell it further. But consider: if the people learn that their beautiful festival is a lie, the village will break apart.\"",
       "targetText": "„Mein Großvater hat es mir erzählt, und ich hab's niemandem weitergegeben. Aber jetzt bin ich die Letzte. Wenn ich sterbe, stirbt die Wahrheit mit mir. Oder Sie erzählen sie weiter. Aber bedenken Sie: Wenn die Leute erfahren, dass ihr schönes Fest eine Lüge ist, wird das Dorf zerbrechen.“",
       "tokens": [
@@ -1588,7 +1586,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Dr. Albrecht spent the night in his small guesthouse and couldn't sleep. He saw the festival photos online: happy faces, colorful lanterns, children with paper lanterns. An entire region identified with this festival. Would the truth improve anything? Or would it only destroy what was working?",
       "targetText": "Dr. Albrecht verbrachte die Nacht in seiner kleinen Pension und konnte nicht schlafen. Er sah die Fotos des Fests im Internet: glückliche Gesichter, bunte Lampions, Kinder mit Laternen. Eine ganze Region identifizierte sich mit diesem Fest. Würde die Wahrheit etwas verbessern? Oder würde sie nur zerstören, was funktionierte?",
       "tokens": [
@@ -1800,7 +1797,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "The next morning he went to the old cemetery behind the church. He found the graves of the seven deceased — almost invisible under moss and fern. They were buried at the edge, far from the other dead, as if they wanted to keep distance even in death.",
       "targetText": "Am nächsten Morgen ging er zum alten Friedhof hinter der Kirche. Er fand die Gräber der sieben Verstorbenen — fast unsichtbar unter Moos und Farn. Sie waren am Rand begraben, weit weg von den anderen Toten, als wollte man auch im Tod noch Abstand wahren.",
       "tokens": [
@@ -1990,7 +1986,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "He sat down on a bench and wrote a long letter to himself. Then he tore it up again. When he finally left, he promised Mrs. Mösle: \"I will remain silent. Not because the truth isn't important. But because the festival belongs to the living. The dead no longer need lights. But the living need something to believe in.\"",
       "targetText": "Er setzte sich auf eine Bank und schrieb einen langen Brief an sich selbst. Dann zerriss er ihn wieder. Als er schließlich abreiste, versprach er Frau Mösle: „Ich werde schweigen. Nicht, weil die Wahrheit nicht wichtig ist. Sondern weil das Fest den Lebenden gehört. Die Toten brauchen keine Lichter mehr. Aber die Lebenden brauchen etwas, an das sie glauben können.“",
       "tokens": [
@@ -2252,7 +2247,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Mrs. Mösle nodded. She knew he had done the right thing — or at least the most humane thing. As Dr. Albrecht drove through the dark forests back to Freiburg, he saw in the rearview mirror the first lights of the festival beginning to flicker in the valley. It looked as if the firs themselves were glowing.",
       "targetText": "Frau Mösle nickte. Sie wusste, dass er das Richtige getan hatte — oder zumindest das menschlichste. Als Dr. Albrecht durch die dunklen Wälder zurück nach Freiburg fuhr, sah er im Rückspiegel die ersten Lichter des Fests, die im Tal zu flackern begannen. Es sah aus, als ob die Tannen selbst leuchteten.",
       "tokens": [
@@ -2468,19 +2462,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 556,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/das-dorf-im-schwarzwald"
-  },
-  "summary": "A historian discovers that an annual village festival commemorates an event the town would prefer to keep buried — and must decide whether to reveal the truth.",
-  "readingMinutes": 3,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

@@ -1,121 +1,82 @@
-{
-  "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
-  "level": "B1",
-  "storyCount": 8,
-  "stories": [
-    {
-      "id": "no-gasp-0006-anansi-and-wisdom",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Anansi og visdommen",
-      "sourceTitle": "Anansi and Wisdom",
-      "summary": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
-      "sentenceCount": 6,
-      "wordCount": 257,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/no/b1/no-gasp-0006-anansi-and-wisdom.json"
-    },
-    {
-      "id": "no-gasp-0027-decision",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Avgjørelse",
-      "sourceTitle": "Decision",
-      "summary": "My village had many problems. We made a long line to fetch water from one tap.",
-      "sentenceCount": 16,
-      "wordCount": 200,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/no/b1/no-gasp-0027-decision.json"
-    },
-    {
-      "id": "no-gasp-0066-nozibele-and-the-three-hairs",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Nozibele og de tre hårstråene",
-      "sourceTitle": "Nozibele and the three hairs",
-      "summary": "A long time ago, three girls went out to collect wood.",
-      "sentenceCount": 13,
-      "wordCount": 385,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/no/b1/no-gasp-0066-nozibele-and-the-three-hairs.json"
-    },
-    {
-      "id": "no-gasp-0111-why-hippos-have-no-hair",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Hvorfor flodhester ikke har hår",
-      "sourceTitle": "Why hippos have no hair",
-      "summary": "One day, Rabbit was walking by the riverside.",
-      "sentenceCount": 8,
-      "wordCount": 235,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/no/b1/no-gasp-0111-why-hippos-have-no-hair.json"
-    },
-    {
-      "id": "no-gasp-0141-chicken-and-millipede",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Høne og Tusenbein",
-      "sourceTitle": "Chicken and Millipede",
-      "summary": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
-      "sentenceCount": 12,
-      "wordCount": 256,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/no/b1/no-gasp-0141-chicken-and-millipede.json"
-    },
-    {
-      "id": "no-gasp-0158-hen-and-eagle",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Høne og Ørn",
-      "sourceTitle": "Hen and Eagle",
-      "summary": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly.",
-      "sentenceCount": 10,
-      "wordCount": 378,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/no/b1/no-gasp-0158-hen-and-eagle.json"
-    },
-    {
-      "id": "no-gasp-0204-akatope",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Akatope",
-      "sourceTitle": "Akatope",
-      "summary": "Once upon a time there lived an elderly woman who always wanted a child.",
-      "sentenceCount": 14,
-      "wordCount": 278,
-      "readingMinutes": 2,
-      "storyPath": "/corpus/no/b1/no-gasp-0204-akatope.json"
-    },
-    {
-      "id": "no-gasp-0234-andiswa-soccer-star",
-      "language": "no",
-      "languageLabel": "Norwegian",
-      "dir": "ltr",
-      "level": "B1",
-      "title": "Fotballhelten Andiswa",
-      "sourceTitle": "Andiswa Soccer Star",
-      "summary": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
-      "sentenceCount": 8,
-      "wordCount": 163,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/no/b1/no-gasp-0234-andiswa-soccer-star.json"
-    }
-  ]
-}
+[
+  {
+    "id": "no-gasp-0006-anansi-and-wisdom",
+    "language": "no",
+    "level": "B1",
+    "title": "Anansi og visdommen",
+    "summary": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
+    "dir": "ltr",
+    "wordCount": 257,
+    "sentenceCount": 6
+  },
+  {
+    "id": "no-gasp-0027-decision",
+    "language": "no",
+    "level": "B1",
+    "title": "Avgjørelse",
+    "summary": "My village had many problems. We made a long line to fetch water from one tap.",
+    "dir": "ltr",
+    "wordCount": 200,
+    "sentenceCount": 16
+  },
+  {
+    "id": "no-gasp-0066-nozibele-and-the-three-hairs",
+    "language": "no",
+    "level": "B1",
+    "title": "Nozibele og de tre hårstråene",
+    "summary": "A long time ago, three girls went out to collect wood.",
+    "dir": "ltr",
+    "wordCount": 385,
+    "sentenceCount": 13
+  },
+  {
+    "id": "no-gasp-0111-why-hippos-have-no-hair",
+    "language": "no",
+    "level": "B1",
+    "title": "Hvorfor flodhester ikke har hår",
+    "summary": "One day, Rabbit was walking by the riverside.",
+    "dir": "ltr",
+    "wordCount": 235,
+    "sentenceCount": 8
+  },
+  {
+    "id": "no-gasp-0141-chicken-and-millipede",
+    "language": "no",
+    "level": "B1",
+    "title": "Høne og Tusenbein",
+    "summary": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
+    "dir": "ltr",
+    "wordCount": 256,
+    "sentenceCount": 12
+  },
+  {
+    "id": "no-gasp-0158-hen-and-eagle",
+    "language": "no",
+    "level": "B1",
+    "title": "Høne og Ørn",
+    "summary": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly.",
+    "dir": "ltr",
+    "wordCount": 378,
+    "sentenceCount": 10
+  },
+  {
+    "id": "no-gasp-0204-akatope",
+    "language": "no",
+    "level": "B1",
+    "title": "Akatope",
+    "summary": "Once upon a time there lived an elderly woman who always wanted a child.",
+    "dir": "ltr",
+    "wordCount": 278,
+    "sentenceCount": 14
+  },
+  {
+    "id": "no-gasp-0234-andiswa-soccer-star",
+    "language": "no",
+    "level": "B1",
+    "title": "Fotballhelten Andiswa",
+    "summary": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+    "dir": "ltr",
+    "wordCount": 163,
+    "sentenceCount": 8
+  }
+]

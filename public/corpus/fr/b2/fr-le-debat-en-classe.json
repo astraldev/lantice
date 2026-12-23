@@ -1,15 +1,20 @@
 {
   "id": "fr-le-debat-en-classe",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B2",
   "title": "Le débat en classe",
   "sourceTitle": "Le débat en classe",
+  "summary": "A heated classroom debate about secularism forces a quiet student in a French university seminar to take a public stand for the first time.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/le-debat-en-classe"
+  },
+  "dir": "ltr",
+  "wordCount": 277,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "The week's debate was about secularism in the public sphere, a sensitive topic at this university in the Paris suburbs.",
       "targetText": "Le débat de la semaine portait sur la laïcité dans l'espace public, sujet particulièrement sensible dans cette université de la banlieue parisienne.",
       "tokens": [
@@ -110,7 +115,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Samia listened in silence, as she had been doing since the start of the semester. She took notes but never spoke up. And yet, the professor watched her.",
       "targetText": "Samia écoutait en silence, comme elle le faisait depuis le début du semestre. Elle prenait des notes, mais n'intervenait jamais. Le professeur, pourtant, l'observait.",
       "tokens": [
@@ -224,7 +228,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Antoine spoke first. \"Secularism means state neutrality. Period. Religious symbols have no place in public services,\" he asserted.",
       "targetText": "Antoine prit la parole le premier. « La laïcité, c'est la neutralité de l'État. Point. Les signes religieux n'ont pas leur place dans les services publics », affirma-t-il.",
       "tokens": [
@@ -347,7 +350,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Several heads nodded. Samia felt her stomach tighten. She raised her hand, then lowered it. The professor encouraged her with a nod.",
       "targetText": "Plusieurs têtes opinèrent. Samia sentit son estomac se serrer. Elle leva la main, puis la baissa. Le professeur l'encouragea d'un signe.",
       "tokens": [
@@ -446,7 +448,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "\"Samia, you seem to want to say something,\" he said. \"Speech is free in this seminar.\" There was genuine invitation in his voice, not rhetorical pressure.",
       "targetText": "« Samia, vous semblez vouloir dire quelque chose, dit-il. La parole est libre dans ce séminaire. » Il y avait dans sa voix une invitation réelle, pas une pression rhétorique.",
       "tokens": [
@@ -573,7 +574,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "For the first time all year, Samia spoke up. Her voice trembled a little, but she spoke. \"Secularism isn't the absence of religion. It's the guarantee that none imposes its truth on others.\"",
       "targetText": "Pour la première fois de l'année, Samia prit la parole. Sa voix tremblait un peu, mais elle parla. « La laïcité, ce n'est pas l'absence de religion. C'est la garantie qu'aucune n'impose sa vérité aux autres. »",
       "tokens": [
@@ -736,7 +736,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Antoine turned to her, surprised. \"So you're against the neutrality of public services?\" Samia held his gaze. \"I'm for a secularism that protects, not one that excludes. That's different.\"",
       "targetText": "Antoine se tourna vers elle, surpris. « Donc vous êtes contre la neutralité des services publics ? » Samia soutint son regard. « Je suis pour une laïcité qui protège, pas qui exclut. C'est différent. »",
       "tokens": [
@@ -879,7 +878,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The debate lasted another hour. Samia intervened three more times, gaining confidence with each speech. Some students looked at her differently now.",
       "targetText": "Le débat dura encore une heure. Samia intervint trois autres fois, gagnant en assurance à chaque prise de parole. Certains étudiants la regardaient autrement désormais.",
       "tokens": [
@@ -992,7 +990,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "As they left, the professor caught up with her in the hallway. \"You did well to speak, Samia. Ideas are refined through confrontation, not silence.\"",
       "targetText": "En sortant, le professeur la rattrapa dans le couloir. « Vous avez bien fait de parler, Samia. Les idées s'affinent dans la confrontation, pas dans le silence. »",
       "tokens": [
@@ -1113,7 +1110,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "That evening, Samia didn't open her books. She thought back to the words she had spoken, the looks toward her. She had taken a stand. And she hadn't trembled, at least not until her bedroom door closed.",
       "targetText": "Ce soir-là, Samia n'ouvrit pas ses livres. Elle repensait aux mots prononcés, aux regards posés sur elle. Elle avait pris position. Et elle n'avait pas tremblé, du moins pas jusqu'à ce que la porte de sa chambre se referme.",
       "tokens": [
@@ -1285,28 +1281,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 277,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/le-debat-en-classe"
-  },
-  "summary": "A heated classroom debate about secularism forces a quiet student in a French university seminar to take a public stand for the first time.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

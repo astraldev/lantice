@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0139-crocodile-in-my-body",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B2",
   "title": "体の中のワニ",
   "sourceTitle": "Crocodile in my body",
   "summary": "Hello, I'm Ntombi. I'm a little girl like other little girls, except... I have a crocodile in my body. You can't see him, but I know he is there. His name is Horrible InVader. He hides in my body and doesn't do any harm to my friends.",
-  "readingMinutes": 4,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 657,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Hello, I'm Ntombi. I'm a little girl like other little girls, except... I have a crocodile in my body. You can't see him, but I know he is there. His name is Horrible InVader. He hides in my body and doesn't do any harm to my friends.",
       "targetText": "はじめまして、私の名前は、「ントンビ」よ。あることを除いて、他の女の子と変わりらないわ……実は、体の中にワニがいるの。誰もこのワニを見れないけれど、私は、このワニがいることを感じ取れるわ。彼の名前は、「エイリアンズ」よ。彼は、体の中に隠れてて、友達には害はないわ。",
       "tokens": [
@@ -330,7 +333,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He won't leave my body and go into yours if you sit next to me, or hold my hand.",
       "targetText": "彼は、体から出てこないし、誰かが私の隣に座っても、手を握っても、その人に噛みつくことは無いわ。",
       "tokens": [
@@ -459,7 +461,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "He won't leave my body and jump into yours even if you share your lunch with me, or lie down on the floor together when we have a rest.",
       "targetText": "彼は、体から出てこないし、誰かが私のランチを食べても、私が休んでいるとき床に一緒に寝ても、その人に噛みつくことは無いわ。",
       "tokens": [
@@ -624,7 +625,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "My crocodile, Horrible InVader, has been with me since I was born. He likes eating all the soldiers in my body that fight germs and stop me from getting sick. When he eats too many of my soldiers, I get very sick. Then I cannot go to school and play with my friends.",
       "targetText": "彼は、生まれた時から体の中にいるわ。そして、彼は、体の中にいて、細菌と闘い、病気から私を守ってくれる兵隊さんに噛みつくのが好きだわ。 彼が、よく兵隊さんに噛みつくとき、私は病気がちになってしまって、学校にも行けないし、友達とも遊べなくなるわ。",
       "tokens": [
@@ -920,7 +920,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I have to take my medicine every day at the same time. Otherwise my crocodile wakes up in a bad mood and eats my soldiers again. I don't want him to do that, so I remind my Gogo to give me my special medicine right on time.",
       "targetText": "私は、決められた時間に毎日、薬を飲まなければならないわ。もし飲まなかったら、機嫌悪く起きだして体の中の兵隊さんをまた食べだすの。私は、それが嫌だから、おばあちゃんにちょうど時間通りにその特別な薬を渡してもらうようにしているの。",
       "tokens": [
@@ -1212,7 +1211,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "If I eat good food like vegetables and fruit, my soldiers in my body get stronger and don't let my crocodile catch them. I think he goes to sleep for a while, because then I am well and strong and able to play with my friends again. I am so happy when he goes to sleep and I am able to play.",
       "targetText": "野菜やフルーツなどの健康に良いものを食べると、体の中にいる兵隊さんは、強くなって、噛みつかれることもなくなるわ。きっと彼はしばらくのあいだ眠るから私はまた友だちとあそべるのよ。私はそんな時間がすごくしあわせだわ。",
       "tokens": [
@@ -1454,7 +1452,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "My Gogo took me to the clinic a while ago and got something special to feed my crocodile. It makes him go to sleep, and he doesn't eat my soldiers. Then I am able to do all the fun things that other children do, like run and climb and dance.",
       "targetText": "さっき、おばあちゃんが私をお医者さんのところにつれて行ってくれて、彼を眠らせる餌を買って来たわ。それは、彼をねむりにつかせて、私の兵士を食べちゃわないようにするの。そして、私は、他の子と同じように走ったり、登ったり、ダンスしたりして楽しむことができるの。",
       "tokens": [
@@ -1765,7 +1762,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "I love my Gogo very much. She is good and kind to me. She gives me good food to eat and sees that I take extra vitamins as well to keep my soldiers strong, so that I don't get sick. If I do get sick she takes me to the clinic straight away, so that I can get medicine to make me better. I love it when she puts me on her lap and reads stories to me before I go to bed.",
       "targetText": "私はおばあちゃんが本当に好きだわ。すごく優しくて兵隊さんをつよくするような健康な食べ物をつくってくれるの。それでももし気分がわるくなったらすぐにお医者さんのところに連れて行ってくれて、薬をもらえるから気分がよくなるのよ。私はねるまえにおばあちゃんの膝の上に座って物語を聞かせてくれるのが好きなの。",
       "tokens": [
@@ -2126,7 +2122,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "After Gogo has put me to bed, I think of many things. I think about learning to read at big school. If I keep taking my special medicine that puts my crocodile to sleep, I will look after my Gogo and read her stories when she is very old and can't see so well anymore. When I am a grown woman, I would like to study. I want to help to find a medicine that will put all the crocodiles in other peoples' bodies, to sleep forever.",
       "targetText": "おばあちゃんが、私をベッドに行かせた後、私はいろいろなことを考えるわ。例えば、大きな学校の講義で、色々なことを学んだり、もしあの特別な薬を飲み続けるならば、おばあちゃんが年をとって、あまり目がみえなくなってきたら、彼女の世話をして、物語を聞かせるわ。大人になったら色々なことを学びたいなぁ。他の人たちの体の中にいるワニを永遠に寝かせる薬を見つける手助けをしたいわ。",
       "tokens": [
@@ -2555,7 +2550,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "I will learn to live with my crocodile and keep him asleep as much as I can. I will have as many friends as I can. And have as much fun as I can every day",
       "targetText": "私は、「エイリアンズ」との生き方を学んで、彼をできる限り寝かせるわ。私はできるだけ多くの友だちをつくって毎日できるだけたのしむの。",
       "tokens": [
@@ -2689,7 +2683,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "My Gogo, my aunts and uncles, and friends love me, even though I have a crocodile called Horrible InVader living in my body.",
       "targetText": "おばあちゃん、叔母や叔父、そして友達は、「エイリアンズ」というワニを体の中に飼ってるけど、私をとても可愛がってくれるわ。",
       "tokens": [
@@ -2822,11 +2815,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 657,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

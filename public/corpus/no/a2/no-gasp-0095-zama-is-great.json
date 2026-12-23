@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0095-zama-is-great",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Zama er flink!",
   "sourceTitle": "Zama is great!",
   "summary": "My little brother sleeps very late. I wake early, because I am great!",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 127,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "My little brother sleeps very late. I wake early, because I am great!",
       "targetText": "Lillebroren min sover veldig lenge. Jeg våkner tidlig fordi jeg er flink!",
       "tokens": [
@@ -69,7 +72,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I am the one who lets in the sun.",
       "targetText": "Jeg er den som slipper solen inn.",
       "tokens": [
@@ -106,7 +108,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"You're my morning star,\" says Ma.",
       "targetText": "«Du er min morgenstjerne», sier mamma.",
       "tokens": [
@@ -141,7 +142,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I wash myself, I don't need any help.",
       "targetText": "Jeg vasker meg selv, jeg vil ikke ha hjelp.",
       "tokens": [
@@ -187,7 +187,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I can cope with cold water and blue smelly soap.",
       "targetText": "Jeg tåler kaldt vann og blå stinkende såpe.",
       "tokens": [
@@ -228,7 +227,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Ma reminds, \"Don't forget teeth.\" I reply, \"Never, not me!\"",
       "targetText": "Mamma minner meg på tannpussen: «Glem ikke tennene.» Jeg svarer: «Aldri, ikke jeg!»",
       "tokens": [
@@ -295,7 +293,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "After washing, I greet Grandpa and Auntie, and wish them a good day.",
       "targetText": "Etter kroppsvasken hilser jeg på bestefar og tante og ønsker dem en god dag.",
       "tokens": [
@@ -360,7 +357,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Then I dress myself, \"I'm big now Ma,\" I say.",
       "targetText": "Så kler jeg på meg selv. «Jeg er stor nå, mamma», sier jeg.",
       "tokens": [
@@ -425,7 +421,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "I can close my buttons and buckle my shoes.",
       "targetText": "Jeg kan kneppe knapper og spenne skoene mine.",
       "tokens": [
@@ -466,7 +461,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "And I make sure little brother knows all the school news.",
       "targetText": "Og jeg sørger for at lillebror får vite alt nytt fra skolen.",
       "tokens": [
@@ -523,7 +517,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "In class I do my best in every way.",
       "targetText": "I timene gjør jeg alltid mitt beste.",
       "tokens": [
@@ -560,7 +553,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "I do all these good things every day. But the thing I like most, is to play and play!",
       "targetText": "Jeg gjør alle disse gode tingene hver dag. Men det jeg liker mest, er å leke og leke!",
       "tokens": [
@@ -641,16 +633,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 127,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

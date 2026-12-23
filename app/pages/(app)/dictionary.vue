@@ -5,8 +5,8 @@ import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 import type { WordIndexEntry } from '~~/shared/types/corpus'
 
 import { useWordIndex } from '~/composables/useCorpus'
-import { DEFAULT_COURSE, useAccountStore } from '~/stores/account'
-import { findSupportedLanguage } from '~/utils/practiceRoute'
+import { useCourseStore } from '~/stores/practice/course'
+import { findSupportedLanguage } from '~/utils/practice/route'
 
 const LANGUAGE_OPTIONS = SUPPORTED_LANGUAGES.map((entry) => ({
   value: entry.code,
@@ -38,12 +38,19 @@ const wordVariants = cva(
 )
 
 const route = useRoute()
-const accountStore = useAccountStore()
+const courseStore = useCourseStore()
 const languageId = useId()
 const wordId = useId()
 
-const linkedLanguage = findSupportedLanguage(readQuery('lang'))?.code
-const language = ref(linkedLanguage ?? DEFAULT_COURSE.targetLanguage)
+// A link to a word opens its own language, until another one is picked here.
+const linkedLanguage = ref(findSupportedLanguage(readQuery('lang'))?.code)
+const language = computed({
+  get: () => linkedLanguage.value ?? courseStore.language.code,
+  set(code) {
+    linkedLanguage.value = undefined
+    courseStore.course.language = code
+  },
+})
 const pickedLetter = ref('')
 const search = ref('')
 const pickedWord = ref(readQuery('word'))
@@ -98,10 +105,10 @@ const examples = computed(() => {
   )
 })
 const isLoading = computed(
-  () => !accountStore.isHydrated || status.value === 'idle' || status.value === 'pending',
+  () => !courseStore.isReady || status.value === 'idle' || status.value === 'pending',
 )
 const languageClass = computed(() =>
-  accountStore.isHydrated || linkedLanguage ? '' : 'invisible',
+  courseStore.isReady || linkedLanguage.value ? '' : 'invisible',
 )
 
 function readQuery(name: string): string {
@@ -124,8 +131,9 @@ function pickWord(word: string) {
 
 function lookUpSearch() {
   const word = search.value.trim()
-  if (word)
+  if (word) {
     pickWord(matches.value.find((entry) => fold(entry.word) === query.value)?.word ?? word)
+  }
 }
 
 watch(language, () => {
@@ -133,14 +141,6 @@ watch(language, () => {
   search.value = ''
   pickedWord.value = ''
 })
-
-watch(
-  () => accountStore.account?.targetLanguage,
-  (code) => {
-    if (code && !linkedLanguage) language.value = code
-  },
-  { immediate: true },
-)
 
 useSeoMeta({
   title: 'Dictionary',

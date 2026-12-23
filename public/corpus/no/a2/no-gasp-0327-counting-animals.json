@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0327-counting-animals",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Å telle dyr",
   "sourceTitle": "Counting animals",
   "summary": "One elephant is going to drink water.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 64,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "One elephant is going to drink water.",
       "targetText": "Én elefant går for å drikke vann.",
       "tokens": [
@@ -48,7 +51,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Two giraffes are going to drink water.",
       "targetText": "To sjiraffer går for å drikke vann.",
       "tokens": [
@@ -85,7 +87,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Three buffaloes and four birds are also going to drink water.",
       "targetText": "Tre bøfler og fire fugler går også for å drikke vann.",
       "tokens": [
@@ -138,7 +139,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Five impalas and six warthogs are walking to the water.",
       "targetText": "Fem impalaer og seks vortesvin går mot vannet.",
       "tokens": [
@@ -179,7 +179,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Seven zebras are running to the water.",
       "targetText": "Sju sebraer løper mot vannet.",
       "tokens": [
@@ -208,7 +207,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Eight frogs and nine fish are swimming in the water.",
       "targetText": "Åtte frosker og ni fisker svømmer i vannet.",
       "tokens": [
@@ -249,7 +247,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "One lion roars. He also wants to drink. Who is afraid of the lion?",
       "targetText": "Én løve brøler. Han vil også drikke. Hvem er redd for løven?",
       "tokens": [
@@ -308,7 +305,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "One elephant is drinking water with the lion.",
       "targetText": "Én elefant drikker vann med løven.",
       "tokens": [
@@ -339,16 +335,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 64,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

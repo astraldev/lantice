@@ -15,6 +15,8 @@ export interface IllustrationProps {
   height?: number
   /** Preload image when above the fold. @default false */
   preload?: boolean
+  /** Draw a dithered sphere behind the picture. @default false */
+  hasBackdrop?: boolean
   /** Extra classes applied to the wrapping `<figure>`. @default '' */
   figureClass?: string
 }
@@ -23,15 +25,21 @@ const props = withDefaults(defineProps<IllustrationProps>(), {
   width: 1024,
   height: 768,
   preload: false,
+  hasBackdrop: false,
   figureClass: '',
 })
 
-const containerClass = computed(() => cn('mx-auto w-full', props.figureClass))
+const containerClass = computed(() => cn('relative mx-auto w-full', props.figureClass))
 const loadingMode = computed<'eager' | 'lazy'>(() => (props.preload ? 'eager' : 'lazy'))
 </script>
 
 <template>
   <figure :class="containerClass">
+    <UiDither
+      v-if="hasBackdrop"
+      shape="sphere"
+      class="absolute inset-x-0 top-[6%] mx-auto aspect-square h-[82%] text-(--accent-primary) opacity-35"
+    />
     <NuxtImg
       :src="lightSrc"
       :alt="alt"
@@ -39,7 +47,7 @@ const loadingMode = computed<'eager' | 'lazy'>(() => (props.preload ? 'eager' : 
       :height="height"
       :preload="preload"
       :loading="loadingMode"
-      class="theme-light-only aspect-4/3 w-full"
+      class="theme-light-only relative aspect-4/3 w-full"
     />
     <NuxtImg
       :src="darkSrc"
@@ -48,7 +56,7 @@ const loadingMode = computed<'eager' | 'lazy'>(() => (props.preload ? 'eager' : 
       :height="height"
       :preload="preload"
       :loading="loadingMode"
-      class="theme-dark-only aspect-4/3 w-full"
+      class="theme-dark-only relative aspect-4/3 w-full"
     />
   </figure>
 </template>

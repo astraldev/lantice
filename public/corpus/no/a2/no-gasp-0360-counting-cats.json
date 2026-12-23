@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0360-counting-cats",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Å telle katter",
   "sourceTitle": "Counting cats",
   "summary": "How many cats? 0 Zero cats.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 75,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "How many cats? 0 Zero cats.",
       "targetText": "Hvor mange katter? Null katter.",
       "tokens": [
@@ -41,7 +44,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "How many cats? 1 One cat.",
       "targetText": "Hvor mange katter? Én katt.",
       "tokens": [
@@ -71,7 +73,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "How many cats? 2 Two cats.",
       "targetText": "Hvor mange katter? To katter.",
       "tokens": [
@@ -101,7 +102,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "How many cats? 3 Three cats.",
       "targetText": "Hvor mange katter? Tre katter.",
       "tokens": [
@@ -131,7 +131,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "How many cats? 4 Four cats.",
       "targetText": "Hvor mange katter? Fire katter.",
       "tokens": [
@@ -161,7 +160,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "How many cats? 5 Five cats.",
       "targetText": "Hvor mange katter? Fem katter.",
       "tokens": [
@@ -191,7 +189,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "How many cats? 6 Six cats.",
       "targetText": "Hvor mange katter? Seks katter.",
       "tokens": [
@@ -221,7 +218,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "How many cats? 7 Seven cats.",
       "targetText": "Hvor mange katter? Sju katter.",
       "tokens": [
@@ -251,7 +247,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "How many cats? 8 Eight cats.",
       "targetText": "Hvor mange katter? Åtte katter.",
       "tokens": [
@@ -281,7 +276,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "What's this we see? A kitten is stuck in a tree! \"I will rescue you!",
       "targetText": "Hva er det vi ser? En kattunge som sitter fast i et tre. «Jeg skal redde deg!»",
       "tokens": [
@@ -361,7 +355,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "\"Mama, can we keep him? Just one more.\" How many cats? 9 Nine cats.",
       "targetText": "«Mamma, kan vi beholde ham?» Bare én til. Hvor mange katter? Ni katter.",
       "tokens": [
@@ -425,16 +418,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 75,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0302-fire",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "النار",
   "sourceTitle": "Fire",
   "summary": "Look, fire!",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 23,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Look, fire!",
       "targetText": "!انظر إلى النار",
       "tokens": [
@@ -32,7 +35,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Fire burns.",
       "targetText": "النار تحرق",
       "tokens": [
@@ -48,7 +50,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Fire cooks.",
       "targetText": "النار تمكننا من طهي الطعام",
       "tokens": [
@@ -76,7 +77,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Fire gives warmth.",
       "targetText": "النار تعطينا الدفء",
       "tokens": [
@@ -96,7 +96,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Fire gives light.",
       "targetText": "النار تزودنا بالضوء",
       "tokens": [
@@ -116,7 +115,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Look, fire!",
       "targetText": "!انظر إلى النار",
       "tokens": [
@@ -137,7 +135,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Fire is wonderful.",
       "targetText": "النار رائعة",
       "tokens": [
@@ -153,7 +150,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "And it is powerful.",
       "targetText": "النار قوية",
       "tokens": [
@@ -167,21 +163,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 23,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

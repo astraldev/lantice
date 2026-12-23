@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B2",
   "title": "البذرة الصغيرة – حكاية ونقاري ماتهاي",
   "sourceTitle": "A Tiny Seed: The Story of Wangari Maathai",
   "summary": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother. Her name was Wangari.",
-  "readingMinutes": 3,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 335,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother. Her name was Wangari.",
       "targetText": "في قرية على منحدر جبل كينيا بشرق إفريقيا، كان هناك فتاة صغيرة تدعى ونقاري تعمل مع أمها في الحقول.",
       "tokens": [
@@ -97,7 +100,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Wangari loved being outside. In her family's food garden she broke up the soil with her machete. She pressed tiny seeds into the warm earth.",
       "targetText": "كانت ونقاري تحب الحياة خارج البيت فكنت أراها تعمل في حديقة منزل العائلة، تشق التربة بعصاها وتغرس الحبات الصغيرة في أديم الأرض الدافئ.",
       "tokens": [
@@ -199,7 +201,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home. She would follow the narrow paths through the fields, crossing rivers as she went.",
       "targetText": "وكانت أفضل فترات اليوم لديها هي فترة ما بعد الغروب، حين يسدل الليل ستاره ويحل الظلام. عندها تعرف ونقاري أن الوقت قد حان للعودة إلى المنزل فتحث خطاها إلى البيت متبعة المسالك الضيقة عبر الحقول، عابرة الأنهار التي تعترض طريقها.",
       "tokens": [
@@ -371,7 +372,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Wangari was a clever child and couldn't wait to go to school. But her mother and father wanted her to stay and help them at home. When she was seven years old, her big brother persuaded her parents to let her go to school.",
       "targetText": "كانت ونقاري فتاة ذكية وكانت شغوفة بالذهاب إلى المدرسة لكن أمها وأباها أراداها أن تبقى في المنزل لإعانتهما. لكن عندما بلغت سن السابعة من عمرها استطاع أخوها الأكبر إقناع والديها بأن يسمحا لها بالالتحاق بالمدرسة.",
       "tokens": [
@@ -521,7 +521,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She liked to learn! Wangari learnt more and more with every book she read. She did so well at school that she was invited to study in the United States of America. Wangari was excited! She wanted to know more about the world.",
       "targetText": "شغفت ونقاري بالدراسة وكانت كلما قرأت كتاباً زاد شغفها بالتعلم. وحققت ونقاري نتائج باهرة في المدرسة مما مكنها من مواصلة دراستها بالولايات المتحدة الأمريكية. فرحت الفتاة كثيرا وزادت رغبتها في التعرف على العالم.",
       "tokens": [
@@ -665,7 +664,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "At the American university Wangari learnt many new things. She studied plants and how they grow. And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.",
       "targetText": "تعلمت ونقاري العديد من الأشياء الجديدة في الجامعة الأمريكية وتلقت دروسا حول النباتات وكيفية نموها. استرجعت ونقاري ذكريات طفولتها عندما كانت تلعب مع إخوتها تحت ظل الأشجار في غابات كينيا الجميلة.",
       "tokens": [
@@ -799,7 +797,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free. The more she learnt, the more she remembered her African home.",
       "targetText": "وبقدر ما كانت تزداد علماً ودراسة بقدر ما كان حبها لشعب كينيا يزداد ويتعمق. كانت تريدهم أن يكونوا سعداء وأحراراً، فكانت كلما زاد علمها، زاد تعلقها بموطنها.",
       "tokens": [
@@ -920,7 +917,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "When she had finished her studies, she returned to Kenya. But her country had changed. Huge farms stretched across the land. Women had no wood to make cooking fires. The people were poor and the children were hungry.",
       "targetText": "وعندما أنهت ونقاري دراستها رجعت إلى كينيا، لكنها اكتشفت أن كينيا قد تغيرت: كانت المزارع الشاسعة تمتد في جميع أنحاء الأرض بينما لم يكن للنساء حطباً لطهي الطعام وكان الناس فقراء والصغار جياعاً.",
       "tokens": [
@@ -1064,7 +1060,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Wangari knew what to do. She taught the women how to plant trees from seeds. The women sold the trees and used the money to look after their families. The women were very happy. Wangari had helped them to feel powerful and strong.",
       "targetText": "عرفت ونقاري ما يجب عليها فعله. فعلمت النساء كيف يزرعن البذور، ونمت الأشجار وأصبحت النساء يبعن هذه الأشجار وبثمنها يعتنين بعائلاتهن. شعرت النساء بالسعادة، فقد ساعدتهن ونقاري على أن يكنَّ قويات فاعلات.",
       "tokens": [
@@ -1206,7 +1201,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari's message spread across Africa. Today, millions of trees have grown from Wangari's seeds.",
       "targetText": "وبمرور الزمن، تحولت الأشجار إلى غابات وجرت الأنهار بالماء من جديد وانتشرت رسالة ونقاري في كامل أرجاء إفريقيا، ونمت ملايين الأشجار بفضل بذور ونقاري.",
       "tokens": [
@@ -1313,7 +1307,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Wangari had worked hard. People all over the world took notice, and gave her a famous prize. It is called the Nobel Peace Prize, and she was the first African woman ever to receive it.",
       "targetText": "لاحظ الناس في جميع أنحاء العالم تفاني ونقاري في العمل وقدموا لها جائزة شهيرة: إنها جائزة نوبل للسلام والتي كانت ونقاري أول امرأة افريقية تحصل عليها.",
       "tokens": [
@@ -1427,7 +1420,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Wangari died in 2011, but we can think of her every time we see a beautiful tree.",
       "targetText": "توفيت ونقاري سنة 2011، لكننا نتذكرها في كل شجرة جميلة نراها حولنا.",
       "tokens": [
@@ -1483,21 +1475,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 335,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "es-la-entrevista-final",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B2",
   "title": "La entrevista final",
   "sourceTitle": "La entrevista final",
+  "summary": "The final round interview at a Mexico City corporate headquarters takes a turn when the hiring manager asks a question that is not in the script.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/la-entrevista-final"
+  },
+  "dir": "ltr",
+  "wordCount": 376,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It was the third interview in two weeks. Valeria had passed the technical test, the HR conversation, and now, in front of her, were the area manager and a woman who had not introduced herself.",
       "targetText": "Era la tercera entrevista en dos semanas. Valeria había pasado la prueba técnica, la conversación con recursos humanos y ahora, frente a ella, estaban el gerente de área y una mujer que no se había presentado.",
       "tokens": [
@@ -168,7 +173,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The manager, a man about fifty named Arturo, started with standard questions: «Tell me about your experience leading teams. What would you do if a project is delayed?»",
       "targetText": "El gerente, un hombre de unos cincuenta años que se llamaba Arturo, comenzó con preguntas estándar: «Cuénteme sobre su experiencia liderando equipos. ¿Qué haría si un proyecto se retrasa?»",
       "tokens": [
@@ -300,7 +304,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Valeria answered confidently. She had rehearsed each answer with her older sister and knew that tone was as important as content. But the silent woman kept looking at her.",
       "targetText": "Valeria respondía con seguridad. Había ensayado cada respuesta con su hermana mayor y sabía que el tono era tan importante como el contenido. Pero la mujer silenciosa no dejaba de mirarla.",
       "tokens": [
@@ -435,7 +438,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "«And if I ask you to describe a professional failure, not a lesson learned, but a real mistake that still hurts?» the woman asked. Arturo raised an eyebrow; clearly that question was not in the script.",
       "targetText": "«¿Y si le pido que me describa un fracaso profesional, no una lección aprendida, sino un error real que todavía le duela?», preguntó la mujer. Arturo levantó una ceja; claramente esa pregunta no estaba en el guion.",
       "tokens": [
@@ -600,7 +602,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Valeria felt the floor open beneath her. Suddenly, all her prepared answers became useless. She could lie or invent a minor mistake, but something in the woman's gaze told her that the interviewer would detect the fiction.",
       "targetText": "Valeria sintió que el suelo se abría. De repente, todas las respuestas preparadas dejaron de servir. Podía mentir o inventar un error menor, pero algo en la mirada de la mujer le dijo que detectaría la ficción.",
       "tokens": [
@@ -761,7 +762,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Valeria took a deep breath and spoke: «Two years ago, I led a product launch project where I did not listen to my team. I was in a hurry to meet the deadline and made unilateral decisions. The product launched, but two people quit afterward.»",
       "targetText": "Valeria respiró hondo y habló: «Hace dos años, lideré un proyecto de lanzamiento de producto en el que no escuché a mi equipo. Tenía prisa por cumplir el plazo y tomé decisiones unilaterales. El producto salió, pero dos personas renunciaron después».",
       "tokens": [
@@ -940,7 +940,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "There was a silence. The woman stopped writing. «And what did you learn?» she asked. It was not the typical closing question; there was a genuine tone of curiosity.",
       "targetText": "Hubo un silencio. La mujer dejó de escribir. «¿Y qué aprendió?», preguntó. No era la típica pregunta de cierre; había un tono genuino de curiosidad.",
       "tokens": [
@@ -1056,7 +1055,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "«I learned,» said Valeria, «that leading is not just about making the right decisions, but creating a space where the team can say something is not going well without fear. I learned that trust is earned by listening, not directing.»",
       "targetText": "«Aprendí», dijo Valeria, «que liderar no es solo tomar decisiones correctas, sino crear un espacio donde el equipo pueda decir que algo no va bien sin miedo. Aprendí que la confianza se gana escuchando, no dirigiendo».",
       "tokens": [
@@ -1217,7 +1215,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Arturo nodded. The woman closed her notebook. «Thank you. That is exactly what I needed to hear. Not the perfect answer, but the honesty of the mistake.»",
       "targetText": "Arturo asintió. La mujer cerró su cuaderno. «Gracias. Eso es exactamente lo que necesitaba oír. No la respuesta perfecta, sino la honestidad del error».",
       "tokens": [
@@ -1329,7 +1326,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Valeria smiled. She did not know if they would offer her the position, but there was something more valuable: she had told the truth, and for the first time in that process, she did not feel like a candidate, but like a person.",
       "targetText": "Valeria sonrió. No sabía si le ofrecerían el puesto, pero había algo más valioso: había dicho la verdad y, por primera vez en ese proceso, no se sintió como una candidata, sino como una persona.",
       "tokens": [
@@ -1485,7 +1481,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "As she was leaving, the silent woman caught up with her in the elevator. «Not everyone admits that kind of mistake. Come back tomorrow to speak with the CEO.»",
       "targetText": "Al salir, la mujer silenciosa la alcanzó en el ascensor. «No todo el mundo admite un error así. Vuelva mañana para hablar con el director general».",
       "tokens": [
@@ -1602,7 +1597,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Valeria did not know what to answer. Sometimes the door that seems to close is the one that truly opens.",
       "targetText": "Valeria no supo qué responder. A veces la puerta que parece cerrarse es la que se abre de verdad.",
       "tokens": [
@@ -1686,22 +1680,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 376,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/la-entrevista-final"
-  },
-  "summary": "The final round interview at a Mexico City corporate headquarters takes a turn when the hiring manager asks a question that is not in the script.",
-  "readingMinutes": 4,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

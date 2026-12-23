@@ -5,9 +5,9 @@ import { storeToRefs } from 'pinia'
 import { computed, ref } from 'vue'
 
 import { useCorpusLevel } from '~/composables/useCorpus'
-import { DEFAULT_COURSE, useAccountStore } from '~/stores/account'
-import { usePracticeHistoryStore } from '~/stores/practiceHistory'
-import { findSupportedLanguage, formatPracticePath } from '~/utils/practiceRoute'
+import { useCourseStore } from '~/stores/practice/course'
+import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
+import { formatPracticePath } from '~/utils/practice/route'
 
 const nodeVariants = cva(
   'flex size-16 shrink-0 items-center justify-center rounded-full border-2 text-xl font-medium tabular-nums transition-colors',
@@ -27,34 +27,25 @@ const nodeVariants = cva(
 
 const OFFSET_CLASSES = ['', 'sm:ml-10', 'sm:ml-16', 'sm:ml-10'] as const
 
-const { account } = storeToRefs(useAccountStore())
-const { sessions, isReady } = storeToRefs(usePracticeHistoryStore())
+const { course, language } = storeToRefs(useCourseStore())
+const { sessions, finishedIds, isReady } = storeToRefs(usePracticeHistoryStore())
 
-const course = computed(() => account.value ?? DEFAULT_COURSE)
 const { stories, error } = useCorpusLevel({
-  language: () => course.value.targetLanguage,
-  level: () => course.value.cefrLevel,
+  language: () => language.value.code,
+  level: () => course.value.level,
 })
 
 const pickedId = ref('')
 
 const hasStories = computed(() => isReady.value && stories.value.length > 0)
-const changePath = computed(() => `/onboarding?lang=${course.value.targetLanguage}&step=3`)
 const lead = computed(() => {
   // Holds the line open so nothing moves when the stories arrive.
-  if (!hasStories.value) return '\u00A0'
-  const name = findSupportedLanguage(course.value.targetLanguage)?.name ?? ''
+  if (!hasStories.value) {
+    return '\u00A0'
+  }
   const finished = stories.value.filter((item) => finishedIds.value.has(item.id)).length
-  return `${name} ${course.value.cefrLevel}, ${finished} of ${stories.value.length} finished`
+  return `${language.value.name} ${course.value.level}, ${finished} of ${stories.value.length} finished`
 })
-const finishedIds = computed(
-  () =>
-    new Set(
-      sessions.value
-        .filter((item) => item.completed || item.finishedOnce)
-        .map((item) => item.storyId),
-    ),
-)
 const selected = computed(
   () =>
     stories.value.find((item) => item.id === pickedId.value) ??
@@ -69,7 +60,9 @@ const selectedPath = computed(() => {
   return story ? formatPracticePath(story.language, story.level, story.id) : ''
 })
 const actionLabel = computed(() => {
-  if (selectedSession.value?.completed) return 'Play again'
+  if (selectedSession.value?.completed) {
+    return 'Play again'
+  }
   return selectedSession.value ? 'Continue' : 'Start story'
 })
 const sentenceText = computed(() => {
@@ -106,7 +99,7 @@ function pick(id: string) {
 <template>
   <div class="flex flex-col gap-8">
     <SitePageHeader title="Stories" :lead="lead">
-      <UiButton :to="changePath">Change level</UiButton>
+      <UiButton to="/onboarding?step=3">Change level</UiButton>
     </SitePageHeader>
 
     <p v-if="error" class="panel p-6" role="alert">
@@ -125,6 +118,7 @@ function pick(id: string) {
             dark-src="/illustrations/reading-side-dark.svg"
             alt=""
             preload
+            has-backdrop
             figure-class="-my-8 max-w-80 max-md:hidden"
           />
           <h2

@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0324-the-day-i-left-home-for-the-city",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B2",
   "title": "僕が街に向けて家を出た日",
   "sourceTitle": "The day I left home for the city",
   "summary": "The small bus stop in my village was busy with people and overloaded buses. On the ground were even more things to load. Touts were shouting the names where their buses were going.",
-  "readingMinutes": 3,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 593,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "The small bus stop in my village was busy with people and overloaded buses. On the ground were even more things to load. Touts were shouting the names where their buses were going.",
       "targetText": "僕の村にある小さなバス停は人でいっぱいでバスの上に荷物を積み始めていた。地面にはバスに乗せるための、もっとたくさんの荷物がある。客引きはバスの向かう町の名前を叫んでいる。",
       "tokens": [
@@ -215,7 +218,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "\"City! City! Going west!\" I heard a tout shouting. That was the bus I needed to catch.",
       "targetText": "「街！街！西行き！」僕は客引きが叫んでいるのを聞いた。あれは僕の乗らないといけないバスだった。",
       "tokens": [
@@ -341,7 +343,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The city bus was almost full, but more people were still pushing to get on. Some packed their luggage under the bus. Others put theirs on the racks inside.",
       "targetText": "街行きのバスはもうすでに人で溢れていたが、さらに中へ入ろうとする人が押してくる。バスの下に荷物を詰め込んでいる人もいるし、車内の棚に詰め込む人もいる。",
       "tokens": [
@@ -537,7 +538,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "New passengers clutched their tickets as they looked for somewhere to sit in the crowded bus. Women with young children made them comfortable for the long journey.",
       "targetText": "新しい乗客は、混んでいる車内でどこか座れる席を探そうとチケットを握りしめていた。幼い子どもをつれた女のひと達は長旅に向けてくつろいでいた。",
       "tokens": [
@@ -712,7 +712,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I squeezed in next to a window. The person sitting next to me was holding tightly to a green plastic bag. He wore old sandals, a worn out coat, and he looked nervous.",
       "targetText": "僕は窓際の席に座ることができた。僕の横に座っていた人は緑色のビニール袋を握りしめていた。彼は古びたサンダルと着古したコートを身につけており、とても不安そうだった。",
       "tokens": [
@@ -912,7 +911,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I looked outside the bus and realised that I was leaving my village, the place where I had grown up. I was going to the big city.",
       "targetText": "僕は外を見て、僕の育った村を離れることを再確認した。僕は大きな街に行くのだ。",
       "tokens": [
@@ -1023,7 +1021,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The loading was completed and all passengers were seated. Hawkers still pushed their way into the bus to sell their goods to the passengers. Everyone was shouting the names of what was available for sale. The words sounded funny to me.",
       "targetText": "荷物の詰め込みが終わり、乗客はみんな席についた。物売りはまだ乗客に商品を売ろうと中に押し入ってくる。みんな何を販売できるのかを叫んでいた。その言葉は僕には面白かった。",
       "tokens": [
@@ -1228,7 +1225,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "A few passengers bought drinks, others bought small snacks and began to chew. Those who did not have any money, like me, just watched.",
       "targetText": "数人の乗客は飲み物を購入し、他の人は軽いおやつを買い、食べ始めた。僕のようにお金を持っていない人たちは、見ているだけだった。",
       "tokens": [
@@ -1397,7 +1393,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "These activities were interrupted by the hooting of the bus, a sign that we were ready to leave. The tout yelled at the hawkers to get out.",
       "targetText": "これらの活動はバスの間もなく出発することを知らせるブーという音に遮られた。客引きは物売りたちに出て行くように大声を出した。",
       "tokens": [
@@ -1539,7 +1534,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Hawkers pushed each other to make their way out of the bus. Some gave back change to the travellers. Others made last minute attempts to sell more items.",
       "targetText": "物売りたちはバスから出るために押し合った。乗客に釣り銭を渡している人もいる。最後までもっと商品を売ろうとしている人もいる。",
       "tokens": [
@@ -1678,7 +1672,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "As the bus left the bus stop, I stared out of the window. I wondered if I would ever go back to my village again.",
       "targetText": "バスがバス停を出発したので、僕は窓の外を見た。僕はもうこの先村に帰ってくることがないかもしれない。と考えた。",
       "tokens": [
@@ -1826,7 +1819,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "As the journey progressed, the inside of the bus got very hot. I closed my eyes hoping to sleep.",
       "targetText": "旅の道中、バスの中はとても暑かった。僕は目を閉じ、眠ろうとした。",
       "tokens": [
@@ -1914,7 +1906,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "But my mind drifted back home. Will my mother be safe? Will my rabbits fetch any money? Will my brother remember to water my tree seedlings?",
       "targetText": "でも、僕は村のことを考えていた。お母さんは元気でいるだろうか。僕のうさぎは大きく育って、売れるだろうか。弟は僕の苗木に水をやることを覚えているだろうか。",
       "tokens": [
@@ -2112,7 +2103,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "On the way, I memorised the name of the place where my uncle lived in the big city. I was still mumbling it when I fell asleep.",
       "targetText": "途中、僕は僕のおじさんが住んでいる大きな街の名前を思い出した。僕は眠りにつくまで、ボソボソと言い続けていた。",
       "tokens": [
@@ -2244,7 +2234,6 @@
     },
     {
       "index": 14,
-      "paragraphIndex": 4,
       "sourceText": "Nine hours later, I woke up with loud banging and calling for passengers going back to my village. I grabbed my small bag and jumped out of the bus.",
       "targetText": "9時間後、僕はバンバンという大きな音と、乗客に村へ戻ることを伝える呼びかけで目を覚ました。僕は小さなカバンを掴み、バスから飛び降りた。",
       "tokens": [
@@ -2413,7 +2402,6 @@
     },
     {
       "index": 15,
-      "paragraphIndex": 5,
       "sourceText": "The return bus was filling up quickly. Soon it would make its way back east. The most important thing for me now, was to start looking for my uncle's house.",
       "targetText": "戻って行くバスはあっという間に人でいっぱいになった。もうすぐ東に向けて出発するのだろう。いま、僕にとって一番大事なことは、おじさんの家を探し始めることだ。",
       "tokens": [
@@ -2576,11 +2564,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 593,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

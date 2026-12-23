@@ -1,15 +1,20 @@
 {
   "id": "fr-les-coulisses-du-journal",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B2",
   "title": "Les coulisses du journal",
   "sourceTitle": "Les coulisses du journal",
+  "summary": "A junior reporter at a regional newspaper must decide whether to publish a story that implicates her editor's close friend.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/les-coulisses-du-journal"
+  },
+  "dir": "ltr",
+  "wordCount": 316,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "At the regional newspaper Le Dauphiné, Inès was preparing her first serious investigation piece. For three weeks, she had been cross-referencing documents about a public contract awarded under questionable circumstances.",
       "targetText": "Au journal régional Le Dauphiné, Inès préparait son premier sujet d'investigation sérieux. Depuis trois semaines, elle recoupait des documents sur un marché public attribué dans des conditions douteuses.",
       "tokens": [
@@ -135,7 +140,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Her editor-in-chief, Paul, had taken her under his wing from day one. He was demanding but fair, and Inès respected his judgment above all else.",
       "targetText": "Son rédacteur en chef, Paul, l'avait prise sous son aile dès son arrivée. Il était exigeant mais juste, et Inès respectait son jugement plus que tout.",
       "tokens": [
@@ -253,7 +257,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"Inès, your investigation on public contracts is solid,\" he said, flipping through the pages. \"But there's a problem.\" He paused. \"The main person implicated is a personal friend.\"",
       "targetText": "« Inès, ton enquête sur les marchés publics est solide, » dit-il en feuilletant les pages. « Mais il y a un problème. » Il marqua une pause. « Le principal mis en cause est un ami personnel. »",
       "tokens": [
@@ -403,7 +406,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Inès remained silent. She immediately understood the weight of what he had just said. Paul wasn't explicitly asking her to bury the article. But the implication was clear.",
       "targetText": "Inès resta silencieuse. Elle comprit immédiatement la portée de ce qu'il venait de dire. Paul ne lui demandait pas explicitement d'enterrer l'article. Mais le sous-entendu était clair.",
       "tokens": [
@@ -526,7 +528,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "\"I've checked all my sources,\" she insisted. \"The documents are authentic. If we don't publish, we're betraying journalistic ethics.\"",
       "targetText": "« J'ai vérifié toutes mes sources, » insista-t-elle. « Les documents sont authentiques. Si on ne publie pas, c'est la déontologie qu'on trahit. »",
       "tokens": [
@@ -624,7 +625,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Paul rubbed his temples. \"We can't publish this. Not like this. Not now.\" He added nothing. The silence between them became heavy, charged with everything that couldn't be said.",
       "targetText": "Paul se frotta les tempes. « On ne peut pas publier ça. Pas comme ça. Pas maintenant. » Il n'ajouta rien. Le silence entre eux devint lourd, chargé de tout ce qui ne pouvait pas être dit.",
       "tokens": [
@@ -782,7 +782,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "That night, Inès didn't sleep. She kept thinking about the faces of the people cited in the investigation, the public's right to know, Paul's career, her own.",
       "targetText": "Cette nuit-là, Inès ne dormit pas. Elle repensait aux visages des personnes citées dans l'enquête, au droit du public à savoir, à la carrière de Paul, à la sienne.",
       "tokens": [
@@ -914,7 +913,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The next day, she made a decision. She proposed entrusting the article to an independent editor and formally disclosing Paul's conflict of interest.",
       "targetText": "Le lendemain, elle prit une décision. Elle proposa de confier l'article à une rédactrice indépendante et de signaler officiellement le conflit d'intérêts de Paul.",
       "tokens": [
@@ -1023,7 +1021,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Paul read the proposal without saying anything. Then he slowly nodded. “That's the right procedure. I'll step away from the story and inform management.”",
       "targetText": "Paul lut la proposition sans rien dire. Puis il hocha lentement la tête. « C'est la bonne procédure. Je vais me retirer du dossier et prévenir la direction. »",
       "tokens": [
@@ -1144,7 +1141,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "After another round of verification, the article appeared on the front page the following Thursday with the necessary facts and names. The paper received a call from the mayor's office that morning.",
       "targetText": "Après une nouvelle vérification, l'article parut en une le jeudi suivant avec les faits et les noms nécessaires. Le journal reçut un appel du cabinet du maire dès le matin.",
       "tokens": [
@@ -1277,7 +1273,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Paul never openly congratulated Inès. But as he left the office that evening, he left a note on her keyboard: “You made the right choice. Sometimes this job means knowing when to step aside to protect an investigation.”",
       "targetText": "Paul ne félicita jamais Inès ouvertement. Mais en quittant le bureau ce soir-là, il laissa sur son clavier un mot : « Tu as fait le bon choix. Le métier, parfois, c'est savoir se retirer pour protéger une enquête. »",
       "tokens": [
@@ -1441,28 +1436,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 316,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/les-coulisses-du-journal"
-  },
-  "summary": "A junior reporter at a regional newspaper must decide whether to publish a story that implicates her editor's close friend.",
-  "readingMinutes": 3,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

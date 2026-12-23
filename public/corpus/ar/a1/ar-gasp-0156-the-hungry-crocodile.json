@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0156-the-hungry-crocodile",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "التمساح الجائع",
   "sourceTitle": "The hungry crocodile",
   "summary": "Once there was a very hungry crocodile.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 32,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Once there was a very hungry crocodile.",
       "targetText": "في يوم من الأيام، كان هنالك تمساح جائع",
       "tokens": [
@@ -52,7 +55,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He searched for food slowly and quietly. And then...",
       "targetText": "كان يبحث عن الطعام ببطء وهدوء. وفجأة...",
       "tokens": [
@@ -90,7 +92,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "POW!!! The crocodile strikes!",
       "targetText": "!طجججج!!! قفز التمساح",
       "tokens": [
@@ -112,7 +113,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "After that he is no longer hungry, and he is happy.",
       "targetText": "لم يعد التمساح جائعا بعد ذلك بل أصبح سعيدا",
       "tokens": [
@@ -156,7 +156,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Until he gets hungry again.",
       "targetText": "إلى أن يجوع مرة أخرى",
       "tokens": [
@@ -182,21 +181,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 32,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "de-das-fruehstueck",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A1",
   "title": "Das Frühstück",
   "sourceTitle": "Das Frühstück",
+  "summary": "Every morning, Anna wakes up at seven o'clock. She goes to the kitchen and makes coffee. The coffee is hot and strong. Anna sits down at the table and looks out the window.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/das-fruehstueck"
+  },
+  "dir": "ltr",
+  "wordCount": 83,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Every morning, Anna wakes up at seven o'clock.",
       "targetText": "Jeden Morgen wacht Anna um sieben Uhr auf.",
       "tokens": [
@@ -51,7 +56,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She heads into the kitchen and brews some coffee. The coffee is steaming hot and robust.",
       "targetText": "Sie geht in die Küche und macht Kaffee. Der Kaffee ist heiß und stark.",
       "tokens": [
@@ -119,7 +123,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Anna sits at the table, gazing out the window. Today, the sun is shining brightly.",
       "targetText": "Anna setzt sich an den Tisch und schaut aus dem Fenster. Heute scheint die Sonne.",
       "tokens": [
@@ -190,7 +193,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "She smiles and drinks her coffee.",
       "targetText": "Sie lächelt und trinkt ihren Kaffee.",
       "tokens": [
@@ -223,7 +225,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "\"Today is going to be a good day,\" Anna thinks.",
       "targetText": "„Heute wird ein guter Tag“, denkt Anna.",
       "tokens": [
@@ -262,7 +263,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "She eats a bread roll with butter and jam.",
       "targetText": "Sie isst ein Brötchen mit Butter und Marmelade.",
       "tokens": [
@@ -304,7 +304,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The roll is fresh from the bakery. Afterwards, she showers and gets dressed.",
       "targetText": "Das Brötchen ist frisch von der Bäckerei. Danach duscht sie und zieht sich an.",
       "tokens": [
@@ -372,7 +371,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "At eight, Anna leaves the house and heads to work.",
       "targetText": "Um acht Uhr verlässt Anna das Haus und geht zur Arbeit.",
       "tokens": [
@@ -424,19 +422,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 83,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/das-fruehstueck"
-  },
-  "summary": "Every morning, Anna wakes up at seven o'clock. She goes to the kitchen and makes coffee. The coffee is hot and strong. Anna sits down at the table and looks out the window.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

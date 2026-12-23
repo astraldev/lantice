@@ -1,15 +1,20 @@
 {
   "id": "de-auf-dem-weihnachtsmarkt",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A1",
   "title": "Auf dem Weihnachtsmarkt",
   "sourceTitle": "Auf dem Weihnachtsmarkt",
+  "summary": "In December, Lukas visits a magical Christmas market filled with lights, music, and the scent of mulled wine and roasted almonds.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/auf-dem-weihnachtsmarkt"
+  },
+  "dir": "ltr",
+  "wordCount": 86,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It's December, and Lukas strolls through the Christmas market.",
       "targetText": "Es ist Dezember und Lukas schlendert über den Weihnachtsmarkt.",
       "tokens": [
@@ -55,7 +60,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The market sparkles in a sea of lights. Joyful music echoes everywhere.",
       "targetText": "Der Markt glitzert im Lichtermeer. Überall erklingt fröhliche Musik.",
       "tokens": [
@@ -102,7 +106,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Lukas smells the aroma of mulled wine and roasted almonds.",
       "targetText": "Lukas riecht den Duft von Glühwein und gebrannten Mandeln.",
       "tokens": [
@@ -148,7 +151,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "\"One mulled wine, please,\" he says to the saleswoman with a smile.",
       "targetText": "„Einen Glühwein, bitte“, sagt er lächelnd zur Verkäuferin.",
       "tokens": [
@@ -193,7 +195,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The mulled wine warms his hands and is sweet. Lukas wanders from stall to stall.",
       "targetText": "Der Glühwein wärmt seine Hände und ist süß. Lukas bummelt von Stand zu Stand.",
       "tokens": [
@@ -260,7 +261,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "He buys a wooden star for his mother and a candle for his sister.",
       "targetText": "Er kauft einen Holzstern für seine Mutter und eine Kerze für seine Schwester.",
       "tokens": [
@@ -322,7 +322,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "A man plays Christmas songs on the guitar. Children laugh and nibble on gingerbread. Lukas smiles contentedly.",
       "targetText": "Ein Mann spielt Weihnachtslieder auf der Gitarre. Kinder lachen und knabbern an Lebkuchen. Lukas lächelt zufrieden.",
       "tokens": [
@@ -398,7 +397,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "He loves the Christmas season with all its wonders.",
       "targetText": "Er liebt die Weihnachtszeit mit all ihren Wundern.",
       "tokens": [
@@ -438,19 +436,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 86,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/auf-dem-weihnachtsmarkt"
-  },
-  "summary": "In December, Lukas visits a magical Christmas market filled with lights, music, and the scent of mulled wine and roasted almonds.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

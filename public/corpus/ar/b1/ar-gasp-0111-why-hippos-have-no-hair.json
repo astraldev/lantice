@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0111-why-hippos-have-no-hair",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B1",
   "title": "لماذا لاتملك أفراس النهرشعرا",
   "sourceTitle": "Why hippos have no hair",
   "summary": "One day, Rabbit was walking by the riverside.",
-  "readingMinutes": 2,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 166,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "One day, Rabbit was walking by the riverside.",
       "targetText": "في أحد الأيام كان أرنب يمشي بالقرب من حافة النهر",
       "tokens": [
@@ -59,7 +62,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Hippo was there too, going for a stroll and eating some nice green grass.",
       "targetText": "كان هناك أيضا فرس نهرجاءت في نزهة، وكانت تأكل بعض العشب الأخضراللذيذ",
       "tokens": [
@@ -116,7 +118,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Hippo didn't see that Rabbit was there and she accidentally stepped on Rabbit's foot. Rabbit started screaming at Hippo, \"You Hippo! Can't you see that you're stepping on my foot?\"",
       "targetText": "لم تكن الفرس تعرف بوجود الأرنب فداست بطريق الخطأ على قدمه صرخ الأرنب بوجه فرس النهر،أنت يا فراس النهر! ألاترين أنك دست على قدمي ؟",
       "tokens": [
@@ -222,7 +223,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Hippo apologised to Rabbit, \"I'm so sorry. I didn't see you. Please forgive me!\" But Rabbit wouldn't listen and he shouted at Hippo, \"You did that on purpose! Someday, you'll see! You're going to pay!\"",
       "targetText": "اعتذرت فرس النهر، و قالت أنا آسفة ياصديقي ،فأنا لم أرك أرجوك سامحني لكن الأرنب لم يسمع كلامها و صرخ بها أنت قصدت هذا وستدفعين الثمن!",
       "tokens": [
@@ -337,7 +337,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Rabbit went to find Fire and said, \"Go, burn Hippo when she comes out of the water to eat grass. She stepped on me!\" Fire answered, \"No problem, Rabbit, my friend. I'll do just what you ask.\"",
       "targetText": "ذهب الأرنب ليبحث عن الناروقال اذهبي واحرقي فرس النهر عندما تأتي إلى الماء لتأكل العشب لأنها داست علي ،أجابتها النارسأفعل ماطلبت مني يا صديقي",
       "tokens": [
@@ -442,7 +441,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Later, Hippo was eating grass far from the river when, \"Whoosh!\" Fire burst into flame. The flames began to burn Hippo's hair.",
       "targetText": "وبعد ذلك بينما كانت فرس النهر تأكل العشب اندلعت النيران و بداتء بحرق شعر فرس النهر",
       "tokens": [
@@ -514,7 +512,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Hippo started to cry and ran for the water. All her hair was burned off by the fire. Hippo kept crying, \"My hair has burned in the fire! My hair is all gone! My beautiful hair!\"",
       "targetText": "بدأت فرس النهر بالبكاء ثم ركضت إلى الماء لقد حرقت النار كل شعرها ظلت فرس النهر تبكي لقد احترق كل شعري بالنار، لقد أحرقت كل شعري! ذهب كل شعري ! شعري الجميل ، شعري الجميل!",
       "tokens": [
@@ -659,7 +656,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Rabbit was happy that Hippo's hair was burned. And to this day, for fear of fire, the hippo never goes far from the water.",
       "targetText": "فرح الأرنب أن شعر فرس النهر قد احترق. وحتى يومنا هذا، وخوفا من النار، لا تبتعد فرس النهر عن الماء أبدا.",
       "tokens": [
@@ -753,21 +749,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 166,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

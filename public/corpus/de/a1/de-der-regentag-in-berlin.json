@@ -1,15 +1,20 @@
 {
   "id": "de-der-regentag-in-berlin",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A1",
   "title": "Der Regentag in Berlin",
   "sourceTitle": "Der Regentag in Berlin",
+  "summary": "A rainy day in Berlin forces a tourist to explore a small museum that turns out to be the unexpected highlight of her trip.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/der-regentag-in-berlin"
+  },
+  "dir": "ltr",
+  "wordCount": 174,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It rains the whole day in Berlin. Emma stands at the window of her hotel and looks at the wet streets.",
       "targetText": "Es regnet den ganzen Tag in Berlin. Emma steht am Fenster ihres Hotels und schaut auf die nassen Straßen.",
       "tokens": [
@@ -95,7 +100,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She has a small umbrella with her. Emma jumps over big puddles on the way to the subway.",
       "targetText": "Sie hat einen kleinen Regenschirm dabei. Emma springt über große Pfützen auf dem Weg zur U-Bahn.",
       "tokens": [
@@ -169,7 +173,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The rain gets stronger. Emma looks for shelter and sees an old door. \"The Museum of Everyday Stories,\" says the sign.",
       "targetText": "Der Regen wird stärker. Emma sucht Schutz und sieht eine alte Tür. „Das Museum für Alltagsgeschichten“, steht auf dem Schild.",
       "tokens": [
@@ -264,7 +267,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Emma goes inside. A friendly man sits at a small table and smiles. \"Admission is free,\" he says.",
       "targetText": "Emma geht hinein. Ein freundlicher Mann sitzt an einem kleinen Tisch und lächelt. „Eintritt ist frei“, sagt er.",
       "tokens": [
@@ -349,7 +351,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The museum is small, but there are many colorful pictures and old things. Emma sees telephones, shoes, and toys from the past.",
       "targetText": "Das Museum ist klein, aber es gibt viele bunte Bilder und alte Sachen. Emma sieht Telefone, Schuhe und Spielzeug von früher.",
       "tokens": [
@@ -446,7 +447,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "An old gentleman shows Emma a camera from the year 1950. \"The camera has seen many stories,\" he says.",
       "targetText": "Ein alter Herr zeigt Emma eine Kamera aus dem Jahr 1950. „Die Kamera hat viele Geschichten gesehen“, sagt er.",
       "tokens": [
@@ -534,7 +534,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Emma tries to look through the camera. She laughs and takes a photo of an old teddy bear.",
       "targetText": "Emma probiert, durch die Kamera zu schauen. Sie lacht und macht ein Foto von einem alten Teddybär.",
       "tokens": [
@@ -613,7 +612,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Outside it is still raining, but Emma is in no hurry. She sits on a bench and reads in an old book.",
       "targetText": "Draußen regnet es noch immer, aber Emma hat keine Eile. Sie setzt sich auf eine Bank und liest in einem alten Buch.",
       "tokens": [
@@ -712,7 +710,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "In the evening the rain stops. Emma goes back to the hotel and thinks: \"The rainy day was the best day in Berlin!\"",
       "targetText": "Am Abend hört der Regen auf. Emma geht zurück zum Hotel und denkt: „Der regnerische Tag war der beste Tag in Berlin!“",
       "tokens": [
@@ -811,19 +808,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 174,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/der-regentag-in-berlin"
-  },
-  "summary": "A rainy day in Berlin forces a tourist to explore a small museum that turns out to be the unexpected highlight of her trip.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

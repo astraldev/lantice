@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0296-tom-the-banana-seller",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Bananselgeren Tom",
   "sourceTitle": "Tom the banana seller",
   "summary": "Tom carries a tray of ripe bananas.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 123,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Tom carries a tray of ripe bananas.",
       "targetText": "Tom bærer en kasse med modne bananer.",
       "tokens": [
@@ -48,7 +51,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Tom goes to the market to sell bananas.",
       "targetText": "Tom drar til markedet for å selge bananer.",
       "tokens": [
@@ -89,7 +91,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "People at the market are buying fruit.",
       "targetText": "Folk på markedet kjøper frukt.",
       "tokens": [
@@ -118,7 +119,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "But no one is buying Tom's bananas. They prefer to buy fruit from women.",
       "targetText": "Men ingen kjøper Toms bananer. De foretrekker å kjøpe frukt av kvinner.",
       "tokens": [
@@ -176,7 +176,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "\"In our community, only women sell fruit,\" people say. \"What kind of a man is this?\" people ask.",
       "targetText": "«Her omkring er det bare kvinner som selger frukt», sier folk. «Hva slags mann er dette?» spør folk.",
       "tokens": [
@@ -262,7 +261,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "But Tom does not give up. He calls, \"Buy my bananas! Buy my sweet ripe bananas!\"",
       "targetText": "Men Tom gir ikke opp. Han roper: «Kjøp mine bananer! Kjøp mine søte, modne bananer!»",
       "tokens": [
@@ -336,7 +334,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "One woman picks up a bunch of bananas from the tray. She looks at the bananas carefully.",
       "targetText": "En kvinne plukker en klase bananer fra kassen. Hun ser nøye på bananene.",
       "tokens": [
@@ -398,7 +395,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The woman buys the bananas.",
       "targetText": "Kvinnen kjøper bananene.",
       "tokens": [
@@ -419,7 +415,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "More people come to the stall. They buy Tom's bananas and eat them.",
       "targetText": "Flere folk kommer til salgsboden. De kjøper Toms bananer og spiser dem.",
       "tokens": [
@@ -477,7 +472,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Soon, the tray is empty. Tom counts the money he earned.",
       "targetText": "Kassen blir fort tom. Tom teller pengene han har tjent.",
       "tokens": [
@@ -527,7 +521,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Then Tom buys soap, sugar, and bread. He puts the things in his tray.",
       "targetText": "Deretter kjøper Tom såpe, sukker og brød. Han putter varene i kassen.",
       "tokens": [
@@ -586,7 +579,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Tom balances the tray on his head and goes home.",
       "targetText": "Tom balanserer kassen på hodet og går hjem.",
       "tokens": [
@@ -625,16 +617,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 123,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

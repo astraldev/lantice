@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0327-counting-animals",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A2",
   "title": "動物を数える",
   "sourceTitle": "Counting animals",
   "summary": "One elephant is going to drink water.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 132,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "One elephant is going to drink water.",
       "targetText": "１頭のゾウが、水を飲もうとしている。",
       "tokens": [
@@ -65,7 +68,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Two giraffes are going to drink water.",
       "targetText": "キリンが２頭、水を飲もうとしているね。",
       "tokens": [
@@ -119,7 +121,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Three buffaloes and four birds are also going to drink water.",
       "targetText": "３頭のバッファローと４羽の鳥も水を飲もうとしているよ。",
       "tokens": [
@@ -200,7 +201,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Five impalas and six warthogs are walking to the water.",
       "targetText": "５頭のインパラと６頭のイボイノシシが水を飲みにやってきた。",
       "tokens": [
@@ -281,7 +281,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Seven zebras are running to the water.",
       "targetText": "７頭のシマウマが水飲み場めがけて走っている。",
       "tokens": [
@@ -346,7 +345,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Eight frogs and nine fish are swimming in the water.",
       "targetText": "水の中では、８匹のカエルと９匹の魚が泳いでいるよ。",
       "tokens": [
@@ -432,7 +430,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "One lion roars. He also wants to drink. Who is afraid of the lion?",
       "targetText": "１頭のライオンが吠えている。彼も水を飲みたいのだ。ライオンを怖がっている動物はどれかな？",
       "tokens": [
@@ -547,7 +544,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "One elephant is drinking water with the lion.",
       "targetText": "１頭のゾウがライオンと並んで水を飲んでいるよ。",
       "tokens": [
@@ -614,11 +610,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 132,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

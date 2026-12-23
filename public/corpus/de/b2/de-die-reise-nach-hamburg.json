@@ -1,15 +1,20 @@
 {
   "id": "de-die-reise-nach-hamburg",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B2",
   "title": "Die Reise nach Hamburg",
   "sourceTitle": "Die Reise nach Hamburg",
+  "summary": "A missed train connection forces a consultant to navigate Hamburg's hidden corners, and what starts as a disaster becomes an unexpected lesson in patience.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/die-reise-nach-hamburg"
+  },
+  "dir": "ltr",
+  "wordCount": 472,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "The ICE from Frankfurt was twenty minutes late. That alone wouldn't have been bad, but for Markus it meant he missed his connecting train to Hamburg. It was Monday morning, and at ten o'clock he was supposed to be at a client in the HafenCity.",
       "targetText": "Der ICE aus Frankfurt hatte zwanzig Minuten Verspätung. Das allein wäre nicht schlimm gewesen, aber für Markus bedeutete es, dass er seinen Anschlusszug nach Hamburg verpasste. Es war Montagmorgen, und um zehn Uhr sollte er bei einem Kunden in der HafenCity sein.",
       "tokens": [
@@ -193,7 +198,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He stood on the platform in Hanover and stared at the departure board. Next train to Hamburg: in three hours. \"Perfect,\" he muttered. His phone showed a message from the client: \"Looking forward to your arrival. Parking spot is reserved.\" He closed his eyes and took a deep breath.",
       "targetText": "Er stand am Gleis in Hannover und starrte auf die Abfahrtstafel. Nächster Zug nach Hamburg: in drei Stunden. „Perfekt“, murmelte er. Sein Handy zeigte eine Nachricht vom Kunden: „Freuen uns auf Ihr Kommen. Parkplatz ist reserviert.“ Er schloss die Augen und atmete tief durch.",
       "tokens": [
@@ -388,7 +392,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "He called the client, explained the situation, and got a new appointment in the afternoon. Then he sat down on a bench and considered what to do with the three hours. In Hanover he didn't know anyone.",
       "targetText": "Er rief beim Kunden an, erklärte die Situation und bekam einen neuen Termin am Nachmittag. Dann setzte er sich auf eine Bank und überlegte, was er mit den drei Stunden anfangen sollte. In Hannover kannte er niemanden.",
       "tokens": [
@@ -549,7 +552,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Chance helped: an older gentleman sat down next to him and asked if the seat was free. They got to talking. The gentleman, a former train driver, told stories from his time at the railway. \"Most delays come from the switches. They're old. Too old.\"",
       "targetText": "Der Zufall half: Ein älterer Herr setzte sich neben ihn und fragte, ob der Platz frei sei. Sie kamen ins Gespräch. Der Herr, ein ehemaliger Lokführer, erzählte von seiner Zeit bei der Bahn. „Die meiste Verspätung kommt von den Weichen. Die sind alt. Zu alt.“",
       "tokens": [
@@ -749,7 +751,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Markus listened. The old man spoke with a calmness that did him good. Normally Markus would have been frantically calling around and looking for detours in such situations, but today — perhaps because the train was already gone — he let himself just listen.",
       "targetText": "Markus hörte zu. Der alte Mann sprach mit einer Ruhe, die ihm guttat. Normalerweise hätte Markus in solchen Situationen wild telefoniert und Umwege gesucht, aber heute — vielleicht weil der Zug bereits weg war — ließ er sich darauf ein, einfach nur zuzuhören.",
       "tokens": [
@@ -929,7 +930,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "When the train finally came, the old gentleman said goodbye with a nod. \"Have a good trip. And remember: those who rush miss what truly matters.\" Markus got on and found a compartment. He wasn't exactly sure what the sentence was supposed to mean, but it stuck with him.",
       "targetText": "Als der Zug endlich kam, verabschiedete sich der alte Herr mit einem Nicken. „Gute Reise. Und denken Sie dran: Wer eilt, versäumt das Eigentliche.“ Markus stieg ein und suchte sich ein Abteil. Er wusste nicht genau, was der Satz bedeuten sollte, aber er blieb hängen.",
       "tokens": [
@@ -1128,7 +1128,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Arriving in Hamburg, Markus decided not to take a taxi but to walk to the HafenCity. He still had two hours. The path led him along the Elbe, past the Speicherstadt, whose red brick facades reflected in the water.",
       "targetText": "In Hamburg angekommen, beschloss Markus, nicht mit dem Taxi zu fahren, sondern zu Fuß zur HafenCity zu gehen. Er hatte noch zwei Stunden. Der Weg führte ihn an der Elbe entlang, vorbei an der Speicherstadt, deren rote Backsteinfassaden sich im Wasser spiegelten.",
       "tokens": [
@@ -1313,7 +1312,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "He stopped at a bridge and watched the cranes loading containers from giant ships. The air smelled of salt and diesel. Normally he would have found this environment chaotic, but today it felt strangely calming to him.",
       "targetText": "Er blieb an einer Brücke stehen und sah den Kranichen zu, die Container von riesigen Schiffen luden. Die Luft roch nach Salz und Diesel. Normalerweise hätte er diese Umgebung als chaotisch empfunden, aber heute wirkte sie auf ihn irgendwie beruhigend.",
       "tokens": [
@@ -1486,7 +1484,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "He reached the office building fifteen minutes before the appointment. The client, a man in his mid-forties with a pinstriped suit, received him with surprise. \"I thought you were coming by taxi? You look refreshed — not like someone who was three hours late.\"",
       "targetText": "Er erreichte das Bürogebäude fünfzehn Minuten vor dem Termin. Der Kunde, ein Mittvierziger mit nadelgestreiftem Anzug, empfing ihn überrascht. „Ich dachte, Sie kommen mit dem Taxi? Sie sehen erholt aus — nicht wie jemand, der drei Stunden Verspätung hatte.“",
       "tokens": [
@@ -1657,7 +1654,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "The meeting went well. Markus presented his analysis, answered questions, and noted follow-up appointments. The client was satisfied. And Markus noticed that he himself was also satisfied — with a day that had gone completely differently than planned.",
       "targetText": "Das Meeting verlief gut. Markus präsentierte seine Analyse, beantwortete Fragen und notierte Folgetermine. Der Kunde war zufrieden. Und Markus merkte, dass er selbst auch zufrieden war — mit einem Tag, der völlig anders verlaufen war als geplant.",
       "tokens": [
@@ -1817,7 +1813,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "On the return trip, in the ICE to Frankfurt, Markus did not open his notebook. Instead he looked out the window at the North German landscape passing by: flat meadows, wind turbines, small villages with red tile roofs.",
       "targetText": "Auf der Rückfahrt, im ICE nach Frankfurt, öffnete Markus sein Notebook nicht. Stattdessen sah er aus dem Fenster, wie die norddeutsche Landschaft vorbeizog: flache Wiesen, Windräder, kleine Dörfer mit roten Ziegeldächern.",
       "tokens": [
@@ -1957,7 +1952,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "He thought about the old train driver's sentence: \"Those who rush miss what truly matters.\" Maybe that meant you sometimes have to let go of the plan in order to see what is really there.",
       "targetText": "Er dachte an den Satz des alten Lokführers: „Wer eilt, versäumt das Eigentliche.“ Vielleicht bedeutete das, dass man manchmal den Plan loslassen muss, um das zu sehen, was wirklich da ist.",
       "tokens": [
@@ -2095,19 +2089,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 472,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/die-reise-nach-hamburg"
-  },
-  "summary": "A missed train connection forces a consultant to navigate Hamburg's hidden corners, and what starts as a disaster becomes an unexpected lesson in patience.",
-  "readingMinutes": 3,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

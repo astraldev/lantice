@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0112-my-body",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "僕の体",
   "sourceTitle": "My body",
   "summary": "I can run with it.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 47,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I can run with it.",
       "targetText": "僕は走れるよ。",
       "tokens": [
@@ -36,7 +39,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I can jump with it.",
       "targetText": "私はジャンプができるわ。",
       "tokens": [
@@ -69,7 +71,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I can dance with it.",
       "targetText": "僕はダンスができるよ。",
       "tokens": [
@@ -102,7 +103,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I can swim with it.",
       "targetText": "僕は泳げるよ。",
       "tokens": [
@@ -127,7 +127,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I can skip with it.",
       "targetText": "私は縄跳びができるわ。",
       "tokens": [
@@ -160,7 +159,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I can kick with it.",
       "targetText": "僕は蹴ることができるよ。",
       "tokens": [
@@ -197,7 +195,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "I can escape with it.",
       "targetText": "危ないときには逃げられるよ。",
       "tokens": [
@@ -226,7 +223,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "But I can never fly with it.",
       "targetText": "だけどどうしても空は飛べないんだ。",
       "tokens": [
@@ -269,11 +265,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 47,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

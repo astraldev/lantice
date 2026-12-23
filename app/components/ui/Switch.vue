@@ -3,25 +3,17 @@ import { SwitchRoot, SwitchThumb } from 'reka-ui'
 import { useId } from 'vue'
 
 export interface SwitchProps {
-  /** Controlled switch state. */
-  modelValue: boolean
   /** Visible control label. */
   label: string
   /** Supporting line explaining what the switch changes. */
   description: string
 }
 
-const emit = defineEmits<{
-  'update:modelValue': [value: boolean]
-}>()
+const isOn = defineModel<boolean>({ required: true })
 
 defineProps<SwitchProps>()
 
 const switchId = useId()
-
-function onValueChange(value: boolean) {
-  emit('update:modelValue', value)
-}
 </script>
 
 <template>
@@ -32,9 +24,8 @@ function onValueChange(value: boolean) {
     </label>
     <SwitchRoot
       :id="switchId"
-      :model-value="modelValue"
-      class="inline-flex h-8 w-14 shrink-0 cursor-pointer items-center rounded-full border-2 border-(--border-strong) bg-(--surface-subtle) transition-colors data-[state=checked]:border-(--accent-primary) data-[state=checked]:bg-(--accent-primary)"
-      @update:model-value="onValueChange"
+      v-model="isOn"
+      class="inline-flex h-8 w-14 shrink-0 cursor-pointer items-center rounded-full border-2 border-(--border-strong) bg-(--border-strong) transition-colors data-[state=checked]:border-(--accent-primary) data-[state=checked]:bg-(--accent-primary)"
     >
       <SwitchThumb
         class="block size-6 translate-x-0.5 rounded-full bg-white shadow transition-transform data-[state=checked]:translate-x-6"

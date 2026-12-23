@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0204-akatope",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "B1",
   "title": "Akatope",
   "sourceTitle": "Akatope",
   "summary": "Once upon a time there lived an elderly woman who always wanted a child.",
-  "readingMinutes": 2,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 278,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Once upon a time there lived an elderly woman who always wanted a child.",
       "targetText": "Det var en gang en gammel dame som alltid hadde ønsket seg et barn.",
       "tokens": [
@@ -76,7 +79,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The woman took the best clay soil she could find and started to make a girl.",
       "targetText": "Hun tok den beste leirjorda hun kunne finne og begynte å lage en jente.",
       "tokens": [
@@ -141,7 +143,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The girl who was made of mud then turned into a real human girl.",
       "targetText": "Jenta som var laget av leire, ble til en ekte menneskejente.",
       "tokens": [
@@ -195,7 +196,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The elderly woman was very happy. She named the girl Akatope. She loved Akatope very much.",
       "targetText": "Den gamle damen var veldig glad. Hun kalte jenta Akatope. Hun var veldig glad i Akatope.",
       "tokens": [
@@ -270,7 +270,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Akatope was warned by her elderly mother not to come out of the hut but she would not listen. Whenever her mother was not aware, Akatope would sneak out to play with the other children.",
       "targetText": "Akatope ble advart av sin gamle mor om at hun ikke måtte gå ut av hytta, men hun hørte ikke etter. Hver gang moren ikke var klar over det, snek Akatope seg ut for å leke med de andre barna.",
       "tokens": [
@@ -442,7 +441,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "One day as Akatope was out playing with the other children, it began to rain hard.",
       "targetText": "En dag da Akatope var ute og lekte med de andre barna, begynte det å regne kraftig.",
       "tokens": [
@@ -520,7 +518,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The other children ran to their huts but as Akatope ran to hers, her legs started to dissolve. She hunched over and sat down between bushes.",
       "targetText": "De andre barna løp til hyttene sine, men da Akatope løp til sin, begynte beina hennes å gå i oppløsning. Hun krøkte seg sammen mellom buskene.",
       "tokens": [
@@ -636,7 +633,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The other children told their parents what had happened to Akatope. They were very sad and shocked.",
       "targetText": "De andre barna fortalte foreldrene sine hva som hadde hendt med Akatope. De var lei seg og sjokkerte.",
       "tokens": [
@@ -718,7 +714,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "When the elderly woman heard what had happened to her only child, she cried for many days. The villagers who visited her, decided to bring another little girl who had been orphaned to take the place of Akatope.",
       "targetText": "Da den gamle damen hørte hva som hadde hendt barnet hennes, gråt hun i flere dager. Landsbyboerne bestemte seg for å ta med seg en annen liten jente som hadde blitt foreldreløs, til å ta Akatopes plass.",
       "tokens": [
@@ -878,7 +873,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "But that was not necessary. A big surprise awaited the elderly woman!",
       "targetText": "Men det var ikke nødvendig. En stor overraskelse ventet den gamle damen!",
       "tokens": [
@@ -936,7 +930,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Few days after the orphan girl had been welcomed to the elderly woman's home, there was a gentle knock on the door.",
       "targetText": "Få dager etter at den foreldreløse jenta hadde blitt ønsket velkommen i den gamle damens hjem, banket det på døra.",
       "tokens": [
@@ -1026,7 +1019,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "\"Who could that be,\" the elderly woman wondered. When she opened the door, she could not contain her joy.",
       "targetText": "«Hvem kan det være», undret den gamle damen. Da hun åpnet døra var hun fra seg av begeistring.",
       "tokens": [
@@ -1110,7 +1102,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Akatope had come home. But she was tired and sick.",
       "targetText": "Akatope hadde kommet hjem. Men hun var trøtt og syk.",
       "tokens": [
@@ -1160,7 +1151,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "Akatope's elderly mother sold everything she owned. She used the money to treat Akatope. Akatope grew up to be the most beautiful girl in the village.",
       "targetText": "Akatopes gamle mor solgte alt hun eide. Hun brukte pengene til å behandle Akatope. Akatope vokste opp til å bli den vakreste jenta i landsbyen.",
       "tokens": [
@@ -1269,16 +1259,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 278,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

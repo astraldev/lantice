@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0327-counting-animals",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A2",
   "title": "لنعد الحيوانات",
   "sourceTitle": "Counting animals",
   "summary": "One elephant is going to drink water.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 58,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "One elephant is going to drink water.",
       "targetText": "فيل واحد ذاهب لشرب الماء.",
       "tokens": [
@@ -40,7 +43,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Two giraffes are going to drink water.",
       "targetText": "زرافتان ذاهبتان لشرب الماء.",
       "tokens": [
@@ -65,7 +67,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Three buffaloes and four birds are also going to drink water.",
       "targetText": "ثلاثة جواميس وأربعة طيور ذاهبون أيضا لشرب الماء.",
       "tokens": [
@@ -106,7 +107,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Five impalas and six warthogs are walking to the water.",
       "targetText": "خمسة ظباء وستة خنازير برية يسيرون نحو الماء.",
       "tokens": [
@@ -147,7 +147,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Seven zebras are running to the water.",
       "targetText": "سبعة أحمرة وحشية تجري نحو الماء.",
       "tokens": [
@@ -180,7 +179,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Eight frogs and nine fish are swimming in the water.",
       "targetText": "ثماني ضفادع وتسع سمكات يسبحن في الماء.",
       "tokens": [
@@ -217,7 +215,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "One lion roars. He also wants to drink. Who is afraid of the lion?",
       "targetText": "أسد واحد يزمجر. هو أيضا يريد أن يشرب. من ذا الذي يخاف من الأسد؟",
       "tokens": [
@@ -284,7 +281,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "One elephant is drinking water with the lion.",
       "targetText": "فيل واحد يشرب الماء مع الأسد.",
       "tokens": [
@@ -315,21 +311,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 58,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

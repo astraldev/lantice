@@ -1,15 +1,20 @@
 {
   "id": "fr-le-fromager-du-quartier",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "A1",
   "title": "Le fromager du quartier",
   "sourceTitle": "Le fromager du quartier",
+  "summary": "Noah follows the aroma of cheese, tastes a nutty slice, and learns to wrap cheese like a local.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-fromager-du-quartier"
+  },
+  "dir": "ltr",
+  "wordCount": 90,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Noah steps into the cozy cheese shop as the scent of melted cheese tickles his nose.",
       "targetText": "Noah entre dans la petite fromagerie quand l'odeur de fromage fondu lui chatouille le nez.",
       "tokens": [
@@ -80,7 +85,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The cheesemaker wears a pristine white apron and greets him with a warm smile.",
       "targetText": "Le fromager porte un tablier blanc immaculé et dit bonjour avec un sourire chaleureux.",
       "tokens": [
@@ -145,7 +149,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Noah asks for a slice of firm cheese with roasted hazelnuts.",
       "targetText": "Noah demande une tranche de fromage à pâte ferme avec des noisettes grillées.",
       "tokens": [
@@ -207,7 +210,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The cheesemaker gently slices the cheese and wraps it in crinkly paper.",
       "targetText": "Le fromager coupe la tranche doucement et enveloppe le morceau dans un papier craquant.",
       "tokens": [
@@ -274,7 +276,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Noah pays with shiny coins and also takes a crispy roll.",
       "targetText": "Noah paie avec des pièces brillantes et prend aussi un petit pain croustillant.",
       "tokens": [
@@ -335,7 +336,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "He thanks the cheesemaker again and leaves with a light bag. The cheesemaker reminds him to keep the cheese cool until dinner.",
       "targetText": "Il remercie encore et sort avec un sac léger. Le fromager lui rappelle de garder le fromage au frais jusqu'au dîner.",
       "tokens": [
@@ -428,28 +428,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 90,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-fromager-du-quartier"
-  },
-  "summary": "Noah follows the aroma of cheese, tastes a nutty slice, and learns to wrap cheese like a local.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

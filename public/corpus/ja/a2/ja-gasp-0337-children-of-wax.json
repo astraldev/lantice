@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0337-children-of-wax",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A2",
   "title": "ワックスの子供たち",
   "sourceTitle": "Children of wax",
   "summary": "Once upon a time, there lived a happy family.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 241,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Once upon a time, there lived a happy family.",
       "targetText": "むかしむかし、幸せな家族がいました。",
       "tokens": [
@@ -53,7 +56,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "They never fought with each other. They helped their parents at home and in the fields.",
       "targetText": "３人兄弟は、決して喧嘩をしたことがありませんでした。家でも畑でも両親の手伝いをしていました。",
       "tokens": [
@@ -168,7 +170,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "But they were not allowed to go near a fire.",
       "targetText": "けれども火の近くには近寄ってはいけないと言われていました。",
       "tokens": [
@@ -249,7 +250,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "They had to do all their work during the night. Because they were made of wax!",
       "targetText": "彼らがお手伝いをするのは、決まって夜の間だけでした。ワックスでできているので、溶けてしまうからです！",
       "tokens": [
@@ -361,7 +361,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "But one of the boys longed to go out in the sunlight.",
       "targetText": "けれども、兄弟の一人はお日さまのいる風景を見たくて、外出したくてたまらなくなりました。",
       "tokens": [
@@ -472,7 +471,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "One day the longing was too strong. His brothers warned him...",
       "targetText": "ある日、彼は思いのまま外に飛び出していきました。兄弟たちが必死に止めようとしたのですが……",
       "tokens": [
@@ -591,7 +589,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "But it was too late! He melted in the hot sun.",
       "targetText": "それも間に合いませんでした！太陽の熱で彼は溶けてしまいました。",
       "tokens": [
@@ -677,7 +674,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The wax children were so sad to see their brother melting away.",
       "targetText": "ワックスの子供たちは兄弟が溶けていくのを見てとても悲しくなりました。",
       "tokens": [
@@ -766,7 +762,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "But they made a plan. They shaped the lump of melted wax into a bird.",
       "targetText": "しかし、彼らには作戦がありました。溶けてしまったワックスの塊で鳥の形にするというものでした。",
       "tokens": [
@@ -881,7 +876,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "They took their bird brother up to a high mountain.",
       "targetText": "彼らは鳥に生まれ変わった兄弟を高い山の頂上まで運びました。",
       "tokens": [
@@ -962,7 +956,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "And as the sun rose, he flew away singing into the morning light.",
       "targetText": "お日さまが昇ると、鳥となった兄弟は、歌を歌いながら、朝日の光の方へ飛び立って行きました。",
       "tokens": [
@@ -1088,11 +1081,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 241,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

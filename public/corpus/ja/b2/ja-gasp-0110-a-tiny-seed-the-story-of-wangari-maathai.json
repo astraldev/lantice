@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B2",
   "title": "小さな種：ワンガリ・マータイの物語",
   "sourceTitle": "A Tiny Seed: The Story of Wangari Maathai",
   "summary": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother. Her name was Wangari.",
-  "readingMinutes": 3,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 670,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother. Her name was Wangari.",
       "targetText": "東アフリカのケニヤ山の斜面にある村で、お母さんと畑仕事をしている女の子がいました。なまえはワンガリといいます。",
       "tokens": [
@@ -142,7 +145,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Wangari loved being outside. In her family's food garden she broke up the soil with her machete. She pressed tiny seeds into the warm earth.",
       "targetText": "ワンガリは、外にいるのが大好きでした。ワンガリは、おうちの野菜畑で、マチェテという山刀を使って土を柔らかくします。暖かい土壌に小さな種を植えました。",
       "tokens": [
@@ -320,7 +322,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home. She would follow the narrow paths through the fields, crossing rivers as she went.",
       "targetText": "ワンガリは、一日の中で夕焼け後の時間が一番好きでした。暗くなって、畑の野菜が見えなくなるとおうちに帰る時間です。狭い小道に沿って畑を通り、いくつか川を横切り家路につくのでした。",
       "tokens": [
@@ -530,7 +531,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Wangari was a clever child and couldn't wait to go to school. But her mother and father wanted her to stay and help them at home. When she was seven years old, her big brother persuaded her parents to let her go to school.",
       "targetText": "ワンガリはかしこかったので、早く学校に行きたくて仕方ありませんでした。しかし、お父さんとお母さんはワンガリに学校に行かせたくありませんでした。ワンガリに、もっとおうちの手伝いをして欲しかったからです。それでも、ワンガリが７歳になった頃、お兄さんがお父さんとお母さんに、ワンガリが学校に行けるよう一生懸命頼んでくれたので、ついに学校に行けることになったのです。",
       "tokens": [
@@ -901,7 +901,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She liked to learn! Wangari learnt more and more with every book she read. She did so well at school that she was invited to study in the United States of America. Wangari was excited! She wanted to know more about the world.",
       "targetText": "ワンガリは学ぶことが大好きでした！ワンガリはたくさんたくさん本を読んで勉強しました。学校で良い成績をおさめていたワンガリは、アメリカの大学に行けることになりました。ワンガリはとても喜びました！もっとたくさん世界のことについて学べるからです。",
       "tokens": [
@@ -1151,7 +1150,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "At the American university Wangari learnt many new things. She studied plants and how they grow. And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.",
       "targetText": "アメリカの大学でワンガリは知らなかったことをたくさん学びました。植物についてや、その育て方も学びました。そして彼女は、自分がどうやって育ったかを思い出しました。ケニアのきれいな森にある木々の陰で、お兄ちゃんと遊んでいたことです。",
       "tokens": [
@@ -1398,7 +1396,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free. The more she learnt, the more she remembered her African home.",
       "targetText": "アメリカの大学で学べば学ぶほど、ワンガリはいかに自分がケニアの人々を大切に思っているかを実感しました。ワンガリは、大好きなケニアの人たちに幸せで、自由でいてほしいと思うようになりました。学べば学ぶほど、ほど、アフリカにある自分の家のことを思い出しました。",
       "tokens": [
@@ -1694,7 +1691,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "When she had finished her studies, she returned to Kenya. But her country had changed. Huge farms stretched across the land. Women had no wood to make cooking fires. The people were poor and the children were hungry.",
       "targetText": "大学での勉強を終わると、ワンガリはケニアに戻って来ました。しかし故郷の環境は大きく変わっていました。巨大な農場があたり一面に広がり、女性たちは料理に使う火をおこすための木さえ手に入れることが出来ず、人々は貧しく子供たちはおなかをすかせていました。",
       "tokens": [
@@ -1988,7 +1984,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Wangari knew what to do. She taught the women how to plant trees from seeds. The women sold the trees and used the money to look after their families. The women were very happy. Wangari had helped them to feel powerful and strong.",
       "targetText": "ワンガリはどうすればよいのかを知っていました。女性たちに種から木を育てる方法を教え、彼女たちは木を売り家族を養うお金を稼ぐことができました。女の人たちはとても喜びました。ワンガリは人々が自分に自信を持って、強くなれるよう、手助けをしました。",
       "tokens": [
@@ -2287,7 +2282,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari's message spread across Africa. Today, millions of trees have grown from Wangari's seeds.",
       "targetText": "時が過ぎて、種が木になり、新しい木が森に育ち、川の水が再び流れ始めました。ワンガリの教えはアフリカ中に広まり、今日では何百万もの木々がワンガリの種から育ちました。",
       "tokens": [
@@ -2497,7 +2491,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Wangari had worked hard. People all over the world took notice, and gave her a famous prize. It is called the Nobel Peace Prize, and she was the first African woman ever to receive it.",
       "targetText": "ワンガリは一生懸命働きました。世界中の人々が彼女に注目して、彼女に有名な賞を授けました。それは、ノーベル平和賞という賞です。ワンガリは、アフリカの女性で初めてノーベル賞をもらうことができたのです。",
       "tokens": [
@@ -2720,7 +2713,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Wangari died in 2011, but we can think of her every time we see a beautiful tree.",
       "targetText": "ワンガリは、２０１１年に亡くなりました。しかし、美しい木々を見れば、今でも私たちはワンガリのことを思い出すことができます。",
       "tokens": [
@@ -2863,11 +2855,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 670,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

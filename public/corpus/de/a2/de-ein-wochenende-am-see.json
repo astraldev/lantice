@@ -1,15 +1,20 @@
 {
   "id": "de-ein-wochenende-am-see",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A2",
   "title": "Ein Wochenende am See",
   "sourceTitle": "Ein Wochenende am See",
+  "summary": "Jonas plans a quiet weekend at the lake and learns that bad weather can still make a good story.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/ein-wochenende-am-see"
+  },
+  "dir": "ltr",
+  "wordCount": 130,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "On Friday evening, Jonas drove with two friends to a small, hidden lake in Bavaria.",
       "targetText": "Jonas fuhr am Freitagabend mit zwei Freunden an einen kleinen, versteckten See in Bayern.",
       "tokens": [
@@ -76,7 +81,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "They wanted to swim, barbecue, and sleep in a simple, cozy cabin.",
       "targetText": "Sie wollten schwimmen, grillen und in einer einfachen, gemütlichen Hütte schlafen.",
       "tokens": [
@@ -132,7 +136,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "On Saturday morning, the weather was picture-perfect at first. The sun shone brightly, and the water glittered calmly.",
       "targetText": "Am Samstagmorgen war das Wetter zuerst wie aus einem Bilderbuch. Die Sonne schien hell, und das Wasser glitzerte ruhig.",
       "tokens": [
@@ -219,7 +222,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "After breakfast, they went for a walk and collected wood for the campfire in the evening.",
       "targetText": "Nach dem Frühstück gingen sie spazieren und sammelten Holz für das Lagerfeuer am Abend.",
       "tokens": [
@@ -284,7 +286,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Suddenly, the sky turned dark, and heavy rain poured down.",
       "targetText": "Plötzlich wurde der Himmel dunkel, und ein starker Regen prasselte nieder.",
       "tokens": [
@@ -339,7 +340,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The friends quickly ran back to the cabin for shelter.",
       "targetText": "Die Freunde liefen schnell zur Hütte zurück, um sich zu schützen.",
       "tokens": [
@@ -395,7 +395,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Inside, they cooked hot soup, played cards, and shared stories.",
       "targetText": "Drinnen kochten sie eine heiße Suppe, spielten Karten und erzählten sich Geschichten.",
       "tokens": [
@@ -453,7 +452,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "In the evening, the rain stopped, and the air was fresh.",
       "targetText": "Am Abend hörte der Regen auf, und die Luft war frisch.",
       "tokens": [
@@ -507,7 +505,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The lake was quiet, and a mysterious fog lay over the water.",
       "targetText": "Der See war still, und über dem Wasser lag ein geheimnisvoller Nebel.",
       "tokens": [
@@ -567,7 +564,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Jonas thought that the weekend was different from what they planned, but perhaps that made it especially beautiful.",
       "targetText": "Jonas dachte, dass das Wochenende anders war als geplant, aber vielleicht gerade deshalb besonders schön.",
       "tokens": [
@@ -636,19 +632,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 130,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/ein-wochenende-am-see"
-  },
-  "summary": "Jonas plans a quiet weekend at the lake and learns that bad weather can still make a good story.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

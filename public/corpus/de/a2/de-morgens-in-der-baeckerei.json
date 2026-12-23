@@ -1,15 +1,20 @@
 {
   "id": "de-morgens-in-der-baeckerei",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A2",
   "title": "Morgens in der Bäckerei",
   "sourceTitle": "Morgens in der Bäckerei",
+  "summary": "Jonas genießt den Duft von frischem Brot und Kaffee, während er auf seine Bestellung wartet.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/morgens-in-der-baeckerei"
+  },
+  "dir": "ltr",
+  "wordCount": 105,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Jonas stands in line early at the bakery. The scent of butter and warm grain fills the air. He orders two cheese rolls and a coffee to go.",
       "targetText": "Jonas steht früh in der Bäckerei Schlange. Der Duft von Butter und warmem Korn füllt die Luft. Er bestellt zwei Brötchen mit Käse und einen Kaffee zum Mitnehmen.",
       "tokens": [
@@ -135,7 +140,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He hands the saleswoman a reusable cup.",
       "targetText": "Er gibt der Verkäuferin einen wiederverwendbaren Becher.",
       "tokens": [
@@ -174,7 +178,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "She carefully places the rolls into a paper bag and explains that the rye bread will be fresh from the oven in ten minutes.",
       "targetText": "Sie legt die Brötchen sorgfältig in eine Papiertüte und erklärt, dass das Roggenbrot in zehn Minuten frisch aus dem Ofen kommt.",
       "tokens": [
@@ -272,7 +275,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Jonas opts for the quicker choice and thanks her with a clear \"vielen Dank\" at the end.",
       "targetText": "Jonas entscheidet sich trotzdem für die schnelle Variante und bedankt sich mit einem klaren „vielen Dank“ am Ende.",
       "tokens": [
@@ -355,7 +357,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Outside, he meets a neighbor who wants to pick up the same rye bread. They laugh about their hungry cats at home.",
       "targetText": "Draußen trifft er eine Nachbarin, die dasselbe Roggenbrot abholen will. Sie lachen über ihre hungrigen Katzen zu Hause.",
       "tokens": [
@@ -439,7 +440,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Jonas says goodbye to his neighbor and heads to work with his breakfast.",
       "targetText": "Jonas verabschiedet sich von der Nachbarin und geht mit seinem Frühstück zur Arbeit.",
       "tokens": [
@@ -498,19 +498,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 105,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/morgens-in-der-baeckerei"
-  },
-  "summary": "Jonas genießt den Duft von frischem Brot und Kaffee, während er auf seine Bestellung wartet.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

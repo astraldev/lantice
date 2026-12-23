@@ -1,15 +1,20 @@
 {
   "id": "de-im-biergarten",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B1",
   "title": "Im Biergarten",
   "sourceTitle": "Im Biergarten",
+  "summary": "Es ist Freitagabend und Felix trifft seine Freunde im Biergarten. Die Luft duftet nach frisch gebackenem Brot und die Sonne scheint warm durch die Blätter des Kastanienbaums.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/im-biergarten"
+  },
+  "dir": "ltr",
+  "wordCount": 134,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It's Friday evening, and Felix is meeting his friends at the beer garden. The air is warm and smells of freshly baked bread.",
       "targetText": "Es ist Freitagabend und Felix trifft seine Freunde im Biergarten. Die Luft ist warm und duftet nach frisch gebackenem Brot.",
       "tokens": [
@@ -101,7 +106,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "They sit under a large chestnut tree that provides shade. \"What would you like to drink?\" Lisa asks with a smile.",
       "targetText": "Sie sitzen unter einem großen Kastanienbaum, der Schatten spendet. „Was möchtest du trinken?“, fragt Lisa mit einem Lächeln.",
       "tokens": [
@@ -186,7 +190,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"A pale lager, please,\" Felix replies cheerfully.",
       "targetText": "„Ein helles Bier, bitte“, antwortet Felix fröhlich.",
       "tokens": [
@@ -226,7 +229,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The waitress brings the beer and a large, salty pretzel.",
       "targetText": "Die Kellnerin bringt das Bier und eine große, salzige Brezel.",
       "tokens": [
@@ -278,7 +280,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Felix also orders a portion of Obatzda with crusty bread.",
       "targetText": "Felix bestellt auch eine Portion Obatzda mit knusprigem Brot.",
       "tokens": [
@@ -323,7 +324,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The friends chat about their week and laugh a lot.",
       "targetText": "Die Freunde plaudern über ihre Woche und lachen viel.",
       "tokens": [
@@ -369,7 +369,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Markus talks enthusiastically about his new job.",
       "targetText": "Markus erzählt begeistert von seinem neuen Job.",
       "tokens": [
@@ -406,7 +405,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Lisa shows colorful photos from her vacation in Italy.",
       "targetText": "Lisa zeigt bunte Fotos von ihrem Urlaub in Italien.",
       "tokens": [
@@ -452,7 +450,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Music plays softly in the background and creates a cozy atmosphere.",
       "targetText": "Die Musik spielt leise im Hintergrund und schafft eine gemütliche Atmosphäre.",
       "tokens": [
@@ -505,7 +502,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "The sun slowly sinks behind the trees. \"This is the best part of the week,\" Felix says contentedly.",
       "targetText": "Die Sonne sinkt langsam hinter den Bäumen. „Das ist der beste Teil der Woche“, sagt Felix zufrieden.",
       "tokens": [
@@ -585,7 +581,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Everyone laughs and enjoys the moment.",
       "targetText": "Alle lachen und genießen den Moment.",
       "tokens": [
@@ -618,7 +613,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "They stay until the sky turns dark and the stars begin to shine.",
       "targetText": "Sie bleiben, bis der Himmel dunkel wird und die Sterne leuchten.",
       "tokens": [
@@ -671,19 +665,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 134,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/im-biergarten"
-  },
-  "summary": "Es ist Freitagabend und Felix trifft seine Freunde im Biergarten. Die Luft duftet nach frisch gebackenem Brot und die Sonne scheint warm durch die Blätter des Kastanienbaums.",
-  "readingMinutes": 2,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0008-what-are-you-doing",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "なにしてるの？",
   "sourceTitle": "What are you doing?",
   "summary": "I am singing.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 50,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I am singing.",
       "targetText": "ぼくは歌を歌っている。",
       "tokens": [
@@ -48,7 +51,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She is waving.",
       "targetText": "彼女は手を振っている。",
       "tokens": [
@@ -85,7 +87,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I am clapping.",
       "targetText": "ぼくは手を叩いている。",
       "tokens": [
@@ -126,7 +127,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "She is stretching.",
       "targetText": "彼女は腕を伸ばしている。",
       "tokens": [
@@ -171,7 +171,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "He is calling.",
       "targetText": "彼は呼んでいる。",
       "tokens": [
@@ -200,7 +199,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I am answering.",
       "targetText": "ぼくは答えた。",
       "tokens": [
@@ -225,7 +223,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "She is listening.",
       "targetText": "彼女は聞いている。",
       "tokens": [
@@ -258,7 +255,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "What are you doing?",
       "targetText": "なにしてるの？",
       "tokens": [
@@ -281,11 +277,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 50,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

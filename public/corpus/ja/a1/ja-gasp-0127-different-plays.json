@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0127-different-plays",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "遊びの動作",
   "sourceTitle": "Different Plays",
   "summary": "Skipping",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 8,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Skipping",
       "targetText": "縄跳びをする。",
       "tokens": [
@@ -32,7 +35,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Running",
       "targetText": "走る。",
       "tokens": [
@@ -45,7 +47,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Kicking the ball",
       "targetText": "ボールを蹴る。",
       "tokens": [
@@ -66,7 +67,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Jumping",
       "targetText": "跳ぶ。",
       "tokens": [
@@ -77,11 +77,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 8,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

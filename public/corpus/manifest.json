@@ -1,7 +1,4 @@
 {
-  "version": "1.0.0",
-  "generatedAt": "2026-12-23T21:11:58.834Z",
-  "totalStories": 207,
   "sources": [
     {
       "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
@@ -10,275 +7,145 @@
     },
     {
       "dataset": "Global Storybooks (African Storybook Project)",
-      "license": "CC-BY-NC-4.0",
+      "license": "CC-BY-4.0",
       "attributionUrl": "https://github.com/global-asp/global-asp"
     },
     {
       "dataset": "Global Storybooks (African Storybook Project)",
-      "license": "CC-BY-4.0",
+      "license": "CC-BY-NC-4.0",
       "attributionUrl": "https://github.com/global-asp/global-asp"
     }
   ],
   "languages": [
     {
       "code": "fr",
-      "name": "French",
-      "nativeName": "Français",
-      "monogram": "Fr",
-      "script": "Latin",
-      "dir": "ltr",
-      "samplePhrase": "Aujourd'hui, il fait beau à Paris.",
-      "accents": [
-        "é",
-        "è",
-        "ê",
-        "ë",
-        "à",
-        "â",
-        "ç",
-        "ù",
-        "û",
-        "ô",
-        "î",
-        "ï",
-        "œ"
-      ],
       "storyCount": 24,
       "levels": [
         {
           "level": "A1",
-          "storyCount": 6,
-          "wordCount": 640,
-          "indexPath": "/corpus/fr/a1/index.json"
+          "storyCount": 6
         },
         {
           "level": "A2",
-          "storyCount": 6,
-          "wordCount": 736,
-          "indexPath": "/corpus/fr/a2/index.json"
+          "storyCount": 6
         },
         {
           "level": "B1",
-          "storyCount": 6,
-          "wordCount": 1312,
-          "indexPath": "/corpus/fr/b1/index.json"
+          "storyCount": 6
         },
         {
           "level": "B2",
-          "storyCount": 6,
-          "wordCount": 1950,
-          "indexPath": "/corpus/fr/b2/index.json"
+          "storyCount": 6
         }
       ]
     },
     {
       "code": "ja",
-      "name": "Japanese",
-      "nativeName": "日本語",
-      "monogram": "日",
-      "script": "Japanese",
-      "dir": "ltr",
-      "samplePhrase": "朝の静かな公園をゆっくり歩きます。",
-      "accents": [],
       "storyCount": 44,
       "levels": [
         {
           "level": "A1",
-          "storyCount": 16,
-          "wordCount": 723,
-          "indexPath": "/corpus/ja/a1/index.json"
+          "storyCount": 16
         },
         {
           "level": "A2",
-          "storyCount": 9,
-          "wordCount": 1776,
-          "indexPath": "/corpus/ja/a2/index.json"
+          "storyCount": 9
         },
         {
           "level": "B1",
-          "storyCount": 7,
-          "wordCount": 2844,
-          "indexPath": "/corpus/ja/b1/index.json"
+          "storyCount": 7
         },
         {
           "level": "B2",
-          "storyCount": 12,
-          "wordCount": 10129,
-          "indexPath": "/corpus/ja/b2/index.json"
+          "storyCount": 12
         }
       ]
     },
     {
       "code": "no",
-      "name": "Norwegian",
-      "nativeName": "Norsk",
-      "monogram": "No",
-      "script": "Latin",
-      "dir": "ltr",
-      "samplePhrase": "Om morgenen drikker jeg kaffe ved vinduet.",
-      "accents": [
-        "æ",
-        "ø",
-        "å"
-      ],
       "storyCount": 49,
       "levels": [
         {
           "level": "A1",
-          "storyCount": 19,
-          "wordCount": 561,
-          "indexPath": "/corpus/no/a1/index.json"
+          "storyCount": 19
         },
         {
           "level": "A2",
-          "storyCount": 12,
-          "wordCount": 1338,
-          "indexPath": "/corpus/no/a2/index.json"
+          "storyCount": 12
         },
         {
           "level": "B1",
-          "storyCount": 8,
-          "wordCount": 2152,
-          "indexPath": "/corpus/no/b1/index.json"
+          "storyCount": 8
         },
         {
           "level": "B2",
-          "storyCount": 10,
-          "wordCount": 5837,
-          "indexPath": "/corpus/no/b2/index.json"
+          "storyCount": 10
         }
       ]
     },
     {
       "code": "es",
-      "name": "Spanish",
-      "nativeName": "Español",
-      "monogram": "Es",
-      "script": "Latin",
-      "dir": "ltr",
-      "samplePhrase": "Por la mañana, tomo café en la plaza.",
-      "accents": [
-        "á",
-        "é",
-        "í",
-        "ó",
-        "ú",
-        "ü",
-        "ñ"
-      ],
       "storyCount": 24,
       "levels": [
         {
           "level": "A1",
-          "storyCount": 7,
-          "wordCount": 731,
-          "indexPath": "/corpus/es/a1/index.json"
+          "storyCount": 7
         },
         {
           "level": "A2",
-          "storyCount": 5,
-          "wordCount": 595,
-          "indexPath": "/corpus/es/a2/index.json"
+          "storyCount": 5
         },
         {
           "level": "B1",
-          "storyCount": 6,
-          "wordCount": 1217,
-          "indexPath": "/corpus/es/b1/index.json"
+          "storyCount": 6
         },
         {
           "level": "B2",
-          "storyCount": 6,
-          "wordCount": 2024,
-          "indexPath": "/corpus/es/b2/index.json"
+          "storyCount": 6
         }
       ]
     },
     {
       "code": "de",
-      "name": "German",
-      "nativeName": "Deutsch",
-      "monogram": "De",
-      "script": "Latin",
-      "dir": "ltr",
-      "samplePhrase": "Am Morgen gehe ich in die Bäckerei.",
-      "accents": [
-        "ä",
-        "ö",
-        "ü",
-        "ß"
-      ],
       "storyCount": 25,
       "levels": [
         {
           "level": "A1",
-          "storyCount": 6,
-          "wordCount": 715,
-          "indexPath": "/corpus/de/a1/index.json"
+          "storyCount": 6
         },
         {
           "level": "A2",
-          "storyCount": 7,
-          "wordCount": 828,
-          "indexPath": "/corpus/de/a2/index.json"
+          "storyCount": 7
         },
         {
           "level": "B1",
-          "storyCount": 6,
-          "wordCount": 1055,
-          "indexPath": "/corpus/de/b1/index.json"
+          "storyCount": 6
         },
         {
           "level": "B2",
-          "storyCount": 6,
-          "wordCount": 2921,
-          "indexPath": "/corpus/de/b2/index.json"
+          "storyCount": 6
         }
       ]
     },
     {
       "code": "ar",
-      "name": "Arabic",
-      "nativeName": "العربية",
-      "monogram": "عر",
-      "script": "Arabic",
-      "dir": "rtl",
-      "samplePhrase": "في الصباح أقرأ قصة قصيرة مع الشاي.",
-      "accents": [
-        "أ",
-        "إ",
-        "آ",
-        "ة",
-        "ى",
-        "ئ",
-        "ؤ",
-        "ء"
-      ],
       "storyCount": 41,
       "levels": [
         {
           "level": "A1",
-          "storyCount": 15,
-          "wordCount": 363,
-          "indexPath": "/corpus/ar/a1/index.json"
+          "storyCount": 15
         },
         {
           "level": "A2",
-          "storyCount": 9,
-          "wordCount": 838,
-          "indexPath": "/corpus/ar/a2/index.json"
+          "storyCount": 9
         },
         {
           "level": "B1",
-          "storyCount": 7,
-          "wordCount": 1538,
-          "indexPath": "/corpus/ar/b1/index.json"
+          "storyCount": 7
         },
         {
           "level": "B2",
-          "storyCount": 10,
-          "wordCount": 4791,
-          "indexPath": "/corpus/ar/b2/index.json"
+          "storyCount": 10
         }
       ]
     }

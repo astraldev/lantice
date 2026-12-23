@@ -1,20 +1,13 @@
 <script setup lang="ts">
 import { useTimeoutFn } from '@vueuse/core'
+import { storeToRefs } from 'pinia'
 import { computed, nextTick, ref, useTemplateRef, watch } from 'vue'
-import type { Story } from '~~/shared/types/corpus'
-import { formatWordKey } from '~~/shared/utils/wordKey'
+import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
+import type { AlignedSentence } from '~~/shared/types/corpus'
 
 import type PracticeTranslationCanvas from '~/components/practice/TranslationCanvas.vue'
 import { useTranslationSession } from '~/composables/useTranslationSession'
-
-interface DemoLanguage {
-  /** ISO 639-1 language code. */
-  code: string
-  /** English language name. */
-  name: string
-  /** Translations in the order of `SOURCES`. */
-  phrases: string[]
-}
+import { useCourseStore } from '~/stores/practice/course'
 
 const SOURCES = [
   'Thank you very much',
@@ -23,81 +16,50 @@ const SOURCES = [
   'See you soon',
   'Happy birthday',
 ]
-const FRENCH: DemoLanguage = {
-  code: 'fr',
-  name: 'French',
-  phrases: ['Merci beaucoup', 'Bonne nuit', 'Bonjour', 'À bientôt', 'Joyeux anniversaire'],
+/** Translations in the order of `SOURCES`, by language code. */
+const PHRASES: Record<string, string[]> = {
+  fr: ['Merci beaucoup', 'Bonne nuit', 'Bonjour', 'À bientôt', 'Joyeux anniversaire'],
+  ja: [
+    'ありがとう ございます',
+    'おやすみ なさい',
+    'こんにちは',
+    'またね',
+    'お誕生日 おめでとう',
+  ],
+  no: ['Tusen takk', 'God natt', 'Hei', 'Vi ses snart', 'Gratulerer med dagen'],
+  es: ['Muchas gracias', 'Buenas noches', 'Hola', 'Hasta pronto', 'Feliz cumpleaños'],
+  de: ['Vielen Dank', 'Gute Nacht', 'Hallo', 'Bis bald', 'Alles Gute zum Geburtstag'],
+  ar: ['شكرا جزيلا', 'تصبح على خير', 'مرحبا', 'أراك قريبا', 'عيد ميلاد سعيد'],
 }
-// Only languages that can be typed on an English keyboard.
-const LANGUAGES: DemoLanguage[] = [
-  FRENCH,
-  {
-    code: 'es',
-    name: 'Spanish',
-    phrases: ['Muchas gracias', 'Buenas noches', 'Hola', 'Hasta pronto', 'Feliz cumpleaños'],
-  },
-  {
-    code: 'de',
-    name: 'German',
-    phrases: ['Vielen Dank', 'Gute Nacht', 'Hallo', 'Bis bald', 'Alles Gute zum Geburtstag'],
-  },
-  {
-    code: 'no',
-    name: 'Norwegian',
-    phrases: ['Tusen takk', 'God natt', 'Hei', 'Vi ses snart', 'Gratulerer med dagen'],
-  },
-]
 const NEXT_PHRASE_DELAY_MS = 1400
 
 // canvas-confetti only reads hex colors.
 const CONFETTI_COLORS = ['#4f63c6', '#8fa2f5', '#3f9d6b']
 
-function buildDemoStory(language: DemoLanguage, index: number): Story {
-  const text = language.phrases[index] ?? ''
-  const source = SOURCES[index] ?? ''
-  const words = text.split(' ')
+function buildDemoSentence(language: string, index: number): AlignedSentence {
+  const targetText = PHRASES[language]?.[index] ?? ''
   return {
-    id: `demo-${language.code}-${index}`,
-    language: language.code,
-    languageLabel: language.name,
-    level: 'A1',
-    title: text,
-    sourceTitle: source,
-    wordCount: words.length,
-    source: { dataset: '', license: '', attributionUrl: '' },
-    sentences: [
-      {
-        index: 0,
-        paragraphIndex: 0,
-        sourceText: source,
-        targetText: text,
-        tokens: words.map((word, wordIndex) => ({ index: wordIndex, text: word })),
-      },
-    ],
+    index: 0,
+    sourceText: SOURCES[index] ?? '',
+    targetText,
+    tokens: targetText.split(' ').map((text, wordIndex) => ({ index: wordIndex, text })),
   }
 }
+
+const { course, language, isReady } = storeToRefs(useCourseStore())
 
 const panelRef = useTemplateRef<HTMLElement>('panel')
 const canvasRef = useTemplateRef<InstanceType<typeof PracticeTranslationCanvas>>('canvas')
 const phraseIndex = ref(0)
-const languageCode = ref(FRENCH.code)
-const language = computed(
-  () => LANGUAGES.find((item) => item.code === languageCode.value) ?? FRENCH,
-)
-const story = computed(() => buildDemoStory(language.value, phraseIndex.value))
-const session = useTranslationSession({ story })
-
-const tokens = computed(() => story.value.sentences[0]?.tokens ?? [])
-const completedKeys = computed(() =>
-  tokens.value
-    .filter((token) => session.isCompleted.value || token.index < session.wordIndex.value)
-    .map((token) => formatWordKey(0, token.index)),
-)
+// The saved language is only known in the browser, so nothing is shown and then replaced.
+const contentClass = computed(() => (isReady.value ? '' : 'invisible'))
+const sentence = computed(() => buildDemoSentence(language.value.code, phraseIndex.value))
+const session = useTranslationSession({ sentences: () => [sentence.value] })
 
 const nextPhrase = useTimeoutFn(
   () => {
     phraseIndex.value = (phraseIndex.value + 1) % SOURCES.length
-    session.reset()
+    session.restore()
   },
   NEXT_PHRASE_DELAY_MS,
   { immediate: false },
@@ -105,7 +67,9 @@ const nextPhrase = useTimeoutFn(
 
 async function celebrate() {
   const panel = panelRef.value
-  if (!panel) return
+  if (!panel) {
+    return
+  }
   const { default: confetti } = await import('canvas-confetti')
   const bounds = panel.getBoundingClientRect()
   await confetti({
@@ -123,69 +87,71 @@ async function celebrate() {
   })
 }
 
-function typeLetter(char: string) {
-  if (!session.isCompleted.value) session.typeChar(char)
-}
-
 function showLetter() {
-  if (!session.isCompleted.value) session.peek()
+  session.peek()
   canvasRef.value?.focusInput()
 }
 
-watch(languageCode, async () => {
-  nextPhrase.stop()
-  session.reset()
+async function focusDemo() {
   await nextTick()
   canvasRef.value?.focusInput()
+}
+
+watch(language, () => {
+  nextPhrase.stop()
+  session.restore()
 })
 
-watch(session.isCompleted, (completed) => {
-  if (!completed) return
-  nextPhrase.start()
-  void celebrate()
-})
+watch(
+  () => session.isCompleted,
+  (completed) => {
+    if (!completed) {
+      return
+    }
+    nextPhrase.start()
+    void celebrate()
+  },
+)
 </script>
 
 <template>
   <section ref="panel" aria-label="Try it" class="flex flex-col gap-5 panel p-5 sm:p-6">
-    <p class="text-xl font-medium tracking-tight" aria-live="polite">
-      “{{ story.sourceTitle }}” in {{ language.name }}
+    <p :class="contentClass" class="text-xl font-medium tracking-tight" aria-live="polite">
+      “{{ sentence.sourceText }}” in {{ language.name }}
     </p>
 
     <PracticeTranslationCanvas
       ref="canvas"
-      :sentence-index="0"
-      :word-index="session.wordIndex.value"
-      :tokens="tokens"
-      :completed-keys="completedKeys"
-      :skipped-keys="[]"
-      :current-input="session.currentInput.value"
-      :is-current-word-complete="session.isWordComplete.value"
-      :has-typo-flash="session.hasTypoFlash.value"
+      :class="contentClass"
+      :session="session"
       :captures-tab="false"
       :has-hint="false"
       :language-label="language.name"
       :language-code="language.code"
-      @typed="typeLetter"
-      @backspaced="session.backspace"
+      :dir="language.dir"
+      @typed="session.typeChar"
       @peeked="showLetter"
     />
 
     <div class="flex items-center justify-between gap-3">
       <UiButton @mousedown.prevent @click="showLetter">Show next letter</UiButton>
-      <span class="relative inline-flex items-center text-(--ink-secondary)">
+      <span
+        :class="contentClass"
+        class="relative inline-flex items-center text-(--ink-secondary)"
+      >
         <Icon
           name="lucide:languages"
           class="pointer-events-none absolute left-3 size-4"
           aria-hidden="true"
         />
         <select
-          v-model="languageCode"
-          aria-label="Demo language"
+          v-model="course.language"
+          aria-label="Language to practice"
+          @change="focusDemo"
           class="min-h-11 cursor-pointer appearance-none rounded-lg bg-transparent pr-3 pl-9 text-[0.9375rem] transition-colors hover:text-(--ink-primary)"
         >
           <option
-            v-for="item in LANGUAGES"
+            v-for="item in SUPPORTED_LANGUAGES"
             :key="item.code"
             :value="item.code"
             class="bg-(--surface-elevated) text-(--ink-primary)"
@@ -195,6 +161,6 @@ watch(session.isCompleted, (completed) => {
         </select>
       </span>
     </div>
-    <p v-if="session.isCompleted.value" class="sr-only" role="status">Correct</p>
+    <p v-if="session.isCompleted" class="sr-only" role="status">Correct</p>
   </section>
 </template>

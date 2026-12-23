@@ -1,93 +1,62 @@
-{
-  "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
-  "level": "B2",
-  "storyCount": 6,
-  "stories": [
-    {
-      "id": "es-el-ascensor-que-no-llega",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "El ascensor que no llega",
-      "sourceTitle": "El ascensor que no llega",
-      "summary": "A broken elevator in a Buenos Aires apartment building forces two neighbors from different generations into an unexpected conversation that changes their view of each other.",
-      "sentenceCount": 12,
-      "wordCount": 400,
-      "readingMinutes": 4,
-      "storyPath": "/corpus/es/b2/es-el-ascensor-que-no-llega.json"
-    },
-    {
-      "id": "es-el-juicio",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "El juicio",
-      "sourceTitle": "El juicio",
-      "summary": "A minor property dispute in a small-town courtroom reveals a decades-old neighborhood secret during cross-examination that no one expected.",
-      "sentenceCount": 14,
-      "wordCount": 414,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/es/b2/es-el-juicio.json"
-    },
-    {
-      "id": "es-el-mercado-de-artesanos",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "El mercado de artesanos",
-      "sourceTitle": "El mercado de artesanos",
-      "summary": "A visitor at an Oaxaca artisan market discovers that a seemingly simple ceramic piece carries a story her local guide won't translate.",
-      "sentenceCount": 12,
-      "wordCount": 358,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/es/b2/es-el-mercado-de-artesanos.json"
-    },
-    {
-      "id": "es-el-vuelo-reprogramado",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "El vuelo reprogramado",
-      "sourceTitle": "El vuelo reprogramado",
-      "summary": "At Madrid Atocha, Pablo learns his flight to Lisbon was cancelled and must rebook by phone while the station loudspeakers never stop.",
-      "sentenceCount": 10,
-      "wordCount": 234,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/es/b2/es-el-vuelo-reprogramado.json"
-    },
-    {
-      "id": "es-la-entrevista-final",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "La entrevista final",
-      "sourceTitle": "La entrevista final",
-      "summary": "The final round interview at a Mexico City corporate headquarters takes a turn when the hiring manager asks a question that is not in the script.",
-      "sentenceCount": 12,
-      "wordCount": 376,
-      "readingMinutes": 4,
-      "storyPath": "/corpus/es/b2/es-la-entrevista-final.json"
-    },
-    {
-      "id": "es-la-renuncia-por-correo",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "La renuncia por correo",
-      "sourceTitle": "La renuncia por correo",
-      "summary": "After a bruising performance review, Marta drafts her resignation from a Barcelona office while voices still echo through the glass walls.",
-      "sentenceCount": 10,
-      "wordCount": 242,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/es/b2/es-la-renuncia-por-correo.json"
-    }
-  ]
-}
+[
+  {
+    "id": "es-el-ascensor-que-no-llega",
+    "language": "es",
+    "level": "B2",
+    "title": "El ascensor que no llega",
+    "summary": "A broken elevator in a Buenos Aires apartment building forces two neighbors from different generations into an unexpected conversation that changes their view of each other.",
+    "dir": "ltr",
+    "wordCount": 400,
+    "sentenceCount": 12
+  },
+  {
+    "id": "es-el-juicio",
+    "language": "es",
+    "level": "B2",
+    "title": "El juicio",
+    "summary": "A minor property dispute in a small-town courtroom reveals a decades-old neighborhood secret during cross-examination that no one expected.",
+    "dir": "ltr",
+    "wordCount": 414,
+    "sentenceCount": 14
+  },
+  {
+    "id": "es-el-mercado-de-artesanos",
+    "language": "es",
+    "level": "B2",
+    "title": "El mercado de artesanos",
+    "summary": "A visitor at an Oaxaca artisan market discovers that a seemingly simple ceramic piece carries a story her local guide won't translate.",
+    "dir": "ltr",
+    "wordCount": 358,
+    "sentenceCount": 12
+  },
+  {
+    "id": "es-el-vuelo-reprogramado",
+    "language": "es",
+    "level": "B2",
+    "title": "El vuelo reprogramado",
+    "summary": "At Madrid Atocha, Pablo learns his flight to Lisbon was cancelled and must rebook by phone while the station loudspeakers never stop.",
+    "dir": "ltr",
+    "wordCount": 234,
+    "sentenceCount": 10
+  },
+  {
+    "id": "es-la-entrevista-final",
+    "language": "es",
+    "level": "B2",
+    "title": "La entrevista final",
+    "summary": "The final round interview at a Mexico City corporate headquarters takes a turn when the hiring manager asks a question that is not in the script.",
+    "dir": "ltr",
+    "wordCount": 376,
+    "sentenceCount": 12
+  },
+  {
+    "id": "es-la-renuncia-por-correo",
+    "language": "es",
+    "level": "B2",
+    "title": "La renuncia por correo",
+    "summary": "After a bruising performance review, Marta drafts her resignation from a Barcelona office while voices still echo through the glass walls.",
+    "dir": "ltr",
+    "wordCount": 242,
+    "sentenceCount": 10
+  }
+]

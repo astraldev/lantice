@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0027-decision",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B1",
   "title": "القرار",
   "sourceTitle": "Decision",
   "summary": "My village had many problems. We made a long line to fetch water from one tap.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 137,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "My village had many problems. We made a long line to fetch water from one tap.",
       "targetText": "كان لقريتي العديد من المشاكل. فنحن نقف صفا طويلا لنجلب الماء من صنبورواحد.",
       "tokens": [
@@ -73,7 +76,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "We waited for food donated by others.",
       "targetText": "و ننتظر المعونات من الأخرين.",
       "tokens": [
@@ -102,7 +104,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "We locked our houses early because of thieves.",
       "targetText": "و نقفل أبواب منازلنا باكرا خوفا من اللصوص.",
       "tokens": [
@@ -143,7 +144,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Many children dropped out of school.",
       "targetText": "ترك العديد من الأطفال المدرسة.",
       "tokens": [
@@ -172,7 +172,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Young girls worked as maids in other villages.",
       "targetText": "والفتيات الصغيرات يعملن خادمات في القرى الأخرى.",
       "tokens": [
@@ -209,7 +208,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Young boys roamed around the village while others worked on people's farms.",
       "targetText": "يتسكع الصبية الصغار في جميع أنحاء القرية ، بينما يعمل الأخرون في مزارع الناس.",
       "tokens": [
@@ -271,7 +269,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "When the wind blew, waste paper hung on trees and fences.",
       "targetText": "عندما تهب الرياح تعلق مخلفات الأوراق على الأشجار والأسوار.",
       "tokens": [
@@ -316,7 +313,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "People were cut by broken glass that was thrown carelessly.",
       "targetText": "يجرح الناس بالزجاج المكسورالمهمل.",
       "tokens": [
@@ -341,7 +337,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Then one day, the tap dried up and our containers were empty.",
       "targetText": "وفي أحد الأيام جف الصنبور،وأصبحت أوعيتنا فارغة.",
       "tokens": [
@@ -378,7 +373,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "My father walked from house to house asking people to attend a village meeting.",
       "targetText": "دار أبي من منزل إلى منزل، ليدعوهم لاجتماع القرية.",
       "tokens": [
@@ -424,7 +418,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "People gathered under a big tree and listened.",
       "targetText": "اجتمع الناس تحت الشجرة الكبيرة و استمعوا.",
       "tokens": [
@@ -461,7 +454,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "My father stood up and said, \"We need to work together to solve our problems.\"",
       "targetText": "وقف أبي و قال: نحن بحاجة لأن نعمل معا لحل المشكلة.",
       "tokens": [
@@ -515,7 +507,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Eight-year-old Juma, sitting on a tree trunk shouted, \"I can help with cleaning up.\"",
       "targetText": "صرخ جوما الطفل ذو الثماني سنوات: أنا استطيع أن أساعد بالتنظيف",
       "tokens": [
@@ -568,7 +559,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "One woman said, \"The women can join me to grow food.\"",
       "targetText": "قالت امرأة : النساء يستطعن الإنضمام إلي لزراعة المحصيل الغذائية.",
       "tokens": [
@@ -614,7 +604,6 @@
     },
     {
       "index": 14,
-      "paragraphIndex": 4,
       "sourceText": "Another man stood up and said, \"The men will dig a well.\"",
       "targetText": "وقف رجل آخر و قال:الرجال سيحفرون بئرا.",
       "tokens": [
@@ -651,7 +640,6 @@
     },
     {
       "index": 15,
-      "paragraphIndex": 5,
       "sourceText": "We all shouted with one voice, \"We must change our lives.\" From that day we worked together to solve our problems.",
       "targetText": "صرخنا جميعا : يجب علينا تغير حياتنا من اليوم سنعمل معا لحل مشاكلنا",
       "tokens": [
@@ -706,21 +694,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 137,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

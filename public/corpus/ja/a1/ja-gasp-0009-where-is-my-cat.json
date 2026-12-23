@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0009-where-is-my-cat",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "わたしのネコちゃんはどこ？",
   "sourceTitle": "Where is my cat?",
   "summary": "Where is my cat?",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 48,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Where is my cat?",
       "targetText": "わたしのネコちゃんはどこ？",
       "tokens": [
@@ -44,7 +47,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Is it under the bed?",
       "targetText": "ベッドの下にいるの？",
       "tokens": [
@@ -77,7 +79,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Is it on top of the cupboard?",
       "targetText": "とだなの上にいるの？",
       "tokens": [
@@ -118,7 +119,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Is it behind the couch?",
       "targetText": "ソファーの後ろにいるの？",
       "tokens": [
@@ -151,7 +151,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Is it next to the bin?",
       "targetText": "ごみ箱のとなりにいるの？",
       "tokens": [
@@ -184,7 +183,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Is it inside the basket?",
       "targetText": "かごの中にいるの？",
       "tokens": [
@@ -217,7 +215,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Is it outside the house?",
       "targetText": "家の外にいるの？",
       "tokens": [
@@ -250,7 +247,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Here it is!",
       "targetText": "ここにいた！",
       "tokens": [
@@ -273,11 +269,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 48,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

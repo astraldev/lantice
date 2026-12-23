@@ -1,15 +1,20 @@
 {
   "id": "es-el-vuelo-reprogramado",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B2",
   "title": "El vuelo reprogramado",
   "sourceTitle": "El vuelo reprogramado",
+  "summary": "At Madrid Atocha, Pablo learns his flight to Lisbon was cancelled and must rebook by phone while the station loudspeakers never stop.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/el-vuelo-reprogramado"
+  },
+  "dir": "ltr",
+  "wordCount": 234,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Pablo reached Atocha with a small suitcase and his coat half-buttoned; the concourse smelled of machine coffee and recent rain.",
       "targetText": "Pablo llegó a Atocha con la maleta pequeña y el abrigo a medio abrochar; el vestíbulo olía a café de máquina, a lluvia reciente y a anuncios que se solapaban en los altavoces.",
       "tokens": [
@@ -152,7 +157,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He opened the airline app: the screen flickered, and they cancelled the ten o’clock flight because of fog in Lisbon.",
       "targetText": "Abrió la app de la aerolínea: la pantalla parpadeó y cancelaron el vuelo de las diez por niebla en Lisboa.",
       "tokens": [
@@ -243,7 +247,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The loudspeakers announced delays in a metallic voice; Pablo pressed the phone to his ear and waited twenty minutes to hold music.",
       "targetText": "Los altavoces anunciaron retrasos en voz metálica; Pablo apretó el teléfono contra la oreja, miró el panel de salidas y esperó veinte minutos atrapado en la música de espera.",
       "tokens": [
@@ -370,7 +373,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "“Only seats on tomorrow’s rescheduled flight remain,” said the agent, “or a night train with a connection at dawn.”",
       "targetText": "«Solo quedan plazas en la reprogramación de mañana», dijo la agente, «o un tren nocturno con enlace al amanecer».",
       "tokens": [
@@ -461,7 +463,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Pablo hung up, ran to the company counter, and showed his ID between two travellers arguing over a lost suitcase.",
       "targetText": "Pablo colgó, corrió al mostrador de la compañía y mostró el DNI entre dos viajeros que discutían por una maleta perdida.",
       "tokens": [
@@ -556,7 +557,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The clerk typed, sighed, and handed him a code: “You have until eight to confirm the train in the app.”",
       "targetText": "La empleada tecleó, suspiró y le entregó un código: «Tiene hasta las ocho para confirmar el tren en la app».",
       "tokens": [
@@ -648,7 +648,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "He accepted the morning connection, bought a sandwich at the platform café, and saved the ticket on his phone.",
       "targetText": "Aceptó el enlace por la mañana, compró un bocadillo en la cafetería del andén y guardó el billete en el móvil.",
       "tokens": [
@@ -745,7 +744,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "When platform 8 was called over the PA, Pablo picked up his bag and walked among tourists staring at endless screens.",
       "targetText": "Cuando sonó la megafonía del andén 8, Pablo recogió la maleta y caminó entre turistas que miraban paneles interminables.",
       "tokens": [
@@ -832,7 +830,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The train rolled in with a gentle brake; he boarded, found his seat by the fogged window, and breathed properly for the first time in hours.",
       "targetText": "El tren entró con un frenazo suave; subió, encontró su asiento junto a la ventana empañada y respiró por primera vez en horas.",
       "tokens": [
@@ -935,7 +932,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "As Madrid fell away, he texted his sister: “I didn’t fly, but I’ll reach Lisbon by noon—save me lunch.”",
       "targetText": "Mientras Madrid se alejaba por la vía hacia el sur, escribió a su hermana: «No volé, pero llego a Lisboa al mediodía; guarda el almuerzo y el billete nuevo».",
       "tokens": [
@@ -1064,22 +1060,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 234,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/el-vuelo-reprogramado"
-  },
-  "summary": "At Madrid Atocha, Pablo learns his flight to Lisbon was cancelled and must rebook by phone while the station loudspeakers never stop.",
-  "readingMinutes": 3,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

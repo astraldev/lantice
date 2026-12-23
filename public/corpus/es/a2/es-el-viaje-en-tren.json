@@ -1,15 +1,20 @@
 {
   "id": "es-el-viaje-en-tren",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A2",
   "title": "El Viaje en Tren",
   "sourceTitle": "El Viaje en Tren",
+  "summary": "Mateo embarks on a train journey to Valencia, discovering unexpected connections and the art of patience along the way.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/el-viaje-en-tren"
+  },
+  "dir": "ltr",
+  "wordCount": 105,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Mateo bought a train ticket to visit his cousin in Valencia. He arrived at the station early because he didn't want to miss the train.",
       "targetText": "Mateo compró un billete de tren para visitar a su prima en Valencia. Llegó a la estación temprano porque no quería perder el tren.",
       "tokens": [
@@ -117,7 +122,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "On the screen, he saw that his train was twenty minutes late.",
       "targetText": "En la pantalla vio que su tren tenía veinte minutos de retraso.",
       "tokens": [
@@ -175,7 +179,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "At first, he worried, but then he bought a coffee and waited, seated with his backpack. A woman asked him if the seat was free, and they began to chat.",
       "targetText": "Al principio se preocupó, pero después compró un café y esperó sentado con su mochila. Una mujer le preguntó si el asiento estaba libre, y empezaron a hablar.",
       "tokens": [
@@ -300,7 +303,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "She was also traveling to Valencia to see her family. When the train arrived, Mateo sat by the window.",
       "targetText": "Ella también viajaba a Valencia para ver a su familia. Cuando el tren llegó, Mateo se sentó junto a la ventana.",
       "tokens": [
@@ -395,7 +397,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "During the journey, he gazed at the fields, listened to music, and thought that sometimes a delay can lead to a delightful conversation.",
       "targetText": "Durante el viaje, miró los campos, escuchó música y pensó que a veces un retraso puede traer una conversación agradable.",
       "tokens": [
@@ -486,22 +487,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 105,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/el-viaje-en-tren"
-  },
-  "summary": "Mateo embarks on a train journey to Valencia, discovering unexpected connections and the art of patience along the way.",
-  "readingMinutes": 1,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

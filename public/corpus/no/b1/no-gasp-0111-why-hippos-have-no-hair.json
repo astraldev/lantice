@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0111-why-hippos-have-no-hair",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "B1",
   "title": "Hvorfor flodhester ikke har hår",
   "sourceTitle": "Why hippos have no hair",
   "summary": "One day, Rabbit was walking by the riverside.",
-  "readingMinutes": 2,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 235,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "One day, Rabbit was walking by the riverside.",
       "targetText": "En dag gikk Kanin langs elvebredden.",
       "tokens": [
@@ -44,7 +47,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Hippo was there too, going for a stroll and eating some nice green grass.",
       "targetText": "Flodhest var der også. Hun gikk en tur og spiste litt fint grønt gress.",
       "tokens": [
@@ -110,7 +112,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Hippo didn't see that Rabbit was there and she accidentally stepped on Rabbit's foot. Rabbit started screaming at Hippo, \"You Hippo! Can't you see that you're stepping on my foot?\"",
       "targetText": "Flodhest så seg ikke for, så hun var uheldig og tråkket på foten til Kanin. Kanin skrek og begynte å rope til Flodhest: «Hei, Flodhest! Ser du ikke at du tråkker på foten min?»",
       "tokens": [
@@ -261,7 +262,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Hippo apologised to Rabbit, \"I'm so sorry. I didn't see you. Please forgive me!\" But Rabbit wouldn't listen and he shouted at Hippo, \"You did that on purpose! Someday, you'll see! You're going to pay!\"",
       "targetText": "Flodhest ba om unnskyldning til Kanin: «Jeg er lei meg, vennen min, jeg så deg ikke. Vær så snill å tilgi meg!» Men Kanin ville ikke høre, og han ropte til Flodhest: «Du gjorde det med vilje! En dag kommer du til å få se! Dette kommer til å straffe seg!»",
       "tokens": [
@@ -485,7 +485,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Rabbit went to find Fire and said, \"Go, burn Hippo when she comes out of the water to eat grass. She stepped on me!\" Fire answered, \"No problem, Rabbit, my friend. I'll do just what you ask.\"",
       "targetText": "Da dro Kanin for å finne Ild, og han sa: «Dra og brenn Flodhest når hun kommer ut av vannet for å spise gress. Hun tråkket på meg!» Ild svarte: «Ikke noe problem, Kanin, vennen min. Jeg skal gjøre akkurat det du ba meg om.»",
       "tokens": [
@@ -684,7 +683,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Later, Hippo was eating grass far from the river when, \"Whoosh!\" Fire burst into flame. The flames began to burn Hippo's hair.",
       "targetText": "Senere spiste Flodhest gress langt fra elvebredden da det plutselig sa «svisj!» Ild ble til flammer. Flammene begynte å brenne håret til Flodhest.",
       "tokens": [
@@ -788,7 +786,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Hippo started to cry and ran for the water. All her hair was burned off by the fire. Hippo kept crying, \"My hair has burned in the fire! My hair is all gone! My beautiful hair!\"",
       "targetText": "Flodhest begynte å gråte og løp mot vannet. Alt håret hennes brant opp i ilden. Flodhest gråt: «Håret mitt har brent opp i ilden! Du brente alt håret mitt! Håret mitt er borte! Det vakre, vakre håret mitt!»",
       "tokens": [
@@ -957,7 +954,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Rabbit was happy that Hippo's hair was burned. And to this day, for fear of fire, the hippo never goes far from the water.",
       "targetText": "Kanin var glad for at håret til Flodhest brant. Og den dag i dag, av frykt for ilden, går ikke flodhesten langt fra vannet.",
       "tokens": [
@@ -1063,16 +1059,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 235,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "fr-la-carte-postale",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B2",
   "title": "La carte postale",
   "sourceTitle": "La carte postale",
+  "summary": "A misdelivered postcard from 1985 leads a postal worker in a small Normandy town to unravel a love story the town forgot.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/la-carte-postale"
+  },
+  "dir": "ltr",
+  "wordCount": 340,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "While sorting the morning mail, Julie came across a yellowed postcard addressed to an address that no longer existed. The village of Honfleur — Rue des Pêcheurs, number fourteen.",
       "targetText": "En triant le courrier du matin, Julie tomba sur une carte postale jaunie adressée à une adresse qui n'existait plus. Le village de Honfleur — rue des Pêcheurs, numéro quatorze.",
       "tokens": [
@@ -139,7 +144,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Julie had been a postal worker for six years in this Norman village. She knew every street, every mailbox, every family name. But this name — Cardin — meant nothing to her.",
       "targetText": "Julie était factrice depuis six ans dans ce village normand. Elle connaissait chaque rue, chaque boîte aux lettres, chaque nom de famille. Mais ce nom — Cardin — ne lui disait rien.",
       "tokens": [
@@ -274,7 +278,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The stamp was dated 1985. The ink, faded but legible, bore a brief message: “I'm leaving tomorrow. I'll come back. I love you.” There was no signature. Just two initials: P.M.",
       "targetText": "Le timbre datait de 1985. L'encre, délavée mais lisible, portait un message bref : « Je pars demain. Je reviendrai. Je t'aime. » Il n'y avait pas de signature. Juste deux initiales : P.M.",
       "tokens": [
@@ -417,7 +420,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Instead of throwing the card away, Julie slipped it into her jacket pocket. Something about this message — the urgency, the vulnerability — touched her more than she could explain.",
       "targetText": "Au lieu de jeter la carte au rebut, Julie la glissa dans la poche de sa veste. Quelque chose dans ce message — l'urgence, la vulnérabilité — la touchait plus qu'elle n'aurait su l'expliquer.",
       "tokens": [
@@ -563,7 +565,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She asked the baker, then the tobacco shop owner. \"Cardin? Wait... the old house near the lighthouse, before the war. But no one has lived there for ages.\"",
       "targetText": "Elle interrogea la boulangère, puis le patron du tabac. « Cardin ? Attendez... la vieille maison près du phare, avant la guerre. Mais personne n'y habite plus depuis des lustres. »",
       "tokens": [
@@ -692,7 +693,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Julie didn't get discouraged. She wanted to find the sender or the recipient. One afternoon, she knocked on the door of the Saint-Joseph retirement home, the oldest in the village.",
       "targetText": "Julie ne se découragea pas. Elle voulait retrouver l'expéditeur ou le destinataire. Un après-midi, elle frappa à la porte de la Maison de retraite Saint-Joseph, la plus ancienne du village.",
       "tokens": [
@@ -827,7 +827,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "An elderly lady, Mathilde Cardin, recognized the handwriting immediately. Her fingers trembled as she touched the card. \"It's from Pierre,\" she murmured. \"My husband. He wrote to me just before going out to sea.\"",
       "targetText": "Une vieille dame, Mathilde Cardin, reconnut l'écriture immédiatement. Ses doigts tremblèrent en touchant la carte. « C'est de Pierre, » murmura-t-elle. « Mon mari. Il m'a écrit juste avant de partir en mer. »",
       "tokens": [
@@ -967,7 +966,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Mathilde told her story: Pierre had promised to return after one last fishing season. He never came back. The ship had disappeared without a trace in November 1985.",
       "targetText": "Mathilde raconta son histoire : Pierre avait promis de revenir après une dernière saison de pêche. Il n'était jamais rentré. Le bateau avait disparu corps et biens en novembre 1985.",
       "tokens": [
@@ -1096,7 +1094,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "\"The card never arrived,\" Mathilde said, wiping her eyes. \"For years, I thought he had left without a word.\" She clutched the card to her chest. \"Now I know he wrote to me.\"",
       "targetText": "« La carte n'est jamais arrivée, » dit Mathilde en essuyant ses yeux. « Pendant des années, j'ai cru qu'il était parti sans un mot. » Elle serra la carte contre sa poitrine. « Maintenant, je sais qu'il m'a écrit. »",
       "tokens": [
@@ -1259,7 +1256,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Julie stayed silent for a moment. She hadn't done anything extraordinary—just her job, with a bit of persistence. But this simple gesture had soothed a wound more than forty years old.",
       "targetText": "Julie resta un moment silencieuse. Elle n'avait rien fait d'extraordinaire — juste son travail, avec un peu d'obstination. Mais ce simple geste avait apaisé une blessure vieille de plus de quarante ans.",
       "tokens": [
@@ -1399,7 +1395,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Leaving, Julie looked at the gray sky of Honfleur. The wind smelled of salt and iodine. A sailor's last message from 1985 had finally arrived—more than forty years late, but it had arrived.",
       "targetText": "En sortant, Julie regarda le ciel gris de Honfleur. Le vent sentait le sel et l'iode. Le dernier message d'un marin de 1985 était enfin arrivé. Plus de quarante ans plus tard, mais il était arrivé.",
       "tokens": [
@@ -1557,28 +1552,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 340,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/la-carte-postale"
-  },
-  "summary": "A misdelivered postcard from 1985 leads a postal worker in a small Normandy town to unravel a love story the town forgot.",
-  "readingMinutes": 3,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

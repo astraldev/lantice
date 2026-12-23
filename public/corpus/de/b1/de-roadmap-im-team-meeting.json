@@ -1,15 +1,20 @@
 {
   "id": "de-roadmap-im-team-meeting",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B1",
   "title": "Roadmap im Team-Meeting",
   "sourceTitle": "Roadmap im Team-Meeting",
+  "summary": "Daniela erklärt Reporting-Bugs, plant manuelle Tests und verteilt Aufgaben mit einer knappen E-Mail voller Deadlines.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/roadmap-im-team-meeting"
+  },
+  "dir": "ltr",
+  "wordCount": 158,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "During the weekly status meeting, as rain softly taps against the windows, Daniela explains the new feature looks complete but still harbors pesky reporting bugs.",
       "targetText": "Im wöchentlichen Statusmeeting, während der Regen sanft gegen die Fenster prasselt, erklärt Daniela, dass das neue Feature zwar fertig aussieht, aber noch lästige Bugs im Reporting enthält.",
       "tokens": [
@@ -131,7 +136,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She suggests the team schedules two manual test sessions before anything goes live to avoid surprises.",
       "targetText": "Sie schlägt vor, dass das Team zwei Sessions für manuelle Tests einplant, bevor etwas live geschaltet wird, um Überraschungen zu vermeiden.",
       "tokens": [
@@ -227,7 +231,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Her colleague, with a determined look, says he could tackle the toughest cases since he already fixed similar errors last week.",
       "targetText": "Ihr Kollege, mit einem entschlossenen Blick, meint, er könnte die schwersten Fälle übernehmen, weil er bereits letzte Woche ähnliche Fehler gelöst hat.",
       "tokens": [
@@ -328,7 +331,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The project lead emphasizes that any delay must be communicated transparently so the sales specialists can accurately inform customers.",
       "targetText": "Die Projektleiterin betont, dass jede Verzögerung transparent kommuniziert werden muss, damit die Vertriebsexpertinnen Kunden richtig informieren können.",
       "tokens": [
@@ -409,7 +411,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "They distribute tasks in the taskboard tool, and Daniela sends a brief email with deadlines that precisely match the decisions.",
       "targetText": "Am Ende verteilen sie Aufgaben im Taskboard-Tool, und Daniela schickt eine kurze E-Mail mit Deadlines, die exakt den Beschlüssen entspricht.",
       "tokens": [
@@ -502,7 +503,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Together, the team decides to postpone the planned launch by three days and fix the critical bugs first.",
       "targetText": "Gemeinsam entscheidet das Team, den geplanten Start um drei Tage zu verschieben und zuerst die kritischen Fehler zu beheben.",
       "tokens": [
@@ -588,7 +588,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Daniela takes responsibility for the reporting tests while her colleague investigates the most difficult bugs.",
       "targetText": "Daniela übernimmt die Tests für das Reporting, während ihr Kollege die schwierigsten Fehler untersucht.",
       "tokens": [
@@ -655,7 +654,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "On Friday, all the tests pass, and Sales can inform the customers about the new date in good time.",
       "targetText": "Am Freitag sind alle Tests erfolgreich, und der Vertrieb kann die Kunden rechtzeitig über den neuen Termin informieren.",
       "tokens": [
@@ -735,19 +733,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 158,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/roadmap-im-team-meeting"
-  },
-  "summary": "Daniela erklärt Reporting-Bugs, plant manuelle Tests und verteilt Aufgaben mit einer knappen E-Mail voller Deadlines.",
-  "readingMinutes": 2,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

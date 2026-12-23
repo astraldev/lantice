@@ -1,77 +1,55 @@
 import { useDocumentVisibility, useIntervalFn } from '@vueuse/core'
-import { ref, shallowRef, toValue, watch } from 'vue'
+import { reactive, ref, shallowRef, toValue, watch } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 
 export interface SessionTimerOptions {
-  /** Stops timing and suppresses pause triggers once true. */
+  /** Stops the clock for good. */
   isCompleted: MaybeRefOrGetter<boolean>
-  /** Holds the clock without opening the pause dialog. @default false */
-  isHeld?: MaybeRefOrGetter<boolean>
-  /** Sampling interval in milliseconds. @default 250 */
-  tickMs?: number
+  /** Holds the clock without pausing the story. */
+  isHeld: MaybeRefOrGetter<boolean>
 }
 
-const DEFAULT_TICK_MS = 250
+const TICK_MS = 250
 
-/** Track active practice time with pause control and automatic tab-hide pausing. */
+/** Measure practice time, pausing when the tab is hidden. */
 export function useSessionTimer(options: SessionTimerOptions) {
-  const tickMs = options.tickMs ?? DEFAULT_TICK_MS
   const activeDurationMs = ref(0)
   const hasStarted = shallowRef(false)
   const isPaused = shallowRef(false)
   const visibility = useDocumentVisibility()
 
-  const interval = useIntervalFn(
-    () => {
-      if (!hasStarted.value || isPaused.value || toValue(options.isCompleted)) return
-      if (toValue(options.isHeld)) return
-      activeDurationMs.value += tickMs
-    },
-    tickMs,
-    { immediate: true },
-  )
+  useIntervalFn(() => {
+    if (!hasStarted.value || isPaused.value) {
+      return
+    }
+    if (toValue(options.isCompleted) || toValue(options.isHeld)) {
+      return
+    }
+    activeDurationMs.value += TICK_MS
+  }, TICK_MS)
 
   function start() {
-    if (!hasStarted.value) hasStarted.value = true
+    hasStarted.value = true
   }
 
   function pause() {
-    if (toValue(options.isCompleted)) return
-    isPaused.value = true
+    if (!toValue(options.isCompleted)) {
+      isPaused.value = true
+    }
   }
 
-  /** Continue counting from a previously saved duration. */
-  function restore(durationMs: number) {
+  /** Go back to a saved time, waiting for the next keystroke. */
+  function restore(durationMs = 0) {
     activeDurationMs.value = durationMs
-  }
-
-  function reset() {
-    activeDurationMs.value = 0
     hasStarted.value = false
     isPaused.value = false
-    interval.resume()
   }
 
   watch(visibility, (state) => {
-    if (state === 'hidden' && hasStarted.value && !toValue(options.isCompleted)) {
-      isPaused.value = true
+    if (state === 'hidden' && hasStarted.value) {
+      pause()
     }
   })
 
-  watch(
-    () => toValue(options.isCompleted),
-    (done) => {
-      if (done) interval.pause()
-    },
-  )
-
-  return {
-    activeDurationMs,
-    hasStarted,
-    isPaused,
-    start,
-    pause,
-    restore,
-    reset,
-  }
+  return reactive({ activeDurationMs, isPaused, start, pause, restore })
 }

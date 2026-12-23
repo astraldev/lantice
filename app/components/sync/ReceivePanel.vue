@@ -1,181 +1,114 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, useId, useTemplateRef } from 'vue'
-import { SYNC_LIMITS } from '~~/shared/utils/syncProtocol'
-import type { SyncMessage } from '~~/shared/utils/syncProtocol'
+import { useFileDialog } from '@vueuse/core'
+import { computed, onMounted, ref, useId } from 'vue'
 
-import { useProfileSnapshot } from '~/composables/useProfileSnapshot'
-import { useSyncRoom } from '~/composables/useSyncRoom'
-import { parseSnapshot } from '~/utils/snapshot'
-import { createKeyPair, deriveSharedKey, exportPublicKey, openText } from '~/utils/syncCipher'
+import { useDeviceLink } from '~/composables/useDeviceLink'
+import { useAccountStore } from '~/stores/profile/account'
 
-type ReceiveStep = 'start' | 'waiting' | 'saving' | 'done'
+type ReceiveStep = 'start' | 'waiting' | 'done'
+
+const CODE_LENGTH = 8
+
+export interface ReceivePanelProps {
+  /** Code from a scanned link. Connects right away unless it is empty. */
+  linkedCode: string
+}
 
 const emit = defineEmits<{
   finished: []
 }>()
 
-const route = useRoute()
+const props = defineProps<ReceivePanelProps>()
+
 const codeId = useId()
-const { mergeIntoDevice } = useProfileSnapshot()
-const { errorText, join, leave, fail, send } = useSyncRoom({ role: 'guest', onMessage })
+const accountStore = useAccountStore()
+const { errorText, run, cancel } = useDeviceLink()
+const backupPicker = useFileDialog({ accept: 'application/json,.json', multiple: false })
 
-const fileInputRef = useTemplateRef<HTMLInputElement>('fileInput')
 const step = ref<ReceiveStep>('start')
-const code = ref(typeof route.query.code === 'string' ? route.query.code : '')
+const typedCode = ref(props.linkedCode)
+const code = computed(() => typedCode.value.replace(/[^a-z0-9]/gi, '').toUpperCase())
+const canConnect = computed(() => code.value.length === CODE_LENGTH)
 
-let secret = ''
-let keyPair: CryptoKeyPair | null = null
-let senderKey = ''
-let chunkTotal = 0
-let chunks: string[] = []
-
-const normalizedCode = computed(() => code.value.trim().toUpperCase())
-const canConnect = computed(() => normalizedCode.value.length === SYNC_LIMITS.codeLength)
-
-function onMessage(message: SyncMessage) {
-  if (message.type === 'peer:connected') void request()
-  if (message.type === 'transfer:start') {
-    senderKey = message.publicKey
-    chunkTotal = message.total
+async function connect() {
+  if (!canConnect.value) {
+    return
   }
-  if (message.type === 'transfer:decline') stop('The other device chose not to send.')
-  if (message.type === 'peer:left' && step.value === 'waiting') {
-    stop('The other device left before sending.')
-  }
-  if (message.type === 'transfer:chunk') {
-    chunks[message.seq] = message.payload
-    if (Object.keys(chunks).length === chunkTotal) void save()
-  }
-}
-
-function stop(text: string) {
-  step.value = 'start'
-  fail(text)
-}
-
-function connect() {
-  if (!canConnect.value) return
-  chunks = []
   step.value = 'waiting'
-  join(normalizedCode.value)
+  const isReceived = await run((link, signal) =>
+    link.receive({ code: code.value, signal, onReceive: accountStore.importProfile }),
+  )
+  step.value = isReceived ? 'done' : 'start'
 }
 
-async function request() {
-  keyPair = await createKeyPair()
-  send({
-    type: 'transfer:request',
-    publicKey: await exportPublicKey(keyPair),
-    hasSecret: Boolean(secret),
-  })
-}
-
-async function save() {
-  if (!keyPair) return
-  step.value = 'saving'
-  try {
-    const key = await deriveSharedKey({ keyPair, peerPublicKey: senderKey, secret })
-    await mergeIntoDevice(parseSnapshot(await openText({ text: chunks.join(''), key })))
-    send({ type: 'transfer:ack', ok: true })
-    step.value = 'done'
-    leave()
-  } catch {
-    send({ type: 'transfer:ack', ok: false })
-    stop('The progress that arrived could not be read. Try again.')
+async function restoreBackup(files: FileList | null) {
+  const file = files?.[0]
+  if (!file) {
+    return
   }
-}
-
-function retry() {
-  errorText.value = ''
-  step.value = 'start'
-}
-
-function chooseFile() {
-  fileInputRef.value?.click()
-}
-
-async function restoreBackup(event: Event) {
-  const input = event.target
-  if (!(input instanceof HTMLInputElement)) return
-  const file = input.files?.[0]
-  if (!file) return
   try {
-    await mergeIntoDevice(parseSnapshot(await file.text()))
+    await accountStore.importProfile(await file.text())
     step.value = 'done'
   } catch {
     errorText.value = 'This file is not a Practice Language backup.'
   }
 }
 
+function chooseBackup() {
+  backupPicker.open()
+}
+
 function finish() {
   emit('finished')
 }
 
-onMounted(() => {
-  secret = new URLSearchParams(window.location.hash.slice(1)).get('secret') ?? ''
-  if (secret) connect()
-})
+backupPicker.onChange(restoreBackup)
 
-onBeforeUnmount(leave)
+onMounted(connect)
 </script>
 
 <template>
-  <div class="flex flex-1 flex-col gap-6">
-    <template v-if="errorText">
-      <SyncStatusMessage icon="lucide:unplug" :text="errorText" />
-      <footer class="flex justify-end">
-        <UiButton variant="primary" @click="retry">Try again</UiButton>
-      </footer>
-    </template>
+  <SyncStatus v-if="errorText" icon="lucide:unplug" :text="errorText">
+    <UiButton variant="primary" @click="cancel">Try again</UiButton>
+  </SyncStatus>
 
-    <form
-      v-else-if="step === 'start'"
-      class="flex flex-1 flex-col gap-6"
-      @submit.prevent="connect"
-    >
-      <div class="flex flex-1 flex-col items-center justify-center gap-4 text-center">
-        <label :for="codeId" class="max-w-[34ch] text-(--ink-secondary)">
-          Choose Send on the other device, then type the code it shows
-        </label>
-        <input
-          :id="codeId"
-          v-model="code"
-          type="text"
-          :maxlength="SYNC_LIMITS.codeLength"
-          autocomplete="off"
-          autocapitalize="characters"
-          spellcheck="false"
-          class="field min-h-16 w-full max-w-72 px-4 text-center font-mono text-3xl tracking-widest uppercase"
-        />
-      </div>
-      <footer class="flex flex-wrap items-center justify-between gap-3">
-        <UiButton @click="chooseFile">Restore a backup file</UiButton>
-        <UiButton variant="primary" type="submit" :disabled="!canConnect">Connect</UiButton>
-      </footer>
+  <form
+    v-else-if="step === 'start'"
+    class="flex animate-appear flex-col gap-8"
+    @submit.prevent="connect"
+  >
+    <div class="flex flex-col gap-3">
+      <label :for="codeId" class="text-(--ink-secondary)">
+        Choose Send on the other device, then type the code it shows
+      </label>
       <input
-        ref="fileInput"
-        type="file"
-        accept="application/json,.json"
-        class="hidden"
-        aria-label="Backup file"
-        @change="restoreBackup"
+        :id="codeId"
+        v-model="typedCode"
+        type="text"
+        maxlength="9"
+        autocomplete="off"
+        autocapitalize="characters"
+        spellcheck="false"
+        class="field min-h-16 w-full px-4 font-mono text-3xl tracking-wider uppercase"
       />
-    </form>
+    </div>
+    <footer class="flex flex-wrap items-center justify-between gap-3">
+      <UiButton @click="chooseBackup">Restore a backup file</UiButton>
+      <UiButton variant="primary" type="submit" :disabled="!canConnect">Connect</UiButton>
+    </footer>
+  </form>
 
-    <SyncStatusMessage
-      v-else-if="step === 'waiting'"
-      icon="lucide:smartphone"
-      text="Now choose Send on the other device."
-    />
-    <SyncStatusMessage v-else-if="step === 'saving'" icon="lucide:arrow-down" text="Saving…" />
+  <SyncStatus
+    v-else-if="step === 'waiting'"
+    icon="lucide:smartphone"
+    text="Now choose Send on the other device."
+  />
 
-    <template v-else>
-      <SyncStatusMessage
-        icon="lucide:check"
-        text="Done. Your progress is combined on this device."
-      />
-      <footer class="flex justify-end">
-        <UiButton variant="primary" @click="finish">Done</UiButton>
-      </footer>
-    </template>
-  </div>
+  <SyncStatus
+    v-else
+    icon="lucide:check"
+    text="Done. Your progress is combined on this device."
+  >
+    <UiButton variant="primary" @click="finish">Done</UiButton>
+  </SyncStatus>
 </template>

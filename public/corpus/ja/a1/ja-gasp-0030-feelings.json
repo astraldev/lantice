@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0030-feelings",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "いろんな気持ち",
   "sourceTitle": "Feelings",
   "summary": "My heart feels a lot of things.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 74,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "My heart feels a lot of things.",
       "targetText": "私の心はいろんなことを感じるよ。",
       "tokens": [
@@ -56,7 +59,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I feel happy when my granny tells us stories in the evening.",
       "targetText": "夕暮れ時、おばあちゃんがみんなにお話をしてくれるときは、嬉しい気持ちになる。",
       "tokens": [
@@ -139,7 +141,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I feel silly when I play with my friend.",
       "targetText": "お友達と遊んでるときは、おおはしゃぎ。",
       "tokens": [
@@ -201,7 +202,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I feel bad when my dad says he does not have money.",
       "targetText": "お金がないんだよってお父さんが言ったときは、辛くなる。",
       "tokens": [
@@ -267,7 +267,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I feel loved when my mom gives me a hug.",
       "targetText": "お母さんが抱きしめてくれるとき、大切に思ってくれてるんだなってわかるの。",
       "tokens": [
@@ -355,11 +354,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 74,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

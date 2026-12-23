@@ -1,15 +1,20 @@
 {
   "id": "fr-le-diner-de-la-discorde",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B2",
   "title": "Le dîner de la discorde",
   "sourceTitle": "Le dîner de la discorde",
+  "summary": "A wine choice at a family dinner in a bourgeois Parisian home escalates into a confrontation about an old betrayal.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/le-diner-de-la-discorde"
+  },
+  "dir": "ltr",
+  "wordCount": 344,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Sunday dinner at the Montforts' was an institution. Every week, the family gathered around a mahogany table in the sixteenth arrondissement.",
       "targetText": "Le dîner du dimanche chez les Montfort était une institution. Chaque semaine, la famille se réunissait autour d'une table d'acajou dans le seizième arrondissement.",
       "tokens": [
@@ -119,7 +124,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "That Sunday, Clara arrived first, as always. Her mother arranged the silverware with surgical precision. Her father read Le Figaro in his armchair.",
       "targetText": "Ce dimanche-là, Clara arriva la première, comme toujours. Sa mère disposait les couverts avec une précision chirurgicale. Son père lisait Le Figaro dans son fauteuil.",
       "tokens": [
@@ -232,7 +236,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Her brother, Antoine, walked in with a bottle under his arm. He had chosen a Saint-Émilion grand cru, a wine their father particularly cherished. But the label bore the name of an estate Clara knew well.",
       "targetText": "Son frère, Antoine, entra avec une bouteille sous le bras. Il avait choisi un saint-émilion grand cru, un vin que leur père affectionnait particulièrement. Mais l'étiquette portait le nom d'un domaine que Clara connaissait bien.",
       "tokens": [
@@ -390,7 +393,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "When Antoine placed the bottle on the table, silence fell. The father looked up from his newspaper. The mother stopped arranging the silverware. Clara felt the floor give way beneath her.",
       "targetText": "Quand Antoine posa la bouteille sur la table, le silence se fit. Le père leva les yeux de son journal. La mère cessa de disposer les couverts. Clara sentit le sol se dérober sous elle.",
       "tokens": [
@@ -544,7 +546,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The estate in question belonged to Hélène, their father's former business partner. She had left the family business under conditions that no one ever mentioned openly.",
       "targetText": "Le domaine en question appartenait à Hélène, l'ancienne associée de leur père. Elle avait quitté l'entreprise familiale dans des conditions que personne n'évoquait jamais ouvertement.",
       "tokens": [
@@ -659,7 +660,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "For twenty years, no one had uttered that name at the table. That evening, a simple wine had brought it back to the surface. Clara glared at her brother.",
       "targetText": "Pendant vingt ans, personne n'avait prononcé ce nom à table. Ce soir-là, un simple vin l'avait ramené à la surface. Clara fusilla son frère du regard.",
       "tokens": [
@@ -778,7 +778,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Antoine broke the silence with a falsely light tone. \"It's an excellent vintage. I thought it would please everyone.\"",
       "targetText": "Antoine brisa le silence d'un ton faussement léger. « C'est un excellent millésime. Je me suis dit que cela ferait plaisir à tout le monde. »",
       "tokens": [
@@ -887,7 +886,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "\"You know very well what you're doing,\" Clara replied, her voice trembling with contained anger. \"This bottle is not a coincidence.\"",
       "targetText": "« Tu sais très bien ce que tu fais, » répondit Clara, la voix tremblante de colère contenue. « Cette bouteille n'est pas un hasard. »",
       "tokens": [
@@ -991,7 +989,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The father put down his newspaper. He looked at his two children, then at the bottle. \"We're not going to ruin a dinner over a wine,\" he said. But the tension in his voice betrayed his words.",
       "targetText": "Le père reposa son journal. Il regarda ses deux enfants, puis la bouteille. « Nous n'allons pas gâcher un dîner pour un vin, » dit-il. Mais la tension dans sa voix trahissait ses paroles.",
       "tokens": [
@@ -1137,7 +1134,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Dinner unfolded in an electric atmosphere. Each bite seemed to weigh heavily. The mother changed the subject three times, without success. The wine sat on the table, opened but untouched in the glasses.",
       "targetText": "Le dîner se déroula dans une atmosphère électrique. Chaque bouchée semblait peser. La mère changea de sujet trois fois, sans succès. Le vin restait sur la table, ouvert mais intact dans les verres.",
       "tokens": [
@@ -1284,7 +1280,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "As they left, Clara grabbed Antoine by the arm in the hallway. “Why today? Why this wine?” He looked at her for a long moment. “Because it's time this story came out, Clara. Don't you think?”",
       "targetText": "En partant, Clara attrapa Antoine par le bras dans l'entrée. « Pourquoi aujourd'hui ? Pourquoi ce vin ? » Il la regarda longuement. « Parce qu'il est temps que cette histoire sorte, Clara. Tu ne crois pas ? »",
       "tokens": [
@@ -1432,7 +1427,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Clara didn't answer. She walked down the stairs thinking about all those years of silence, the dinners where everyone pretended not to know what everyone knew. Maybe Antoine was right.",
       "targetText": "Clara ne répondit pas. Elle descendit l'escalier en pensant à toutes ces années de silence, aux dîners où l'on feignait d'ignorer ce que tout le monde savait. Peut-être qu'Antoine avait raison.",
       "tokens": [
@@ -1570,28 +1564,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 344,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/le-diner-de-la-discorde"
-  },
-  "summary": "A wine choice at a family dinner in a bourgeois Parisian home escalates into a confrontation about an old betrayal.",
-  "readingMinutes": 3,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

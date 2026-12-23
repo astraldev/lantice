@@ -1,15 +1,20 @@
 {
   "id": "es-la-cola-en-el-banco",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B1",
   "title": "La cola en el banco",
   "sourceTitle": "La cola en el banco",
+  "summary": "Ana joins a long bank queue in Madrid and overhears a conversation that changes her rushed morning into something unexpected.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-cola-en-el-banco"
+  },
+  "dir": "ltr",
+  "wordCount": 214,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Ana placed herself at the end of the line and sighed. It was ten in the morning and the bank was full.",
       "targetText": "Ana se colocó al final de la cola y suspiró. Eran las diez de la mañana y el banco estaba lleno.",
       "tokens": [
@@ -104,7 +109,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "There was only one teller window open and the lady with number 34 was arguing about her pension change with the teller.",
       "targetText": "Solo había una ventanilla abierta y la señora del número 34 discutía el cambio de su pensión con la cajera.",
       "tokens": [
@@ -195,7 +199,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The wait grew longer when the ticket machine jammed and the receptionist had to restart it.",
       "targetText": "La espera se hizo más larga cuando la máquina de números se atascó y el recepcionista tuvo que reiniciarla.",
       "tokens": [
@@ -282,7 +285,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Ana looked at her watch and calculated that she would be late for her doctor's appointment. 'What a morning,' she murmured.",
       "targetText": "Ana miró el reloj y calculó que llegaría tarde a su cita del médico. «Qué mañana», murmuró.",
       "tokens": [
@@ -363,7 +365,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Behind her, an elderly man commented that before, the bank opened half an hour earlier and that there were never so many lines.",
       "targetText": "Detrás de ella, un hombre mayor comentó que antes el banco abría media hora antes y que nunca había tantas colas.",
       "tokens": [
@@ -457,7 +458,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Ana nodded without looking at him. She thought about calling the doctor to let them know about the delay, but her phone indicated a low battery.",
       "targetText": "Ana asintió sin mirarlo. Pensó en llamar al médico para avisar del retraso, pero el móvil le indicaba batería baja.",
       "tokens": [
@@ -549,7 +549,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "A young man with headphones complained loudly that the bank needed more staff, and several people nodded.",
       "targetText": "Un joven con auriculares se quejó en voz alta de que el banco necesitaba más personal, y varias personas asintieron.",
       "tokens": [
@@ -639,7 +638,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Ana was about to leave the line when she heard the elderly lady in front dial a number on her mobile and start speaking quietly.",
       "targetText": "Ana ya iba a salirse de la cola cuando oyó que la señora mayor, que estaba delante, marcó un número en su móvil y empezó a hablar en voz baja.",
       "tokens": [
@@ -771,7 +769,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "'Don't worry, dear, I got the money. You don't need to come running,' said the lady with a tired but calm voice.",
       "targetText": "«No te preocupes, hija, ya conseguí el dinero. No hace falta que vengas corriendo», dijo la señora con una voz cansada pero tranquila.",
       "tokens": [
@@ -877,7 +874,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Ana felt a lump in her throat. The lady hung up and Ana, instead of leaving, offered her spot in line.",
       "targetText": "Ana sintió un nudo en la garganta. La señora colgó y Ana, en lugar de salirse, le ofreció su sitio en la cola.",
       "tokens": [
@@ -980,22 +976,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 214,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-cola-en-el-banco"
-  },
-  "summary": "Ana joins a long bank queue in Madrid and overhears a conversation that changes her rushed morning into something unexpected.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

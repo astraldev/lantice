@@ -11,6 +11,7 @@ export default defineConfig({
     'no-console': 'warn',
     'no-debugger': 'error',
     eqeqeq: 'error',
+    curly: 'error',
   },
   overrides: [
     {

@@ -1,15 +1,20 @@
 {
   "id": "fr-le-musee-rodin-en-octobre",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B1",
   "title": "Le musée Rodin en octobre",
   "sourceTitle": "Le musée Rodin en octobre",
+  "summary": "Sara visits on a grey Tuesday, copies one line from a cartel beside Le Penseur, and leaves believing marble can still argue gently.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/le-musee-rodin-en-octobre"
+  },
+  "dir": "ltr",
+  "wordCount": 183,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Sara had booked her visit for a rainy Tuesday because she hated queuing when sunny days drew too many people.",
       "targetText": "Sara avait réservé sa visite un mardi pluvieux parce qu'elle détestait faire la queue quand le soleil attirait trop de monde.",
       "tokens": [
@@ -103,7 +108,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "A fine drizzle glued fallen leaves to the cobblestones near the Rodin Museum wall; she clutched a grey umbrella and a brand-new notebook.",
       "targetText": "Une bruine fine collait les feuilles mortes aux pavés près du mur du musée Rodin ; elle serrait un parapluie gris et un carnet flambant neuf.",
       "tokens": [
@@ -216,7 +220,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Inside, the marble felt almost warm under her fingers brushing a sculpted hand, as if ancient gestures could warm the winter before November even arrived.",
       "targetText": "À l'intérieur, le marbre semblait encore tiède sous ses doigts effleurant une main sculptée, comme si les gestes anciens pouvaient réchauffer l'hiver avant même novembre.",
       "tokens": [
@@ -330,7 +333,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "She slowly read the bilingual plaques until she found a phrase about the patience of the material—modest words amidst the rush of hurried visits.",
       "targetText": "Elle lisait lentement les cartels bilingues jusqu'à ce qu'elle trouve une phrase sur la patience du matériau—des mots modestes face au tumulte des visites pressées.",
       "tokens": [
@@ -447,7 +449,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "In the damp garden, a few children ran around the Thinker, but she simply noted the phrase before closing her notebook.",
       "targetText": "Dans le jardin humide, quelques enfants couraient autour du Penseur, mais elle s'est contentée de noter la phrase avant de fermer son carnet.",
       "tokens": [
@@ -551,7 +552,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "As she left, she bought no postcards: she preferred to keep three blurry images in her mind rather than a perfect file.",
       "targetText": "En sortant, elle n'a acheté aucune carte postale : elle préférait garder trois images floues en mémoire plutôt qu'un fichier parfait.",
       "tokens": [
@@ -645,7 +645,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "She returned home with wet feet, thinking that in Paris, some monuments still demand silence before the final photo.",
       "targetText": "Elle est rentrée les pieds mouillés en pensant qu'à Paris certains monuments demandent encore le silence avant la photo finale.",
       "tokens": [
@@ -735,7 +734,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "That evening, she reread the sentence and repeated it aloud. In this way, her visit continued in the quiet of her room.",
       "targetText": "Le soir, elle a relu la phrase et l'a répétée à voix haute. Sa visite continuait ainsi, dans le silence de sa chambre.",
       "tokens": [
@@ -838,28 +836,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 183,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/le-musee-rodin-en-octobre"
-  },
-  "summary": "Sara visits on a grey Tuesday, copies one line from a cartel beside Le Penseur, and leaves believing marble can still argue gently.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

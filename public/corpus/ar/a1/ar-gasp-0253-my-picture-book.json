@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0253-my-picture-book",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "قصتي المصورة",
   "sourceTitle": "My Picture Book",
   "summary": "A girl",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 4,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "A girl",
       "targetText": "فتاة",
       "tokens": [
@@ -23,7 +26,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "A bird",
       "targetText": "طير",
       "tokens": [
@@ -35,7 +37,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "A lion",
       "targetText": "أسد",
       "tokens": [
@@ -47,7 +48,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "A cat",
       "targetText": "قطة",
       "tokens": [
@@ -57,21 +57,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 4,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

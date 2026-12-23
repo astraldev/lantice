@@ -9,7 +9,6 @@ import {
   DialogTitle,
   DialogTrigger,
 } from 'reka-ui'
-import { shallowRef, watch } from 'vue'
 
 export interface SiteLink {
   /** Visible link text. */
@@ -33,20 +32,10 @@ export interface MobileMenuProps {
 }
 
 defineProps<MobileMenuProps>()
-
-const route = useRoute()
-const isOpen = shallowRef(false)
-
-watch(
-  () => route.fullPath,
-  () => {
-    isOpen.value = false
-  },
-)
 </script>
 
 <template>
-  <DialogRoot v-model:open="isOpen">
+  <DialogRoot>
     <DialogTrigger as-child>
       <UiButton variant="icon" aria-label="Open menu" button-class="-ml-3 sm:hidden">
         <Icon name="lucide:panel-left" class="size-[1.125rem]" aria-hidden="true" />
@@ -66,7 +55,9 @@ watch(
               <Icon name="lucide:panel-left" class="size-[1.125rem]" aria-hidden="true" />
             </UiButton>
           </DialogClose>
-          <SiteLogo />
+          <DialogClose as-child>
+            <SiteLogo />
+          </DialogClose>
         </div>
 
         <nav aria-label="Menu" class="flex flex-col">
@@ -76,16 +67,16 @@ watch(
             class="pt-3 last:mt-3 last:border-t last:border-(--border-subtle)"
           >
             <h2 class="px-3 py-1 text-sm font-medium text-(--ink-muted)">{{ group.label }}</h2>
-            <NuxtLink
-              v-for="link in group.links"
-              :key="link.to"
-              :to="link.to"
-              exact-active-class="bg-(--accent-primary-soft) text-(--accent-primary)"
-              class="flex min-h-11 items-center gap-3 rounded-lg px-3 text-[0.9375rem]"
-            >
-              <Icon :name="link.icon" class="size-4 shrink-0" aria-hidden="true" />
-              <span>{{ link.label }}</span>
-            </NuxtLink>
+            <DialogClose v-for="link in group.links" :key="link.to" as-child>
+              <NuxtLink
+                :to="link.to"
+                exact-active-class="bg-(--accent-primary-soft) text-(--accent-primary)"
+                class="flex min-h-11 items-center gap-3 rounded-lg px-3 text-[0.9375rem]"
+              >
+                <Icon :name="link.icon" class="size-4 shrink-0" aria-hidden="true" />
+                <span>{{ link.label }}</span>
+              </NuxtLink>
+            </DialogClose>
           </section>
         </nav>
       </DialogContent>

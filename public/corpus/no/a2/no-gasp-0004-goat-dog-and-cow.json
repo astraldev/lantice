@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0004-goat-dog-and-cow",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Geit, Hund og Ku",
   "sourceTitle": "Goat, Dog, and Cow",
   "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 149,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
       "targetText": "Geit, Hund og Ku var gode venner. En dag dro de på tur med en buss.",
       "tokens": [
@@ -86,7 +89,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "When they reached the end of their journey, the driver asked them to pay their fares. Cow paid her fare.",
       "targetText": "Da de kom fram, ba sjåføren dem om å betale for billetten sin. Ku betalte for sin billett.",
       "tokens": [
@@ -169,7 +171,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Dog paid a bit extra, because he did not have the correct money.",
       "targetText": "Hund betalte litt ekstra fordi han ikke hadde akkurat med penger.",
       "tokens": [
@@ -222,7 +223,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The driver was about to give Dog his change when Goat ran away without paying anything.",
       "targetText": "Sjåføren skulle akkurat til å gi Hund vekslepengene, da Geit stakk av uten å betale.",
       "tokens": [
@@ -292,7 +292,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The driver was very annoyed. He drove away without giving Dog his change.",
       "targetText": "Sjåføren ble veldig sur. Han kjørte av gårde uten å gi vekslepengene tilbake til Hund.",
       "tokens": [
@@ -362,7 +361,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "That is why, even today, Dog runs towards a car to peep inside and find the driver who owes him his change.",
       "targetText": "Det er derfor Hund, selv i dag, løper mot biler for å sjekke om han ser sjåføren som skylder ham vekslepenger.",
       "tokens": [
@@ -457,7 +455,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Goat runs away from the sound of a car. She is afraid she will be arrested for not paying her fare.",
       "targetText": "Geit stikker når hun hører lyden av en bil. Hun er redd for at hun vil bli arrestert for ikke å ha betalt for billetten.",
       "tokens": [
@@ -567,7 +564,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "And Cow is not bothered when a car is coming. Cow takes her time crossing the road because she knows she paid her fare in full.",
       "targetText": "Og Ku bryr seg ikke når det kommer en bil. Ku bruker god tid når hun krysser veien fordi hun vet at hun betalte for hele billetten sin.",
       "tokens": [
@@ -687,16 +683,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 149,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

@@ -35,18 +35,18 @@
 :root {
   color-scheme: light dark;
 
-  --surface-page: light-dark(oklch(98.2% 0.005 260), oklch(13.5% 0.012 255));
-  --surface-subtle: light-dark(oklch(94% 0.01 260), oklch(20% 0.016 255));
+  --surface-page: light-dark(oklch(100% 0 0), oklch(13.5% 0.012 255));
+  --surface-subtle: light-dark(oklch(95% 0.008 260), oklch(20% 0.016 255));
   --surface-elevated: light-dark(oklch(100% 0 0), oklch(17% 0.014 255));
-  --border-subtle: light-dark(oklch(89% 0.012 260), oklch(28% 0.018 258));
-  --border-strong: light-dark(oklch(76% 0.02 260), oklch(44% 0.024 260));
+  --border-subtle: light-dark(oklch(87% 0.014 260), oklch(28% 0.018 258));
+  --border-strong: light-dark(oklch(62% 0.025 260), oklch(44% 0.024 260));
   --ink-primary: light-dark(oklch(22% 0.016 250), oklch(94.5% 0.006 250));
-  --ink-secondary: light-dark(oklch(44% 0.014 255), oklch(76% 0.01 255));
-  --ink-muted: light-dark(oklch(50% 0.012 255), oklch(68% 0.01 255));
+  --ink-secondary: light-dark(oklch(40% 0.016 255), oklch(76% 0.01 255));
+  --ink-muted: light-dark(oklch(46% 0.014 255), oklch(68% 0.01 255));
 
   --accent-primary: light-dark(oklch(49% 0.16 266), oklch(72% 0.145 268));
   --accent-primary-hover: light-dark(oklch(43% 0.155 266), oklch(78% 0.12 268));
-  --accent-primary-soft: light-dark(oklch(94.5% 0.025 266), oklch(25% 0.045 268));
+  --accent-primary-soft: light-dark(oklch(94% 0.03 266), oklch(25% 0.045 268));
   --accent-ink: light-dark(oklch(99% 0.005 266), oklch(16% 0.02 268));
   /* The footer band reads this name. */
   --accent-secondary: var(--accent-primary);
@@ -124,6 +124,18 @@ body {
   color: var(--ink-primary);
 }
 
+/* The end of a filled bar breaks up into 2px blocks: solid, then half, then a quarter. */
+@utility dither-end-mask {
+  --half: conic-gradient(black 25%, transparent 0 50%, black 0 75%, transparent 0);
+  --quarter: conic-gradient(black 25%, transparent 0);
+  mask:
+    linear-gradient(black, black) left / calc(100% - 20px) 100% no-repeat,
+    var(--half) right 8px top / 4px 4px repeat-y,
+    var(--half) right 12px top / 4px 4px repeat-y,
+    var(--half) right 16px top / 4px 4px repeat-y,
+    var(--quarter) right top / 4px 4px;
+}
+
 @utility dither-fade-mask {
   mask-image: linear-gradient(to bottom, transparent 0%, black 55%, black 100%);
 }
@@ -180,5 +192,11 @@ body {
   &::-moz-progress-bar {
     border-radius: 999px;
     background-color: var(--accent-primary);
+  }
+  &:not([value='100'])::-webkit-progress-value {
+    @apply dither-end-mask;
+  }
+  &:not([value='100'])::-moz-progress-bar {
+    @apply dither-end-mask;
   }
 }

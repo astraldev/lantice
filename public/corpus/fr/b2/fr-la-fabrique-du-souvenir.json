@@ -1,15 +1,20 @@
 {
   "id": "fr-la-fabrique-du-souvenir",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B2",
   "title": "La fabrique du souvenir",
   "sourceTitle": "La fabrique du souvenir",
+  "summary": "A granddaughter discovers that her grandmother's paintings in a Montmartre workshop hide a coded family history spanning two generations.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/la-fabrique-du-souvenir"
+  },
+  "dir": "ltr",
+  "wordCount": 300,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "In her grandmother's studio, in the heart of Montmartre, Emma discovered a world she had never tried to understand. Canvases were stacked against the walls, some finished, others barely begun.",
       "targetText": "Dans l'atelier de sa grand-mère, au cœur de Montmartre, Emma découvrit un univers qu'elle n'avait jamais cherché à comprendre. Des toiles s'empilaient contre les murs, certaines achevées, d'autres à peine commencées.",
       "tokens": [
@@ -153,7 +158,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Her grandmother, Marguerite, had been a painter for sixty years. Her works adorned a few galleries in the neighborhood, but no one had ever really studied them.",
       "targetText": "Sa grand-mère, Marguerite, était peintre depuis soixante ans. Ses œuvres ornaient quelques galeries du quartier, mais personne ne les avait jamais vraiment étudiées.",
       "tokens": [
@@ -258,7 +262,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "While tidying the studio after Marguerite's passing, Emma noticed a strange detail. Each canvas carried clues: a street name carved into the frame, a tiny date under a tree, an initial in a corner of sky.",
       "targetText": "En rangeant l'atelier après le décès de Marguerite, Emma remarqua un détail étrange. Chaque toile portait des indices : un nom de rue gravé dans le cadre, une date minuscule sous un arbre, une initiale dans un coin de ciel.",
       "tokens": [
@@ -431,7 +434,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Emma set out to decipher them. She arranged the canvases in chronological order of the hidden dates. A narrative emerged: a story of exile, a child left behind, a promise of return never kept.",
       "targetText": "Emma entreprit de les décrypter. Elle disposa les toiles par ordre chronologique des dates cachées. Un récit émergea : une histoire d'exil, un enfant laissé derrière, une promesse de retour jamais tenue.",
       "tokens": [
@@ -570,7 +572,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She understood that her grandmother had never stopped painting the same story: that of her twin brother, lost during the war, whose trace she had never found.",
       "targetText": "Elle comprit que sa grand-mère n'avait jamais cessé de peindre la même histoire : celle de son frère jumeau, perdu pendant la guerre, dont elle n'avait jamais retrouvé la trace.",
       "tokens": [
@@ -700,7 +701,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Why encode her story in paintings instead of simply telling it? Emma spent hours searching for an answer. Then she found a letter in the easel drawer.",
       "targetText": "Pourquoi coder son histoire dans des tableaux au lieu de la raconter simplement ? Emma passa des heures à chercher une réponse. Puis elle trouva une lettre dans le tiroir du chevalet.",
       "tokens": [
@@ -836,7 +836,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The letter, written in 1944, explained everything: Marguerite had promised her brother to tell their story if he never returned. The paintings were her testimony.",
       "targetText": "La lettre, écrite en 1944, expliquait tout : Marguerite avait promis à son frère de raconter leur histoire s'il ne revenait pas. Les tableaux étaient son témoignage.",
       "tokens": [
@@ -954,7 +953,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Emma felt the weight of more than eighty years of silence. Her grandmother had never spoken of this story. She had painted it, day after day, canvas after canvas.",
       "targetText": "Emma se sentit traversée par le poids de ce silence de plus de quatre-vingts ans. Sa grand-mère n'avait jamais parlé de cette histoire. Elle l'avait peinte, jour après jour, toile après toile.",
       "tokens": [
@@ -1099,7 +1097,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "She decided to continue her grandmother's work. She organized an exhibition: The Memory Factory. Marguerite's canvases were shown in the order of their secret code.",
       "targetText": "Elle décida de continuer le travail de sa grand-mère. Elle organisa une exposition : La Fabrique du souvenir. Les toiles de Marguerite y furent montrées dans l'ordre de leur code secret.",
       "tokens": [
@@ -1233,7 +1230,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Visitors saw landscapes of Montmartre. But Emma, for her part, finally saw the story no one had known how to read. Sometimes, silence is the highest form of memory.",
       "targetText": "Les visiteurs voyaient des paysages de Montmartre. Mais Emma, elle, voyait enfin l'histoire que personne n'avait su lire. Parfois, le silence est la plus haute forme de mémoire.",
       "tokens": [
@@ -1359,28 +1355,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 300,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/la-fabrique-du-souvenir"
-  },
-  "summary": "A granddaughter discovers that her grandmother's paintings in a Montmartre workshop hide a coded family history spanning two generations.",
-  "readingMinutes": 3,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

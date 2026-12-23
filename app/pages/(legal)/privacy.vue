@@ -22,9 +22,9 @@ const SECTIONS: LegalSection[] = [
     id: 'device-transfer',
     heading: 'Device-to-device transfer',
     paragraphs: [
-      'When you choose to transfer progress between two of your own devices, both browsers connect temporarily to a short-lived pairing room over a stateless WebSocket relay.',
-      'The relay forwards packets directly between the two connected peers while the room is open and discards the room as soon as either device disconnects or the session expires. No copy of your progress is written to disk or retained on any server.',
-      'Your progress is encrypted on the sending device with a key made for that one transfer. The relay passes the encrypted data along and does not hold the key.',
+      'When you sync two of your own devices, they connect directly to each other and your progress travels between them encrypted. It never passes through our server.',
+      'Our server only introduces the two devices. It passes on encrypted connection details, cannot read them, and stores nothing.',
+      'To find a route between the devices, your browser asks public address servers run by Google and Cloudflare. They see your IP address, but not your code or your progress.',
     ],
   },
   {
@@ -33,14 +33,14 @@ const SECTIONS: LegalSection[] = [
     paragraphs: [
       'Static pages, story bundles, and fonts are delivered by our web host and Google Fonts (for the Geom typeface). Standard HTTP server logs on those infrastructure providers may record your IP address, user agent, and requested URL for routine delivery and abuse prevention.',
       'Story datasets are bundled as static files and never send your typed translations to third-party language APIs.',
-      'When you look up a word in the dictionary, our server requests that word from Wiktionary and keeps the public definition for up to a week. Wiktionary does not receive your IP address, profile, or progress.',
+      'When you look up a word in the dictionary, our server requests that word from the Free Dictionary API, which serves Wiktionary, and keeps the public answer for up to a week. The API does not receive your IP address, profile, or progress.',
     ],
   },
   {
     id: 'deleting-data',
     heading: 'Deleting your data',
     paragraphs: [
-      'You control your data directly on your device. Visit your Profile page and select "Delete profile" to erase your account, session history, and skipped words from IndexedDB immediately.',
+      'You control your data directly on your device. Open Settings and select "Delete profile" to erase your account, session history, and skipped words from IndexedDB immediately.',
       'You can also clear site data for this domain at any time through your browser settings.',
     ],
   },

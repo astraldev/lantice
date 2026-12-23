@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0141-chicken-and-millipede",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "B1",
   "title": "Høne og Tusenbein",
   "sourceTitle": "Chicken and Millipede",
   "summary": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
-  "readingMinutes": 2,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 256,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
       "targetText": "Høne og Tusenbein var venner. Men de likte alltid å konkurrere. En dag spilte de fotball for å se hvem som var den beste spilleren.",
       "tokens": [
@@ -122,7 +125,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
       "targetText": "De dro til fotballbanen og startet kampen. Høne var rask, men Tusenbein var raskere. Høne sparket langt, men Tusenbein sparket lengre. Høne ble surere og surere.",
       "tokens": [
@@ -240,7 +242,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken's turn to defend the goal.",
       "targetText": "De bestemte seg for å ha en straffekonkurranse. Først var Tusenbein keeper. Høne skåret bare ett mål. Så var det Hønes tur til å forsvare målet.",
       "tokens": [
@@ -356,7 +357,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals.",
       "targetText": "Tusenbein sparket ballen og skåret. Tusenbein driblet ballen og skåret. Tusenbein headet ballen og skåret. Fem mål skåret Tusenbein.",
       "tokens": [
@@ -444,7 +444,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss.",
       "targetText": "Høne ble sint fordi hun tapte. Hun var en veldig dårlig taper. Tusenbein begynte å le av vennen som lagde så mye oppstyr.",
       "tokens": [
@@ -547,7 +546,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Chicken was so angry that she opened her beak wide and swallowed the millipede.",
       "targetText": "Høne var så sint at hun åpnet nebbet og slukte Tusenbein.",
       "tokens": [
@@ -600,7 +598,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything. Mother Millipede was worried.",
       "targetText": "Da Høne gikk hjemover, møtte hun Mor Tusenbein. «Har du sett barnet mitt?» spurte Mor Tusenbein. Høne sa ikke noe. Mor Tusenbein ble urolig.",
       "tokens": [
@@ -711,7 +708,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Then Mother Millipede heard a tiny voice. \"Help me mom!\" cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken.",
       "targetText": "Så hørte Mor Tusenbein en svak stemme: «Mamma, hjelp meg!» Mor Tusenbein så seg rundt og lyttet spent. Lyden kom fra inni høna.",
       "tokens": [
@@ -817,7 +813,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.",
       "targetText": "Mor Tusenbein ropte: «Bruk det trikset du kan, barnet mitt!» Tusenbein kan lage en dårlig lukt og en sånn fæl smak. Høne kjente at hun ble dårlig.",
       "tokens": [
@@ -939,7 +934,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!",
       "targetText": "Høne kastet opp. Og svelget og spyttet. Så nøs og hostet hun. Og kastet opp. Tusenbeinet var ufyselig.",
       "tokens": [
@@ -1024,7 +1018,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.",
       "targetText": "Høne hostet til hun kastet opp tusenbeinet som var i magen. Mor Tusenbein og barnet hennes klatret opp i et tre for å gjemme seg.",
       "tokens": [
@@ -1134,7 +1127,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "From that time, chickens and millipedes were enemies.",
       "targetText": "Siden den gang har høner og tusenbein vært fiender.",
       "tokens": [
@@ -1177,16 +1169,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 256,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

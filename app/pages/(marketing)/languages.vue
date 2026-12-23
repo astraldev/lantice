@@ -3,25 +3,27 @@ import { computed } from 'vue'
 import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 
 import { useCorpusManifest } from '~/composables/useCorpus'
+import { useCourseStore } from '~/stores/practice/course'
 
+const courseStore = useCourseStore()
 const { data: manifest } = await useCorpusManifest()
 
-const languages = computed(() => {
-  const counts = new Map(
-    manifest.value.languages.map((entry) => [entry.code, entry.storyCount]),
-  )
-  return SUPPORTED_LANGUAGES.filter((entry) => entry.available).map((entry) => {
-    const count = counts.get(entry.code) ?? 0
+const languages = computed(() =>
+  SUPPORTED_LANGUAGES.map((entry) => {
+    const available = manifest.value.languages.find((item) => item.code === entry.code)
+    const levels = available?.levels.map((item) => item.level) ?? []
     return {
-      ...entry,
-      path: `/onboarding?lang=${entry.code}&step=3`,
-      levelRange: `${entry.levels[0]} to ${entry.levels.at(-1)}`,
-      countLabel: count > 0 ? `${count} stories` : '',
+      language: entry,
+      levelRange: `${levels[0]} to ${levels.at(-1)}`,
+      storyCount: available?.storyCount ?? 0,
     }
-  })
-})
-
+  }),
+)
 const sources = computed(() => manifest.value.sources)
+
+function pick(code: string) {
+  courseStore.course.language = code
+}
 
 useSeoMeta({
   title: 'Languages',
@@ -34,23 +36,17 @@ useSeoMeta({
     <SitePageHeader title="Languages" />
 
     <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
-      <li v-for="item in languages" :key="item.code">
+      <li v-for="item in languages" :key="item.language.code">
         <NuxtLink
-          :to="item.path"
-          class="flex h-full flex-col items-center gap-4 panel px-3 py-7 text-center transition-colors hover:border-(--accent-primary)"
+          to="/onboarding?step=3"
+          class="block h-full overflow-hidden panel transition-colors hover:border-(--accent-primary)"
+          @click="pick(item.language.code)"
         >
-          <span
-            class="flex size-16 items-center justify-center rounded-full bg-(--accent-primary-soft) text-2xl font-medium text-(--accent-primary)"
-            :lang="item.code"
-            aria-hidden="true"
-          >
-            {{ item.monogram }}
-          </span>
-          <span class="flex flex-col">
-            <span class="text-lg font-medium" :lang="item.code">{{ item.nativeName }}</span>
-            <span class="text-(--ink-secondary)">{{ item.name }}, {{ item.levelRange }}</span>
-            <span class="min-h-6 text-(--ink-secondary)">{{ item.countLabel }}</span>
-          </span>
+          <LanguageCardFace :language="item.language">
+            <span class="text-(--ink-secondary)">
+              {{ item.levelRange }}, {{ item.storyCount }} stories
+            </span>
+          </LanguageCardFace>
         </NuxtLink>
       </li>
     </ul>

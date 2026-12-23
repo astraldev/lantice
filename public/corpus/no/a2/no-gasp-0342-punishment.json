@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0342-punishment",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Straff",
   "sourceTitle": "Punishment",
   "summary": "One day, mama got a lot of fruit.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 127,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "One day, mama got a lot of fruit.",
       "targetText": "En dag fikk mamma mye frukt.",
       "tokens": [
@@ -44,7 +47,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "\"When can we have some fruit?\" we ask. \"We will have the fruit tonight,\" says mama.",
       "targetText": "«Når kan vi få litt frukt?» spør vi. «Vi skal spise frukten i kveld», sier mamma.",
       "tokens": [
@@ -122,7 +124,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "My brother Rahim is greedy. He tastes all the fruit. He eats a lot of it.",
       "targetText": "Broren min Rahim er grådig. Han smaker på all frukten. Han spiser mye av den.",
       "tokens": [
@@ -193,7 +194,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "\"Look at what Rahim did!\" shouts my little brother. \"Rahim is naughty and selfish,\" I say.",
       "targetText": "«Se hva Rahim gjorde», roper lillebroren min. «Rahim er slem og egoistisk», sier jeg.",
       "tokens": [
@@ -263,7 +263,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Mother is angry with Rahim.",
       "targetText": "Mamma er sint på Rahim.",
       "tokens": [
@@ -292,7 +291,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "We are also angry with Rahim. But Rahim is not sorry.",
       "targetText": "Vi er også sinte på Rahim. Men Rahim er ikke lei seg.",
       "tokens": [
@@ -350,7 +348,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "\"Aren't you going to punish Rahim?\" asks little brother.",
       "targetText": "«Skal du ikke straffe Rahim?» spør lillebror.",
       "tokens": [
@@ -389,7 +386,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "\"Rahim, soon you will be sorry,\" warns mama.",
       "targetText": "«Rahim, du kommer til å angre snart», advarer mamma.",
       "tokens": [
@@ -437,7 +433,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Rahim starts to feel sick.",
       "targetText": "Rahim begynner å føle seg uvel.",
       "tokens": [
@@ -470,7 +465,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "\"My tummy is so sore,\" whispers Rahim.",
       "targetText": "«Jeg har så vondt i magen», hvisker Rahim.",
       "tokens": [
@@ -513,7 +507,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Mama knew this would happen. The fruit is punishing Rahim!",
       "targetText": "Mamma visste at dette ville skje. Frukten straffer Rahim!",
       "tokens": [
@@ -559,7 +552,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Later, Rahim says sorry to us. \"I will never be so greedy again,\" he promises. And we all believe him.",
       "targetText": "Senere sier Rahim unnskyld til oss. «Jeg skal aldri være så grådig igjen», lover han. Vi tror ham alle sammen.",
       "tokens": [
@@ -650,16 +642,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 127,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

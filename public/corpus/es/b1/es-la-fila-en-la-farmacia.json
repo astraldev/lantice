@@ -1,15 +1,20 @@
 {
   "id": "es-la-fila-en-la-farmacia",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B1",
   "title": "La fila en la farmacia",
   "sourceTitle": "La fila en la farmacia",
+  "summary": "In Seville's pharmacy queue, Elena buys nasal spray while her mother on speaker and a stranger warn about the midday sun.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-fila-en-la-farmacia"
+  },
+  "dir": "ltr",
+  "wordCount": 182,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "At nine, Elena walks into the pharmacy on Plaza del Salvador; the air conditioning fights the heat that slips in whenever the door opens.",
       "targetText": "A las nueve, Elena entra en la farmacia de la Plaza del Salvador; el aire acondicionado pelea con el calor que entra cada vez que alguien abre la puerta de cristal.",
       "tokens": [
@@ -145,7 +150,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She takes number 27 and watches the screen: six people still ahead of her, plus a woman comparing prices with endless calm.",
       "targetText": "Coge el número 27 y mira la pantalla: delante de ella todavía hay seis turnos, una señora que consulta precios con calma infinita y un olor a mentol que llena el pasillo.",
       "tokens": [
@@ -284,7 +288,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "She needs a nasal spray because city dust dries her throat before the trip to Córdoba.",
       "targetText": "Necesita un spray nasal porque el polvo de la ciudad le seca la garganta antes del viaje a Córdoba.",
       "tokens": [
@@ -369,7 +372,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Her mother, on speakerphone, talks about Sunday in the village: “Bring fruit, love—your father never buys anything.”",
       "targetText": "Su madre, al altavoz, habla del domingo en el pueblo: «Trae fruta, hija, que tu padre no compra nada».",
       "tokens": [
@@ -461,7 +463,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The woman ahead smiles and says, “My granddaughter does the same—she always promises and never calls.”",
       "targetText": "La mujer de delante sonríe y comenta: «Mi nieta hace lo mismo; siempre promete y nunca llama».",
       "tokens": [
@@ -541,7 +542,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Elena lowers the volume a little, laughs in embarrassment, and explains that the heat gives her ear strain.",
       "targetText": "Elena baja un poco el volumen, ríe con vergüenza y explica que el calor le da sobrecarga en los oídos.",
       "tokens": [
@@ -632,7 +632,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "“Drink more water and stay out of the midday sun,” the stranger advises, as the queue moves one step forward.",
       "targetText": "«Beba más agua y no salga al sol del mediodía», recomienda la desconocida, mientras la cola avanza un paso.",
       "tokens": [
@@ -721,7 +720,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "When her turn comes, she asks for the spray, pays by phone, and tells her mother, “I’m on my way, Mum—save some shade for me.”",
       "targetText": "Cuando llega su turno, pide el spray, paga con el móvil y le dice a su madre: «Ya voy, mamá; guarda la sombra para mí».",
       "tokens": [
@@ -835,22 +833,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 182,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-fila-en-la-farmacia"
-  },
-  "summary": "In Seville's pharmacy queue, Elena buys nasal spray while her mother on speaker and a stranger warn about the midday sun.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "de-ein-besuch-beim-bauern",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A1",
   "title": "Ein Besuch beim Bauern",
   "sourceTitle": "Ein Besuch beim Bauern",
+  "summary": "A city child visits a Bavarian farm stand for the first time and must overcome her fear of a friendly cow to buy fresh milk.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/ein-besuch-beim-bauern"
+  },
+  "dir": "ltr",
+  "wordCount": 192,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "On Saturday Lina comes with her mom to a small stand. A friendly farmer sits behind a table full of apples and cheese.",
       "targetText": "Am Samstag kommt Lina mit ihrer Mama zu einem kleinen Stand. Ein freundlicher Bauer sitzt hinter einem Tisch voller Äpfel und Käse.",
       "tokens": [
@@ -109,7 +114,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Lina wants to buy fresh milk. The farmer smiles and says: \"Come, I'll show you my cows!\"",
       "targetText": "Lina möchte frische Milch kaufen. Der Bauer lächelt und sagt: „Komm, ich zeige dir meine Kühe!“",
       "tokens": [
@@ -188,7 +192,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Behind the stand stands a big cow with brown and white spots. The cow looks at Lina and goes \"Moo!\".",
       "targetText": "Hinter dem Stand steht eine große Kuh mit braunen und weißen Flecken. Die Kuh schaut Lina an und macht „Muh!“.",
       "tokens": [
@@ -282,7 +285,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Lina is a little scared and takes a step back. The farmer laughs quietly and says: \"No fear, she is very gentle.\"",
       "targetText": "Lina hat ein bisschen Angst und geht einen Schritt zurück. Der Bauer lacht leise und sagt: „Keine Angst, sie ist ganz sanft.“",
       "tokens": [
@@ -384,7 +386,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Lina takes a deep breath and takes a step forward. Slowly she reaches out her hand and the cow licks her fingers.",
       "targetText": "Lina atmet tief ein und macht einen Schritt nach vorne. Langsam streckt sie ihre Hand aus und die Kuh leckt ihre Finger.",
       "tokens": [
@@ -483,7 +484,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The cow has a warm, soft tongue. Lina has to laugh and turns to her mom. \"The cow likes me!\"",
       "targetText": "Die Kuh hat warme, weiche Zunge. Lina muss lachen und dreht sich zu ihrer Mama um. „Die Kuh mag mich!“",
       "tokens": [
@@ -578,7 +578,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The farmer nods and gives Lina a bottle of milk. \"The milk comes from this cow. Her name is Rosa.\"",
       "targetText": "Der Bauer nickt und gibt Lina eine Flasche Milch. „Die Milch kommt von dieser Kuh. Sie heißt Rosa.“",
       "tokens": [
@@ -666,7 +665,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Lina takes the milk, looks at Rosa and says: \"Thank you, Rosa!\" The cow blinks slowly with her eyes.",
       "targetText": "Lina nimmt die Milch, schaut Rosa an und sagt: „Danke, Rosa!“ Die Kuh blinzelt langsam mit den Augen.",
       "tokens": [
@@ -754,7 +752,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The farmer shows Lina three more chickens and a small pig. Lina counts: \"One, two, three, four!\"",
       "targetText": "Der Bauer zeigt Lina noch drei Hühner und ein kleines Schwein. Lina zählt: „Ein, zwei, drei, vier!“",
       "tokens": [
@@ -838,7 +835,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "On the way home Lina smiles the whole time. \"Mom, next week we'll visit Rosa again!\"",
       "targetText": "Auf dem Weg nach Hause lächelt Lina die ganze Zeit. „Mama, nächste Woche besuchen wir Rosa wieder!“",
       "tokens": [
@@ -916,19 +912,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 192,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/ein-besuch-beim-bauern"
-  },
-  "summary": "A city child visits a Bavarian farm stand for the first time and must overcome her fear of a friendly cow to buy fresh milk.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

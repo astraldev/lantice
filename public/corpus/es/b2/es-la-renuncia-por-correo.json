@@ -1,15 +1,20 @@
 {
   "id": "es-la-renuncia-por-correo",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B2",
   "title": "La renuncia por correo",
   "sourceTitle": "La renuncia por correo",
+  "summary": "After a bruising performance review, Marta drafts her resignation from a Barcelona office while voices still echo through the glass walls.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/la-renuncia-por-correo"
+  },
+  "dir": "ltr",
+  "wordCount": 242,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It was nearly seven when Marta stepped into her office on the Diagonal; the air smelled of reheated coffee, fresh printer ink, and rain tapping the glass walls.",
       "targetText": "Era casi las siete cuando Marta entró en el despacho de la Diagonal; el aire olía a café recalentado, a tinta fresca de la impresora y a lluvia que golpeaba los ventanales.",
       "tokens": [
@@ -149,7 +154,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Tuesday’s review was still open on her screen—red comments that seemed harsher every time she read them again.",
       "targetText": "La revisión del martes seguía abierta en la pantalla: comentarios en rojo que parecían más duros cada vez que los releía, como si alguien hubiera escrito el veredicto antes de escucharla.",
       "tokens": [
@@ -285,7 +289,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "As she shut the glass door, she could hear her boss raising his voice in the next room; behind that, someone laughed nervously, as if the hallway were a loudspeaker.",
       "targetText": "Mientras cerraba la puerta de cristal, oía a su jefe alzar la voz en la sala contigua; detrás, alguien reía con nerviosismo, como si el pasillo fuera un altavoz.",
       "tokens": [
@@ -414,7 +417,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "She opened her laptop and typed the subject line: “Voluntary resignation,” with hands that no longer trembled quite so much.",
       "targetText": "Abrió el portátil y escribió el asunto: «Renuncia voluntaria», con manos que ya no temblaban del todo.",
       "tokens": [
@@ -495,7 +497,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "“I wanted to thank you for my time on the team,” she wrote, even though what she wanted was never to sit through that meeting again.",
       "targetText": "«Quería agradecer el tiempo en el equipo», escribía, aunque lo que deseaba era no volver a repetir aquella reunión.",
       "tokens": [
@@ -583,7 +584,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "“I wish I could have spoken before you made the decision,” she added, testing a subjunctive that sounded like an old-fashioned letter.",
       "targetText": "«Ojalá hubiera podido hablar antes de que tomaran la decisión», añadió, probando un subjuntivo que sonaba a carta antigua.",
       "tokens": [
@@ -672,7 +672,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "She read every sentence again: if she sent the email, tomorrow she would no longer have the parking pass or the blue badge.",
       "targetText": "Releyó cada frase: si enviaba el correo, mañana ya no tendría llave del parking ni credencial azul.",
       "tokens": [
@@ -752,7 +751,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Outside, the Diagonal gleamed under a fine May rain; inside, the lift climbed with a tired hum that blended voices and distant announcements.",
       "targetText": "Fuera, la Diagonal brillaba bajo una lluvia fina de mayo; dentro, el ascensor subía con un zumbido cansado que mezclaba voces y anuncios lejanos.",
       "tokens": [
@@ -860,7 +858,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "She hit “send” as the clock struck six; the server took an endless second to confirm it.",
       "targetText": "Apretó «enviar» cuando el reloj marcaba las seis; el servidor tardó un segundo eterno en confirmarlo, y el borrador quedó vacío con la firma automática todavía pegada al pie.",
       "tokens": [
@@ -990,7 +987,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "She slid the laptop into her backpack, drew a deep breath, and left without waiting for a reply—like someone closing a chapter with no epilogue and no goodbye in the lift.",
       "targetText": "Guardó el portátil en la mochila, respiró hondo y salió sin esperar respuesta, como quien cierra un capítulo sin epílogo ni despedida en el ascensor.",
       "tokens": [
@@ -1099,22 +1095,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 242,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/la-renuncia-por-correo"
-  },
-  "summary": "After a bruising performance review, Marta drafts her resignation from a Barcelona office while voices still echo through the glass walls.",
-  "readingMinutes": 3,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

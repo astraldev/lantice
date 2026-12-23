@@ -1,15 +1,20 @@
 {
   "id": "es-una-tarde-en-la-biblioteca",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A2",
   "title": "Una Tarde en la Biblioteca",
   "sourceTitle": "Una Tarde en la Biblioteca",
+  "summary": "Clara busca un rincón tranquilo para estudiar y se encuentra con una conversación inesperada en la biblioteca.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/una-tarde-en-la-biblioteca"
+  },
+  "dir": "ltr",
+  "wordCount": 134,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Clara needed to study for an important exam, but there was too much noise at home.",
       "targetText": "Clara necesitaba estudiar para un examen importante, pero en su casa había demasiado ruido.",
       "tokens": [
@@ -76,7 +81,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Her brother was blasting music and her mother was endlessly chatting on the phone. So she decided to go to the neighborhood library, a haven of silence.",
       "targetText": "Su hermano escuchaba música a todo volumen y su madre hablaba por teléfono sin parar. Por eso, decidió ir a la biblioteca del barrio, un refugio de silencio.",
       "tokens": [
@@ -201,7 +205,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "When she arrived, she found a table by the window and carefully took out her books. For an hour, she read quietly and took notes.",
       "targetText": "Al llegar, encontró una mesa junto a la ventana y sacó sus libros con cuidado. Durante una hora, leyó en silencio y tomó notas.",
       "tokens": [
@@ -311,7 +314,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Then an older man sat near her and dropped some papers on the floor. Clara helped him pick them up, smiling kindly.",
       "targetText": "Luego, un señor mayor se sentó cerca de ella y dejó caer unos papeles al suelo. Clara lo ayudó a recogerlos, sonriendo con amabilidad.",
       "tokens": [
@@ -420,7 +422,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The man smiled and told her he had been a history teacher for thirty years.",
       "targetText": "El hombre sonrió y le dijo que había sido profesor de historia durante treinta años.",
       "tokens": [
@@ -490,7 +491,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Before leaving, he recommended a fascinating book about ancient travels.",
       "targetText": "Antes de irse, le recomendó un libro fascinante sobre viajes antiguos.",
       "tokens": [
@@ -545,7 +545,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Clara went home with her notes finished and an intriguing new book for the weekend.",
       "targetText": "Clara volvió a casa con sus apuntes terminados y una nueva lectura intrigante para el fin de semana.",
       "tokens": [
@@ -624,22 +623,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 134,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/una-tarde-en-la-biblioteca"
-  },
-  "summary": "Clara busca un rincón tranquilo para estudiar y se encuentra con una conversación inesperada en la biblioteca.",
-  "readingMinutes": 1,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

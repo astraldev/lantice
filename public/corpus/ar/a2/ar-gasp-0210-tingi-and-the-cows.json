@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0210-tingi-and-the-cows",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A2",
   "title": "تينغي و البقر",
   "sourceTitle": "Tingi and the cows",
   "summary": "Tingi lived with his grandmother.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 57,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Tingi lived with his grandmother.",
       "targetText": "تينغي يعيش مع جدته",
       "tokens": [
@@ -35,7 +38,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He used to look after the cows with her.",
       "targetText": "هو اعتاد أن يهتم بالبقر معها",
       "tokens": [
@@ -67,7 +69,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "One day the soldiers came.",
       "targetText": "في أحد الأيام جاء الجنود",
       "tokens": [
@@ -95,7 +96,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "They took the cows away.",
       "targetText": "وأخذوا البقر بعيدا",
       "tokens": [
@@ -115,7 +115,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Tingi and his grandmother ran away and hid.",
       "targetText": "هرب تينغي وجدته بعيدا واختبؤا",
       "tokens": [
@@ -143,7 +142,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "They hid in the bush until night.",
       "targetText": "واختبؤا بين الشجيرات حتى الليل",
       "tokens": [
@@ -171,7 +169,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Then the soldiers came back.",
       "targetText": "ثم عاد الجنود",
       "tokens": [
@@ -191,7 +188,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Grandmother hid Tingi under the leaves.",
       "targetText": "اخبئت الجدة تينغي تحت الأوراق",
       "tokens": [
@@ -219,7 +215,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "One of the soldiers put his foot right on him, but he kept quiet.",
       "targetText": "وضع أحد الجنود قدمه على يمينه ، لكنه بقي هادئا",
       "tokens": [
@@ -264,7 +259,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "When it was safe, Tingi and his grandmother came out.",
       "targetText": "عندما صار المكان آمنا ، خرج تينغي و جدته",
       "tokens": [
@@ -305,7 +299,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "They crept home very quietly.",
       "targetText": "وتسللوا إلى بيتهم ببطئ",
       "tokens": [
@@ -327,21 +320,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 57,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

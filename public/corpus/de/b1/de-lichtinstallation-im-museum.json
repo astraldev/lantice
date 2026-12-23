@@ -1,15 +1,20 @@
 {
   "id": "de-lichtinstallation-im-museum",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B1",
   "title": "Lichtinstallation im Museum",
   "sourceTitle": "Lichtinstallation im Museum",
+  "summary": "Simon taucht in die faszinierende Welt einer Lichtinstallation ein, die mit subtilen Schatten und leisen Klängen spielt.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/lichtinstallation-im-museum"
+  },
+  "dir": "ltr",
+  "wordCount": 154,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "On Friday evening, Simon slipped into the city museum because his colleagues wouldn't stop raving about a new light installation.",
       "targetText": "Am Freitagabend ist Simon ins städtische Museum geschlichen, weil seine Kollegen nicht aufhörten, von einer neuen Lichtinstallation zu schwärmen.",
       "tokens": [
@@ -97,7 +102,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He discovered that artists and curators had experimented with projectors for months until the shadows appeared gentle and soothing.",
       "targetText": "Er hat erfahren, dass Künstlerinnen und Kuratoren monatelang mit Projektoren experimentiert haben, bis die Schatten sanft und beruhigend wirkten.",
       "tokens": [
@@ -186,7 +190,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "In a dim hall, he sat on a bench and watched figures slowly rise from the floor as if they were alive.",
       "targetText": "In einer dunklen Halle saß er auf einer Bank und beobachtete, wie sich Figuren langsam aus dem Boden erhoben, als wären sie lebendig.",
       "tokens": [
@@ -290,7 +293,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The visitor beside him whispered that such shows evoke emotions without becoming loud or appearing kitschy.",
       "targetText": "Die Besucherin neben ihm flüsterte, dass solche Shows Emotionen wecken, ohne laut zu werden oder kitschig zu erscheinen.",
       "tokens": [
@@ -374,7 +376,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "After an hour, he stepped outside, the hum of the air conditioning still in his ears, satisfied and slightly dazed by the play of light and shadow.",
       "targetText": "Nach einer Stunde trat er hinaus, das Summen der Klimaanlage noch in den Ohren, zufrieden und leicht benommen vom Spiel der Lichter und Schatten.",
       "tokens": [
@@ -483,7 +484,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "In the foyer, Simon discovered sketches showing how the installation had been created step by step.",
       "targetText": "Im Foyer entdeckte Simon Skizzen, die zeigten, wie die Installation Schritt für Schritt entstanden war.",
       "tokens": [
@@ -554,7 +554,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "He spoke briefly with the visitor and learned that she was seeing the exhibition for the second time.",
       "targetText": "Er sprach kurz mit der Besucherin und erfuhr, dass sie die Ausstellung schon zum zweiten Mal sah.",
       "tokens": [
@@ -632,7 +631,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "On the way home, Simon kept thinking about the light and decided to return with his sister at the weekend.",
       "targetText": "Auf dem Heimweg dachte Simon noch lange über das Licht nach und beschloss, am Wochenende mit seiner Schwester wiederzukommen.",
       "tokens": [
@@ -716,19 +714,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 154,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/lichtinstallation-im-museum"
-  },
-  "summary": "Simon taucht in die faszinierende Welt einer Lichtinstallation ein, die mit subtilen Schatten und leisen Klängen spielt.",
-  "readingMinutes": 2,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

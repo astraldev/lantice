@@ -1,57 +1,48 @@
 <script setup lang="ts">
 import { computed, ref, shallowRef } from 'vue'
-import type { CefrLevel } from '~~/shared/types/corpus'
 
-import { useAccountStore } from '~/stores/account'
-import { findSupportedLanguage, formatPracticePath } from '~/utils/practiceRoute'
+import { useCourseStore } from '~/stores/practice/course'
+import { useAccountStore } from '~/stores/profile/account'
+import { formatPracticePath } from '~/utils/practice/route'
 
 const STEPS = ['name', 'language', 'level', 'story'] as const
+const TITLES = {
+  name: 'What should we call you?',
+  language: 'What do you want to practice?',
+  level: 'How much do you know?',
+  story: 'Which story first?',
+}
 
 const route = useRoute()
 const router = useRouter()
+const courseStore = useCourseStore()
 const accountStore = useAccountStore()
 
 const displayName = ref('')
-const pickedCode = ref('')
 const storyId = ref('')
 const isSaving = shallowRef(false)
 
-const linkedCode = computed(() =>
-  typeof route.query.lang === 'string' ? route.query.lang : '',
-)
-const language = computed(() => findSupportedLanguage(pickedCode.value || linkedCode.value))
-const level = ref<CefrLevel>(readSavedLevel())
 const stepIndex = computed(() => {
-  const requested = Math.max(Number(route.query.step) || 1, 1) - 1
-  return Math.min(requested, language.value ? STEPS.length - 1 : STEPS.indexOf('language'))
+  const requested = Number(route.query.step) || 1
+  return Math.min(Math.max(requested, 1), STEPS.length) - 1
 })
-const step = computed(() => STEPS[stepIndex.value])
+const step = computed(() => STEPS[stepIndex.value] ?? 'name')
 const isLastStep = computed(() => stepIndex.value === STEPS.length - 1)
 const progressLabel = computed(() => `Step ${stepIndex.value + 1} of ${STEPS.length}`)
-const title = computed(() => {
-  if (step.value === 'name') return 'What should we call you?'
-  if (step.value === 'language') return 'What do you want to practice?'
-  if (step.value === 'story') return 'Which story first?'
-  return `How much ${language.value?.name ?? ''} do you know?`
-})
-const continueLabel = computed(() => (isLastStep.value ? 'Start reading' : 'Continue'))
-const canContinue = computed(
-  () => !isSaving.value && (step.value === 'name' || Boolean(language.value)),
+const title = computed(() => TITLES[step.value])
+// Saved choices are only known in the browser, so they are not shown and then replaced.
+const stepClass = computed(() =>
+  courseStore.isReady || step.value === 'name' ? 'animate-appear' : 'invisible',
 )
+const continueLabel = computed(() => (isLastStep.value ? 'Start reading' : 'Continue'))
 
 async function goToStep(index: number) {
-  await router.push({ query: { ...route.query, step: String(index + 1) } })
+  storyId.value = ''
+  await router.push({ query: { step: String(index + 1) } })
 }
 
-async function pickLanguage(code: string) {
-  pickedCode.value = code
-  storyId.value = ''
-  await goToStep(stepIndex.value + 1)
-}
-
-function pickLevel(value: CefrLevel) {
-  level.value = value
-  storyId.value = ''
+function goForward() {
+  void goToStep(stepIndex.value + 1)
 }
 
 function pickStory(id: string) {
@@ -63,31 +54,22 @@ function goBack() {
 }
 
 async function submitStep() {
-  if (!canContinue.value) return
   if (!isLastStep.value) {
-    await goToStep(stepIndex.value + 1)
+    goForward()
     return
   }
-  if (!language.value) return
 
   isSaving.value = true
   try {
-    await accountStore.saveAccount({
-      displayName: displayName.value.trim() || accountStore.account?.displayName,
-      targetLanguage: language.value.code,
-      cefrLevel: level.value,
-    })
-    await router.push(
-      formatPracticePath(language.value.code, level.value, storyId.value || undefined),
-    )
+    const name = displayName.value.trim()
+    if (name) {
+      await accountStore.updateAccount({ displayName: name })
+    }
+    const { language, course } = courseStore
+    await router.push(formatPracticePath(language.code, course.level, storyId.value))
   } finally {
     isSaving.value = false
   }
-}
-
-function readSavedLevel(): CefrLevel {
-  const account = accountStore.account
-  return account && account.targetLanguage === linkedCode.value ? account.cefrLevel : 'A1'
 }
 
 useSeoMeta({
@@ -112,7 +94,7 @@ useSeoMeta({
       </p>
     </div>
 
-    <div :key="step" class="animate-appear">
+    <div :key="step" :class="stepClass">
       <input
         v-if="step === 'name'"
         v-model="displayName"
@@ -124,29 +106,14 @@ useSeoMeta({
         autofocus
         class="field w-full px-4 sm:max-w-md"
       />
-      <OnboardingLanguageStep
-        v-else-if="step === 'language'"
-        :selected-code="language?.code ?? ''"
-        @selected="pickLanguage"
-      />
-      <OnboardingLevelStep
-        v-else-if="language && step === 'level'"
-        :language="language"
-        :selected-level="level"
-        @selected="pickLevel"
-      />
-      <OnboardingStoryStep
-        v-else-if="language"
-        :language="language.code"
-        :level="level"
-        :selected-id="storyId"
-        @selected="pickStory"
-      />
+      <OnboardingLanguageStep v-else-if="step === 'language'" @picked="goForward" />
+      <OnboardingLevelStep v-else-if="step === 'level'" />
+      <OnboardingStoryStep v-else :selected-id="storyId" @selected="pickStory" />
     </div>
 
     <div class="flex items-center gap-3">
       <UiButton v-if="stepIndex > 0" @click="goBack">Back</UiButton>
-      <UiButton variant="primary" type="submit" :disabled="!canContinue">
+      <UiButton variant="primary" type="submit" :disabled="isSaving">
         {{ continueLabel }}
       </UiButton>
     </div>

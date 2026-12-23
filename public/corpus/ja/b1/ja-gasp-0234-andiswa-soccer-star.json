@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0234-andiswa-soccer-star",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B1",
   "title": "サッカースターのアンディスワ",
   "sourceTitle": "Andiswa Soccer Star",
   "summary": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 290,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
       "targetText": "アンディスワは男の子たちがサッカーをするのを見つめていました。彼女はチームに参加できたらいいのにな、と思いました。そこで、男の子たちと一緒に練習できないかコーチに聞きました。",
       "tokens": [
@@ -216,7 +219,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The coach put his hands on his hips. \"At this school, only boys are allowed to play soccer,\" he said.",
       "targetText": "コーチは腰に手を当てて「この学校では、男の子だけがサッカーをすることができるんだよ」と言いました。",
       "tokens": [
@@ -336,7 +338,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The boys told her to go play netball. They said that netball is for girls and soccer is for boys. Andiswa was upset.",
       "targetText": "男の子たちはアンディスワにネットボールでもして遊んでろ、と言いました。ネットボールは女の子がするもので、サッカーは男の子がするものだと言われ、アンディスワはがっかりしました。",
       "tokens": [
@@ -525,7 +526,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The next day, the school had a big soccer match. The coach was worried because his best player was sick and could not play.",
       "targetText": "次の日、その学校でサッカーの大会が開かれました。チームで一番の選手が病気で試合に出られなくなったので、コーチは困っていました。",
       "tokens": [
@@ -685,7 +685,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do. Then he decided that Andiswa could join the team.",
       "targetText": "アンディスワはコーチのもとに駆け寄り、試合に出させてくれるように頼みました。コーチはどうしようかと悩んでいましたが、結局、アンディスワをチームに加える決心をしました。",
       "tokens": [
@@ -886,7 +885,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The game was tough. Nobody had scored a goal by half time.",
       "targetText": "試合は厳しく、ハーフタイムまで誰もゴールを決めることができませんでした。",
       "tokens": [
@@ -968,7 +966,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "During the second half of the match one of the boys passed the ball to Andiswa. She moved very fast towards the goal post. She kicked the ball hard and scored a goal.",
       "targetText": "試合の後半になって、ひとりの男の子がアンディスワにボールをパスしました。彼女はゴールポストに向かって素早くボールを運び、強くボールを蹴って、ゴールを決めました。",
       "tokens": [
@@ -1149,7 +1146,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The crowd went wild with joy. Since that day, girls were also allowed to play soccer at the school.",
       "targetText": "観衆は歓喜に沸きました。その日から、その学校では、女の子たちもサッカーをすることができるようになりました。",
       "tokens": [
@@ -1267,11 +1263,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 290,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

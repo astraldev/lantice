@@ -1,15 +1,20 @@
 {
   "id": "es-la-cena",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A1",
   "title": "La Cena",
   "sourceTitle": "La Cena",
+  "summary": "Grandmother’s seafood paella brings the Rodríguez family to a table set with crystal glasses and stories from the day.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/la-cena"
+  },
+  "dir": "ltr",
+  "wordCount": 118,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Tonight, the Rodríguez family is preparing a special dinner. Grandmother cooks her famous paella, brimming with fresh seafood.",
       "targetText": "Esta noche, la familia Rodríguez prepara una cena especial. La abuela cocina su famosa paella, llena de mariscos frescos.",
       "tokens": [
@@ -99,7 +104,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Grandfather arranges the table with white plates and crystal glasses.",
       "targetText": "El abuelo arregla la mesa con platos blancos y vasos de cristal.",
       "tokens": [
@@ -157,7 +161,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The children help wash the vegetables, laughing and splashing water.",
       "targetText": "Los niños ayudan a lavar las verduras, riendo y salpicando agua.",
       "tokens": [
@@ -211,7 +214,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "“The paella needs more saffron,” Grandmother remarks with a smile. The scent of saffron and seafood fills the kitchen.",
       "targetText": "«La paella necesita más azafrán», comenta la abuela con una sonrisa. El olor a azafrán y mariscos llena la cocina.",
       "tokens": [
@@ -305,7 +307,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The whole family sits at the table, eager to eat.",
       "targetText": "Toda la familia se sienta a la mesa, ansiosa por comer.",
       "tokens": [
@@ -360,7 +361,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "“Thank you for this delicious meal, Grandmother,” the father says gratefully. Everyone enjoys the meal and talks about their day.",
       "targetText": "«Gracias por esta deliciosa comida, abuela», dice el padre con gratitud. Todos disfrutan y hablan sobre su día lleno de aventuras.",
       "tokens": [
@@ -458,7 +458,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The children share exciting stories from school. Grandmother smiles, listening attentively.",
       "targetText": "Los niños cuentan historias emocionantes del colegio. La abuela sonríe, escuchando con atención.",
       "tokens": [
@@ -523,7 +522,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "This is her favorite part of the day: the family together, happy.",
       "targetText": "Esta es su parte favorita del día: la familia junta, feliz.",
       "tokens": [
@@ -577,22 +575,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 118,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/la-cena"
-  },
-  "summary": "Grandmother’s seafood paella brings the Rodríguez family to a table set with crystal glasses and stories from the day.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

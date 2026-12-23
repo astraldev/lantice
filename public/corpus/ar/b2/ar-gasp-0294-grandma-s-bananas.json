@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0294-grandma-s-bananas",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B2",
   "title": "موز جدتي",
   "sourceTitle": "Grandma's bananas",
   "summary": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
-  "readingMinutes": 4,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 448,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
       "targetText": "كانت لجدتي حديقة رائعة تملأها الذرة الرفيعة والدخن والكسافا، ولكن شجيرات الموز كانت أجمل ما في الحديقة. وكان لجدتي أحفادا كثيرين، إلا أنني كنت على يقين من أنني كنت المفضلة لديها. كانت تدعوني دوما إلى منزلها وكانت تودعني أسرارها الصغيرة، غير أن لجدتي سرا تخفيه عني ولا ترغب في اطلاعي عليه، ألا وهو المكان الذي تقوم فيه بإنضاج الموز.",
       "tokens": [
@@ -262,7 +265,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "One day I saw a big straw basket placed in the sun outside Grandma's house. When I asked what it was for, the only answer I got was, \"It's my magic basket.\" Next to the basket, there were several banana leaves that Grandma turned from time to time. I was curious. \"What are the leaves for, Grandma?\" I asked. The only answer I got was, \"They are my magic leaves.\"",
       "targetText": "وفي يوم من الأيام، رأيت سلة كبيرة من السعف قد عرضت لحرارة الشمس خارج منزل جدتي. ولما سألتها لما تستعمل تلك السلة، كان جوابها الوحيد: \"إنها سلتي السحرية\". وكان بجانب السلة مجموعة من الأوراق التي كانت جدتي تقلبها من حين لأخر. ازداد فضولي وسألتها: \"فيما تستعملين هذه الأوراق، يا جدتي؟\" وكان جوابها الوحيد أيضا: \"إنها أوراقي السحرية\".",
       "tokens": [
@@ -512,7 +514,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "It was so interesting watching Grandma, the bananas, the banana leaves and the big straw basket. But Grandma sent me off to my mother on an errand. \"Grandma, please, let me watch as you prepare...\" \"Don't be stubborn, child, do as you are told,\" she insisted. I took off running.",
       "targetText": "وكم كنت يومها مستمتعة بمشاهدة جدتي وموزات جدتي وأوراق الموز وسلة السعف. لكن جدتي قررت أن تبعثني لقضاء أمر ما لدى أمي. توسلت إليها: \"أرجوك جدتي، دعيني أشاهدك وأنت تحضرين ...\" لكنها قاطعتني، وأصرت: \"لا تكوني عنيدة صغيرتي. هيا، افعلي ما أمرتك به \". فانطلقت جريا نحو أمي.",
       "tokens": [
@@ -717,7 +718,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas. \"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\" It was so disappointing!",
       "targetText": "ولما رجعت، وجدت جدتي جالسة خارج المنزل ولم يكن هناك لا سلة ولا موز. سألتها: \"جدتي، أين السلة وأين الموز، وأين ...؟\". وكان جوابها الوحيد: \"إنهم في مكاني السحري\". وكم كان ذلك محبطا لي.",
       "tokens": [
@@ -868,7 +868,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Two days later, Grandma sent me to fetch her walking stick from her bedroom. As soon as I opened the door, I was welcomed by the strong smell of ripening bananas. In the inner room was grandma's big magic straw basket. It was well hidden by an old blanket. I lifted it and sniffed that glorious smell.",
       "targetText": "وبعد يومين، طلبت مني جدتي أن أحضر لها عصا المشي من بيت نومها. وبمجرد أن فتحت الباب، استقبلتني رائحة الموز الناضج. لقد كانت سلة جدتي السحرية في الغرفة الداخلية، مخبأة جيدا تحت غطاء قديم. رفعت الغطاء واستنشقت تلك الرائحة الرائعة.",
       "tokens": [
@@ -1043,7 +1042,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Grandma's voice startled me when she called, \"What are you doing? Hurry up and bring me the stick.\" I hurried out with her walking stick. \"What are you smiling about?\" Grandma asked. Her question made me realise that I was still smiling at the discovery of her magic place.",
       "targetText": "لكن صوت جدتي فاجئني عندما نادتني: \"ماذا تفعلين؟ أسرعي وأحضري لي العصا\". أسرعت بعصا المشي لجدتي، فسألتني: \"لماذا تبتسمين؟\" جعلني سؤالها أتفطن إلى أنني لازلت مبتسمة لاكتشافي مكان موزات جدتي السحري.",
       "tokens": [
@@ -1184,7 +1182,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more. There was a bunch of very ripe ones. I picked one and hid it in my dress. After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
       "targetText": "وفي اليوم الموالي، عندما ذهبت جدتي لزيارة أمي أسرعت إلى منزلها لتفقد الموز مرة أخرى. وكانت هناك مجموعة من حبات الموز قد اكتمل نضجها. التقطت واحدة وأخفيتها تحت ثيابي. وبعد أن أرجعت غطاء السلة من جديد، ذهبت خلف المنزل والتهمت الموزة بسرعة. كانت تلك ألذ موزة أتذوقها في حياتي.",
       "tokens": [
@@ -1395,7 +1392,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe. I couldn't help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside. I just managed to hide the bananas under my dress and walked past her.",
       "targetText": "ومن الغد، وبينما كانت جدتي في الحديقة تجمع الخضار، تسللت إلى المنزل واسترقت النظر للموز. كانت كل الموزات تقريبا قد نضجت، ولم أستطع أن أمسك نفسي عن أخذ أربع حبات من الموز. وبينما كنت متجهة نحو الباب على أطراف أصابعي، إذ بي أسمع سعال جدتي بالخارج. وبالكاد نجحت في إخفاء حبات الموز تحت فستاني ثم تجاوزت جدتي في المشي.",
       "tokens": [
@@ -1647,7 +1643,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market. I did not hurry to visit her that day. But I could not avoid her for long.",
       "targetText": "كان اليوم الموالي هو يوم السوق الأسبوعية. استيقظت جدتي باكرا، فقد كانت دائما تأخذ الموز والكسافا لتبيعها في السوق. لم أسارع يومها لزيارتها كالعادة، لكنني كنت أعرف أنني لن أستطيع تحاشيها طويلا.",
       "tokens": [
@@ -1788,7 +1783,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why. That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
       "targetText": "وفي ساعة متأخرة من تلك الليلة، دعاني أبي وأمي للحديث معي. كنت أعرف لماذا دعونني. وهكذا، وبينما كنت مستلقية للنوم في تلك الليلة، عرفت أنني لا يجب أن أسرق ثانية أبدا، لا من جدتي ولا من والديَّ ولا من أي إنسان آخر.",
       "tokens": [
@@ -1970,21 +1964,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 448,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "fr-un-dimanche-en-provence",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B1",
   "title": "Un dimanche en Provence",
   "sourceTitle": "Un dimanche en Provence",
+  "summary": "A solo traveler's plan to see lavender fields is disrupted by an unexpected invitation from a local innkeeper.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/un-dimanche-en-provence"
+  },
+  "dir": "ltr",
+  "wordCount": 264,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Thomas had booked a guest room in the heart of Provence. His plan was simple: rent a bike and visit the lavender fields before the summer crowds.",
       "targetText": "Thomas avait réservé une chambre d'hôtes au cœur de la Provence. Son plan était simple: louer un vélo et visiter les champs de lavande avant la foule estivale.",
       "tokens": [
@@ -134,7 +139,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "When he arrived, the village seemed asleep. The lavender fields stretched as far as the eye could see, purple under the blue sky.",
       "targetText": "À son arrivée, le village semblait endormi. Les champs de lavande s'étendaient à perte de vue, violets sous le ciel bleu.",
       "tokens": [
@@ -232,7 +236,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The innkeeper, a woman in her sixties, welcomed him with a smile. Her name was Mireille and she had run the house for thirty years.",
       "targetText": "L'aubergiste, une femme d'une soixantaine d'années, l'accueillit avec un sourire. Elle s'appelait Mireille et tenait la maison depuis trente ans.",
       "tokens": [
@@ -330,7 +333,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "\"I'd advise against the tourist road today,\" she said, drying her hands on her apron. \"There's a village festival in Saint-Rémy.\"",
       "targetText": "« Je vous déconseille la route touristique aujourd'hui, » dit-elle en essuyant ses mains sur son tablier. « Il y a une fête de village à Saint-Rémy. »",
       "tokens": [
@@ -439,7 +441,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Thomas hesitated. His guidebook indicated a precise route, but the heat was becoming intense. \"What do you recommend instead?\" he asked.",
       "targetText": "Thomas hésita. Son guide indiquait un itinéraire précis, mais la chaleur devenait intense. « Que me conseillez-vous à la place ? » demanda-t-il.",
       "tokens": [
@@ -533,7 +534,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "\"Stay here. I'll prepare lunch on the terrace, and I'll tell you the story of the village.\" She placed a platter of goat cheeses and tapenade on the table.",
       "targetText": "« Restez ici. Je prépare un déjeuner sur la terrasse, et je vous raconte l'histoire du village. » Elle posa un plateau de fromages de chèvre et de tapenade sur la table.",
       "tokens": [
@@ -668,7 +668,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Thomas accepted. He settled on the shaded terrace, a glass of rosé in hand, while Mireille talked about the grape harvests of the past.",
       "targetText": "Thomas accepta. Il s'installa sur la terrasse ombragée, un verre de rosé à la main, pendant que Mireille parlait des vendanges d'autrefois.",
       "tokens": [
@@ -770,7 +769,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "She told the stories of her grandfather, who had planted the first olive trees after the war. Thomas listened, fascinated.",
       "targetText": "Elle racontait les histoires de son grand-père, qui avait planté les premiers oliviers après la guerre. Thomas écoutait, fasciné.",
       "tokens": [
@@ -858,7 +856,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "\"You'll see the lavender tomorrow,\" she said. \"But a real Provençal meal, with someone who knows the recipes — that you won't find in the guidebooks.\"",
       "targetText": "« La lavande, vous la verrez demain, » dit-elle. « Mais un vrai repas provençal, avec quelqu'un qui connaît les recettes, ça ne se trouve pas dans les guides. »",
       "tokens": [
@@ -979,7 +976,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "After lunch, Thomas helped her clear the table. While washing the dishes, he realized that this impromptu invitation was worth more than any planned itinerary.",
       "targetText": "Après le déjeuner, Thomas l'aida à débarrasser. En lavant les assiettes, il réalisa que cette invitation impromptue valait mieux que n'importe quel itinéraire planifié.",
       "tokens": [
@@ -1089,7 +1085,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "The next day, he finally cycled toward the lavender fields. But in his memory, the taste of the tapenade and Mireille's stories would stay longer than the photos.",
       "targetText": "Le lendemain, il pédala enfin vers les champs de lavande. Mais dans sa mémoire, le goût de la tapenade et les récits de Mireille resteraient plus longtemps que les photos.",
       "tokens": [
@@ -1220,28 +1215,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 264,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/un-dimanche-en-provence"
-  },
-  "summary": "A solo traveler's plan to see lavender fields is disrupted by an unexpected invitation from a local innkeeper.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

@@ -12,8 +12,13 @@ const PRIMARY_LINKS: SiteLink[] = [
   { label: 'Dictionary', to: '/dictionary', icon: 'lucide:book-a' },
   { label: 'Profile', to: '/profile', icon: 'lucide:user' },
 ]
+const SETTINGS_LINK: SiteLink = {
+  label: 'Settings',
+  to: '/settings',
+  icon: 'lucide:settings',
+}
 const MENU_GROUPS: SiteLinkGroup[] = [
-  { label: 'Practice', links: PRIMARY_LINKS },
+  { label: 'Practice', links: [...PRIMARY_LINKS, SETTINGS_LINK] },
   { label: 'About', links: LEGAL_LINKS },
 ]
 </script>
@@ -34,7 +39,15 @@ const MENU_GROUPS: SiteLinkGroup[] = [
         {{ link.label }}
       </UiButton>
     </nav>
-    <div class="-mr-3 max-sm:ml-auto">
+    <div class="-mr-3 flex max-sm:ml-auto">
+      <UiButton
+        variant="icon"
+        :to="SETTINGS_LINK.to"
+        :aria-label="SETTINGS_LINK.label"
+        button-class="aria-[current=page]:text-(--accent-primary) max-sm:hidden"
+      >
+        <Icon :name="SETTINGS_LINK.icon" class="size-[1.125rem]" aria-hidden="true" />
+      </UiButton>
       <SiteThemeToggle />
     </div>
   </header>

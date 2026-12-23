@@ -1,15 +1,20 @@
 {
   "id": "fr-au-marche",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B1",
   "title": "Au marché",
   "sourceTitle": "Au marché",
+  "summary": "Claire navigates a vibrant market, her senses alive with colors and sounds, as she fills her bag with fresh produce and flowers.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/au-marche"
+  },
+  "dir": "ltr",
+  "wordCount": 136,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It's Saturday morning, and Claire strolls through the market with her large wicker bag. The market is a whirlwind of colors and sounds.",
       "targetText": "C'est samedi matin, et Claire se promène au marché avec son grand sac en osier. Le marché est un tourbillon de couleurs et de sons.",
       "tokens": [
@@ -123,7 +128,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "There are bright red fruits, crisp green vegetables, and vibrant yellow flowers everywhere.",
       "targetText": "Il y a des fruits rouges brillants, des légumes verts croquants et des fleurs jaunes éclatantes partout.",
       "tokens": [
@@ -203,7 +207,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "“Hello! I would like a kilo of apples, please,” Claire says to the seller with a smile.",
       "targetText": "« Bonjour ! Je voudrais un kilo de pommes, s'il vous plaît », dit Claire au vendeur avec un sourire.",
       "tokens": [
@@ -286,7 +289,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "“Here you are, ma’am. Two euros,” he replies, handing her the bag.",
       "targetText": "« Voilà, madame. Deux euros », répond-il en tendant le sac.",
       "tokens": [
@@ -335,7 +337,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Claire also buys orange carrots, creamy white cheese, and six fresh eggs.",
       "targetText": "Claire achète aussi des carottes orange, un fromage blanc crémeux et six œufs frais.",
       "tokens": [
@@ -402,7 +403,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "She stops in front of the flowers, drawn by their sweet scent. “How much are the tulips?” she asks.",
       "targetText": "Elle s'arrête devant les fleurs, attirée par leur parfum doux. « Combien coûtent les tulipes ? » demande-t-elle.",
       "tokens": [
@@ -477,7 +477,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "“Five euros per bouquet,” the seller replies. Claire chooses a bouquet of pink tulips.",
       "targetText": "« Cinq euros le bouquet », répond le vendeur. Claire choisit un bouquet de tulipes roses.",
       "tokens": [
@@ -546,7 +545,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Her bag is heavy now, but she is happy.",
       "targetText": "Son sac est lourd maintenant, mais elle est contente.",
       "tokens": [
@@ -594,7 +592,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "At home, she puts the flowers in a vase on the table, brightening the room.",
       "targetText": "À la maison, elle met les fleurs dans un vase sur la table, illuminant la pièce.",
       "tokens": [
@@ -667,28 +664,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 136,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/au-marche"
-  },
-  "summary": "Claire navigates a vibrant market, her senses alive with colors and sounds, as she fills her bag with fresh produce and flowers.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

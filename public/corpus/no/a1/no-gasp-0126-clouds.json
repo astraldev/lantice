@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0126-clouds",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A1",
   "title": "Skyer",
   "sourceTitle": "Clouds",
   "summary": "Clouds can bring rain. I like clouds.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 28,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Clouds can bring rain. I like clouds.",
       "targetText": "Skyer kan bringe regn. Jeg liker skyer.",
       "tokens": [
@@ -49,7 +52,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Clouds can bring snow. I like clouds.",
       "targetText": "Skyer kan bringe snø. Jeg liker skyer.",
       "tokens": [
@@ -87,7 +89,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Clouds can hide the sun. I like clouds.",
       "targetText": "Skyer kan skjule solen. Jeg liker skyer.",
       "tokens": [
@@ -125,7 +126,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Clouds can hide the stars. I like clouds.",
       "targetText": "Skyer kan skjule stjernene. Jeg liker skyer.",
       "tokens": [
@@ -161,16 +161,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 28,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

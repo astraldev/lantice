@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0291-what-vusi-s-sister-said",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B2",
   "title": "ما قالته أخت فوسي",
   "sourceTitle": "What Vusi's sister said",
   "summary": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents. They want to make a large cake for your sister's wedding.\"",
-  "readingMinutes": 4,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 394,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents. They want to make a large cake for your sister's wedding.\"",
       "targetText": "في صباح باكر من أحد الأيام، نادت الجدة حفيدها فوسي قائلة: \"فوسي، أرجو أن تأخذ هذه البيضة لوالديك. يريدان تحضير كعكة كبيرة بمناسبة حفل زفاف أختك\".",
       "tokens": [
@@ -129,7 +132,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "On his way to his parents, Vusi met two boys picking fruit. One boy grabbed the egg from Vusi and shot it at a tree. The egg broke.",
       "targetText": "وفي طريقه إلى منزل والديه، اعترض فوسي ولدين يقطفان الفواكه. خطف أحد الولدين البيضة من يد فوسي وألقى بها على شجرة فتهشمت البيضة.",
       "tokens": [
@@ -232,7 +234,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"What have you done?\" cried Vusi. \"That egg was for a cake. The cake was for my sister's wedding. What will my sister say if there is no wedding cake?\"",
       "targetText": "صاح فوسي: \"ماذا فعلت؟ البيضة كانت لصنع كعكة، والكعكة كانت لحفل زفاف أختي. ماذا ستقول أختي إذا لم يكن في العرس كعكة؟\".",
       "tokens": [
@@ -334,7 +335,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The boys were sorry for teasing Vusi. \"We can't help with the cake, but here is a walking stick for your sister,\" said one. Vusi continued on his journey.",
       "targetText": "أسف الولدان لإزعاجهما لفوسي وقال أحدهما: \"لن نستطيع المساعدة في صنع الكعكة، لكن ها هي عصا للمشي، خذها لأختك\". أخذ فوسي العصا وواصل طريقه إلى المنزل.",
       "tokens": [
@@ -452,7 +452,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Along the way he met two men building a house. \"Can we use that strong stick?\" asked one. But the stick was not strong enough for building, and it broke.",
       "targetText": "وفي الأثناء، التقى فوسي رجلين يبنيان منزلاً. سأله أحدهما: \"هل يمكننا أن نستخدم تلك العصا الغليظة التي بيدك؟\". لكن العصا كسرت لدى استعمالها، لأنها لم تكن قوية بالقدر الكافي لتستخدم في البناء.",
       "tokens": [
@@ -595,7 +594,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "\"What have you done?\" cried Vusi. \"That stick was a gift for my sister. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
       "targetText": "صاح فوسي: \"ماذا فعلتما؟ تلك العصا كانت هدية لأختي. لقد أعطاني إياها جامعا الفواكه اللذان كسرا البيضة التي كنا سوف نستخدمها لعمل كعكة لأختي بمناسبة زواجها. أما الآن، فلا بيضة ولا كعكة ولا هدية. ماذا ستقول أختي؟\"",
       "tokens": [
@@ -759,7 +757,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The builders were sorry for breaking the stick. \"We can't help with the cake, but here is some thatch for your sister,\" said one. And so Vusi continued on his journey.",
       "targetText": "أسف البناءان على كسر العصا. فقال أحدهما: \"لن نستطيع فعل شيء بخصوص الكعكة، لكن هذا بعض القش، خذه لأختك\". أخذ فوسي القش وواصل طريقه.",
       "tokens": [
@@ -870,7 +867,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Along the way, Vusi met a farmer and a cow. \"What delicious thatch, can I have a nibble?\" asked the cow. But the thatch was so tasty that the cow ate it all!",
       "targetText": "وبينما هو في طريقه إلى البيت، اعترضه مزارع ومعه بقرة. قالت البقرة: \"هذا القش لذيذ، هل لي بقضمه منه؟\" لكن القش كان حلو المذاق لدرجة أن البقرة التهمته كله.",
       "tokens": [
@@ -1001,7 +997,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "\"What have you done?\" cried Vusi. \"That thatch was a gift for my sister. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for my sister's cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
       "targetText": "صاح فوسي: \"ماذا فعلت أيتها البقرة؟ ذاك القش كان هدية لأختي. أعطاني إياه البناءان بعد أن كسرا العصا التي تسلمتها من جامعيْ الفواكه الذيْنِ هشَّما البيضة التي كنا سنصنع بها كعكة لعرس أختي. لم يعد لي الآن لا بيضة ولا كعكة ولا هدية... ترى ماذا ستقول أختي؟\".",
       "tokens": [
@@ -1206,7 +1201,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "The cow was sorry she was greedy. The farmer agreed that the cow could go with Vusi as a gift for his sister. And so Vusi carried on.",
       "targetText": "اعتذرت البقرة لجشعها، أما المزارع فقد قرر أن يسلم البقرة لفوسي كهدية لأخته. أخذ فوسي البقرة وواصل طريقه.",
       "tokens": [
@@ -1289,7 +1283,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "But the cow ran back to the farmer at supper time. And Vusi got lost on his journey. He arrived very late for his sister's wedding. The guests were already eating.",
       "targetText": "لكن، وبحلول وقت العشاء فرت البقرة هاربة ورجعت إلى المزارع الذي سلمها لفوسي. أضاع فوسي طريقه ووصل متأخراً جداً لحفل زفاف أخته، فقد وجد المدعوين بصدد تناول الطعام.",
       "tokens": [
@@ -1415,7 +1408,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "\"What shall I do?\" cried Vusi. \"The cow that ran away was a gift, in return for the thatch the builders gave me. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding. Now there is no egg, no cake, and no gift.\"",
       "targetText": "صاح فوسي: \"ماذا عساي أن أفعل الآن؟ ... لقد هربت البقرة، هدية العرس التي منحني إياه المزارع مقابل القش الذي سلمني إياه البناءان عندما كسرا العصا التي أعطاني إياها جامعا الفواكه بعد أن هشما البيضة التي كنا سنصنع بها كعكة زفاف أختي. أما الآن فلا بيضة ولا كعكة ولا هدية\".",
       "tokens": [
@@ -1625,7 +1617,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Vusi's sister thought for a while, then she said, \"Vusi my brother, I don't really care about gifts. I don't even care about the cake! We are all here together, I am happy. Now put on your smart clothes and let's celebrate this day!\" And so that's what Vusi did.",
       "targetText": "فكرت أخت فوسي قليلاً ثم قالت: \"أخي، لا تهمني الهدايا، ولا الكعكة. نحن هنا معا، وأنا سعيدة. اذهب الآن والبس ثيابك الجميلة وتعال، نحتفل بهذا اليوم السعيد معاً\". وكان ذاك ما فعله فوسي.",
       "tokens": [
@@ -1774,21 +1765,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 394,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

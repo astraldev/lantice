@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0027-decision",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "B1",
   "title": "Avgjørelse",
   "sourceTitle": "Decision",
   "summary": "My village had many problems. We made a long line to fetch water from one tap.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 200,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "My village had many problems. We made a long line to fetch water from one tap.",
       "targetText": "Landsbyen min hadde mange problemer. Vi stilte oss på en lang rekke for å hente vann fra én pumpe.",
       "tokens": [
@@ -97,7 +100,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "We waited for food donated by others.",
       "targetText": "Vi ventet på mat som andre hadde gitt oss.",
       "tokens": [
@@ -142,7 +144,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "We locked our houses early because of thieves.",
       "targetText": "Vi låste husene våre tidlig på grunn av tyver.",
       "tokens": [
@@ -187,7 +188,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Many children dropped out of school.",
       "targetText": "Mange barn droppet ut av skolen.",
       "tokens": [
@@ -220,7 +220,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Young girls worked as maids in other villages.",
       "targetText": "Unge jenter jobbet som hushjelper i andre landsbyer.",
       "tokens": [
@@ -261,7 +260,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Young boys roamed around the village while others worked on people's farms.",
       "targetText": "Unge gutter drev rundt i landsbyen mens andre jobbet på gårdene til folk.",
       "tokens": [
@@ -322,7 +320,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "When the wind blew, waste paper hung on trees and fences.",
       "targetText": "Når vinden blåste, ble papirbiter hengende fast på trær og gjerder.",
       "tokens": [
@@ -376,7 +373,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "People were cut by broken glass that was thrown carelessly.",
       "targetText": "Folk skar seg på glasskår som folk hadde slengt fra seg.",
       "tokens": [
@@ -429,7 +425,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Then one day, the tap dried up and our containers were empty.",
       "targetText": "Så en dag tørket vannet i pumpa opp og beholderne våre ble tomme.",
       "tokens": [
@@ -490,7 +485,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "My father walked from house to house asking people to attend a village meeting.",
       "targetText": "Faren min gikk fra hus til hus for å be folk delta på et folkemøte.",
       "tokens": [
@@ -559,7 +553,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "People gathered under a big tree and listened.",
       "targetText": "Folk samlet seg under et stort tre og lyttet.",
       "tokens": [
@@ -604,7 +597,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "My father stood up and said, \"We need to work together to solve our problems.\"",
       "targetText": "Faren min reiste seg og sa: «Vi må samarbeide for å løse problemene våre.»",
       "tokens": [
@@ -671,7 +663,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Eight-year-old Juma, sitting on a tree trunk shouted, \"I can help with cleaning up.\"",
       "targetText": "Åtteårige Juma, som satt på stammen til et tre, ropte: «Jeg kan hjelpe til med å samle søppel.»",
       "tokens": [
@@ -756,7 +747,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "One woman said, \"The women can join me to grow food.\"",
       "targetText": "En kvinne sa: «Kvinnene kan bli med meg og dyrke mat.»",
       "tokens": [
@@ -811,7 +801,6 @@
     },
     {
       "index": 14,
-      "paragraphIndex": 4,
       "sourceText": "Another man stood up and said, \"The men will dig a well.\"",
       "targetText": "En annen mann reiste seg og sa: «Mennene skal grave en brønn.»",
       "tokens": [
@@ -870,7 +859,6 @@
     },
     {
       "index": 15,
-      "paragraphIndex": 5,
       "sourceText": "We all shouted with one voice, \"We must change our lives.\" From that day we worked together to solve our problems.",
       "targetText": "Vi ropte alle sammen med én stemme: «Vi må forandre livene våre.» Fra den dagen samarbeidet vi for å løse problemene våre.",
       "tokens": [
@@ -968,16 +956,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 200,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

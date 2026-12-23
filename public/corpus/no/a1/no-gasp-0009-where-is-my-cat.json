@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0009-where-is-my-cat",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A1",
   "title": "Hvor er katten min?",
   "sourceTitle": "Where is my cat?",
   "summary": "Where is my cat?",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 33,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Where is my cat?",
       "targetText": "Hvor er katten min?",
       "tokens": [
@@ -36,7 +39,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Is it under the bed?",
       "targetText": "Er den under sengen?",
       "tokens": [
@@ -61,7 +63,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Is it on top of the cupboard?",
       "targetText": "Er den oppå skapet?",
       "tokens": [
@@ -86,7 +87,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Is it behind the couch?",
       "targetText": "Er den bak sofaen?",
       "tokens": [
@@ -111,7 +111,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Is it next to the bin?",
       "targetText": "Er den ved siden av søppelbøtta?",
       "tokens": [
@@ -144,7 +143,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Is it inside the basket?",
       "targetText": "Er den i kurven?",
       "tokens": [
@@ -169,7 +167,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Is it outside the house?",
       "targetText": "Er den utenfor huset?",
       "tokens": [
@@ -194,7 +191,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Here it is!",
       "targetText": "Her er den!",
       "tokens": [
@@ -213,16 +209,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 33,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

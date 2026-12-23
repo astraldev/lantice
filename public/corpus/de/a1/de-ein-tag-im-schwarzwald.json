@@ -1,15 +1,20 @@
 {
   "id": "de-ein-tag-im-schwarzwald",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A1",
   "title": "Ein Tag im Schwarzwald",
   "sourceTitle": "Ein Tag im Schwarzwald",
+  "summary": "On Saturday, Maria and Jan drive to the Black Forest. They want to go hiking. The air is fresh and the forest is green. They walk on a narrow path between tall trees.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/ein-tag-im-schwarzwald"
+  },
+  "dir": "ltr",
+  "wordCount": 100,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "On Saturday, Maria and Jan drive to the Black Forest. They want to go hiking.",
       "targetText": "Am Samstag fahren Maria und Jan in den Schwarzwald. Sie wollen wandern.",
       "tokens": [
@@ -68,7 +73,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The air is fresh and the forest is green. They walk along a narrow path between tall trees.",
       "targetText": "Die Luft ist frisch und der Wald ist grün. Sie gehen auf einem schmalen Weg zwischen hohen Bäumen.",
       "tokens": [
@@ -152,7 +156,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"Listen! A bird is singing,\" says Maria. Jan hears the bird and smiles.",
       "targetText": "„Hör mal! Ein Vogel singt“, sagt Maria. Jan hört den Vogel und lächelt.",
       "tokens": [
@@ -217,7 +220,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "After an hour, they reach a small lake. The water is clear and cold.",
       "targetText": "Nach einer Stunde kommen sie zu einem kleinen See. Das Wasser ist klar und kalt.",
       "tokens": [
@@ -288,7 +290,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "They sit on a rock and eat their sandwiches.",
       "targetText": "Sie setzen sich auf einen Stein und essen ihre Butterbrote.",
       "tokens": [
@@ -337,7 +338,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "\"The Black Forest is so beautiful,\" says Jan.",
       "targetText": "„Der Schwarzwald ist so schön“, sagt Jan.",
       "tokens": [
@@ -376,7 +376,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "\"Yes, I love being in nature,\" replies Maria.",
       "targetText": "„Ja, ich bin gern in der Natur“, antwortet Maria.",
       "tokens": [
@@ -425,7 +424,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "In the afternoon, they visit a guesthouse and sip hot cocoa. It is a perfect day.",
       "targetText": "Am Nachmittag gehen sie in ein Gasthaus und trinken heißen Kakao. Es ist ein perfekter Tag.",
       "tokens": [
@@ -498,19 +496,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 100,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/ein-tag-im-schwarzwald"
-  },
-  "summary": "On Saturday, Maria and Jan drive to the Black Forest. They want to go hiking. The air is fresh and the forest is green. They walk on a narrow path between tall trees.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

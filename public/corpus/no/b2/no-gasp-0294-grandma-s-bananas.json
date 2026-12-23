@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0294-grandma-s-bananas",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "B2",
   "title": "Bestemors bananer",
   "sourceTitle": "Grandma's bananas",
   "summary": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
-  "readingMinutes": 4,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 535,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
       "targetText": "Bestemors kjøkkenhage var full av durra, hirse og maniok. Men best av alt var bananene. Selv om bestemor hadde mange barnebarn, visste jeg i all hemmelighet at jeg var favoritten hennes. Hun inviterte meg ofte hjem til seg. Hun fortalte meg også små hemmeligheter. Men det var én hemmelighet hun ikke delte med meg: hvor hun modnet bananene.",
       "tokens": [
@@ -260,7 +263,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "One day I saw a big straw basket placed in the sun outside Grandma's house. When I asked what it was for, the only answer I got was, \"It's my magic basket.\" Next to the basket, there were several banana leaves that Grandma turned from time to time. I was curious. \"What are the leaves for, Grandma?\" I asked. The only answer I got was, \"They are my magic leaves.\"",
       "targetText": "En dag så jeg en stor stråkurv som stod plassert utenfor huset til bestemor. Da jeg spurte hva den var ment for, fikk jeg svaret: «Det er den magiske kurven min.» Ved siden av kurven var det flere bananblader, som bestemor snudde fra tid til annen. Jeg var nysgjerrig: «Hva bruker du bladene til, bestemor?» spurte jeg. Det eneste svaret jeg fikk, var: «De er de magiske bladene mine.»",
       "tokens": [
@@ -560,7 +562,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "It was so interesting watching Grandma, the bananas, the banana leaves and the big straw basket. But Grandma sent me off to my mother on an errand. \"Grandma, please, let me watch as you prepare...\" \"Don't be stubborn, child, do as you are told,\" she insisted. I took off running.",
       "targetText": "Det var så interessant å se på bestemor, bananene, bananbladene og den store stråkurven. Men bestemor sendte meg av gårde til mamma for et ærend. «Bestemor, vær så snill, la meg få se på mens du forbereder ...» «Ikke vær så sta, jenta mi, gjør det du har blitt bedt om», insisterte hun. Jeg sprang av gårde.",
       "tokens": [
@@ -806,7 +807,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas. \"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\" It was so disappointing!",
       "targetText": "Da jeg kom tilbake, satt bestemor utenfor, men med verken kurven eller bananene. «Bestemor, hvor er kurven, hvor er bananene, og hvor ...» Men det eneste svaret jeg fikk, var: «De er på det magiske stedet mitt.» Det var så skuffende!",
       "tokens": [
@@ -987,7 +987,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Two days later, Grandma sent me to fetch her walking stick from her bedroom. As soon as I opened the door, I was welcomed by the strong smell of ripening bananas. In the inner room was grandma's big magic straw basket. It was well hidden by an old blanket. I lifted it and sniffed that glorious smell.",
       "targetText": "To dager senere ba bestemor meg om å hente stokken hennes fra soverommet. Så snart jeg åpnet døra, ble jeg møtt av den sterke lukten av modne bananer. I det innerste rommet var bestemors store magiske stråkurv. Den var godt gjemt av et gammelt teppe. Jeg løftet det og luktet på den vidunderlige duften.",
       "tokens": [
@@ -1217,7 +1216,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Grandma's voice startled me when she called, \"What are you doing? Hurry up and bring me the stick.\" I hurried out with her walking stick. \"What are you smiling about?\" Grandma asked. Her question made me realise that I was still smiling at the discovery of her magic place.",
       "targetText": "Bestemors stemme skremte meg da hun ropte: «Hva holder du på med?» «Skynd deg og ta med stokken.» Jeg skyndte meg ut med stokken hennes. «Hva er det du smiler for?» spurte bestemor. Spørsmålet hennes fikk meg til å innse at jeg fortsatt smilte over oppdagelsen av det magiske stedet hennes.",
       "tokens": [
@@ -1439,7 +1437,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more. There was a bunch of very ripe ones. I picked one and hid it in my dress. After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
       "targetText": "Neste dag, da bestemor kom for å besøke moren min, skyndte jeg meg av gårde til huset hennes for å sjekke bananene en gang til. Det var en klase veldig modne bananer der. Jeg tok én og gjemte den i kjolen min. Etter at jeg hadde dekket kurven, gikk jeg bak huset og spiste den fort. Det var den søteste bananen jeg noensinne hadde smakt.",
       "tokens": [
@@ -1715,7 +1712,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe. I couldn't help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside. I just managed to hide the bananas under my dress and walked past her.",
       "targetText": "Neste dag mens bestemor var i kjøkkenhagen og plukket grønnsaker, snek jeg meg inn og tittet på bananene. Nesten alle var modne. Jeg kunne ikke la være å ta en klase med fire. I det jeg listet meg mot døra, hørte jeg bestemor hoste utenfor. Jeg rakk så vidt å gjemme bananene under kjolen og gikk forbi henne.",
       "tokens": [
@@ -1962,7 +1958,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market. I did not hurry to visit her that day. But I could not avoid her for long.",
       "targetText": "Neste dag var det markedsdag. Bestemor stod opp tidlig. Hun tok alltid med modne bananer og maniok for å selge på markedet. Jeg skyndte meg ikke for å besøke henne den dagen. Men jeg kunne ikke unnvike henne veldig lenge.",
       "tokens": [
@@ -2135,7 +2130,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why. That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
       "targetText": "Senere den kvelden sendte mor, far og bestemor bud etter meg. Jeg visste hvorfor. Da jeg la meg til å sove den natten, visste jeg at jeg ikke kunne stjele igjen, ikke fra bestemor, ikke fra foreldrene mine, og definitivt ikke fra noen andre.",
       "tokens": [
@@ -2325,16 +2319,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 535,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

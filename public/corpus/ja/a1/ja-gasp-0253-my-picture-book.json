@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0253-my-picture-book",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "私の絵本",
   "sourceTitle": "My Picture Book",
   "summary": "A girl",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 4,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "A girl",
       "targetText": "女の子",
       "tokens": [
@@ -23,7 +26,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "A bird",
       "targetText": "鳥",
       "tokens": [
@@ -35,7 +37,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "A lion",
       "targetText": "ライオン",
       "tokens": [
@@ -47,7 +48,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "A cat",
       "targetText": "猫",
       "tokens": [
@@ -57,11 +57,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 4,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

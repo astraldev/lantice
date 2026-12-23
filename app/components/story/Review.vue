@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import type { Story } from '~~/shared/types/corpus'
-import { formatWordKey } from '~~/shared/utils/wordKey'
+import { formatWordKey } from '~~/shared/utils/word-key'
 
 export interface StoryReviewProps {
   /** Completed story with aligned sentences. */

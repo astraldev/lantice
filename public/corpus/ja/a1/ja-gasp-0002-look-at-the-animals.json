@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0002-look-at-the-animals",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "動物たちを見てごらん",
   "sourceTitle": "Look at the animals",
   "summary": "Look at the animals.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 57,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Look at the animals.",
       "targetText": "動物たちを見てごらん。",
       "tokens": [
@@ -44,7 +47,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The cow says, \"Moo.\"",
       "targetText": "うしが「モー」とないている。",
       "tokens": [
@@ -83,7 +85,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The goat says, \"Meh, meh.\"",
       "targetText": "やぎが「メー、メー」とないている。",
       "tokens": [
@@ -127,7 +128,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The horse says, \"Neigh.\"",
       "targetText": "うまが「ヒヒーン」とないている。",
       "tokens": [
@@ -170,7 +170,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The pig says, \"Grunt.\"",
       "targetText": "ぶたが「ブーブー」とないている。",
       "tokens": [
@@ -209,7 +208,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The chicken says, \"Cluck.\"",
       "targetText": "にわとりが「コッコッ」とないている。",
       "tokens": [
@@ -248,7 +246,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The dog says, \"Woof.\"",
       "targetText": "いぬが「ワン」とほえている。",
       "tokens": [
@@ -287,7 +284,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The farmer says, \"Shhh!\"",
       "targetText": "農夫が「しーっ！」と言っている。",
       "tokens": [
@@ -324,11 +320,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 57,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

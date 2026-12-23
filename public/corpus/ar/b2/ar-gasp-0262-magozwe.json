@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0262-magozwe",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B2",
   "title": "ماقزوي",
   "sourceTitle": "Magozwe",
   "summary": "In the busy city of Nairobi, far away from a caring life at home, lived a group of homeless boys. They welcomed each day just as it came. On one morning, the boys were packing their mats after sleeping on cold pavements. To chase away the cold they lit a fire with rubbish. Among the group of boys was Magozwe. He was the youngest.",
-  "readingMinutes": 6,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 747,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "In the busy city of Nairobi, far away from a caring life at home, lived a group of homeless boys. They welcomed each day just as it came. On one morning, the boys were packing their mats after sleeping on cold pavements. To chase away the cold they lit a fire with rubbish. Among the group of boys was Magozwe. He was the youngest.",
       "targetText": "في مدينة نيروبي الصاخبة، بعيداً عن الحياة العائلية ودفئها، يعيش مجموعة من الصبيان بدون مأوى. كانوا يستقبلون كل يوم كما يأتي، لا أمل لهم فيه. وفي صباح أحد الأيام، أخذ الأطفال يحزمون حصائرهم بعد النوم على الأرصفة الباردة، ثم أشعلوا ناراً مما وجدوه من قمامة لمقاومة البرد. كان ماقزوي أحد هؤلاء الصبيان وكان أصغرهم سناً.",
       "tokens": [
@@ -250,7 +253,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "When Magozwe's parents died, he was only five years old. He went to live with his uncle. This man did not care about the child. He did not give Magozwe enough food. He made the boy do a lot of hard work.",
       "targetText": "كان ماقزوي يبلغ من العمر خمس سنوات عندما توفي والداه، فانتقل للعيش مع خاله. لكن هذا الرجل لم يكترث بالطفل ولم يوفر له القدر الكافي من الطعام كما كان يجبره على القيام بأعمال شاقة.",
       "tokens": [
@@ -397,7 +399,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "If Magozwe complained or questioned, his uncle beat him. When Magozwe asked if he could go to school, his uncle beat him and said, \"You're too stupid to learn anything.\" After three years of this treatment Magozwe ran away from his uncle. He started living on the street.",
       "targetText": "وكان أيضاً يضربه كلما استفسر ماقزوي عن أمر أو تذمر من كثرة العمل. وعندما طلب ماقزوي من خاله أن يسمح له بالذهاب إلى المدرسة ضربه من جديد قائلا: \"أنت غبي جدا ولن تتعلم أي شيء\". وبعد ثلاث سنوات من هذه المعاملة القاسية، هرب ماقزوي من خاله وبدأ يعيش في الشارع.",
       "tokens": [
@@ -612,7 +613,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Street life was difficult and most of the boys struggled daily just to get food. Sometimes they were arrested, sometimes they were beaten. When they were sick, there was no one to help. The group depended on the little money they got from begging, and from selling plastics and other recycling. Life was even more difficult because of fights with rival groups who wanted control of parts of the city.",
       "targetText": "كانت الحياة في الشارع صعبة وكان أغلب الأطفال يعانون يومياً من أجل لقمة العيش. فكانت الشرطة تلقي عليهم القبض أحياناً، وأحياناً أخرى كانوا يتعرضون للضرب. وكانوا إذا ما مرضوا لا يجدون من يقدم لهم يد المساعدة. كانت مجموعة الأطفال تعتمد على النزر القليل من المال الذي كانوا يحصلون عليه من التسول ومن بيع البلاستيك ومواد أخرى مما تقع إعادة تدويره. كانت الحياة تزداد صعوبة خاصة بسبب المعارك التي تحدث بين جماعات الأطفال المتنافسة من أجل السيطرة على أحياء المدينة.",
       "tokens": [
@@ -944,7 +944,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "One day while Magozwe was looking through the dustbins, he found an old tattered storybook. He cleaned the dirt from it and put it in his sack. Every day after that he would take out the book and look at the pictures. He did not know how to read the words.",
       "targetText": "وفي يوم من الأيام، بينما كان ماقزوي يبحث في صناديق القمامة عن شيء يأكله، إذ به يجد مجموعة قصص رثة ممزقة. قام ماقزوي بتنظيف القصص من الأوساخ ووضعها في جرابه. وكان كل يوم يخرج الكتاب من كيسه وينظر إلى الصور، إذ لم يكن ماقزوي يعرف قراءة الكلمات.",
       "tokens": [
@@ -1146,7 +1145,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The pictures told the story of a boy who grew up to be a pilot. Magozwe would daydream of being a pilot. Sometimes, he imagined that he was the boy in the story.",
       "targetText": "كانت الصور تحكي قصة طفل نشأ ليكون طياراً. أصبح ماقزوي يمضي يومه حالماً بأن يكون طياراً، وكان من حين لآخر يرى نفسه مكان ذاك الولد الذي تصفه الصور.",
       "tokens": [
@@ -1270,7 +1268,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "It was cold and Magozwe was standing on the road begging. A man walked up to him. \"Hello, I'm Thomas. I work near here, at a place where you can get something to eat,\" said the man. He pointed to a yellow house with a blue roof. \"I hope you will go there to get some food?\" he asked. Magozwe looked at the man, and then at the house. \"Maybe,\" he said, and walked away.",
       "targetText": "كان الجو بارداً وكان ماقزوي يقف متسولاً في الطريق عندما تقدم إليه رجل قائلا: \"أهلاً... أنا توماس. أعمل قريباً من هنا، في مكان يمكن أن تجد فيه شيئاً تأكله\". وأشار بإصبعه إلى منزل أصفر ذي سقف أزرق، وسأل ماقزوي: \"ألا ترغب في الذهاب إلى هناك لتناول بعض الطعام؟\". نظر ماقزوي إلى الرجل ثم إلى المنزل وقال: \"ربما\" وانصرف بعيداً.",
       "tokens": [
@@ -1532,7 +1529,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Over the months that followed, the homeless boys got used to seeing Thomas around. He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people's lives. He was serious and patient, never rude or disrespectful. Some of the boys started going to the yellow and blue house to get food at midday.",
       "targetText": "توالت الأشهر بعد ذلك، وتعود الأولاد المشردون على رؤية توماس يرتاد المكان الذي يتواجدون فيه. كان يحب الحديث إلى الناس، وخاصة من كانوا يعيشون في الشوارع. كان يستمع إلى قصص حياتهم. وكان جدياً، صبوراً، ولم يكن قاسياً أبداً ولا قليل الاحترام لهم. بدأ بعض الصبيان يترددون على المنزل ذي اللونين الأصفر والأزرق للحصول على ما يسد رمقهم عند منتصف النهار.",
       "tokens": [
@@ -1791,7 +1787,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Magozwe was sitting on the pavement looking at his picture book when Thomas sat down next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a pilot,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"I don't know, I can't read,\" said Magozwe quietly.",
       "targetText": "كان ماقزوي يوما ما جالساً على الرصيف يتأمل كتاب الصور عندما جلس توماس لجانبه وسأله: \"عما تحكي هذه القصة؟\". أجاب ماقزوي: \"عن ولد أصبح طياراً\". قال توماس: \"ما اسم هذا الولد؟\" أجاب ماقزوي بهدوء: \"لا أعرف. لا أستطيع القراءة\".",
       "tokens": [
@@ -1969,7 +1964,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "When they met, Magozwe began to tell his own story to Thomas. It was the story of his uncle and why he ran away. Thomas didn't talk a lot, and he didn't tell Magozwe what to do, but he always listened carefully. Sometimes they would talk while they ate at the house with the blue roof.",
       "targetText": "عندما تقابلا، بدأ ماقزوي يسرد قصته على توماس، قصته مع خاله وكيف هرب منه. لم يتكلم توماس كثيرا، ولم يُمْلِ على ماقزوي ما يجب عليه فعله، لكنه كان يصغي إليه بانتباه طوال الوقت. وكانا أحياناً يواصلان حديثهما بينما يتناولان الطعام في المنزل ذي السقف الأزرق.",
       "tokens": [
@@ -2166,7 +2160,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Around Magozwe's tenth birthday, Thomas gave him a new storybook. It was a story about a village boy who grew up to be a famous soccer player. Thomas read that story to Magozwe many times, until one day he said, \"I think it's time you went to school and learned to read. What do you think?\" Thomas explained that he knew of a place where children could stay, and go to school.",
       "targetText": "وبحلول عيد ميلاد ماقزوي العاشر، أهداه توماس قصةً جديدةً. كانت القصة تحكي عن ولد نشأ في قرية ليصبح بعد ذلك لاعب كرة قدم مشهور. قرأ توماس القصة مرات عديدة لماقزوي، ثم قال له في أحد الأيام: \"أظن أن الوقت قد حان لتذهب إلى المدرسة وتتعلم القراءة، ما رأيك؟\" وأوضح له بأنه يعرف مكانا يمكن لأطفال الشوارع أن يقيموا فيه ويرتادوا المدرسة.",
       "tokens": [
@@ -2428,7 +2421,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Magozwe thought about this new place, and about going to school. What if his uncle was right and he was too stupid to learn anything? What if they beat him at this new place? He was afraid. \"Maybe it is better to stay living on the street,\" he thought.",
       "targetText": "فكر ماقزوي في هذا المكان الجديد وفي الذهاب إلى المدرسة وتساءل: \"ماذا لو كان خاله على حق حينما نعته بالغبي؟ لن يستطيع تعلم أي شيء عند ذلك. ماذا لو قاموا بضربه في ذاك المكان الجديد؟\" شعر ماقزوي بالخوف وقال محدثا نفسه: \"قد يكون من الأفضل لي مواصلة العيش في الشارع\".",
       "tokens": [
@@ -2644,7 +2636,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "He shared his fears with Thomas. Over time the man reassured the boy that life could be better at the new place.",
       "targetText": "أعلم ماقزوي توماس بمخاوفه. وبمرور الوقت طمأن توماس الصبي بأن الحياة قد تكون أفضل في المكان الجديد.",
       "tokens": [
@@ -2722,7 +2713,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "And so Magozwe moved into a room in a house with a green roof. He shared the room with two other boys. Altogether there were ten children living at that house. Along with Auntie Cissy and her husband, three dogs, a cat, and an old goat.",
       "targetText": "لذا انتقل ماقزوي للعيش بغرفة في منزل ذي سقف أخضر. تقاسم الغرفة مع صبيين آخرين. كان المنزل يضم عشرة أولاد إلى جانب العمة سيسي وزوجها وثلاثة كلاب وقطة وعنزة عجوز.",
       "tokens": [
@@ -2853,7 +2843,6 @@
     },
     {
       "index": 14,
-      "paragraphIndex": 4,
       "sourceText": "Magozwe started school and it was difficult. He had a lot to catch up. Sometimes he wanted to give up. But he thought about the pilot and the soccer player in the storybooks. Like them, he did not give up.",
       "targetText": "بدأ ماقزوي الدراسة. كانت صعبة في البدء، وكان عليه أن يعمل جاهداً لتدارك ضعفه. مرت عليه لحظات يأس أراد فيها أن يغادر المكان لكنه كان في كل مرة يتذكر قائد الطائرة ولاعب كرة القدم اللذين تحكي عنهما القصص، وعقد العزم على ألا يغادر المدرسة وأن يواصل تعليمه.",
       "tokens": [
@@ -3055,7 +3044,6 @@
     },
     {
       "index": 15,
-      "paragraphIndex": 5,
       "sourceText": "Magozwe was sitting in the yard at the house with the green roof, reading a storybook from school. Thomas came up and sat next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a teacher,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"His name is Magozwe,\" said Magozwe with a smile.",
       "targetText": "وفي يوم من الأيام، كان ماقزوي جالسا في فناء المنزل ذي السقف الأخضر يقرأ قصة من المدرسة عندما أقبل توماس وجلس لجانبه سائلا: \"عما تتحدث القصة؟\" رد ماقزوي قائلا: \"إنها تحكي عن صبي أصبح مدرسا\" سأل توماس: \"ما اسم هذا الصبي؟\" أجاب ماقروي مبتسما: \"اسمه ماقزوي\".",
       "tokens": [
@@ -3258,21 +3246,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 747,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

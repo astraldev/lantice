@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0291-what-vusi-s-sister-said",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "B2",
   "title": "Det søstera til Vusi sa",
   "sourceTitle": "What Vusi's sister said",
   "summary": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents. They want to make a large cake for your sister's wedding.\"",
-  "readingMinutes": 4,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 520,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents. They want to make a large cake for your sister's wedding.\"",
       "targetText": "Tidlig en morgen ropte bestemoren til Vusi på ham: «Vusi, vær snill og ta med dette egget til foreldrene dine. De vil lage en stor kake til bryllupet til søstera di.»",
       "tokens": [
@@ -148,7 +151,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "On his way to his parents, Vusi met two boys picking fruit. One boy grabbed the egg from Vusi and shot it at a tree. The egg broke.",
       "targetText": "På vei til foreldrene sine møtte Vusi to gutter som plukket frukt. Én gutt snappet egget fra Vusi og kastet det på et tre. Egget knuste.",
       "tokens": [
@@ -263,7 +265,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"What have you done?\" cried Vusi. \"That egg was for a cake. The cake was for my sister's wedding. What will my sister say if there is no wedding cake?\"",
       "targetText": "«Hva har du gjort?» ropte Vusi. «Det egget var ment for en kake. Kaka var til bryllupet til søstera mi. Hva kommer søstera mi til å si hvis det ikke blir noen bryllupskake?»",
       "tokens": [
@@ -410,7 +411,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The boys were sorry for teasing Vusi. \"We can't help with the cake, but here is a walking stick for your sister,\" said one. Vusi continued on his journey.",
       "targetText": "Guttene var lei seg for at de ertet Vusi. «Vi kan ikke hjelpe deg med kaka, men her er en kjepp til søstera di», sa den ene. Vusi fortsatte på reisen.",
       "tokens": [
@@ -548,7 +548,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Along the way he met two men building a house. \"Can we use that strong stick?\" asked one. But the stick was not strong enough for building, and it broke.",
       "targetText": "På veien møtte han to menn som bygget et hus. «Kan vi bruke den sterke kjeppen?» spurte den ene. Men kjeppen var ikke sterk nok for bygningen, så den knakk.",
       "tokens": [
@@ -682,7 +681,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "\"What have you done?\" cried Vusi. \"That stick was a gift for my sister. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
       "targetText": "«Hva har du gjort?» ropte Vusi. «Den kjeppen var en gave til søstera mi. Fruktplukkerne ga meg den kjeppen fordi de knuste egget som var ment for kaka. Kaka var ment for bryllupet til søstera mi. Nå er det ikke noe egg, ikke noen kake, og ikke noen gave. Hva kommer søstera mi til å si?»",
       "tokens": [
@@ -925,7 +923,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The builders were sorry for breaking the stick. \"We can't help with the cake, but here is some thatch for your sister,\" said one. And so Vusi continued on his journey.",
       "targetText": "Bygningsarbeiderne var lei seg for at de knakk kjeppen. «Vi kan ikke hjelpe deg med kaka, men her er litt halmtekke for huset til søstera di», sa den ene. Og slik fortsatte Vusi på reisen.",
       "tokens": [
@@ -1079,7 +1076,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Along the way, Vusi met a farmer and a cow. \"What delicious thatch, can I have a nibble?\" asked the cow. But the thatch was so tasty that the cow ate it all!",
       "targetText": "På veien møtte Vusi en bonde og ei ku. «For noe deilig halm, kan jeg få en smakebit?» spurte kua. Men halmen smakte så godt at kua spiste opp alt!",
       "tokens": [
@@ -1213,7 +1209,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "\"What have you done?\" cried Vusi. \"That thatch was a gift for my sister. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for my sister's cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
       "targetText": "«Hva har du gjort?» ropte Vusi. «Den halmen var en gave til søstera mi. Bygningsarbeiderne ga meg den halmen fordi de knakk kjeppen fra fruktplukkerne. Fruktplukkerne ga meg kjeppen fordi de knuste egget ment for kaka til søstera mi. Kaka var ment for bryllupet til søstera mi. Nå er det ikke noe egg, ikke noen kake, og ikke noen gave. Hva kommer søstera mi til å si?»",
       "tokens": [
@@ -1501,7 +1496,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "The cow was sorry she was greedy. The farmer agreed that the cow could go with Vusi as a gift for his sister. And so Vusi carried on.",
       "targetText": "Kua var lei seg for at hun var grådig. Bonden ble enig i at kua skulle følge med Vusi som en gave til søstera hans. Og slik fortsatte Vusi.",
       "tokens": [
@@ -1628,7 +1622,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "But the cow ran back to the farmer at supper time. And Vusi got lost on his journey. He arrived very late for his sister's wedding. The guests were already eating.",
       "targetText": "Men kua sprang tilbake til bonden rundt middagstid. Og Vusi gikk seg vill på reisen. Han kom fram veldig sent til bryllupet til søstera si. Gjestene var allerede i gang med å spise.",
       "tokens": [
@@ -1772,7 +1765,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "\"What shall I do?\" cried Vusi. \"The cow that ran away was a gift, in return for the thatch the builders gave me. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding. Now there is no egg, no cake, and no gift.\"",
       "targetText": "«Hva skal jeg gjøre?» ropte Vusi. «Den kua som sprang bort, var en gave til gjengjeld for halmen som bygningsarbeiderne ga meg. Bygningsarbeiderne ga meg halmen fordi de knakk kjeppen fra fruktplukkerne. Fruktplukkerne ga meg kjeppen fordi de knuste egget som var ment for kaka. Kaka var ment for bryllupet. Nå er det ikke noe egg, ikke noen kake, og ikke noen gave.»",
       "tokens": [
@@ -2044,7 +2036,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Vusi's sister thought for a while, then she said, \"Vusi my brother, I don't really care about gifts. I don't even care about the cake! We are all here together, I am happy. Now put on your smart clothes and let's celebrate this day!\" And so that's what Vusi did.",
       "targetText": "Søstera til Vusi tenkte en stund, så sa hun: «Vusi, kjære bror, jeg bryr meg virkelig ikke om gaver. Jeg bryr meg ikke en gang om kaka! Vi er alle sammen samlet her, så jeg er glad. Så ta på deg noen fine klær, og la oss feire denne dagen!» Så det var det Vusi gjorde.",
       "tokens": [
@@ -2286,16 +2277,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 520,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "es-el-puente-de-septiembre",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B1",
   "title": "El puente de septiembre",
   "sourceTitle": "El puente de septiembre",
+  "summary": "A planned beach weekend in Cádiz turns into an unexpected exploration of a hidden cove when rain forces two friends off the sand.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/el-puente-de-septiembre"
+  },
+  "dir": "ltr",
+  "wordCount": 250,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "They had planned the September long weekend in Cádiz since the summer began, with the idea of lying in the sun and swimming all weekend.",
       "targetText": "Habían planeado el puente de septiembre en Cádiz desde que empezó el verano, con la idea de tumbarse al sol y nadar todo el fin de semana.",
       "tokens": [
@@ -128,7 +133,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "They arrived at the hostel on Friday afternoon and the owner, a woman about sixty, gave them the keys with a smile and wished them a good weekend.",
       "targetText": "Llegaron al hostal el viernes por la tarde y la dueña, una mujer de unos sesenta años, les dio las llaves con una sonrisa y les deseó buen fin de semana.",
       "tokens": [
@@ -264,7 +268,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Saturday dawned cloudy and the wind was blowing hard. 'This doesn't look good,' said Marcos while looking at the sky.",
       "targetText": "El sábado amaneció nublado y el viento soplaba con fuerza. «Esto no pinta bien», dijo Marcos mientras miraba el cielo.",
       "tokens": [
@@ -356,7 +359,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Mid-morning it started to rain and they had to take shelter in a bar near the promenade.",
       "targetText": "A media mañana empezó a llover y tuvieron que refugiarse en un bar cerca del paseo marítimo.",
       "tokens": [
@@ -433,7 +435,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "There, an elderly local man heard them talking about the beach and told them: 'If you want to see something truly beautiful, go to the Birds' Cove. It's hidden, but it's worth it.'",
       "targetText": "Allí, un anciano del pueblo les oyó hablar de la playa y les dijo: «Si queréis ver algo bonito de verdad, id a la cala de los Pájaros. Está escondida, pero merece la pena».",
       "tokens": [
@@ -585,7 +586,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Marcos and Carla looked at each other. They didn't have a Plan B and the rain didn't seem like it was going to stop. 'We could try,' said Carla shrugging.",
       "targetText": "Marcos y Carla se miraron. No tenían plan B y la lluvia no parecía que fuera a parar. «Podríamos probar», dijo Carla encogiéndose de hombros.",
       "tokens": [
@@ -698,7 +698,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "They went back to the hostel to ask the owner how to get there. She smiled and drew a map on a napkin.",
       "targetText": "Volvieron al hostal a preguntarle a la dueña cómo llegar. Ella sonrió y dibujó un mapa en una servilleta.",
       "tokens": [
@@ -785,7 +784,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The trail was narrow and slippery from the rain. Sometimes they had to hold onto the rocks to keep from falling, but the landscape was stunning.",
       "targetText": "El sendero era estrecho y resbaladizo por la lluvia. A veces tenían que sujetarse a las rocas para no caerse, pero el paisaje era impresionante.",
       "tokens": [
@@ -897,7 +895,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "When they reached the cove, it stopped raining and the sun broke through the clouds. The water was turquoise and the rocks formed a natural pool.",
       "targetText": "Cuando llegaron a la cala, dejó de llover y el sol se abrió paso entre las nubes. El agua era turquesa y las rocas formaban una piscina natural.",
       "tokens": [
@@ -1021,7 +1018,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "'Good thing we didn't stay at the beach,' said Marcos. Carla nodded. Sometimes a failed plan is the best plan of all.",
       "targetText": "«Menos mal que no nos quedamos en la playa», dijo Marcos. Carla asintió. A veces un plan frustrado es el mejor plan de todos.",
       "tokens": [
@@ -1128,22 +1124,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 250,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/el-puente-de-septiembre"
-  },
-  "summary": "A planned beach weekend in Cádiz turns into an unexpected exploration of a hidden cove when rain forces two friends off the sand.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

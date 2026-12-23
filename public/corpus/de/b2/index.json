@@ -1,93 +1,62 @@
-{
-  "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
-  "level": "B2",
-  "storyCount": 6,
-  "stories": [
-    {
-      "id": "de-das-abendessen-mit-freunden",
-      "language": "de",
-      "languageLabel": "German",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Das Abendessen mit Freunden",
-      "sourceTitle": "Das Abendessen mit Freunden",
-      "summary": "A dinner between old friends turns tense when dietary choices reveal deeper life divides — and a simmering disagreement finally surfaces.",
-      "sentenceCount": 12,
-      "wordCount": 530,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/de/b2/de-das-abendessen-mit-freunden.json"
-    },
-    {
-      "id": "de-das-dorf-im-schwarzwald",
-      "language": "de",
-      "languageLabel": "German",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Das Dorf im Schwarzwald",
-      "sourceTitle": "Das Dorf im Schwarzwald",
-      "summary": "A historian discovers that an annual village festival commemorates an event the town would prefer to keep buried — and must decide whether to reveal the truth.",
-      "sentenceCount": 12,
-      "wordCount": 556,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/de/b2/de-das-dorf-im-schwarzwald.json"
-    },
-    {
-      "id": "de-der-kunstmarkt",
-      "language": "de",
-      "languageLabel": "German",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Der Kunstmarkt",
-      "sourceTitle": "Der Kunstmarkt",
-      "summary": "A young artist's work catches fire on social media, but the gallery owner questions its originality — and a deeper conflict about art and commerce unfolds.",
-      "sentenceCount": 12,
-      "wordCount": 540,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/de/b2/de-der-kunstmarkt.json"
-    },
-    {
-      "id": "de-der-testtag",
-      "language": "de",
-      "languageLabel": "German",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Der Testtag",
-      "sourceTitle": "Der Testtag",
-      "summary": "A routine product test at a Berlin startup uncovers a flaw that would have caused a major recall — but no one wants to hear bad news.",
-      "sentenceCount": 14,
-      "wordCount": 405,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/de/b2/de-der-testtag.json"
-    },
-    {
-      "id": "de-die-fusion",
-      "language": "de",
-      "languageLabel": "German",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Die Fusion",
-      "sourceTitle": "Die Fusion",
-      "summary": "A merger meeting reveals that two departments have fundamentally different visions — and the mediator must find common ground before the deal collapses.",
-      "sentenceCount": 12,
-      "wordCount": 418,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/de/b2/de-die-fusion.json"
-    },
-    {
-      "id": "de-die-reise-nach-hamburg",
-      "language": "de",
-      "languageLabel": "German",
-      "dir": "ltr",
-      "level": "B2",
-      "title": "Die Reise nach Hamburg",
-      "sourceTitle": "Die Reise nach Hamburg",
-      "summary": "A missed train connection forces a consultant to navigate Hamburg's hidden corners, and what starts as a disaster becomes an unexpected lesson in patience.",
-      "sentenceCount": 12,
-      "wordCount": 472,
-      "readingMinutes": 3,
-      "storyPath": "/corpus/de/b2/de-die-reise-nach-hamburg.json"
-    }
-  ]
-}
+[
+  {
+    "id": "de-das-abendessen-mit-freunden",
+    "language": "de",
+    "level": "B2",
+    "title": "Das Abendessen mit Freunden",
+    "summary": "A dinner between old friends turns tense when dietary choices reveal deeper life divides — and a simmering disagreement finally surfaces.",
+    "dir": "ltr",
+    "wordCount": 530,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-das-dorf-im-schwarzwald",
+    "language": "de",
+    "level": "B2",
+    "title": "Das Dorf im Schwarzwald",
+    "summary": "A historian discovers that an annual village festival commemorates an event the town would prefer to keep buried — and must decide whether to reveal the truth.",
+    "dir": "ltr",
+    "wordCount": 556,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-der-kunstmarkt",
+    "language": "de",
+    "level": "B2",
+    "title": "Der Kunstmarkt",
+    "summary": "A young artist's work catches fire on social media, but the gallery owner questions its originality — and a deeper conflict about art and commerce unfolds.",
+    "dir": "ltr",
+    "wordCount": 540,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-der-testtag",
+    "language": "de",
+    "level": "B2",
+    "title": "Der Testtag",
+    "summary": "A routine product test at a Berlin startup uncovers a flaw that would have caused a major recall — but no one wants to hear bad news.",
+    "dir": "ltr",
+    "wordCount": 405,
+    "sentenceCount": 14
+  },
+  {
+    "id": "de-die-fusion",
+    "language": "de",
+    "level": "B2",
+    "title": "Die Fusion",
+    "summary": "A merger meeting reveals that two departments have fundamentally different visions — and the mediator must find common ground before the deal collapses.",
+    "dir": "ltr",
+    "wordCount": 418,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-die-reise-nach-hamburg",
+    "language": "de",
+    "level": "B2",
+    "title": "Die Reise nach Hamburg",
+    "summary": "A missed train connection forces a consultant to navigate Hamburg's hidden corners, and what starts as a disaster becomes an unexpected lesson in patience.",
+    "dir": "ltr",
+    "wordCount": 472,
+    "sentenceCount": 12
+  }
+]

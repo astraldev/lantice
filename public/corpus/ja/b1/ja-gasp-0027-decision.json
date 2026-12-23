@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0027-decision",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B1",
   "title": "決意",
   "sourceTitle": "Decision",
   "summary": "My village had many problems. We made a long line to fetch water from one tap.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 337,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "My village had many problems. We made a long line to fetch water from one tap.",
       "targetText": "私の村はたくさんの問題をかかえていました。私たちは一つの蛇口から水を汲んでくるのに長い列をつくっていました。",
       "tokens": [
@@ -157,7 +160,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "We waited for food donated by others.",
       "targetText": "私たちは他人が寄付してくれる食べ物を待っていました。",
       "tokens": [
@@ -226,7 +228,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "We locked our houses early because of thieves.",
       "targetText": "私たちは泥棒のために早くに家の戸締りをしていました。",
       "tokens": [
@@ -303,7 +304,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Many children dropped out of school.",
       "targetText": "たくさんの子どもたちは中途で学校をやめてしまいました。",
       "tokens": [
@@ -368,7 +368,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Young girls worked as maids in other villages.",
       "targetText": "少女たちは他の村でメイドとして働いていました。",
       "tokens": [
@@ -429,7 +428,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Young boys roamed around the village while others worked on people's farms.",
       "targetText": "少年たちは他の人たちが農場で働く間、村中をぶらついていました。",
       "tokens": [
@@ -515,7 +513,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "When the wind blew, waste paper hung on trees and fences.",
       "targetText": "風が吹くと、ぼろ紙くずが木々やフェンスに引っかかっていました。",
       "tokens": [
@@ -589,7 +586,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "People were cut by broken glass that was thrown carelessly.",
       "targetText": "人々はぞんざいに捨てられた割れガラスで切り傷ができました。",
       "tokens": [
@@ -666,7 +662,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Then one day, the tap dried up and our containers were empty.",
       "targetText": "そしてある日、蛇口が干上がり私たちの水入れは空っぽになってしまいました。",
       "tokens": [
@@ -756,7 +751,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "My father walked from house to house asking people to attend a village meeting.",
       "targetText": "私のお父さんは村の会議に出席するよう人々に頼みながら、家から家へと歩きました。",
       "tokens": [
@@ -858,7 +852,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "People gathered under a big tree and listened.",
       "targetText": "人々は大きな木の下に集まり聞き入りました。",
       "tokens": [
@@ -911,7 +904,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "My father stood up and said, \"We need to work together to solve our problems.\"",
       "targetText": "私のお父さんは立ち上がって「我々の問題を解決するために協力し合う必要があります」と言いました。",
       "tokens": [
@@ -1030,7 +1022,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Eight-year-old Juma, sitting on a tree trunk shouted, \"I can help with cleaning up.\"",
       "targetText": "木の幹に座っていた8歳のジュマは「僕、お掃除手伝えるよ」と叫びました。",
       "tokens": [
@@ -1130,7 +1121,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "One woman said, \"The women can join me to grow food.\"",
       "targetText": "一人の女性が「女たちは私と食物の栽培を一緒にしましょう」と言いました。",
       "tokens": [
@@ -1225,7 +1215,6 @@
     },
     {
       "index": 14,
-      "paragraphIndex": 4,
       "sourceText": "Another man stood up and said, \"The men will dig a well.\"",
       "targetText": "もう一人の男性が立ち上がって「男たちは井戸を掘ろう」と言いました。",
       "tokens": [
@@ -1316,7 +1305,6 @@
     },
     {
       "index": 15,
-      "paragraphIndex": 5,
       "sourceText": "We all shouted with one voice, \"We must change our lives.\" From that day we worked together to solve our problems.",
       "targetText": "私たち全員が声をそろえて「私たちは生活を変えなければならないのだ」と叫びました。その日から私たちは問題を解決するために、みんなでともに取り組むようになったのです。",
       "tokens": [
@@ -1519,11 +1507,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 337,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

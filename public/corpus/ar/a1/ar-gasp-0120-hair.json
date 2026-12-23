@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0120-hair",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "الشعر",
   "sourceTitle": "Hair",
   "summary": "Thuli has short hair.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 27,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Thuli has short hair.",
       "targetText": "ثلي لديها شعر قصير",
       "tokens": [
@@ -35,7 +38,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Anna has long hair.",
       "targetText": "آنا لديها شعر طويل",
       "tokens": [
@@ -59,7 +61,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Cathy has the longest hair.",
       "targetText": "كاثي لديها أطول شعر",
       "tokens": [
@@ -83,7 +84,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Zama has plaited her hair.",
       "targetText": "زاما جدلت شعرها",
       "tokens": [
@@ -103,7 +103,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Baba has a beard.",
       "targetText": "بابا لديه لحية",
       "tokens": [
@@ -123,7 +122,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Zanele has combed her hair.",
       "targetText": "زانيلي مشطت شعرها",
       "tokens": [
@@ -143,7 +141,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Thabo has cut his hair.",
       "targetText": "ثيبو قص شعره",
       "tokens": [
@@ -163,7 +160,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Themba has shaved his hair.",
       "targetText": "ثيمبا أزال شعره",
       "tokens": [
@@ -181,21 +177,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 27,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

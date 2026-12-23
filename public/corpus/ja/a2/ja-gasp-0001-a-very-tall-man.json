@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0001-a-very-tall-man",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A2",
   "title": "とても背の高い男がいた",
   "sourceTitle": "A very tall man",
   "summary": "His hoe was too short.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 124,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "His hoe was too short.",
       "targetText": "かれのくわは短すぎた。",
       "tokens": [
@@ -56,7 +59,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "His doorway was too low.",
       "targetText": "かれの戸口は低すぎた。",
       "tokens": [
@@ -97,7 +99,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "His bed was too short.",
       "targetText": "かれのベッドは短すぎた。",
       "tokens": [
@@ -138,7 +139,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "His bicycle was too short.",
       "targetText": "かれの自転車は低すぎた。",
       "tokens": [
@@ -179,7 +179,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "This man was too tall!",
       "targetText": "かれはとにかく背が高すぎたのだ！",
       "tokens": [
@@ -232,7 +231,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "He made a very long hoe handle.",
       "targetText": "だからかれはとっての長いくわを作った。",
       "tokens": [
@@ -289,7 +287,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "He made very high door frames.",
       "targetText": "かれはとても高いドアのフレームを作った。",
       "tokens": [
@@ -338,7 +335,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "He made a very long bed.",
       "targetText": "かれはとても長いベッドを作った。",
       "tokens": [
@@ -379,7 +375,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "He bought a very high bicycle.",
       "targetText": "かれはとても背の高い自転車を買った。",
       "tokens": [
@@ -428,7 +423,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "He sat on a very high chair. He ate with a very long fork.",
       "targetText": "かれはとても高い椅子に座った。かれはとても長いフォークで食べた。",
       "tokens": [
@@ -506,7 +500,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "He left his house and lived in a big forest. He lived for many years.",
       "targetText": "かれは自分の家を出て広い森に住んだ。そしてそこに何年も住んだ。",
       "tokens": [
@@ -606,11 +599,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 124,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

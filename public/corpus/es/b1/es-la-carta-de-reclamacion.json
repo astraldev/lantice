@@ -1,15 +1,20 @@
 {
   "id": "es-la-carta-de-reclamacion",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B1",
   "title": "La carta de reclamación",
   "sourceTitle": "La carta de reclamación",
+  "summary": "Sofia must draft a formal complaint letter for a dissatisfied client but struggles to balance firmness and politeness in a Valencia office.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-carta-de-reclamacion"
+  },
+  "dir": "ltr",
+  "wordCount": 232,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Sofia arrived at the Valencia office at eight thirty with a coffee in her hand and a doubt in her head: how to draft a complaint letter without sounding aggressive.",
       "targetText": "Sofia llegó a la oficina de Valencia a las ocho y media con un café en la mano y una duda en la cabeza: cómo redactar una carta de reclamación sin sonar agresiva.",
       "tokens": [
@@ -153,7 +158,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Her boss, Mr. Gallardo, had passed the case to her the night before: an important client had been waiting three weeks for an order that never arrived complete.",
       "targetText": "Su jefe, el señor Gallardo, le había pasado el caso la noche anterior: un cliente importante llevaba tres semanas esperando un pedido que nunca llegó completo.",
       "tokens": [
@@ -270,7 +274,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The client was right: he had paid in advance and the material not only arrived late but three boxes were missing.",
       "targetText": "El cliente tenía razón: había pagado por adelantado y el material no solo llegó tarde, sino que faltaban tres cajas.",
       "tokens": [
@@ -361,7 +364,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Sofia opened the word processor and wrote: 'Dear client, we regret to inform you...' She deleted everything and started again.",
       "targetText": "Sofia abrió el procesador de textos y escribió: «Estimado cliente, lamentamos informarle...». Borró todo y empezó de nuevo.",
       "tokens": [
@@ -446,7 +448,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "'The problem,' her colleague Marta told her, 'isn't acknowledging the mistake, but proposing a solution without seeming weak.'",
       "targetText": "—El problema —le dijo su compañera Marta— no es reconocer el error, sino proponer una solución sin parecer débil.",
       "tokens": [
@@ -536,7 +537,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Sofia thought about using the conditional: 'We would appreciate it if you would accept a fifteen percent discount on your next order.' It sounded respectful, not submissive.",
       "targetText": "Sofia pensó en usar el condicional: «Le agradeceríamos que aceptara un descuento del quince por ciento en su próximo pedido». Sonaba respetuoso, no sumiso.",
       "tokens": [
@@ -647,7 +647,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "But the boss wanted something firmer. 'We can't give away discounts every time the warehouse makes a mistake,' he said.",
       "targetText": "Pero el jefe quería algo más firme. «No podemos regalar descuentos cada vez que el almacén se equivoca», dijo.",
       "tokens": [
@@ -735,7 +734,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Sofia adjusted the tone. She explained the facts objectively, offered apologies without overdoing it, and proposed a meeting to review the internal process.",
       "targetText": "Sofia ajustó el tono. Explicó los hechos de forma objetiva, ofreció disculpas sin exagerar y propuso una reunión para revisar el proceso interno.",
       "tokens": [
@@ -839,7 +837,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Mr. Gallardo read the letter, nodded, and said: 'Now that's it. Firm, but polite. The client knows we take the problem seriously.'",
       "targetText": "El señor Gallardo leyó la carta, asintió y dijo: «Esto sí. Firmes, pero con educación. El cliente sabe que nos tomamos en serio el problema».",
       "tokens": [
@@ -954,7 +951,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Sofia smiled. She hadn't won or lost; she had simply found the right words. Sometimes well-used courtesy is more powerful than pressure.",
       "targetText": "Sofia sonrió. No había ganado ni perdido; simplemente había encontrado las palabras justas. A veces la cortesía bien usada es más poderosa que la presión.",
       "tokens": [
@@ -1065,22 +1061,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 232,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-carta-de-reclamacion"
-  },
-  "summary": "Sofia must draft a formal complaint letter for a dissatisfied client but struggles to balance firmness and politeness in a Valencia office.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

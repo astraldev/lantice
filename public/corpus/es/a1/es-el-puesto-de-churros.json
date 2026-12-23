@@ -1,15 +1,20 @@
 {
   "id": "es-el-puesto-de-churros",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A1",
   "title": "El puesto de churros",
   "sourceTitle": "El puesto de churros",
+  "summary": "Luciana follows the smell of hot oil across the plaza and orders three churros with thick chocolate for the first time.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-puesto-de-churros"
+  },
+  "dir": "ltr",
+  "wordCount": 94,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Luciana follows the aroma of hot oil as she crosses the plaza.",
       "targetText": "Luciana sigue el aroma del aceite caliente mientras cruza la plaza.",
       "tokens": [
@@ -62,7 +67,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "There is a little golden cart where a man sells churros and thick hot chocolate.",
       "targetText": "Hay un carrito dorado donde un señor vende churros y chocolate espeso.",
       "tokens": [
@@ -120,7 +124,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "“Would you like three churros or six?” he asks with a broad smile. Luciana replies “three” because it is her first time.",
       "targetText": "«¿Quieres tres churros o seis?», pregunta con una sonrisa amplia. Luciana responde «tres» porque es su primera vez.",
       "tokens": [
@@ -206,7 +209,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The man carefully wraps the churros in paper and explains that the chocolate is hot but not too sweet.",
       "targetText": "El señor envuelve los churros en papel con cuidado y explica que el chocolate está caliente pero no muy dulce.",
       "tokens": [
@@ -295,7 +297,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Luciana hands over the coins, says thank you very much, and waits by the old bench in the plaza.",
       "targetText": "Luciana entrega las monedas, dice muchas gracias y espera junto al banco viejo de la plaza.",
       "tokens": [
@@ -369,7 +370,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "She dips a crispy churro into the chocolate and decides it is her favorite snack in the neighborhood.",
       "targetText": "Ella prueba el chocolate con un churro crujiente y decide que es su merienda favorita del barrio.",
       "tokens": [
@@ -446,22 +446,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 94,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-puesto-de-churros"
-  },
-  "summary": "Luciana follows the smell of hot oil across the plaza and orders three churros with thick chocolate for the first time.",
-  "readingMinutes": 1,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

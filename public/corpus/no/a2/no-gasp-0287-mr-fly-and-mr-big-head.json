@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0287-mr-fly-and-mr-big-head",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A2",
   "title": "Herr Flue og herr Storhode",
   "sourceTitle": "Mr Fly and Mr Big Head",
   "summary": "This is Mr Fly.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 112,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "This is Mr Fly.",
       "targetText": "Dette er herr Flue.",
       "tokens": [
@@ -36,7 +39,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "This is Mr Big Head.",
       "targetText": "Dette er herr Storhode.",
       "tokens": [
@@ -61,7 +63,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Mr Big Head and Mr Fly were friends. One day, they went for a walk together.",
       "targetText": "Herr Storhode og herr Flue var venner. En dag gikk de en tur sammen.",
       "tokens": [
@@ -127,7 +128,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "They came to the edge of a river, and started arguing with each other. Mr Fly said, \"You can't jump over this river!\" \"Yes, I can! It's you who can't!\" replied Mr Big Head.",
       "targetText": "De kom til en elvebredd og begynte å krangle. Herr Flue sa: «Du kan ikke hoppe over denne elva.» «Jo, jeg kan det! Det er du som ikke kan!» svarte herr Storhode.",
       "tokens": [
@@ -272,7 +272,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "\"You jump!\" said Mr Fly. \"No, you jump first,\" said Mr Big Head. So Mr Fly flew across the river.",
       "targetText": "«Hopp du!» sa herr Flue. «Nei, hopp du først», sa herr Storhode. Så herr Flue fløy over elva.",
       "tokens": [
@@ -360,7 +359,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Then Mr Big Head jumped into the river. But his head was so big that he started to sink.",
       "targetText": "Så hoppet herr Storhode inn i elva. Men hodet hans var så stort at han begynte å synke.",
       "tokens": [
@@ -442,7 +440,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Mr Fly laughed, \"Hee hee!\" But he laughed so much that his mouth tore in two from one side to the other!",
       "targetText": "Herr Flue lo: «ha, ha, ha!» Men han lo så mye at munnen hans revna fra den ene siden til den andre!",
       "tokens": [
@@ -542,16 +539,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 112,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "es-el-mercado",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A1",
   "title": "El Mercado",
   "sourceTitle": "El Mercado",
+  "summary": "Pedro visits a bustling market on a vibrant Saturday morning, seeking fresh ingredients for a delicious homemade soup.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-mercado"
+  },
+  "dir": "ltr",
+  "wordCount": 100,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It's Saturday morning and Pedro walks to the market.",
       "targetText": "Es sábado por la mañana y Pedro camina hacia el mercado.",
       "tokens": [
@@ -63,7 +68,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The market is full of life and vibrant colors.",
       "targetText": "El mercado está lleno de vida y colores vibrantes.",
       "tokens": [
@@ -110,7 +114,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "There are juicy fruits, fresh vegetables, and fragrant flowers. Pedro needs ripe tomatoes, onions, and crusty bread.",
       "targetText": "Hay frutas jugosas, verduras frescas y flores aromáticas. Pedro necesita tomates maduros, cebollas y pan crujiente.",
       "tokens": [
@@ -187,7 +190,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "“Good morning, sir,” Pedro says with a smile. “I would like a kilo of tomatoes, please,” he adds politely.",
       "targetText": "«Buenos días, señor», saluda Pedro con una sonrisa. «Quiero un kilo de tomates, por favor», pide con amabilidad.",
       "tokens": [
@@ -275,7 +277,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The seller, a kind man, hands him the tomatoes. They are red, large, and smell like summer.",
       "targetText": "El vendedor, un hombre amable, le entrega los tomates. Son rojos, grandes y huelen a verano.",
       "tokens": [
@@ -353,7 +354,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Pedro also buys fresh onions and golden bread.",
       "targetText": "Pedro también compra cebollas frescas y un pan dorado.",
       "tokens": [
@@ -399,7 +399,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "He pays with shiny coins and stores everything in his bag.",
       "targetText": "Paga con monedas brillantes y guarda todo en su bolsa.",
       "tokens": [
@@ -448,7 +447,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Upon arriving home, Pedro cooks a soup that smells delicious.",
       "targetText": "Al llegar a casa, Pedro cocina una sopa que huele deliciosa.",
       "tokens": [
@@ -501,22 +499,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 100,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-mercado"
-  },
-  "summary": "Pedro visits a bustling market on a vibrant Saturday morning, seeking fresh ingredients for a delicious homemade soup.",
-  "readingMinutes": 1,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

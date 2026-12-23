@@ -2,7 +2,7 @@
 import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 
 const LANGUAGE_NAMES = new Intl.ListFormat('en-GB', { type: 'disjunction' }).format(
-  SUPPORTED_LANGUAGES.filter((entry) => entry.available).map((entry) => entry.name),
+  SUPPORTED_LANGUAGES.map((entry) => entry.name),
 )
 
 const STEPS = [
@@ -45,7 +45,8 @@ const STEPS = [
           dark-src="/illustrations/reading-side-dark.svg"
           alt="A person sitting on the ground reading a book beside a potted plant"
           preload
-          figure-class="pointer-events-none relative z-10 -mt-16 -mb-[10%] max-w-md"
+          has-backdrop
+          figure-class="pointer-events-none z-10 -mt-16 -mb-[10%] max-w-md"
         />
         <HomeTypingDemo />
       </div>

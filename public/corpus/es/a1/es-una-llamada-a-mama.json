@@ -1,15 +1,20 @@
 {
   "id": "es-una-llamada-a-mama",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A1",
   "title": "Una llamada a mamá",
   "sourceTitle": "Una llamada a mamá",
+  "summary": "After a tiring day, a short call from his mother gives Marcos the energy to make dinner.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/una-llamada-a-mama"
+  },
+  "dir": "ltr",
+  "wordCount": 101,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Marcos steps out of the subway, exhausted, and the fresh air gives him a bit of energy.",
       "targetText": "Marcos sale del metro, agotado, y el aire fresco le da un poco de energía.",
       "tokens": [
@@ -80,7 +85,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Before dinner, he dials his mom’s number.",
       "targetText": "Antes de cenar, marca el número de su mamá.",
       "tokens": [
@@ -126,7 +130,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "She answers quickly because a pot of water is boiling in the kitchen.",
       "targetText": "Ella contesta rápido porque en la cocina hay una olla con agua hirviendo.",
       "tokens": [
@@ -188,7 +191,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "“Have you eaten dinner yet, son?” she asks warmly.",
       "targetText": "«¿Ya cenaste, hijo?», pregunta con cariño.",
       "tokens": [
@@ -224,7 +226,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Marcos says he has not and needs to rest for a few minutes before cooking.",
       "targetText": "Marcos responde que no y que necesita descansar unos minutos antes de cocinar.",
       "tokens": [
@@ -285,7 +286,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "His mother reminds him to hang his coat near the balcony and close the refrigerator door properly.",
       "targetText": "Su madre le recuerda colgar el abrigo cerca del balcón y cerrar bien la puerta del frigorífico.",
       "tokens": [
@@ -363,7 +363,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "“And don't forget to call me tomorrow,” she adds, pretending to sound serious.",
       "targetText": "«Y no olvides llamarme mañana», añade ella, jugando a ponerse seria.",
       "tokens": [
@@ -420,7 +419,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Marcos smiles: the conversation is short, but his mother's affection makes an ordinary day better.",
       "targetText": "Marcos sonríe: la conversación es corta, pero el cariño de su madre hace mejor un día cotidiano.",
       "tokens": [
@@ -498,22 +496,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 101,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/una-llamada-a-mama"
-  },
-  "summary": "After a tiring day, a short call from his mother gives Marcos the energy to make dinner.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

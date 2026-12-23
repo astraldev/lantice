@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0112-my-body",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "جسدي",
   "sourceTitle": "My body",
   "summary": "I can run with it.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 33,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I can run with it.",
       "targetText": "استطيع به أن أركض",
       "tokens": [
@@ -35,7 +38,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I can jump with it.",
       "targetText": "استطيع به أن أقفز",
       "tokens": [
@@ -59,7 +61,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I can dance with it.",
       "targetText": "استطيع به أن أرقص",
       "tokens": [
@@ -83,7 +84,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I can swim with it.",
       "targetText": "استطيع به أن أسبح",
       "tokens": [
@@ -107,7 +107,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I can skip with it.",
       "targetText": "استطيع به أن أقفز",
       "tokens": [
@@ -131,7 +130,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I can kick with it.",
       "targetText": "استطيع به أن أركل",
       "tokens": [
@@ -155,7 +153,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "I can escape with it.",
       "targetText": "استطيع به أن أهرب",
       "tokens": [
@@ -179,7 +176,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "But I can never fly with it.",
       "targetText": "لكنني لااستطيع به أن أطير.",
       "tokens": [
@@ -206,21 +202,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 33,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

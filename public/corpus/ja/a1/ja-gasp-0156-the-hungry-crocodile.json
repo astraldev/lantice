@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0156-the-hungry-crocodile",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "はらぺこのワニ",
   "sourceTitle": "The hungry crocodile",
   "summary": "Once there was a very hungry crocodile.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 50,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Once there was a very hungry crocodile.",
       "targetText": "むかしむかしあるところに、はらぺこのワニがいました。",
       "tokens": [
@@ -73,7 +76,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "He searched for food slowly and quietly. And then...",
       "targetText": "ゆっくりと静かに食べ物を探しました。そして……",
       "tokens": [
@@ -119,7 +121,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "POW!!! The crocodile strikes!",
       "targetText": "パクッ！！！ワニはとうとう捕まえました！",
       "tokens": [
@@ -165,7 +166,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "After that he is no longer hungry, and he is happy.",
       "targetText": "もうはらぺこじゃありません。幸せです。",
       "tokens": [
@@ -215,7 +215,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Until he gets hungry again.",
       "targetText": "またはらぺこになるまではね。",
       "tokens": [
@@ -258,11 +257,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 50,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

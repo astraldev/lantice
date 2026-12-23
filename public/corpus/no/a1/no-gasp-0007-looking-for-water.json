@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0007-looking-for-water",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A1",
   "title": "Å lete etter vann",
   "sourceTitle": "Looking for water",
   "summary": "Where can I get water.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 21,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Where can I get water.",
       "targetText": "Hvor kan jeg finne vann?",
       "tokens": [
@@ -40,7 +43,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "There is some water in the pot.",
       "targetText": "Det er noe i kjelen her.",
       "tokens": [
@@ -73,7 +75,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "It is too hot.",
       "targetText": "Det er for varmt.",
       "tokens": [
@@ -98,7 +99,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Can this water be cold.",
       "targetText": "Mon tro dette vannet er kaldt?",
       "tokens": [
@@ -129,16 +129,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 21,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

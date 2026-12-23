@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0129-lazy-little-brother",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "الأخ الصغير الكسول",
   "sourceTitle": "Lazy little brother",
   "summary": "I wake up and make fire.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 31,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I wake up and make fire.",
       "targetText": "أنا استيقظ و أشعل النار",
       "tokens": [
@@ -39,7 +42,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I boil some water.",
       "targetText": "أنا أغلي القليل من الماء",
       "tokens": [
@@ -67,7 +69,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I chop the firewood.",
       "targetText": "أنا أقطع حطب الأشجار",
       "tokens": [
@@ -91,7 +92,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I stir the pot.",
       "targetText": "أنا أحرك الوعاء",
       "tokens": [
@@ -111,7 +111,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I sweep the floor.",
       "targetText": "أنا أنظف الأرض",
       "tokens": [
@@ -131,7 +130,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I wash the dishes.",
       "targetText": "أنا أغسل الصحون",
       "tokens": [
@@ -151,7 +149,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Why do I work so hard... ... when my brother is busy playing?",
       "targetText": "لماذا أنا أعمل بجد... بينما أخي مشغول باللعب",
       "tokens": [
@@ -190,21 +187,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 31,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

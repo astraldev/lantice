@@ -1,15 +1,20 @@
 {
   "id": "de-spaete-im-supermarkt",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A2",
   "title": "Spät im Supermarkt",
   "sourceTitle": "Spät im Supermarkt",
+  "summary": "Lea kauft nach einem langen Bürotag Milch, Brot und Tomaten, gibt eine Pfandflasche ab und genießt den frischen Duft des Regens.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/spaete-im-supermarkt"
+  },
+  "dir": "ltr",
+  "wordCount": 105,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "After a long day at the office, Lea steps into the corner supermarket around eight because the fridge is nearly empty.",
       "targetText": "Nach einem langen Bürotag betritt Lea gegen acht Uhr den Supermarkt um die Ecke, weil der Kühlschrank fast leer ist.",
       "tokens": [
@@ -101,7 +106,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She needs milk, yogurt, and fresh bread, and she also wants to find a small pack of tomatoes for tomorrow's salad.",
       "targetText": "Sie braucht Milch, Joghurt und frisches Brot und möchte auch eine kleine Packung Tomaten für den Salat morgen finden.",
       "tokens": [
@@ -188,7 +192,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "At the checkout, she politely asks if she can return the deposit bottle she has in her bag.",
       "targetText": "An der Kasse fragt sie höflich, ob sie die Pfandflasche zurückgeben kann, die sie in ihrer Tasche hat.",
       "tokens": [
@@ -272,7 +275,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The cashier explains with a friendly smile how the machine prints the deposit voucher.",
       "targetText": "Die Kassiererin erklärt mit einem freundlichen Lächeln, wie die Maschine den Pfandbon druckt.",
       "tokens": [
@@ -336,7 +338,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Outside, it smells of fresh rain, and Lea nods contentedly because her shopping is done quickly despite the stress.",
       "targetText": "Draußen riecht es nach frischem Regen, und Lea nickt zufrieden, weil ihr Einkauf trotz des Stresses schnell erledigt ist.",
       "tokens": [
@@ -423,7 +424,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "At home, Lea puts the groceries in the fridge and prepares tomorrow's salad.",
       "targetText": "Zu Hause räumt Lea die Lebensmittel in den Kühlschrank und bereitet den Salat für morgen vor.",
       "tokens": [
@@ -495,19 +495,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 105,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/spaete-im-supermarkt"
-  },
-  "summary": "Lea kauft nach einem langen Bürotag Milch, Brot und Tomaten, gibt eine Pfandflasche ab und genießt den frischen Duft des Regens.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

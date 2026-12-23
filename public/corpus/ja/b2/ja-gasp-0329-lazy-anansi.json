@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0329-lazy-anansi",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B2",
   "title": "怠け者のアナンシ",
   "sourceTitle": "Lazy Anansi",
   "summary": "Once upon a time, there was a spider called Anansi. He was too lazy to cook his own food. Instead, he used to visit his friends and eat the delicious food they had cooked.",
-  "readingMinutes": 3,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 649,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Once upon a time, there was a spider called Anansi. He was too lazy to cook his own food. Instead, he used to visit his friends and eat the delicious food they had cooked.",
       "targetText": "アナンシというクモがいました。アナンシはとても怠け者で、自分のご飯を自分で作りません。そのかわりに、アナンシは友達が作ったおいしいご飯を食べに友達のところに行きます。",
       "tokens": [
@@ -196,7 +199,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "One day, he was walking past Rabbit's house when he smelled something cooking. \"Greens!\" he said excitedly. \"They're not quite ready yet,\" said Rabbit. \"You can help me with the washing up in the mean time.\" \"Sorry, I have things to do. I'll come back later,\" said Anansi.",
       "targetText": "ある日、うさぎさんの家の前をアナンシがとおったとき、野菜を作るにおいがしてきました。アナンシはとてもワクワクしていました。うさぎさんはアナンシに言いました。「まだ野菜の準備ができてないんだ。待っているあいだに、洗いものを手伝ってくれない？」アナンシは「ごめんね、やることがあるんだ。またくるよ。」と答えました。",
       "tokens": [
@@ -550,7 +552,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"How will I call you when they're ready?\" asked Rabbit. Anansi thought for a minute. \"I'll spin a web,\" he said, \"and tie one end around my leg and one end to your pot. When the greens are ready, pull on the web string and I'll come right away.\" So Anansi tied the web to the pot, and walked on.",
       "targetText": "すると、うさぎさんが「野菜ができたら呼ぼうか？」とアナンシに聞きました。そこでアナンシは少し考え、こういいました。「クモの糸を使うよ。クモの糸の片方を僕の足にむすんで、もう片方をきみのおなべにむすぶんだ。野菜ができたら、糸をひっぱって僕に知らせて。そうしたらすぐにくるからさ」。そしてアナンシはクモの糸をおなべにくくりつけ、歩いていきました。",
       "tokens": [
@@ -945,7 +946,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "A short while later he saw Monkey and his wife, cooking some beans in a large pot. \"Come and join us!\" they said. \"The beans are nearly ready.\" \"Sorry, I have things to do,\" said Anansi before they could ask him to help. \"But let me tie one end of this web around my leg and one end to your pot. When the beans are ready, pull on the web string, and I'll come.\"",
       "targetText": "つぎに、アナンシは豆を煮ていたおさるさんたちに会いました。「もうすぐ豆ができるんだ。一緒に食べようよ！」とおさるさんは言いました。アナンシは「ごめんね、やることがあるんだ。クモの糸の片方を僕の足に、もう片方をきみたちのおなべにむすんでもいいかい？豆ができたら、糸をひっぱって僕に知らせてよ。そうしたらくるからさ」。",
       "tokens": [
@@ -1323,7 +1323,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "He walked on until he smelled sweet potatoes. \"Anansi,\" called his friend Warthog. \"My pot is full of sweet potatoes and honey! Come and share my food with me. Here's a fork for you to help me stir.\" \"I'll come back later,\" said Anansi quickly. \"But let me tie one end of this web around my leg and one end to your pot. When the sweet potatoes are ready, pull on the web string, and I'll come.\"",
       "targetText": "アナンシがイボイノシシさんの家のそばを通りかかったとき、サツマイモのいいにおいがしてきました。イボイノシシさんはアナンシに言いました。「たくさんのサツマイモと蜂蜜を作ったから、一緒に食べようよ。このフォークでかきまぜるのを手伝ってくれない？」。アナンシは答えました。「あとでもどってくるよ。クモの糸の片方を僕の足に、もう片方をきみのおなべにむすんでもいいかい？サツマイモができたら、糸をひっぱって僕に知らせてよ。そうしたらくるからさ」。",
       "tokens": [
@@ -1774,7 +1773,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "By the time Anansi arrived at the river, each of his eight legs was tied to a different pot of delicious food. Just then, Anansi felt a tug on one of his legs. \"Rabbit's food is ready!\" he said, licking his lips.",
       "targetText": "アナンシが川につくころには、８本ある足にはそれぞれおいしい食べものがくくりつけられていました。そして、アナンシは１本の足がひっぱられるのを感じました。「うさぎさんのご飯ができたんだ！」と思い、よだれがでてきそうです。",
       "tokens": [
@@ -2026,7 +2024,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "He felt a second tug. And a third. And a fourth, fifth, sixth, seventh, eighth... Everyone was pulling on the web strings at the same time! \"Stop! Stop!\" he cried in pain, as his legs were stretched thinner and thinner. But no one could hear him.",
       "targetText": "アナンシの２本目の足も引っぱられました。すると、３本目、４本目、５本目、６本目、７本目、８本目とひっぱられます。みんなが同時にクモの糸をひっぱっているのです！アナンシの足がのびて細く細くなっていくので、かれは「やめて！やめて！」といたくて泣いてしまいました。でも、アナンシの声はだれにも聞こえません。",
       "tokens": [
@@ -2406,7 +2403,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Finally, the web strings could hold no longer. They snapped one by one. Anansi rolled into the river to soothe his painful legs. But his legs would not return to their normal shape. And he was too embarrassed to go to any of his friends and share their food that day.",
       "targetText": "ついには、それぞれのクモの糸はきれてしまいました。アナンシはいたみをなくすために、足を川の中にいれましたが、かれの足の形はかわってしまい、もとの足にはもどりませんでした。アナンシはとてもはずかしくなって、その日はどの友達にも会いにいくことができなくなってしまいました。",
       "tokens": [
@@ -2764,11 +2760,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 649,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

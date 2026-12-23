@@ -1,15 +1,20 @@
 {
   "id": "fr-la-reunion-des-anciens",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "B1",
   "title": "La réunion des anciens",
   "sourceTitle": "La réunion des anciens",
+  "summary": "At a class reunion in Brittany, an old photograph forces former classmates to confront a silence they have carried for twenty years.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/la-reunion-des-anciens"
+  },
+  "dir": "ltr",
+  "wordCount": 271,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "In a small café in Brittany, the former students' reunion was in full swing. They had hung garlands and brought out the local cider.",
       "targetText": "Dans un petit café de Bretagne, la réunion des anciens élèves battait son plein. On avait installé des guirlandes et sorti le cidre local.",
       "tokens": [
@@ -117,7 +122,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "About thirty former classmates had reunited after twenty years. Some hadn't seen each other since graduation day.",
       "targetText": "Une trentaine d'anciens camarades s'étaient retrouvés après vingt ans. Certains ne s'étaient pas vus depuis la remise des diplômes.",
       "tokens": [
@@ -206,7 +210,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "It was while rummaging through a box of memories that Pierre pulled out an old yellowed photograph. He showed it to everyone. \"Do you remember that day?\"",
       "targetText": "C'est en fouillant dans une boîte de souvenirs que Pierre sortit un vieux cliché jauni. Il le montra à la cantonade. « Vous vous souvenez de ce jour-là ? »",
       "tokens": [
@@ -328,7 +331,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Faces lit up. The photo showed the class in front of the school, on a day of a general strike. But in the background, a figure smiled mysteriously.",
       "targetText": "Les visages s'illuminèrent. La photo montrait la classe devant le lycée, un jour de grève générale. Mais au second plan, une silhouette souriait d'un air mystérieux.",
       "tokens": [
@@ -447,7 +449,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "\"Who is this person?\" asked Sophie, squinting. \"I've never seen her.\" An awkward silence settled around the table.",
       "targetText": "« Qui est cette personne ? » demanda Sophie en plissant les yeux. « Je ne l'ai jamais vue. » Un silence gêné s'installa autour de la table.",
       "tokens": [
@@ -555,7 +556,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "\"This photo hides a secret,\" Pierre murmured, his gaze fixed on the image. Looks froze. Everyone stared at the photo in silence.",
       "targetText": "« Ce cliché cache un secret, » murmura Pierre, le regard fixé sur l'image. Les regards se figèrent. Chacun regardait la photo en silence.",
       "tokens": [
@@ -660,7 +660,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The café around them kept buzzing, but their table had become an island. No one wanted to be the first to say what they knew or guessed.",
       "targetText": "Le café autour d'eux continuait à bourdonner, mais leur table était devenue une île. Personne ne voulait être le premier à dire ce qu'il savait ou devinait.",
       "tokens": [
@@ -781,7 +780,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "“It was Ms. Le Goff, our substitute teacher,” Marcel finally said. “She joined us outside the school to support the strike. The administration dismissed her the next day.”",
       "targetText": "« C'était Mme Le Goff, notre remplaçante », dit enfin Marcel. « Elle nous avait rejoints devant le lycée pour soutenir la grève. La direction l'a renvoyée le lendemain. »",
       "tokens": [
@@ -901,7 +899,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Sophie put the photo back on the table. “And we said nothing to defend her,” she murmured. No one contradicted her.",
       "targetText": "Sophie reposa la photo sur la table. « Et nous n'avons rien dit pour la défendre », murmura-t-elle. Personne ne la contredit.",
       "tokens": [
@@ -995,7 +992,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "The café owner brought a round of kouign-amann. The conversation resumed, but lower, as if the weight of unspoken years pressed on their shoulders.",
       "targetText": "Le patron du café apporta une tournée de kouign-amann. La conversation reprit, mais plus basse, comme si le poids des années non dites pesait sur leurs épaules.",
       "tokens": [
@@ -1115,7 +1111,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "As he left, Pierre slipped the photo into his pocket. The next day, he would look for Ms. Le Goff. Some memories, he understood, should not stay buried but finally be told.",
       "targetText": "En partant, Pierre glissa la photo dans sa poche. Le lendemain, il chercherait Mme Le Goff. Certains souvenirs, comprit-il, ne demandent pas à rester enfouis, mais à être enfin racontés.",
       "tokens": [
@@ -1249,28 +1244,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 271,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/la-reunion-des-anciens"
-  },
-  "summary": "At a class reunion in Brittany, an old photograph forces former classmates to confront a silence they have carried for twenty years.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

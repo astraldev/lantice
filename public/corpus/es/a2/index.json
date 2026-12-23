@@ -1,79 +1,52 @@
-{
-  "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
-  "level": "A2",
-  "storyCount": 5,
-  "stories": [
-    {
-      "id": "es-el-viaje-en-tren",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "A2",
-      "title": "El Viaje en Tren",
-      "sourceTitle": "El Viaje en Tren",
-      "summary": "Mateo embarks on a train journey to Valencia, discovering unexpected connections and the art of patience along the way.",
-      "sentenceCount": 5,
-      "wordCount": 105,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/es/a2/es-el-viaje-en-tren.json"
-    },
-    {
-      "id": "es-fin-de-semana-en-granada",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "A2",
-      "title": "Fin de semana en Granada",
-      "sourceTitle": "Fin de semana en Granada",
-      "summary": "Laura combines a squeaky suitcase, a hillside mirador, and a slow breakfast to learn Granada one staircase at a time.",
-      "sentenceCount": 6,
-      "wordCount": 121,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/es/a2/es-fin-de-semana-en-granada.json"
-    },
-    {
-      "id": "es-la-panaderia-del-sabado",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "A2",
-      "title": "La Panadería del Sábado",
-      "sourceTitle": "La Panadería del Sábado",
-      "summary": "Sofía goes out early for crusty bread, trades jokes with Don Ramón at the plaza bakery, and walks home through light rain with a simpler plan.",
-      "sentenceCount": 6,
-      "wordCount": 119,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/es/a2/es-la-panaderia-del-sabado.json"
-    },
-    {
-      "id": "es-primer-dia-en-la-oficina",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "A2",
-      "title": "Primer día en la oficina",
-      "sourceTitle": "Primer día en la oficina",
-      "summary": "Javier navigates the chaos of a new office, from logins to a bilingual microwave, before sending a team update.",
-      "sentenceCount": 5,
-      "wordCount": 116,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/es/a2/es-primer-dia-en-la-oficina.json"
-    },
-    {
-      "id": "es-una-tarde-en-la-biblioteca",
-      "language": "es",
-      "languageLabel": "Spanish",
-      "dir": "ltr",
-      "level": "A2",
-      "title": "Una Tarde en la Biblioteca",
-      "sourceTitle": "Una Tarde en la Biblioteca",
-      "summary": "Clara busca un rincón tranquilo para estudiar y se encuentra con una conversación inesperada en la biblioteca.",
-      "sentenceCount": 7,
-      "wordCount": 134,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/es/a2/es-una-tarde-en-la-biblioteca.json"
-    }
-  ]
-}
+[
+  {
+    "id": "es-el-viaje-en-tren",
+    "language": "es",
+    "level": "A2",
+    "title": "El Viaje en Tren",
+    "summary": "Mateo embarks on a train journey to Valencia, discovering unexpected connections and the art of patience along the way.",
+    "dir": "ltr",
+    "wordCount": 105,
+    "sentenceCount": 5
+  },
+  {
+    "id": "es-fin-de-semana-en-granada",
+    "language": "es",
+    "level": "A2",
+    "title": "Fin de semana en Granada",
+    "summary": "Laura combines a squeaky suitcase, a hillside mirador, and a slow breakfast to learn Granada one staircase at a time.",
+    "dir": "ltr",
+    "wordCount": 121,
+    "sentenceCount": 6
+  },
+  {
+    "id": "es-la-panaderia-del-sabado",
+    "language": "es",
+    "level": "A2",
+    "title": "La Panadería del Sábado",
+    "summary": "Sofía goes out early for crusty bread, trades jokes with Don Ramón at the plaza bakery, and walks home through light rain with a simpler plan.",
+    "dir": "ltr",
+    "wordCount": 119,
+    "sentenceCount": 6
+  },
+  {
+    "id": "es-primer-dia-en-la-oficina",
+    "language": "es",
+    "level": "A2",
+    "title": "Primer día en la oficina",
+    "summary": "Javier navigates the chaos of a new office, from logins to a bilingual microwave, before sending a team update.",
+    "dir": "ltr",
+    "wordCount": 116,
+    "sentenceCount": 5
+  },
+  {
+    "id": "es-una-tarde-en-la-biblioteca",
+    "language": "es",
+    "level": "A2",
+    "title": "Una Tarde en la Biblioteca",
+    "summary": "Clara busca un rincón tranquilo para estudiar y se encuentra con una conversación inesperada en la biblioteca.",
+    "dir": "ltr",
+    "wordCount": 134,
+    "sentenceCount": 7
+  }
+]

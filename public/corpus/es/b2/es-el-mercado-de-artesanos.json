@@ -1,15 +1,20 @@
 {
   "id": "es-el-mercado-de-artesanos",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B2",
   "title": "El mercado de artesanos",
   "sourceTitle": "El mercado de artesanos",
+  "summary": "A visitor at an Oaxaca artisan market discovers that a seemingly simple ceramic piece carries a story her local guide won't translate.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/el-mercado-de-artesanos"
+  },
+  "dir": "ltr",
+  "wordCount": 358,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "The Oaxaca artisan market buzzes on Saturday mornings. Clara, an English tourist, was walking through the stalls with Pablo, a local guide who knew every corner of the market.",
       "targetText": "El mercado de artesanos de Oaxaca bulle los sábados por la mañana. Clara, una turista inglesa, recorría los puestos con Pablo, un guía local que conocía cada rincón del mercado.",
       "tokens": [
@@ -142,7 +147,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Pablo pointed out the textiles, the wooden masks, and the clay pieces while explaining the origin of each piece with a confidence that Clara admired.",
       "targetText": "Pablo señalaba los textiles, las máscaras de madera y las piezas de barro mientras explicaba el origen de cada pieza con una seguridad que Clara admiraba.",
       "tokens": [
@@ -257,7 +261,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "At a stall at the back, a Zapotec artisan was arranging hand-painted clay pieces shaped like animals and flowers. Clara stopped in front of a small figure: a jaguar with blue spots.",
       "targetText": "En un puesto del fondo, un artesano zapoteca ordenaba piezas de barro pintadas a mano con formas de animales y flores. Clara se detuvo frente a una figura pequeña: un jaguar con manchas azules.",
       "tokens": [
@@ -407,7 +410,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "'How much does it cost?' Clara asked in her halting Spanish. The artisan smiled and said a price. Pablo interjected: 'He says three hundred pesos. A bit expensive, but it's authentic.'",
       "targetText": "—¿Cuánto cuesta? —preguntó Clara en su español titubeante. El artesano sonrió y dijo un precio. Pablo intervino: «Dice que trescientos pesos. Un poco caro, pero es auténtico».",
       "tokens": [
@@ -533,7 +535,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Clara didn't know if it was expensive or cheap. She liked the figure, but something in the artisan's gaze made her feel that this piece wasn't a simple travel souvenir.",
       "targetText": "Clara no sabía si era caro o barato. Le gustaba la figura, pero algo en la mirada del artesano la hizo sentir que aquella pieza no era un simple recuerdo de viaje.",
       "tokens": [
@@ -673,7 +674,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The artisan started speaking in Spanish, but mid-sentence he switched to his mother tongue and said something Clara didn't understand. Pablo frowned and didn't translate.",
       "targetText": "El artesano empezó a hablar en español, pero a media frase cambió a su lengua materna y dijo algo que Clara no entendió. Pablo frunció el ceño y no tradujo.",
       "tokens": [
@@ -805,7 +805,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "'What did he say?' Clara asked. Pablo hesitated. 'It's not important. Workshop things. Do you want to haggle or pay the price?'",
       "targetText": "—¿Qué ha dicho? —preguntó Clara. Pablo dudó. «No es importante. Cosas del taller. ¿Quieres regatear o lo pagas?»",
       "tokens": [
@@ -894,7 +893,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Clara sensed that Pablo was avoiding something. She paid the three hundred pesos, but instead of leaving, she stayed looking at the piece. 'Why did you make this jaguar?' she asked the artisan directly.",
       "targetText": "Clara intuyó que Pablo evitaba algo. Pagó los trescientos pesos, pero en lugar de irse, se quedó mirando la pieza. «¿Por qué hizo ese jaguar?», preguntó directamente al artesano.",
       "tokens": [
@@ -1026,7 +1024,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The artisan looked her in the eyes. Then, with gestures and scattered words, he told her a story that Clara half-understood: the jaguar was the guardian of a spring that his grandfather had protected until the roads came.",
       "targetText": "El artesano la miró a los ojos. Entonces, con gestos y palabras sueltas, le contó una historia que Clara entendió a medias: el jaguar era el guardián de un manantial que su abuelo había protegido hasta que llegaron las carreteras.",
       "tokens": [
@@ -1201,7 +1198,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Pablo listened in silence. When the artisan finished, Pablo said: 'He says the jaguar was left without water. That the figure holds the memory of the place where he grew up. I didn't want to translate it because I didn't know if it was a big deal.'",
       "targetText": "Pablo escuchó en silencio. Cuando el artesano terminó, Pablo dijo: «Dice que el jaguar se quedó sin agua. Que la figura guarda la memoria del lugar donde él creció. No quise traducirlo porque no sabía si era para tanto».",
       "tokens": [
@@ -1373,7 +1369,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Clara put the piece away more carefully than if it were made of glass. It wasn't a decorative jaguar: it was a clay testimony, the memory of a place that no longer existed.",
       "targetText": "Clara guardó la pieza con más cuidado que si fuera de cristal. No era un jaguar decorativo: era un testimonio de barro, la memoria de un lugar que ya no existía.",
       "tokens": [
@@ -1511,7 +1506,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Upon leaving the market, Clara said: 'You know? I prefer not having understood the full translation. Some stories feel better without exact words.'",
       "targetText": "Al salir del mercado, Clara dijo: «¿Sabes? Prefiero no haber entendido la traducción completa. Algunas historias se sienten mejor sin palabras exactas».",
       "tokens": [
@@ -1611,22 +1605,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 358,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/el-mercado-de-artesanos"
-  },
-  "summary": "A visitor at an Oaxaca artisan market discovers that a seemingly simple ceramic piece carries a story her local guide won't translate.",
-  "readingMinutes": 3,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

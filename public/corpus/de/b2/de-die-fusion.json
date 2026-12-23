@@ -1,15 +1,20 @@
 {
   "id": "de-die-fusion",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B2",
   "title": "Die Fusion",
   "sourceTitle": "Die Fusion",
+  "summary": "A merger meeting reveals that two departments have fundamentally different visions — and the mediator must find common ground before the deal collapses.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/die-fusion"
+  },
+  "dir": "ltr",
+  "wordCount": 418,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "The conference room on the sixteenth floor smelled of coffee and tension. Eight people sat around a long oak table, with folders, laptops, and notes in front of them. The planned merger of the Product Development and Sales departments was close to completion — at least on paper.",
       "targetText": "Der Konferenzraum im sechzehnten Stock roch nach Kaffee und Anspannung. Acht Menschen saßen um einen langen Eichentisch, vor sich Ordner, Laptops und Notizen. Die geplante Fusion der Abteilungen Produktentwicklung und Vertrieb stand kurz vor dem Abschluss — jedenfalls auf dem Papier.",
       "tokens": [
@@ -184,7 +189,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "But after just five minutes it became clear that two worlds were colliding here. Dr. Brenner, head of Product Development, spoke of agile processes, innovation cycles, and technical excellence. Her counterpart, Mr. Krüger from Sales, recited customer numbers, revenue forecasts, and market shares.",
       "targetText": "Doch schon nach fünf Minuten wurde klar, dass hier zwei Welten aufeinandertrafen. Frau Dr. Brenner, Leiterin der Produktentwicklung, sprach von agilen Prozessen, Innovationszyklen und technischer Exzellenz. Ihr Gegenüber, Herr Krüger vom Vertrieb, zählte Kundenzahlen, Umsatzprognosen und Marktanteile auf.",
       "tokens": [
@@ -355,7 +359,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"We cannot deliver products that aren't fully developed,\" said Dr. Brenner emphatically. \"Quality is not an optional feature. It is the product.\"",
       "targetText": "„Wir können keine Produkte ausliefern, die nicht fertig entwickelt sind“, sagte Frau Dr. Brenner mit Nachdruck. „Qualität ist kein optionales Feature. Sie ist das Produkt.“",
       "tokens": [
@@ -471,7 +474,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Mr. Krüger didn't let up. \"And we can't retain customers if the competition overtakes us with features we've had on the roadmap for a year. Innovation is useless if nobody buys it.\"",
       "targetText": "Herr Krüger ließ nicht locker. „Und wir können keine Kunden binden, wenn die Konkurrenz uns mit Funktionen überholt, die wir seit einem Jahr auf der Roadmap haben. Innovation nützt nichts, wenn niemand sie kauft.“",
       "tokens": [
@@ -622,7 +624,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The mediator, Mr. Beck, a man in his late fifties with a gray beard and a quiet voice that was barely audible in the commotion, slowly stood up. \"Ladies and gentlemen, we won't get anywhere by repeating our positions. Let's define the common goals.\"",
       "targetText": "Der Mediator, Herr Beck, ein Endfünfziger mit grauem Bart und einer ruhigen Stimme, die man im Trubel kaum hörte, stand langsam auf. „Meine Damen und Herren, wir kommen hier nicht weiter, indem wir unsere Standpunkte wiederholen. Lassen Sie uns die gemeinsamen Ziele definieren.“",
       "tokens": [
@@ -813,7 +814,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "A brief silence ensued. Then Dr. Brenner began: \"We want technological leadership. Products that set standards. For that we need time and resources.\" Mr. Krüger added: \"We want market penetration. Products that sell. For that we need speed.\"",
       "targetText": "Es entstand eine kurze Stille. Dann begann Frau Dr. Brenner: „Wir wollen technologische Führerschaft. Produkte, die Maßstäbe setzen. Dafür brauchen wir Zeit und Ressourcen.“ Herr Krüger ergänzte: „Wir wollen Marktdurchdringung. Produkte, die sich verkaufen. Dafür brauchen wir Tempo.“",
       "tokens": [
@@ -987,7 +987,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Mr. Beck drew two circles on the whiteboard: one for \"Quality\" and one for \"Speed.\" \"What if we could achieve both? Not perfectly, but better than the market expects?\"",
       "targetText": "Herr Beck malte zwei Kreise auf das Whiteboard: einen für „Qualität“ und einen für „Geschwindigkeit“. „Was wäre, wenn wir beides erreichen könnten? Nicht perfekt, aber besser als der Markt erwartet?“",
       "tokens": [
@@ -1125,7 +1124,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "The answer came from a young employee in the third row who had held back until now. \"Last quarter we developed a prototype in six weeks because the team was allowed to work autonomously. It was good. Maybe the solution lies in team autonomy and not in control.\"",
       "targetText": "Die Antwort kam von einer jungen Mitarbeiterin aus der dritten Reihe, die sich bisher zurückgehalten hatte. „Wir haben im letzten Quartal einen Prototyp in sechs Wochen entwickelt, weil das Team eigenverantwortlich arbeiten durfte. Der war gut. Vielleicht liegt die Lösung in der Autonomie der Teams und nicht in der Kontrolle.“",
       "tokens": [
@@ -1340,7 +1338,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Dr. Brenner frowned, but she didn't contradict. Mr. Krüger leaned back and thought. \"Six weeks? With what resource allocation?\" he finally asked.",
       "targetText": "Frau Dr. Brenner runzelte die Stirn, aber sie widersprach nicht. Herr Krüger lehnte sich zurück und dachte nach. „Sechs Wochen? Mit welchem Ressourceneinsatz?“, fragte er schließlich.",
       "tokens": [
@@ -1460,7 +1457,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "At the end of the day the team had found a compromise: a joint pilot project with mixed teams, limited to three months, with clear quality criteria and milestones. Both sides agreed to test the model.",
       "targetText": "Am Ende des Tages hatte das Team einen Kompromiss gefunden: ein gemeinsames Pilotprojekt mit gemischten Teams, befristet auf drei Monate, mit klaren Qualitätskriterien und Meilensteinen. Beide Seiten erklärten sich bereit, das Modell zu testen.",
       "tokens": [
@@ -1611,7 +1607,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Mr. Beck noted the agreement on a sheet of paper. \"Then let's record: pilot phase begins on August first. Evaluation after two months. If the results are right, the model will be extended to the entire merged department.\"",
       "targetText": "Herr Beck notierte die Vereinbarung auf einem Blatt Papier. „Dann halten wir fest: Pilotphase beginnt am ersten August. Evaluierung nach zwei Monaten. Wenn die Ergebnisse stimmen, wird das Modell auf die gesamte fusionierte Abteilung ausgeweitet.“",
       "tokens": [
@@ -1766,7 +1761,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "As everyone left, Dr. Brenner nodded at Mr. Krüger. It wasn't a smile, but it was a gesture. Perhaps the beginning of something new.",
       "targetText": "Als alle gingen, nickte Frau Dr. Brenner Herrn Krüger zu. Es war kein Lächeln, aber es war eine Geste. Vielleicht der Beginn von etwas Neuem.",
       "tokens": [
@@ -1878,19 +1872,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 418,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/die-fusion"
-  },
-  "summary": "A merger meeting reveals that two departments have fundamentally different visions — and the mediator must find common ground before the deal collapses.",
-  "readingMinutes": 3,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

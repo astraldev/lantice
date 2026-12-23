@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0008-what-are-you-doing",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "ماذا تفعل؟",
   "sourceTitle": "What are you doing?",
   "summary": "I am singing.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 17,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I am singing.",
       "targetText": "أنا أغني",
       "tokens": [
@@ -27,7 +30,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She is waving.",
       "targetText": "هي تؤشر",
       "tokens": [
@@ -43,7 +45,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I am clapping.",
       "targetText": "أنا أصفق",
       "tokens": [
@@ -59,7 +60,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "She is stretching.",
       "targetText": "هي تشد",
       "tokens": [
@@ -75,7 +75,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "He is calling.",
       "targetText": "هو ينادي",
       "tokens": [
@@ -91,7 +90,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I am answering.",
       "targetText": "أنا أجيب",
       "tokens": [
@@ -107,7 +105,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "She is listening.",
       "targetText": "هي تسمع",
       "tokens": [
@@ -123,7 +120,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "What are you doing?",
       "targetText": "ماذا تفعل أنت؟",
       "tokens": [
@@ -142,21 +138,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 17,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

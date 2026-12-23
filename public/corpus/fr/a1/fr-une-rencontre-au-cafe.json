@@ -1,15 +1,20 @@
 {
   "id": "fr-une-rencontre-au-cafe",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "A1",
   "title": "Une rencontre au café",
   "sourceTitle": "Une rencontre au café",
+  "summary": "Marie is sitting at the terrace of a café. She is drinking a coffee with cream and reading the newspaper.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/une-rencontre-au-cafe"
+  },
+  "dir": "ltr",
+  "wordCount": 101,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Marie is seated at the bustling terrace of a café. She sips a fragrant coffee with cream and reads the newspaper.",
       "targetText": "Marie est assise à la terrasse d'un café animé. Elle boit un café crème parfumé et lit le journal.",
       "tokens": [
@@ -97,7 +102,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "A well-dressed man arrives and asks, \"Excuse me, is this seat free?\"",
       "targetText": "Un homme élégant arrive et demande : « Excusez-moi, cette place est libre ? »",
       "tokens": [
@@ -153,7 +157,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "\"Yes, of course,\" Marie replies with a smile.",
       "targetText": "« Oui, bien sûr », répond Marie avec un sourire.",
       "tokens": [
@@ -198,7 +201,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The man sits down. His name is Thomas. Marie asks, “What do you do for a living?” “I’m a music teacher.”",
       "targetText": "L'homme s'assoit. Il s'appelle Thomas. Marie demande : « Que faites-vous dans la vie ? » « Je suis professeur de musique. »",
       "tokens": [
@@ -285,7 +287,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "“And you?” “I’m a photographer,” Marie replies. Thomas smiles. “That’s a wonderful profession!”",
       "targetText": "« Et vous ? » « Je suis photographe », répond Marie. Thomas sourit. « C'est un beau métier ! »",
       "tokens": [
@@ -354,7 +355,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "They chat about Paris, music, and travel. Time flies by.",
       "targetText": "Ils parlent de Paris, de musique et de voyages. Le temps passe vite.",
       "tokens": [
@@ -418,7 +418,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "“I have to go,” Marie says, “but it was very pleasant.”",
       "targetText": "« Je dois partir, dit Marie, mais c'était très agréable. »",
       "tokens": [
@@ -468,7 +467,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "They exchange phone numbers. Marie leaves with a smile.",
       "targetText": "Ils échangent leurs numéros de téléphone. Marie repart avec un sourire.",
       "tokens": [
@@ -521,28 +519,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 101,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/une-rencontre-au-cafe"
-  },
-  "summary": "Marie is sitting at the terrace of a café. She is drinking a coffee with cream and reading the newspaper.",
-  "readingMinutes": 3,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "fr-cinq-minutes-sous-la-pluie",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "A2",
   "title": "Cinq minutes sous la pluie",
   "sourceTitle": "Cinq minutes sous la pluie",
+  "summary": "On a rainy Clichy bus, Nora must choose between helping with a stroller and arriving on time.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/cinq-minutes-sous-la-pluie"
+  },
+  "dir": "ltr",
+  "wordCount": 147,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "At 8:12, the 62 bus was already packed in front of Clichy town hall. It was raining, and the inside of the bus smelled like wet coats.",
       "targetText": "À 8 h 12, le bus 62 était déjà plein devant la mairie de Clichy. Il pleuvait, et l'intérieur du bus sentait les manteaux mouillés.",
       "tokens": [
@@ -124,7 +129,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Nora held her bag close; in her head, she kept repeating the line for her interview: “I worked at reception.”",
       "targetText": "Nora tenait son sac contre elle ; elle répétait dans sa tête la phrase pour son entretien : « Je travaillais à l'accueil. »",
       "tokens": [
@@ -218,7 +222,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "At the third stop, a woman got on with a stroller, but no one moved. The driver waited with the doors open.",
       "targetText": "Au troisième arrêt, une femme est montée avec une poussette, mais personne ne bougeait. Le chauffeur a attendu, les portes ouvertes.",
       "tokens": [
@@ -317,7 +320,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Nora had a seat by the window. If she stayed seated, she would arrive on time; if she helped, maybe not.",
       "targetText": "Nora avait une place près de la fenêtre. Si elle restait assise, elle arriverait à l'heure ; si elle aidait, peut-être pas.",
       "tokens": [
@@ -416,7 +418,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She stood up and smiled: “Can I help you?” Together, they folded the stroller carefully between two bags.",
       "targetText": "Elle s'est levée et a souri : « Je vous aide ? » Ensemble, elles ont plié la poussette doucement, entre deux sacs.",
       "tokens": [
@@ -508,7 +509,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The woman thanked her, a little embarrassed. The bus was pulling away when Nora saw her phone: a message from the recruiter.",
       "targetText": "La femme l'a remerciée, un peu gênée. Le bus repartait quand Nora a vu son téléphone : un message du recruteur.",
       "tokens": [
@@ -602,7 +602,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "“Five minutes late is no problem.” Nora finally breathed again. Outside, Clichy shone in the rain, and the bus moved on.",
       "targetText": "« Cinq minutes de retard, pas de souci. » Nora a enfin respiré. Dehors, Clichy brillait sous la pluie, et le bus avançait.",
       "tokens": [
@@ -699,28 +698,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 147,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/cinq-minutes-sous-la-pluie"
-  },
-  "summary": "On a rainy Clichy bus, Nora must choose between helping with a stroller and arriving on time.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0141-chicken-and-millipede",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B1",
   "title": "الدجاجة والدودة",
   "sourceTitle": "Chicken and Millipede",
   "summary": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
-  "readingMinutes": 2,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 243,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
       "targetText": "كانت الدجاجة والدودة أصدقاء، لكنهم كانوا يتنافسون دائماً مع بعضهما البعض. في يوم من الأيام، قرروا لعب كرة القدم لمعرفة من هو أفضل لاعب.",
       "tokens": [
@@ -120,7 +123,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
       "targetText": "ذهبوا إلى ملعب كرة القدم وبدأوا لعبتهم. كانت الدجاجة سريعة، ولكن كانت الدودة أسرع. كانت الدجاجة تركل بعيداً، ولكن الدودة كانت تركل أبعد من ذلك. فبدأت الدجاجة تشعر بالغضب.",
       "tokens": [
@@ -250,7 +252,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken's turn to defend the goal.",
       "targetText": "بعد ذلك قرروا لعب ركلات الترجيح. في المرة الأولى كانت الدودة هي حارس المرمى. فسجلت الدجاجة هدفاً واحداً فقط. ثم جاء دور الدجاجة لتكون هي حارس المرمى.",
       "tokens": [
@@ -372,7 +373,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals.",
       "targetText": "ركلت الدودة الكرة فسجلت هدفاً. ناورت الدودة بالكرة وسجلت هدفاً. سددت الدودة الكرة برأسها في المرمى وسجلت هدفاً. سجلت الدودة خمسة أهداف.",
       "tokens": [
@@ -472,7 +472,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss.",
       "targetText": "كانت الدجاجة غاضبة لأنها خسرت، حيث أنها لم تكن تتمتع بالروح الرياضية. ضحكت الدودة لأن صديقتها الدجاجة أثارت ضجة لخسارتها.",
       "tokens": [
@@ -563,7 +562,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Chicken was so angry that she opened her beak wide and swallowed the millipede.",
       "targetText": "كانت الدجاجة غاضبة لدرجة أنها فتحت منقارها واسعاً وابتلعت الدودة.",
       "tokens": [
@@ -613,7 +611,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything. Mother Millipede was worried.",
       "targetText": "بينما كانت الدجاجة تمشي في طريقها إلى المنزل، التقت بوالدة الدودة. سألت والدة الدودة الدجاجة: \"هل رأيت ابنتي؟\" لكن الدجاجة لم تقل أي شيء. كانت والدة الدودة قلقة.",
       "tokens": [
@@ -740,7 +737,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Then Mother Millipede heard a tiny voice. \"Help me mom!\" cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken.",
       "targetText": "ثم سمعت والدة الدودة صوتا صغيراً يبكي: \"ساعديني يا أمي!\". نظرت والدة الدودة في جميع الأنحاء واستمعت بعناية، فوجدت الصوت يأتي من داخل الدجاجة.",
       "tokens": [
@@ -850,7 +846,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.",
       "targetText": "صاحت والدة الدودة \"استخدمي القوة الخاصة بك يا ابنتي!\". حيث يستطيع الديدان إخراج رائحة كريهة وطعم سيئ. بدأت الدجاجة تشعر بالمرض.",
       "tokens": [
@@ -946,7 +941,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!",
       "targetText": "تجشأت الدجاجة. ثم ابتلعت وبصقت. ثم عطست وسعلت. ثم سعلت. كان طعم الدودة مثيراً للاشمئزاز!",
       "tokens": [
@@ -1020,7 +1014,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.",
       "targetText": "استمرت الدجاجة تسعل حتى سعلت الدودة خارجاً من بطنها. زحفت الدودة ووالدتها سريعاً فوق شجرة للاختفاء.",
       "tokens": [
@@ -1096,7 +1089,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "From that time, chickens and millipedes were enemies.",
       "targetText": "ومنذ ذلك الوقت، أصبح الدجاج والديدان الأعداء.",
       "tokens": [
@@ -1132,21 +1124,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 243,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

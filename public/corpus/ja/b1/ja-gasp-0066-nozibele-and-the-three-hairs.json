@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0066-nozibele-and-the-three-hairs",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B1",
   "title": "ノジベレと三本の髪の毛",
   "sourceTitle": "Nozibele and the three hairs",
   "summary": "A long time ago, three girls went out to collect wood.",
-  "readingMinutes": 3,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 562,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "A long time ago, three girls went out to collect wood.",
       "targetText": "むかしむかし、三人の女の子が薪を集めに出かけました。",
       "tokens": [
@@ -77,7 +80,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "It was a hot day so they went down to the river to swim. They played and splashed and swam in the water.",
       "targetText": "その日はとても暑く、三人は川へ泳ぎに行きました。三人は水遊びをしたり水の中を泳いだりしました。",
       "tokens": [
@@ -204,7 +206,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Suddenly, they realised that it was late. They hurried back to the village.",
       "targetText": "突然、三人はおそい時間になっていることに気がつき、急いで村に帰ろうとしました。",
       "tokens": [
@@ -303,7 +304,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "When they were nearly home, Nozibele put her hand to her neck. She had forgotten her necklace! \"Please come back with me!\" she begged her friends. But her friends said it was too late.",
       "targetText": "村の近くまで来たところで、ノジベレが首元に手を当てました。ノジベレはネックレスを忘れてきてしまったのです。「お願い、一緒に戻って！」と彼女は二人に頼みました。しかし二人はもう時間がおそすぎると言いました。",
       "tokens": [
@@ -543,7 +543,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "So Nozibele went back to the river alone. She found her necklace and hurried home. But she got lost in the dark.",
       "targetText": "ノジベレは一人で川に戻ることにしました。ノジベレはネックレスを見つけると村に急ぎました。しかし、彼女は夜道で迷ってしまったのです。",
       "tokens": [
@@ -687,7 +686,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "In the distance she saw light coming from a hut. She hurried towards it and knocked at the door.",
       "targetText": "遠くに小屋の光が見えました。ノジベレは急いでそこへ向かい、扉をたたきました。",
       "tokens": [
@@ -786,7 +784,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "To her surprise, a dog opened the door and said, \"What do you want?\" \"I'm lost and I need a place to sleep,\" said Nozibele. \"Come in, or I'll bite you!\" said the dog. So Nozibele went in.",
       "targetText": "驚いたことに、犬が扉を開けて、「何がほしいんだい？」と言いました。「迷ってしまったので寝る場所がほしいのです」と彼女が答えると、犬は「入りなさい。入らないとかみつくよ！」と言いました。",
       "tokens": [
@@ -1014,7 +1011,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Then the dog said, \"Cook for me!\" \"But I've never cooked for a dog before,\" she answered. \"Cook, or I'll bite you!\" said the dog. So Nozibele cooked some food for the dog.",
       "targetText": "中に入ると、犬が「何か作ってくれ」といいましたが、ノジベレは「犬にごはんを作ったことなんかないわよ」とこたえました。すると犬は「作らないとかみつくよ！」というので、ノジベレはごはんを作りました。",
       "tokens": [
@@ -1237,7 +1233,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Then the dog said, \"Make the bed for me!\" Nozibele answered, \"I've never made a bed for a dog.\" \"Make the bed, or I'll bite you!\" the dog said. So Nozibele made the bed.",
       "targetText": "そして、犬は「おれのベッドを整えろ」と言いました。ノジベレが「犬のベッドを整えたことなんかないわ」と答えると、「やらないとかみつくよ！」というので、ノジベレははベッドを整えました。",
       "tokens": [
@@ -1440,7 +1435,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Every day she had to cook and sweep and wash for the dog. Then one day the dog said, \"Nozibele, today I have to visit some friends. Sweep the house, cook the food and wash my things before I come back.\"",
       "targetText": "ノジベレは毎日犬のために料理やそうじ、せんたくをしました。そして、ある日犬がこう言いました。「今日は友達のところに行かなきゃいけないんだ。帰ってくる前にそうじやせんたくをして、何か作っておくんだよ。」",
       "tokens": [
@@ -1700,7 +1694,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "As soon as the dog had gone, Nozibele took three hairs from her head. She put one hair under the bed, one behind the door, and one in the kraal. Then she ran home as fast as she could.",
       "targetText": "犬が出て行ってすぐに、彼女は自分のかみの毛を三本抜きました。一本をベッドの下に、一本を扉の後ろに、もう一本を囲いの中に置くと、できるだけ速く村へ向かって走りました。",
       "tokens": [
@@ -1922,7 +1915,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "When the dog came back, he looked for Nozibele. \"Nozibele, where are you?\" he shouted. \"I'm here, under the bed,\" said the first hair. \"I'm here, behind the door,\" said the second hair. \"I'm here, in the kraal,\" said the third hair.",
       "targetText": "犬は家に戻るとノジベレを探しました。「ノジベレ、どこにいるんだい！」と叫びました。すると、「ベッドの下にいるよ」と一本目のかみの毛が言いました。二本目が「扉の後ろにいるよ」と、三本目が「囲いの中にいるよ」と言いました。",
       "tokens": [
@@ -2197,7 +2189,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Then the dog knew that Nozibele had tricked him. So he ran and ran all the way to the village. But Nozibele's brothers were waiting there with big sticks. The dog turned and ran away and has never been seen since.",
       "targetText": "それから、犬はノジベレが自分をだましたことに気がつきました。犬は村に向かって走り続けましたが、村ではノジベレの兄弟が大きな棒を持って待っていました。犬はふり返って走りさっていき、それ以来現れることはありませんでした。",
       "tokens": [
@@ -2453,11 +2444,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 562,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

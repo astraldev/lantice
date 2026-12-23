@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0087-i-like-to-read",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "!أحب أن أقرأ",
   "sourceTitle": "I like to read!",
   "summary": "I like to read.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 21,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I like to read.",
       "targetText": "!أحب أن أقرأ",
       "tokens": [
@@ -32,7 +35,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Who can I read to?",
       "targetText": "لمن سأقرأ؟",
       "tokens": [
@@ -49,7 +51,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "My sister is asleep.",
       "targetText": "أختي نائمة",
       "tokens": [
@@ -65,7 +66,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Who can I read to?",
       "targetText": "لمن سأقرأ؟",
       "tokens": [
@@ -82,7 +82,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "My mother and grandmother are busy.",
       "targetText": "أمي وجدتي مشغولتان",
       "tokens": [
@@ -102,7 +101,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Who can I read to?",
       "targetText": "لمن سأقرأ؟",
       "tokens": [
@@ -119,7 +117,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "My father and grandfather are busy.",
       "targetText": "أبي وجدي مشغولان",
       "tokens": [
@@ -139,7 +136,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Who can I read to? I can read to myself!",
       "targetText": "!لمن سأقرأ؟ سأقرأ لنفسي",
       "tokens": [
@@ -163,21 +159,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 21,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

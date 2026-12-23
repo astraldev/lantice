@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0003-school-clothes",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "A1",
   "title": "ملابس المدرسة",
   "sourceTitle": "School clothes",
   "summary": "This dress is long.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 25,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "This dress is long.",
       "targetText": "هذا الفستان طويل",
       "tokens": [
@@ -31,7 +34,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "This jersey is big.",
       "targetText": "هذه الكنزة كبيرة",
       "tokens": [
@@ -51,7 +53,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "This bag is big.",
       "targetText": "هذه الحقيبة كبيرة",
       "tokens": [
@@ -71,7 +72,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "This belt is...",
       "targetText": "هذا الحزام",
       "tokens": [
@@ -87,7 +87,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "This hat is small.",
       "targetText": "هذه القبعة صغيرة",
       "tokens": [
@@ -107,7 +106,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The socks are short.",
       "targetText": "هذه الجوارب قصيرة",
       "tokens": [
@@ -127,7 +125,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "But these shoes are new.",
       "targetText": "لكن هذان الحذاءان جديدان",
       "tokens": [
@@ -151,7 +148,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "... they fit well.",
       "targetText": "هي مناسبة بشكل جيد",
       "tokens": [
@@ -173,21 +169,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 25,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

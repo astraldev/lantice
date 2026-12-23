@@ -1,15 +1,20 @@
 {
   "id": "es-la-panaderia-del-sabado",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A2",
   "title": "La Panadería del Sábado",
   "sourceTitle": "La Panadería del Sábado",
+  "summary": "Sofía goes out early for crusty bread, trades jokes with Don Ramón at the plaza bakery, and walks home through light rain with a simpler plan.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/la-panaderia-del-sabado"
+  },
+  "dir": "ltr",
+  "wordCount": 119,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Sofía ventured out early on Saturday, eager to snag some freshly baked bread before the line snaked around the corner.",
       "targetText": "Sofía salió temprano el sábado porque quería comprar pan recién horneado antes de que se formara la cola.",
       "tokens": [
@@ -91,7 +96,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "At the plaza bakery, Don Ramón knew nearly everyone by name, tossing greetings with a napkin draped over his shoulder.",
       "targetText": "En la panadería de la plaza, Don Ramón conocía a casi todos por el nombre y repartía saludos con una servilleta sobre el hombro.",
       "tokens": [
@@ -199,7 +203,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "This time, he handed her a warm slice of rosemary focaccia and asked if she had many exams that week.",
       "targetText": "Esta vez le ofreció un trozo caliente de focaccia con romero y le preguntó si esa semana también tenía muchos exámenes.",
       "tokens": [
@@ -295,7 +298,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Sofía chuckled, admitting she did, but all she craved that weekend was good bread and sleep without alarms.",
       "targetText": "Sofía se rió: dijo que sí, pero que ese fin de semana solo quería buen pan y dormir sin despertadores.",
       "tokens": [
@@ -387,7 +389,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "She paid, as usual, with small bills, tucking the coins into her jacket pocket.",
       "targetText": "Pagó como cada mañana con billetes sencillos y guardó las monedas en el bolsillo de la chaqueta.",
       "tokens": [
@@ -464,7 +465,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "She crossed the plaza under a gentle drizzle, deciding the aroma of yeast was plan enough for the day.",
       "targetText": "Cruzó la plaza bajo una llovizna ligera, pensando que el olor a levadura era suficiente plan para ese día.",
       "tokens": [
@@ -550,22 +550,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 119,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/la-panaderia-del-sabado"
-  },
-  "summary": "Sofía goes out early for crusty bread, trades jokes with Don Ramón at the plaza bakery, and walks home through light rain with a simpler plan.",
-  "readingMinutes": 1,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

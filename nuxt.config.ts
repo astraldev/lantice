@@ -1,4 +1,6 @@
 import tailwindcss from '@tailwindcss/vite'
+import { secondsToMilliseconds } from 'date-fns'
+import { secondsInWeek } from 'date-fns/constants'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -34,10 +36,21 @@ export default defineNuxtConfig({
   },
 
   runtimeConfig: {
+    dictionary: {
+      /** Free Dictionary API, which serves Wiktionary as JSON. */
+      apiUrl: 'https://freedictionaryapi.com/api/v1',
+      timeoutMs: secondsToMilliseconds(8),
+      /** Most meanings shown for each part of speech. */
+      maxDefinitions: 4,
+    },
     public: {
       /** WebSocket relay for device sync. Empty uses this server. */
       relayUrl: '',
     },
+  },
+
+  routeRules: {
+    '/api/dictionary/**': { cache: { maxAge: secondsInWeek } },
   },
 
   icon: {
@@ -68,7 +81,9 @@ export default defineNuxtConfig({
     // reaching `server/routes/_ws.ts`. Loading middleware up front avoids that.
     'nitro:init'(nitro) {
       for (const handler of nitro.options.handlers) {
-        if (handler.middleware) handler.lazy = false
+        if (handler.middleware) {
+          handler.lazy = false
+        }
       }
     },
   },

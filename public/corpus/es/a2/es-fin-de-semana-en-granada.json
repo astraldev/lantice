@@ -1,15 +1,20 @@
 {
   "id": "es-fin-de-semana-en-granada",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A2",
   "title": "Fin de semana en Granada",
   "sourceTitle": "Fin de semana en Granada",
+  "summary": "Laura combines a squeaky suitcase, a hillside mirador, and a slow breakfast to learn Granada one staircase at a time.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/fin-de-semana-en-granada"
+  },
+  "dir": "ltr",
+  "wordCount": 121,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Laura arrived in Granada on Friday with a budget train ticket, but her suitcase squeaked like a mouse on every staircase.",
       "targetText": "Laura llegó a Granada el viernes con un billete de tren económico, pero su maleta chirriaba como un ratón en cada escalera.",
       "tokens": [
@@ -107,7 +112,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "That afternoon, she walked to a small lookout where the Alhambra shone like a golden treasure against the blue sky.",
       "targetText": "Esa tarde, caminó hasta un mirador pequeño donde la Alhambra brillaba como un tesoro dorado contra el cielo azul.",
       "tokens": [
@@ -195,7 +199,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "The next day, she got lost in steep alleyways scented with jasmine and freshly ground coffee.",
       "targetText": "Al día siguiente, se perdió entre callejas empinadas que olían a jazmines y café recién molido.",
       "tokens": [
@@ -270,7 +273,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "In a bar, the waiter suggested she wait before entering if she didn't have a reservation, so Laura jotted down the advice without protest.",
       "targetText": "En un bar, el camarero le sugirió esperar antes de entrar si no tenía reserva, así que Laura anotó el consejo sin protestar.",
       "tokens": [
@@ -374,7 +376,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "On Sunday, after sleeping in, she shared a Spanish omelette with vegetables, savoring a slow breakfast before the train.",
       "targetText": "El domingo, después de dormir hasta tarde, compartió una tortilla española con verduras, disfrutando de un desayuno lento antes del tren.",
       "tokens": [
@@ -470,7 +471,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "As she boarded the train, she tucked the chocolate-stained map into her backpack, her best memory of every corner explored.",
       "targetText": "Al subir al tren, guardó en la mochila el mapa manchado de chocolate, su mejor recuerdo de cada rincón explorado.",
       "tokens": [
@@ -562,22 +562,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 121,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/fin-de-semana-en-granada"
-  },
-  "summary": "Laura combines a squeaky suitcase, a hillside mirador, and a slow breakfast to learn Granada one staircase at a time.",
-  "readingMinutes": 1,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

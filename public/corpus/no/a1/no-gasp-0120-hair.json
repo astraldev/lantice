@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0120-hair",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "A1",
   "title": "Hår",
   "sourceTitle": "Hair",
   "summary": "Thuli has short hair.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 37,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Thuli has short hair.",
       "targetText": "Thuli har kort hår.",
       "tokens": [
@@ -36,7 +39,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Anna has long hair.",
       "targetText": "Anna har langt hår.",
       "tokens": [
@@ -61,7 +63,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Cathy has the longest hair.",
       "targetText": "Cathy har det lengste håret.",
       "tokens": [
@@ -90,7 +91,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Zama has plaited her hair.",
       "targetText": "Zama har flettet håret sitt.",
       "tokens": [
@@ -119,7 +119,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Baba has a beard.",
       "targetText": "Baba har skjegg.",
       "tokens": [
@@ -140,7 +139,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Zanele has combed her hair.",
       "targetText": "Zanele har gredd håret sitt.",
       "tokens": [
@@ -169,7 +167,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Thabo has cut his hair.",
       "targetText": "Thabo har klippet håret sitt.",
       "tokens": [
@@ -198,7 +195,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Themba has shaved his hair.",
       "targetText": "Themba har barbert bort håret sitt.",
       "tokens": [
@@ -229,16 +225,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 37,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

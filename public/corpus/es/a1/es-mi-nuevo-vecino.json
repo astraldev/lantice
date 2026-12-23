@@ -1,15 +1,20 @@
 {
   "id": "es-mi-nuevo-vecino",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A1",
   "title": "Mi Nuevo Vecino",
   "sourceTitle": "Mi Nuevo Vecino",
+  "summary": "Carlos arrives with moving boxes and a curious green-eyed cat; Ana’s help turns an apartment hallway into the start of a friendship.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/mi-nuevo-vecino"
+  },
+  "dir": "ltr",
+  "wordCount": 90,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Today, a new neighbor arrives at the building. His name is Carlos, and he's from Mexico.",
       "targetText": "Hoy llega un nuevo vecino al edificio. Se llama Carlos y es de México.",
       "tokens": [
@@ -77,7 +82,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Carlos brings a big box and a curious cat.",
       "targetText": "Carlos trae una caja grande y un gato curioso.",
       "tokens": [
@@ -123,7 +127,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "“Hello, I'm Carlos,” he says with a smile. “Nice to meet you,” he adds.",
       "targetText": "«Hola, soy Carlos», dice con una sonrisa. «Mucho gusto», añade.",
       "tokens": [
@@ -178,7 +181,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "“Hello, Carlos, I'm Ana,” she replies. “Welcome,” she says kindly.",
       "targetText": "«Hola, Carlos, yo soy Ana», responde ella. «Bienvenido», dice amablemente.",
       "tokens": [
@@ -235,7 +237,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Ana helps Carlos with the heavy boxes.",
       "targetText": "Ana ayuda a Carlos con las cajas pesadas.",
       "tokens": [
@@ -277,7 +278,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The cat's name is Luna, and she has bright green eyes.",
       "targetText": "El gato se llama Luna y tiene ojos verdes brillantes.",
       "tokens": [
@@ -326,7 +326,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "After moving the boxes, Ana invites Carlos for coffee.",
       "targetText": "Después de mover las cajas, Ana invita a Carlos a tomar café.",
       "tokens": [
@@ -384,7 +383,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "They talk and laugh together. Ana thinks Carlos is very kind. Now she has a good neighbor.",
       "targetText": "Ellos hablan y ríen juntos. Ana piensa que Carlos es muy amable. Ahora tiene un buen vecino.",
       "tokens": [
@@ -463,22 +461,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 90,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/mi-nuevo-vecino"
-  },
-  "summary": "Carlos arrives with moving boxes and a curious green-eyed cat; Ana’s help turns an apartment hallway into the start of a friendship.",
-  "readingMinutes": 1,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

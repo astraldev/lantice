@@ -1,15 +1,20 @@
 {
   "id": "es-la-bandeja-equivocada",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "B1",
   "title": "La bandeja equivocada",
   "sourceTitle": "La bandeja equivocada",
+  "summary": "At a Granada bakery-café, Lucía’s pastry order disappears just before an important studio meeting.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-bandeja-equivocada"
+  },
+  "dir": "ltr",
+  "wordCount": 188,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "At eight thirty, Lucía walked into the corner bakery-café, where the window display gleamed with chocolate pastries and warm loaves.",
       "targetText": "A las ocho y media, Lucía entró en la cafetería-panadería de la esquina, donde el escaparate brillaba con napolitanas de chocolate y barras calientes.",
       "tokens": [
@@ -118,7 +123,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She ordered two coffees with milk and a tray of mini croissants for the studio meeting; she paid for it by card and waited by the counter.",
       "targetText": "Pidió dos cafés con leche y una bandeja de mini cruasanes para la reunión del estudio; la pagó con tarjeta y se quedó esperando junto a la barra.",
       "tokens": [
@@ -242,7 +246,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "When Clara, the new waitress, came out with the tray, a man in a hurry took it, thinking it was his.",
       "targetText": "Cuando salió Clara, la camarera nueva, con la bandeja, un hombre con prisa la tomó pensando que era suya.",
       "tokens": [
@@ -331,7 +334,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Lucía looked at the receipt among the napkins and asked gently, “Sorry, Clara, did you put it aside for me behind the coffee machine?”",
       "targetText": "Lucía miró el recibo entre las servilletas y preguntó con cuidado: “Perdona, Clara, ¿me lo guardaste detrás de la cafetera?”",
       "tokens": [
@@ -426,7 +428,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Clara went pale when she saw the empty table. “No, I’m sorry, I gave it to the man in the blue coat.”",
       "targetText": "Clara se quedó pálida al ver la mesa vacía: “No, lo siento, se la di al señor del abrigo azul”.",
       "tokens": [
@@ -519,7 +520,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Lucía hesitated between demanding another free tray or waiting fifteen minutes for more to be baked, because they were already waiting for her at the studio.",
       "targetText": "Lucía dudó entre exigir otra bandeja gratis o esperar quince minutos a que hornearan más, porque en el estudio ya la esperaban.",
       "tokens": [
@@ -618,7 +618,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "The owner, who had heard everything, said, “The mistake was ours; we’ll make them now, and the coffees are on us.”",
       "targetText": "El dueño, que había oído todo, dijo: “La equivocación fue nuestra; los hacemos ahora y te invitamos a los cafés”.",
       "tokens": [
@@ -714,7 +713,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Lucía accepted on one condition: if the confused customer came back, they wouldn’t embarrass him in front of everyone. Ten minutes later, the man came back with the box almost full and said, “I grabbed them without looking; I’m really sorry.”",
       "targetText": "Lucía aceptó con una condición: si volvía el cliente confundido, no lo avergonzarían delante de todos. Diez minutos después, el hombre volvió con la caja casi llena y dijo: “Los cogí sin mirar; mil disculpas”.",
       "tokens": [
@@ -869,22 +867,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 188,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-bandeja-equivocada"
-  },
-  "summary": "At a Granada bakery-café, Lucía’s pastry order disappears just before an important studio meeting.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

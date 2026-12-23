@@ -1,15 +1,20 @@
 {
   "id": "de-zugfahrt-nach-muenchen",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A2",
   "title": "Zugfahrt nach München",
   "sourceTitle": "Zugfahrt nach München",
+  "summary": "Laura double-checks the platform flip, survives a cheerful snack trolley, and steps into München Hauptbahnhof with fewer translation crutches.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/zugfahrt-nach-muenchen"
+  },
+  "dir": "ltr",
+  "wordCount": 115,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Laura stands at Frankfurt central, her light backpack on her shoulders, holding a reservation for the ICE to Munich.",
       "targetText": "Laura steht am Frankfurter Hauptbahnhof, ihr leichter Rucksack auf dem Rücken, und hält eine Reservierung für den ICE nach München in der Hand.",
       "tokens": [
@@ -114,7 +119,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "A sudden announcement changes the platform, so she hurries and asks a conductor about the right coach for seat twelve.",
       "targetText": "Eine plötzliche Durchsage ändert das Gleis, also eilt sie los und fragt einen Schaffner nach dem richtigen Wagen für Platz zwölf.",
       "tokens": [
@@ -211,7 +215,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "In the compartment, the aroma of freshly brewed coffee fills the air; an older lady offers her a slice of apple cake, but Laura opts for a bistro sandwich later.",
       "targetText": "Im Abteil duftet es nach frisch gebrühtem Kaffee; eine ältere Dame bietet ihr ein Stück Apfelkuchen an, aber Laura entscheidet sich später für ein Sandwich aus dem Bistro.",
       "tokens": [
@@ -335,7 +338,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Between vast fields and dense forests, she murmurs new words like \"exit,\" \"punctual,\" and \"ID,\" so German doesn't stay just in class.",
       "targetText": "Zwischen weiten Feldern und dichten Wäldern murmelt sie neue Wörter wie „Ausgang“, „pünktlich“ und „Ausweis“, damit Deutsch nicht nur im Unterricht bleibt.",
       "tokens": [
@@ -439,7 +441,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "As the train pulls into Munich, she dares to ask without English: \"Excuse me, where is the subway exit?\"",
       "targetText": "Als der Zug in München einfährt, wagt sie es, ohne Englisch zu fragen: „Entschuldigung, wo ist hier der Ausgang zur U-Bahn?“",
       "tokens": [
@@ -536,19 +537,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 115,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/zugfahrt-nach-muenchen"
-  },
-  "summary": "Laura double-checks the platform flip, survives a cheerful snack trolley, and steps into München Hauptbahnhof with fewer translation crutches.",
-  "readingMinutes": 1,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

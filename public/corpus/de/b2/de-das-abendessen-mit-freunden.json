@@ -1,15 +1,20 @@
 {
   "id": "de-das-abendessen-mit-freunden",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B2",
   "title": "Das Abendessen mit Freunden",
   "sourceTitle": "Das Abendessen mit Freunden",
+  "summary": "A dinner between old friends turns tense when dietary choices reveal deeper life divides — and a simmering disagreement finally surfaces.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/das-abendessen-mit-freunden"
+  },
+  "dir": "ltr",
+  "wordCount": 530,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "The dinner begins amiably. In Maria's pre-war apartment in Berlin-Prenzlauer Berg, four old friends sit around a table that barely has room under bowls of lentil stew, roasted pumpkin, and a fragrant sourdough bread. The candles flicker, red wine gleams in the glasses, and at first everything seems as always.",
       "targetText": "Das Abendessen beginnt freundlich. In Marias Altbauwohnung in Berlin-Prenzlauer Berg sitzen vier alte Freunde um einen Tisch, der unter Schüsseln mit Linseneintopf, geröstetem Kürbis und einem duftenden Sauerteigbrot kaum Platz lässt. Die Kerzen flackern, Rotwein glänzt in den Gläsern, und zunächst scheint alles wie immer.",
       "tokens": [
@@ -205,7 +210,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "But then, during the second course — a chickpea curry with coconut milk — Thomas, who has been working in Frankfurt for a year and whom the others rarely see, says casually: \"Well, I have to say, this whole vegan thing — I find it has something compulsive about it.\"",
       "targetText": "Doch dann, während des zweiten Gangs — einem Kichererbsen-Curry mit Kokosmilch — sagt Thomas, der seit einem Jahr in Frankfurt arbeitet und den die anderen selten sehen, beiläufig: „Also, ich muss ja sagen, dieses ganze vegane Zeug — ich finde, es hat was Zwanghaftes.“",
       "tokens": [
@@ -389,7 +393,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "It is quiet for a moment. Maria, who carefully planned the evening and prepared exclusively vegan dishes — not out of mission, but because she herself has been living vegan for two years — lowers her fork. \"Compulsive?\" she repeats. Her voice is calm, but her jaw muscle tenses.",
       "targetText": "Es ist still für einen Moment. Maria, die den Abend sorgfältig geplant und ausschließlich vegane Gerichte zubereitet hat — nicht aus Mission, sondern weil sie selbst seit zwei Jahren vegan lebt —, lässt die Gabel sinken. „Zwanghaft?“, wiederholt sie. Ihre Stimme ist ruhig, aber ihre Kiefermuskulatur spannt sich an.",
       "tokens": [
@@ -597,7 +600,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "\"Oh come on, that wasn't meant badly,\" Thomas backtracks, but the damage is done. Anna, who had been silent until now, puts her knife aside. \"Yes, Thomas, explain. What exactly is compulsive about not wanting to eat animals?\"",
       "targetText": "„Ach komm, das war nicht böse gemeint“, lenkt Thomas ein, aber der Schaden ist angerichtet. Anna, die bisher geschwiegen hat, legt ihr Messer zur Seite. „Doch, Thomas, erklär mal. Was genau ist zwanghaft daran, keine Tiere essen zu wollen?",
       "tokens": [
@@ -775,7 +777,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Thomas sighs. \"I'm just trying to say that eating can also be about enjoyment without constantly wielding a moral club. As if every bite were a political decision. We used to just eat whatever we felt like, and nobody had to justify themselves.\"",
       "targetText": "Thomas seufzt. „Ich will doch nur sagen, dass Essen auch Genuss sein darf, ohne dass man ständig eine moralische Keule schwingt. Als ob jeder Bissen eine politische Entscheidung wäre. Früher haben wir einfach gegessen, worauf wir Lust hatten, und niemand hat sich rechtfertigen müssen.“",
       "tokens": [
@@ -968,7 +969,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "\"Back then,\" Maria says quietly. \"Back then we also smoked without thinking. Back then people drove without seatbelts. Back then people threw their plastic bags into the forest. That's not an argument, Thomas.\"",
       "targetText": "„Früher“, sagt Maria leise. „Früher haben wir auch geraucht, ohne nachzudenken. Früher ist man Auto gefahren, ohne Gurt. Früher hat man seine Plastiktüten in den Wald geworfen. Das ist kein Argument, Thomas.“",
       "tokens": [
@@ -1115,7 +1115,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Felix, the fourth at the table and the only one who has tried so far to save the mood with harmless comments about the weather and the wine, clears his throat. \"Maybe we should just eat while it's still warm? The curry is really excellent, Maria.\"",
       "targetText": "Felix, der vierte am Tisch und der einzige, der bisher versucht hat, die Stimmung mit harmlosen Kommentaren über das Wetter und den Wein zu retten, räuspert sich. „Vielleicht sollten wir einfach essen, solange es noch warm ist? Das Curry ist wirklich ausgezeichnet, Maria.“",
       "tokens": [
@@ -1305,7 +1304,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "But Thomas isn't finished. \"It's not about smoking or trash. It's about the fact that we used to just understand each other. And now I have to watch what I say at every meeting because someone feels attacked. That's not a friendship anymore, it's a minefield.\"",
       "targetText": "Aber Thomas ist noch nicht fertig. „Es geht mir nicht ums Rauchen oder um Müll. Es geht mir darum, dass wir uns früher einfach verstanden haben. Und jetzt muss ich bei jedem Treffen aufpassen, was ich sage, weil irgendjemand sich angegriffen fühlt. Das ist doch keine Freundschaft mehr, das ist ein Minenfeld.“",
       "tokens": [
@@ -1532,7 +1530,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Maria takes a deep breath. \"A friendship in which you don't grow is also not a friendship. I'm not the same person I was at twenty. Neither are you. The question is whether we still like each other anyway — or whether we only like the versions of ourselves that no longer exist.\"",
       "targetText": "Maria atmet tief ein. „Eine Freundschaft, in der man nicht wächst, ist auch keine Freundschaft. Ich bin nicht mehr dieselbe Person wie mit zwanzig. Du auch nicht. Die Frage ist, ob wir uns trotzdem noch mögen — oder ob wir nur noch die Versionen von uns mögen, die es nicht mehr gibt.“",
       "tokens": [
@@ -1757,7 +1754,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Long silence. Felix looks at his phone. Anna stares into her glass. Thomas fiddles with his napkin. Finally he says: \"You're right. I'm sorry, Maria. That was out of line. The food is fantastic. Really. I'm just — I don't know either — sometimes overwhelmed by everything that's changing.\"",
       "targetText": "Langes Schweigen. Felix schaut auf sein Handy. Anna starrt in ihr Glas. Thomas spielt mit seiner Serviette. Schließlich sagt er: „Du hast recht. Tut mir leid, Maria. Das war daneben von mir. Das Essen ist fantastisch. Wirklich. Ich bin nur — ich weiß auch nicht — manchmal überfordert mit allem, was sich verändert.“",
       "tokens": [
@@ -1985,7 +1981,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Maria nods slowly. She gets up, fetches a second bottle of red wine from the kitchen, and pours refills. Nobody speaks about veganism or morality. They talk about Felix's new job, about Anna's trip to Japan, about Thomas's dog — cute but completely untrained.",
       "targetText": "Maria nickt langsam. Sie steht auf, holt eine zweite Flasche Rotwein aus der Küche und schenkt nach. Keiner spricht über Veganismus oder Moral. Sie reden über Felix' neuen Job, über Annas Reise nach Japan, über Thomas' Hund, der süß, aber völlig erzogen ist.",
       "tokens": [
@@ -2176,7 +2171,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "When dessert is served — a vegan chocolate mousse with avocado and dates — Thomas makes a joke: \"Well if this is compulsive, then I'm happy to be compulsive.\" Everyone laughs. It's not the same laughter as before, but it's a beginning.",
       "targetText": "Als der Nachtisch serviert wird — ein veganes Schokoladenmousse mit Avocado und Datteln —, macht Thomas einen Scherz: „Also wenn das hier zwanghaft ist, dann bin ich gerne zwanghaft.“ Alle lachen. Es ist nicht das gleiche Lachen wie früher, aber es ist ein Anfang.",
       "tokens": [
@@ -2359,19 +2353,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 530,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/das-abendessen-mit-freunden"
-  },
-  "summary": "A dinner between old friends turns tense when dietary choices reveal deeper life divides — and a simmering disagreement finally surfaces.",
-  "readingMinutes": 3,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

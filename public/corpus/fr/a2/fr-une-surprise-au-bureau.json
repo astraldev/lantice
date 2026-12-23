@@ -1,15 +1,20 @@
 {
   "id": "fr-une-surprise-au-bureau",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "A2",
   "title": "Une surprise au bureau",
   "sourceTitle": "Une surprise au bureau",
+  "summary": "Nadia expects an ordinary workday, but her colleagues have prepared a warm surprise for her work anniversary.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/une-surprise-au-bureau"
+  },
+  "dir": "ltr",
+  "wordCount": 112,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Nadia thought the day would be ordinary. She arrived at the office at nine, turned on her computer, and began answering her emails.",
       "targetText": "Nadia pensait que la journée serait ordinaire. Elle est arrivée au bureau à neuf heures, a allumé son ordinateur et a commencé à répondre à ses e-mails.",
       "tokens": [
@@ -130,7 +135,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "However, her colleagues seemed quieter than usual. At ten, her manager asked her to come to the meeting room.",
       "targetText": "Pourtant, ses collègues semblaient plus silencieux que d'habitude. À dix heures, son manager lui a demandé de venir dans la salle de réunion.",
       "tokens": [
@@ -237,7 +241,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "When Nadia opened the door, everyone shouted, \"Surprise!\"",
       "targetText": "Quand Nadia a ouvert la porte, tout le monde a crié : « Surprise ! »",
       "tokens": [
@@ -297,7 +300,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "On the table, there was a chocolate cake and a large card signed by the team.",
       "targetText": "Sur la table, il y avait un gâteau au chocolat et une grande carte signée par l'équipe.",
       "tokens": [
@@ -376,7 +378,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Nadia had forgotten it was her work anniversary. She laughed and thanked everyone.",
       "targetText": "Nadia avait oublié que c'était son anniversaire de travail. Elle a ri, puis elle a remercié tout le monde.",
       "tokens": [
@@ -465,7 +466,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The meeting lasted only fifteen minutes, but it changed her entire day.",
       "targetText": "La réunion a duré seulement quinze minutes, mais elle a changé toute sa journée.",
       "tokens": [
@@ -530,28 +530,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 112,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/une-surprise-au-bureau"
-  },
-  "summary": "Nadia expects an ordinary workday, but her colleagues have prepared a warm surprise for her work anniversary.",
-  "readingMinutes": 1,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

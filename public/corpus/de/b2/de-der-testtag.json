@@ -1,15 +1,20 @@
 {
   "id": "de-der-testtag",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "B2",
   "title": "Der Testtag",
   "sourceTitle": "Der Testtag",
+  "summary": "A routine product test at a Berlin startup uncovers a flaw that would have caused a major recall — but no one wants to hear bad news.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/der-testtag"
+  },
+  "dir": "ltr",
+  "wordCount": 405,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It is test day at a Berlin startup that manufactures smart door locks. Klara, the lead quality inspector, sits in front of a screen and works through the eleventh test round of the new software version.",
       "targetText": "Es ist Testtag bei einer Berliner Start-up-Firma, die smarte Türschlösser herstellt. Klara, die leitende Qualitätsprüferin, sitzt vor einem Bildschirm und arbeitet sich durch die elfte Testrunde der neuen Softwareversion.",
       "tokens": [
@@ -139,7 +144,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "So far everything went according to plan. The door locks via app, unlocks via fingerprint, and the log data is sent correctly to the cloud. \"That's probably it for today,\" Klara thinks.",
       "targetText": "Bisher verlief alles nach Plan. Die Tür verriegelt per App, entriegelt per Fingerabdruck, und die Protokolldaten werden korrekt an die Cloud gesendet. „Das war's wohl für heute“, denkt Klara.",
       "tokens": [
@@ -270,7 +274,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "But in the twelfth round something strange happens. Klara sends the command \"Lock door\" and the app shows green: \"Locked.\" Klara walks to the door and presses the handle — it opens.",
       "targetText": "Doch bei der zwölften Runde passiert etwas Merkwürdiges. Klara schickt den Befehl „Tür verriegeln“ und die App zeigt grün: „Verriegelt.“ Klara geht zur Tür und drückt die Klinke — sie öffnet sich.",
       "tokens": [
@@ -410,7 +413,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Her pulse rises. She repeats the test: app command \"Lock,\" confirmation \"Green,\" door closed — handle down, door open. The error is reproducible.",
       "targetText": "Ihr Puls steigt. Sie wiederholt den Test: App-Befehl „Verriegeln“, Bestätigung „Grün“, Tür zu — Klinke runter, Tür offen. Der Fehler ist reproduzierbar.",
       "tokens": [
@@ -513,7 +515,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Klara documents the error: in the error case, the app falsely shows \"Locked\" even though the lock was never activated. The security vulnerability affects all devices with the new firmware.",
       "targetText": "Klara dokumentiert den Fehler: Im Fehlerfall zeigt die App fälschlicherweise „Verriegelt“ an, obwohl das Schloss gar nicht aktiviert wurde. Die Sicherheitslücke betrifft alle Geräte mit der neuen Firmware.",
       "tokens": [
@@ -641,7 +642,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "She goes to the product manager, Mr. Wagner, a young man in a striped shirt who constantly rushes between meetings. \"Mr. Wagner, we have a problem. A serious one.\"",
       "targetText": "Sie geht zum Produktmanager, Herrn Wagner, einem jungen Mann im gestreiften Hemd, der ständig zwischen Meetings hin- und herhetzt. „Herr Wagner, wir haben ein Problem. Ein ernstes.“",
       "tokens": [
@@ -766,7 +766,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Mr. Wagner sighs and glances briefly at his watch. \"Klara, the launch is in two weeks. Can't this wait until after the market launch? It's probably just a display error.\"",
       "targetText": "Herr Wagner seufzt und schaut kurz auf seine Uhr. „Klara, der Launch ist in zwei Wochen. Kann das nicht bis nach der Markteinführung warten? Das ist doch bestimmt nur ein Anzeigefehler.“",
       "tokens": [
@@ -904,7 +903,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Klara stays calm. \"Mr. Wagner, this is not a display error. The lock opens while the app shows 'Locked.' If a customer loses their smartphone, anyone can open the door.\"",
       "targetText": "Klara bleibt ruhig. „Herr Wagner, es handelt sich nicht um einen Anzeigefehler. Das Schloss öffnet sich, während die App ‚Verriegelt‘ anzeigt. Wenn ein Kunde sein Smartphone verliert, kann jeder die Tür öffnen.“",
       "tokens": [
@@ -1051,7 +1049,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Wagner turns pale. He calls in the development lead, a woman in her mid-forties with an impenetrable expression. Together they analyze the log files. The development lead is silent for a long time.",
       "targetText": "Wagner wird blass. Er ruft die Entwicklungsleiterin dazu, eine Frau Mitte vierzig mit undurchdringlichem Gesichtsausdruck. Gemeinsam analysieren sie die Logdateien. Die Entwicklungsleiterin schweigt lange.",
       "tokens": [
@@ -1160,7 +1157,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "\"She's right,\" she says finally. \"With a delivery of ten thousand units, that would have meant a massive recall. Plus possible claims for damages. The error must be fixed immediately.\"",
       "targetText": "„Sie hat recht“, sagt sie schließlich. „Das hätte bei einer Auslieferung von zehntausend Einheiten einen massiven Rückruf bedeutet. Plus mögliche Schadensersatzforderungen. Der Fehler muss sofort behoben werden.“",
       "tokens": [
@@ -1285,7 +1281,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "The launch is postponed by three weeks. In the company the story quickly makes the rounds: \"Did you hear? Klara stopped the entire launch. Just because a door lock didn't respond correctly.\"",
       "targetText": "Der Launch wird um drei Wochen verschoben. In der Firma macht die Geschichte schnell die Runde: „Hast du gehört? Klara hat den gesamten Launch gestoppt. Nur weil ein Türschloss nicht richtig reagiert hat.“",
       "tokens": [
@@ -1431,7 +1426,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "Klara hears these comments, but she doesn't let herself be deterred. At the end of the month her report is answered by the CTO with a personal email: \"Keep it up. Quality is not an accident, but the result of attitude.\"",
       "targetText": "Klara hört diese Kommentare, aber sie lässt sich nicht beirren. Am Ende des Monats wird ihr Bericht vom CTO mit einer persönlichen E-Mail beantwortet: „Weiter so. Qualität ist kein Zufall, sondern das Ergebnis von Haltung.“",
       "tokens": [
@@ -1586,7 +1580,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Some colleagues are glad that the delay gives them more time for their own tasks. Others continue grumbling. But one thing is certain: if Klara had stayed quiet, thousands of customers would have received a risky product.",
       "targetText": "Einige Kollegen sind froh, dass die Verzögerung ihnen mehr Zeit für ihre eigenen Aufgaben gibt. Andere murren weiter. Aber eines steht fest: Wäre Klara still gewesen, hätten tausende Kunden ein riskantes Produkt erhalten.",
       "tokens": [
@@ -1732,7 +1725,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "As Klara drives home that evening, she is tired but satisfied. She has done her job — exactly the way it needs to be done.",
       "targetText": "Als Klara an diesem Abend nach Hause fährt, ist sie müde, aber zufrieden. Sie hat ihren Job gemacht — genau so, wie er gemacht werden muss.",
       "tokens": [
@@ -1844,19 +1836,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 405,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/der-testtag"
-  },
-  "summary": "A routine product test at a Berlin startup uncovers a flaw that would have caused a major recall — but no one wants to hear bad news.",
-  "readingMinutes": 3,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

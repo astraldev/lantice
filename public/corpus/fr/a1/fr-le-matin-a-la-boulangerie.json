@@ -1,15 +1,20 @@
 {
   "id": "fr-le-matin-a-la-boulangerie",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "A1",
   "title": "Le matin à la boulangerie",
   "sourceTitle": "Le matin à la boulangerie",
+  "summary": "Sophie starts her day at the neighborhood bakery, where fresh bread, warm butter, and a familiar welcome await her.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-matin-a-la-boulangerie"
+  },
+  "dir": "ltr",
+  "wordCount": 100,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Every morning, Sophie wakes up at seven o'clock. She puts on her blue coat and walks to the bakery in her neighborhood.",
       "targetText": "Chaque matin, Sophie se réveille à sept heures. Elle met son manteau bleu et marche jusqu'à la boulangerie de son quartier.",
       "tokens": [
@@ -109,7 +114,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The little shop smells of fresh bread and warm butter.",
       "targetText": "La petite boutique sent bon le pain frais et le beurre chaud.",
       "tokens": [
@@ -166,7 +170,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "“Good morning, ma’am!” Sophie says with a beaming smile.",
       "targetText": "« Bonjour, madame ! » dit Sophie avec un sourire éclatant.",
       "tokens": [
@@ -211,7 +214,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "“Good morning, Sophie! The usual?” the baker asks with a wink.",
       "targetText": "« Bonjour, Sophie ! Comme d'habitude ? » demande la boulangère avec un clin d'œil.",
       "tokens": [
@@ -271,7 +273,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "“Yes, a croissant and a baguette, please.” Sophie pays three euros fifty.",
       "targetText": "« Oui, un croissant et une baguette, s'il vous plaît. » Sophie paie trois euros cinquante.",
       "tokens": [
@@ -341,7 +342,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "She leaves the bakery and eats her croissant in the street.",
       "targetText": "Elle sort de la boulangerie et mange son croissant dans la rue.",
       "tokens": [
@@ -399,7 +399,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "It is warm and crispy. The sun shines on the rooftops of Paris.",
       "targetText": "Il est chaud et croustillant. Le soleil brille sur les toits de Paris.",
       "tokens": [
@@ -463,7 +462,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Sophie smiles. It's the best moment of her day.",
       "targetText": "Sophie sourit. C'est le meilleur moment de sa journée.",
       "tokens": [
@@ -509,28 +507,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 100,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-matin-a-la-boulangerie"
-  },
-  "summary": "Sophie starts her day at the neighborhood bakery, where fresh bread, warm butter, and a familiar welcome await her.",
-  "readingMinutes": 2,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

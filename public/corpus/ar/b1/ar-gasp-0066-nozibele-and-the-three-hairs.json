@@ -1,17 +1,20 @@
 {
   "id": "ar-gasp-0066-nozibele-and-the-three-hairs",
   "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
   "level": "B1",
   "title": "نوزيبال والشعرات الثلاث",
   "sourceTitle": "Nozibele and the three hairs",
   "summary": "A long time ago, three girls went out to collect wood.",
-  "readingMinutes": 3,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 321,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "A long time ago, three girls went out to collect wood.",
       "targetText": "يحكى في قديم الزمان أن ثلاث فتيات قصدن الغابة لجمع الحطب.",
       "tokens": [
@@ -64,7 +67,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "It was a hot day so they went down to the river to swim. They played and splashed and swam in the water.",
       "targetText": "كان اليوم حارا فنزلت الفتيات الثلاثة إلى النهر ليستحممن. فلعبن وسبحن ونثرن الماء هنا وهناك.",
       "tokens": [
@@ -134,7 +136,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Suddenly, they realised that it was late. They hurried back to the village.",
       "targetText": "وفجأة انتبهن إلى أن الوقت قد تأخر بهن فأسرعن بالعودة إلى القرية.",
       "tokens": [
@@ -191,7 +192,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "When they were nearly home, Nozibele put her hand to her neck. She had forgotten her necklace! \"Please come back with me!\" she begged her friends. But her friends said it was too late.",
       "targetText": "وعندما شارفن على بلوغ منازلهن رفعت نوزيبال يدها إلى رقبتها فتفطنت إلى أنها نسيت عقدها عند النهر. توسلت نوزيبال إلى صديقتيها بأن يرجعا معها إلى هناك لكنهما رفضتا لأن الوقت كان متأخرا.",
       "tokens": [
@@ -329,7 +329,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "So Nozibele went back to the river alone. She found her necklace and hurried home. But she got lost in the dark.",
       "targetText": "رجعت نوزيبال بمفردها إلى النهر. وجدت عقدها هناك فأخذته وقفلت مسرعة إلى البيت. غير أنها أضاعت طريقها لأن الظلام كان قد أسدل ستاره على المكان.",
       "tokens": [
@@ -440,7 +439,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "In the distance she saw light coming from a hut. She hurried towards it and knocked at the door.",
       "targetText": "رأت نوزيبال ضوءا ينبعث من كوخ من بعيد فأسرعت إلى الكوخ وطرقت الباب.",
       "tokens": [
@@ -501,7 +499,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "To her surprise, a dog opened the door and said, \"What do you want?\" \"I'm lost and I need a place to sleep,\" said Nozibele. \"Come in, or I'll bite you!\" said the dog. So Nozibele went in.",
       "targetText": "وكم كانت مفاجأتها كبيرة عندما فتح الباب كلب وقال لها: \"ماذا تريدين؟\" أجابت نوزيبال: \"لقد أضعت طريقي وأنا بحاجة لمكان أنام فيه\". فقال الكلب: \"ادخلي، وإلا قمت بعضك\". فدخلت نوزيبال الكوخ.",
       "tokens": [
@@ -644,7 +641,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Then the dog said, \"Cook for me!\" \"But I've never cooked for a dog before,\" she answered. \"Cook, or I'll bite you!\" said the dog. So Nozibele cooked some food for the dog.",
       "targetText": "ثم قال الكلب: \"هيا اطبخي لي طعاما\"، أجابت نوزيبال: \"أنا لم أطبخ لكلب قط من قبل\"، لكن الكلب أصر: \"هيا...اطبخي وإلا قمت بعضك\". انصاعت نوزيبال لأمر الكلب وطبخت له طعاما.",
       "tokens": [
@@ -782,7 +778,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Then the dog said, \"Make the bed for me!\" Nozibele answered, \"I've never made a bed for a dog.\" \"Make the bed, or I'll bite you!\" the dog said. So Nozibele made the bed.",
       "targetText": "ثم قال الكلب: \"رتبي لي فراشي\". أجابت نوزيبال: \"لكني لم أرتب فراشا لكلب قط من قبل\". أصر الكلب: \"حضري لي الفراش وإلا عضضتك\". عندها رتبت نوزيبال له الفراش.",
       "tokens": [
@@ -912,7 +907,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Every day she had to cook and sweep and wash for the dog. Then one day the dog said, \"Nozibele, today I have to visit some friends. Sweep the house, cook the food and wash my things before I come back.\"",
       "targetText": "وأصبحت نوزيبال تطبخ وتكنس وتغسل للكلب كل يوم. وذات يوم من الأيام، قال الكلب لنوزيبال: \"نوزيبال، سأذهب اليوم لزيارة بعض الأصدقاء، عليك أن تكنسي المنزل وتطبخي الطعام وتغسلي ثيابي قبل أن أعود\".",
       "tokens": [
@@ -1055,7 +1049,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "As soon as the dog had gone, Nozibele took three hairs from her head. She put one hair under the bed, one behind the door, and one in the kraal. Then she ran home as fast as she could.",
       "targetText": "وبمجرد أن غادر الكلب الكوخ، قطعت نوزيبال ثلاث شعرات من رأسها ووضعت واحدة تحت السرير وواحدة وراء الباب وواحدة على سور الكوخ وجرت مسرعة إلى بيتها.",
       "tokens": [
@@ -1169,7 +1162,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "When the dog came back, he looked for Nozibele. \"Nozibele, where are you?\" he shouted. \"I'm here, under the bed,\" said the first hair. \"I'm here, behind the door,\" said the second hair. \"I'm here, in the kraal,\" said the third hair.",
       "targetText": "وعندما رجع الكلب إلى كوخه طفق يبحث عن نوزيبال: \"نوزيبال، أين أنت\"؟ أجابت الشعرة الأولى: \"أنا هنا، تحت السرير\"، وقالت الشعرة الثانية: \"أنا هنا وراء الباب\". وقالت الشعرة الثالثة: \"أنا هنا على سور الكوخ\".",
       "tokens": [
@@ -1327,7 +1319,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Then the dog knew that Nozibele had tricked him. So he ran and ran all the way to the village. But Nozibele's brothers were waiting there with big sticks. The dog turned and ran away and has never been seen since.",
       "targetText": "عندها عرف الكلب أن نوزيبال قد خدعته، فانطلق مسرعا نحو القرية، لكن إخوة نوزيبال كانوا بانتظاره وبأيديهم عصا غليظة. خاف الكلب فرجع أدراجه وأطلق أقدامه للريح ولم يره أحد منذ ذلك اليوم.",
       "tokens": [
@@ -1465,21 +1456,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 321,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
-  },
-  "accents": [
-    "أ",
-    "إ",
-    "آ",
-    "ة",
-    "ى",
-    "ئ",
-    "ؤ",
-    "ء"
   ]
 }

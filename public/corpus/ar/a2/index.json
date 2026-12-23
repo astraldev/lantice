@@ -1,135 +1,92 @@
-{
-  "language": "ar",
-  "languageLabel": "Arabic",
-  "dir": "rtl",
-  "level": "A2",
-  "storyCount": 9,
-  "stories": [
-    {
-      "id": "ar-gasp-0001-a-very-tall-man",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "الرجل ذو القامة الطويلة",
-      "sourceTitle": "A very tall man",
-      "summary": "His hoe was too short.",
-      "sentenceCount": 11,
-      "wordCount": 64,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0001-a-very-tall-man.json"
-    },
-    {
-      "id": "ar-gasp-0004-goat-dog-and-cow",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "الماعز و الكلب و البقرة",
-      "sourceTitle": "Goat, Dog, and Cow",
-      "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
-      "sentenceCount": 8,
-      "wordCount": 120,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0004-goat-dog-and-cow.json"
-    },
-    {
-      "id": "ar-gasp-0089-khalai-talks-to-plants",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "خلاي تتحدث إلى النباتات",
-      "sourceTitle": "Khalai talks to plants",
-      "summary": "This is Khalai. She is seven years old. Her name means 'the good one' in her language, Lubukusu.",
-      "sentenceCount": 8,
-      "wordCount": 129,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0089-khalai-talks-to-plants.json"
-    },
-    {
-      "id": "ar-gasp-0095-zama-is-great",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "!زاما المميز",
-      "sourceTitle": "Zama is great!",
-      "summary": "My little brother sleeps very late. I wake early, because I am great!",
-      "sentenceCount": 12,
-      "wordCount": 102,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0095-zama-is-great.json"
-    },
-    {
-      "id": "ar-gasp-0210-tingi-and-the-cows",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "تينغي و البقر",
-      "sourceTitle": "Tingi and the cows",
-      "summary": "Tingi lived with his grandmother.",
-      "sentenceCount": 11,
-      "wordCount": 57,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0210-tingi-and-the-cows.json"
-    },
-    {
-      "id": "ar-gasp-0296-tom-the-banana-seller",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "توم، بائع الموز",
-      "sourceTitle": "Tom the banana seller",
-      "summary": "Tom carries a tray of ripe bananas.",
-      "sentenceCount": 12,
-      "wordCount": 102,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0296-tom-the-banana-seller.json"
-    },
-    {
-      "id": "ar-gasp-0327-counting-animals",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "لنعد الحيوانات",
-      "sourceTitle": "Counting animals",
-      "summary": "One elephant is going to drink water.",
-      "sentenceCount": 8,
-      "wordCount": 58,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0327-counting-animals.json"
-    },
-    {
-      "id": "ar-gasp-0337-children-of-wax",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "أطفال الشمع",
-      "sourceTitle": "Children of wax",
-      "summary": "Once upon a time, there lived a happy family.",
-      "sentenceCount": 11,
-      "wordCount": 111,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0337-children-of-wax.json"
-    },
-    {
-      "id": "ar-gasp-0342-punishment",
-      "language": "ar",
-      "languageLabel": "Arabic",
-      "dir": "rtl",
-      "level": "A2",
-      "title": "العقاب",
-      "sourceTitle": "Punishment",
-      "summary": "One day, mama got a lot of fruit.",
-      "sentenceCount": 12,
-      "wordCount": 95,
-      "readingMinutes": 1,
-      "storyPath": "/corpus/ar/a2/ar-gasp-0342-punishment.json"
-    }
-  ]
-}
+[
+  {
+    "id": "ar-gasp-0001-a-very-tall-man",
+    "language": "ar",
+    "level": "A2",
+    "title": "الرجل ذو القامة الطويلة",
+    "summary": "His hoe was too short.",
+    "dir": "rtl",
+    "wordCount": 64,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ar-gasp-0004-goat-dog-and-cow",
+    "language": "ar",
+    "level": "A2",
+    "title": "الماعز و الكلب و البقرة",
+    "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
+    "dir": "rtl",
+    "wordCount": 120,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-gasp-0089-khalai-talks-to-plants",
+    "language": "ar",
+    "level": "A2",
+    "title": "خلاي تتحدث إلى النباتات",
+    "summary": "This is Khalai. She is seven years old. Her name means 'the good one' in her language, Lubukusu.",
+    "dir": "rtl",
+    "wordCount": 129,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-gasp-0095-zama-is-great",
+    "language": "ar",
+    "level": "A2",
+    "title": "!زاما المميز",
+    "summary": "My little brother sleeps very late. I wake early, because I am great!",
+    "dir": "rtl",
+    "wordCount": 102,
+    "sentenceCount": 12
+  },
+  {
+    "id": "ar-gasp-0210-tingi-and-the-cows",
+    "language": "ar",
+    "level": "A2",
+    "title": "تينغي و البقر",
+    "summary": "Tingi lived with his grandmother.",
+    "dir": "rtl",
+    "wordCount": 57,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ar-gasp-0296-tom-the-banana-seller",
+    "language": "ar",
+    "level": "A2",
+    "title": "توم، بائع الموز",
+    "summary": "Tom carries a tray of ripe bananas.",
+    "dir": "rtl",
+    "wordCount": 102,
+    "sentenceCount": 12
+  },
+  {
+    "id": "ar-gasp-0327-counting-animals",
+    "language": "ar",
+    "level": "A2",
+    "title": "لنعد الحيوانات",
+    "summary": "One elephant is going to drink water.",
+    "dir": "rtl",
+    "wordCount": 58,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-gasp-0337-children-of-wax",
+    "language": "ar",
+    "level": "A2",
+    "title": "أطفال الشمع",
+    "summary": "Once upon a time, there lived a happy family.",
+    "dir": "rtl",
+    "wordCount": 111,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ar-gasp-0342-punishment",
+    "language": "ar",
+    "level": "A2",
+    "title": "العقاب",
+    "summary": "One day, mama got a lot of fruit.",
+    "dir": "rtl",
+    "wordCount": 95,
+    "sentenceCount": 12
+  }
+]

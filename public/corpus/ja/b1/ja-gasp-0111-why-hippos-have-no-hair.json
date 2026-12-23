@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0111-why-hippos-have-no-hair",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B1",
   "title": "カバに毛がない訳",
   "sourceTitle": "Why hippos have no hair",
   "summary": "One day, Rabbit was walking by the riverside.",
-  "readingMinutes": 2,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 329,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "One day, Rabbit was walking by the riverside.",
       "targetText": "ある日、ウサギが川のほとりを歩いていました。",
       "tokens": [
@@ -73,7 +76,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "Hippo was there too, going for a stroll and eating some nice green grass.",
       "targetText": "カバもそこで散歩をしながら、おいしい緑の草を食べていました。",
       "tokens": [
@@ -151,7 +153,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Hippo didn't see that Rabbit was there and she accidentally stepped on Rabbit's foot. Rabbit started screaming at Hippo, \"You Hippo! Can't you see that you're stepping on my foot?\"",
       "targetText": "カバは、ウサギがそこにいるとは知らず、あやまってウサギの足を踏んでしまいました。ウサギはカバに向かって怒鳴りはじめました。「おい、カバ！わたしの足を踏んでいるのが分からないのか？」",
       "tokens": [
@@ -363,7 +364,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "Hippo apologised to Rabbit, \"I'm so sorry. I didn't see you. Please forgive me!\" But Rabbit wouldn't listen and he shouted at Hippo, \"You did that on purpose! Someday, you'll see! You're going to pay!\"",
       "targetText": "カバは、ウサギに謝りました。「ほんとうにごめんね。あなたが見えなかったのよ。どうか許して！」けれどもウサギは聞き入れず、カバに向かって叫びました。「わざとやっただろ！今に見てろ。ただじゃすまないぞ！」",
       "tokens": [
@@ -575,7 +575,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Rabbit went to find Fire and said, \"Go, burn Hippo when she comes out of the water to eat grass. She stepped on me!\" Fire answered, \"No problem, Rabbit, my friend. I'll do just what you ask.\"",
       "targetText": "ウサギは火を探しに行き、こう言いました。「行け！草を食べるために水から出てきた時、カバを燃やしてしまえ。やつは、わたしの足を踏んだんだ！」火は「お安い御用です。友達のうさぎさん。お望み通りにやりますよ」と答えました。",
       "tokens": [
@@ -856,7 +855,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Later, Hippo was eating grass far from the river when, \"Whoosh!\" Fire burst into flame. The flames began to burn Hippo's hair.",
       "targetText": "その後、カバが川から遠く離れた場所で草を食べていると、「ビューン！」と火がつき炎が上がりました。炎はカバの毛を燃やし始めました。",
       "tokens": [
@@ -1030,7 +1028,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Hippo started to cry and ran for the water. All her hair was burned off by the fire. Hippo kept crying, \"My hair has burned in the fire! My hair is all gone! My beautiful hair!\"",
       "targetText": "カバは泣き出し、水を求めて走りました。カバの毛は全部火によって燃やされてなくなりました。カバは泣き続けました。「わたしの毛が火で燃えた！わたしの毛はすっかりなくなっちゃった。わたしの美しい毛が！」",
       "tokens": [
@@ -1266,7 +1263,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Rabbit was happy that Hippo's hair was burned. And to this day, for fear of fire, the hippo never goes far from the water.",
       "targetText": "ウサギはカバの毛が燃やされて嬉しくなりました。そして、カバはこの日を機に火を恐れて、水から離れたところには二度と行かなくなりました。",
       "tokens": [
@@ -1444,11 +1440,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 329,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0006-anansi-and-wisdom",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B1",
   "title": "アナンシと知恵",
   "sourceTitle": "Anansi and Wisdom",
   "summary": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
-  "readingMinutes": 2,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 342,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
       "targetText": "昔々、人々は何も知らなかった。彼らは農作物の育て方も、服の縫い方も鉄の道具を作る方法も知らなかった。空に住んでた神ニヤメが世界のすべての知恵を持っていた。彼はそれを安全に粘土でできた壺にしまっていた。",
       "tokens": [
@@ -285,7 +288,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new. It was so exciting!",
       "targetText": "ある日、ニヤメは知恵の壺をアナンシにあげることにした。アナんシは粘土でできた壺の中をのぞき込む度に、何か新しいものを学んだ。彼はそれを楽しんだ。",
       "tokens": [
@@ -474,7 +476,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Greedy Anansi thought, \"I'll keep the pot safe at the top of a tall tree. Then I can have it all to myself!\" He spun a long thread, wound it round the clay pot, and tied it to his stomach. He began to climb the tree. But it was hard climbing the tree with the pot bumping him in the knees all the time.",
       "targetText": "強欲なアナンシはこう思った。「高い木の上に壺を置いておけば安全だ。そうしたら独り占めすることができる！」彼は壺を長い紐でお腹に巻いた。木を登り始めた。しかしずっと膝の間で壺が跳ねて木を登ることは難しかった。",
       "tokens": [
@@ -737,7 +738,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "All the time Anansi's young son had been standing at the bottom of the tree watching. He said, \"Wouldn't it be easier to climb if you tied the pot to your back instead?\" Anansi tried tying the clay pot full of wisdom to his back, and it really was a lot easier.",
       "targetText": "ずっとアナンシの若い息子は木の下でそれを見ながら立っていた。そして彼はこう言った。「お腹の代わりに、背中の方に壺を結んだほうがかんたんじゃない？」アナンシは背中の方に粘土でできた知恵の壺を結びつけてみたが、本当にそのほうが簡単だった。",
       "tokens": [
@@ -1016,7 +1016,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "In no time he reached the top of the tree. But then he stopped and thought, \"I'm supposed to be the one with all the wisdom, and here my son was cleverer than me!\" Anansi was so angry about this that he threw the clay pot down out of the tree.",
       "targetText": "すぐに木の頂上に着いた。しかしそこで彼は止まって、こう考えた。「僕は全ての知恵を持っているはずなのに、自分の息子の方が賢いじゃないか！」アナンシはこのことにとても怒って、壺を木からほうり投げた。",
       "tokens": [
@@ -1252,7 +1251,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "It smashed into pieces on the ground. The wisdom was free for everyone to share. And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do.",
       "targetText": "壺は壊れて地面にバラバラに割れた。その知恵はみんなに自由に共有された。そうやって人々は農業や服の作り方や、鉄製の道具の作り方、そしてその他の全ての知恵を学ぶことができた。",
       "tokens": [
@@ -1463,11 +1461,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 342,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

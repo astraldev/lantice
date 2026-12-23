@@ -1,17 +1,20 @@
 {
   "id": "no-gasp-0201-donkey-child",
   "language": "no",
-  "languageLabel": "Norwegian",
-  "dir": "ltr",
   "level": "B2",
   "title": "Eselbarnet",
   "sourceTitle": "Donkey Child",
   "summary": "It was a little girl who first saw the mysterious shape in the distance.",
-  "readingMinutes": 4,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 505,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It was a little girl who first saw the mysterious shape in the distance.",
       "targetText": "Det var ei lita jente som først så den mystiske skikkelsen i det fjerne.",
       "tokens": [
@@ -76,7 +79,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "As the shape moved closer, she saw that it was a heavily pregnant woman.",
       "targetText": "Etter hvert som skikkelsen kom nærmere, så hun at det var en høygravid kvinne.",
       "tokens": [
@@ -142,7 +144,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Shy but brave, the little girl moved nearer to the woman. \"We must keep her with us,\" the little girl's people decided. \"We'll keep her and her child safe.\"",
       "targetText": "Sjenert, men modig, gikk den lille jenta nærmere kvinnen. «Vi må beholde henne her hos oss», bestemte de som var med den lille jenta. «Vi skal beskytte henne og barnet hennes.»",
       "tokens": [
@@ -282,7 +283,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The child was soon on its way. \"Push!\" \"Bring blankets!\" \"Water!\" \"Puuuuussssshhh!!!\"",
       "targetText": "Barnet var snart på vei. «Trykk!» «Hent pledd!» «Vann!» «Tryyyykk!»",
       "tokens": [
@@ -339,7 +339,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "But when they saw the baby, everyone jumped back in shock. \"A donkey?!\"",
       "targetText": "Men da de fikk se babyen, vek alle tilbake i sjokk. «Et esel?»",
       "tokens": [
@@ -403,7 +402,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Everyone began to argue. \"We said we would keep mother and child safe, and that's what we'll do,\" said some. \"But they will bring us bad luck!\" said others.",
       "targetText": "Alle sammen begynte å krangle. «Vi sa vi skulle beskytte mor og barn, og det skal vi gjøre», sa noen. «Men de kommer til å bringe ulykke!» sa andre.",
       "tokens": [
@@ -535,7 +533,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "And so the woman found herself alone again. She wondered what to do with this awkward child. She wondered what to do with herself.",
       "targetText": "Og slik var det at kvinnen ble alene igjen. Hun lurte på hva hun skulle gjøre med dette rare barnet. Hun lurte på hva hun skulle gjøre med seg selv.",
       "tokens": [
@@ -666,7 +663,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "But finally she had to accept that he was her child and she was his mother.",
       "targetText": "Men til slutt godtok hun at han var hennes barn, og at hun var moren hans.",
       "tokens": [
@@ -740,7 +736,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Now, if the child had stayed that same, small size, everything might have been different. But the donkey child grew and grew until he could no longer fit on his mother's back. And no matter how hard he tried, he could not behave like a human being. His mother was often tired and frustrated. Sometimes she made him do work meant for animals.",
       "targetText": "Hvis bare barnet hadde beholdt den lille størrelsen, hadde alt kanskje vært annerledes. Men eselbarnet vokste og vokste, helt til han ikke lenger fikk plass på morens rygg. Og uansett hvor hardt han forsøkte, klarte han ikke å oppføre seg som et menneske. Moren hans var ofte sliten og frustrert. Noen ganger satte hun ham til å gjøre arbeid som var ment for dyr.",
       "tokens": [
@@ -1012,7 +1007,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Confusion and anger built up inside Donkey. He couldn't do this and he couldn't do that. He couldn't be like this and he couldn't be like that. He became so angry that, one day, he kicked his mother to the ground.",
       "targetText": "Esel ble fylt av forvirring og sinne. Han kunne ikke gjøre ditt, og han kunne ikke gjøre datt. Han kunne ikke være på én måte, og han kunne ikke være på en annen måte. Han ble så sint at han en dag sparket ned huset til moren sin.",
       "tokens": [
@@ -1218,7 +1212,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Donkey was filled with shame. He started to run away as far and fast as he could.",
       "targetText": "Esel skammet seg. Han begynte å løpe vekk så fort han kunne.",
       "tokens": [
@@ -1276,7 +1269,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "By the time he stopped running, it was night, and Donkey was lost. \"Hee haw?\" he whispered to the darkness. \"Hee Haw?\" it echoed back. He was alone. Curling himself into a tight ball, he fell into a deep and troubled sleep.",
       "targetText": "Når han hadde sluttet å løpe, var det blitt kveld, og Esel hadde gått seg vill. «Hi ha», hvisket han inn i mørket. «Hi ha?» lød ekkoet. Han var alene. Han krøket seg sammen til en liten ball og falt i en dyp og forstyrret søvn.",
       "tokens": [
@@ -1479,7 +1471,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Donkey woke up to find a strange old man staring down at him. He looked into the old man's eyes and started to feel a twinkle of hope.",
       "targetText": "Esel våknet opp til en merkelig gammel mann som stirret ned på ham. Han så inn i den gamle mannens øyne og begynte å kjenne et snev av håp.",
       "tokens": [
@@ -1605,7 +1596,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "Donkey went to stay with the old man, who taught him many different ways to survive. Donkey listened and learned, and so did the old man. They helped each other, and they laughed together.",
       "targetText": "Esel dro for å bo med den gamle mannen, som lærte ham mange forskjellige måter å overleve på. Esel lyttet og lærte, og det gjorde den gamle mannen også. De hjalp hverandre, og de lo sammen.",
       "tokens": [
@@ -1763,7 +1753,6 @@
     },
     {
       "index": 14,
-      "paragraphIndex": 4,
       "sourceText": "One morning, the old man asked Donkey to carry him to the top of a mountain.",
       "targetText": "En morgen ba den gamle mannen Esel om å bære ham opp til toppen av et fjell.",
       "tokens": [
@@ -1840,7 +1829,6 @@
     },
     {
       "index": 15,
-      "paragraphIndex": 5,
       "sourceText": "High up amongst the clouds they fell asleep. Donkey dreamed that his mother was sick and calling to him. And when he woke up...",
       "targetText": "Høyt oppe blant skyene sovnet de. Esel drømte at moren hans var syk og ropte på ham. Og da han våknet ...",
       "tokens": [
@@ -1935,7 +1923,6 @@
     },
     {
       "index": 16,
-      "paragraphIndex": 5,
       "sourceText": "... the clouds had disappeared along with his friend, the old man.",
       "targetText": "... hadde skyene forsvunnet, i likhet med vennen hans, den gamle mannen.",
       "tokens": [
@@ -1991,7 +1978,6 @@
     },
     {
       "index": 17,
-      "paragraphIndex": 5,
       "sourceText": "Donkey finally knew what to do.",
       "targetText": "Esel visste omsider hva han skulle gjøre.",
       "tokens": [
@@ -2028,7 +2014,6 @@
     },
     {
       "index": 18,
-      "paragraphIndex": 6,
       "sourceText": "Donkey found his mother, alone and mourning her lost child. They stared at each other for a long time. And then hugged each other very hard.",
       "targetText": "Esel fant moren sin, som var alene og sørget over tapet av barnet sitt. De stirret på hverandre lenge. Og så klemte de hverandre veldig hardt.",
       "tokens": [
@@ -2144,7 +2129,6 @@
     },
     {
       "index": 19,
-      "paragraphIndex": 6,
       "sourceText": "The donkey child and his mother have grown together and found many ways of living side by side. Slowly, all around them, other families have started to settle.",
       "targetText": "Eselbarnet og moren hans har utviklet seg i fellesskap og funnet mange måter å leve side ved side. Sakte, men sikkert har andre familier begynt å slå seg ned rundt dem.",
       "tokens": [
@@ -2277,16 +2261,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 505,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
-  },
-  "accents": [
-    "æ",
-    "ø",
-    "å"
   ]
 }

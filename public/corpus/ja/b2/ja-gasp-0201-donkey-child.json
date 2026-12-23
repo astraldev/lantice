@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0201-donkey-child",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "B2",
   "title": "ロバの子",
   "sourceTitle": "Donkey Child",
   "summary": "It was a little girl who first saw the mysterious shape in the distance.",
-  "readingMinutes": 4,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 759,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It was a little girl who first saw the mysterious shape in the distance.",
       "targetText": "ある日のことです。小さい女の子が遠くのほうに不思議な形をしたものをみつけました。",
       "tokens": [
@@ -113,7 +116,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "As the shape moved closer, she saw that it was a heavily pregnant woman.",
       "targetText": "その形が近づいてきたとき、女の子は大きなお腹をした妊婦さんだと気が付きました。",
       "tokens": [
@@ -219,7 +221,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Shy but brave, the little girl moved nearer to the woman. \"We must keep her with us,\" the little girl's people decided. \"We'll keep her and her child safe.\"",
       "targetText": "その女の子は恥ずかしがりやでしたが、勇気のある子だったので、妊婦さんに近づきました。女の子やみんなは、その妊婦さんとそのこどもを自分たちの所において、しっかりと守ることに決めました。",
       "tokens": [
@@ -425,7 +426,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "The child was soon on its way. \"Push!\" \"Bring blankets!\" \"Water!\" \"Puuuuussssshhh!!!\"",
       "targetText": "赤ちゃんは今にも生まれそうです。みんなが彼女を助けました。「押すんだ！」「毛布をもってきて！」「水をちょうだい！」「押してーーー！！！」",
       "tokens": [
@@ -543,7 +543,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "But when they saw the baby, everyone jumped back in shock. \"A donkey?!\"",
       "targetText": "しかし、赤ちゃんが出てきたとき、彼らは驚きで飛び跳ねました。「ロバ？！」",
       "tokens": [
@@ -624,7 +623,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Everyone began to argue. \"We said we would keep mother and child safe, and that's what we'll do,\" said some. \"But they will bring us bad luck!\" said others.",
       "targetText": "みんなは話し合いを始めました。「私たちは彼女のことも赤ちゃんも守ろうと決めて手助けをしたんだから、そうしよう。」「でも、彼らは私たちに不吉をもたらすに違いない。」",
       "tokens": [
@@ -795,7 +793,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "And so the woman found herself alone again. She wondered what to do with this awkward child. She wondered what to do with herself.",
       "targetText": "そうして、彼女はまた一人ぼっちになってしまいました。彼女はこのぶかっこうな赤ちゃんをどうやって育てればいいか、自分はどうするべきか、わかりませんでした。",
       "tokens": [
@@ -964,7 +961,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "But finally she had to accept that he was her child and she was his mother.",
       "targetText": "しかし、彼女は、ロバが自分の子どもであり、自分はロバの母親であることを受け入れなければなりませんでした。",
       "tokens": [
@@ -1092,7 +1088,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "Now, if the child had stayed that same, small size, everything might have been different. But the donkey child grew and grew until he could no longer fit on his mother's back. And no matter how hard he tried, he could not behave like a human being. His mother was often tired and frustrated. Sometimes she made him do work meant for animals.",
       "targetText": "その子どもが小さいままでいてくれれば、すべては違っていたでしょう。しかし、そのうちにロバはどんどん育って、彼女がおんぶできないくらい大きくなってしまったのです。そしてその子はどんなにがんばっても人間と同じようにはふるまえませんでした。母親は疲れ、イライラして、自分の子どもに動物がするような仕事をさせたりしました。",
       "tokens": [
@@ -1445,7 +1440,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "Confusion and anger built up inside Donkey. He couldn't do this and he couldn't do that. He couldn't be like this and he couldn't be like that. He became so angry that, one day, he kicked his mother to the ground.",
       "targetText": "混乱や怒りの気持ちがロバの中にどんどんたまっていきました。これはできないし、あれもできない。これにはなれないし、あれにもなれない。たまりにたまった怒りから、ついにロバはお母さんを地面に蹴り飛ばしてしまいました。",
       "tokens": [
@@ -1700,7 +1694,6 @@
     },
     {
       "index": 10,
-      "paragraphIndex": 3,
       "sourceText": "Donkey was filled with shame. He started to run away as far and fast as he could.",
       "targetText": "ロバは自分のしたことに対し恥ずかしい気持ちでいっぱいになり、精一杯の速さでその場からなるべく遠くへと走り去ってしまいました。",
       "tokens": [
@@ -1834,7 +1827,6 @@
     },
     {
       "index": 11,
-      "paragraphIndex": 3,
       "sourceText": "By the time he stopped running, it was night, and Donkey was lost. \"Hee haw?\" he whispered to the darkness. \"Hee Haw?\" it echoed back. He was alone. Curling himself into a tight ball, he fell into a deep and troubled sleep.",
       "targetText": "気がつくとあたりはすっかり夜になり、ロバは道に迷ってしまいました。「ヒヒーン……」彼は暗闇のなかささやきました。「ヒヒーン？」それはこだまとなって返ってきただけでした。彼はひとりぼっちでまるくなり、深い、悲しいねむりにつきました。",
       "tokens": [
@@ -2085,7 +2077,6 @@
     },
     {
       "index": 12,
-      "paragraphIndex": 4,
       "sourceText": "Donkey woke up to find a strange old man staring down at him. He looked into the old man's eyes and started to feel a twinkle of hope.",
       "targetText": "ロバが起きると、そこには知らないおじいさんがロバをじっと見つめて立っていました。おじいさんの瞳の中をじっと見ると、そこに小さな希望の光が見えてきました。",
       "tokens": [
@@ -2269,7 +2260,6 @@
     },
     {
       "index": 13,
-      "paragraphIndex": 4,
       "sourceText": "Donkey went to stay with the old man, who taught him many different ways to survive. Donkey listened and learned, and so did the old man. They helped each other, and they laughed together.",
       "targetText": "ロバはおじいさんといっしょに過ごすことにして、ついていきました。おじいさんはロバに生き抜くためのたくさんの方法を教えてくれました。彼はその教えをよく聞き、学びましたし、おじいさんももまたロバの話を聞いて学びました。彼らはお互いに助け合い、笑いあって時を過ごしたのです。",
       "tokens": [
@@ -2577,7 +2567,6 @@
     },
     {
       "index": 14,
-      "paragraphIndex": 4,
       "sourceText": "One morning, the old man asked Donkey to carry him to the top of a mountain.",
       "targetText": "ある朝、おじいさんはロバに自分を乗せて山のてっぺんにつれていくようお願いをしました。",
       "tokens": [
@@ -2671,7 +2660,6 @@
     },
     {
       "index": 15,
-      "paragraphIndex": 5,
       "sourceText": "High up amongst the clouds they fell asleep. Donkey dreamed that his mother was sick and calling to him. And when he woke up...",
       "targetText": "彼らは雲の上で眠りに落ち、ロバはお母さんが病気になり、自分のことを呼んでいる夢をみました。そして、ロバが起きたときには……",
       "tokens": [
@@ -2812,7 +2800,6 @@
     },
     {
       "index": 16,
-      "paragraphIndex": 5,
       "sourceText": "... the clouds had disappeared along with his friend, the old man.",
       "targetText": "雲も、親愛なるおじいさんも消えてなくなっていました。",
       "tokens": [
@@ -2874,7 +2861,6 @@
     },
     {
       "index": 17,
-      "paragraphIndex": 5,
       "sourceText": "Donkey finally knew what to do.",
       "targetText": "ロバはついに自分がどうするべきかがわかりました。",
       "tokens": [
@@ -2943,7 +2929,6 @@
     },
     {
       "index": 18,
-      "paragraphIndex": 6,
       "sourceText": "Donkey found his mother, alone and mourning her lost child. They stared at each other for a long time. And then hugged each other very hard.",
       "targetText": "ロバは、息子を失って悲しみにくれていたお母さんを見つけることができました。彼らはお互いに長く見つめあい、そして強く抱きしめあいました。",
       "tokens": [
@@ -3099,7 +3084,6 @@
     },
     {
       "index": 19,
-      "paragraphIndex": 6,
       "sourceText": "The donkey child and his mother have grown together and found many ways of living side by side. Slowly, all around them, other families have started to settle.",
       "targetText": "ロバと彼のお母さんは一緒に成長し、協力して暮らしていく方法をたくさん見つけていきました。ゆっくりではあるけれど、周りのひとびとや他の家族たちも徐々に彼らのところに引っ越してきました。",
       "tokens": [
@@ -3305,11 +3289,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 759,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

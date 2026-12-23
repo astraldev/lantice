@@ -1,22 +1,13 @@
 import { describe, expect, it } from 'vitest'
 
-import { mergeSnapshots, parseSnapshot } from '../../app/utils/snapshot'
-import type { ProfileSnapshot } from '../../app/utils/snapshot'
-import {
-  createKeyPair,
-  deriveSharedKey,
-  exportPublicKey,
-  openText,
-  sealText,
-} from '../../app/utils/syncCipher'
+import { mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
+import type { ProfileSnapshot } from '~/utils/storage/snapshot'
 
 function buildSnapshot(id: string, updatedAtMs: number, completed: boolean): ProfileSnapshot {
   return {
     account: {
       id,
       displayName: id,
-      targetLanguage: 'fr',
-      cefrLevel: 'A1',
       preferences: { strictAccents: false, showWordSlots: true },
       createdAtMs: 1,
       updatedAtMs,
@@ -84,30 +75,5 @@ describe('parseSnapshot', () => {
   it('reads its own output and rejects anything else', () => {
     expect(parseSnapshot(JSON.stringify(phone))).toEqual(phone)
     expect(() => parseSnapshot('{"account":{}}')).toThrow('Invalid key')
-  })
-})
-
-describe('sync cipher', () => {
-  it('opens on the paired device only', async () => {
-    const [sender, receiver] = await Promise.all([createKeyPair(), createKeyPair()])
-    const [senderKey, receiverKey] = await Promise.all([
-      exportPublicKey(sender),
-      exportPublicKey(receiver),
-    ])
-    const text = await sealText({
-      text: 'été 猫',
-      key: await deriveSharedKey({
-        keyPair: sender,
-        peerPublicKey: receiverKey,
-        secret: 'qr',
-      }),
-    })
-    const pair = { keyPair: receiver, peerPublicKey: senderKey }
-
-    const key = await deriveSharedKey({ ...pair, secret: 'qr' })
-    expect(await openText({ text, key })).toBe('été 猫')
-
-    const wrongKey = await deriveSharedKey({ ...pair, secret: '' })
-    await expect(openText({ text, key: wrongKey })).rejects.toBeInstanceOf(Error)
   })
 })

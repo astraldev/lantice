@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import type { PracticeSessionRecord } from '~~/shared/types/account'
 
-import { findSupportedLanguage, formatPracticePath } from '~/utils/practiceRoute'
+import { findSupportedLanguage, formatPracticePath } from '~/utils/practice/route'
+import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
 export interface StoryListProps {
   /** Saved story progress, most recent first. */
@@ -26,21 +26,17 @@ const stories = computed(() =>
 </script>
 
 <template>
-  <ul class="divide-y divide-(--border-subtle) border-y border-(--border-subtle)">
+  <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
     <li v-for="story in stories" :key="story.id">
       <NuxtLink
         :to="story.path"
-        class="group flex min-h-16 flex-wrap items-center justify-between gap-x-4 py-2.5"
+        class="flex h-full flex-col gap-3 panel p-4 transition-colors hover:border-(--border-strong)"
       >
-        <span class="flex flex-col">
-          <bdi
-            class="font-medium underline-offset-4 group-hover:underline"
-            :lang="story.language"
-            >{{ story.title }}</bdi
-          >
-          <span class="text-sm text-(--ink-secondary)">{{ story.levelLabel }}</span>
+        <bdi class="font-medium" :lang="story.language">{{ story.title }}</bdi>
+        <span class="mt-auto flex justify-between gap-3 text-sm text-(--ink-secondary)">
+          <span>{{ story.levelLabel }}</span>
+          <span>{{ story.progressLabel }}</span>
         </span>
-        <span class="text-sm text-(--ink-secondary)">{{ story.progressLabel }}</span>
       </NuxtLink>
     </li>
   </ul>

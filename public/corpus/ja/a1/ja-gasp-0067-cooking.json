@@ -1,17 +1,20 @@
 {
   "id": "ja-gasp-0067-cooking",
   "language": "ja",
-  "languageLabel": "Japanese",
-  "dir": "ltr",
   "level": "A1",
   "title": "料理",
   "sourceTitle": "Cooking",
   "summary": "I peel the potatoes.",
-  "readingMinutes": 1,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 56,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "I peel the potatoes.",
       "targetText": "ジャガイモの皮をむいて。",
       "tokens": [
@@ -48,7 +51,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "I chop a cabbage.",
       "targetText": "キャベツを切って。",
       "tokens": [
@@ -73,7 +75,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "I grate the carrots.",
       "targetText": "ニンジンをすりおろして。",
       "tokens": [
@@ -110,7 +111,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "I wash the beans.",
       "targetText": "お豆を洗って。",
       "tokens": [
@@ -139,7 +139,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "I cut the butternut.",
       "targetText": "バターナッツをカットして。",
       "tokens": [
@@ -172,7 +171,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "I chop the spinach.",
       "targetText": "ホウレン草をザクザク切って。",
       "tokens": [
@@ -201,7 +199,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "My mom chops the onions.",
       "targetText": "タマネギは、ママが切ってくれたけれど。",
       "tokens": [
@@ -251,7 +248,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "Onions make me cry when they are chopped.",
       "targetText": "ママが切ったら、ボクの目からは、涙がこぼれたよ。",
       "tokens": [
@@ -308,11 +304,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 56,
-  "source": {
-    "dataset": "Global Storybooks (African Storybook Project)",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
-  }
+  ]
 }

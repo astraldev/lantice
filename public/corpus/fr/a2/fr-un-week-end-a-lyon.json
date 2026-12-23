@@ -1,15 +1,20 @@
 {
   "id": "fr-un-week-end-a-lyon",
   "language": "fr",
-  "languageLabel": "French",
-  "dir": "ltr",
   "level": "A2",
   "title": "Un week-end à Lyon",
   "sourceTitle": "Un week-end à Lyon",
+  "summary": "Emma spends a weekend in Lyon and discovers the city through food, walking, and a small mistake.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/un-week-end-a-lyon"
+  },
+  "dir": "ltr",
+  "wordCount": 118,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Emma arrived in Lyon on a Saturday morning with a small bag and a lot of curiosity.",
       "targetText": "Emma est arrivée à Lyon un samedi matin avec un petit sac et beaucoup de curiosité.",
       "tokens": [
@@ -83,7 +88,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She wanted to explore the old city, enjoy a meal in a traditional Lyon restaurant, and stroll along the Saône.",
       "targetText": "Elle voulait explorer la vieille ville, savourer un repas dans un bouchon et flâner le long de la Saône.",
       "tokens": [
@@ -171,7 +175,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "After leaving her bag at the hotel, she looked for a bakery to buy a pink-praline brioche.",
       "targetText": "Après avoir déposé son sac à l'hôtel, elle a cherché une boulangerie pour acheter une brioche aux pralines roses.",
       "tokens": [
@@ -258,7 +261,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "On the street, she took the wrong bus and ended up far from the center.",
       "targetText": "Dans la rue, elle a pris le mauvais bus et s'est retrouvée loin du centre.",
       "tokens": [
@@ -329,7 +331,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Instead of panicking, she asked a woman at the stop for help.",
       "targetText": "Au lieu de paniquer, elle a demandé de l'aide à une femme à l'arrêt.",
       "tokens": [
@@ -398,7 +399,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The woman explained the route very patiently. Finally, Emma reached Old Lyon just before noon.",
       "targetText": "La femme lui a expliqué le chemin avec beaucoup de patience. Finalement, Emma est arrivée dans le Vieux Lyon juste avant midi.",
       "tokens": [
@@ -497,7 +497,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "She was a little tired, but she already had a story to tell.",
       "targetText": "Elle était un peu fatiguée, mais elle avait déjà une histoire à raconter.",
       "tokens": [
@@ -558,28 +557,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 118,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/un-week-end-a-lyon"
-  },
-  "summary": "Emma spends a weekend in Lyon and discovers the city through food, walking, and a small mistake.",
-  "readingMinutes": 1,
-  "accents": [
-    "é",
-    "è",
-    "ê",
-    "ë",
-    "à",
-    "â",
-    "ç",
-    "ù",
-    "û",
-    "ô",
-    "î",
-    "ï",
-    "œ"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "es-el-parque",
   "language": "es",
-  "languageLabel": "Spanish",
-  "dir": "ltr",
   "level": "A1",
   "title": "El Parque",
   "sourceTitle": "El Parque",
+  "summary": "While Sofía reads on a park bench, Max finds new playmates—and a young visitor who wants to pet him.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-parque"
+  },
+  "dir": "ltr",
+  "wordCount": 114,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "It's a sunny Sunday afternoon. Sofía takes her dog, Max, to the lively park.",
       "targetText": "Es una tarde de domingo soleada. Sofía lleva a su perro, Max, al parque lleno de vida.",
       "tokens": [
@@ -91,7 +96,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "The park is spacious and has many tall trees. Max joyfully runs on the grass and plays with other dogs.",
       "targetText": "El parque es amplio y tiene muchos árboles altos. Max corre alegremente por el césped y juega con otros perros.",
       "tokens": [
@@ -183,7 +187,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Sofía sits on a bench and enjoys her favorite book.",
       "targetText": "Sofía se sienta en un banco y disfruta de su libro favorito.",
       "tokens": [
@@ -241,7 +244,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "A girl approaches and asks, “Can I pet your dog?” “Of course,” Sofía replies with a smile.",
       "targetText": "Una niña se acerca y pregunta: «¿Puedo acariciar a tu perro?». «Claro que sí», responde Sofía con una sonrisa.",
       "tokens": [
@@ -333,7 +335,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "The girl pets Max and he happily wags his tail.",
       "targetText": "La niña acaricia a Max y él mueve la cola felizmente.",
       "tokens": [
@@ -386,7 +387,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "The sun sets slowly, painting the sky orange.",
       "targetText": "El sol se pone lentamente, pintando el cielo de naranja.",
       "tokens": [
@@ -437,7 +437,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "Sofía calls Max affectionately. “Let's go home, Max.”",
       "targetText": "Sofía llama a Max con cariño. «Vamos a casa, Max».",
       "tokens": [
@@ -489,7 +488,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "They walk together along the peaceful path. It's a perfect Sunday, full of special moments.",
       "targetText": "Ellos caminan juntos por el sendero tranquilo. Es un domingo perfecto, lleno de momentos especiales.",
       "tokens": [
@@ -560,22 +558,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 114,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-parque"
-  },
-  "summary": "While Sofía reads on a park bench, Max finds new playmates—and a young visitor who wants to pet him.",
-  "readingMinutes": 2,
-  "accents": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ü",
-    "ñ"
   ]
 }

@@ -1,15 +1,20 @@
 {
   "id": "de-die-neue-kollegin",
   "language": "de",
-  "languageLabel": "German",
-  "dir": "ltr",
   "level": "A2",
   "title": "Die Neue Kollegin",
   "sourceTitle": "Die Neue Kollegin",
+  "summary": "Mira starts a new job and finds confidence through a small team project.",
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/die-neue-kollegin"
+  },
+  "dir": "ltr",
+  "wordCount": 142,
   "sentences": [
     {
       "index": 0,
-      "paragraphIndex": 0,
       "sourceText": "Mira started her new job at a small, bustling design agency on Monday.",
       "targetText": "Mira begann am Montag ihre neue Arbeit in einer kleinen, lebhaften Designagentur.",
       "tokens": [
@@ -67,7 +72,6 @@
     },
     {
       "index": 1,
-      "paragraphIndex": 0,
       "sourceText": "She was nervous because she didn't know anyone, and the air smelled of fresh coffee.",
       "targetText": "Sie war nervös, weil sie niemanden kannte und die Luft nach frischem Kaffee roch.",
       "tokens": [
@@ -134,7 +138,6 @@
     },
     {
       "index": 2,
-      "paragraphIndex": 0,
       "sourceText": "Her desk was next to the window, and there was a note on the screen: \"Welcome, Mira!\"",
       "targetText": "Ihr Schreibtisch stand neben dem Fenster, und auf dem Bildschirm lag ein Zettel: „Willkommen, Mira!“",
       "tokens": [
@@ -208,7 +211,6 @@
     },
     {
       "index": 3,
-      "paragraphIndex": 1,
       "sourceText": "In the morning, her colleague Ben showed her the office, the kitchen, and the cozy meeting room.",
       "targetText": "Am Vormittag zeigte ihr Kollege Ben ihr das Büro, die Küche und den gemütlichen Besprechungsraum.",
       "tokens": [
@@ -278,7 +280,6 @@
     },
     {
       "index": 4,
-      "paragraphIndex": 1,
       "sourceText": "Afterwards, Ben introduced her to the other colleagues.",
       "targetText": "Danach stellte Ben ihr die anderen Kolleginnen und Kollegen vor.",
       "tokens": [
@@ -327,7 +328,6 @@
     },
     {
       "index": 5,
-      "paragraphIndex": 1,
       "sourceText": "Then Mira received her first task: she was to gather ideas for a poster.",
       "targetText": "Dann bekam Mira ihre erste Aufgabe: Sie sollte Ideen für ein Plakat sammeln.",
       "tokens": [
@@ -390,7 +390,6 @@
     },
     {
       "index": 6,
-      "paragraphIndex": 2,
       "sourceText": "At first, she didn't know what to say as the clock ticked softly.",
       "targetText": "Zuerst wusste sie nicht, was sie sagen sollte, während die Uhr leise tickte.",
       "tokens": [
@@ -453,7 +452,6 @@
     },
     {
       "index": 7,
-      "paragraphIndex": 2,
       "sourceText": "But Ben asked for her opinion, and Mira explained a simple idea with bright colors.",
       "targetText": "Aber Ben fragte nach ihrer Meinung, und Mira erklärte eine einfache Idee mit hellen Farben.",
       "tokens": [
@@ -523,7 +521,6 @@
     },
     {
       "index": 8,
-      "paragraphIndex": 2,
       "sourceText": "The team liked the suggestion and nodded in agreement. At the end of the day, Mira was tired but proud of herself.",
       "targetText": "Das Team fand den Vorschlag gut und nickte zustimmend. Am Ende des Tages war Mira müde, aber stolz auf sich.",
       "tokens": [
@@ -616,7 +613,6 @@
     },
     {
       "index": 9,
-      "paragraphIndex": 3,
       "sourceText": "She had learned that a new beginning doesn't have to be perfect to be good.",
       "targetText": "Sie hatte gelernt, dass ein neuer Anfang nicht perfekt sein muss, um gut zu werden.",
       "tokens": [
@@ -685,19 +681,5 @@
         }
       ]
     }
-  ],
-  "wordCount": 142,
-  "source": {
-    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-    "license": "CC-BY-NC-4.0",
-    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/die-neue-kollegin"
-  },
-  "summary": "Mira starts a new job and finds confidence through a small team project.",
-  "readingMinutes": 2,
-  "accents": [
-    "ä",
-    "ö",
-    "ü",
-    "ß"
   ]
 }

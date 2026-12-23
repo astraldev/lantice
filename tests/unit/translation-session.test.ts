@@ -1,0 +1,60 @@
+import { describe, expect, it } from 'vitest'
+import type { AlignedSentence } from '~~/shared/types/corpus'
+
+import { useTranslationSession } from '~/composables/useTranslationSession'
+import type { TranslationSession } from '~/composables/useTranslationSession'
+
+const sentences: AlignedSentence[] = [
+  {
+    index: 0,
+    sourceText: 'The summer.',
+    targetText: 'Un été.',
+    tokens: [
+      { index: 0, text: 'Un' },
+      { index: 1, text: 'été', gloss: 'summer' },
+    ],
+  },
+  { index: 1, sourceText: 'Yes.', targetText: 'Oui.', tokens: [{ index: 0, text: 'Oui' }] },
+]
+
+function typeText(session: TranslationSession, text: string) {
+  for (const char of text) {
+    session.typeChar(char)
+  }
+}
+
+describe('useTranslationSession', () => {
+  it('moves word by word and finishes on the last letter', () => {
+    const session = useTranslationSession({ sentences })
+    typeText(session, 'un ete ')
+    expect(session).toMatchObject({ sentenceIndex: 1, wordIndex: 0, isCompleted: false })
+    typeText(session, 'oui')
+    expect(session).toMatchObject({ isCompleted: true, correctChars: 8, totalTypedChars: 8 })
+  })
+
+  it('stays in place after a typo and counts it', () => {
+    const session = useTranslationSession({ sentences, strictAccents: true })
+    typeText(session, 'un e')
+    expect(session).toMatchObject({ currentInput: '', hasTypoFlash: true, correctChars: 2 })
+    expect(session.totalTypedChars).toBe(3)
+  })
+
+  it('lists skipped words with their meaning', () => {
+    const session = useTranslationSession({ sentences })
+    typeText(session, 'un ')
+    session.skip()
+    expect(session.skippedWords).toEqual([
+      { key: '0:1', word: 'été', gloss: 'summer', sourceSentence: 'The summer.' },
+    ])
+  })
+
+  it('returns to a saved place, and to the start when the place no longer exists', () => {
+    const session = useTranslationSession({ sentences })
+    expect(session.restore({ sentenceIndex: 1, wordIndex: 0, skippedKeys: ['0:1'] })).toBe(
+      true,
+    )
+    expect(session).toMatchObject({ sentenceIndex: 1, skippedKeys: ['0:1'] })
+    expect(session.restore({ sentenceIndex: 9, wordIndex: 0 })).toBe(false)
+    expect(session).toMatchObject({ sentenceIndex: 0, skippedKeys: [] })
+  })
+})
