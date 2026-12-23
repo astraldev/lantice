@@ -7,18 +7,18 @@ import { computed } from 'vue'
 defineOptions({ inheritAttrs: false })
 
 const buttonVariants = cva(
-  'inline-flex min-h-11 items-center justify-center gap-2 rounded-xl text-base transition-colors disabled:cursor-not-allowed disabled:opacity-45',
+  'inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl text-base transition disabled:cursor-not-allowed disabled:opacity-45',
   {
     variants: {
       variant: {
         primary:
-          'bg-(--accent-primary) px-5 font-semibold text-(--accent-ink) hover:bg-(--accent-primary-hover)',
+          'raised bg-(--accent-fill) px-6 font-semibold text-(--accent-ink) hover:bg-(--accent-fill-hover)',
         secondary:
-          'border border-(--border-strong) bg-(--surface-elevated) px-5 text-(--ink-primary) hover:border-(--ink-muted)',
+          'raised border border-(--border-subtle) bg-(--surface-subtle) px-5 text-(--ink-primary) hover:border-(--border-strong)',
         ghost: 'px-3 text-[0.9375rem] text-(--ink-secondary) hover:text-(--ink-primary)',
-        icon: 'min-w-11 text-(--ink-secondary) hover:text-(--ink-primary)',
+        icon: 'min-h-9 min-w-9 rounded-full text-(--ink-muted) hover:bg-(--hover-tint) hover:text-(--ink-primary) pointer-coarse:min-h-11 pointer-coarse:min-w-11',
         danger:
-          'border border-(--border-strong) px-5 text-(--state-error) hover:border-(--state-error)',
+          'raised border border-(--border-subtle) bg-(--surface-subtle) px-5 text-(--error) hover:border-(--error)',
       },
     },
     defaultVariants: {

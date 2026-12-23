@@ -34,17 +34,17 @@ const MENU_GROUPS: SiteLinkGroup[] = [
         :key="link.to"
         variant="ghost"
         :to="link.to"
-        exact-active-class="text-(--ink-primary) underline decoration-(--accent-primary) underline-offset-8"
+        exact-active-class="text-(--ink-primary) underline decoration-(--accent) underline-offset-8"
       >
         {{ link.label }}
       </UiButton>
     </nav>
-    <div class="-mr-3 flex max-sm:ml-auto">
+    <div class="-mr-2 flex max-sm:ml-auto pointer-coarse:-mr-3">
       <UiButton
         variant="icon"
         :to="SETTINGS_LINK.to"
         :aria-label="SETTINGS_LINK.label"
-        button-class="aria-[current=page]:text-(--accent-primary) max-sm:hidden"
+        button-class="aria-[current=page]:text-(--accent) max-sm:hidden"
       >
         <Icon :name="SETTINGS_LINK.icon" class="size-[1.125rem]" aria-hidden="true" />
       </UiButton>

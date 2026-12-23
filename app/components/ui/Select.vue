@@ -20,11 +20,7 @@ defineProps<SelectProps>()
 
 <template>
   <span class="relative inline-flex">
-    <select
-      v-model="model"
-      v-bind="$attrs"
-      class="field w-full cursor-pointer appearance-none pr-11 pl-4"
-    >
+    <select v-model="model" v-bind="$attrs" class="field w-full appearance-none pr-11 pl-4">
       <option v-for="option in options" :key="option.value" :value="option.value">
         {{ option.label }}
       </option>

@@ -25,7 +25,7 @@ const switchId = useId()
     <SwitchRoot
       :id="switchId"
       v-model="isOn"
-      class="inline-flex h-8 w-14 shrink-0 cursor-pointer items-center rounded-full border-2 border-(--border-strong) bg-(--border-strong) transition-colors data-[state=checked]:border-(--accent-primary) data-[state=checked]:bg-(--accent-primary)"
+      class="inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 border-(--border-strong) bg-(--border-strong) transition-colors data-[state=checked]:border-(--accent-fill) data-[state=checked]:bg-(--accent-fill)"
     >
       <SwitchThumb
         class="block size-6 translate-x-0.5 rounded-full bg-white shadow transition-transform data-[state=checked]:translate-x-6"

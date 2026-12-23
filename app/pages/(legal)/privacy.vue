@@ -14,7 +14,7 @@ const SECTIONS: LegalSection[] = [
     id: 'device-storage',
     heading: 'Data stored on your device',
     paragraphs: [
-      'Your local profile name, target language, CEFR level, practice preferences, story progress, and skipped vocabulary words are saved inside your browser using IndexedDB (database name: language-practice-db).',
+      'Your local profile name, the place and age group you may choose to add, target language, CEFR level, practice preferences, story progress, and skipped vocabulary words are saved inside your browser using IndexedDB (database name: language-practice-db).',
       'Your color theme preference is stored locally by your browser so your chosen light or dark theme persists across reloads. None of this local data is uploaded automatically.',
     ],
   },

@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './theme.css';
 
 @theme {
   --font-sans: 'Geom', system-ui, sans-serif;
@@ -32,56 +33,6 @@
   }
 }
 
-:root {
-  color-scheme: light dark;
-
-  --surface-page: light-dark(oklch(100% 0 0), oklch(13.5% 0.012 255));
-  --surface-subtle: light-dark(oklch(95% 0.008 260), oklch(20% 0.016 255));
-  --surface-elevated: light-dark(oklch(100% 0 0), oklch(17% 0.014 255));
-  --border-subtle: light-dark(oklch(87% 0.014 260), oklch(28% 0.018 258));
-  --border-strong: light-dark(oklch(62% 0.025 260), oklch(44% 0.024 260));
-  --ink-primary: light-dark(oklch(22% 0.016 250), oklch(94.5% 0.006 250));
-  --ink-secondary: light-dark(oklch(40% 0.016 255), oklch(76% 0.01 255));
-  --ink-muted: light-dark(oklch(46% 0.014 255), oklch(68% 0.01 255));
-
-  --accent-primary: light-dark(oklch(49% 0.16 266), oklch(72% 0.145 268));
-  --accent-primary-hover: light-dark(oklch(43% 0.155 266), oklch(78% 0.12 268));
-  --accent-primary-soft: light-dark(oklch(94% 0.03 266), oklch(25% 0.045 268));
-  --accent-ink: light-dark(oklch(99% 0.005 266), oklch(16% 0.02 268));
-  /* The footer band reads this name. */
-  --accent-secondary: var(--accent-primary);
-
-  --state-correct: light-dark(oklch(44% 0.11 155), oklch(80% 0.13 155));
-  --state-correct-soft: light-dark(oklch(94% 0.045 155), oklch(26% 0.045 155));
-  --state-error: light-dark(oklch(50% 0.17 28), oklch(74% 0.13 28));
-}
-
-:root.dark {
-  color-scheme: dark;
-}
-
-:root.light {
-  color-scheme: light;
-}
-
-@media (forced-colors: active) {
-  :root {
-    --surface-page: Canvas;
-    --surface-subtle: Canvas;
-    --surface-elevated: Canvas;
-    --border-subtle: ButtonBorder;
-    --border-strong: ButtonBorder;
-    --ink-primary: CanvasText;
-    --ink-secondary: CanvasText;
-    --ink-muted: CanvasText;
-    --accent-primary: Highlight;
-    --accent-primary-soft: Canvas;
-    --accent-ink: HighlightText;
-    --state-correct-soft: Canvas;
-    --state-error: LinkText;
-  }
-}
-
 html {
   background-color: var(--surface-page);
   color: var(--ink-primary);
@@ -89,7 +40,7 @@ html {
   /* macOS thickens text by default, which makes regular weight look medium. */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  accent-color: var(--accent-primary);
+  accent-color: var(--accent);
   scroll-padding-block: 6rem;
   scrollbar-gutter: stable;
 }
@@ -98,28 +49,86 @@ body {
   isolation: isolate;
 }
 
+@layer base {
+  :is(button, select, [role='button']):not(:disabled) {
+    cursor: pointer;
+  }
+}
+
 :focus-visible {
-  outline: 2px solid var(--accent-primary);
+  outline: 2px solid var(--accent-fill);
   outline-offset: 2px;
 }
 
 :is(input, select):focus-visible {
-  border-color: var(--accent-primary);
+  border-color: var(--accent-fill);
   outline: 1px solid transparent;
   outline-offset: 0;
-  box-shadow: 0 0 0 3px var(--accent-primary-soft);
+  box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
+/* A sheet above the page: a muted step up, with its controls one step up again. */
 @utility panel {
-  border: 1px solid var(--border-subtle);
-  border-radius: 1rem;
-  background-color: var(--surface-elevated);
+  --surface-subtle: light-dark(var(--gray-3), var(--gray-5));
+  --border-subtle: light-dark(var(--gray-5), var(--gray-6));
+  border-radius: 1.5rem;
+  background-color: light-dark(var(--gray-1), var(--gray-3));
+
+  @media (forced-colors: active) {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* A soft area behind a live demo. Controls inside step up one shade. */
+@utility stage {
+  --surface-subtle: var(--gray-4);
+  --border-subtle: var(--gray-6);
+  border-radius: 1.5rem;
+  background-color: var(--gray-2);
+}
+
+/* A borderless block that can be pressed or stands apart from the page. */
+@utility tile {
+  border-radius: 1.5rem;
+  background-color: var(--surface-subtle);
+}
+
+/* A short line above a section. */
+@utility divider {
+  &::before {
+    content: '';
+    display: block;
+    width: 2.5rem;
+    height: 2px;
+    border-radius: 999px;
+    background-color: var(--border-strong);
+  }
+}
+
+/* A soft two-tone control that sinks when pressed. */
+@utility raised {
+  background-image: linear-gradient(to bottom, var(--raised-light), transparent 55%);
+  background-origin: border-box;
+  box-shadow:
+    inset 0 1px 0 var(--raised-light),
+    inset 0 -3px 0 var(--raised-shade),
+    0 2px 5px -1px var(--raised-drop);
+
+  &:active:not(:disabled) {
+    background-image: none;
+    box-shadow: inset 0 2px 4px var(--raised-shade);
+    translate: 0 1px;
+  }
+
+  @media (forced-colors: active) {
+    background-image: none;
+  }
 }
 
 @utility field {
   min-height: 2.75rem;
   border: 1px solid var(--border-strong);
-  border-radius: 0.75rem;
+  border-radius: 1rem;
   background-color: var(--surface-elevated);
   color: var(--ink-primary);
 }
@@ -186,12 +195,12 @@ body {
   }
   &::-webkit-progress-value {
     border-radius: 999px;
-    background-color: var(--accent-primary);
+    background-color: var(--accent-fill);
     transition: width 300ms ease-out;
   }
   &::-moz-progress-bar {
     border-radius: 999px;
-    background-color: var(--accent-primary);
+    background-color: var(--accent-fill);
   }
   &:not([value='100'])::-webkit-progress-value {
     @apply dither-end-mask;

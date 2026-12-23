@@ -30,7 +30,7 @@ const stories = computed(() =>
     <li v-for="story in stories" :key="story.id">
       <NuxtLink
         :to="story.path"
-        class="flex h-full flex-col gap-3 panel p-4 transition-colors hover:border-(--border-strong)"
+        class="flex h-full flex-col gap-3 rounded-2xl bg-(--surface-subtle) p-4 transition-colors hover:bg-(--border-subtle)"
       >
         <bdi class="font-medium" :lang="story.language">{{ story.title }}</bdi>
         <span class="mt-auto flex justify-between gap-3 text-sm text-(--ink-secondary)">

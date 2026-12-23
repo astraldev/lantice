@@ -1,9 +1,9 @@
-import type { CefrLevel, TextDirection } from '../types/corpus'
+import type { CefrLevel, LanguageCode, TextDirection } from '../types/corpus'
 
 /** Language that has stories. */
 export interface LanguageCatalogEntry {
   /** ISO 639-1 language code. */
-  code: string
+  code: LanguageCode
   /** English name. */
   name: string
   /** Name in its own script. */

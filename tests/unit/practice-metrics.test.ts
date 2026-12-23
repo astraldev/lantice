@@ -4,9 +4,9 @@ import { calculateAccuracyPercent, calculateWordsPerMinute } from '~/utils/pract
 import { formatElapsedDuration } from '~/utils/time'
 
 describe('practice utilities', () => {
-  it('computes words per minute from active elapsed duration', () => {
-    expect(calculateWordsPerMinute({ correctChars: 150, activeDurationMs: 60000 })).toBe(30)
-    expect(calculateWordsPerMinute({ correctChars: 25, activeDurationMs: 0 })).toBe(0)
+  it('computes words per minute from finished words and active time', () => {
+    expect(calculateWordsPerMinute({ wordCount: 45, activeDurationMs: 90000 })).toBe(30)
+    expect(calculateWordsPerMinute({ wordCount: 25, activeDurationMs: 0 })).toBe(0)
   })
 
   it('computes typing accuracy and defaults to 100 before input starts', () => {

@@ -16,14 +16,17 @@ function pick(code: string) {
 </script>
 
 <template>
-  <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
+  <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
     <li v-for="item in SUPPORTED_LANGUAGES" :key="item.code">
       <UiChoiceCard
         layout="cover"
         :is-selected="item.code === courseStore.language.code"
         @click="pick(item.code)"
       >
-        <LanguageCardFace :language="item" />
+        <LanguageCardFace
+          :language="item"
+          :is-active="item.code === courseStore.language.code"
+        />
       </UiChoiceCard>
     </li>
   </ul>

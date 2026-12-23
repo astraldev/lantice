@@ -10,15 +10,15 @@ import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { formatPracticePath } from '~/utils/practice/route'
 
 const nodeVariants = cva(
-  'flex size-16 shrink-0 items-center justify-center rounded-full border-2 text-xl font-medium tabular-nums transition-colors',
+  'flex size-16 shrink-0 items-center justify-center rounded-full text-xl font-medium tabular-nums transition-colors',
   {
     variants: {
       state: {
-        finished: 'border-transparent bg-(--accent-primary-soft) text-(--accent-primary)',
-        open: 'border-(--border-subtle) bg-(--surface-elevated) text-(--ink-secondary)',
+        finished: 'bg-(--correct-soft) text-(--correct)',
+        open: 'bg-(--surface-subtle) text-(--ink-secondary)',
       },
       selected: {
-        true: 'border-(--accent-primary) bg-(--accent-primary-soft) text-(--accent-primary)',
+        true: 'bg-(--accent-soft) text-(--accent)',
         false: '',
       },
     },
@@ -102,24 +102,25 @@ function pick(id: string) {
       <UiButton to="/onboarding?step=3">Change level</UiButton>
     </SitePageHeader>
 
-    <p v-if="error" class="panel p-6" role="alert">
+    <p v-if="error" class="tile p-6" role="alert">
       Stories did not load. Check your connection and reload the page.
     </p>
 
     <div class="min-h-dvh">
-      <div v-if="hasStories" class="grid items-start gap-10 md:grid-cols-2 lg:gap-16">
+      <div
+        v-if="hasStories"
+        class="grid animate-appear items-start gap-10 md:grid-cols-2 lg:gap-16"
+      >
         <section
           v-if="selected"
           aria-label="Selected story"
-          class="flex flex-col items-start gap-4 panel p-6 sm:p-7 md:sticky md:top-8 md:order-2"
+          class="flex flex-col items-start gap-4 md:sticky md:top-8 md:order-2"
         >
           <UiIllustration
-            light-src="/illustrations/reading-side-light.svg"
-            dark-src="/illustrations/reading-side-dark.svg"
+            name="reading-side"
             alt=""
-            preload
             has-backdrop
-            figure-class="-my-8 max-w-80 max-md:hidden"
+            figure-class="-mt-8 -mb-4 max-w-96 max-md:hidden"
           />
           <h2
             class="text-2xl font-semibold tracking-tight text-balance sm:text-3xl"
@@ -140,7 +141,7 @@ function pick(id: string) {
             <button
               type="button"
               :aria-pressed="node.isSelected"
-              class="flex w-full cursor-pointer items-center gap-4 rounded-full text-left"
+              class="flex w-full items-center gap-4 rounded-full text-left"
               @click="pick(node.id)"
             >
               <span :class="node.nodeClass">
@@ -156,6 +157,14 @@ function pick(id: string) {
             </button>
           </li>
         </ol>
+      </div>
+      <div v-else-if="!error" class="grid items-start gap-10 md:grid-cols-2 lg:gap-16">
+        <UiSkeleton
+          :count="6"
+          shape-class="size-16 rounded-full"
+          class="flex flex-col gap-5"
+        />
+        <UiSkeleton :count="1" shape-class="h-96 rounded-3xl" class="max-md:hidden" />
       </div>
     </div>
   </div>

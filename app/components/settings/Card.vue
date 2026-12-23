@@ -1,19 +1,21 @@
 <script setup lang="ts">
 export interface CardProps {
-  /** Name of the setting. */
+  /** Name of the group. */
   title: string
-  /** What the setting is for, in one sentence. */
-  description: string
+  /** What the group is for, in one sentence. @default '' */
+  description?: string
 }
 
-defineProps<CardProps>()
+withDefaults(defineProps<CardProps>(), { description: '' })
 </script>
 
 <template>
-  <section class="flex flex-col items-start gap-5 panel p-5 sm:p-6">
-    <header class="flex flex-col gap-0.5">
-      <h2 class="text-lg font-semibold">{{ title }}</h2>
-      <p class="text-(--ink-secondary)">{{ description }}</p>
+  <section
+    class="flex flex-col items-start gap-5 max-md:not-first:divider md:nth-[n+3]:divider"
+  >
+    <header class="flex flex-col gap-1">
+      <h2 class="text-2xl font-semibold tracking-tight">{{ title }}</h2>
+      <p v-if="description" class="text-(--ink-secondary)">{{ description }}</p>
     </header>
     <slot />
   </section>

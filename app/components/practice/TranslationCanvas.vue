@@ -21,22 +21,20 @@ const SAFARI_COMPOSITION_KEY_CODE = 229
 
 const slotVariants = cva('inline-block h-0.5 translate-y-2.5 self-center rounded-full', {
   variants: {
-    active: { true: 'bg-(--accent-primary)', false: 'bg-(--border-strong)' },
+    active: { true: 'bg-(--accent)', false: 'bg-(--border-strong)' },
   },
 })
 const tokenVariants = cva(
-  'inline-flex min-h-12 items-center rounded-xl border-2 px-3 text-xl font-medium',
+  'inline-flex min-h-12 items-center rounded-2xl border px-3 text-xl font-medium',
   {
     variants: {
       state: {
-        completed:
-          'animate-appear cursor-pointer border-transparent bg-(--state-correct-soft) text-(--state-correct)',
-        skipped:
-          'animate-appear cursor-pointer border-transparent bg-(--accent-primary-soft) text-(--accent-primary)',
-        active: 'border-(--accent-primary) bg-(--surface-elevated)',
+        completed: 'animate-appear border-transparent bg-(--correct-soft) text-(--correct)',
+        skipped: 'animate-appear border-transparent bg-(--accent-soft) text-(--accent)',
+        active: 'border-(--border-strong) bg-(--surface-subtle)',
         pending: 'border-(--border-subtle)',
       },
-      typo: { true: 'animate-typo-shake bg-(--accent-primary-soft)', false: '' },
+      typo: { true: 'animate-typo-shake bg-(--accent-soft)', false: '' },
     },
   },
 )
@@ -80,6 +78,7 @@ const inputId = useId()
 const inputRef = useTemplateRef<HTMLInputElement>('typingInput')
 const tilesRef = useTemplateRef<HTMLDivElement>('tiles')
 const isComposing = shallowRef(false)
+const isAltAlone = shallowRef(false)
 const composingText = ref('')
 
 const renderedTokens = computed(() => {
@@ -167,6 +166,13 @@ function onInput() {
 }
 
 function onKeydown(event: KeyboardEvent) {
+  // Option with a letter types an accent on a Mac, so only a lone press shows a letter.
+  isAltAlone.value = event.key === 'Alt'
+  if (isAltAlone.value) {
+    event.preventDefault()
+    return
+  }
+
   // Safari sends this key code while text is composed, before compositionend.
   const isComposed = event.isComposing || event.keyCode === SAFARI_COMPOSITION_KEY_CODE
   if (isComposed || (event.key === 'Tab' && (!props.capturesTab || event.shiftKey))) {
@@ -176,7 +182,6 @@ function onKeydown(event: KeyboardEvent) {
   const actions: Record<string, () => void> = {
     Escape: () => emit('paused'),
     Tab: () => emit('skipped'),
-    Alt: () => emit('peeked'),
     Backspace: props.session.backspace,
     Enter: () => emit('typed', ' '),
   }
@@ -184,6 +189,13 @@ function onKeydown(event: KeyboardEvent) {
   if (action) {
     event.preventDefault()
     action()
+  }
+}
+
+function onKeyup(event: KeyboardEvent) {
+  if (event.key === 'Alt' && isAltAlone.value) {
+    isAltAlone.value = false
+    emit('peeked')
   }
 }
 
@@ -219,6 +231,7 @@ defineExpose({ focusInput })
       @compositionend="onCompositionEnd"
       @input="onInput"
       @keydown="onKeydown"
+      @keyup="onKeyup"
     />
 
     <div ref="tiles" class="flex flex-wrap gap-2" :lang="languageCode" :dir="dir">
@@ -234,7 +247,7 @@ defineExpose({ focusInput })
         <span v-if="token.displayText">{{ token.displayText }}</span>
         <span
           v-if="token.isActive"
-          class="mx-0.5 h-7 w-0.5 animate-caret rounded-full bg-(--accent-primary)"
+          class="mx-0.5 h-7 w-0.5 animate-caret rounded-full bg-(--accent)"
           aria-hidden="true"
         />
         <span v-if="token.showsSlot" :class="token.slotClass" aria-hidden="true" />
@@ -242,7 +255,7 @@ defineExpose({ focusInput })
           token.trailingPunct
         }}</span>
         <span v-if="token.isSkipped" class="sr-only">(skipped)</span>
-        <UiKeyHint v-if="token.showsSpaceHint" lang="en" class="ml-2">Space</UiKeyHint>
+        <UiKeyHint v-if="token.showsSpaceHint" name="Space" lang="en" class="ml-2" />
       </component>
     </div>
 

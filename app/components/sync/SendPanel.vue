@@ -79,7 +79,7 @@ onMounted(start)
   <div v-else-if="step === 'waiting'" class="flex animate-appear flex-col gap-8">
     <div class="flex items-center gap-8 max-sm:flex-col max-sm:items-start max-sm:gap-6">
       <div
-        class="size-40 shrink-0 overflow-hidden rounded-xl border border-(--border-subtle)"
+        class="size-40 shrink-0 overflow-hidden rounded-2xl border border-(--border-subtle)"
         aria-hidden="true"
         v-html="qrCode"
       />

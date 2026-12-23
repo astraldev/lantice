@@ -8,7 +8,7 @@ import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
 import { calculateAccuracyPercent } from '~/utils/practice/metrics'
 import { formatPracticePath } from '~/utils/practice/route'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
-import { formatPracticeTime } from '~/utils/time'
+import { splitPracticeTime } from '~/utils/time'
 
 const WORD_PREVIEW_COUNT = 24
 const STORY_PREVIEW_COUNT = 6
@@ -21,10 +21,7 @@ const { words } = storeToRefs(wordsStore)
 
 const showsAllWords = shallowRef(false)
 
-// Values wait for this device's data, so a zero is never shown and then replaced.
-const dataClass = computed(() =>
-  historyStore.isReady && wordsStore.isReady ? '' : 'invisible',
-)
+const isReady = computed(() => historyStore.isReady && wordsStore.isReady)
 const recentSessions = computed(() => sessions.value.slice(0, STORY_PREVIEW_COUNT))
 const stats = computed(() => {
   const totalTypedChars = sumOf((item) => item.totalTypedChars ?? 0)
@@ -34,9 +31,9 @@ const stats = computed(() => {
     : 0
   const durationMs = sumOf((item) => item.activeDurationMs)
   return [
-    { label: 'Stories finished', value: String(finishedIds.value.size) },
-    { label: 'Practice time', value: formatPracticeTime(durationMs) },
-    { label: 'Accuracy', value: `${accuracy}%` },
+    { label: 'Stories finished', parts: [{ value: finishedIds.value.size, suffix: '' }] },
+    { label: 'Practice time', parts: splitPracticeTime(durationMs) },
+    { label: 'Accuracy', parts: [{ value: accuracy, suffix: '%' }] },
   ]
 })
 const continuePath = computed(() => {
@@ -71,28 +68,45 @@ useSeoMeta({
       <UiButton variant="primary" :to="continuePath">Continue reading</UiButton>
     </SitePageHeader>
 
-    <dl class="grid grid-cols-3 gap-4 panel p-5 sm:p-6">
-      <div v-for="stat in stats" :key="stat.label" class="flex flex-col-reverse justify-end">
-        <dt class="text-(--ink-secondary)">{{ stat.label }}</dt>
-        <dd :class="dataClass" class="text-2xl font-semibold tabular-nums sm:text-3xl">
-          {{ stat.value }}
-        </dd>
-      </div>
-    </dl>
+    <UiStatList class="grid-cols-3" :stats="stats" :is-ready="isReady" />
 
-    <div :class="dataClass" class="flex flex-col gap-10">
-      <section aria-labelledby="recent-stories" class="flex flex-col gap-4">
+    <div class="flex flex-col gap-10">
+      <section aria-labelledby="recent-stories" class="divider flex flex-col gap-4">
         <h2 id="recent-stories" class="text-xl font-semibold tracking-tight">
           Recent stories
         </h2>
-        <ProfileStoryList v-if="recentSessions.length > 0" :sessions="recentSessions" />
-        <p v-else class="text-(--ink-secondary)">Stories you open show up here.</p>
+        <UiSkeleton
+          v-if="!isReady"
+          :count="3"
+          shape-class="h-24 rounded-2xl"
+          class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
+        />
+        <ProfileStoryList
+          v-else-if="recentSessions.length > 0"
+          :sessions="recentSessions"
+          class="animate-appear"
+        />
+        <p v-else class="animate-appear text-(--ink-secondary)">
+          Stories you open show up here.
+        </p>
       </section>
 
-      <section aria-labelledby="skipped-words" class="flex flex-col items-start gap-4">
+      <section aria-labelledby="skipped-words" class="divider flex flex-col items-start gap-4">
         <h2 id="skipped-words" class="text-xl font-semibold tracking-tight">Skipped words</h2>
-        <DictionarySkippedWordList v-if="visibleWords.length > 0" :words="visibleWords" />
-        <p v-else class="text-(--ink-secondary)">Words you skip in a story show up here.</p>
+        <UiSkeleton
+          v-if="!isReady"
+          :count="6"
+          shape-class="h-11 w-28 rounded-2xl"
+          class="flex flex-wrap gap-2"
+        />
+        <DictionarySkippedWordList
+          v-else-if="visibleWords.length > 0"
+          :words="visibleWords"
+          class="animate-appear"
+        />
+        <p v-else class="animate-appear text-(--ink-secondary)">
+          Words you skip in a story show up here.
+        </p>
         <UiButton v-if="hasMoreWords" @click="showAllWords">
           Show all {{ words.length }}
         </UiButton>

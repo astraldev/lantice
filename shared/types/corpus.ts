@@ -1,6 +1,9 @@
 /** Supported CEFR proficiency levels. */
 export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2'
 
+/** ISO 639-1 code of a language that has stories. */
+export type LanguageCode = 'fr' | 'ja' | 'no' | 'es' | 'de' | 'ar'
+
 /** Text reading direction. */
 export type TextDirection = 'ltr' | 'rtl'
 

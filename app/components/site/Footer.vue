@@ -7,7 +7,7 @@
         <span>Made with</span>
         <Icon
           name="lucide:heart"
-          class="size-4 shrink-0 text-(--accent-primary) transition-transform duration-200 group-hover:scale-110 [&_path]:transition-[fill] [&_path]:duration-200 group-hover:[&_path]:fill-current"
+          class="size-4 shrink-0 text-(--accent) transition-transform duration-200 group-hover:scale-110 [&_path]:transition-[fill] [&_path]:duration-200 group-hover:[&_path]:fill-current"
           aria-label="love"
         />
         <span>by</span>

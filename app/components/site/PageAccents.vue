@@ -27,7 +27,7 @@ watch(() => route.path, wiggle)
 <template>
   <div
     ref="layer"
-    class="pointer-events-none fixed inset-0 -z-10 overflow-hidden text-(--accent-primary) opacity-55 max-xl:hidden print:hidden forced-colors:hidden"
+    class="pointer-events-none fixed inset-0 -z-10 overflow-hidden text-(--accent-fill) opacity-60 max-xl:hidden print:hidden forced-colors:hidden"
     aria-hidden="true"
   >
     <svg
@@ -41,9 +41,7 @@ watch(() => route.path, wiggle)
       <path d="M4 12q14-16 28 0t28 0 28 0 28 0" />
     </svg>
     <Icon name="lucide:heart" class="absolute top-24 right-[3%] size-8 rotate-12" />
-    <span
-      class="absolute top-[46%] left-[2.5%] size-7 rounded-full border-4 border-(--accent-primary)"
-    />
+    <span class="absolute top-[46%] left-[2.5%] size-7 rounded-full border-4 border-current" />
     <svg
       viewBox="0 0 92 24"
       class="absolute top-[56%] right-[1.5%] w-20 rotate-[70deg]"

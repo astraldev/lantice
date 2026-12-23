@@ -23,7 +23,7 @@ function insertAccent(char: string) {
       v-for="char in characters"
       :key="char"
       type="button"
-      class="size-11 rounded-xl border-2 border-(--border-subtle) bg-(--surface-elevated) text-lg font-medium transition-colors hover:border-(--border-strong)"
+      class="size-11 raised rounded-2xl border border-(--border-subtle) bg-(--surface-subtle) text-lg font-medium transition hover:border-(--border-strong)"
       @mousedown.prevent
       @click="insertAccent(char)"
     >

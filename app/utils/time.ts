@@ -10,10 +10,10 @@ export function formatElapsedDuration(durationMs: number): string {
   return `${totalMinutes}:${seconds}`
 }
 
-/** Format total practice time for reading, such as `45 min` or `2 h 5 min`. */
-export function formatPracticeTime(durationMs: number): string {
+/** Split total practice time into the hours and minutes to show. Hours are left out below one. */
+export function splitPracticeTime(durationMs: number): { value: number; suffix: string }[] {
   const totalMinutes = Math.round(durationMs / millisecondsInMinute)
   const hours = Math.floor(totalMinutes / minutesInHour)
-  const minutes = totalMinutes % minutesInHour
-  return hours > 0 ? `${hours} h ${minutes} min` : `${minutes} min`
+  const minutes = { value: totalMinutes % minutesInHour, suffix: ' min' }
+  return hours > 0 ? [{ value: hours, suffix: ' h' }, minutes] : [minutes]
 }

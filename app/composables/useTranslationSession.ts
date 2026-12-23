@@ -123,11 +123,13 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     currentInput.value += activeToken.value?.text[currentInput.value.length] ?? ''
   }
 
+  /** Give up on the word. The letters left count as missed, which lowers accuracy. */
   function skip() {
     const token = activeToken.value
     if (!token) {
       return
     }
+    totalTypedChars.value += token.text.length - currentInput.value.length
     skippedKeys.value = [...skippedKeys.value, formatWordKey(sentenceIndex.value, token.index)]
     advance()
   }

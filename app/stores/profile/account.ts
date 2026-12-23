@@ -11,7 +11,9 @@ import type {
 } from '~/utils/storage/snapshot'
 
 /** Parts of the account that screens may change. */
-type AccountPatch = Partial<Pick<LocalAccount, 'displayName' | 'preferences'>>
+type AccountPatch = Partial<
+  Pick<LocalAccount, 'displayName' | 'place' | 'ageRange' | 'preferences'>
+>
 
 const DEFAULT_NAME = 'Learner'
 

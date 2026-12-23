@@ -17,6 +17,7 @@
     "clean": "nuxt cleanup"
   },
   "dependencies": {
+    "@number-flow/vue": "^0.5.2",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.5",
     "@nuxt/image": "^2.2.1",

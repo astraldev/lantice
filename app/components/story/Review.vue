@@ -30,12 +30,12 @@ const sentences = computed(() => {
 </script>
 
 <template>
-  <div class="flex flex-col gap-5 panel p-6 sm:p-9">
-    <h3 class="text-2xl font-semibold tracking-tight">The whole story</h3>
+  <div class="divider flex flex-col gap-5">
+    <h3 class="text-2xl font-semibold tracking-tight">Your story</h3>
     <ol class="flex max-w-[65ch] flex-col gap-8">
       <li v-for="sentence in sentences" :key="sentence.index" class="flex flex-col gap-2">
         <p
-          class="text-lg leading-relaxed [&_mark]:rounded-md [&_mark]:bg-(--accent-primary-soft) [&_mark]:px-1 [&_mark]:text-(--accent-primary)"
+          class="text-lg leading-relaxed [&_mark]:rounded-md [&_mark]:bg-(--accent-soft) [&_mark]:px-1 [&_mark]:text-(--accent)"
           :lang="story.language"
           :dir="story.dir"
         >

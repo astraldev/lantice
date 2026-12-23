@@ -30,7 +30,12 @@ function handlePause() {
     <div
       class="mx-auto flex w-full max-w-5xl items-center gap-2 px-5 pt-2 sm:gap-3 sm:px-8 sm:pt-3"
     >
-      <UiButton variant="icon" to="/practice" aria-label="Leave story" button-class="-ml-3">
+      <UiButton
+        variant="icon"
+        to="/practice"
+        aria-label="Leave story"
+        button-class="-ml-2 pointer-coarse:-ml-3"
+      >
         <Icon name="lucide:x" class="size-5" aria-hidden="true" />
       </UiButton>
       <progress
@@ -45,7 +50,7 @@ function handlePause() {
       <UiButton
         variant="icon"
         aria-label="Pause"
-        button-class="-mr-3"
+        button-class="-mr-2 pointer-coarse:-mr-3"
         :disabled="!canPause"
         @click="handlePause"
       >

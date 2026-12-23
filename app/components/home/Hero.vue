@@ -36,17 +36,18 @@ const STEPS = [
         <p class="max-w-[38ch] text-lg leading-relaxed text-(--ink-secondary)">
           Read it in English. Type it in {{ LANGUAGE_NAMES }}.
         </p>
-        <UiButton variant="primary" to="/onboarding">Get started</UiButton>
+        <div class="flex flex-wrap items-center gap-2">
+          <UiButton variant="primary" to="/onboarding">Get started</UiButton>
+          <HomeLanguagePicker />
+        </div>
       </div>
 
-      <div>
+      <div class="stage px-5 pt-4 pb-6 sm:px-8 sm:pb-8">
         <UiIllustration
-          light-src="/illustrations/reading-side-light.svg"
-          dark-src="/illustrations/reading-side-dark.svg"
+          name="reading-side"
           alt="A person sitting on the ground reading a book beside a potted plant"
-          preload
           has-backdrop
-          figure-class="pointer-events-none z-10 -mt-16 -mb-[10%] max-w-md"
+          figure-class="pointer-events-none max-w-sm"
         />
         <HomeTypingDemo />
       </div>
@@ -54,7 +55,7 @@ const STEPS = [
 
     <ol aria-label="How it works" class="grid gap-8 sm:grid-cols-3">
       <li v-for="step in STEPS" :key="step.title" class="flex flex-col gap-2">
-        <Icon :name="step.icon" class="size-7 text-(--accent-primary)" aria-hidden="true" />
+        <Icon :name="step.icon" class="size-7 text-(--accent)" aria-hidden="true" />
         <h2 class="text-xl font-semibold tracking-tight">{{ step.title }}</h2>
         <p class="leading-relaxed text-(--ink-secondary)">{{ step.detail }}</p>
       </li>

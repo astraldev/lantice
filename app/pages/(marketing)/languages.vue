@@ -11,10 +11,8 @@ const { data: manifest } = await useCorpusManifest()
 const languages = computed(() =>
   SUPPORTED_LANGUAGES.map((entry) => {
     const available = manifest.value.languages.find((item) => item.code === entry.code)
-    const levels = available?.levels.map((item) => item.level) ?? []
     return {
       language: entry,
-      levelRange: `${levels[0]} to ${levels.at(-1)}`,
       storyCount: available?.storyCount ?? 0,
     }
   }),
@@ -35,25 +33,29 @@ useSeoMeta({
   <div class="flex flex-1 flex-col gap-8">
     <SitePageHeader title="Languages" />
 
-    <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
+    <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       <li v-for="item in languages" :key="item.language.code">
         <NuxtLink
           to="/onboarding?step=3"
-          class="block h-full overflow-hidden panel transition-colors hover:border-(--accent-primary)"
+          class="block h-full overflow-hidden rounded-2xl bg-(--surface-subtle) transition-colors hover:bg-(--border-subtle)"
           @click="pick(item.language.code)"
         >
-          <LanguageCardFace :language="item.language">
-            <span class="text-(--ink-secondary)">
-              {{ item.levelRange }}, {{ item.storyCount }} stories
-            </span>
+          <LanguageCardFace
+            :language="item.language"
+            :is-active="item.language.code === courseStore.language.code"
+          >
+            <span class="text-(--ink-secondary)"> {{ item.storyCount }} stories </span>
           </LanguageCardFace>
         </NuxtLink>
       </li>
     </ul>
 
-    <div v-if="sources.length > 0" class="mt-auto pt-8 text-sm text-(--ink-secondary)">
+    <div
+      v-if="sources.length > 0"
+      class="mt-auto flex flex-col gap-3 pt-8 text-sm leading-relaxed text-(--ink-secondary)"
+    >
       <p>Stories come from these open collections:</p>
-      <ul>
+      <ul class="flex flex-col gap-2">
         <li v-for="source in sources" :key="`${source.dataset}:${source.license}`">
           <a
             :href="source.attributionUrl"

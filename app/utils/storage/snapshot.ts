@@ -14,6 +14,10 @@ const preferencesSchema = v.object({
 const accountSchema = v.object({
   id: text,
   displayName: text,
+  /** Where the person practices, such as at home. */
+  place: v.optional(text),
+  /** Age group, such as 25 to 34. */
+  ageRange: v.optional(text),
   preferences: preferencesSchema,
   createdAtMs: amount,
   updatedAtMs: amount,
@@ -38,7 +42,7 @@ const sessionSchema = v.object({
   /** Skipped words as `${sentenceIndex}:${wordIndex}`. */
   skippedKeys: v.optional(v.array(text)),
   correctChars: v.optional(amount),
-  /** All keystrokes, typos included. */
+  /** All keystrokes, typos included, and the missing letters of skipped words. */
   totalTypedChars: v.optional(amount),
   updatedAtMs: amount,
 })

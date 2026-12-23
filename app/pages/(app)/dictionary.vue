@@ -14,28 +14,22 @@ const LANGUAGE_OPTIONS = SUPPORTED_LANGUAGES.map((entry) => ({
 }))
 const MAX_MATCHES = 100
 
-const letterVariants = cva(
-  'min-h-11 min-w-11 cursor-pointer rounded-lg px-2 transition-colors',
-  {
-    variants: {
-      selected: {
-        true: 'bg-(--accent-primary-soft) text-(--accent-primary)',
-        false: 'text-(--ink-secondary) hover:text-(--ink-primary)',
-      },
+const letterVariants = cva('min-h-11 min-w-11 rounded-xl px-2 transition-colors', {
+  variants: {
+    selected: {
+      true: 'bg-(--accent-soft) text-(--accent)',
+      false: 'text-(--ink-secondary) hover:text-(--ink-primary)',
     },
   },
-)
-const wordVariants = cva(
-  'min-h-11 w-full cursor-pointer rounded-lg px-3 text-start transition-colors',
-  {
-    variants: {
-      selected: {
-        true: 'bg-(--accent-primary-soft) text-(--accent-primary)',
-        false: 'hover:bg-(--surface-subtle)',
-      },
+})
+const wordVariants = cva('min-h-11 w-full rounded-xl px-3 text-start transition-colors', {
+  variants: {
+    selected: {
+      true: 'bg-(--accent-soft) text-(--accent)',
+      false: 'hover:bg-(--surface-subtle)',
     },
   },
-)
+})
 
 const route = useRoute()
 const courseStore = useCourseStore()
@@ -200,19 +194,13 @@ useSeoMeta({
     </div>
 
     <div class="grid min-h-dvh content-start items-start gap-8 md:grid-cols-2">
-      <section
-        aria-label="Meaning"
-        class="flex flex-col gap-5 panel p-5 sm:p-6 md:sticky md:top-8 md:order-2"
-      >
+      <section aria-label="Meaning" class="flex flex-col gap-5 md:sticky md:top-8 md:order-2">
         <template v-if="pickedWord && !isLoading">
           <h2 class="text-2xl font-semibold tracking-tight" :lang="language" :dir="direction">
             {{ shownWord }}
           </h2>
           <DictionaryDefinition :word="shownWord" :language="language" />
-          <div
-            v-if="examples.length > 0"
-            class="flex flex-col gap-6 border-t border-(--border-subtle) pt-5"
-          >
+          <div v-if="examples.length > 0" class="divider flex flex-col gap-6">
             <h3 class="text-(--ink-secondary)">In a story</h3>
             <div v-for="example in examples" :key="example.target" class="flex flex-col gap-3">
               <p :lang="language" :dir="direction">{{ example.target }}</p>
@@ -223,7 +211,12 @@ useSeoMeta({
         <p v-else class="text-(--ink-secondary)">Pick a word to see what it means.</p>
       </section>
 
-      <p v-if="isLoading" class="text-(--ink-secondary)" role="status">Loading words…</p>
+      <UiSkeleton
+        v-if="isLoading"
+        :count="16"
+        shape-class="h-8 rounded-xl"
+        class="grid grid-cols-2 gap-3"
+      />
       <p v-else-if="status === 'error'" role="alert">
         The word list did not load. Check your connection and reload the page.
       </p>
@@ -231,7 +224,12 @@ useSeoMeta({
         <p>No story uses this word.</p>
         <UiButton @click="lookUpSearch">Look it up anyway</UiButton>
       </div>
-      <ul v-else aria-label="Words" class="-mx-3 grid grid-cols-2" :dir="direction">
+      <ul
+        v-else
+        aria-label="Words"
+        class="-mx-3 grid animate-appear grid-cols-2"
+        :dir="direction"
+      >
         <li v-for="item in wordItems" :key="item.word">
           <button
             type="button"

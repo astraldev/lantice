@@ -38,3 +38,18 @@ export function readElementColors(element: HTMLElement): ElementColorPair {
     front: resolveCssColorToRgba(styles.color),
   }
 }
+
+/** Resolve a color token such as `--accent` inside an element to `#rrggbb`. */
+export function readHexColor(element: HTMLElement, token: string): string {
+  const probe = document.createElement('span')
+  probe.style.color = `var(${token})`
+  element.append(probe)
+  const channels = resolveCssColorToRgba(getComputedStyle(probe).color).slice(0, 3)
+  probe.remove()
+  const digits = channels.map((value) =>
+    Math.round(value * 255)
+      .toString(16)
+      .padStart(2, '0'),
+  )
+  return `#${digits.join('')}`
+}

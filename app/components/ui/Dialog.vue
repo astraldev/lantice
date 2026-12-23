@@ -53,7 +53,7 @@ const descriptionClass = computed(() =>
       <slot name="trigger" />
     </DialogTrigger>
     <DialogPortal>
-      <DialogOverlay class="fixed inset-0 z-30 animate-appear bg-black/50" />
+      <DialogOverlay class="fixed inset-0 z-30 animate-appear bg-black/60" />
       <DialogContent v-bind="$attrs" :class="panelClass">
         <div ref="content" class="relative flex flex-col gap-6 p-6 sm:p-8">
           <header class="flex flex-col items-start gap-2">
@@ -68,7 +68,7 @@ const descriptionClass = computed(() =>
             <UiButton
               variant="icon"
               aria-label="Close"
-              button-class="absolute top-4 right-3 sm:top-6 sm:right-5"
+              button-class="absolute top-5 right-4 sm:top-7 sm:right-6"
             >
               <Icon name="lucide:x" class="size-5" aria-hidden="true" />
             </UiButton>

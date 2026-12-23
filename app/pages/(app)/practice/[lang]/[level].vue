@@ -6,6 +6,7 @@ import type PracticeTranslationCanvas from '~/components/practice/TranslationCan
 import { useStory } from '~/composables/useCorpus'
 import { useDictionary } from '~/composables/useDictionary'
 import { usePracticeRun } from '~/composables/usePracticeRun'
+import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useAccountStore } from '~/stores/profile/account'
 import {
   findCefrLevel,
@@ -24,6 +25,7 @@ definePageMeta({
 
 const route = useRoute()
 const accountStore = useAccountStore()
+const historyStore = usePracticeHistoryStore()
 const dictionary = useDictionary()
 
 const language = computed(() => findSupportedLanguage(String(route.params.lang)))
@@ -62,6 +64,11 @@ const nextStoryPath = computed(() => {
   const next = stories.value[position + 1]
   return next ? formatPracticePath(next.language, next.level, next.id) : ''
 })
+const isLevelFinished = computed(() =>
+  stories.value.every(
+    (item) => item.id === details.value?.id || historyStore.finishedIds.has(item.id),
+  ),
+)
 
 function insertAccent(char: string) {
   type(char)
@@ -115,6 +122,9 @@ useSeoMeta({
         :story="story"
         :session="session"
         :active-duration-ms="timer.activeDurationMs"
+        :language-name="languageName"
+        :level-label="levelLabel"
+        :is-level-finished="isLevelFinished"
         :next-story-path="nextStoryPath"
         @restarted="restart"
       />
@@ -147,14 +157,14 @@ useSeoMeta({
           />
         </div>
 
-        <div class="flex justify-between gap-3 border-t border-(--border-subtle) pt-5">
+        <div class="flex justify-between gap-3">
           <UiButton @mousedown.prevent @click="skip">
             <span>Skip word</span>
-            <UiKeyHint>Tab</UiKeyHint>
+            <UiKeyHint name="Tab" />
           </UiButton>
           <UiButton @mousedown.prevent @click="peek">
             <span>Show letter</span>
-            <UiKeyHint>Alt</UiKeyHint>
+            <UiKeyHint name="Alt" />
           </UiButton>
         </div>
       </template>

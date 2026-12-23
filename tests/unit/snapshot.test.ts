@@ -74,6 +74,11 @@ describe('mergeSnapshots', () => {
 describe('parseSnapshot', () => {
   it('reads its own output and rejects anything else', () => {
     expect(parseSnapshot(JSON.stringify(phone))).toEqual(phone)
+    const detailed = {
+      ...phone,
+      account: { ...phone.account, place: 'At home', ageRange: '25 to 34' },
+    }
+    expect(parseSnapshot(JSON.stringify(detailed))).toEqual(detailed)
     expect(() => parseSnapshot('{"account":{}}')).toThrow('Invalid key')
   })
 })

@@ -48,6 +48,13 @@ describe('useTranslationSession', () => {
     ])
   })
 
+  it('counts the missing letters of a skipped word against accuracy', () => {
+    const session = useTranslationSession({ sentences })
+    typeText(session, 'un e')
+    session.skip()
+    expect(session).toMatchObject({ correctChars: 3, totalTypedChars: 5 })
+  })
+
   it('returns to a saved place, and to the start when the place no longer exists', () => {
     const session = useTranslationSession({ sentences })
     expect(session.restore({ sentenceIndex: 1, wordIndex: 0, skippedKeys: ['0:1'] })).toBe(

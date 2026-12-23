@@ -3,18 +3,38 @@ import { computed, ref, watch } from 'vue'
 
 import { useAccountStore } from '~/stores/profile/account'
 
+interface SavedDetails {
+  name: string
+  place: string
+  ageRange: string
+}
+
 const router = useRouter()
 const accountStore = useAccountStore()
 
-const nameDraft = ref('')
-const savedName = computed(() => accountStore.account?.displayName ?? '')
-const canSaveName = computed(() => {
-  const name = nameDraft.value.trim()
-  return name !== '' && name !== savedName.value
-})
+const name = ref('')
+const place = ref('')
+const ageRange = ref('')
 
-async function saveName() {
-  await accountStore.updateAccount({ displayName: nameDraft.value.trim() })
+const saved = computed<SavedDetails>(() => ({
+  name: accountStore.account?.displayName ?? '',
+  place: accountStore.account?.place ?? '',
+  ageRange: accountStore.account?.ageRange ?? '',
+}))
+const canSave = computed(
+  () =>
+    name.value.trim() !== '' &&
+    (name.value.trim() !== saved.value.name ||
+      place.value !== saved.value.place ||
+      ageRange.value !== saved.value.ageRange),
+)
+
+async function saveDetails() {
+  await accountStore.updateAccount({
+    displayName: name.value.trim(),
+    place: place.value || undefined,
+    ageRange: ageRange.value || undefined,
+  })
 }
 
 async function deleteProfile() {
@@ -22,17 +42,20 @@ async function deleteProfile() {
   await router.push('/')
 }
 
+// Watched one by one, so changing a typing preference keeps unsaved text here.
 watch(
-  savedName,
-  (name) => {
-    nameDraft.value = name
+  [() => saved.value.name, () => saved.value.place, () => saved.value.ageRange],
+  () => {
+    name.value = saved.value.name
+    place.value = saved.value.place
+    ageRange.value = saved.value.ageRange
   },
   { immediate: true },
 )
 
 useSeoMeta({
   title: 'Settings',
-  description: 'Your name, typing preferences, and device sync.',
+  description: 'Your details, typing preferences, and device sync.',
 })
 </script>
 
@@ -40,18 +63,15 @@ useSeoMeta({
   <div class="flex flex-col gap-8">
     <SitePageHeader title="Settings" />
 
-    <div class="grid gap-4 md:grid-cols-2">
-      <SettingsCard title="Name" description="Only shown on this device.">
-        <form class="flex w-full gap-3" @submit.prevent="saveName">
-          <input
-            v-model="nameDraft"
-            type="text"
-            aria-label="Name"
-            maxlength="40"
-            autocomplete="given-name"
-            class="field w-full min-w-0 px-4"
+    <div class="grid gap-x-16 gap-y-12 md:grid-cols-2 lg:gap-x-28">
+      <SettingsCard title="About you" description="Saved only on this device.">
+        <form class="flex w-full flex-col items-start gap-5" @submit.prevent="saveDetails">
+          <ProfileDetailFields
+            v-model:name="name"
+            v-model:place="place"
+            v-model:age-range="ageRange"
           />
-          <UiButton type="submit" :disabled="!canSaveName">Save</UiButton>
+          <UiButton type="submit" :disabled="!canSave">Save</UiButton>
         </form>
       </SettingsCard>
 
@@ -62,7 +82,7 @@ useSeoMeta({
         <SyncDialog />
       </SettingsCard>
 
-      <SettingsCard title="Typing" description="How stories check and show words.">
+      <SettingsCard title="Typing">
         <SettingsPreferenceList />
       </SettingsCard>
 

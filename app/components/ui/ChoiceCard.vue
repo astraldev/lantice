@@ -3,23 +3,19 @@ import { cva } from 'class-variance-authority'
 import { cn } from 'cn'
 import { computed } from 'vue'
 
-const cardVariants = cva(
-  'flex size-full cursor-pointer gap-4 rounded-2xl border transition-colors',
-  {
-    variants: {
-      layout: {
-        stacked: 'flex-col items-center justify-center px-3 py-7 text-center',
-        cover: 'overflow-hidden',
-        row: 'items-center justify-between p-4 text-left sm:px-5',
-      },
-      selected: {
-        true: 'border-(--accent-primary) bg-(--accent-primary-soft)',
-        false:
-          'border-(--border-subtle) bg-(--surface-elevated) hover:border-(--border-strong)',
-      },
+const cardVariants = cva('flex size-full gap-4 rounded-2xl transition-colors', {
+  variants: {
+    layout: {
+      stacked: 'flex-col items-center justify-center px-3 py-7 text-center',
+      cover: 'overflow-hidden',
+      row: 'items-center justify-between p-4 text-left sm:px-5',
+    },
+    selected: {
+      true: 'bg-(--accent-soft)',
+      false: 'bg-(--surface-subtle) hover:bg-(--border-subtle)',
     },
   },
-)
+})
 
 export interface ChoiceCardProps {
   /** Highlights the card and tells screen readers it is on. @default false */

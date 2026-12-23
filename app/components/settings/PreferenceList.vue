@@ -1,7 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-
-import { useAccountStore } from '~/stores/profile/account'
+import { usePreferences } from '~/composables/usePreferences'
 
 export interface PreferenceListProps {
   /** False for languages without special characters. @default true */
@@ -10,16 +8,7 @@ export interface PreferenceListProps {
 
 withDefaults(defineProps<PreferenceListProps>(), { hasAccents: true })
 
-const accountStore = useAccountStore()
-
-const showWordSlots = computed({
-  get: () => accountStore.preferences.showWordSlots,
-  set: (value) => accountStore.updatePreferences({ showWordSlots: value }),
-})
-const strictAccents = computed({
-  get: () => accountStore.preferences.strictAccents,
-  set: (value) => accountStore.updatePreferences({ strictAccents: value }),
-})
+const { showWordSlots, strictAccents } = usePreferences()
 </script>
 
 <template>

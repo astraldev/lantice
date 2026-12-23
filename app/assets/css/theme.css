@@ -1,0 +1,112 @@
+/*
+ * The whole color theme. Components only use the roles in this file.
+ * Change the hues to recolor the app, drawings and dither included.
+ */
+:root {
+  color-scheme: light dark;
+
+  --accent-hue: 29;
+  --light-hue: 65;
+  --dark-hue: 200;
+
+  /* Grays from the page upwards, as light and dark pairs. */
+  --gray-1: light-dark(oklch(100% 0 0), oklch(15.5% 0.004 var(--dark-hue)));
+  --gray-2: light-dark(oklch(97% 0.008 var(--light-hue)), oklch(19% 0.005 var(--dark-hue)));
+  --gray-3: light-dark(oklch(95.5% 0.01 var(--light-hue)), oklch(22.5% 0.006 var(--dark-hue)));
+  --gray-4: light-dark(oklch(91.5% 0.014 var(--light-hue)), oklch(25% 0.006 var(--dark-hue)));
+  --gray-5: light-dark(oklch(88% 0.015 var(--light-hue)), oklch(28% 0.007 var(--dark-hue)));
+  --gray-6: light-dark(oklch(85% 0.018 var(--light-hue)), oklch(32% 0.008 var(--dark-hue)));
+  --gray-7: light-dark(oklch(76% 0.024 var(--light-hue)), oklch(39% 0.009 var(--dark-hue)));
+
+  --surface-page: var(--gray-1);
+  --surface-elevated: light-dark(var(--gray-1), var(--gray-2));
+  --surface-subtle: var(--gray-3);
+  --border-subtle: var(--gray-5);
+  --border-strong: var(--gray-7);
+  --ink-primary: light-dark(
+    oklch(22% 0.028 var(--light-hue)),
+    oklch(89% 0.005 var(--dark-hue))
+  );
+  --ink-secondary: light-dark(
+    oklch(39% 0.025 var(--light-hue)),
+    oklch(74% 0.007 var(--dark-hue))
+  );
+  --ink-muted: light-dark(oklch(46% 0.022 var(--light-hue)), oklch(67% 0.008 var(--dark-hue)));
+
+  /* Actions, the current item, and words to look at. */
+  --accent: light-dark(oklch(49% 0.18 var(--accent-hue)), oklch(74% 0.115 var(--accent-hue)));
+  /* Behind accent text. Stays gray on a dark page, where a tint turns brown. */
+  --accent-soft: light-dark(oklch(95% 0.025 var(--accent-hue)), var(--gray-5));
+  /* The accent as a filled area, and the text on it. */
+  --accent-fill: light-dark(
+    oklch(56% 0.195 var(--accent-hue)),
+    oklch(55% 0.145 var(--accent-hue))
+  );
+  --accent-fill-hover: light-dark(
+    oklch(51% 0.185 var(--accent-hue)),
+    oklch(51% 0.14 var(--accent-hue))
+  );
+  --accent-ink: oklch(98% 0.006 var(--accent-hue));
+
+  /* Right, done, and wrong keep their meaning in every theme. */
+  --correct: light-dark(oklch(44% 0.12 145), oklch(79% 0.12 148));
+  --correct-soft: light-dark(oklch(94% 0.05 145), oklch(27% 0.035 150));
+  --error: light-dark(oklch(49% 0.19 25), oklch(73% 0.13 25));
+
+  /*
+   * The drawings. On a light page the outline carries the picture.
+   * In the dark the parts are filled instead, and the outline sinks into the page.
+   */
+  --art-ink: light-dark(var(--ink-primary), var(--gray-4));
+  --art-skin: light-dark(transparent, oklch(56% 0.055 48));
+  --art-cloth: light-dark(transparent, oklch(42% 0.022 var(--dark-hue)));
+  --art-shade: light-dark(transparent, oklch(31% 0.014 var(--dark-hue)));
+  --art-paper: light-dark(transparent, oklch(70% 0.018 80));
+  --art-leaf: light-dark(transparent, oklch(44% 0.05 155));
+  --art-pot: light-dark(transparent, oklch(50% 0.06 70));
+  --art-accent: light-dark(var(--accent-fill), oklch(43% 0.11 var(--accent-hue)));
+
+  /* Faint circle behind an icon button under the pointer. */
+  --hover-tint: light-dark(rgb(0 0 0 / 0.06), rgb(255 255 255 / 0.08));
+
+  /* Light on the top edge and shade under a raised control. */
+  --raised-light: light-dark(rgb(255 255 255 / 0.24), rgb(255 255 255 / 0.05));
+  --raised-shade: light-dark(rgb(0 0 0 / 0.08), rgb(0 0 0 / 0.28));
+  --raised-drop: light-dark(rgb(0 0 0 / 0.12), rgb(0 0 0 / 0.35));
+}
+
+:root.dark {
+  color-scheme: dark;
+}
+
+:root.light {
+  color-scheme: light;
+}
+
+@media (forced-colors: active) {
+  :root {
+    --surface-page: Canvas;
+    --surface-subtle: Canvas;
+    --surface-elevated: Canvas;
+    --border-subtle: ButtonBorder;
+    --border-strong: ButtonBorder;
+    --ink-primary: CanvasText;
+    --ink-secondary: CanvasText;
+    --ink-muted: CanvasText;
+    --accent: Highlight;
+    --accent-soft: Canvas;
+    --accent-fill: Highlight;
+    --accent-fill-hover: Highlight;
+    --accent-ink: HighlightText;
+    --correct-soft: Canvas;
+    --error: LinkText;
+    --art-ink: CanvasText;
+    --art-skin: Canvas;
+    --art-cloth: Canvas;
+    --art-shade: Canvas;
+    --art-paper: Canvas;
+    --art-leaf: Canvas;
+    --art-pot: Canvas;
+    --art-accent: Highlight;
+  }
+}

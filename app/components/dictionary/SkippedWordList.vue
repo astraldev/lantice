@@ -33,9 +33,9 @@ const links = computed(() => {
     <li v-for="item in links" :key="item.path">
       <NuxtLink
         :to="item.path"
-        class="flex min-h-11 items-center gap-2 rounded-xl border border-transparent bg-(--accent-primary-soft) px-3 transition-colors hover:border-(--accent-primary)"
+        class="flex min-h-11 items-center gap-2 rounded-2xl border border-transparent bg-(--accent-soft) px-3 transition-colors hover:border-(--accent)"
       >
-        <bdi class="font-medium text-(--accent-primary)" :lang="item.language">
+        <bdi class="font-medium text-(--accent)" :lang="item.language">
           {{ item.word }}
         </bdi>
         <span v-if="item.gloss" class="text-(--ink-secondary)">{{ item.gloss }}</span>
