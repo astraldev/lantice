@@ -20,16 +20,6 @@
     "sentenceCount": 10
   },
   {
-    "id": "fr-la-reunion-des-anciens",
-    "language": "fr",
-    "level": "B1",
-    "title": "La réunion des anciens",
-    "summary": "At a class reunion in Brittany, an old photograph forces former classmates to confront a silence they have carried for twenty years.",
-    "dir": "ltr",
-    "wordCount": 271,
-    "sentenceCount": 11
-  },
-  {
     "id": "fr-le-musee-rodin-en-octobre",
     "language": "fr",
     "level": "B1",
@@ -40,16 +30,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "fr-les-voisins-du-dessous",
-    "language": "fr",
-    "level": "B1",
-    "title": "Les voisins du dessous",
-    "summary": "A noise complaint note stuck to the door in a Lyon apartment building leads two neighbors from tension to an unlikely friendship.",
-    "dir": "ltr",
-    "wordCount": 264,
-    "sentenceCount": 10
-  },
-  {
     "id": "fr-un-dimanche-en-provence",
     "language": "fr",
     "level": "B1",
@@ -58,5 +38,25 @@
     "dir": "ltr",
     "wordCount": 264,
     "sentenceCount": 11
+  },
+  {
+    "id": "fr-la-reunion-des-anciens",
+    "language": "fr",
+    "level": "B1",
+    "title": "La réunion des anciens",
+    "summary": "At a class reunion in Brittany, an old photograph forces former classmates to confront a silence they have carried for twenty years.",
+    "dir": "ltr",
+    "wordCount": 271,
+    "sentenceCount": 11
+  },
+  {
+    "id": "fr-les-voisins-du-dessous",
+    "language": "fr",
+    "level": "B1",
+    "title": "Les voisins du dessous",
+    "summary": "A noise complaint note stuck to the door in a Lyon apartment building leads two neighbors from tension to an unlikely friendship.",
+    "dir": "ltr",
+    "wordCount": 264,
+    "sentenceCount": 10
   }
 ]

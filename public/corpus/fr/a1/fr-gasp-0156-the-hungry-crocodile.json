@@ -1,0 +1,240 @@
+{
+  "id": "fr-gasp-0156-the-hungry-crocodile",
+  "language": "fr",
+  "level": "A1",
+  "title": "Le crocodile qui avait très faim",
+  "sourceTitle": "The hungry crocodile",
+  "summary": "Once there was a very hungry crocodile.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 44,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Once there was a very hungry crocodile.",
+      "targetText": "Il était une fois un crocodile qui avait très faim.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Il"
+        },
+        {
+          "index": 1,
+          "text": "était"
+        },
+        {
+          "index": 2,
+          "text": "une"
+        },
+        {
+          "index": 3,
+          "text": "fois"
+        },
+        {
+          "index": 4,
+          "text": "un"
+        },
+        {
+          "index": 5,
+          "text": "crocodile"
+        },
+        {
+          "index": 6,
+          "text": "qui"
+        },
+        {
+          "index": 7,
+          "text": "avait"
+        },
+        {
+          "index": 8,
+          "text": "très"
+        },
+        {
+          "index": 9,
+          "text": "faim",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "He searched for food slowly and quietly. And then...",
+      "targetText": "Il cherchait de quoi manger, doucement et sans faire de bruit. Et soudain ...",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Il"
+        },
+        {
+          "index": 1,
+          "text": "cherchait"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "quoi"
+        },
+        {
+          "index": 4,
+          "text": "manger",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "doucement"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "sans"
+        },
+        {
+          "index": 8,
+          "text": "faire"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "bruit",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Et"
+        },
+        {
+          "index": 12,
+          "text": "soudain",
+          "trailingPunct": "..."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "POW!!! The crocodile strikes!",
+      "targetText": "TCHAK !!! Le crocodile attaque !",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "TCHAK",
+          "trailingPunct": " !!!"
+        },
+        {
+          "index": 1,
+          "text": "Le"
+        },
+        {
+          "index": 2,
+          "text": "crocodile"
+        },
+        {
+          "index": 3,
+          "text": "attaque",
+          "trailingPunct": " !"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "After that he is no longer hungry, and he is happy.",
+      "targetText": "Après cela, sa faim est calmée, et il est content.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Après"
+        },
+        {
+          "index": 1,
+          "text": "cela",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "sa"
+        },
+        {
+          "index": 3,
+          "text": "faim"
+        },
+        {
+          "index": 4,
+          "text": "est"
+        },
+        {
+          "index": 5,
+          "text": "calmée",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "il"
+        },
+        {
+          "index": 8,
+          "text": "est"
+        },
+        {
+          "index": 9,
+          "text": "content",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Until he gets hungry again.",
+      "targetText": "Jusqu'à ce qu'il ait faim de nouveau.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "à",
+          "leadingPunct": "Jusqu'"
+        },
+        {
+          "index": 1,
+          "text": "ce"
+        },
+        {
+          "index": 2,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 3,
+          "text": "ait"
+        },
+        {
+          "index": 4,
+          "text": "faim"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "nouveau",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

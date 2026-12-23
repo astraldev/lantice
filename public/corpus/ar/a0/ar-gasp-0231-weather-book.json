@@ -1,0 +1,145 @@
+{
+  "id": "ar-gasp-0231-weather-book",
+  "language": "ar",
+  "level": "A0",
+  "title": "كتاب الطقس",
+  "sourceTitle": "Weather book",
+  "summary": "It is dry.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 18,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "It is dry.",
+      "targetText": "إنه جاف",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "إنه"
+        },
+        {
+          "index": 1,
+          "text": "جاف"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The sun is hot.",
+      "targetText": "الشمس حارة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "الشمس"
+        },
+        {
+          "index": 1,
+          "text": "حارة"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "It is windy.",
+      "targetText": "الرياح قوية",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "الرياح"
+        },
+        {
+          "index": 1,
+          "text": "قوية"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "It is cloudy.",
+      "targetText": "إنه غائم",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "إنه"
+        },
+        {
+          "index": 1,
+          "text": "غائم"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "It is cold.",
+      "targetText": "إنه بارد",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "إنه"
+        },
+        {
+          "index": 1,
+          "text": "بارد"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "It is raining.",
+      "targetText": "إنه ماطر",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "إنه"
+        },
+        {
+          "index": 1,
+          "text": "ماطر"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "There is thunder.",
+      "targetText": "هناك رعد",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "هناك"
+        },
+        {
+          "index": 1,
+          "text": "رعد"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "I see a rainbow.",
+      "targetText": "أنا أرى قوس المطر",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أرى"
+        },
+        {
+          "index": 2,
+          "text": "قوس"
+        },
+        {
+          "index": 3,
+          "text": "المطر"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "es-gasp-0009-where-is-my-cat",
+  "language": "es",
+  "level": "A0",
+  "title": "¿Dónde está mi gato?",
+  "sourceTitle": "Where is my cat?",
+  "summary": "Where is my cat?",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 36,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Where is my cat?",
+      "targetText": "¿Dónde está mi gato?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dónde",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "está"
+        },
+        {
+          "index": 2,
+          "text": "mi"
+        },
+        {
+          "index": 3,
+          "text": "gato",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Is it under the bed?",
+      "targetText": "¿Estará debajo de la cama?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estará",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "debajo"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "cama",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Is it on top of the cupboard?",
+      "targetText": "¿Estará encima del armario?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estará",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "encima"
+        },
+        {
+          "index": 2,
+          "text": "del"
+        },
+        {
+          "index": 3,
+          "text": "armario",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Is it behind the couch?",
+      "targetText": "¿Estará detrás del sofá?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estará",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "detrás"
+        },
+        {
+          "index": 2,
+          "text": "del"
+        },
+        {
+          "index": 3,
+          "text": "sofá",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Is it next to the bin?",
+      "targetText": "¿Estará al lado del bote de basura?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estará",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "al"
+        },
+        {
+          "index": 2,
+          "text": "lado"
+        },
+        {
+          "index": 3,
+          "text": "del"
+        },
+        {
+          "index": 4,
+          "text": "bote"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "basura",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Is it inside the basket?",
+      "targetText": "¿Estará dentro de la cesta?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estará",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "dentro"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "cesta",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Is it outside the house?",
+      "targetText": "¿Estará afuera de la casa?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estará",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "afuera"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "casa",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Here it is!",
+      "targetText": "¡Aquí está!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Aquí",
+          "leadingPunct": "¡"
+        },
+        {
+          "index": 1,
+          "text": "está",
+          "trailingPunct": "!"
+        }
+      ]
+    }
+  ]
+}

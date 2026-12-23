@@ -1,0 +1,255 @@
+{
+  "id": "es-gasp-0087-i-like-to-read",
+  "language": "es",
+  "level": "A1",
+  "title": "¡Me gusta leer!",
+  "sourceTitle": "I like to read!",
+  "summary": "I like to read.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 42,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I like to read.",
+      "targetText": "Me gusta leer.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Me"
+        },
+        {
+          "index": 1,
+          "text": "gusta"
+        },
+        {
+          "index": 2,
+          "text": "leer",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "¿Para quién puedo leer?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Para",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "quién"
+        },
+        {
+          "index": 2,
+          "text": "puedo"
+        },
+        {
+          "index": 3,
+          "text": "leer",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "My sister is asleep.",
+      "targetText": "Mi hermana está durmiendo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mi"
+        },
+        {
+          "index": 1,
+          "text": "hermana"
+        },
+        {
+          "index": 2,
+          "text": "está"
+        },
+        {
+          "index": 3,
+          "text": "durmiendo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Who can I read to?",
+      "targetText": "¿Para quién puedo leer?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Para",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "quién"
+        },
+        {
+          "index": 2,
+          "text": "puedo"
+        },
+        {
+          "index": 3,
+          "text": "leer",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "My mother and grandmother are busy.",
+      "targetText": "Mi madre y mi abuela están ocupadas.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mi"
+        },
+        {
+          "index": 1,
+          "text": "madre"
+        },
+        {
+          "index": 2,
+          "text": "y"
+        },
+        {
+          "index": 3,
+          "text": "mi"
+        },
+        {
+          "index": 4,
+          "text": "abuela"
+        },
+        {
+          "index": 5,
+          "text": "están"
+        },
+        {
+          "index": 6,
+          "text": "ocupadas",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Who can I read to?",
+      "targetText": "¿Para quién puedo leer?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Para",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "quién"
+        },
+        {
+          "index": 2,
+          "text": "puedo"
+        },
+        {
+          "index": 3,
+          "text": "leer",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "My father and grandfather are busy.",
+      "targetText": "Mi padre y mi abuelo están ocupados.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mi"
+        },
+        {
+          "index": 1,
+          "text": "padre"
+        },
+        {
+          "index": 2,
+          "text": "y"
+        },
+        {
+          "index": 3,
+          "text": "mi"
+        },
+        {
+          "index": 4,
+          "text": "abuelo"
+        },
+        {
+          "index": 5,
+          "text": "están"
+        },
+        {
+          "index": 6,
+          "text": "ocupados",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Who can I read to? I can read to myself!",
+      "targetText": "¿Para quién puedo leer? ¡Puedo leer para mí mismo!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Para",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "quién"
+        },
+        {
+          "index": 2,
+          "text": "puedo"
+        },
+        {
+          "index": 3,
+          "text": "leer",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 4,
+          "text": "Puedo",
+          "leadingPunct": "¡"
+        },
+        {
+          "index": 5,
+          "text": "leer"
+        },
+        {
+          "index": 6,
+          "text": "para"
+        },
+        {
+          "index": 7,
+          "text": "mí"
+        },
+        {
+          "index": 8,
+          "text": "mismo",
+          "trailingPunct": "!"
+        }
+      ]
+    }
+  ]
+}

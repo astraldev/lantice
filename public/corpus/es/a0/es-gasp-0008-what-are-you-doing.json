@@ -1,0 +1,150 @@
+{
+  "id": "es-gasp-0008-what-are-you-doing",
+  "language": "es",
+  "level": "A0",
+  "title": "¿Qué estás haciendo?",
+  "sourceTitle": "What are you doing?",
+  "summary": "I am singing.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 17,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I am singing.",
+      "targetText": "Estoy cantando.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estoy"
+        },
+        {
+          "index": 1,
+          "text": "cantando",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "She is waving.",
+      "targetText": "Está despidiéndose.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "despidiéndose",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I am clapping.",
+      "targetText": "Estoy aplaudiendo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estoy"
+        },
+        {
+          "index": 1,
+          "text": "aplaudiendo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "She is stretching.",
+      "targetText": "Está estirándose.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "estirándose",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "He is calling.",
+      "targetText": "Está llamando.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "llamando",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I am answering.",
+      "targetText": "Estoy respondiendo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estoy"
+        },
+        {
+          "index": 1,
+          "text": "respondiendo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "She is listening.",
+      "targetText": "Está escuchando.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "escuchando",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "What are you doing?",
+      "targetText": "¿Qué estás haciendo?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Qué",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "estás"
+        },
+        {
+          "index": 2,
+          "text": "haciendo",
+          "trailingPunct": "?"
+        }
+      ]
+    }
+  ]
+}

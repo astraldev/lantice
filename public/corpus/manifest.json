@@ -1,11 +1,6 @@
 {
   "sources": [
     {
-      "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
-      "license": "CC-BY-NC-4.0",
-      "attributionUrl": "https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories"
-    },
-    {
       "dataset": "Global Storybooks (African Storybook Project)",
       "license": "CC-BY-4.0",
       "attributionUrl": "https://github.com/global-asp/global-asp"
@@ -14,16 +9,25 @@
       "dataset": "Global Storybooks (African Storybook Project)",
       "license": "CC-BY-NC-4.0",
       "attributionUrl": "https://github.com/global-asp/global-asp"
+    },
+    {
+      "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+      "license": "CC-BY-NC-4.0",
+      "attributionUrl": "https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories"
     }
   ],
   "languages": [
     {
       "code": "fr",
-      "storyCount": 24,
+      "storyCount": 38,
       "levels": [
         {
+          "level": "A0",
+          "storyCount": 10
+        },
+        {
           "level": "A1",
-          "storyCount": 6
+          "storyCount": 10
         },
         {
           "level": "A2",
@@ -44,8 +48,12 @@
       "storyCount": 44,
       "levels": [
         {
+          "level": "A0",
+          "storyCount": 12
+        },
+        {
           "level": "A1",
-          "storyCount": 16
+          "storyCount": 4
         },
         {
           "level": "A2",
@@ -66,8 +74,12 @@
       "storyCount": 49,
       "levels": [
         {
+          "level": "A0",
+          "storyCount": 15
+        },
+        {
           "level": "A1",
-          "storyCount": 19
+          "storyCount": 4
         },
         {
           "level": "A2",
@@ -85,11 +97,15 @@
     },
     {
       "code": "es",
-      "storyCount": 24,
+      "storyCount": 44,
       "levels": [
         {
+          "level": "A0",
+          "storyCount": 15
+        },
+        {
           "level": "A1",
-          "storyCount": 7
+          "storyCount": 12
         },
         {
           "level": "A2",
@@ -107,11 +123,15 @@
     },
     {
       "code": "de",
-      "storyCount": 25,
+      "storyCount": 41,
       "levels": [
         {
+          "level": "A0",
+          "storyCount": 12
+        },
+        {
           "level": "A1",
-          "storyCount": 6
+          "storyCount": 10
         },
         {
           "level": "A2",
@@ -132,8 +152,12 @@
       "storyCount": 41,
       "levels": [
         {
+          "level": "A0",
+          "storyCount": 11
+        },
+        {
           "level": "A1",
-          "storyCount": 15
+          "storyCount": 4
         },
         {
           "level": "A2",

@@ -1,0 +1,153 @@
+{
+  "id": "es-gasp-0130-my-grandma",
+  "language": "es",
+  "level": "A0",
+  "title": "Mi abuela",
+  "sourceTitle": "My grandma.",
+  "summary": "Grandma greets me",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 24,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Grandma greets me",
+      "targetText": "La abuela me saluda.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "abuela"
+        },
+        {
+          "index": 2,
+          "text": "me"
+        },
+        {
+          "index": 3,
+          "text": "saluda",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "We ran to look at grandma's cow.",
+      "targetText": "Corrimos para ver la vaca de la abuela.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Corrimos"
+        },
+        {
+          "index": 1,
+          "text": "para"
+        },
+        {
+          "index": 2,
+          "text": "ver"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "vaca"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "abuela",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I caught up with her.",
+      "targetText": "Me alcancé a ella.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Me"
+        },
+        {
+          "index": 1,
+          "text": "alcancé"
+        },
+        {
+          "index": 2,
+          "text": "a"
+        },
+        {
+          "index": 3,
+          "text": "ella",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I ran away from her.",
+      "targetText": "Me huí de ella.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Me"
+        },
+        {
+          "index": 1,
+          "text": "huí"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "ella",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Grandma got very tired.",
+      "targetText": "La abuela se cansó.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "abuela"
+        },
+        {
+          "index": 2,
+          "text": "se"
+        },
+        {
+          "index": 3,
+          "text": "cansó",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "ja-gasp-0008-what-are-you-doing",
+  "language": "ja",
+  "level": "A0",
+  "title": "なにしてるの？",
+  "sourceTitle": "What are you doing?",
+  "summary": "I am singing.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 50,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I am singing.",
+      "targetText": "ぼくは歌を歌っている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ぼく"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "歌"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "歌"
+        },
+        {
+          "index": 5,
+          "text": "って"
+        },
+        {
+          "index": 6,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "She is waving.",
+      "targetText": "彼女は手を振っている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "彼女"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "手"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "振"
+        },
+        {
+          "index": 5,
+          "text": "って"
+        },
+        {
+          "index": 6,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I am clapping.",
+      "targetText": "ぼくは手を叩いている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ぼく"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "手"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "叩"
+        },
+        {
+          "index": 5,
+          "text": "い"
+        },
+        {
+          "index": 6,
+          "text": "て"
+        },
+        {
+          "index": 7,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "She is stretching.",
+      "targetText": "彼女は腕を伸ばしている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "彼女"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "腕"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "伸"
+        },
+        {
+          "index": 5,
+          "text": "ば"
+        },
+        {
+          "index": 6,
+          "text": "し"
+        },
+        {
+          "index": 7,
+          "text": "て"
+        },
+        {
+          "index": 8,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "He is calling.",
+      "targetText": "彼は呼んでいる。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "彼"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "呼"
+        },
+        {
+          "index": 3,
+          "text": "んで"
+        },
+        {
+          "index": 4,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I am answering.",
+      "targetText": "ぼくは答えた。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ぼく"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "答え"
+        },
+        {
+          "index": 3,
+          "text": "た",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "She is listening.",
+      "targetText": "彼女は聞いている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "彼女"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "聞"
+        },
+        {
+          "index": 3,
+          "text": "い"
+        },
+        {
+          "index": 4,
+          "text": "て"
+        },
+        {
+          "index": 5,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "What are you doing?",
+      "targetText": "なにしてるの？",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "な"
+        },
+        {
+          "index": 1,
+          "text": "にし"
+        },
+        {
+          "index": 2,
+          "text": "てる"
+        },
+        {
+          "index": 3,
+          "text": "の",
+          "trailingPunct": "？"
+        }
+      ]
+    }
+  ]
+}

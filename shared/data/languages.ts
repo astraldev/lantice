@@ -80,6 +80,11 @@ export const SUPPORTED_LANGUAGES: [LanguageCatalogEntry, ...LanguageCatalogEntry
 /** Levels from easiest to hardest. */
 export const CEFR_LEVELS: CefrLevelDescriptor[] = [
   {
+    code: 'A0',
+    label: 'Starter',
+    summary: 'First words and very short sentences.',
+  },
+  {
     code: 'A1',
     label: 'Beginner',
     summary: 'Short everyday sentences and core vocabulary.',

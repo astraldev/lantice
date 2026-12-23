@@ -1,0 +1,240 @@
+{
+  "id": "fr-gasp-0120-hair",
+  "language": "fr",
+  "level": "A0",
+  "title": "Cheveux",
+  "sourceTitle": "Hair",
+  "summary": "Thuli has short hair.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 39,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Thuli has short hair.",
+      "targetText": "Thuli a des cheveux courts.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thuli"
+        },
+        {
+          "index": 1,
+          "text": "a"
+        },
+        {
+          "index": 2,
+          "text": "des"
+        },
+        {
+          "index": 3,
+          "text": "cheveux"
+        },
+        {
+          "index": 4,
+          "text": "courts",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Anna has long hair.",
+      "targetText": "Anna a des cheveux longs.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Anna"
+        },
+        {
+          "index": 1,
+          "text": "a"
+        },
+        {
+          "index": 2,
+          "text": "des"
+        },
+        {
+          "index": 3,
+          "text": "cheveux"
+        },
+        {
+          "index": 4,
+          "text": "longs",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Cathy has the longest hair.",
+      "targetText": "Cathy a les cheveux les plus longs.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cathy"
+        },
+        {
+          "index": 1,
+          "text": "a"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "cheveux"
+        },
+        {
+          "index": 4,
+          "text": "les"
+        },
+        {
+          "index": 5,
+          "text": "plus"
+        },
+        {
+          "index": 6,
+          "text": "longs",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Zama has plaited her hair.",
+      "targetText": "Zama a tressé ses cheveux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zama"
+        },
+        {
+          "index": 1,
+          "text": "a"
+        },
+        {
+          "index": 2,
+          "text": "tressé"
+        },
+        {
+          "index": 3,
+          "text": "ses"
+        },
+        {
+          "index": 4,
+          "text": "cheveux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Baba has a beard.",
+      "targetText": "Baba a une barbe.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Baba"
+        },
+        {
+          "index": 1,
+          "text": "a"
+        },
+        {
+          "index": 2,
+          "text": "une"
+        },
+        {
+          "index": 3,
+          "text": "barbe",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Zanele has combed her hair.",
+      "targetText": "Zanele s'est peignée.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zanele"
+        },
+        {
+          "index": 1,
+          "text": "est",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 2,
+          "text": "peignée",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Thabo has cut his hair.",
+      "targetText": "Thabo s'est coupé les cheveux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thabo"
+        },
+        {
+          "index": 1,
+          "text": "est",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 2,
+          "text": "coupé"
+        },
+        {
+          "index": 3,
+          "text": "les"
+        },
+        {
+          "index": 4,
+          "text": "cheveux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Themba has shaved his hair.",
+      "targetText": "Themba s'est rasé les cheveux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Themba"
+        },
+        {
+          "index": 1,
+          "text": "est",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 2,
+          "text": "rasé"
+        },
+        {
+          "index": 3,
+          "text": "les"
+        },
+        {
+          "index": 4,
+          "text": "cheveux",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

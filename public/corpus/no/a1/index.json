@@ -1,73 +1,13 @@
 [
   {
-    "id": "no-gasp-0002-look-at-the-animals",
+    "id": "no-gasp-0129-lazy-little-brother",
     "language": "no",
     "level": "A1",
-    "title": "Se på dyrene",
-    "summary": "Look at the animals.",
-    "dir": "ltr",
-    "wordCount": 26,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0003-school-clothes",
-    "language": "no",
-    "level": "A1",
-    "title": "Skoleklær",
-    "summary": "This dress is long.",
-    "dir": "ltr",
-    "wordCount": 30,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0007-looking-for-water",
-    "language": "no",
-    "level": "A1",
-    "title": "Å lete etter vann",
-    "summary": "Where can I get water.",
-    "dir": "ltr",
-    "wordCount": 21,
-    "sentenceCount": 4
-  },
-  {
-    "id": "no-gasp-0008-what-are-you-doing",
-    "language": "no",
-    "level": "A1",
-    "title": "Hva gjør du?",
-    "summary": "I am singing.",
-    "dir": "ltr",
-    "wordCount": 18,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0009-where-is-my-cat",
-    "language": "no",
-    "level": "A1",
-    "title": "Hvor er katten min?",
-    "summary": "Where is my cat?",
-    "dir": "ltr",
-    "wordCount": 33,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0030-feelings",
-    "language": "no",
-    "level": "A1",
-    "title": "Følelser",
-    "summary": "My heart feels a lot of things.",
-    "dir": "ltr",
-    "wordCount": 50,
-    "sentenceCount": 5
-  },
-  {
-    "id": "no-gasp-0067-cooking",
-    "language": "no",
-    "level": "A1",
-    "title": "Å lage mat",
-    "summary": "I peel the potatoes.",
+    "title": "Late lillebror",
+    "summary": "I wake up and make fire.",
     "dir": "ltr",
     "wordCount": 32,
-    "sentenceCount": 8
+    "sentenceCount": 7
   },
   {
     "id": "no-gasp-0087-i-like-to-read",
@@ -80,56 +20,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "no-gasp-0112-my-body",
-    "language": "no",
-    "level": "A1",
-    "title": "Kroppen min",
-    "summary": "I can run with it.",
-    "dir": "ltr",
-    "wordCount": 44,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0120-hair",
-    "language": "no",
-    "level": "A1",
-    "title": "Hår",
-    "summary": "Thuli has short hair.",
-    "dir": "ltr",
-    "wordCount": 37,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0126-clouds",
-    "language": "no",
-    "level": "A1",
-    "title": "Skyer",
-    "summary": "Clouds can bring rain. I like clouds.",
-    "dir": "ltr",
-    "wordCount": 28,
-    "sentenceCount": 4
-  },
-  {
-    "id": "no-gasp-0127-different-plays",
-    "language": "no",
-    "level": "A1",
-    "title": "Ulike leker",
-    "summary": "Skipping",
-    "dir": "ltr",
-    "wordCount": 6,
-    "sentenceCount": 4
-  },
-  {
-    "id": "no-gasp-0129-lazy-little-brother",
-    "language": "no",
-    "level": "A1",
-    "title": "Late lillebror",
-    "summary": "I wake up and make fire.",
-    "dir": "ltr",
-    "wordCount": 32,
-    "sentenceCount": 7
-  },
-  {
     "id": "no-gasp-0156-the-hungry-crocodile",
     "language": "no",
     "level": "A1",
@@ -140,53 +30,13 @@
     "sentenceCount": 5
   },
   {
-    "id": "no-gasp-0206-teeth",
+    "id": "no-gasp-0030-feelings",
     "language": "no",
     "level": "A1",
-    "title": "Tenner",
-    "summary": "A crocodile has big teeth.",
+    "title": "Følelser",
+    "summary": "My heart feels a lot of things.",
     "dir": "ltr",
-    "wordCount": 40,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0231-weather-book",
-    "language": "no",
-    "level": "A1",
-    "title": "Værboka",
-    "summary": "It is dry.",
-    "dir": "ltr",
-    "wordCount": 22,
-    "sentenceCount": 8
-  },
-  {
-    "id": "no-gasp-0253-my-picture-book",
-    "language": "no",
-    "level": "A1",
-    "title": "Min billedbok",
-    "summary": "A girl",
-    "dir": "ltr",
-    "wordCount": 8,
-    "sentenceCount": 4
-  },
-  {
-    "id": "no-gasp-0271-two",
-    "language": "no",
-    "level": "A1",
-    "title": "To",
-    "summary": "Two little hands to hold.",
-    "dir": "ltr",
-    "wordCount": 31,
+    "wordCount": 50,
     "sentenceCount": 5
-  },
-  {
-    "id": "no-gasp-0302-fire",
-    "language": "no",
-    "level": "A1",
-    "title": "Ild",
-    "summary": "Look, fire!",
-    "dir": "ltr",
-    "wordCount": 22,
-    "sentenceCount": 8
   }
 ]

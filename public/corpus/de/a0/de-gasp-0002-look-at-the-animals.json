@@ -1,0 +1,240 @@
+{
+  "id": "de-gasp-0002-look-at-the-animals",
+  "language": "de",
+  "level": "A0",
+  "title": "Sieh Dir die Tiere an!",
+  "sourceTitle": "Look at the animals",
+  "summary": "Look at the animals.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 38,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look at the animals.",
+      "targetText": "Sieh Dir die Tiere an!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sieh"
+        },
+        {
+          "index": 1,
+          "text": "Dir"
+        },
+        {
+          "index": 2,
+          "text": "die"
+        },
+        {
+          "index": 3,
+          "text": "Tiere"
+        },
+        {
+          "index": 4,
+          "text": "an",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The cow says, \"Moo.\"",
+      "targetText": "Die Kuh macht „Muh“.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Kuh"
+        },
+        {
+          "index": 2,
+          "text": "macht"
+        },
+        {
+          "index": 3,
+          "text": "Muh",
+          "leadingPunct": "„",
+          "trailingPunct": "“."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The goat says, \"Meh, meh.\"",
+      "targetText": "Die Ziege macht „Meck Meck“.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Ziege"
+        },
+        {
+          "index": 2,
+          "text": "macht"
+        },
+        {
+          "index": 3,
+          "text": "Meck",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 4,
+          "text": "Meck",
+          "trailingPunct": "“."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "The horse says, \"Neigh.\"",
+      "targetText": "Das Pferd macht „Hühü hühü“.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Das"
+        },
+        {
+          "index": 1,
+          "text": "Pferd"
+        },
+        {
+          "index": 2,
+          "text": "macht"
+        },
+        {
+          "index": 3,
+          "text": "Hühü",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 4,
+          "text": "hühü",
+          "trailingPunct": "“."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "The pig says, \"Grunt.\"",
+      "targetText": "Das Schwein macht „Grunz grunz“.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Das"
+        },
+        {
+          "index": 1,
+          "text": "Schwein"
+        },
+        {
+          "index": 2,
+          "text": "macht"
+        },
+        {
+          "index": 3,
+          "text": "Grunz",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 4,
+          "text": "grunz",
+          "trailingPunct": "“."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "The chicken says, \"Cluck.\"",
+      "targetText": "Das Huhn macht „Gack gack“.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Das"
+        },
+        {
+          "index": 1,
+          "text": "Huhn"
+        },
+        {
+          "index": 2,
+          "text": "macht"
+        },
+        {
+          "index": 3,
+          "text": "Gack",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 4,
+          "text": "gack",
+          "trailingPunct": "“."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "The dog says, \"Woof.\"",
+      "targetText": "Der Hund macht „Wau wau“.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Der"
+        },
+        {
+          "index": 1,
+          "text": "Hund"
+        },
+        {
+          "index": 2,
+          "text": "macht"
+        },
+        {
+          "index": 3,
+          "text": "Wau",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 4,
+          "text": "wau",
+          "trailingPunct": "“."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "The farmer says, \"Shhh!\"",
+      "targetText": "Der Bauer sagt „Psst!“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Der"
+        },
+        {
+          "index": 1,
+          "text": "Bauer"
+        },
+        {
+          "index": 2,
+          "text": "sagt"
+        },
+        {
+          "index": 3,
+          "text": "Psst",
+          "leadingPunct": "„",
+          "trailingPunct": "!“"
+        }
+      ]
+    }
+  ]
+}

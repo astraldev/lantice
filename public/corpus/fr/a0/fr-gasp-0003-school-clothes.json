@@ -1,0 +1,206 @@
+{
+  "id": "fr-gasp-0003-school-clothes",
+  "language": "fr",
+  "level": "A0",
+  "title": "Les vêtements d'école",
+  "sourceTitle": "School clothes",
+  "summary": "This dress is long.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 31,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "This dress is long.",
+      "targetText": "Cette robe est longue.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cette"
+        },
+        {
+          "index": 1,
+          "text": "robe"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "longue",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "This jersey is big.",
+      "targetText": "Ce pull est grand.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ce"
+        },
+        {
+          "index": 1,
+          "text": "pull"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "grand",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "This bag is big.",
+      "targetText": "Ce sac est grand.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ce"
+        },
+        {
+          "index": 1,
+          "text": "sac"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "grand",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "This belt is...",
+      "targetText": "Cette ceinture est...",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cette"
+        },
+        {
+          "index": 1,
+          "text": "ceinture"
+        },
+        {
+          "index": 2,
+          "text": "est",
+          "trailingPunct": "..."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "This hat is small.",
+      "targetText": "Ce chapeau est petit.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ce"
+        },
+        {
+          "index": 1,
+          "text": "chapeau"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "petit",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "The socks are short.",
+      "targetText": "Les chaussettes sont courtes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Les"
+        },
+        {
+          "index": 1,
+          "text": "chaussettes"
+        },
+        {
+          "index": 2,
+          "text": "sont"
+        },
+        {
+          "index": 3,
+          "text": "courtes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "But these shoes are new.",
+      "targetText": "Mais ces souliers sont neufs.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mais"
+        },
+        {
+          "index": 1,
+          "text": "ces"
+        },
+        {
+          "index": 2,
+          "text": "souliers"
+        },
+        {
+          "index": 3,
+          "text": "sont"
+        },
+        {
+          "index": 4,
+          "text": "neufs",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "... they fit well.",
+      "targetText": "... ils font bien.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ils",
+          "leadingPunct": "..."
+        },
+        {
+          "index": 1,
+          "text": "font"
+        },
+        {
+          "index": 2,
+          "text": "bien",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

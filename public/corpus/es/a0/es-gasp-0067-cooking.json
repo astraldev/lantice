@@ -1,0 +1,205 @@
+{
+  "id": "es-gasp-0067-cooking",
+  "language": "es",
+  "level": "A0",
+  "title": "Cocinando",
+  "sourceTitle": "Cooking",
+  "summary": "I peel the potatoes.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 31,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I peel the potatoes.",
+      "targetText": "Pelo las papas.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pelo"
+        },
+        {
+          "index": 1,
+          "text": "las"
+        },
+        {
+          "index": 2,
+          "text": "papas",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I chop a cabbage.",
+      "targetText": "Corto el repollo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Corto"
+        },
+        {
+          "index": 1,
+          "text": "el"
+        },
+        {
+          "index": 2,
+          "text": "repollo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I grate the carrots.",
+      "targetText": "Rallo las zanahorias.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Rallo"
+        },
+        {
+          "index": 1,
+          "text": "las"
+        },
+        {
+          "index": 2,
+          "text": "zanahorias",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I wash the beans.",
+      "targetText": "Lavo los frijoles.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lavo"
+        },
+        {
+          "index": 1,
+          "text": "los"
+        },
+        {
+          "index": 2,
+          "text": "frijoles",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I cut the butternut.",
+      "targetText": "Corto la calabaza.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Corto"
+        },
+        {
+          "index": 1,
+          "text": "la"
+        },
+        {
+          "index": 2,
+          "text": "calabaza",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I chop the spinach.",
+      "targetText": "Pico la espinaca.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pico"
+        },
+        {
+          "index": 1,
+          "text": "la"
+        },
+        {
+          "index": 2,
+          "text": "espinaca",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "My mom chops the onions.",
+      "targetText": "Mi mamá trocea las cebollas.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mi"
+        },
+        {
+          "index": 1,
+          "text": "mamá"
+        },
+        {
+          "index": 2,
+          "text": "trocea"
+        },
+        {
+          "index": 3,
+          "text": "las"
+        },
+        {
+          "index": 4,
+          "text": "cebollas",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Onions make me cry when they are chopped.",
+      "targetText": "Las cebollas me hacen llorar cuando las cortan.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Las"
+        },
+        {
+          "index": 1,
+          "text": "cebollas"
+        },
+        {
+          "index": 2,
+          "text": "me"
+        },
+        {
+          "index": 3,
+          "text": "hacen"
+        },
+        {
+          "index": 4,
+          "text": "llorar"
+        },
+        {
+          "index": 5,
+          "text": "cuando"
+        },
+        {
+          "index": 6,
+          "text": "las"
+        },
+        {
+          "index": 7,
+          "text": "cortan",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

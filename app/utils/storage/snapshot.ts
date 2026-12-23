@@ -2,7 +2,7 @@ import * as v from 'valibot'
 
 const text = v.pipe(v.string(), v.maxLength(2000))
 const amount = v.pipe(v.number(), v.finite(), v.minValue(0))
-const level = v.picklist(['A1', 'A2', 'B1', 'B2'])
+const level = v.picklist(['A0', 'A1', 'A2', 'B1', 'B2'])
 
 const preferencesSchema = v.object({
   /** Accents must be typed exactly. */

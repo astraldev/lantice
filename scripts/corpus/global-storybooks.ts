@@ -6,8 +6,8 @@ export interface GlobalStorybookPairOptions {
   storyNumber: string
   /** ISO 639-1 language code. */
   language: string
-  /** Folder of the language in the source repository. */
-  folder: string
+  /** Page that lists the translations. */
+  folderUrl: string
   /** Markdown file in the target language. */
   targetMarkdown: string
   /** Markdown file in English. */
@@ -16,14 +16,16 @@ export interface GlobalStorybookPairOptions {
 
 /** Collection name shown in credits. */
 export const STORYBOOKS_DATASET = 'Global Storybooks (African Storybook Project)'
-/** Repository that holds the translations. */
+/** Repository that holds most translations. */
 export const STORYBOOKS_URL = 'https://github.com/global-asp/global-asp'
 
+/** Longest page of a starter story, in English words. */
+const STARTER_PAGE_WORDS = 8
 const LICENSE_PATTERN = /^CC-BY(?:-NC)?(?:-[34]\.0)?$/
 
 /** Pair a Global Storybooks translation with its English original, page by page. */
 export function parseGlobalStorybookPair(options: GlobalStorybookPairOptions): Story | null {
-  const { storyNumber, language, folder } = options
+  const { storyNumber, language, folderUrl } = options
   const target = splitSections(options.targetMarkdown)
   const english = splitSections(options.englishMarkdown)
   if (target.length < 3 || target.length !== english.length) {
@@ -54,7 +56,7 @@ export function parseGlobalStorybookPair(options: GlobalStorybookPairOptions): S
     source: {
       dataset: STORYBOOKS_DATASET,
       license: readLicense(target.at(-1) ?? '', id),
-      attributionUrl: `${STORYBOOKS_URL}/tree/master/${folder}`,
+      attributionUrl: folderUrl,
     },
     pairs,
   })
@@ -62,10 +64,9 @@ export function parseGlobalStorybookPair(options: GlobalStorybookPairOptions): S
     return null
   }
 
-  const englishText = story.sentences.map((sentence) => sentence.sourceText).join(' ')
   return {
     ...story,
-    level: classifyLevel(englishText.split(/\s+/).length),
+    level: classifyLevel(story.sentences.map((sentence) => sentence.sourceText)),
     summary: story.sentences[0]?.sourceText ?? '',
   }
 }
@@ -95,7 +96,9 @@ function readLicense(details: string, storyId: string): string {
   return raw.endsWith('.0') ? raw : `${raw}-4.0`
 }
 
-function classifyLevel(englishWordCount: number): CefrLevel {
+function classifyLevel(englishPages: string[]): CefrLevel {
+  const pageLengths = englishPages.map((page) => page.split(/\s+/).length)
+  const englishWordCount = pageLengths.reduce((sum, length) => sum + length, 0)
   if (englishWordCount >= 400) {
     return 'B2'
   }
@@ -104,6 +107,9 @@ function classifyLevel(englishWordCount: number): CefrLevel {
   }
   if (englishWordCount >= 60) {
     return 'A2'
+  }
+  if (Math.max(...pageLengths) <= STARTER_PAGE_WORDS) {
+    return 'A0'
   }
   return 'A1'
 }

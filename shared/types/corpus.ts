@@ -1,5 +1,5 @@
-/** Supported CEFR proficiency levels. */
-export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2'
+/** CEFR levels, after an easier `A0` for first words. */
+export type CefrLevel = 'A0' | 'A1' | 'A2' | 'B1' | 'B2'
 
 /** ISO 639-1 code of a language that has stories. */
 export type LanguageCode = 'fr' | 'ja' | 'no' | 'es' | 'de' | 'ar'

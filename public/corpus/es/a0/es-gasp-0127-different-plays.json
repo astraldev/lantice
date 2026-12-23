@@ -1,0 +1,89 @@
+{
+  "id": "es-gasp-0127-different-plays",
+  "language": "es",
+  "level": "A0",
+  "title": "Juegos diferentes",
+  "sourceTitle": "Different Plays",
+  "summary": "Skipping",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 11,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Skipping",
+      "targetText": "Saltar la cuerda",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Saltar"
+        },
+        {
+          "index": 1,
+          "text": "la"
+        },
+        {
+          "index": 2,
+          "text": "cuerda"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Running",
+      "targetText": "Correr",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Correr"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Kicking the ball",
+      "targetText": "Dar una patada a la pelota",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dar"
+        },
+        {
+          "index": 1,
+          "text": "una"
+        },
+        {
+          "index": 2,
+          "text": "patada"
+        },
+        {
+          "index": 3,
+          "text": "a"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "pelota"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Jumping",
+      "targetText": "Saltar",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Saltar"
+        }
+      ]
+    }
+  ]
+}

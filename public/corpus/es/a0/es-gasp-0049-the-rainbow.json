@@ -1,0 +1,153 @@
+{
+  "id": "es-gasp-0049-the-rainbow",
+  "language": "es",
+  "level": "A0",
+  "title": "El arco iris",
+  "sourceTitle": "The Rainbow",
+  "summary": "It has many colours.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 22,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "It has many colours.",
+      "targetText": "Tiene muchos colores.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tiene"
+        },
+        {
+          "index": 1,
+          "text": "muchos"
+        },
+        {
+          "index": 2,
+          "text": "colores",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "They appear together.",
+      "targetText": "Aparecen juntos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Aparecen"
+        },
+        {
+          "index": 1,
+          "text": "juntos",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "You see orange.",
+      "targetText": "Puedes ver el anaranjado.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Puedes"
+        },
+        {
+          "index": 1,
+          "text": "ver"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "anaranjado",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "You see blue.",
+      "targetText": "Puedes ver el azul.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Puedes"
+        },
+        {
+          "index": 1,
+          "text": "ver"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "azul",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "You see red.",
+      "targetText": "Puedes ver el rojo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Puedes"
+        },
+        {
+          "index": 1,
+          "text": "ver"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "rojo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "The colours are so beautiful.",
+      "targetText": "Los colores son tan bonitos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Los"
+        },
+        {
+          "index": 1,
+          "text": "colores"
+        },
+        {
+          "index": 2,
+          "text": "son"
+        },
+        {
+          "index": 3,
+          "text": "tan"
+        },
+        {
+          "index": 4,
+          "text": "bonitos",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

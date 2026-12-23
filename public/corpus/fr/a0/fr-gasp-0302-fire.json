@@ -1,0 +1,211 @@
+{
+  "id": "fr-gasp-0302-fire",
+  "language": "fr",
+  "level": "A0",
+  "title": "Le feu",
+  "sourceTitle": "Fire",
+  "summary": "Look, fire!",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 32,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look, fire!",
+      "targetText": "Regardez, le feu !",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Regardez",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "le"
+        },
+        {
+          "index": 2,
+          "text": "feu",
+          "trailingPunct": " !"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Fire burns.",
+      "targetText": "Le feu brûle.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "feu"
+        },
+        {
+          "index": 2,
+          "text": "brûle",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Fire cooks.",
+      "targetText": "Le feu cuit.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "feu"
+        },
+        {
+          "index": 2,
+          "text": "cuit",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Fire gives warmth.",
+      "targetText": "Le feu donne de la chaleur.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "feu"
+        },
+        {
+          "index": 2,
+          "text": "donne"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "chaleur",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Fire gives light.",
+      "targetText": "Le feu donne de la lumière.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "feu"
+        },
+        {
+          "index": 2,
+          "text": "donne"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "lumière",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Look, fire!",
+      "targetText": "Regardez, le feu !",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Regardez",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "le"
+        },
+        {
+          "index": 2,
+          "text": "feu",
+          "trailingPunct": " !"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Fire is wonderful.",
+      "targetText": "Le feu est merveilleux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "feu"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "merveilleux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "And it is powerful.",
+      "targetText": "Et il est puissant.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Et"
+        },
+        {
+          "index": 1,
+          "text": "il"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "puissant",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

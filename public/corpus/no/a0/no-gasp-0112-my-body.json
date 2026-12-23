@@ -1,0 +1,257 @@
+{
+  "id": "no-gasp-0112-my-body",
+  "language": "no",
+  "level": "A0",
+  "title": "Kroppen min",
+  "sourceTitle": "My body",
+  "summary": "I can run with it.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 44,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I can run with it.",
+      "targetText": "Jeg kan løpe med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "løpe"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I can jump with it.",
+      "targetText": "Jeg kan hoppe med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "hoppe"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I can dance with it.",
+      "targetText": "Jeg kan danse med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "danse"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I can swim with it.",
+      "targetText": "Jeg kan svømme med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "svømme"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I can skip with it.",
+      "targetText": "Jeg kan hoppe tau med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "hoppe"
+        },
+        {
+          "index": 3,
+          "text": "tau"
+        },
+        {
+          "index": 4,
+          "text": "med"
+        },
+        {
+          "index": 5,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I can kick with it.",
+      "targetText": "Jeg kan sparke med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "sparke"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "I can escape with it.",
+      "targetText": "Jeg kan stikke av med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "stikke"
+        },
+        {
+          "index": 3,
+          "text": "av"
+        },
+        {
+          "index": 4,
+          "text": "med"
+        },
+        {
+          "index": 5,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "But I can never fly with it.",
+      "targetText": "Men jeg kan aldri fly med den.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Men"
+        },
+        {
+          "index": 1,
+          "text": "jeg"
+        },
+        {
+          "index": 2,
+          "text": "kan"
+        },
+        {
+          "index": 3,
+          "text": "aldri"
+        },
+        {
+          "index": 4,
+          "text": "fly"
+        },
+        {
+          "index": 5,
+          "text": "med"
+        },
+        {
+          "index": 6,
+          "text": "den",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

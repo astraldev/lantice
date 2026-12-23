@@ -1,65 +1,5 @@
 [
   {
-    "id": "ar-gasp-0002-look-at-the-animals",
-    "language": "ar",
-    "level": "A1",
-    "title": "انظر إلى الحيونات",
-    "summary": "Look at the animals.",
-    "dir": "rtl",
-    "wordCount": 20,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0003-school-clothes",
-    "language": "ar",
-    "level": "A1",
-    "title": "ملابس المدرسة",
-    "summary": "This dress is long.",
-    "dir": "rtl",
-    "wordCount": 25,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0008-what-are-you-doing",
-    "language": "ar",
-    "level": "A1",
-    "title": "ماذا تفعل؟",
-    "summary": "I am singing.",
-    "dir": "rtl",
-    "wordCount": 17,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0009-where-is-my-cat",
-    "language": "ar",
-    "level": "A1",
-    "title": "أين قطتي؟",
-    "summary": "Where is my cat?",
-    "dir": "rtl",
-    "wordCount": 29,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0030-feelings",
-    "language": "ar",
-    "level": "A1",
-    "title": "المشاعر",
-    "summary": "My heart feels a lot of things.",
-    "dir": "rtl",
-    "wordCount": 36,
-    "sentenceCount": 5
-  },
-  {
-    "id": "ar-gasp-0067-cooking",
-    "language": "ar",
-    "level": "A1",
-    "title": "الطبخ",
-    "summary": "I peel the potatoes.",
-    "dir": "rtl",
-    "wordCount": 26,
-    "sentenceCount": 8
-  },
-  {
     "id": "ar-gasp-0087-i-like-to-read",
     "language": "ar",
     "level": "A1",
@@ -67,26 +7,6 @@
     "summary": "I like to read.",
     "dir": "rtl",
     "wordCount": 21,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0112-my-body",
-    "language": "ar",
-    "level": "A1",
-    "title": "جسدي",
-    "summary": "I can run with it.",
-    "dir": "rtl",
-    "wordCount": 33,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0120-hair",
-    "language": "ar",
-    "level": "A1",
-    "title": "الشعر",
-    "summary": "Thuli has short hair.",
-    "dir": "rtl",
-    "wordCount": 27,
     "sentenceCount": 8
   },
   {
@@ -110,43 +30,13 @@
     "sentenceCount": 5
   },
   {
-    "id": "ar-gasp-0231-weather-book",
+    "id": "ar-gasp-0030-feelings",
     "language": "ar",
     "level": "A1",
-    "title": "كتاب الطقس",
-    "summary": "It is dry.",
+    "title": "المشاعر",
+    "summary": "My heart feels a lot of things.",
     "dir": "rtl",
-    "wordCount": 18,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0253-my-picture-book",
-    "language": "ar",
-    "level": "A1",
-    "title": "قصتي المصورة",
-    "summary": "A girl",
-    "dir": "rtl",
-    "wordCount": 4,
-    "sentenceCount": 4
-  },
-  {
-    "id": "ar-gasp-0271-two",
-    "language": "ar",
-    "level": "A1",
-    "title": "اثنان",
-    "summary": "Two little hands to hold.",
-    "dir": "rtl",
-    "wordCount": 21,
+    "wordCount": 36,
     "sentenceCount": 5
-  },
-  {
-    "id": "ar-gasp-0302-fire",
-    "language": "ar",
-    "level": "A1",
-    "title": "النار",
-    "summary": "Look, fire!",
-    "dir": "rtl",
-    "wordCount": 23,
-    "sentenceCount": 8
   }
 ]

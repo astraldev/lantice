@@ -1,0 +1,264 @@
+{
+  "id": "fr-gasp-0030-feelings",
+  "language": "fr",
+  "level": "A1",
+  "title": "Les sentiments",
+  "sourceTitle": "Feelings",
+  "summary": "My heart feels a lot of things.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 51,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "My heart feels a lot of things.",
+      "targetText": "Mon cœur ressent beaucoup de choses.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mon"
+        },
+        {
+          "index": 1,
+          "text": "cœur"
+        },
+        {
+          "index": 2,
+          "text": "ressent"
+        },
+        {
+          "index": 3,
+          "text": "beaucoup"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "choses",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I feel happy when my granny tells us stories in the evening.",
+      "targetText": "Je suis contente quand ma grand-mère nous raconte des histoires le soir.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "suis"
+        },
+        {
+          "index": 2,
+          "text": "contente"
+        },
+        {
+          "index": 3,
+          "text": "quand"
+        },
+        {
+          "index": 4,
+          "text": "ma"
+        },
+        {
+          "index": 5,
+          "text": "grand-mère"
+        },
+        {
+          "index": 6,
+          "text": "nous"
+        },
+        {
+          "index": 7,
+          "text": "raconte"
+        },
+        {
+          "index": 8,
+          "text": "des"
+        },
+        {
+          "index": 9,
+          "text": "histoires"
+        },
+        {
+          "index": 10,
+          "text": "le"
+        },
+        {
+          "index": 11,
+          "text": "soir",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I feel silly when I play with my friend.",
+      "targetText": "Je me sens ridicule quand je joue avec mon amie.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "me"
+        },
+        {
+          "index": 2,
+          "text": "sens"
+        },
+        {
+          "index": 3,
+          "text": "ridicule"
+        },
+        {
+          "index": 4,
+          "text": "quand"
+        },
+        {
+          "index": 5,
+          "text": "je"
+        },
+        {
+          "index": 6,
+          "text": "joue"
+        },
+        {
+          "index": 7,
+          "text": "avec"
+        },
+        {
+          "index": 8,
+          "text": "mon"
+        },
+        {
+          "index": 9,
+          "text": "amie",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I feel bad when my dad says he does not have money.",
+      "targetText": "Je me sens mal quand mon père dit qu'il n'a pas d'argent.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "me"
+        },
+        {
+          "index": 2,
+          "text": "sens"
+        },
+        {
+          "index": 3,
+          "text": "mal"
+        },
+        {
+          "index": 4,
+          "text": "quand"
+        },
+        {
+          "index": 5,
+          "text": "mon"
+        },
+        {
+          "index": 6,
+          "text": "père"
+        },
+        {
+          "index": 7,
+          "text": "dit"
+        },
+        {
+          "index": 8,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 9,
+          "text": "a",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 10,
+          "text": "pas"
+        },
+        {
+          "index": 11,
+          "text": "argent",
+          "leadingPunct": "d'",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I feel loved when my mom gives me a hug.",
+      "targetText": "Je me sens aimée quand ma mère me donne un câlin.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "me"
+        },
+        {
+          "index": 2,
+          "text": "sens"
+        },
+        {
+          "index": 3,
+          "text": "aimée"
+        },
+        {
+          "index": 4,
+          "text": "quand"
+        },
+        {
+          "index": 5,
+          "text": "ma"
+        },
+        {
+          "index": 6,
+          "text": "mère"
+        },
+        {
+          "index": 7,
+          "text": "me"
+        },
+        {
+          "index": 8,
+          "text": "donne"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "câlin",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

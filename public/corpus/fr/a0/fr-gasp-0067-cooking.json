@@ -1,0 +1,242 @@
+{
+  "id": "fr-gasp-0067-cooking",
+  "language": "fr",
+  "level": "A0",
+  "title": "Cuisiner",
+  "sourceTitle": "Cooking",
+  "summary": "I peel the potatoes.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 40,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I peel the potatoes.",
+      "targetText": "Je pèle les pommes de terre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "pèle"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "pommes"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "terre",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I chop a cabbage.",
+      "targetText": "J'émince un chou.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "émince",
+          "leadingPunct": "J'"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "chou",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I grate the carrots.",
+      "targetText": "Je râpe les carottes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "râpe"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "carottes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I wash the beans.",
+      "targetText": "Je lave les fèves.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "lave"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "fèves",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I cut the butternut.",
+      "targetText": "Je coupe la courge musquée.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "coupe"
+        },
+        {
+          "index": 2,
+          "text": "la"
+        },
+        {
+          "index": 3,
+          "text": "courge"
+        },
+        {
+          "index": 4,
+          "text": "musquée",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I chop the spinach.",
+      "targetText": "Je hache les épinards.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "hache"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "épinards",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "My mom chops the onions.",
+      "targetText": "Ma mère hache les oignons.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ma"
+        },
+        {
+          "index": 1,
+          "text": "mère"
+        },
+        {
+          "index": 2,
+          "text": "hache"
+        },
+        {
+          "index": 3,
+          "text": "les"
+        },
+        {
+          "index": 4,
+          "text": "oignons",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Onions make me cry when they are chopped.",
+      "targetText": "Les oignons me font pleurer quand ils sont hachés.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Les"
+        },
+        {
+          "index": 1,
+          "text": "oignons"
+        },
+        {
+          "index": 2,
+          "text": "me"
+        },
+        {
+          "index": 3,
+          "text": "font"
+        },
+        {
+          "index": 4,
+          "text": "pleurer"
+        },
+        {
+          "index": 5,
+          "text": "quand"
+        },
+        {
+          "index": 6,
+          "text": "ils"
+        },
+        {
+          "index": 7,
+          "text": "sont"
+        },
+        {
+          "index": 8,
+          "text": "hachés",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

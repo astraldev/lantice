@@ -1,0 +1,194 @@
+{
+  "id": "no-gasp-0002-look-at-the-animals",
+  "language": "no",
+  "level": "A0",
+  "title": "Se på dyrene",
+  "sourceTitle": "Look at the animals",
+  "summary": "Look at the animals.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 26,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look at the animals.",
+      "targetText": "Se på dyrene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Se"
+        },
+        {
+          "index": 1,
+          "text": "på"
+        },
+        {
+          "index": 2,
+          "text": "dyrene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The cow says, \"Moo.\"",
+      "targetText": "Kua sier «mø».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Kua"
+        },
+        {
+          "index": 1,
+          "text": "sier"
+        },
+        {
+          "index": 2,
+          "text": "mø",
+          "leadingPunct": "«",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The goat says, \"Meh, meh.\"",
+      "targetText": "Geita sier «mæ, mæ».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Geita"
+        },
+        {
+          "index": 1,
+          "text": "sier"
+        },
+        {
+          "index": 2,
+          "text": "mæ",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "mæ",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "The horse says, \"Neigh.\"",
+      "targetText": "Hesten sier «vrinsk».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hesten"
+        },
+        {
+          "index": 1,
+          "text": "sier"
+        },
+        {
+          "index": 2,
+          "text": "vrinsk",
+          "leadingPunct": "«",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "The pig says, \"Grunt.\"",
+      "targetText": "Grisen sier «nøff».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Grisen"
+        },
+        {
+          "index": 1,
+          "text": "sier"
+        },
+        {
+          "index": 2,
+          "text": "nøff",
+          "leadingPunct": "«",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "The chicken says, \"Cluck.\"",
+      "targetText": "Høna sier «klukk, klukk».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Høna"
+        },
+        {
+          "index": 1,
+          "text": "sier"
+        },
+        {
+          "index": 2,
+          "text": "klukk",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "klukk",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "The dog says, \"Woof.\"",
+      "targetText": "Hunden sier «voff».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hunden"
+        },
+        {
+          "index": 1,
+          "text": "sier"
+        },
+        {
+          "index": 2,
+          "text": "voff",
+          "leadingPunct": "«",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "The farmer says, \"Shhh!\"",
+      "targetText": "Bonden sier «hysj!»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Bonden"
+        },
+        {
+          "index": 1,
+          "text": "sier"
+        },
+        {
+          "index": 2,
+          "text": "hysj",
+          "leadingPunct": "«",
+          "trailingPunct": "!»"
+        }
+      ]
+    }
+  ]
+}

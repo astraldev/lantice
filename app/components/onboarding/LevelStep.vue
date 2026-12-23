@@ -25,7 +25,7 @@ function pick(level: CefrLevel) {
 </script>
 
 <template>
-  <ul class="grid gap-3 sm:grid-cols-2">
+  <ul class="flex flex-col gap-3">
     <li v-for="item in levels" :key="item.code">
       <UiChoiceCard
         :is-selected="item.code === courseStore.course.level"

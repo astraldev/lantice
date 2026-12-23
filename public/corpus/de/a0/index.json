@@ -1,0 +1,122 @@
+[
+  {
+    "id": "de-gasp-0253-my-picture-book",
+    "language": "de",
+    "level": "A0",
+    "title": "Mein Bilderbuch",
+    "summary": "A girl",
+    "dir": "ltr",
+    "wordCount": 8,
+    "sentenceCount": 4
+  },
+  {
+    "id": "de-gasp-0008-what-are-you-doing",
+    "language": "de",
+    "level": "A0",
+    "title": "Was tust du?",
+    "summary": "I am singing.",
+    "dir": "ltr",
+    "wordCount": 19,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0302-fire",
+    "language": "de",
+    "level": "A0",
+    "title": "Feuer",
+    "summary": "Look, fire!",
+    "dir": "ltr",
+    "wordCount": 22,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0231-weather-book",
+    "language": "de",
+    "level": "A0",
+    "title": "Wetterbuch",
+    "summary": "It is dry.",
+    "dir": "ltr",
+    "wordCount": 24,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0003-school-clothes",
+    "language": "de",
+    "level": "A0",
+    "title": "Schulkleidung",
+    "summary": "This dress is long.",
+    "dir": "ltr",
+    "wordCount": 31,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0067-cooking",
+    "language": "de",
+    "level": "A0",
+    "title": "Kochen",
+    "summary": "I peel the potatoes.",
+    "dir": "ltr",
+    "wordCount": 35,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0215-breakfast",
+    "language": "de",
+    "level": "A0",
+    "title": "Frühstück",
+    "summary": "Dad loves porridge.",
+    "dir": "ltr",
+    "wordCount": 36,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0009-where-is-my-cat",
+    "language": "de",
+    "level": "A0",
+    "title": "Wo ist meine Katze?",
+    "summary": "Where is my cat?",
+    "dir": "ltr",
+    "wordCount": 37,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0120-hair",
+    "language": "de",
+    "level": "A0",
+    "title": "Haare",
+    "summary": "Thuli has short hair.",
+    "dir": "ltr",
+    "wordCount": 37,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0002-look-at-the-animals",
+    "language": "de",
+    "level": "A0",
+    "title": "Sieh Dir die Tiere an!",
+    "summary": "Look at the animals.",
+    "dir": "ltr",
+    "wordCount": 38,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0271-two",
+    "language": "de",
+    "level": "A0",
+    "title": "Zwei",
+    "summary": "Two little hands to hold.",
+    "dir": "ltr",
+    "wordCount": 26,
+    "sentenceCount": 5
+  },
+  {
+    "id": "de-gasp-0112-my-body",
+    "language": "de",
+    "level": "A0",
+    "title": "Mein Körper",
+    "summary": "I can run with it.",
+    "dir": "ltr",
+    "wordCount": 42,
+    "sentenceCount": 8
+  }
+]

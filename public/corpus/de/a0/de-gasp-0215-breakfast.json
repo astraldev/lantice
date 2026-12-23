@@ -1,0 +1,226 @@
+{
+  "id": "de-gasp-0215-breakfast",
+  "language": "de",
+  "level": "A0",
+  "title": "Frühstück",
+  "sourceTitle": "Breakfast",
+  "summary": "Dad loves porridge.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 36,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Dad loves porridge.",
+      "targetText": "Papa isst gerne Brei.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Papa"
+        },
+        {
+          "index": 1,
+          "text": "isst"
+        },
+        {
+          "index": 2,
+          "text": "gerne"
+        },
+        {
+          "index": 3,
+          "text": "Brei",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I love cornflakes.",
+      "targetText": "Ich esse gerne Cornflakes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "esse"
+        },
+        {
+          "index": 2,
+          "text": "gerne"
+        },
+        {
+          "index": 3,
+          "text": "Cornflakes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Dad loves coffee.",
+      "targetText": "Papa trinkt gerne Kaffee.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Papa"
+        },
+        {
+          "index": 1,
+          "text": "trinkt"
+        },
+        {
+          "index": 2,
+          "text": "gerne"
+        },
+        {
+          "index": 3,
+          "text": "Kaffee",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I love milk.",
+      "targetText": "Ich trinke gerne Milch.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "trinke"
+        },
+        {
+          "index": 2,
+          "text": "gerne"
+        },
+        {
+          "index": 3,
+          "text": "Milch",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Dad loves apples.",
+      "targetText": "Papa mag Äpfel.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Papa"
+        },
+        {
+          "index": 1,
+          "text": "mag"
+        },
+        {
+          "index": 2,
+          "text": "Äpfel",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I love oranges.",
+      "targetText": "Ich mag Orangen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "mag"
+        },
+        {
+          "index": 2,
+          "text": "Orangen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Dad loves bread. I love toasted bread.",
+      "targetText": "Papa isst gerne Brot. Ich esse gerne getoastetes Brot.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Papa"
+        },
+        {
+          "index": 1,
+          "text": "isst"
+        },
+        {
+          "index": 2,
+          "text": "gerne"
+        },
+        {
+          "index": 3,
+          "text": "Brot",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Ich"
+        },
+        {
+          "index": 5,
+          "text": "esse"
+        },
+        {
+          "index": 6,
+          "text": "gerne"
+        },
+        {
+          "index": 7,
+          "text": "getoastetes"
+        },
+        {
+          "index": 8,
+          "text": "Brot",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "We both love fat cakes (vetkoek).",
+      "targetText": "Wir essen beide gerne Kuchen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Wir"
+        },
+        {
+          "index": 1,
+          "text": "essen"
+        },
+        {
+          "index": 2,
+          "text": "beide"
+        },
+        {
+          "index": 3,
+          "text": "gerne"
+        },
+        {
+          "index": 4,
+          "text": "Kuchen",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

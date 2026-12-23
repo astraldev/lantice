@@ -1,35 +1,5 @@
 [
   {
-    "id": "de-das-abendessen-mit-freunden",
-    "language": "de",
-    "level": "B2",
-    "title": "Das Abendessen mit Freunden",
-    "summary": "A dinner between old friends turns tense when dietary choices reveal deeper life divides — and a simmering disagreement finally surfaces.",
-    "dir": "ltr",
-    "wordCount": 530,
-    "sentenceCount": 12
-  },
-  {
-    "id": "de-das-dorf-im-schwarzwald",
-    "language": "de",
-    "level": "B2",
-    "title": "Das Dorf im Schwarzwald",
-    "summary": "A historian discovers that an annual village festival commemorates an event the town would prefer to keep buried — and must decide whether to reveal the truth.",
-    "dir": "ltr",
-    "wordCount": 556,
-    "sentenceCount": 12
-  },
-  {
-    "id": "de-der-kunstmarkt",
-    "language": "de",
-    "level": "B2",
-    "title": "Der Kunstmarkt",
-    "summary": "A young artist's work catches fire on social media, but the gallery owner questions its originality — and a deeper conflict about art and commerce unfolds.",
-    "dir": "ltr",
-    "wordCount": 540,
-    "sentenceCount": 12
-  },
-  {
     "id": "de-der-testtag",
     "language": "de",
     "level": "B2",
@@ -57,6 +27,36 @@
     "summary": "A missed train connection forces a consultant to navigate Hamburg's hidden corners, and what starts as a disaster becomes an unexpected lesson in patience.",
     "dir": "ltr",
     "wordCount": 472,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-das-abendessen-mit-freunden",
+    "language": "de",
+    "level": "B2",
+    "title": "Das Abendessen mit Freunden",
+    "summary": "A dinner between old friends turns tense when dietary choices reveal deeper life divides — and a simmering disagreement finally surfaces.",
+    "dir": "ltr",
+    "wordCount": 530,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-der-kunstmarkt",
+    "language": "de",
+    "level": "B2",
+    "title": "Der Kunstmarkt",
+    "summary": "A young artist's work catches fire on social media, but the gallery owner questions its originality — and a deeper conflict about art and commerce unfolds.",
+    "dir": "ltr",
+    "wordCount": 540,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-das-dorf-im-schwarzwald",
+    "language": "de",
+    "level": "B2",
+    "title": "Das Dorf im Schwarzwald",
+    "summary": "A historian discovers that an annual village festival commemorates an event the town would prefer to keep buried — and must decide whether to reveal the truth.",
+    "dir": "ltr",
+    "wordCount": 556,
     "sentenceCount": 12
   }
 ]

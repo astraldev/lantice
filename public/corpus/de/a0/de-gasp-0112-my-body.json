@@ -1,0 +1,249 @@
+{
+  "id": "de-gasp-0112-my-body",
+  "language": "de",
+  "level": "A0",
+  "title": "Mein Körper",
+  "sourceTitle": "My body",
+  "summary": "I can run with it.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 42,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I can run with it.",
+      "targetText": "Ich kann mit ihm laufen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "kann"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "laufen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I can jump with it.",
+      "targetText": "Ich kann mit ihm springen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "kann"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "springen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I can dance with it.",
+      "targetText": "Ich kann mit ihm tanzen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "kann"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "tanzen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I can swim with it.",
+      "targetText": "Ich kann mit ihm schwimmen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "kann"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "schwimmen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I can skip with it.",
+      "targetText": "Ich kann mit ihm hüpfen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "kann"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "hüpfen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I can kick with it.",
+      "targetText": "Ich kann mit ihm schießen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "kann"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "schießen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "I can escape with it.",
+      "targetText": "Ich kann mit ihm weglaufen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "kann"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "weglaufen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "But I can never fly with it.",
+      "targetText": "Aber ich kann niemals mit ihm fliegen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Aber"
+        },
+        {
+          "index": 1,
+          "text": "ich"
+        },
+        {
+          "index": 2,
+          "text": "kann"
+        },
+        {
+          "index": 3,
+          "text": "niemals"
+        },
+        {
+          "index": 4,
+          "text": "mit"
+        },
+        {
+          "index": 5,
+          "text": "ihm"
+        },
+        {
+          "index": 6,
+          "text": "fliegen",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

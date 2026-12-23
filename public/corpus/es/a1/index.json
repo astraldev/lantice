@@ -1,12 +1,52 @@
 [
   {
-    "id": "es-el-cafe-de-la-manana",
+    "id": "es-gasp-0129-lazy-little-brother",
     "language": "es",
     "level": "A1",
-    "title": "El Café de la Mañana",
-    "summary": "María’s seven-o’clock coffee, toast with jam, and open window turn an ordinary morning into a small ritual before work.",
+    "title": "El hermanito perezoso",
+    "summary": "I wake up and make fire.",
     "dir": "ltr",
-    "wordCount": 114,
+    "wordCount": 33,
+    "sentenceCount": 7
+  },
+  {
+    "id": "es-gasp-0087-i-like-to-read",
+    "language": "es",
+    "level": "A1",
+    "title": "¡Me gusta leer!",
+    "summary": "I like to read.",
+    "dir": "ltr",
+    "wordCount": 42,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0156-the-hungry-crocodile",
+    "language": "es",
+    "level": "A1",
+    "title": "El cocodrilo hambriento",
+    "summary": "Once there was a very hungry crocodile.",
+    "dir": "ltr",
+    "wordCount": 41,
+    "sentenceCount": 5
+  },
+  {
+    "id": "es-gasp-0030-feelings",
+    "language": "es",
+    "level": "A1",
+    "title": "Sentimientos",
+    "summary": "My heart feels a lot of things.",
+    "dir": "ltr",
+    "wordCount": 47,
+    "sentenceCount": 5
+  },
+  {
+    "id": "es-mi-nuevo-vecino",
+    "language": "es",
+    "level": "A1",
+    "title": "Mi Nuevo Vecino",
+    "summary": "Carlos arrives with moving boxes and a curious green-eyed cat; Ana’s help turns an apartment hallway into the start of a friendship.",
+    "dir": "ltr",
+    "wordCount": 90,
     "sentenceCount": 8
   },
   {
@@ -20,6 +60,26 @@
     "sentenceCount": 8
   },
   {
+    "id": "es-una-llamada-a-mama",
+    "language": "es",
+    "level": "A1",
+    "title": "Una llamada a mamá",
+    "summary": "After a tiring day, a short call from his mother gives Marcos the energy to make dinner.",
+    "dir": "ltr",
+    "wordCount": 101,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-el-cafe-de-la-manana",
+    "language": "es",
+    "level": "A1",
+    "title": "El Café de la Mañana",
+    "summary": "María’s seven-o’clock coffee, toast with jam, and open window turn an ordinary morning into a small ritual before work.",
+    "dir": "ltr",
+    "wordCount": 114,
+    "sentenceCount": 8
+  },
+  {
     "id": "es-el-parque",
     "language": "es",
     "level": "A1",
@@ -27,6 +87,16 @@
     "summary": "While Sofía reads on a park bench, Max finds new playmates—and a young visitor who wants to pet him.",
     "dir": "ltr",
     "wordCount": 114,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-la-cena",
+    "language": "es",
+    "level": "A1",
+    "title": "La Cena",
+    "summary": "Grandmother’s seafood paella brings the Rodríguez family to a table set with crystal glasses and stories from the day.",
+    "dir": "ltr",
+    "wordCount": 118,
     "sentenceCount": 8
   },
   {
@@ -40,33 +110,13 @@
     "sentenceCount": 6
   },
   {
-    "id": "es-la-cena",
+    "id": "es-gasp-0341-antoni-ke-bo-mang-bale",
     "language": "es",
     "level": "A1",
-    "title": "La Cena",
-    "summary": "Grandmother’s seafood paella brings the Rodríguez family to a table set with crystal glasses and stories from the day.",
+    "title": "Antoni ke bo mang bale",
+    "summary": "Antoni, who is that? Antoni, that's Lettia Antoni, what is she doing? Antoni, she is skipping. One! Mamlenze mamlenze Two! Mamlenze mamleze Three! You're out!",
     "dir": "ltr",
-    "wordCount": 118,
-    "sentenceCount": 8
-  },
-  {
-    "id": "es-mi-nuevo-vecino",
-    "language": "es",
-    "level": "A1",
-    "title": "Mi Nuevo Vecino",
-    "summary": "Carlos arrives with moving boxes and a curious green-eyed cat; Ana’s help turns an apartment hallway into the start of a friendship.",
-    "dir": "ltr",
-    "wordCount": 90,
-    "sentenceCount": 8
-  },
-  {
-    "id": "es-una-llamada-a-mama",
-    "language": "es",
-    "level": "A1",
-    "title": "Una llamada a mamá",
-    "summary": "After a tiring day, a short call from his mother gives Marcos the energy to make dinner.",
-    "dir": "ltr",
-    "wordCount": 101,
-    "sentenceCount": 8
+    "wordCount": 25,
+    "sentenceCount": 1
   }
 ]

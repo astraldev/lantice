@@ -1,0 +1,81 @@
+{
+  "id": "ja-gasp-0127-different-plays",
+  "language": "ja",
+  "level": "A0",
+  "title": "遊びの動作",
+  "sourceTitle": "Different Plays",
+  "summary": "Skipping",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 8,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Skipping",
+      "targetText": "縄跳びをする。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "縄跳び"
+        },
+        {
+          "index": 1,
+          "text": "を"
+        },
+        {
+          "index": 2,
+          "text": "する",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Running",
+      "targetText": "走る。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "走る",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Kicking the ball",
+      "targetText": "ボールを蹴る。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ボール"
+        },
+        {
+          "index": 1,
+          "text": "を"
+        },
+        {
+          "index": 2,
+          "text": "蹴る",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Jumping",
+      "targetText": "跳ぶ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "跳ぶ",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ]
+}

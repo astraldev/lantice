@@ -6,7 +6,7 @@ import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
 import { downloadTemplate } from 'giget'
 
-import type { Story } from '../shared/types/corpus.ts'
+import type { CefrLevel, Story } from '../shared/types/corpus.ts'
 import { buildManifest, summarizeStory } from './corpus/build-manifest.ts'
 import { parseGlobalStorybookPair } from './corpus/global-storybooks.ts'
 import { MELOLINGUA_SOURCE, parseMeloLinguaStories } from './corpus/melo-lingua.ts'
@@ -14,10 +14,16 @@ import { buildWordIndex } from './corpus/word-index.ts'
 
 const MELOLINGUA_URL = `${MELOLINGUA_SOURCE.attributionUrl}/resolve/main/stories.json`
 const STORYBOOK_FOLDERS = [
-  { language: 'ja', folder: 'ja' },
-  { language: 'no', folder: 'nb' },
-  { language: 'ar', folder: 'ar' },
+  { language: 'ja', repository: 'global-asp', folder: 'ja' },
+  { language: 'no', repository: 'global-asp', folder: 'nb' },
+  { language: 'ar', repository: 'global-asp', folder: 'ar' },
+  { language: 'es', repository: 'global-asp', folder: 'es' },
+  { language: 'de', repository: 'global-asp', folder: 'de' },
+  { language: 'fr', repository: 'sbc-source', folder: 'fr' },
 ]
+/** Harder levels already have graded stories in these languages. */
+const EASY_ONLY_LANGUAGES = new Set(['es', 'de', 'fr'])
+const EASY_LEVELS = new Set<CefrLevel>(['A0', 'A1'])
 
 async function loadMeloLingua(): Promise<Story[]> {
   const response = await fetch(MELOLINGUA_URL)
@@ -30,17 +36,24 @@ async function loadMeloLingua(): Promise<Story[]> {
 async function loadStorybooks(): Promise<Story[]> {
   const root = await mkdtemp(join(tmpdir(), 'language-practice-'))
   try {
-    const [translations, english] = await Promise.all([
-      downloadTemplate('github:global-asp/global-asp#master', { dir: join(root, 'target') }),
-      downloadTemplate('github:global-asp/asp-source/en#master', { dir: join(root, 'en') }),
-    ])
+    const repositories = ['global-asp', 'asp-source', 'sbc-source']
+    await Promise.all(
+      repositories.map((name) =>
+        downloadTemplate(`github:global-asp/${name}#master`, { dir: join(root, name) }),
+      ),
+    )
+    const englishFolder = join(root, 'asp-source', 'en')
     const englishFiles = new Map(
-      (await readdir(english.dir)).map((name) => [name.slice(0, 4), join(english.dir, name)]),
+      (await readdir(englishFolder)).map((name) => [
+        name.slice(0, 4),
+        join(englishFolder, name),
+      ]),
     )
 
-    const stories: Story[] = []
-    for (const { language, folder } of STORYBOOK_FOLDERS) {
-      const names = await readdir(join(translations.dir, folder))
+    const stories = new Map<string, Story>()
+    for (const { language, repository, folder } of STORYBOOK_FOLDERS) {
+      const path = join(root, repository, folder)
+      const names = await readdir(path)
       for (const name of names.filter((item) => /^\d{4}_.*\.md$/.test(item)).toSorted()) {
         const storyNumber = name.slice(0, 4)
         const englishFile = englishFiles.get(storyNumber)
@@ -50,19 +63,27 @@ async function loadStorybooks(): Promise<Story[]> {
         const story = parseGlobalStorybookPair({
           storyNumber,
           language,
-          folder,
-          targetMarkdown: await readFile(join(translations.dir, folder, name), 'utf8'),
+          folderUrl: `https://github.com/global-asp/${repository}/tree/master/${folder}`,
+          targetMarkdown: await readFile(join(path, name), 'utf8'),
           englishMarkdown: await readFile(englishFile, 'utf8'),
         })
-        if (story) {
-          stories.push(story)
+        const isWanted =
+          story && (EASY_LEVELS.has(story.level) || !EASY_ONLY_LANGUAGES.has(language))
+        // A few stories have two translations, and the first one is kept.
+        if (isWanted && !stories.has(story.id)) {
+          stories.set(story.id, story)
         }
       }
     }
-    return stories
+    return [...stories.values()]
   } finally {
     await rm(root, { recursive: true, force: true })
   }
+}
+
+/** Average words in a sentence. Lists start with the easiest story. */
+function measureSentence(story: Story): number {
+  return story.wordCount / story.sentences.length
 }
 
 async function writeJson(path: string, payload: unknown, indent = 2): Promise<void> {
@@ -82,7 +103,7 @@ const main = defineCommand({
     const out = resolve(args.out)
     const stories = (await Promise.all([loadMeloLingua(), loadStorybooks()]))
       .flat()
-      .toSorted((a, b) => a.id.localeCompare(b.id))
+      .toSorted((a, b) => measureSentence(a) - measureSentence(b) || a.id.localeCompare(b.id))
     const manifest = buildManifest(stories)
 
     await rm(out, { recursive: true, force: true })

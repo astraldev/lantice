@@ -1,0 +1,161 @@
+{
+  "id": "es-gasp-0231-weather-book",
+  "language": "es",
+  "level": "A0",
+  "title": "El libro del clima",
+  "sourceTitle": "Weather book",
+  "summary": "It is dry.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 20,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "It is dry.",
+      "targetText": "Está seco.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "seco",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The sun is hot.",
+      "targetText": "El sol es caliente.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "sol"
+        },
+        {
+          "index": 2,
+          "text": "es"
+        },
+        {
+          "index": 3,
+          "text": "caliente",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "It is windy.",
+      "targetText": "Hay viento.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hay"
+        },
+        {
+          "index": 1,
+          "text": "viento",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "It is cloudy.",
+      "targetText": "Está nublado.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "nublado",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "It is cold.",
+      "targetText": "Hace frío.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hace"
+        },
+        {
+          "index": 1,
+          "text": "frío",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "It is raining.",
+      "targetText": "Está lloviendo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "lloviendo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "There is thunder.",
+      "targetText": "Hay truenos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hay"
+        },
+        {
+          "index": 1,
+          "text": "truenos",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "I see a rainbow.",
+      "targetText": "Veo un arco iris.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Veo"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "arco"
+        },
+        {
+          "index": 3,
+          "text": "iris",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

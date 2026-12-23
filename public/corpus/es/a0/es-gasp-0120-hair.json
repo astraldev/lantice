@@ -1,0 +1,265 @@
+{
+  "id": "es-gasp-0120-hair",
+  "language": "es",
+  "level": "A0",
+  "title": "El pelo",
+  "sourceTitle": "Hair",
+  "summary": "Thuli has short hair.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 46,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Thuli has short hair.",
+      "targetText": "Thuli tiene el pelo corto.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thuli"
+        },
+        {
+          "index": 1,
+          "text": "tiene"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "pelo"
+        },
+        {
+          "index": 4,
+          "text": "corto",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Anna has long hair.",
+      "targetText": "Anna tiene el pelo largo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Anna"
+        },
+        {
+          "index": 1,
+          "text": "tiene"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "pelo"
+        },
+        {
+          "index": 4,
+          "text": "largo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Cathy has the longest hair.",
+      "targetText": "Cathy es la que tiene el pelo más largo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cathy"
+        },
+        {
+          "index": 1,
+          "text": "es"
+        },
+        {
+          "index": 2,
+          "text": "la"
+        },
+        {
+          "index": 3,
+          "text": "que"
+        },
+        {
+          "index": 4,
+          "text": "tiene"
+        },
+        {
+          "index": 5,
+          "text": "el"
+        },
+        {
+          "index": 6,
+          "text": "pelo"
+        },
+        {
+          "index": 7,
+          "text": "más"
+        },
+        {
+          "index": 8,
+          "text": "largo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Zama has plaited her hair.",
+      "targetText": "Zama se ha trenzado el pelo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zama"
+        },
+        {
+          "index": 1,
+          "text": "se"
+        },
+        {
+          "index": 2,
+          "text": "ha"
+        },
+        {
+          "index": 3,
+          "text": "trenzado"
+        },
+        {
+          "index": 4,
+          "text": "el"
+        },
+        {
+          "index": 5,
+          "text": "pelo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Baba has a beard.",
+      "targetText": "Baba tiene barba.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Baba"
+        },
+        {
+          "index": 1,
+          "text": "tiene"
+        },
+        {
+          "index": 2,
+          "text": "barba",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Zanele has combed her hair.",
+      "targetText": "Zanele se ha peinado el pelo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zanele"
+        },
+        {
+          "index": 1,
+          "text": "se"
+        },
+        {
+          "index": 2,
+          "text": "ha"
+        },
+        {
+          "index": 3,
+          "text": "peinado"
+        },
+        {
+          "index": 4,
+          "text": "el"
+        },
+        {
+          "index": 5,
+          "text": "pelo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Thabo has cut his hair.",
+      "targetText": "Thabo se ha cortado el pelo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thabo"
+        },
+        {
+          "index": 1,
+          "text": "se"
+        },
+        {
+          "index": 2,
+          "text": "ha"
+        },
+        {
+          "index": 3,
+          "text": "cortado"
+        },
+        {
+          "index": 4,
+          "text": "el"
+        },
+        {
+          "index": 5,
+          "text": "pelo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Themba has shaved his hair.",
+      "targetText": "Themba se ha rapado el pelo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Themba"
+        },
+        {
+          "index": 1,
+          "text": "se"
+        },
+        {
+          "index": 2,
+          "text": "ha"
+        },
+        {
+          "index": 3,
+          "text": "rapado"
+        },
+        {
+          "index": 4,
+          "text": "el"
+        },
+        {
+          "index": 5,
+          "text": "pelo",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

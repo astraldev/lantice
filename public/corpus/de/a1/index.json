@@ -1,13 +1,43 @@
 [
   {
-    "id": "de-auf-dem-weihnachtsmarkt",
+    "id": "de-gasp-0087-i-like-to-read",
     "language": "de",
     "level": "A1",
-    "title": "Auf dem Weihnachtsmarkt",
-    "summary": "In December, Lukas visits a magical Christmas market filled with lights, music, and the scent of mulled wine and roasted almonds.",
+    "title": "Ich lese gerne!",
+    "summary": "I like to read.",
     "dir": "ltr",
-    "wordCount": 86,
+    "wordCount": 39,
     "sentenceCount": 8
+  },
+  {
+    "id": "de-gasp-0129-lazy-little-brother",
+    "language": "de",
+    "level": "A1",
+    "title": "Mein fauler kleiner Bruder",
+    "summary": "I wake up and make fire.",
+    "dir": "ltr",
+    "wordCount": 36,
+    "sentenceCount": 7
+  },
+  {
+    "id": "de-gasp-0156-the-hungry-crocodile",
+    "language": "de",
+    "level": "A1",
+    "title": "Das hungrige Krokodil",
+    "summary": "Once there was a very hungry crocodile.",
+    "dir": "ltr",
+    "wordCount": 35,
+    "sentenceCount": 5
+  },
+  {
+    "id": "de-gasp-0030-feelings",
+    "language": "de",
+    "level": "A1",
+    "title": "Gefühle",
+    "summary": "My heart feels a lot of things.",
+    "dir": "ltr",
+    "wordCount": 48,
+    "sentenceCount": 5
   },
   {
     "id": "de-das-fruehstueck",
@@ -18,6 +48,36 @@
     "dir": "ltr",
     "wordCount": 83,
     "sentenceCount": 8
+  },
+  {
+    "id": "de-auf-dem-weihnachtsmarkt",
+    "language": "de",
+    "level": "A1",
+    "title": "Auf dem Weihnachtsmarkt",
+    "summary": "In December, Lukas visits a magical Christmas market filled with lights, music, and the scent of mulled wine and roasted almonds.",
+    "dir": "ltr",
+    "wordCount": 86,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-ein-tag-im-schwarzwald",
+    "language": "de",
+    "level": "A1",
+    "title": "Ein Tag im Schwarzwald",
+    "summary": "On Saturday, Maria and Jan drive to the Black Forest. They want to go hiking. The air is fresh and the forest is green. They walk on a narrow path between tall trees.",
+    "dir": "ltr",
+    "wordCount": 100,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-ein-besuch-beim-bauern",
+    "language": "de",
+    "level": "A1",
+    "title": "Ein Besuch beim Bauern",
+    "summary": "A city child visits a Bavarian farm stand for the first time and must overcome her fear of a friendly cow to buy fresh milk.",
+    "dir": "ltr",
+    "wordCount": 192,
+    "sentenceCount": 10
   },
   {
     "id": "de-der-regentag-in-berlin",
@@ -38,25 +98,5 @@
     "dir": "ltr",
     "wordCount": 80,
     "sentenceCount": 4
-  },
-  {
-    "id": "de-ein-besuch-beim-bauern",
-    "language": "de",
-    "level": "A1",
-    "title": "Ein Besuch beim Bauern",
-    "summary": "A city child visits a Bavarian farm stand for the first time and must overcome her fear of a friendly cow to buy fresh milk.",
-    "dir": "ltr",
-    "wordCount": 192,
-    "sentenceCount": 10
-  },
-  {
-    "id": "de-ein-tag-im-schwarzwald",
-    "language": "de",
-    "level": "A1",
-    "title": "Ein Tag im Schwarzwald",
-    "summary": "On Saturday, Maria and Jan drive to the Black Forest. They want to go hiking. The air is fresh and the forest is green. They walk on a narrow path between tall trees.",
-    "dir": "ltr",
-    "wordCount": 100,
-    "sentenceCount": 8
   }
 ]

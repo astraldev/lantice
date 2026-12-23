@@ -1,0 +1,272 @@
+{
+  "id": "fr-gasp-0009-where-is-my-cat",
+  "language": "fr",
+  "level": "A0",
+  "title": "Où est mon chat ?",
+  "sourceTitle": "Where is my cat?",
+  "summary": "Where is my cat?",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 46,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Where is my cat?",
+      "targetText": "Où est mon chat ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Où"
+        },
+        {
+          "index": 1,
+          "text": "est"
+        },
+        {
+          "index": 2,
+          "text": "mon"
+        },
+        {
+          "index": 3,
+          "text": "chat",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Is it under the bed?",
+      "targetText": "Est-ce qu'il est sous le lit ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Est-ce"
+        },
+        {
+          "index": 1,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "sous"
+        },
+        {
+          "index": 4,
+          "text": "le"
+        },
+        {
+          "index": 5,
+          "text": "lit",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Is it on top of the cupboard?",
+      "targetText": "Est-ce qu'il est sur le placard ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Est-ce"
+        },
+        {
+          "index": 1,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "sur"
+        },
+        {
+          "index": 4,
+          "text": "le"
+        },
+        {
+          "index": 5,
+          "text": "placard",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Is it behind the couch?",
+      "targetText": "Est-ce qu'il est derrière le canapé ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Est-ce"
+        },
+        {
+          "index": 1,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "derrière"
+        },
+        {
+          "index": 4,
+          "text": "le"
+        },
+        {
+          "index": 5,
+          "text": "canapé",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Is it next to the bin?",
+      "targetText": "Est-ce qu'il est à côté de la poubelle ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Est-ce"
+        },
+        {
+          "index": 1,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "à"
+        },
+        {
+          "index": 4,
+          "text": "côté"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "poubelle",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Is it inside the basket?",
+      "targetText": "Est-ce qu'il est dans le panier ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Est-ce"
+        },
+        {
+          "index": 1,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "dans"
+        },
+        {
+          "index": 4,
+          "text": "le"
+        },
+        {
+          "index": 5,
+          "text": "panier",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Is it outside the house?",
+      "targetText": "Est-ce qu'il est à l'extérieur de la maison ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Est-ce"
+        },
+        {
+          "index": 1,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "à"
+        },
+        {
+          "index": 4,
+          "text": "extérieur",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "maison",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Here it is!",
+      "targetText": "Le voici !",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "voici",
+          "trailingPunct": " !"
+        }
+      ]
+    }
+  ]
+}

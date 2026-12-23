@@ -1,0 +1,229 @@
+{
+  "id": "fr-gasp-0002-look-at-the-animals",
+  "language": "fr",
+  "level": "A0",
+  "title": "Regardez les animaux",
+  "sourceTitle": "Look at the animals",
+  "summary": "Look at the animals.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 33,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look at the animals.",
+      "targetText": "Regardez les animaux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Regardez"
+        },
+        {
+          "index": 1,
+          "text": "les"
+        },
+        {
+          "index": 2,
+          "text": "animaux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The cow says, \"Moo.\"",
+      "targetText": "La vache dit, « Meuh. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "vache"
+        },
+        {
+          "index": 2,
+          "text": "dit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Meuh",
+          "leadingPunct": "« ",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The goat says, \"Meh, meh.\"",
+      "targetText": "La chèvre dit, « Bêê, bêê. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "chèvre"
+        },
+        {
+          "index": 2,
+          "text": "dit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Bêê",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "bêê",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "The horse says, \"Neigh.\"",
+      "targetText": "Le cheval dit, « Hiiii. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "cheval"
+        },
+        {
+          "index": 2,
+          "text": "dit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Hiiii",
+          "leadingPunct": "« ",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "The pig says, \"Grunt.\"",
+      "targetText": "Le cochon dit, « Groin, groin. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "cochon"
+        },
+        {
+          "index": 2,
+          "text": "dit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Groin",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "groin",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "The chicken says, \"Cluck.\"",
+      "targetText": "La poule dit, « Cot-cot. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "poule"
+        },
+        {
+          "index": 2,
+          "text": "dit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Cot-cot",
+          "leadingPunct": "« ",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "The dog says, \"Woof.\"",
+      "targetText": "Le chien dit, « Wouf. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "chien"
+        },
+        {
+          "index": 2,
+          "text": "dit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Wouf",
+          "leadingPunct": "« ",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "The farmer says, \"Shhh!\"",
+      "targetText": "Le fermier dit, « Chut ! »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "fermier"
+        },
+        {
+          "index": 2,
+          "text": "dit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Chut",
+          "leadingPunct": "« ",
+          "trailingPunct": " ! »"
+        }
+      ]
+    }
+  ]
+}

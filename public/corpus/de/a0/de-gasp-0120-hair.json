@@ -1,0 +1,229 @@
+{
+  "id": "de-gasp-0120-hair",
+  "language": "de",
+  "level": "A0",
+  "title": "Haare",
+  "sourceTitle": "Hair",
+  "summary": "Thuli has short hair.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 37,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Thuli has short hair.",
+      "targetText": "Thuli hat kurze Haare.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thuli"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "kurze"
+        },
+        {
+          "index": 3,
+          "text": "Haare",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Anna has long hair.",
+      "targetText": "Anna hat lange Haare.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Anna"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "lange"
+        },
+        {
+          "index": 3,
+          "text": "Haare",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Cathy has the longest hair.",
+      "targetText": "Cathy hat die längsten Haare.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cathy"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "die"
+        },
+        {
+          "index": 3,
+          "text": "längsten"
+        },
+        {
+          "index": 4,
+          "text": "Haare",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Zama has plaited her hair.",
+      "targetText": "Zama hat ihre Haare geflochten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zama"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "ihre"
+        },
+        {
+          "index": 3,
+          "text": "Haare"
+        },
+        {
+          "index": 4,
+          "text": "geflochten",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Baba has a beard.",
+      "targetText": "Baba hat einen Bart.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Baba"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "einen"
+        },
+        {
+          "index": 3,
+          "text": "Bart",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Zanele has combed her hair.",
+      "targetText": "Zanele hat ihre Haare gekämmt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zanele"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "ihre"
+        },
+        {
+          "index": 3,
+          "text": "Haare"
+        },
+        {
+          "index": 4,
+          "text": "gekämmt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Thabo has cut his hair.",
+      "targetText": "Thabo hat seine Haare geschnitten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thabo"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "seine"
+        },
+        {
+          "index": 3,
+          "text": "Haare"
+        },
+        {
+          "index": 4,
+          "text": "geschnitten",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Themba has shaved his hair.",
+      "targetText": "Themba hat seine Haare abrasiert.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Themba"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "seine"
+        },
+        {
+          "index": 3,
+          "text": "Haare"
+        },
+        {
+          "index": 4,
+          "text": "abrasiert",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

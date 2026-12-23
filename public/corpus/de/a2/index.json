@@ -1,23 +1,13 @@
 [
   {
-    "id": "de-das-team-meeting-am-montag",
+    "id": "de-ein-wochenende-am-see",
     "language": "de",
     "level": "A2",
-    "title": "Das Team-Meeting am Montag",
-    "summary": "Nico shares a five-minute update, dodges jargon overload, and follows up with a concise email that actually matches what was agreed.",
+    "title": "Ein Wochenende am See",
+    "summary": "Jonas plans a quiet weekend at the lake and learns that bad weather can still make a good story.",
     "dir": "ltr",
-    "wordCount": 115,
-    "sentenceCount": 6
-  },
-  {
-    "id": "de-der-baecker-an-der-ecke",
-    "language": "de",
-    "level": "A2",
-    "title": "Der Bäcker an der Ecke",
-    "summary": "Tim steht in der Schlange für warme Brötchen, erkennt ein Roggenbrot am Geruch und verlässt die Bäckerei mit Krümeln auf dem Schal und besserem Deutsch.",
-    "dir": "ltr",
-    "wordCount": 116,
-    "sentenceCount": 7
+    "wordCount": 130,
+    "sentenceCount": 10
   },
   {
     "id": "de-die-neue-kollegin",
@@ -30,14 +20,14 @@
     "sentenceCount": 10
   },
   {
-    "id": "de-ein-wochenende-am-see",
+    "id": "de-der-baecker-an-der-ecke",
     "language": "de",
     "level": "A2",
-    "title": "Ein Wochenende am See",
-    "summary": "Jonas plans a quiet weekend at the lake and learns that bad weather can still make a good story.",
+    "title": "Der Bäcker an der Ecke",
+    "summary": "Tim steht in der Schlange für warme Brötchen, erkennt ein Roggenbrot am Geruch und verlässt die Bäckerei mit Krümeln auf dem Schal und besserem Deutsch.",
     "dir": "ltr",
-    "wordCount": 130,
-    "sentenceCount": 10
+    "wordCount": 116,
+    "sentenceCount": 7
   },
   {
     "id": "de-morgens-in-der-baeckerei",
@@ -57,6 +47,16 @@
     "summary": "Lea kauft nach einem langen Bürotag Milch, Brot und Tomaten, gibt eine Pfandflasche ab und genießt den frischen Duft des Regens.",
     "dir": "ltr",
     "wordCount": 105,
+    "sentenceCount": 6
+  },
+  {
+    "id": "de-das-team-meeting-am-montag",
+    "language": "de",
+    "level": "A2",
+    "title": "Das Team-Meeting am Montag",
+    "summary": "Nico shares a five-minute update, dodges jargon overload, and follows up with a concise email that actually matches what was agreed.",
+    "dir": "ltr",
+    "wordCount": 115,
     "sentenceCount": 6
   },
   {

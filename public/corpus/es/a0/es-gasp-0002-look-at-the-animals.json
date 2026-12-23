@@ -1,0 +1,228 @@
+{
+  "id": "es-gasp-0002-look-at-the-animals",
+  "language": "es",
+  "level": "A0",
+  "title": "Mira a los animales",
+  "sourceTitle": "Look at the animals",
+  "summary": "Look at the animals.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 33,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look at the animals.",
+      "targetText": "Mira a los animales.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mira"
+        },
+        {
+          "index": 1,
+          "text": "a"
+        },
+        {
+          "index": 2,
+          "text": "los"
+        },
+        {
+          "index": 3,
+          "text": "animales",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The cow says, \"Moo.\"",
+      "targetText": "La vaca dice, \"Muu.\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "vaca"
+        },
+        {
+          "index": 2,
+          "text": "dice",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Muu",
+          "leadingPunct": "\"",
+          "trailingPunct": ".\""
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The goat says, \"Meh, meh.\"",
+      "targetText": "La cabra dice, \"Be, be.\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "cabra"
+        },
+        {
+          "index": 2,
+          "text": "dice",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Be",
+          "leadingPunct": "\"",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "be",
+          "trailingPunct": ".\""
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "The horse says, \"Neigh.\"",
+      "targetText": "El caballo dice, \"Hin.\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "caballo"
+        },
+        {
+          "index": 2,
+          "text": "dice",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Hin",
+          "leadingPunct": "\"",
+          "trailingPunct": ".\""
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "The pig says, \"Grunt.\"",
+      "targetText": "El cerdo dice, \"Oink-oink.\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "cerdo"
+        },
+        {
+          "index": 2,
+          "text": "dice",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Oink-oink",
+          "leadingPunct": "\"",
+          "trailingPunct": ".\""
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "The chicken says, \"Cluck.\"",
+      "targetText": "La gallina dice, \"Cló-cló.\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "gallina"
+        },
+        {
+          "index": 2,
+          "text": "dice",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Cló-cló",
+          "leadingPunct": "\"",
+          "trailingPunct": ".\""
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "The dog says, \"Woof.\"",
+      "targetText": "El perro dice, \"Guau.\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "perro"
+        },
+        {
+          "index": 2,
+          "text": "dice",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Guau",
+          "leadingPunct": "\"",
+          "trailingPunct": ".\""
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "The farmer says, \"Shhh!\"",
+      "targetText": "El granjero dice, \"¡Chsss!\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "granjero"
+        },
+        {
+          "index": 2,
+          "text": "dice",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Chsss",
+          "leadingPunct": "\"¡",
+          "trailingPunct": "!\""
+        }
+      ]
+    }
+  ]
+}

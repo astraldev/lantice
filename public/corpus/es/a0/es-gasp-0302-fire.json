@@ -1,0 +1,177 @@
+{
+  "id": "es-gasp-0302-fire",
+  "language": "es",
+  "level": "A0",
+  "title": "El fuego",
+  "sourceTitle": "Fire",
+  "summary": "Look, fire!",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 23,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look, fire!",
+      "targetText": "¡Mira, fuego!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mira",
+          "leadingPunct": "¡",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "fuego",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Fire burns.",
+      "targetText": "El fuego quema.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "fuego"
+        },
+        {
+          "index": 2,
+          "text": "quema",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Fire cooks.",
+      "targetText": "El fuego cocina.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "fuego"
+        },
+        {
+          "index": 2,
+          "text": "cocina",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Fire gives warmth.",
+      "targetText": "El fuego calienta.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "fuego"
+        },
+        {
+          "index": 2,
+          "text": "calienta",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Fire gives light.",
+      "targetText": "El fuego ilumina.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "fuego"
+        },
+        {
+          "index": 2,
+          "text": "ilumina",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Look, fire!",
+      "targetText": "¡Mira, fuego!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mira",
+          "leadingPunct": "¡",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "fuego",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Fire is wonderful.",
+      "targetText": "El fuego es maravilloso.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "fuego"
+        },
+        {
+          "index": 2,
+          "text": "es"
+        },
+        {
+          "index": 3,
+          "text": "maravilloso",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "And it is powerful.",
+      "targetText": "Y es poderoso.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Y"
+        },
+        {
+          "index": 1,
+          "text": "es"
+        },
+        {
+          "index": 2,
+          "text": "poderoso",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

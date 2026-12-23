@@ -1,0 +1,77 @@
+{
+  "id": "no-gasp-0253-my-picture-book",
+  "language": "no",
+  "level": "A0",
+  "title": "Min billedbok",
+  "sourceTitle": "My Picture Book",
+  "summary": "A girl",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "dir": "ltr",
+  "wordCount": 8,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "A girl",
+      "targetText": "En jente",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "jente"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "A bird",
+      "targetText": "En fugl",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "fugl"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "A lion",
+      "targetText": "En løve",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "løve"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "A cat",
+      "targetText": "En katt",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "katt"
+        }
+      ]
+    }
+  ]
+}

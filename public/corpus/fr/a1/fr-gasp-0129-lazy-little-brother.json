@@ -1,0 +1,256 @@
+{
+  "id": "fr-gasp-0129-lazy-little-brother",
+  "language": "fr",
+  "level": "A1",
+  "title": "Petit frère paresseux",
+  "sourceTitle": "Lazy little brother",
+  "summary": "I wake up and make fire.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 45,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I wake up and make fire.",
+      "targetText": "Je me réveille et j'allume un feu.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "me"
+        },
+        {
+          "index": 2,
+          "text": "réveille"
+        },
+        {
+          "index": 3,
+          "text": "et"
+        },
+        {
+          "index": 4,
+          "text": "allume",
+          "leadingPunct": "j'"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "feu",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I boil some water.",
+      "targetText": "Je fais bouillir de l'eau.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "fais"
+        },
+        {
+          "index": 2,
+          "text": "bouillir"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "eau",
+          "leadingPunct": "l'",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I chop the firewood.",
+      "targetText": "Je fends du bois de chauffage.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "fends"
+        },
+        {
+          "index": 2,
+          "text": "du"
+        },
+        {
+          "index": 3,
+          "text": "bois"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "chauffage",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I stir the pot.",
+      "targetText": "Je remue le chaudron.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "remue"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "chaudron",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I sweep the floor.",
+      "targetText": "Je balaye le plancher.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "balaye"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "plancher",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I wash the dishes.",
+      "targetText": "Je lave la vaisselle.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je"
+        },
+        {
+          "index": 1,
+          "text": "lave"
+        },
+        {
+          "index": 2,
+          "text": "la"
+        },
+        {
+          "index": 3,
+          "text": "vaisselle",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Why do I work so hard... ... when my brother is busy playing?",
+      "targetText": "Pourquoi est-ce que je travaille si fort... ... quand mon frère est en train de jouer ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pourquoi"
+        },
+        {
+          "index": 1,
+          "text": "est-ce"
+        },
+        {
+          "index": 2,
+          "text": "que"
+        },
+        {
+          "index": 3,
+          "text": "je"
+        },
+        {
+          "index": 4,
+          "text": "travaille"
+        },
+        {
+          "index": 5,
+          "text": "si"
+        },
+        {
+          "index": 6,
+          "text": "fort",
+          "trailingPunct": "......"
+        },
+        {
+          "index": 7,
+          "text": "quand"
+        },
+        {
+          "index": 8,
+          "text": "mon"
+        },
+        {
+          "index": 9,
+          "text": "frère"
+        },
+        {
+          "index": 10,
+          "text": "est"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "train"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "jouer",
+          "trailingPunct": " ?"
+        }
+      ]
+    }
+  ]
+}

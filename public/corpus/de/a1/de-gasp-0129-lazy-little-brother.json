@@ -1,0 +1,218 @@
+{
+  "id": "de-gasp-0129-lazy-little-brother",
+  "language": "de",
+  "level": "A1",
+  "title": "Mein fauler kleiner Bruder",
+  "sourceTitle": "Lazy little brother",
+  "summary": "I wake up and make fire.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 36,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I wake up and make fire.",
+      "targetText": "Ich wache auf und mache Feuer.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "wache"
+        },
+        {
+          "index": 2,
+          "text": "auf"
+        },
+        {
+          "index": 3,
+          "text": "und"
+        },
+        {
+          "index": 4,
+          "text": "mache"
+        },
+        {
+          "index": 5,
+          "text": "Feuer",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I boil some water.",
+      "targetText": "Ich koche ein wenig Wasser.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "koche"
+        },
+        {
+          "index": 2,
+          "text": "ein"
+        },
+        {
+          "index": 3,
+          "text": "wenig"
+        },
+        {
+          "index": 4,
+          "text": "Wasser",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I chop the firewood.",
+      "targetText": "Ich hacke das Brennholz.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "hacke"
+        },
+        {
+          "index": 2,
+          "text": "das"
+        },
+        {
+          "index": 3,
+          "text": "Brennholz",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I stir the pot.",
+      "targetText": "Ich rühre um.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "rühre"
+        },
+        {
+          "index": 2,
+          "text": "um",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I sweep the floor.",
+      "targetText": "Ich wasche den Boden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "wasche"
+        },
+        {
+          "index": 2,
+          "text": "den"
+        },
+        {
+          "index": 3,
+          "text": "Boden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I wash the dishes.",
+      "targetText": "Ich spüle das Geschirr.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "spüle"
+        },
+        {
+          "index": 2,
+          "text": "das"
+        },
+        {
+          "index": 3,
+          "text": "Geschirr",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Why do I work so hard... ... when my brother is busy playing?",
+      "targetText": "Warum arbeite ich so viel … … während mein Bruder munter spielt?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Warum"
+        },
+        {
+          "index": 1,
+          "text": "arbeite"
+        },
+        {
+          "index": 2,
+          "text": "ich"
+        },
+        {
+          "index": 3,
+          "text": "so"
+        },
+        {
+          "index": 4,
+          "text": "viel",
+          "trailingPunct": " … …"
+        },
+        {
+          "index": 5,
+          "text": "während"
+        },
+        {
+          "index": 6,
+          "text": "mein"
+        },
+        {
+          "index": 7,
+          "text": "Bruder"
+        },
+        {
+          "index": 8,
+          "text": "munter"
+        },
+        {
+          "index": 9,
+          "text": "spielt",
+          "trailingPunct": "?"
+        }
+      ]
+    }
+  ]
+}

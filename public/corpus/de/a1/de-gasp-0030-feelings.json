@@ -1,0 +1,254 @@
+{
+  "id": "de-gasp-0030-feelings",
+  "language": "de",
+  "level": "A1",
+  "title": "Gefühle",
+  "sourceTitle": "Feelings",
+  "summary": "My heart feels a lot of things.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 48,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "My heart feels a lot of things.",
+      "targetText": "Mein Herz fühlt viele Dinge.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mein"
+        },
+        {
+          "index": 1,
+          "text": "Herz"
+        },
+        {
+          "index": 2,
+          "text": "fühlt"
+        },
+        {
+          "index": 3,
+          "text": "viele"
+        },
+        {
+          "index": 4,
+          "text": "Dinge",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "I feel happy when my granny tells us stories in the evening.",
+      "targetText": "Ich fühle mich glücklich, wenn Oma uns am Abend Geschichten erzählt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "fühle"
+        },
+        {
+          "index": 2,
+          "text": "mich"
+        },
+        {
+          "index": 3,
+          "text": "glücklich",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "wenn"
+        },
+        {
+          "index": 5,
+          "text": "Oma"
+        },
+        {
+          "index": 6,
+          "text": "uns"
+        },
+        {
+          "index": 7,
+          "text": "am"
+        },
+        {
+          "index": 8,
+          "text": "Abend"
+        },
+        {
+          "index": 9,
+          "text": "Geschichten"
+        },
+        {
+          "index": 10,
+          "text": "erzählt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "I feel silly when I play with my friend.",
+      "targetText": "Ich fühle mich albern, wenn ich mit meiner Freundin spiele.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "fühle"
+        },
+        {
+          "index": 2,
+          "text": "mich"
+        },
+        {
+          "index": 3,
+          "text": "albern",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "wenn"
+        },
+        {
+          "index": 5,
+          "text": "ich"
+        },
+        {
+          "index": 6,
+          "text": "mit"
+        },
+        {
+          "index": 7,
+          "text": "meiner"
+        },
+        {
+          "index": 8,
+          "text": "Freundin"
+        },
+        {
+          "index": 9,
+          "text": "spiele",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "I feel bad when my dad says he does not have money.",
+      "targetText": "Ich fühle mich schlecht, wenn mein Papa sagt, dass er kein Geld hat.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "fühle"
+        },
+        {
+          "index": 2,
+          "text": "mich"
+        },
+        {
+          "index": 3,
+          "text": "schlecht",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "wenn"
+        },
+        {
+          "index": 5,
+          "text": "mein"
+        },
+        {
+          "index": 6,
+          "text": "Papa"
+        },
+        {
+          "index": 7,
+          "text": "sagt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "dass"
+        },
+        {
+          "index": 9,
+          "text": "er"
+        },
+        {
+          "index": 10,
+          "text": "kein"
+        },
+        {
+          "index": 11,
+          "text": "Geld"
+        },
+        {
+          "index": 12,
+          "text": "hat",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "I feel loved when my mom gives me a hug.",
+      "targetText": "Ich fühle mich geliebt, wenn meine Mama mich umarmt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "fühle"
+        },
+        {
+          "index": 2,
+          "text": "mich"
+        },
+        {
+          "index": 3,
+          "text": "geliebt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "wenn"
+        },
+        {
+          "index": 5,
+          "text": "meine"
+        },
+        {
+          "index": 6,
+          "text": "Mama"
+        },
+        {
+          "index": 7,
+          "text": "mich"
+        },
+        {
+          "index": 8,
+          "text": "umarmt",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

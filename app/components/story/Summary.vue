@@ -83,40 +83,42 @@ onMounted(() => {
 </script>
 
 <template>
-  <section aria-label="Story summary" class="flex flex-col gap-10">
-    <div class="flex flex-col">
-      <div ref="hero" class="grid items-center gap-6 md:grid-cols-[1.5fr_1fr]">
-        <div class="flex flex-col items-start gap-6">
-          <div class="flex flex-col gap-2">
-            <h2 class="text-4xl font-semibold tracking-tight sm:text-5xl">{{ praise }}</h2>
-            <p class="text-lg text-(--ink-secondary)">
+  <section aria-label="Story summary" class="flex flex-col gap-16 py-4 sm:gap-24 sm:py-10">
+    <div class="flex flex-col gap-12 sm:gap-16">
+      <div ref="hero" class="grid items-center gap-12 md:grid-cols-[1.4fr_1fr]">
+        <div class="flex flex-col items-start gap-8">
+          <div class="flex flex-col gap-4">
+            <h2 class="text-4xl font-semibold tracking-tight sm:text-6xl">{{ praise }}</h2>
+            <p class="max-w-md text-lg leading-relaxed text-(--ink-secondary) sm:text-xl">
               You rewrote
               <bdi class="font-medium text-(--ink-primary)">{{ story.title }}</bdi> in
               {{ languageName }}. {{ milestone }}
             </p>
           </div>
 
-          <UiStatList :stats="stats" is-ready class="grid-cols-2 gap-x-8 sm:flex sm:gap-x-9" />
-
-          <div class="flex flex-wrap gap-3">
+          <div class="flex flex-wrap items-center gap-3">
             <UiButton v-if="nextStoryPath" variant="primary" :to="nextStoryPath">
               Next story
             </UiButton>
             <UiButton v-else variant="primary" to="/languages">Pick a new level</UiButton>
             <UiButton @click="handleRestart">Play again</UiButton>
-            <UiButton to="/practice">All stories</UiButton>
           </div>
         </div>
         <UiIllustration name="reading" alt="" figure-class="max-md:hidden" />
       </div>
-      <UiDither shape="wave" class="h-24 w-full dither-fade-mask" />
+
+      <UiStatList
+        :stats="stats"
+        is-ready
+        class="grid-cols-2 gap-x-6 gap-y-8 tile p-6 sm:auto-cols-fr sm:grid-flow-col sm:grid-cols-none sm:p-8"
+      />
     </div>
 
-    <StoryReview :story="story" :skipped-keys="session.skippedKeys" />
-
-    <div v-if="skippedWords.length > 0" class="divider flex flex-col gap-5">
+    <div v-if="skippedWords.length > 0" class="flex flex-col gap-6">
       <h3 class="text-2xl font-semibold tracking-tight">Words to practice</h3>
       <DictionarySkippedWordList :words="skippedWords" />
     </div>
+
+    <StoryReview :story="story" :skipped-keys="session.skippedKeys" />
   </section>
 </template>

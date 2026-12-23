@@ -1,0 +1,177 @@
+{
+  "id": "de-gasp-0231-weather-book",
+  "language": "de",
+  "level": "A0",
+  "title": "Wetterbuch",
+  "sourceTitle": "Weather book",
+  "summary": "It is dry.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 24,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "It is dry.",
+      "targetText": "Es ist trocken.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "ist"
+        },
+        {
+          "index": 2,
+          "text": "trocken",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The sun is hot.",
+      "targetText": "Die Sonne ist heiß.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Sonne"
+        },
+        {
+          "index": 2,
+          "text": "ist"
+        },
+        {
+          "index": 3,
+          "text": "heiß",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "It is windy.",
+      "targetText": "Es ist windig.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "ist"
+        },
+        {
+          "index": 2,
+          "text": "windig",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "It is cloudy.",
+      "targetText": "Es ist bewölkt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "ist"
+        },
+        {
+          "index": 2,
+          "text": "bewölkt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "It is cold.",
+      "targetText": "Es ist kalt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "ist"
+        },
+        {
+          "index": 2,
+          "text": "kalt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "It is raining.",
+      "targetText": "Es regnet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "regnet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "There is thunder.",
+      "targetText": "Es donnert.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "donnert",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "I see a rainbow.",
+      "targetText": "Ich sehe einen Regenbogen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich"
+        },
+        {
+          "index": 1,
+          "text": "sehe"
+        },
+        {
+          "index": 2,
+          "text": "einen"
+        },
+        {
+          "index": 3,
+          "text": "Regenbogen",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

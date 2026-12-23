@@ -34,7 +34,7 @@ describe('story import', () => {
     const story = parseGlobalStorybookPair({
       storyNumber: '0001',
       language: 'ar',
-      folder: 'ar',
+      folderUrl: 'https://github.com/global-asp/global-asp/tree/master/ar',
       targetMarkdown:
         '# الرجل الطويل\n##\nكان معوله قصيرا جدا\n##\nووسّع باب منزله\n##\n* License: [CC-BY]',
       englishMarkdown:
@@ -43,14 +43,14 @@ describe('story import', () => {
     expect(story).toMatchObject({
       id: 'ar-gasp-0001-a-very-tall-man',
       dir: 'rtl',
-      level: 'A1',
+      level: 'A0',
       title: 'الرجل الطويل',
       source: { license: 'CC-BY-4.0' },
     })
     expect(story?.sentences).toHaveLength(2)
 
     expect(buildManifest(story ? [story] : []).languages).toEqual([
-      { code: 'ar', storyCount: 1, levels: [{ level: 'A1', storyCount: 1 }] },
+      { code: 'ar', storyCount: 1, levels: [{ level: 'A0', storyCount: 1 }] },
     ])
   })
 })

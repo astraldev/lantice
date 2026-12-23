@@ -1,63 +1,13 @@
 [
   {
-    "id": "ja-gasp-0002-look-at-the-animals",
+    "id": "ja-gasp-0129-lazy-little-brother",
     "language": "ja",
     "level": "A1",
-    "title": "動物たちを見てごらん",
-    "summary": "Look at the animals.",
+    "title": "働かない弟",
+    "summary": "I wake up and make fire.",
     "dir": "ltr",
-    "wordCount": 57,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0003-school-clothes",
-    "language": "ja",
-    "level": "A1",
-    "title": "学校の制服",
-    "summary": "This dress is long.",
-    "dir": "ltr",
-    "wordCount": 31,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0008-what-are-you-doing",
-    "language": "ja",
-    "level": "A1",
-    "title": "なにしてるの？",
-    "summary": "I am singing.",
-    "dir": "ltr",
-    "wordCount": 50,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0009-where-is-my-cat",
-    "language": "ja",
-    "level": "A1",
-    "title": "わたしのネコちゃんはどこ？",
-    "summary": "Where is my cat?",
-    "dir": "ltr",
-    "wordCount": 48,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0030-feelings",
-    "language": "ja",
-    "level": "A1",
-    "title": "いろんな気持ち",
-    "summary": "My heart feels a lot of things.",
-    "dir": "ltr",
-    "wordCount": 74,
-    "sentenceCount": 5
-  },
-  {
-    "id": "ja-gasp-0067-cooking",
-    "language": "ja",
-    "level": "A1",
-    "title": "料理",
-    "summary": "I peel the potatoes.",
-    "dir": "ltr",
-    "wordCount": 56,
-    "sentenceCount": 8
+    "wordCount": 43,
+    "sentenceCount": 7
   },
   {
     "id": "ja-gasp-0087-i-like-to-read",
@@ -70,46 +20,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "ja-gasp-0112-my-body",
-    "language": "ja",
-    "level": "A1",
-    "title": "僕の体",
-    "summary": "I can run with it.",
-    "dir": "ltr",
-    "wordCount": 47,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0120-hair",
-    "language": "ja",
-    "level": "A1",
-    "title": "髪",
-    "summary": "Thuli has short hair.",
-    "dir": "ltr",
-    "wordCount": 59,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0127-different-plays",
-    "language": "ja",
-    "level": "A1",
-    "title": "遊びの動作",
-    "summary": "Skipping",
-    "dir": "ltr",
-    "wordCount": 8,
-    "sentenceCount": 4
-  },
-  {
-    "id": "ja-gasp-0129-lazy-little-brother",
-    "language": "ja",
-    "level": "A1",
-    "title": "働かない弟",
-    "summary": "I wake up and make fire.",
-    "dir": "ltr",
-    "wordCount": 43,
-    "sentenceCount": 7
-  },
-  {
     "id": "ja-gasp-0156-the-hungry-crocodile",
     "language": "ja",
     "level": "A1",
@@ -120,43 +30,13 @@
     "sentenceCount": 5
   },
   {
-    "id": "ja-gasp-0231-weather-book",
+    "id": "ja-gasp-0030-feelings",
     "language": "ja",
     "level": "A1",
-    "title": "お天気の本",
-    "summary": "It is dry.",
+    "title": "いろんな気持ち",
+    "summary": "My heart feels a lot of things.",
     "dir": "ltr",
-    "wordCount": 37,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0253-my-picture-book",
-    "language": "ja",
-    "level": "A1",
-    "title": "私の絵本",
-    "summary": "A girl",
-    "dir": "ltr",
-    "wordCount": 4,
-    "sentenceCount": 4
-  },
-  {
-    "id": "ja-gasp-0271-two",
-    "language": "ja",
-    "level": "A1",
-    "title": "二つ",
-    "summary": "Two little hands to hold.",
-    "dir": "ltr",
-    "wordCount": 40,
+    "wordCount": 74,
     "sentenceCount": 5
-  },
-  {
-    "id": "ja-gasp-0302-fire",
-    "language": "ja",
-    "level": "A1",
-    "title": "火",
-    "summary": "Look, fire!",
-    "dir": "ltr",
-    "wordCount": 53,
-    "sentenceCount": 8
   }
 ]

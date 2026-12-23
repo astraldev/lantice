@@ -1,0 +1,152 @@
+[
+  {
+    "id": "es-gasp-0253-my-picture-book",
+    "language": "es",
+    "level": "A0",
+    "title": "Mi libro ilustrado",
+    "summary": "A girl",
+    "dir": "ltr",
+    "wordCount": 8,
+    "sentenceCount": 4
+  },
+  {
+    "id": "es-gasp-0008-what-are-you-doing",
+    "language": "es",
+    "level": "A0",
+    "title": "¿Qué estás haciendo?",
+    "summary": "I am singing.",
+    "dir": "ltr",
+    "wordCount": 17,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0231-weather-book",
+    "language": "es",
+    "level": "A0",
+    "title": "El libro del clima",
+    "summary": "It is dry.",
+    "dir": "ltr",
+    "wordCount": 20,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0127-different-plays",
+    "language": "es",
+    "level": "A0",
+    "title": "Juegos diferentes",
+    "summary": "Skipping",
+    "dir": "ltr",
+    "wordCount": 11,
+    "sentenceCount": 4
+  },
+  {
+    "id": "es-gasp-0302-fire",
+    "language": "es",
+    "level": "A0",
+    "title": "El fuego",
+    "summary": "Look, fire!",
+    "dir": "ltr",
+    "wordCount": 23,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0049-the-rainbow",
+    "language": "es",
+    "level": "A0",
+    "title": "El arco iris",
+    "summary": "It has many colours.",
+    "dir": "ltr",
+    "wordCount": 22,
+    "sentenceCount": 6
+  },
+  {
+    "id": "es-gasp-0003-school-clothes",
+    "language": "es",
+    "level": "A0",
+    "title": "Ropa de escuela",
+    "summary": "This dress is long.",
+    "dir": "ltr",
+    "wordCount": 31,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0067-cooking",
+    "language": "es",
+    "level": "A0",
+    "title": "Cocinando",
+    "summary": "I peel the potatoes.",
+    "dir": "ltr",
+    "wordCount": 31,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0007-looking-for-water",
+    "language": "es",
+    "level": "A0",
+    "title": "Buscando agua",
+    "summary": "Where can I get water.",
+    "dir": "ltr",
+    "wordCount": 16,
+    "sentenceCount": 4
+  },
+  {
+    "id": "es-gasp-0002-look-at-the-animals",
+    "language": "es",
+    "level": "A0",
+    "title": "Mira a los animales",
+    "summary": "Look at the animals.",
+    "dir": "ltr",
+    "wordCount": 33,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0112-my-body",
+    "language": "es",
+    "level": "A0",
+    "title": "Mi cuerpo",
+    "summary": "I can run with it.",
+    "dir": "ltr",
+    "wordCount": 34,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0009-where-is-my-cat",
+    "language": "es",
+    "level": "A0",
+    "title": "¿Dónde está mi gato?",
+    "summary": "Where is my cat?",
+    "dir": "ltr",
+    "wordCount": 36,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-gasp-0130-my-grandma",
+    "language": "es",
+    "level": "A0",
+    "title": "Mi abuela",
+    "summary": "Grandma greets me",
+    "dir": "ltr",
+    "wordCount": 24,
+    "sentenceCount": 5
+  },
+  {
+    "id": "es-gasp-0271-two",
+    "language": "es",
+    "level": "A0",
+    "title": "Dos",
+    "summary": "Two little hands to hold.",
+    "dir": "ltr",
+    "wordCount": 26,
+    "sentenceCount": 5
+  },
+  {
+    "id": "es-gasp-0120-hair",
+    "language": "es",
+    "level": "A0",
+    "title": "El pelo",
+    "summary": "Thuli has short hair.",
+    "dir": "ltr",
+    "wordCount": 46,
+    "sentenceCount": 8
+  }
+]

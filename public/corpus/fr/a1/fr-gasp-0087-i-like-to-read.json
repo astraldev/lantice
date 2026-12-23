@@ -1,0 +1,303 @@
+{
+  "id": "fr-gasp-0087-i-like-to-read",
+  "language": "fr",
+  "level": "A1",
+  "title": "J'aime lire",
+  "sourceTitle": "I like to read!",
+  "summary": "I like to read.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/sbc-source/tree/master/fr"
+  },
+  "dir": "ltr",
+  "wordCount": 55,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "I like to read.",
+      "targetText": "J'aime lire.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "aime",
+          "leadingPunct": "J'"
+        },
+        {
+          "index": 1,
+          "text": "lire",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "À qui puis-je faire la lecture ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "À"
+        },
+        {
+          "index": 1,
+          "text": "qui"
+        },
+        {
+          "index": 2,
+          "text": "puis-je"
+        },
+        {
+          "index": 3,
+          "text": "faire"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "lecture",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "My sister is asleep.",
+      "targetText": "Ma sœur est en train de dormir.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ma"
+        },
+        {
+          "index": 1,
+          "text": "sœur"
+        },
+        {
+          "index": 2,
+          "text": "est"
+        },
+        {
+          "index": 3,
+          "text": "en"
+        },
+        {
+          "index": 4,
+          "text": "train"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "dormir",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Who can I read to?",
+      "targetText": "À qui puis-je faire la lecture ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "À"
+        },
+        {
+          "index": 1,
+          "text": "qui"
+        },
+        {
+          "index": 2,
+          "text": "puis-je"
+        },
+        {
+          "index": 3,
+          "text": "faire"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "lecture",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "My mother and grandmother are busy.",
+      "targetText": "Ma mère et ma grand-mère sont occupées.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ma"
+        },
+        {
+          "index": 1,
+          "text": "mère"
+        },
+        {
+          "index": 2,
+          "text": "et"
+        },
+        {
+          "index": 3,
+          "text": "ma"
+        },
+        {
+          "index": 4,
+          "text": "grand-mère"
+        },
+        {
+          "index": 5,
+          "text": "sont"
+        },
+        {
+          "index": 6,
+          "text": "occupées",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Who can I read to?",
+      "targetText": "À qui puis-je faire la lecture ?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "À"
+        },
+        {
+          "index": 1,
+          "text": "qui"
+        },
+        {
+          "index": 2,
+          "text": "puis-je"
+        },
+        {
+          "index": 3,
+          "text": "faire"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "lecture",
+          "trailingPunct": " ?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "My father and grandfather are busy.",
+      "targetText": "Mon père et mon grand-père sont occupés.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mon"
+        },
+        {
+          "index": 1,
+          "text": "père"
+        },
+        {
+          "index": 2,
+          "text": "et"
+        },
+        {
+          "index": 3,
+          "text": "mon"
+        },
+        {
+          "index": 4,
+          "text": "grand-père"
+        },
+        {
+          "index": 5,
+          "text": "sont"
+        },
+        {
+          "index": 6,
+          "text": "occupés",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Who can I read to? I can read to myself!",
+      "targetText": "À qui puis-je faire la lecture ? Je peux me faire la lecture à moi-même !",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "À"
+        },
+        {
+          "index": 1,
+          "text": "qui"
+        },
+        {
+          "index": 2,
+          "text": "puis-je"
+        },
+        {
+          "index": 3,
+          "text": "faire"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "lecture",
+          "trailingPunct": " ?"
+        },
+        {
+          "index": 6,
+          "text": "Je"
+        },
+        {
+          "index": 7,
+          "text": "peux"
+        },
+        {
+          "index": 8,
+          "text": "me"
+        },
+        {
+          "index": 9,
+          "text": "faire"
+        },
+        {
+          "index": 10,
+          "text": "la"
+        },
+        {
+          "index": 11,
+          "text": "lecture"
+        },
+        {
+          "index": 12,
+          "text": "à"
+        },
+        {
+          "index": 13,
+          "text": "moi-même",
+          "trailingPunct": " !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,23 +1,43 @@
 [
   {
-    "id": "fr-le-bus-du-matin",
+    "id": "fr-gasp-0129-lazy-little-brother",
     "language": "fr",
     "level": "A1",
-    "title": "Le bus du matin",
-    "summary": "Sophie boards the early bus, hunts for coins in one pocket, and still keeps her window seat ritual before school.",
+    "title": "Petit frère paresseux",
+    "summary": "I wake up and make fire.",
     "dir": "ltr",
-    "wordCount": 99,
-    "sentenceCount": 6
+    "wordCount": 45,
+    "sentenceCount": 7
   },
   {
-    "id": "fr-le-fromager-du-quartier",
+    "id": "fr-gasp-0087-i-like-to-read",
     "language": "fr",
     "level": "A1",
-    "title": "Le fromager du quartier",
-    "summary": "Noah follows the aroma of cheese, tastes a nutty slice, and learns to wrap cheese like a local.",
+    "title": "J'aime lire",
+    "summary": "I like to read.",
     "dir": "ltr",
-    "wordCount": 90,
-    "sentenceCount": 6
+    "wordCount": 55,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-gasp-0156-the-hungry-crocodile",
+    "language": "fr",
+    "level": "A1",
+    "title": "Le crocodile qui avait très faim",
+    "summary": "Once there was a very hungry crocodile.",
+    "dir": "ltr",
+    "wordCount": 44,
+    "sentenceCount": 5
+  },
+  {
+    "id": "fr-gasp-0030-feelings",
+    "language": "fr",
+    "level": "A1",
+    "title": "Les sentiments",
+    "summary": "My heart feels a lot of things.",
+    "dir": "ltr",
+    "wordCount": 51,
+    "sentenceCount": 5
   },
   {
     "id": "fr-le-matin-a-la-boulangerie",
@@ -28,6 +48,26 @@
     "dir": "ltr",
     "wordCount": 100,
     "sentenceCount": 8
+  },
+  {
+    "id": "fr-une-rencontre-au-cafe",
+    "language": "fr",
+    "level": "A1",
+    "title": "Une rencontre au café",
+    "summary": "Marie is sitting at the terrace of a café. She is drinking a coffee with cream and reading the newspaper.",
+    "dir": "ltr",
+    "wordCount": 101,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-le-fromager-du-quartier",
+    "language": "fr",
+    "level": "A1",
+    "title": "Le fromager du quartier",
+    "summary": "Noah follows the aroma of cheese, tastes a nutty slice, and learns to wrap cheese like a local.",
+    "dir": "ltr",
+    "wordCount": 90,
+    "sentenceCount": 6
   },
   {
     "id": "fr-le-pique-nique-au-parc",
@@ -50,13 +90,13 @@
     "sentenceCount": 8
   },
   {
-    "id": "fr-une-rencontre-au-cafe",
+    "id": "fr-le-bus-du-matin",
     "language": "fr",
     "level": "A1",
-    "title": "Une rencontre au café",
-    "summary": "Marie is sitting at the terrace of a café. She is drinking a coffee with cream and reading the newspaper.",
+    "title": "Le bus du matin",
+    "summary": "Sophie boards the early bus, hunts for coins in one pocket, and still keeps her window seat ritual before school.",
     "dir": "ltr",
-    "wordCount": 101,
-    "sentenceCount": 8
+    "wordCount": 99,
+    "sentenceCount": 6
   }
 ]

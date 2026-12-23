@@ -1,0 +1,317 @@
+{
+  "id": "ja-gasp-0120-hair",
+  "language": "ja",
+  "level": "A0",
+  "title": "髪",
+  "sourceTitle": "Hair",
+  "summary": "Thuli has short hair.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 59,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Thuli has short hair.",
+      "targetText": "トゥーリは髪が短いです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "トゥーリ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "髪"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "短い"
+        },
+        {
+          "index": 5,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Anna has long hair.",
+      "targetText": "アナは髪が長いです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "アナ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "髪"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "長い"
+        },
+        {
+          "index": 5,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Cathy has the longest hair.",
+      "targetText": "キャシーは髪が一番長いです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "キャシー"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "髪"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "一番"
+        },
+        {
+          "index": 5,
+          "text": "長い"
+        },
+        {
+          "index": 6,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Zama has plaited her hair.",
+      "targetText": "ザーマは髪を編みこんでいます。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ザーマ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "髪"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "編み"
+        },
+        {
+          "index": 5,
+          "text": "こ"
+        },
+        {
+          "index": 6,
+          "text": "んで"
+        },
+        {
+          "index": 7,
+          "text": "い"
+        },
+        {
+          "index": 8,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Baba has a beard.",
+      "targetText": "ババはひげを生やしています。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ババ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "ひ"
+        },
+        {
+          "index": 3,
+          "text": "げ"
+        },
+        {
+          "index": 4,
+          "text": "を"
+        },
+        {
+          "index": 5,
+          "text": "生"
+        },
+        {
+          "index": 6,
+          "text": "や"
+        },
+        {
+          "index": 7,
+          "text": "し"
+        },
+        {
+          "index": 8,
+          "text": "てい"
+        },
+        {
+          "index": 9,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Zanele has combed her hair.",
+      "targetText": "ザネレは髪をとかしました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ザネレ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "髪"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "とか"
+        },
+        {
+          "index": 5,
+          "text": "しま"
+        },
+        {
+          "index": 6,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Thabo has cut his hair.",
+      "targetText": "ターボは髪を切りました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ターボ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "髪"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "切り"
+        },
+        {
+          "index": 5,
+          "text": "ま"
+        },
+        {
+          "index": 6,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Themba has shaved his hair.",
+      "targetText": "テンバは髪をそりました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "テンバ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "髪"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "そり"
+        },
+        {
+          "index": 5,
+          "text": "ま"
+        },
+        {
+          "index": 6,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ]
+}

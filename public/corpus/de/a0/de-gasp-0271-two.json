@@ -1,0 +1,161 @@
+{
+  "id": "de-gasp-0271-two",
+  "language": "de",
+  "level": "A0",
+  "title": "Zwei",
+  "sourceTitle": "Two",
+  "summary": "Two little hands to hold.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/de"
+  },
+  "dir": "ltr",
+  "wordCount": 26,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Two little hands to hold.",
+      "targetText": "Zwei kleine Hände zum Halten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zwei"
+        },
+        {
+          "index": 1,
+          "text": "kleine"
+        },
+        {
+          "index": 2,
+          "text": "Hände"
+        },
+        {
+          "index": 3,
+          "text": "zum"
+        },
+        {
+          "index": 4,
+          "text": "Halten",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Two little feet to kick.",
+      "targetText": "Zwei kleine Füße zum Schießen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zwei"
+        },
+        {
+          "index": 1,
+          "text": "kleine"
+        },
+        {
+          "index": 2,
+          "text": "Füße"
+        },
+        {
+          "index": 3,
+          "text": "zum"
+        },
+        {
+          "index": 4,
+          "text": "Schießen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Two little eyes to see.",
+      "targetText": "Zwei kleine Augen zum Sehen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zwei"
+        },
+        {
+          "index": 1,
+          "text": "kleine"
+        },
+        {
+          "index": 2,
+          "text": "Augen"
+        },
+        {
+          "index": 3,
+          "text": "zum"
+        },
+        {
+          "index": 4,
+          "text": "Sehen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Two little ears to hear.",
+      "targetText": "Zwei kleine Ohren zum Hören.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zwei"
+        },
+        {
+          "index": 1,
+          "text": "kleine"
+        },
+        {
+          "index": 2,
+          "text": "Ohren"
+        },
+        {
+          "index": 3,
+          "text": "zum"
+        },
+        {
+          "index": 4,
+          "text": "Hören",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "And two loving arms to HUG!",
+      "targetText": "Und zwei liebende Arme zum Umarmen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Und"
+        },
+        {
+          "index": 1,
+          "text": "zwei"
+        },
+        {
+          "index": 2,
+          "text": "liebende"
+        },
+        {
+          "index": 3,
+          "text": "Arme"
+        },
+        {
+          "index": 4,
+          "text": "zum"
+        },
+        {
+          "index": 5,
+          "text": "Umarmen",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ]
+}

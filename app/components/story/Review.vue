@@ -30,7 +30,7 @@ const sentences = computed(() => {
 </script>
 
 <template>
-  <div class="divider flex flex-col gap-5">
+  <div class="flex flex-col gap-8">
     <h3 class="text-2xl font-semibold tracking-tight">Your story</h3>
     <ol class="flex max-w-[65ch] flex-col gap-8">
       <li v-for="sentence in sentences" :key="sentence.index" class="flex flex-col gap-2">

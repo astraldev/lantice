@@ -1,0 +1,295 @@
+{
+  "id": "ja-gasp-0302-fire",
+  "language": "ja",
+  "level": "A0",
+  "title": "火",
+  "sourceTitle": "Fire",
+  "summary": "Look, fire!",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  },
+  "dir": "ltr",
+  "wordCount": 53,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look, fire!",
+      "targetText": "ほら、火だ！",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ほら",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 1,
+          "text": "火"
+        },
+        {
+          "index": 2,
+          "text": "だ",
+          "trailingPunct": "！"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Fire burns.",
+      "targetText": "火は燃えます。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "火"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "燃"
+        },
+        {
+          "index": 3,
+          "text": "え"
+        },
+        {
+          "index": 4,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Fire cooks.",
+      "targetText": "火で料理をします。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "火"
+        },
+        {
+          "index": 1,
+          "text": "で"
+        },
+        {
+          "index": 2,
+          "text": "料理"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "し"
+        },
+        {
+          "index": 5,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Fire gives warmth.",
+      "targetText": "火は暖かさを与えてくれます。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "火"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "暖か"
+        },
+        {
+          "index": 3,
+          "text": "さ"
+        },
+        {
+          "index": 4,
+          "text": "を"
+        },
+        {
+          "index": 5,
+          "text": "与"
+        },
+        {
+          "index": 6,
+          "text": "えて"
+        },
+        {
+          "index": 7,
+          "text": "く"
+        },
+        {
+          "index": 8,
+          "text": "れ"
+        },
+        {
+          "index": 9,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Fire gives light.",
+      "targetText": "火は明かりを与えてくれます。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "火"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "明かり"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "与"
+        },
+        {
+          "index": 5,
+          "text": "えて"
+        },
+        {
+          "index": 6,
+          "text": "く"
+        },
+        {
+          "index": 7,
+          "text": "れ"
+        },
+        {
+          "index": 8,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Look, fire!",
+      "targetText": "見て、火だ！",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "見"
+        },
+        {
+          "index": 1,
+          "text": "て",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "火"
+        },
+        {
+          "index": 3,
+          "text": "だ",
+          "trailingPunct": "！"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Fire is wonderful.",
+      "targetText": "火はとても素晴らしいものです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "火"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "とても"
+        },
+        {
+          "index": 3,
+          "text": "素晴らしい"
+        },
+        {
+          "index": 4,
+          "text": "もの"
+        },
+        {
+          "index": 5,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "And it is powerful.",
+      "targetText": "そして火は強い力を持っています。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "そして"
+        },
+        {
+          "index": 1,
+          "text": "火"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "強い"
+        },
+        {
+          "index": 4,
+          "text": "力"
+        },
+        {
+          "index": 5,
+          "text": "を"
+        },
+        {
+          "index": 6,
+          "text": "持"
+        },
+        {
+          "index": 7,
+          "text": "って"
+        },
+        {
+          "index": 8,
+          "text": "い"
+        },
+        {
+          "index": 9,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ]
+}

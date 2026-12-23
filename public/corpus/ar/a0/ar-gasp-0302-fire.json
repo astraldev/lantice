@@ -1,0 +1,167 @@
+{
+  "id": "ar-gasp-0302-fire",
+  "language": "ar",
+  "level": "A0",
+  "title": "النار",
+  "sourceTitle": "Fire",
+  "summary": "Look, fire!",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "dir": "rtl",
+  "wordCount": 23,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Look, fire!",
+      "targetText": "!انظر إلى النار",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "انظر",
+          "leadingPunct": "!"
+        },
+        {
+          "index": 1,
+          "text": "إلى"
+        },
+        {
+          "index": 2,
+          "text": "النار"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Fire burns.",
+      "targetText": "النار تحرق",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "النار"
+        },
+        {
+          "index": 1,
+          "text": "تحرق"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Fire cooks.",
+      "targetText": "النار تمكننا من طهي الطعام",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "النار"
+        },
+        {
+          "index": 1,
+          "text": "تمكننا"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "طهي"
+        },
+        {
+          "index": 4,
+          "text": "الطعام"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Fire gives warmth.",
+      "targetText": "النار تعطينا الدفء",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "النار"
+        },
+        {
+          "index": 1,
+          "text": "تعطينا"
+        },
+        {
+          "index": 2,
+          "text": "الدفء"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Fire gives light.",
+      "targetText": "النار تزودنا بالضوء",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "النار"
+        },
+        {
+          "index": 1,
+          "text": "تزودنا"
+        },
+        {
+          "index": 2,
+          "text": "بالضوء"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Look, fire!",
+      "targetText": "!انظر إلى النار",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "انظر",
+          "leadingPunct": "!"
+        },
+        {
+          "index": 1,
+          "text": "إلى"
+        },
+        {
+          "index": 2,
+          "text": "النار"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Fire is wonderful.",
+      "targetText": "النار رائعة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "النار"
+        },
+        {
+          "index": 1,
+          "text": "رائعة"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "And it is powerful.",
+      "targetText": "النار قوية",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "النار"
+        },
+        {
+          "index": 1,
+          "text": "قوية"
+        }
+      ]
+    }
+  ]
+}

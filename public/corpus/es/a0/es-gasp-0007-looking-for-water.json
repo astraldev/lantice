@@ -1,0 +1,115 @@
+{
+  "id": "es-gasp-0007-looking-for-water",
+  "language": "es",
+  "level": "A0",
+  "title": "Buscando agua",
+  "sourceTitle": "Looking for water",
+  "summary": "Where can I get water.",
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/es"
+  },
+  "dir": "ltr",
+  "wordCount": 16,
+  "sentences": [
+    {
+      "index": 0,
+      "sourceText": "Where can I get water.",
+      "targetText": "¿Dónde encontraré agua?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dónde",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "encontraré"
+        },
+        {
+          "index": 2,
+          "text": "agua",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "There is some water in the pot.",
+      "targetText": "Hay un poco en la olla.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hay"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "poco"
+        },
+        {
+          "index": 3,
+          "text": "en"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "olla",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "It is too hot.",
+      "targetText": "Está demasiado caliente.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Está"
+        },
+        {
+          "index": 1,
+          "text": "demasiado"
+        },
+        {
+          "index": 2,
+          "text": "caliente",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Can this water be cold.",
+      "targetText": "¿Estará fría esta agua?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Estará",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 1,
+          "text": "fría"
+        },
+        {
+          "index": 2,
+          "text": "esta"
+        },
+        {
+          "index": 3,
+          "text": "agua",
+          "trailingPunct": "?"
+        }
+      ]
+    }
+  ]
+}
