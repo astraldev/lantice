@@ -18,12 +18,12 @@ function insertAccent(char: string) {
 </script>
 
 <template>
-  <div role="group" :aria-label="label" class="flex flex-wrap items-center gap-1.5">
+  <div role="group" :aria-label="label" class="flex flex-wrap gap-2">
     <button
       v-for="char in characters"
       :key="char"
       type="button"
-      class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-(--border-subtle) bg-(--surface-elevated) text-lg text-(--ink-primary) transition-colors hover:border-(--accent-primary) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--accent-primary)"
+      class="size-11 rounded-xl border-2 border-(--border-subtle) bg-(--surface-elevated) text-lg font-medium transition-colors hover:border-(--border-strong)"
       @mousedown.prevent
       @click="insertAccent(char)"
     >

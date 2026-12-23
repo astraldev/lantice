@@ -1,0 +1,22 @@
+<script setup lang="ts">
+export interface PageHeaderProps {
+  /** Page heading. */
+  title: string
+  /** One plain sentence under the heading. @default '' */
+  lead?: string
+}
+
+withDefaults(defineProps<PageHeaderProps>(), { lead: '' })
+</script>
+
+<template>
+  <header class="flex flex-wrap items-start justify-between gap-x-6 gap-y-4">
+    <div class="flex flex-col gap-1.5">
+      <h1 class="text-3xl leading-11 font-semibold tracking-tight text-balance sm:text-4xl">
+        {{ title }}
+      </h1>
+      <p v-if="lead" class="max-w-[65ch] text-(--ink-secondary)">{{ lead }}</p>
+    </div>
+    <slot />
+  </header>
+</template>

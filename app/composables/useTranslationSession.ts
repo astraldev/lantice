@@ -3,6 +3,7 @@ import { computed, ref, shallowRef, toValue } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 import type { Story } from '~~/shared/types/corpus'
 import { doesCharMatch } from '~~/shared/utils/diacritics'
+import { listTypedWordKeys } from '~~/shared/utils/sessionProgress'
 import { formatWordKey } from '~~/shared/utils/wordKey'
 
 export interface SkippedWordRecord {
@@ -20,9 +21,22 @@ export interface SkippedWordRecord {
 
 export interface TranslationSessionOptions {
   /** Story being practiced. */
-  story: Story
+  story: MaybeRefOrGetter<Story | null>
   /** Require exact diacritics when true. @default false */
   strictAccents?: MaybeRefOrGetter<boolean>
+}
+
+export interface RestoreSessionOptions {
+  /** Zero-based index of the sentence to resume. */
+  sentenceIndex: number
+  /** Zero-based index of the word to resume. */
+  wordIndex: number
+  /** Keys of words skipped before this cursor. */
+  skippedKeys: string[]
+  /** Number of correctly typed characters before resuming. */
+  correctChars: number
+  /** Total typed characters before resuming. */
+  totalTypedChars: number
 }
 
 const TYPO_FLASH_DURATION_MS = 200
@@ -40,7 +54,8 @@ export function useTranslationSession(options: TranslationSessionOptions) {
 
   const typoFlash = useTimeoutFn(() => {}, TYPO_FLASH_DURATION_MS, { immediate: false })
 
-  const activeSentence = computed(() => options.story.sentences[sentenceIndex.value])
+  const currentStory = computed(() => toValue(options.story))
+  const activeSentence = computed(() => currentStory.value?.sentences[sentenceIndex.value])
   const activeToken = computed(() => activeSentence.value?.tokens[wordIndex.value])
   const isWordComplete = computed(() => {
     const token = activeToken.value
@@ -48,15 +63,16 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   })
 
   function advance() {
+    const story = currentStory.value
     const sentence = activeSentence.value
-    if (!sentence) return
+    if (!story || !sentence) return
     currentInput.value = ''
 
     if (wordIndex.value + 1 < sentence.tokens.length) {
       wordIndex.value += 1
       return
     }
-    if (sentenceIndex.value + 1 < options.story.sentences.length) {
+    if (sentenceIndex.value + 1 < story.sentences.length) {
       sentenceIndex.value += 1
       wordIndex.value = 0
       return
@@ -73,7 +89,8 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   }
 
   function typeChar(char: string) {
-    if (isCompleted.value) return
+    const story = currentStory.value
+    if (!story || isCompleted.value) return
     const token = activeToken.value
     if (!token) return
 
@@ -102,7 +119,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     currentInput.value += expected
 
     const isFinalWord =
-      sentenceIndex.value === options.story.sentences.length - 1 &&
+      sentenceIndex.value === story.sentences.length - 1 &&
       wordIndex.value === (activeSentence.value?.tokens.length ?? 0) - 1
 
     if (isFinalWord && currentInput.value.length === token.text.length) {
@@ -141,6 +158,44 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     advance()
   }
 
+  function restore(saved: RestoreSessionOptions): boolean {
+    const story = currentStory.value
+    if (!story) return false
+
+    const typedKeys = listTypedWordKeys(story.sentences, {
+      sentenceIndex: saved.sentenceIndex,
+      wordIndex: saved.wordIndex,
+      skippedKeys: saved.skippedKeys,
+    })
+    if (!typedKeys) return false
+
+    const skippedSet = new Set(saved.skippedKeys)
+    const restoredSkipped: SkippedWordRecord[] = []
+    for (const sentence of story.sentences) {
+      for (const token of sentence.tokens) {
+        if (!skippedSet.has(formatWordKey(sentence.index, token.index))) continue
+        restoredSkipped.push({
+          sentenceIndex: sentence.index,
+          wordIndex: token.index,
+          word: token.text,
+          gloss: token.gloss ?? '',
+          sourceSentence: sentence.sourceText,
+        })
+      }
+    }
+
+    sentenceIndex.value = saved.sentenceIndex
+    wordIndex.value = saved.wordIndex
+    currentInput.value = ''
+    completedKeys.value = typedKeys
+    skippedRecords.value = restoredSkipped
+    correctChars.value = saved.correctChars
+    totalTypedChars.value = saved.totalTypedChars
+    isCompleted.value = false
+    typoFlash.stop()
+    return true
+  }
+
   function reset() {
     sentenceIndex.value = 0
     wordIndex.value = 0
@@ -169,6 +224,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     backspace,
     peek,
     skip,
+    restore,
     reset,
   }
 }

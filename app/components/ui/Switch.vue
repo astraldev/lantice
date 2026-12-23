@@ -27,17 +27,17 @@ function onValueChange(value: boolean) {
 <template>
   <div class="flex items-center justify-between gap-4">
     <label :for="switchId" class="flex flex-col gap-0.5 text-base">
-      <span class="text-(--ink-primary)">{{ label }}</span>
+      <span class="font-medium">{{ label }}</span>
       <span class="text-(--ink-secondary)">{{ description }}</span>
     </label>
     <SwitchRoot
       :id="switchId"
       :model-value="modelValue"
-      class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full border border-(--border-subtle) bg-(--surface-elevated) transition-colors data-[state=checked]:border-(--accent-primary) data-[state=checked]:bg-(--accent-primary)"
+      class="inline-flex h-8 w-14 shrink-0 cursor-pointer items-center rounded-full border-2 border-(--border-strong) bg-(--surface-subtle) transition-colors data-[state=checked]:border-(--accent-primary) data-[state=checked]:bg-(--accent-primary)"
       @update:model-value="onValueChange"
     >
       <SwitchThumb
-        class="block size-5 translate-x-0.5 rounded-full bg-(--surface-page) shadow transition-transform data-[state=checked]:translate-x-5"
+        class="block size-6 translate-x-0.5 rounded-full bg-white shadow transition-transform data-[state=checked]:translate-x-6"
       />
     </SwitchRoot>
   </div>

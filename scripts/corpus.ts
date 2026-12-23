@@ -7,12 +7,13 @@ import { promisify } from 'node:util'
 import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
 
-import type { Story } from '../shared/types/corpus.ts'
+import type { CorpusLevelIndex, CorpusManifest, Story } from '../shared/types/corpus.ts'
 import {
   buildCorpusArtifacts,
   parseMeloLinguaStories,
 } from '../shared/utils/corpusTransform.ts'
 import { parseGlobalStorybookPair } from '../shared/utils/globalStorybooksTransform.ts'
+import { buildWordIndex } from './wordIndex.ts'
 
 const execFileAsync = promisify(execFile)
 
@@ -163,6 +164,50 @@ async function writeJsonFile(filePath: string, payload: unknown): Promise<void> 
   await writeFile(filePath, `${JSON.stringify(payload, null, 2)}\n`, 'utf8')
 }
 
+async function readJsonFile<T>(filePath: string): Promise<T> {
+  return JSON.parse(await readFile(filePath, 'utf8'))
+}
+
+/** Write each language's dictionary word list from the stories already in the corpus. */
+async function writeWordIndexes(outDir: string): Promise<void> {
+  const manifest = await readJsonFile<CorpusManifest>(resolve(outDir, 'manifest.json'))
+
+  for (const language of manifest.languages) {
+    const stories: Story[] = []
+    for (const band of language.levels) {
+      const levelDir = resolve(outDir, language.code, band.level.toLowerCase())
+      const level = await readJsonFile<CorpusLevelIndex>(resolve(levelDir, 'index.json'))
+      for (const item of level.stories) {
+        stories.push(await readJsonFile<Story>(resolve(levelDir, `${item.id}.json`)))
+      }
+    }
+    const index = buildWordIndex(stories, language.code)
+    await writeFile(
+      resolve(outDir, language.code, 'words.json'),
+      `${JSON.stringify(index)}\n`,
+      'utf8',
+    )
+    consola.success(`${language.name}: ${index.words.length} words`)
+  }
+}
+
+const wordsCommand = defineCommand({
+  meta: {
+    name: 'words',
+    description: 'Rebuild the dictionary word lists from the stories in public/corpus.',
+  },
+  args: {
+    out: {
+      type: 'string',
+      default: DEFAULT_OUTPUT_DIR,
+      description: 'Corpus directory to read stories from and write word lists to.',
+    },
+  },
+  async run(context) {
+    await writeWordIndexes(resolve(context.args.out))
+  },
+})
+
 const buildCommand = defineCommand({
   meta: {
     name: 'build',
@@ -224,6 +269,8 @@ const buildCommand = defineCommand({
       await writeJsonFile(resolve(outDir, relPath), storyPayload)
     }
 
+    await writeWordIndexes(outDir)
+
     consola.success(
       `Generated ${artifacts.manifest.totalStories} stories across ${artifacts.manifest.languages.length} languages in ${outDir}`,
     )
@@ -244,6 +291,7 @@ const main = defineCommand({
   },
   subCommands: {
     build: buildCommand,
+    words: wordsCommand,
   },
 })
 

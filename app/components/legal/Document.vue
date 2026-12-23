@@ -11,8 +11,6 @@ export interface LegalSection {
 export interface LegalDocumentProps {
   /** Page title rendered in the main `<h1>`. */
   title: string
-  /** Short plain summary directly below the title. */
-  summary: string
   /** Last revision date label, such as `December 2026`. */
   updatedLabel: string
   /** Ordered legal sections with anchor ids. */
@@ -23,12 +21,11 @@ defineProps<LegalDocumentProps>()
 </script>
 
 <template>
-  <article class="flex flex-col gap-10">
-    <header class="flex max-w-2xl flex-col gap-3 border-b border-(--border-subtle) pb-8">
-      <p class="text-base text-(--ink-muted)">Last updated {{ updatedLabel }}</p>
-      <h1 class="text-4xl font-medium tracking-tight sm:text-5xl">{{ title }}</h1>
-      <p class="text-base leading-relaxed text-(--ink-secondary)">{{ summary }}</p>
-    </header>
+  <article class="flex flex-col gap-8">
+    <div class="flex flex-col gap-1.5">
+      <SitePageHeader :title="title" />
+      <p class="text-sm text-(--ink-secondary)">Last updated {{ updatedLabel }}</p>
+    </div>
 
     <div class="grid items-start gap-10 lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-14">
       <nav aria-label="On this page" class="hidden lg:sticky lg:top-8 lg:block">
@@ -52,7 +49,7 @@ defineProps<LegalDocumentProps>()
           :id="section.id"
           class="flex scroll-mt-8 flex-col gap-3"
         >
-          <h2 class="text-2xl font-medium tracking-tight">{{ section.heading }}</h2>
+          <h2 class="text-2xl font-semibold tracking-tight">{{ section.heading }}</h2>
           <p
             v-for="paragraph in section.paragraphs"
             :key="paragraph"

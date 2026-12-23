@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { LegalSection } from '~/components/LegalDocument.vue'
+import type { LegalSection } from '~/components/legal/Document.vue'
 
 const SECTIONS: LegalSection[] = [
   {
@@ -59,10 +59,5 @@ useSeoMeta({
 </script>
 
 <template>
-  <LegalDocument
-    title="Terms of Use"
-    summary="Rules for using Practice Language, owning your on-device data, and respecting the open licenses behind every story."
-    updated-label="December 2026"
-    :sections="SECTIONS"
-  />
+  <LegalDocument title="Terms of Use" updated-label="December 2026" :sections="SECTIONS" />
 </template>

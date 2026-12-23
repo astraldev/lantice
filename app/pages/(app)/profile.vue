@@ -1,11 +1,18 @@
 <script setup lang="ts">
 import { storeToRefs } from 'pinia'
-import { computed, ref, useId, watch } from 'vue'
+import { computed, ref, shallowRef, useId, watch } from 'vue'
+import type { PracticeSessionRecord } from '~~/shared/types/account'
 
-import type { SkippedWordDisplayItem } from '~/components/SkippedWordList.vue'
+import type { SkippedWordDisplayItem } from '~/components/dictionary/SkippedWordList.vue'
 import { useAccountStore } from '~/stores/account'
 import { usePracticeHistoryStore } from '~/stores/practiceHistory'
 import { useSkippedWordsStore } from '~/stores/skippedWords'
+import { calculateAccuracyPercent } from '~/utils/practiceMetrics'
+import { formatPracticePath } from '~/utils/practiceRoute'
+import { formatPracticeTime } from '~/utils/time'
+
+const WORD_PREVIEW_COUNT = 12
+const STORY_PREVIEW_COUNT = 5
 
 const router = useRouter()
 const nameInputId = useId()
@@ -15,24 +22,71 @@ const historyStore = usePracticeHistoryStore()
 const skippedWordsStore = useSkippedWordsStore()
 
 const { account } = storeToRefs(accountStore)
-const { sessions, latestSession } = storeToRefs(historyStore)
-const { sortedWords } = storeToRefs(skippedWordsStore)
+const { sessions, latestSession, isReady: hasSessions } = storeToRefs(historyStore)
+const { sortedWords, isReady: hasWords } = storeToRefs(skippedWordsStore)
 
 const nameDraft = ref('')
+const showsAllWords = shallowRef(false)
 
-const initials = computed(() => {
-  const label = account.value?.displayName.trim() ?? 'L'
-  return label.slice(0, 2).toUpperCase()
+const finishedCount = computed(
+  () => sessions.value.filter((item) => item.completed || item.finishedOnce).length,
+)
+// Values wait for this device's data, so a zero is never shown and then replaced.
+const dataClass = computed(() => (hasSessions.value && hasWords.value ? '' : 'invisible'))
+const recentSessions = computed(() =>
+  sessions.value
+    .toSorted((a, b) => b.updatedAtMs - a.updatedAtMs)
+    .slice(0, STORY_PREVIEW_COUNT),
+)
+const accuracy = computed(() => {
+  const totalTypedChars = sumOf((item) => item.totalTypedChars ?? 0)
+  if (totalTypedChars === 0) return 0
+  return calculateAccuracyPercent({
+    correctChars: sumOf((item) => item.correctChars ?? 0),
+    totalTypedChars,
+  })
 })
-
+const stats = computed(() => [
+  { label: 'Stories finished', value: String(finishedCount.value) },
+  {
+    label: 'Practice time',
+    value: formatPracticeTime(sumOf((item) => item.activeDurationMs)),
+  },
+  { label: 'Accuracy', value: `${accuracy.value}%` },
+  { label: 'Skipped words', value: String(sortedWords.value.length) },
+])
+const continuePath = computed(() => {
+  const latest = latestSession.value
+  return latest && !latest.completed
+    ? formatPracticePath(latest.language, latest.level, latest.storyId)
+    : '/practice'
+})
+const isNameUnchanged = computed(() => {
+  const trimmed = nameDraft.value.trim()
+  return !trimmed || trimmed === account.value?.displayName
+})
 const skippedItems = computed<SkippedWordDisplayItem[]>(() =>
   sortedWords.value.map((entry) => ({
     key: entry.id,
     word: entry.word,
     gloss: entry.gloss,
     sourceSentence: entry.sourceSentence,
+    language: entry.language,
   })),
 )
+
+const visibleWords = computed(() =>
+  showsAllWords.value ? skippedItems.value : skippedItems.value.slice(0, WORD_PREVIEW_COUNT),
+)
+const hasMoreWords = computed(() => visibleWords.value.length < skippedItems.value.length)
+
+function sumOf(read: (item: PracticeSessionRecord) => number): number {
+  return sessions.value.reduce((sum, item) => sum + read(item), 0)
+}
+
+function showAllWords() {
+  showsAllWords.value = true
+}
 
 async function handleSaveName() {
   await accountStore.updateDisplayName(nameDraft.value)
@@ -53,91 +107,69 @@ watch(
 
 useSeoMeta({
   title: 'Profile',
-  description: 'Manage your on-device language practice account, lessons, and skipped words.',
+  description: 'Your finished stories, skipped words, and settings.',
 })
 </script>
 
 <template>
-  <section v-if="!account" class="flex max-w-xl flex-col items-start gap-4 py-8">
-    <h1 class="text-4xl font-medium tracking-tight">No local profile yet</h1>
-    <p class="text-base leading-relaxed text-(--ink-secondary)">
-      Start onboarding to create an on-device profile and track your lessons in IndexedDB.
-    </p>
-    <UiButton variant="primary" to="/onboarding">
-      <span>Get Started</span>
-      <Icon name="lucide:arrow-right" class="size-4" aria-hidden="true" />
-    </UiButton>
-  </section>
-
-  <div v-else class="flex flex-col gap-10">
-    <header class="flex items-center gap-4 border-b border-(--border-subtle) pb-8">
-      <span
-        class="flex size-14 shrink-0 items-center justify-center rounded-xl bg-(--accent-primary-soft) text-xl font-medium text-(--accent-primary)"
-        aria-hidden="true"
-      >
-        {{ initials }}
-      </span>
-      <div class="flex flex-col gap-0.5">
-        <h1 class="text-3xl font-medium tracking-tight sm:text-4xl">
-          {{ account.displayName }}
-        </h1>
-        <p class="text-base text-(--ink-muted)">Stored locally on this device</p>
+  <div class="flex flex-col gap-12">
+    <SitePageHeader title="Profile">
+      <div class="flex flex-wrap gap-3">
+        <SyncDialog />
+        <UiButton variant="primary" :to="continuePath">Continue reading</UiButton>
       </div>
-    </header>
+    </SitePageHeader>
 
-    <div
-      class="grid items-start gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.35fr)] lg:gap-12"
+    <dl class="grid grid-cols-2 gap-6 sm:grid-cols-4">
+      <div v-for="stat in stats" :key="stat.label" class="flex flex-col-reverse">
+        <dt class="text-(--ink-secondary)">{{ stat.label }}</dt>
+        <dd :class="dataClass" class="text-2xl font-semibold tabular-nums sm:text-3xl">
+          {{ stat.value }}
+        </dd>
+      </div>
+    </dl>
+
+    <div :class="dataClass" class="grid min-h-48 items-start gap-12 md:grid-cols-2">
+      <section aria-labelledby="recent-stories" class="flex flex-col gap-4">
+        <h2 id="recent-stories" class="text-xl font-semibold tracking-tight">
+          Recent stories
+        </h2>
+        <ProfileStoryList v-if="recentSessions.length > 0" :sessions="recentSessions" />
+        <p v-else class="text-(--ink-secondary)">Stories you open show up here.</p>
+      </section>
+
+      <section aria-labelledby="skipped-words" class="flex flex-col items-start gap-4">
+        <h2 id="skipped-words" class="text-xl font-semibold tracking-tight">Skipped words</h2>
+        <DictionarySkippedWordList v-if="visibleWords.length > 0" :items="visibleWords" />
+        <p v-else class="text-(--ink-secondary)">Words you skip in a story show up here.</p>
+        <UiButton v-if="hasMoreWords" @click="showAllWords">
+          Show all {{ skippedItems.length }}
+        </UiButton>
+      </section>
+    </div>
+
+    <section
+      aria-labelledby="settings"
+      class="flex flex-col gap-5 border-t border-(--border-subtle) pt-8"
     >
-      <aside
-        class="flex flex-col gap-6 rounded-xl border border-(--border-subtle) bg-(--surface-elevated) p-6"
-      >
-        <form class="flex flex-col gap-4" @submit.prevent="handleSaveName">
+      <h2 id="settings" class="text-xl font-semibold tracking-tight">Settings</h2>
+      <div class="flex flex-wrap items-end justify-between gap-5">
+        <form class="flex flex-wrap items-end gap-3" @submit.prevent="handleSaveName">
           <div class="flex flex-col gap-1.5">
-            <label :for="nameInputId" class="text-base text-(--ink-secondary)">
-              Profile name
-            </label>
+            <label :for="nameInputId">Name</label>
             <input
               :id="nameInputId"
               v-model="nameDraft"
               type="text"
               maxlength="40"
-              class="min-h-12 rounded-lg border border-(--border-subtle) bg-(--surface-page) px-4 text-base text-(--ink-primary) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--accent-primary)"
+              autocomplete="given-name"
+              class="field w-64 px-4"
             />
           </div>
-          <UiButton variant="secondary" type="submit" button-class="w-full"
-            >Save name</UiButton
-          >
+          <UiButton type="submit" :disabled="isNameUnchanged">Save name</UiButton>
         </form>
-
-        <div class="border-t border-(--border-subtle) pt-5">
-          <button
-            type="button"
-            class="inline-flex min-h-11 items-center gap-2 text-base text-(--state-error) hover:underline"
-            @click="handleDelete"
-          >
-            <Icon name="lucide:trash-2" class="size-4" aria-hidden="true" />
-            <span>Delete local profile and progress</span>
-          </button>
-        </div>
-      </aside>
-
-      <div class="flex flex-col gap-10">
-        <ProfileContinueLessonCard :account="account" :latest-session="latestSession" />
-
-        <section aria-label="Skipped words" class="flex flex-col gap-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 class="text-2xl font-medium tracking-tight">Skipped words</h2>
-            <span class="text-base text-(--ink-muted) tabular-nums">
-              {{ skippedItems.length }} saved · {{ sessions.length }} lessons
-            </span>
-          </div>
-
-          <SkippedWordList
-            :items="skippedItems"
-            empty-message="Words you skip while translating appear here for review."
-          />
-        </section>
+        <ProfileDeleteDialog @confirmed="handleDelete" />
       </div>
-    </div>
+    </section>
   </div>
 </template>

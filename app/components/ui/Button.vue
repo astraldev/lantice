@@ -7,17 +7,18 @@ import { computed } from 'vue'
 defineOptions({ inheritAttrs: false })
 
 const buttonVariants = cva(
-  'inline-flex min-h-11 items-center justify-center gap-2 rounded-lg text-base transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--accent-primary) disabled:cursor-not-allowed disabled:opacity-40',
+  'inline-flex min-h-11 items-center justify-center gap-2 rounded-xl text-base transition-colors disabled:cursor-not-allowed disabled:opacity-45',
   {
     variants: {
       variant: {
         primary:
-          'bg-(--accent-primary) px-6 py-2.5 font-semibold text-(--accent-ink) hover:opacity-90',
+          'bg-(--accent-primary) px-5 font-semibold text-(--accent-ink) hover:bg-(--accent-primary-hover)',
         secondary:
-          'border border-(--border-subtle) bg-(--surface-elevated) px-6 py-2.5 text-(--ink-primary) hover:border-(--border-strong)',
-        ghost:
-          'px-2.5 text-(--ink-secondary) hover:bg-(--surface-subtle) hover:text-(--ink-primary)',
-        icon: 'min-w-11 text-(--ink-secondary) hover:bg-(--surface-subtle) hover:text-(--ink-primary)',
+          'border border-(--border-strong) bg-(--surface-elevated) px-5 text-(--ink-primary) hover:border-(--ink-muted)',
+        ghost: 'px-3 text-[0.9375rem] text-(--ink-secondary) hover:text-(--ink-primary)',
+        icon: 'min-w-11 text-(--ink-secondary) hover:text-(--ink-primary)',
+        danger:
+          'border border-(--border-strong) px-5 text-(--state-error) hover:border-(--state-error)',
       },
     },
     defaultVariants: {

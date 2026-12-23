@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { LegalSection } from '~/components/LegalDocument.vue'
+import type { LegalSection } from '~/components/legal/Document.vue'
 
 const SECTIONS: LegalSection[] = [
   {
@@ -24,6 +24,7 @@ const SECTIONS: LegalSection[] = [
     paragraphs: [
       'When you choose to transfer progress between two of your own devices, both browsers connect temporarily to a short-lived pairing room over a stateless WebSocket relay.',
       'The relay forwards packets directly between the two connected peers while the room is open and discards the room as soon as either device disconnects or the session expires. No copy of your progress is written to disk or retained on any server.',
+      'Your progress is encrypted on the sending device with a key made for that one transfer. The relay passes the encrypted data along and does not hold the key.',
     ],
   },
   {
@@ -32,13 +33,14 @@ const SECTIONS: LegalSection[] = [
     paragraphs: [
       'Static pages, story bundles, and fonts are delivered by our web host and Google Fonts (for the Geom typeface). Standard HTTP server logs on those infrastructure providers may record your IP address, user agent, and requested URL for routine delivery and abuse prevention.',
       'Story datasets are bundled as static files and never send your typed translations to third-party language APIs.',
+      'When you look up a word in the dictionary, our server requests that word from Wiktionary and keeps the public definition for up to a week. Wiktionary does not receive your IP address, profile, or progress.',
     ],
   },
   {
     id: 'deleting-data',
     heading: 'Deleting your data',
     paragraphs: [
-      'You control your data directly on your device. Visit your Profile page and select "Delete local profile and progress" to erase your account, session history, and skipped words from IndexedDB immediately.',
+      'You control your data directly on your device. Visit your Profile page and select "Delete profile" to erase your account, session history, and skipped words from IndexedDB immediately.',
       'You can also clear site data for this domain at any time through your browser settings.',
     ],
   },
@@ -59,10 +61,5 @@ useSeoMeta({
 </script>
 
 <template>
-  <LegalDocument
-    title="Privacy Policy"
-    summary="Everything you type and every lesson you finish stays on your device unless you explicitly transfer it to another browser."
-    updated-label="December 2026"
-    :sections="SECTIONS"
-  />
+  <LegalDocument title="Privacy Policy" updated-label="December 2026" :sections="SECTIONS" />
 </template>

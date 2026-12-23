@@ -45,6 +45,6 @@
       </nav>
     </div>
 
-    <DitherBand />
+    <SiteDitherBand />
   </footer>
 </template>

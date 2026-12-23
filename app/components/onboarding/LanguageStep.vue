@@ -1,94 +1,66 @@
 <script setup lang="ts">
 import { cva } from 'class-variance-authority'
 import { computed } from 'vue'
-import type { LanguageCatalogEntry } from '~~/shared/data/languages'
+import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 
-const tileVariants = cva(
-  'group flex w-full items-center justify-between gap-4 rounded-xl border px-4 py-3.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--accent-primary)',
+const languageVariants = cva(
+  'flex h-full w-full cursor-pointer flex-col items-center gap-4 rounded-2xl border px-3 py-7 text-center transition-colors',
   {
     variants: {
-      available: {
-        true: 'cursor-pointer border-(--border-subtle) bg-(--surface-elevated) hover:border-(--accent-primary)',
-        false: 'cursor-not-allowed border-(--border-subtle) bg-(--surface-page) opacity-45',
-      },
-    },
-  },
-)
-
-const monogramVariants = cva(
-  'flex size-10 shrink-0 items-center justify-center rounded-lg text-base font-medium',
-  {
-    variants: {
-      available: {
-        true: 'bg-(--accent-primary-soft) text-(--accent-primary)',
-        false: 'bg-(--surface-subtle) text-(--ink-muted)',
+      selected: {
+        true: 'border-(--accent-primary) bg-(--accent-primary-soft)',
+        false:
+          'border-(--border-subtle) bg-(--surface-elevated) hover:border-(--border-strong)',
       },
     },
   },
 )
 
 export interface LanguageStepProps {
-  /** Languages presented for selection. */
-  languages: LanguageCatalogEntry[]
+  /** Code of the chosen language, or an empty string. */
+  selectedCode: string
 }
+
+const emit = defineEmits<{
+  selected: [code: string]
+}>()
 
 const props = defineProps<LanguageStepProps>()
 
-const languageCards = computed(() =>
-  props.languages.map((item) => ({
-    ...item,
-    route: `/onboarding/${item.code}`,
-    tileClass: tileVariants({ available: item.available }),
-    monogramClass: monogramVariants({ available: item.available }),
+const languages = computed(() =>
+  SUPPORTED_LANGUAGES.filter((entry) => entry.available).map((entry) => ({
+    ...entry,
+    isSelected: entry.code === props.selectedCode,
+    buttonClass: languageVariants({ selected: entry.code === props.selectedCode }),
   })),
 )
+
+function handleSelect(code: string) {
+  emit('selected', code)
+}
 </script>
 
 <template>
-  <section aria-label="Choose a language" class="flex flex-col gap-8">
-    <header class="flex flex-col gap-2">
-      <h1 class="text-3xl font-medium tracking-tight sm:text-4xl">
-        Which language are you learning?
-      </h1>
-      <p class="text-base text-(--ink-secondary)">
-        You can switch languages anytime from your profile.
-      </p>
-    </header>
-
-    <ul class="grid gap-3 sm:grid-cols-2">
-      <li v-for="item in languageCards" :key="item.code">
-        <NuxtLink v-if="item.available" :to="item.route" :class="item.tileClass">
-          <span class="flex items-center gap-3.5">
-            <span :class="item.monogramClass" aria-hidden="true">{{ item.monogram }}</span>
-            <span class="flex flex-col">
-              <span class="text-lg font-medium text-(--ink-primary)">{{
-                item.nativeName
-              }}</span>
-              <span class="text-base text-(--ink-secondary)">{{ item.name }}</span>
-            </span>
-          </span>
-
-          <Icon
-            name="lucide:chevron-right"
-            class="size-5 shrink-0 text-(--ink-muted) transition-transform group-hover:translate-x-0.5 group-hover:text-(--accent-primary)"
-            aria-hidden="true"
-          />
-        </NuxtLink>
-
-        <div v-else :class="item.tileClass" aria-disabled="true">
-          <span class="flex items-center gap-3.5">
-            <span :class="item.monogramClass" aria-hidden="true">{{ item.monogram }}</span>
-            <span class="flex flex-col">
-              <span class="text-lg font-medium text-(--ink-primary)">{{
-                item.nativeName
-              }}</span>
-              <span class="text-base text-(--ink-secondary)">{{ item.name }}</span>
-            </span>
-          </span>
-
-          <span class="text-base text-(--ink-muted)">Soon</span>
-        </div>
-      </li>
-    </ul>
-  </section>
+  <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
+    <li v-for="item in languages" :key="item.code">
+      <button
+        type="button"
+        :aria-pressed="item.isSelected"
+        :class="item.buttonClass"
+        @click="handleSelect(item.code)"
+      >
+        <span
+          class="flex size-16 items-center justify-center rounded-full bg-(--accent-primary-soft) text-2xl font-medium text-(--accent-primary)"
+          :lang="item.code"
+          aria-hidden="true"
+        >
+          {{ item.monogram }}
+        </span>
+        <span class="flex flex-col">
+          <span class="text-lg font-medium" :lang="item.code">{{ item.nativeName }}</span>
+          <span class="text-(--ink-secondary)">{{ item.name }}</span>
+        </span>
+      </button>
+    </li>
+  </ul>
 </template>

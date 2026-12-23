@@ -8,7 +8,12 @@ export function findSupportedLanguage(code: string): LanguageCatalogEntry | unde
   return SUPPORTED_LANGUAGES.find((entry) => entry.code === normalized)
 }
 
-/** Format the canonical route path for a language and CEFR level practice session. */
-export function formatPracticePath(language: string, level: CefrLevel): string {
-  return `/practice/${language.toLowerCase()}/${level.toLowerCase()}`
+/** Format the practice route for a language and level, optionally opening a specific story. */
+export function formatPracticePath(
+  language: string,
+  level: CefrLevel,
+  storyId?: string,
+): string {
+  const path = `/practice/${language.toLowerCase()}/${level.toLowerCase()}`
+  return storyId ? `${path}?story=${encodeURIComponent(storyId)}` : path
 }

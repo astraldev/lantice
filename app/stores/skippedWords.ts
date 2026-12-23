@@ -1,6 +1,7 @@
 import { defineStore } from 'pinia'
-import { computed, ref, watch } from 'vue'
+import { computed, ref, shallowRef, watch } from 'vue'
 import type { SkippedWordEntry } from '~~/shared/types/account'
+import type { CefrLevel } from '~~/shared/types/corpus'
 
 import { useAccountStore } from '~/stores/account'
 import { localDb } from '~/utils/localDbManager'
@@ -8,6 +9,8 @@ import { localDb } from '~/utils/localDbManager'
 export interface RecordSkippedWordOptions {
   /** Target language code. */
   language: string
+  /** Level of the story the word was skipped in. */
+  level: CefrLevel
   /** Canonical target word. */
   word: string
   /** Optional short gloss. */
@@ -20,6 +23,12 @@ export interface RecordSkippedWordOptions {
 export const useSkippedWordsStore = defineStore('skippedWords', () => {
   const accountStore = useAccountStore()
   const words = ref<SkippedWordEntry[]>([])
+  const loadedAccountId = shallowRef<string | null>(null)
+
+  /** True once the data on this device has been read. */
+  const isReady = computed(
+    () => accountStore.isHydrated && loadedAccountId.value === accountStore.accountId,
+  )
 
   const sortedWords = computed(() =>
     words.value.toSorted((a, b) => b.updatedAtMs - a.updatedAtMs),
@@ -32,11 +41,14 @@ export const useSkippedWordsStore = defineStore('skippedWords', () => {
       index: 'by-account',
       key: accountId,
     })
+    loadedAccountId.value = accountId
   }
 
   async function recordSkippedWord(options: RecordSkippedWordOptions) {
-    const id = accountStore.accountId
-    if (!id || !import.meta.client) return
+    const { id } = await accountStore.ensureAccount({
+      targetLanguage: options.language,
+      cefrLevel: options.level,
+    })
 
     const recordId = `${id}:${options.language}:${options.word.toLocaleLowerCase()}`
     const previous = await localDb.get('skippedWords', recordId)
@@ -59,6 +71,7 @@ export const useSkippedWordsStore = defineStore('skippedWords', () => {
     (id) => {
       if (!id) {
         words.value = []
+        loadedAccountId.value = null
         return
       }
       void load(id)
@@ -68,7 +81,9 @@ export const useSkippedWordsStore = defineStore('skippedWords', () => {
 
   return {
     words,
+    isReady,
     sortedWords,
+    load,
     recordSkippedWord,
   }
 })

@@ -1,17 +1,17 @@
 <script setup lang="ts">
-import type { CefrLevel } from '~~/shared/types/corpus'
-
 export interface HeaderProps {
-  /** Active target language display label. */
-  languageLabel: string
-  /** Active CEFR proficiency band. */
-  level: CefrLevel
-  /** Formatted sentence progress ratio, such as `1 / 4`. */
-  sentenceProgressLabel: string
+  /** Target-language story title. */
+  title: string
+  /** Language and level, such as `French A1`. */
+  levelLabel: string
   /** Formatted active elapsed duration, such as `0:42`. */
   formattedDuration: string
-  /** Show the profile shortcut when a local account exists. */
-  showProfileLink: boolean
+  /** Share of the story translated so far, from 0 to 100. */
+  progressPercent: number
+  /** Current sentence and total, such as `3 / 12`. */
+  sentenceLabel: string
+  /** False once the story is finished and there is nothing to pause. */
+  canPause: boolean
 }
 
 const emit = defineEmits<{
@@ -26,31 +26,38 @@ function handlePause() {
 </script>
 
 <template>
-  <header>
+  <header class="sticky top-0 z-20 bg-(--surface-page)">
     <div
-      class="mx-auto flex w-full max-w-3xl items-center justify-between gap-3 px-4 py-4 sm:px-6"
+      class="mx-auto flex w-full max-w-5xl items-center gap-2 px-5 pt-2 sm:gap-3 sm:px-8 sm:pt-3"
     >
-      <div class="flex items-center gap-2">
-        <UiButton variant="icon" to="/" aria-label="Back to home">
-          <Icon name="lucide:arrow-left" class="size-5" aria-hidden="true" />
-        </UiButton>
-        <span class="text-base text-(--ink-secondary)">{{ languageLabel }} · {{ level }}</span>
-      </div>
-
-      <div class="flex items-center gap-3">
-        <span class="w-14 text-right text-base text-(--ink-muted) tabular-nums">
-          {{ sentenceProgressLabel }}
-        </span>
-        <span class="w-14 text-right text-base text-(--ink-muted) tabular-nums">
-          {{ formattedDuration }}
-        </span>
-        <UiButton v-if="showProfileLink" variant="icon" to="/profile" aria-label="My profile">
-          <Icon name="lucide:user" class="size-5" aria-hidden="true" />
-        </UiButton>
-        <UiButton variant="icon" aria-label="Pause practice" @click="handlePause">
-          <Icon name="lucide:pause" class="size-5" aria-hidden="true" />
-        </UiButton>
-      </div>
+      <UiButton variant="icon" to="/practice" aria-label="Leave story" button-class="-ml-3">
+        <Icon name="lucide:x" class="size-5" aria-hidden="true" />
+      </UiButton>
+      <progress
+        :value="progressPercent"
+        max="100"
+        aria-label="Story progress"
+        class="story-progress h-2 min-w-0 flex-1"
+      />
+      <span class="w-10 text-right text-sm text-(--ink-secondary) tabular-nums">
+        {{ formattedDuration }}
+      </span>
+      <UiButton
+        variant="icon"
+        aria-label="Pause"
+        button-class="-mr-3"
+        :disabled="!canPause"
+        @click="handlePause"
+      >
+        <Icon name="lucide:pause" class="size-5" aria-hidden="true" />
+      </UiButton>
     </div>
+    <h1
+      class="mx-auto w-full max-w-5xl px-5 pb-2 text-sm font-normal text-(--ink-secondary) sm:px-8"
+    >
+      <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
+      <span class="ml-2">{{ levelLabel }}</span>
+      <span class="ml-2 tabular-nums">{{ sentenceLabel }}</span>
+    </h1>
   </header>
 </template>

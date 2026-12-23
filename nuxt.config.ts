@@ -30,7 +30,14 @@ export default defineNuxtConfig({
   },
 
   fonts: {
-    families: [{ name: 'Geom', provider: 'google' }],
+    families: [{ name: 'Geom', provider: 'google', weights: ['400 900'], preload: true }],
+  },
+
+  runtimeConfig: {
+    public: {
+      /** WebSocket relay for device sync. Empty uses this server. */
+      relayUrl: '',
+    },
   },
 
   icon: {
@@ -54,5 +61,15 @@ export default defineNuxtConfig({
 
   typescript: {
     strict: true,
+  },
+
+  hooks: {
+    // nuxt-ai-ready adds a lazy catch-all middleware, which keeps WebSocket messages from
+    // reaching `server/routes/_ws.ts`. Loading middleware up front avoids that.
+    'nitro:init'(nitro) {
+      for (const handler of nitro.options.handlers) {
+        if (handler.middleware) handler.lazy = false
+      }
+    },
   },
 })

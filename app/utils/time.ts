@@ -1,5 +1,5 @@
-import { formatDistanceToNow, intervalToDuration } from 'date-fns'
-import { minutesInHour } from 'date-fns/constants'
+import { intervalToDuration } from 'date-fns'
+import { millisecondsInMinute, minutesInHour } from 'date-fns/constants'
 
 /** Format an elapsed millisecond duration as `m:ss`. */
 export function formatElapsedDuration(durationMs: number): string {
@@ -10,7 +10,10 @@ export function formatElapsedDuration(durationMs: number): string {
   return `${totalMinutes}:${seconds}`
 }
 
-/** Format a Unix millisecond timestamp as a relative phrase such as `2 minutes ago`. */
-export function formatRelativeTime(timestampMs: number): string {
-  return formatDistanceToNow(timestampMs, { addSuffix: true })
+/** Format total practice time for reading, such as `45 min` or `2 h 5 min`. */
+export function formatPracticeTime(durationMs: number): string {
+  const totalMinutes = Math.round(durationMs / millisecondsInMinute)
+  const hours = Math.floor(totalMinutes / minutesInHour)
+  const minutes = totalMinutes % minutesInHour
+  return hours > 0 ? `${hours} h ${minutes} min` : `${minutes} min`
 }

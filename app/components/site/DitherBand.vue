@@ -36,7 +36,7 @@ const colorMode = useColorMode()
 
 const wrapperClass = computed(() =>
   cn(
-    'dither-fade-mask pointer-events-none relative h-28 w-full overflow-hidden bg-(--surface-page) text-(--accent-secondary) opacity-45 sm:h-36',
+    'pointer-events-none relative h-28 w-full overflow-hidden bg-(--surface-page) dither-fade-mask text-(--accent-secondary) opacity-45 sm:h-36',
     props.containerClass,
   ),
 )

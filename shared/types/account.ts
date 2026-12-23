@@ -50,6 +50,14 @@ export interface PracticeSessionRecord {
   activeDurationMs: number
   /** Completion status. */
   completed: boolean
+  /** True once the story has been finished at least once, even while it is replayed. */
+  finishedOnce?: boolean
+  /** Keys of skipped words in `${sentenceIndex}:${wordIndex}` format. */
+  skippedKeys?: string[]
+  /** Correct keystrokes so far. */
+  correctChars?: number
+  /** All keystrokes so far, including typos. */
+  totalTypedChars?: number
   /** Last update timestamp in milliseconds. */
   updatedAtMs: number
 }

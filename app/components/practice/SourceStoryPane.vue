@@ -1,72 +1,42 @@
 <script setup lang="ts">
-import { cva } from 'class-variance-authority'
 import { computed } from 'vue'
 import type { AlignedSentence } from '~~/shared/types/corpus'
 
-const sentenceVariants = cva('transition-colors', {
-  variants: {
-    state: {
-      current: 'text-(--ink-primary)',
-      done: 'text-(--ink-secondary)',
-      upcoming: 'text-(--ink-muted)',
-    },
-  },
-})
-
-interface SentenceView {
-  index: number
-  text: string
-  itemClass: string
-  ariaCurrent: 'step' | undefined
-}
-
 export interface SourceStoryPaneProps {
-  /** Story sentences to display in reading context. */
+  /** Story sentences in reading order. */
   sentences: AlignedSentence[]
   /** Zero-based index of the sentence currently being translated. */
   activeSentenceIndex: number
+  /** ISO 639-1 code of the translated text. */
+  languageCode: string
 }
 
 const props = defineProps<SourceStoryPaneProps>()
 
-const sentenceItems = computed<SentenceView[]>(() =>
-  props.sentences.map((sentence) => {
-    const state = resolveSentenceState(sentence.index, props.activeSentenceIndex)
-
-    return {
-      index: sentence.index,
-      text: sentence.sourceText,
-      ariaCurrent: state === 'current' ? 'step' : undefined,
-      itemClass: sentenceVariants({ state }),
-    }
-  }),
-)
-
-function resolveSentenceState(
-  sentenceIndex: number,
-  activeIndex: number,
-): 'current' | 'done' | 'upcoming' {
-  if (sentenceIndex === activeIndex) return 'current'
-  if (sentenceIndex < activeIndex) return 'done'
-  return 'upcoming'
-}
+const current = computed(() => props.sentences[props.activeSentenceIndex])
+const previous = computed(() => props.sentences[props.activeSentenceIndex - 1])
 </script>
 
 <template>
-  <section
-    aria-label="Source story"
-    class="rounded-xl border border-(--border-subtle) bg-(--surface-elevated) p-5 sm:p-6"
-  >
-    <p class="max-w-[64ch] text-xl leading-[1.65] sm:text-2xl">
-      <span
-        v-for="item in sentenceItems"
-        :key="item.index"
-        :class="item.itemClass"
-        :aria-current="item.ariaCurrent"
+  <div class="flex flex-col gap-6">
+    <div v-if="previous" class="flex flex-col gap-0.5 text-(--ink-secondary)">
+      <p>{{ previous.sourceText }}</p>
+      <p class="font-medium" dir="auto" :lang="languageCode">{{ previous.targetText }}</p>
+    </div>
+
+    <div v-if="current" class="flex items-center gap-4 sm:gap-6">
+      <UiIllustration
+        light-src="/illustrations/reading-light.svg"
+        dark-src="/illustrations/reading-dark.svg"
+        alt=""
+        preload
+        figure-class="mx-0 w-28 shrink-0 scale-125 sm:w-44"
+      />
+      <p
+        class="relative flex-1 panel p-4 text-lg leading-snug font-medium before:absolute before:top-1/2 before:-left-[9px] before:size-4 before:-translate-y-1/2 before:rotate-45 before:border-b-2 before:border-l-2 before:border-(--border-subtle) before:bg-(--surface-elevated) sm:p-6 sm:text-2xl"
       >
-        {{ item.text }}
-        <span> </span>
-      </span>
-    </p>
-  </section>
+        {{ current.sourceText }}
+      </p>
+    </div>
+  </div>
 </template>

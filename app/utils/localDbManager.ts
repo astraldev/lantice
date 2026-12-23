@@ -14,6 +14,8 @@ import type {
   SkippedWordEntry,
 } from '~~/shared/types/account'
 
+import type { ProfileSnapshot } from '~/utils/snapshot'
+
 interface LanguagePracticeDb extends DBSchema {
   accounts: {
     key: string
@@ -117,6 +119,29 @@ class LocalDbManager {
   ): Promise<void> {
     const db = await this.open()
     await db.put(store, value)
+  }
+
+  /** Read an account with its sessions and skipped words. */
+  async readProfile(accountId: string): Promise<ProfileSnapshot | null> {
+    const db = await this.open()
+    const [account, sessions, skippedWords] = await Promise.all([
+      db.get('accounts', accountId),
+      db.getAllFromIndex('sessions', 'by-account', accountId),
+      db.getAllFromIndex('skippedWords', 'by-account', accountId),
+    ])
+    return account ? { account, sessions, skippedWords } : null
+  }
+
+  /** Save an account with its sessions and skipped words, all or nothing. */
+  async writeProfile(profile: ProfileSnapshot): Promise<void> {
+    const db = await this.open()
+    const tx = db.transaction(['accounts', 'sessions', 'skippedWords'], 'readwrite')
+    await Promise.all([
+      tx.objectStore('accounts').put(profile.account),
+      ...profile.sessions.map((item) => tx.objectStore('sessions').put(item)),
+      ...profile.skippedWords.map((item) => tx.objectStore('skippedWords').put(item)),
+      tx.done,
+    ])
   }
 
   /** Atomically delete an account together with its sessions and skipped words. */

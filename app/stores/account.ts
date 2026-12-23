@@ -14,6 +14,9 @@ export interface SaveAccountOptions {
   cefrLevel: CefrLevel
 }
 
+/** Language and level shown before one is chosen. */
+export const DEFAULT_COURSE: SaveAccountOptions = { targetLanguage: 'fr', cefrLevel: 'A1' }
+
 const DEFAULT_PREFERENCES: AccountPreferences = {
   strictAccents: false,
   showWordSlots: true,
@@ -25,7 +28,6 @@ export const useAccountStore = defineStore('account', () => {
   const isHydrated = shallowRef(false)
 
   const accountId = computed(() => account.value?.id ?? null)
-  const hasAccount = computed(() => account.value !== null)
   const strictAccents = computed(
     () => account.value?.preferences.strictAccents ?? DEFAULT_PREFERENCES.strictAccents,
   )
@@ -39,11 +41,28 @@ export const useAccountStore = defineStore('account', () => {
     return record
   }
 
-  async function hydrate() {
-    if (!import.meta.client || isHydrated.value) return
-    isHydrated.value = true
-    const accounts = await localDb.getAll('accounts')
-    account.value = accounts[0] ?? null
+  let hydration: Promise<void> | null = null
+
+  async function readStoredAccount() {
+    try {
+      const accounts = await localDb.getAll('accounts')
+      account.value = accounts[0] ?? null
+    } finally {
+      isHydrated.value = true
+    }
+  }
+
+  /** Load the stored account once. Every caller awaits the same read. */
+  function hydrate(): Promise<void> {
+    if (!import.meta.client) return Promise.resolve()
+    hydration ??= readStoredAccount()
+    return hydration
+  }
+
+  /** Read the stored account again after it was changed outside this store. */
+  function reload(): Promise<void> {
+    hydration = readStoredAccount()
+    return hydration
   }
 
   async function saveAccount(options: SaveAccountOptions) {
@@ -62,10 +81,23 @@ export const useAccountStore = defineStore('account', () => {
     })
   }
 
+  let creation: Promise<LocalAccount> | null = null
+
+  /** Return the stored account, creating it on first use. Parallel callers share one account. */
+  async function ensureAccount(options = DEFAULT_COURSE): Promise<LocalAccount> {
+    await hydrate()
+    if (account.value) return account.value
+    creation ??= saveAccount(options).finally(() => {
+      creation = null
+    })
+    return creation
+  }
+
   async function updateDisplayName(name: string) {
     const trimmed = name.trim()
-    if (!account.value || !trimmed || !import.meta.client) return
-    await persist({ ...account.value, displayName: trimmed, updatedAtMs: Date.now() })
+    if (!trimmed) return
+    const current = await ensureAccount()
+    await persist({ ...current, displayName: trimmed, updatedAtMs: Date.now() })
   }
 
   async function updatePreferences(patch: Partial<AccountPreferences>) {
@@ -92,11 +124,12 @@ export const useAccountStore = defineStore('account', () => {
     account,
     isHydrated,
     accountId,
-    hasAccount,
     strictAccents,
     showWordSlots,
     hydrate,
+    reload,
     saveAccount,
+    ensureAccount,
     updateDisplayName,
     updatePreferences,
     deleteAccount,

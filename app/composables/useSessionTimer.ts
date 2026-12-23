@@ -5,6 +5,8 @@ import type { MaybeRefOrGetter } from 'vue'
 export interface SessionTimerOptions {
   /** Stops timing and suppresses pause triggers once true. */
   isCompleted: MaybeRefOrGetter<boolean>
+  /** Holds the clock without opening the pause dialog. @default false */
+  isHeld?: MaybeRefOrGetter<boolean>
   /** Sampling interval in milliseconds. @default 250 */
   tickMs?: number
 }
@@ -22,6 +24,7 @@ export function useSessionTimer(options: SessionTimerOptions) {
   const interval = useIntervalFn(
     () => {
       if (!hasStarted.value || isPaused.value || toValue(options.isCompleted)) return
+      if (toValue(options.isHeld)) return
       activeDurationMs.value += tickMs
     },
     tickMs,
@@ -35,6 +38,11 @@ export function useSessionTimer(options: SessionTimerOptions) {
   function pause() {
     if (toValue(options.isCompleted)) return
     isPaused.value = true
+  }
+
+  /** Continue counting from a previously saved duration. */
+  function restore(durationMs: number) {
+    activeDurationMs.value = durationMs
   }
 
   function reset() {
@@ -63,6 +71,7 @@ export function useSessionTimer(options: SessionTimerOptions) {
     isPaused,
     start,
     pause,
+    restore,
     reset,
   }
 }

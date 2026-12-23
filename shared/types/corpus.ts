@@ -167,3 +167,29 @@ export interface CorpusManifest {
   /** Supported languages with available levels and counts. */
   languages: CorpusLanguageManifest[]
 }
+
+/** Story sentence shown as a usage example. */
+export interface WordExample {
+  /** Sentence in the target language. */
+  target: string
+  /** English sentence. */
+  source: string
+}
+
+/** Word that appears in at least one story. */
+export interface WordIndexEntry {
+  /** Dictionary spelling, without sentence-start capitals. */
+  word: string
+  /** Heading the word is filed under. */
+  letter: string
+  /** Positions in `sentences` of the shortest sentences that use the word. */
+  examples: number[]
+}
+
+/** Alphabetical word list stored at `public/corpus/<lang>/words.json`. */
+export interface WordIndex {
+  /** Sentences shared by all entries. */
+  sentences: WordExample[]
+  /** Words in alphabetical order. */
+  words: WordIndexEntry[]
+}
