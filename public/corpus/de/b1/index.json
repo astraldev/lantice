@@ -1,0 +1,93 @@
+{
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "B1",
+  "storyCount": 6,
+  "stories": [
+    {
+      "id": "de-der-neue-mitbewohner",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Der neue Mitbewohner",
+      "sourceTitle": "Der neue Mitbewohner",
+      "summary": "Today a new roommate moves into the apartment. His name is Tom and he comes from Munich. Tom has two large suitcases and a guitar. \"Hello, I'm Tom. Nice to meet you!\" he says.",
+      "sentenceCount": 12,
+      "wordCount": 163,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/de/b1/de-der-neue-mitbewohner.json"
+    },
+    {
+      "id": "de-die-wohnungssuche",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Die Wohnungssuche",
+      "sourceTitle": "Die Wohnungssuche",
+      "summary": "A young professional finds a promising apartment in Munich, but the viewing reveals that the rent is not the only price to pay.",
+      "sentenceCount": 12,
+      "wordCount": 267,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/de/b1/de-die-wohnungssuche.json"
+    },
+    {
+      "id": "de-ein-besuch-im-pergamonmuseum",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Ein Besuch im Pergamonmuseum",
+      "sourceTitle": "Ein Besuch im Pergamonmuseum",
+      "summary": "Felix wanders through the Pergamon Museum, savoring history's whispers and leaving with a deeper respect for the silent stories of artifacts.",
+      "sentenceCount": 7,
+      "wordCount": 179,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/de/b1/de-ein-besuch-im-pergamonmuseum.json"
+    },
+    {
+      "id": "de-im-biergarten",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Im Biergarten",
+      "sourceTitle": "Im Biergarten",
+      "summary": "Es ist Freitagabend und Felix trifft seine Freunde im Biergarten. Die Luft duftet nach frisch gebackenem Brot und die Sonne scheint warm durch die Blätter des Kastanienbaums.",
+      "sentenceCount": 12,
+      "wordCount": 134,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/de/b1/de-im-biergarten.json"
+    },
+    {
+      "id": "de-lichtinstallation-im-museum",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Lichtinstallation im Museum",
+      "sourceTitle": "Lichtinstallation im Museum",
+      "summary": "Simon taucht in die faszinierende Welt einer Lichtinstallation ein, die mit subtilen Schatten und leisen Klängen spielt.",
+      "sentenceCount": 8,
+      "wordCount": 154,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/de/b1/de-lichtinstallation-im-museum.json"
+    },
+    {
+      "id": "de-roadmap-im-team-meeting",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Roadmap im Team-Meeting",
+      "sourceTitle": "Roadmap im Team-Meeting",
+      "summary": "Daniela erklärt Reporting-Bugs, plant manuelle Tests und verteilt Aufgaben mit einer knappen E-Mail voller Deadlines.",
+      "sentenceCount": 8,
+      "wordCount": 158,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/de/b1/de-roadmap-im-team-meeting.json"
+    }
+  ]
+}

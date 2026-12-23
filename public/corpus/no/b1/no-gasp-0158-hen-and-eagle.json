@@ -1,0 +1,1675 @@
+{
+  "id": "no-gasp-0158-hen-and-eagle",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Høne og Ørn",
+  "sourceTitle": "Hen and Eagle",
+  "summary": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly.",
+  "readingMinutes": 3,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly.",
+      "targetText": "Det var en gang Høne og Ørn var venner. De levde i fred med alle de andre fuglene. Ingen av dem kunne fly.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "gang"
+        },
+        {
+          "index": 4,
+          "text": "Høne"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "Ørn"
+        },
+        {
+          "index": 7,
+          "text": "var"
+        },
+        {
+          "index": 8,
+          "text": "venner",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "De"
+        },
+        {
+          "index": 10,
+          "text": "levde"
+        },
+        {
+          "index": 11,
+          "text": "i"
+        },
+        {
+          "index": 12,
+          "text": "fred"
+        },
+        {
+          "index": 13,
+          "text": "med"
+        },
+        {
+          "index": 14,
+          "text": "alle"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "andre"
+        },
+        {
+          "index": 17,
+          "text": "fuglene",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Ingen"
+        },
+        {
+          "index": 19,
+          "text": "av"
+        },
+        {
+          "index": 20,
+          "text": "dem"
+        },
+        {
+          "index": 21,
+          "text": "kunne"
+        },
+        {
+          "index": 22,
+          "text": "fly",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One day, there was famine in the land. Eagle had to walk very far to find food. She came back very tired. \"There must be an easier way to travel!\" said Eagle.",
+      "targetText": "En gang var det hungersnød i landet. Ørn måtte gå veldig langt for å finne mat. Hun var veldig trøtt da hun kom tilbake. «Det må være en lettere måte å reise på», sa Ørn.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "gang"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "det"
+        },
+        {
+          "index": 4,
+          "text": "hungersnød"
+        },
+        {
+          "index": 5,
+          "text": "i"
+        },
+        {
+          "index": 6,
+          "text": "landet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Ørn"
+        },
+        {
+          "index": 8,
+          "text": "måtte"
+        },
+        {
+          "index": 9,
+          "text": "gå"
+        },
+        {
+          "index": 10,
+          "text": "veldig"
+        },
+        {
+          "index": 11,
+          "text": "langt"
+        },
+        {
+          "index": 12,
+          "text": "for"
+        },
+        {
+          "index": 13,
+          "text": "å"
+        },
+        {
+          "index": 14,
+          "text": "finne"
+        },
+        {
+          "index": 15,
+          "text": "mat",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Hun"
+        },
+        {
+          "index": 17,
+          "text": "var"
+        },
+        {
+          "index": 18,
+          "text": "veldig"
+        },
+        {
+          "index": 19,
+          "text": "trøtt"
+        },
+        {
+          "index": 20,
+          "text": "da"
+        },
+        {
+          "index": 21,
+          "text": "hun"
+        },
+        {
+          "index": 22,
+          "text": "kom"
+        },
+        {
+          "index": 23,
+          "text": "tilbake",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Det",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 25,
+          "text": "må"
+        },
+        {
+          "index": 26,
+          "text": "være"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "lettere"
+        },
+        {
+          "index": 29,
+          "text": "måte"
+        },
+        {
+          "index": 30,
+          "text": "å"
+        },
+        {
+          "index": 31,
+          "text": "reise"
+        },
+        {
+          "index": 32,
+          "text": "på",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 33,
+          "text": "sa"
+        },
+        {
+          "index": 34,
+          "text": "Ørn",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "After a good night's sleep, Hen had a brilliant idea. She began collecting the fallen feathers from all their bird friends. \"Let's sew them together on top of our own feathers,\" she said. \"Perhaps that will make it easier to travel.\"",
+      "targetText": "Etter en god natts søvn fikk Høne en lys idé. Hun begynte å samle sammen fjær som hadde falt fra alle fuglevennene deres. «La oss sy dem fast utenpå fjærene våre», sa hun. Kanskje det blir lettere å reise da.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Etter"
+        },
+        {
+          "index": 1,
+          "text": "en"
+        },
+        {
+          "index": 2,
+          "text": "god"
+        },
+        {
+          "index": 3,
+          "text": "natts"
+        },
+        {
+          "index": 4,
+          "text": "søvn"
+        },
+        {
+          "index": 5,
+          "text": "fikk"
+        },
+        {
+          "index": 6,
+          "text": "Høne"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "lys"
+        },
+        {
+          "index": 9,
+          "text": "idé",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Hun"
+        },
+        {
+          "index": 11,
+          "text": "begynte"
+        },
+        {
+          "index": 12,
+          "text": "å"
+        },
+        {
+          "index": 13,
+          "text": "samle"
+        },
+        {
+          "index": 14,
+          "text": "sammen"
+        },
+        {
+          "index": 15,
+          "text": "fjær"
+        },
+        {
+          "index": 16,
+          "text": "som"
+        },
+        {
+          "index": 17,
+          "text": "hadde"
+        },
+        {
+          "index": 18,
+          "text": "falt"
+        },
+        {
+          "index": 19,
+          "text": "fra"
+        },
+        {
+          "index": 20,
+          "text": "alle"
+        },
+        {
+          "index": 21,
+          "text": "fuglevennene"
+        },
+        {
+          "index": 22,
+          "text": "deres",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "La",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 24,
+          "text": "oss"
+        },
+        {
+          "index": 25,
+          "text": "sy"
+        },
+        {
+          "index": 26,
+          "text": "dem"
+        },
+        {
+          "index": 27,
+          "text": "fast"
+        },
+        {
+          "index": 28,
+          "text": "utenpå"
+        },
+        {
+          "index": 29,
+          "text": "fjærene"
+        },
+        {
+          "index": 30,
+          "text": "våre",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 31,
+          "text": "sa"
+        },
+        {
+          "index": 32,
+          "text": "hun",
+          "trailingPunct": "."
+        },
+        {
+          "index": 33,
+          "text": "Kanskje"
+        },
+        {
+          "index": 34,
+          "text": "det"
+        },
+        {
+          "index": 35,
+          "text": "blir"
+        },
+        {
+          "index": 36,
+          "text": "lettere"
+        },
+        {
+          "index": 37,
+          "text": "å"
+        },
+        {
+          "index": 38,
+          "text": "reise"
+        },
+        {
+          "index": 39,
+          "text": "da",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Eagle was the only one in the village with a needle, so she started sewing first. She made herself a pair of beautiful wings and flew high above Hen. Hen borrowed the needle but she soon got tired of sewing. She left the needle on the cupboard and went into the kitchen to prepare food for her children.",
+      "targetText": "Det var bare Ørn i landsbyen som hadde en synål, så hun begynte først å sy. Hun lagde seg et par nydelige vinger og fløy høyt i sky. Høne lånte nålen, men ble fort trøtt av å sy. Hun la nålen i skapet og gikk for å lage mat til barna sine.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "bare"
+        },
+        {
+          "index": 3,
+          "text": "Ørn"
+        },
+        {
+          "index": 4,
+          "text": "i"
+        },
+        {
+          "index": 5,
+          "text": "landsbyen"
+        },
+        {
+          "index": 6,
+          "text": "som"
+        },
+        {
+          "index": 7,
+          "text": "hadde"
+        },
+        {
+          "index": 8,
+          "text": "en"
+        },
+        {
+          "index": 9,
+          "text": "synål",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "så"
+        },
+        {
+          "index": 11,
+          "text": "hun"
+        },
+        {
+          "index": 12,
+          "text": "begynte"
+        },
+        {
+          "index": 13,
+          "text": "først"
+        },
+        {
+          "index": 14,
+          "text": "å"
+        },
+        {
+          "index": 15,
+          "text": "sy",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Hun"
+        },
+        {
+          "index": 17,
+          "text": "lagde"
+        },
+        {
+          "index": 18,
+          "text": "seg"
+        },
+        {
+          "index": 19,
+          "text": "et"
+        },
+        {
+          "index": 20,
+          "text": "par"
+        },
+        {
+          "index": 21,
+          "text": "nydelige"
+        },
+        {
+          "index": 22,
+          "text": "vinger"
+        },
+        {
+          "index": 23,
+          "text": "og"
+        },
+        {
+          "index": 24,
+          "text": "fløy"
+        },
+        {
+          "index": 25,
+          "text": "høyt"
+        },
+        {
+          "index": 26,
+          "text": "i"
+        },
+        {
+          "index": 27,
+          "text": "sky",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Høne"
+        },
+        {
+          "index": 29,
+          "text": "lånte"
+        },
+        {
+          "index": 30,
+          "text": "nålen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 31,
+          "text": "men"
+        },
+        {
+          "index": 32,
+          "text": "ble"
+        },
+        {
+          "index": 33,
+          "text": "fort"
+        },
+        {
+          "index": 34,
+          "text": "trøtt"
+        },
+        {
+          "index": 35,
+          "text": "av"
+        },
+        {
+          "index": 36,
+          "text": "å"
+        },
+        {
+          "index": 37,
+          "text": "sy",
+          "trailingPunct": "."
+        },
+        {
+          "index": 38,
+          "text": "Hun"
+        },
+        {
+          "index": 39,
+          "text": "la"
+        },
+        {
+          "index": 40,
+          "text": "nålen"
+        },
+        {
+          "index": 41,
+          "text": "i"
+        },
+        {
+          "index": 42,
+          "text": "skapet"
+        },
+        {
+          "index": 43,
+          "text": "og"
+        },
+        {
+          "index": 44,
+          "text": "gikk"
+        },
+        {
+          "index": 45,
+          "text": "for"
+        },
+        {
+          "index": 46,
+          "text": "å"
+        },
+        {
+          "index": 47,
+          "text": "lage"
+        },
+        {
+          "index": 48,
+          "text": "mat"
+        },
+        {
+          "index": 49,
+          "text": "til"
+        },
+        {
+          "index": 50,
+          "text": "barna"
+        },
+        {
+          "index": 51,
+          "text": "sine",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "But the other birds had seen Eagle flying away. They asked Hen to lend them the needle to make wings for themselves too. Soon there were birds flying all over the sky.",
+      "targetText": "Men de andre fuglene hadde sett Ørn som fløy av gårde. De ba Høne om å få låne nålen for å sy vinger til seg selv også. Snart fløy det fugler overalt under himmelen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Men"
+        },
+        {
+          "index": 1,
+          "text": "de"
+        },
+        {
+          "index": 2,
+          "text": "andre"
+        },
+        {
+          "index": 3,
+          "text": "fuglene"
+        },
+        {
+          "index": 4,
+          "text": "hadde"
+        },
+        {
+          "index": 5,
+          "text": "sett"
+        },
+        {
+          "index": 6,
+          "text": "Ørn"
+        },
+        {
+          "index": 7,
+          "text": "som"
+        },
+        {
+          "index": 8,
+          "text": "fløy"
+        },
+        {
+          "index": 9,
+          "text": "av"
+        },
+        {
+          "index": 10,
+          "text": "gårde",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "De"
+        },
+        {
+          "index": 12,
+          "text": "ba"
+        },
+        {
+          "index": 13,
+          "text": "Høne"
+        },
+        {
+          "index": 14,
+          "text": "om"
+        },
+        {
+          "index": 15,
+          "text": "å"
+        },
+        {
+          "index": 16,
+          "text": "få"
+        },
+        {
+          "index": 17,
+          "text": "låne"
+        },
+        {
+          "index": 18,
+          "text": "nålen"
+        },
+        {
+          "index": 19,
+          "text": "for"
+        },
+        {
+          "index": 20,
+          "text": "å"
+        },
+        {
+          "index": 21,
+          "text": "sy"
+        },
+        {
+          "index": 22,
+          "text": "vinger"
+        },
+        {
+          "index": 23,
+          "text": "til"
+        },
+        {
+          "index": 24,
+          "text": "seg"
+        },
+        {
+          "index": 25,
+          "text": "selv"
+        },
+        {
+          "index": 26,
+          "text": "også",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "Snart"
+        },
+        {
+          "index": 28,
+          "text": "fløy"
+        },
+        {
+          "index": 29,
+          "text": "det"
+        },
+        {
+          "index": 30,
+          "text": "fugler"
+        },
+        {
+          "index": 31,
+          "text": "overalt"
+        },
+        {
+          "index": 32,
+          "text": "under"
+        },
+        {
+          "index": 33,
+          "text": "himmelen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "When the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it. When they got tired of the game, they left the needle in the sand.",
+      "targetText": "Da den siste fuglen leverte tilbake nålen de hadde lånt, var ikke Høne der. Så barna hennes tok nålen og begynte å leke med den. Da de ble lei av å leke, lot de nålen ligge igjen i sanden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "den"
+        },
+        {
+          "index": 2,
+          "text": "siste"
+        },
+        {
+          "index": 3,
+          "text": "fuglen"
+        },
+        {
+          "index": 4,
+          "text": "leverte"
+        },
+        {
+          "index": 5,
+          "text": "tilbake"
+        },
+        {
+          "index": 6,
+          "text": "nålen"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "hadde"
+        },
+        {
+          "index": 9,
+          "text": "lånt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "var"
+        },
+        {
+          "index": 11,
+          "text": "ikke"
+        },
+        {
+          "index": 12,
+          "text": "Høne"
+        },
+        {
+          "index": 13,
+          "text": "der",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Så"
+        },
+        {
+          "index": 15,
+          "text": "barna"
+        },
+        {
+          "index": 16,
+          "text": "hennes"
+        },
+        {
+          "index": 17,
+          "text": "tok"
+        },
+        {
+          "index": 18,
+          "text": "nålen"
+        },
+        {
+          "index": 19,
+          "text": "og"
+        },
+        {
+          "index": 20,
+          "text": "begynte"
+        },
+        {
+          "index": 21,
+          "text": "å"
+        },
+        {
+          "index": 22,
+          "text": "leke"
+        },
+        {
+          "index": 23,
+          "text": "med"
+        },
+        {
+          "index": 24,
+          "text": "den",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Da"
+        },
+        {
+          "index": 26,
+          "text": "de"
+        },
+        {
+          "index": 27,
+          "text": "ble"
+        },
+        {
+          "index": 28,
+          "text": "lei"
+        },
+        {
+          "index": 29,
+          "text": "av"
+        },
+        {
+          "index": 30,
+          "text": "å"
+        },
+        {
+          "index": 31,
+          "text": "leke",
+          "trailingPunct": ","
+        },
+        {
+          "index": 32,
+          "text": "lot"
+        },
+        {
+          "index": 33,
+          "text": "de"
+        },
+        {
+          "index": 34,
+          "text": "nålen"
+        },
+        {
+          "index": 35,
+          "text": "ligge"
+        },
+        {
+          "index": 36,
+          "text": "igjen"
+        },
+        {
+          "index": 37,
+          "text": "i"
+        },
+        {
+          "index": 38,
+          "text": "sanden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Later that afternoon, Eagle returned. She asked for the needle to fix some feathers that had loosened on her journey. Hen looked on the cupboard. She looked in the kitchen. She looked in the yard. But the needle was nowhere to be found.",
+      "targetText": "Senere den ettermiddagen kom Ørn tilbake. Hun ba om nålen for å feste noen fjær som hadde løsnet på turen. Høne lette i skapet. Hun lette på kjøkkenet. Hun lette på gårdsplassen. Men nålen var ikke å se noen steder.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Senere"
+        },
+        {
+          "index": 1,
+          "text": "den"
+        },
+        {
+          "index": 2,
+          "text": "ettermiddagen"
+        },
+        {
+          "index": 3,
+          "text": "kom"
+        },
+        {
+          "index": 4,
+          "text": "Ørn"
+        },
+        {
+          "index": 5,
+          "text": "tilbake",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Hun"
+        },
+        {
+          "index": 7,
+          "text": "ba"
+        },
+        {
+          "index": 8,
+          "text": "om"
+        },
+        {
+          "index": 9,
+          "text": "nålen"
+        },
+        {
+          "index": 10,
+          "text": "for"
+        },
+        {
+          "index": 11,
+          "text": "å"
+        },
+        {
+          "index": 12,
+          "text": "feste"
+        },
+        {
+          "index": 13,
+          "text": "noen"
+        },
+        {
+          "index": 14,
+          "text": "fjær"
+        },
+        {
+          "index": 15,
+          "text": "som"
+        },
+        {
+          "index": 16,
+          "text": "hadde"
+        },
+        {
+          "index": 17,
+          "text": "løsnet"
+        },
+        {
+          "index": 18,
+          "text": "på"
+        },
+        {
+          "index": 19,
+          "text": "turen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Høne"
+        },
+        {
+          "index": 21,
+          "text": "lette"
+        },
+        {
+          "index": 22,
+          "text": "i"
+        },
+        {
+          "index": 23,
+          "text": "skapet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Hun"
+        },
+        {
+          "index": 25,
+          "text": "lette"
+        },
+        {
+          "index": 26,
+          "text": "på"
+        },
+        {
+          "index": 27,
+          "text": "kjøkkenet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Hun"
+        },
+        {
+          "index": 29,
+          "text": "lette"
+        },
+        {
+          "index": 30,
+          "text": "på"
+        },
+        {
+          "index": 31,
+          "text": "gårdsplassen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "Men"
+        },
+        {
+          "index": 33,
+          "text": "nålen"
+        },
+        {
+          "index": 34,
+          "text": "var"
+        },
+        {
+          "index": 35,
+          "text": "ikke"
+        },
+        {
+          "index": 36,
+          "text": "å"
+        },
+        {
+          "index": 37,
+          "text": "se"
+        },
+        {
+          "index": 38,
+          "text": "noen"
+        },
+        {
+          "index": 39,
+          "text": "steder",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"Just give me a day,\" Hen begged Eagle. \"Then you can fix your wing and fly away to get food again.\" \"Just one more day,\" said Eagle. \"If you can't find the needle, you'll have to give me one of your chicks as payment.\"",
+      "targetText": "«Gi meg bare en dag», bønnfalt Høne Ørn. «Så kan du reparere vingen din og finne mat igjen.» «Bare én dag til», sa Ørn. «Finner du ikke nålen må du gi meg en av kyllingene dine som betaling.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Gi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "meg"
+        },
+        {
+          "index": 2,
+          "text": "bare"
+        },
+        {
+          "index": 3,
+          "text": "en"
+        },
+        {
+          "index": 4,
+          "text": "dag",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 5,
+          "text": "bønnfalt"
+        },
+        {
+          "index": 6,
+          "text": "Høne"
+        },
+        {
+          "index": 7,
+          "text": "Ørn",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Så",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 9,
+          "text": "kan"
+        },
+        {
+          "index": 10,
+          "text": "du"
+        },
+        {
+          "index": 11,
+          "text": "reparere"
+        },
+        {
+          "index": 12,
+          "text": "vingen"
+        },
+        {
+          "index": 13,
+          "text": "din"
+        },
+        {
+          "index": 14,
+          "text": "og"
+        },
+        {
+          "index": 15,
+          "text": "finne"
+        },
+        {
+          "index": 16,
+          "text": "mat"
+        },
+        {
+          "index": 17,
+          "text": "igjen",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 18,
+          "text": "Bare",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 19,
+          "text": "én"
+        },
+        {
+          "index": 20,
+          "text": "dag"
+        },
+        {
+          "index": 21,
+          "text": "til",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 22,
+          "text": "sa"
+        },
+        {
+          "index": 23,
+          "text": "Ørn",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Finner",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 25,
+          "text": "du"
+        },
+        {
+          "index": 26,
+          "text": "ikke"
+        },
+        {
+          "index": 27,
+          "text": "nålen"
+        },
+        {
+          "index": 28,
+          "text": "må"
+        },
+        {
+          "index": 29,
+          "text": "du"
+        },
+        {
+          "index": 30,
+          "text": "gi"
+        },
+        {
+          "index": 31,
+          "text": "meg"
+        },
+        {
+          "index": 32,
+          "text": "en"
+        },
+        {
+          "index": 33,
+          "text": "av"
+        },
+        {
+          "index": 34,
+          "text": "kyllingene"
+        },
+        {
+          "index": 35,
+          "text": "dine"
+        },
+        {
+          "index": 36,
+          "text": "som"
+        },
+        {
+          "index": 37,
+          "text": "betaling",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "When Eagle came the next day, she found Hen scratching in the sand, but no needle. So Eagle flew down very fast and caught one of the chicks. She carried it away. Forever after that, whenever Eagle appears, she finds Hen scratching in the sand for the needle.",
+      "targetText": "Da Ørn kom igjen dagen etter, så hun Høne som rotet i sanden, men ingen nål. Så Ørn stupte lynraskt ned, fanget en av kyllingene og dro av gårde med den. Siden den gang ser Ørn alltid at Høne roter i sanden etter nålen når hun dukker opp.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "Ørn"
+        },
+        {
+          "index": 2,
+          "text": "kom"
+        },
+        {
+          "index": 3,
+          "text": "igjen"
+        },
+        {
+          "index": 4,
+          "text": "dagen"
+        },
+        {
+          "index": 5,
+          "text": "etter",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "så"
+        },
+        {
+          "index": 7,
+          "text": "hun"
+        },
+        {
+          "index": 8,
+          "text": "Høne"
+        },
+        {
+          "index": 9,
+          "text": "som"
+        },
+        {
+          "index": 10,
+          "text": "rotet"
+        },
+        {
+          "index": 11,
+          "text": "i"
+        },
+        {
+          "index": 12,
+          "text": "sanden",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "men"
+        },
+        {
+          "index": 14,
+          "text": "ingen"
+        },
+        {
+          "index": 15,
+          "text": "nål",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Så"
+        },
+        {
+          "index": 17,
+          "text": "Ørn"
+        },
+        {
+          "index": 18,
+          "text": "stupte"
+        },
+        {
+          "index": 19,
+          "text": "lynraskt"
+        },
+        {
+          "index": 20,
+          "text": "ned",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "fanget"
+        },
+        {
+          "index": 22,
+          "text": "en"
+        },
+        {
+          "index": 23,
+          "text": "av"
+        },
+        {
+          "index": 24,
+          "text": "kyllingene"
+        },
+        {
+          "index": 25,
+          "text": "og"
+        },
+        {
+          "index": 26,
+          "text": "dro"
+        },
+        {
+          "index": 27,
+          "text": "av"
+        },
+        {
+          "index": 28,
+          "text": "gårde"
+        },
+        {
+          "index": 29,
+          "text": "med"
+        },
+        {
+          "index": 30,
+          "text": "den",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "Siden"
+        },
+        {
+          "index": 32,
+          "text": "den"
+        },
+        {
+          "index": 33,
+          "text": "gang"
+        },
+        {
+          "index": 34,
+          "text": "ser"
+        },
+        {
+          "index": 35,
+          "text": "Ørn"
+        },
+        {
+          "index": 36,
+          "text": "alltid"
+        },
+        {
+          "index": 37,
+          "text": "at"
+        },
+        {
+          "index": 38,
+          "text": "Høne"
+        },
+        {
+          "index": 39,
+          "text": "roter"
+        },
+        {
+          "index": 40,
+          "text": "i"
+        },
+        {
+          "index": 41,
+          "text": "sanden"
+        },
+        {
+          "index": 42,
+          "text": "etter"
+        },
+        {
+          "index": 43,
+          "text": "nålen"
+        },
+        {
+          "index": 44,
+          "text": "når"
+        },
+        {
+          "index": 45,
+          "text": "hun"
+        },
+        {
+          "index": 46,
+          "text": "dukker"
+        },
+        {
+          "index": 47,
+          "text": "opp",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "As the shadow of Eagle's wing falls on the ground, Hen warns her chicks. \"Get out of the bare and dry land.\" And they respond: \"We are not fools. We will run.\"",
+      "targetText": "Når Ørns vinge kaster sin skygge på bakken, varsler Høne kyllingene sine: «Kom dere vekk fra den åpne plassen.» Og de svarer: «Vi er ikke dumme. Vi skal løpe.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Når"
+        },
+        {
+          "index": 1,
+          "text": "Ørns"
+        },
+        {
+          "index": 2,
+          "text": "vinge"
+        },
+        {
+          "index": 3,
+          "text": "kaster"
+        },
+        {
+          "index": 4,
+          "text": "sin"
+        },
+        {
+          "index": 5,
+          "text": "skygge"
+        },
+        {
+          "index": 6,
+          "text": "på"
+        },
+        {
+          "index": 7,
+          "text": "bakken",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "varsler"
+        },
+        {
+          "index": 9,
+          "text": "Høne"
+        },
+        {
+          "index": 10,
+          "text": "kyllingene"
+        },
+        {
+          "index": 11,
+          "text": "sine",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 12,
+          "text": "Kom",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 13,
+          "text": "dere"
+        },
+        {
+          "index": 14,
+          "text": "vekk"
+        },
+        {
+          "index": 15,
+          "text": "fra"
+        },
+        {
+          "index": 16,
+          "text": "den"
+        },
+        {
+          "index": 17,
+          "text": "åpne"
+        },
+        {
+          "index": 18,
+          "text": "plassen",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 19,
+          "text": "Og"
+        },
+        {
+          "index": 20,
+          "text": "de"
+        },
+        {
+          "index": 21,
+          "text": "svarer",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 22,
+          "text": "Vi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 23,
+          "text": "er"
+        },
+        {
+          "index": 24,
+          "text": "ikke"
+        },
+        {
+          "index": 25,
+          "text": "dumme",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "Vi"
+        },
+        {
+          "index": 27,
+          "text": "skal"
+        },
+        {
+          "index": 28,
+          "text": "løpe",
+          "trailingPunct": ".»"
+        }
+      ]
+    }
+  ],
+  "wordCount": 378,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "id": "fr-le-fromager-du-quartier",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Le fromager du quartier",
+  "sourceTitle": "Le fromager du quartier",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Noah steps into the cozy cheese shop as the scent of melted cheese tickles his nose.",
+      "targetText": "Noah entre dans la petite fromagerie quand l'odeur de fromage fondu lui chatouille le nez.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Noah"
+        },
+        {
+          "index": 1,
+          "text": "entre"
+        },
+        {
+          "index": 2,
+          "text": "dans"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "petite"
+        },
+        {
+          "index": 5,
+          "text": "fromagerie",
+          "gloss": "cheese shop"
+        },
+        {
+          "index": 6,
+          "text": "quand"
+        },
+        {
+          "index": 7,
+          "text": "odeur",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "fromage"
+        },
+        {
+          "index": 10,
+          "text": "fondu"
+        },
+        {
+          "index": 11,
+          "text": "lui"
+        },
+        {
+          "index": 12,
+          "text": "chatouille"
+        },
+        {
+          "index": 13,
+          "text": "le"
+        },
+        {
+          "index": 14,
+          "text": "nez",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The cheesemaker wears a pristine white apron and greets him with a warm smile.",
+      "targetText": "Le fromager porte un tablier blanc immaculé et dit bonjour avec un sourire chaleureux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "fromager"
+        },
+        {
+          "index": 2,
+          "text": "porte"
+        },
+        {
+          "index": 3,
+          "text": "un"
+        },
+        {
+          "index": 4,
+          "text": "tablier"
+        },
+        {
+          "index": 5,
+          "text": "blanc"
+        },
+        {
+          "index": 6,
+          "text": "immaculé"
+        },
+        {
+          "index": 7,
+          "text": "et"
+        },
+        {
+          "index": 8,
+          "text": "dit"
+        },
+        {
+          "index": 9,
+          "text": "bonjour"
+        },
+        {
+          "index": 10,
+          "text": "avec"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "sourire"
+        },
+        {
+          "index": 13,
+          "text": "chaleureux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Noah asks for a slice of firm cheese with roasted hazelnuts.",
+      "targetText": "Noah demande une tranche de fromage à pâte ferme avec des noisettes grillées.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Noah"
+        },
+        {
+          "index": 1,
+          "text": "demande"
+        },
+        {
+          "index": 2,
+          "text": "une"
+        },
+        {
+          "index": 3,
+          "text": "tranche",
+          "gloss": "slice"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "fromage"
+        },
+        {
+          "index": 6,
+          "text": "à"
+        },
+        {
+          "index": 7,
+          "text": "pâte"
+        },
+        {
+          "index": 8,
+          "text": "ferme"
+        },
+        {
+          "index": 9,
+          "text": "avec"
+        },
+        {
+          "index": 10,
+          "text": "des"
+        },
+        {
+          "index": 11,
+          "text": "noisettes"
+        },
+        {
+          "index": 12,
+          "text": "grillées",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The cheesemaker gently slices the cheese and wraps it in crinkly paper.",
+      "targetText": "Le fromager coupe la tranche doucement et enveloppe le morceau dans un papier craquant.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "fromager"
+        },
+        {
+          "index": 2,
+          "text": "coupe"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "tranche",
+          "gloss": "slice"
+        },
+        {
+          "index": 5,
+          "text": "doucement"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "enveloppe"
+        },
+        {
+          "index": 8,
+          "text": "le"
+        },
+        {
+          "index": 9,
+          "text": "morceau",
+          "gloss": "piece; chunk (of cheese)"
+        },
+        {
+          "index": 10,
+          "text": "dans"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "papier"
+        },
+        {
+          "index": 13,
+          "text": "craquant",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Noah pays with shiny coins and also takes a crispy roll.",
+      "targetText": "Noah paie avec des pièces brillantes et prend aussi un petit pain croustillant.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Noah"
+        },
+        {
+          "index": 1,
+          "text": "paie"
+        },
+        {
+          "index": 2,
+          "text": "avec"
+        },
+        {
+          "index": 3,
+          "text": "des"
+        },
+        {
+          "index": 4,
+          "text": "pièces"
+        },
+        {
+          "index": 5,
+          "text": "brillantes"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "prend"
+        },
+        {
+          "index": 8,
+          "text": "aussi"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "petit"
+        },
+        {
+          "index": 11,
+          "text": "pain"
+        },
+        {
+          "index": 12,
+          "text": "croustillant",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "He thanks the cheesemaker again and leaves with a light bag. The cheesemaker reminds him to keep the cheese cool until dinner.",
+      "targetText": "Il remercie encore et sort avec un sac léger. Le fromager lui rappelle de garder le fromage au frais jusqu'au dîner.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Il"
+        },
+        {
+          "index": 1,
+          "text": "remercie"
+        },
+        {
+          "index": 2,
+          "text": "encore"
+        },
+        {
+          "index": 3,
+          "text": "et"
+        },
+        {
+          "index": 4,
+          "text": "sort"
+        },
+        {
+          "index": 5,
+          "text": "avec"
+        },
+        {
+          "index": 6,
+          "text": "un"
+        },
+        {
+          "index": 7,
+          "text": "sac"
+        },
+        {
+          "index": 8,
+          "text": "léger",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Le"
+        },
+        {
+          "index": 10,
+          "text": "fromager"
+        },
+        {
+          "index": 11,
+          "text": "lui"
+        },
+        {
+          "index": 12,
+          "text": "rappelle"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "garder"
+        },
+        {
+          "index": 15,
+          "text": "le"
+        },
+        {
+          "index": 16,
+          "text": "fromage"
+        },
+        {
+          "index": 17,
+          "text": "au"
+        },
+        {
+          "index": 18,
+          "text": "frais"
+        },
+        {
+          "index": 19,
+          "text": "au",
+          "leadingPunct": "jusqu'"
+        },
+        {
+          "index": 20,
+          "text": "dîner",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 90,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-fromager-du-quartier"
+  },
+  "summary": "Noah follows the aroma of cheese, tastes a nutty slice, and learns to wrap cheese like a local.",
+  "readingMinutes": 2,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "ar-gasp-0030-feelings",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A1",
+  "title": "المشاعر",
+  "sourceTitle": "Feelings",
+  "summary": "My heart feels a lot of things.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "My heart feels a lot of things.",
+      "targetText": "قلبي لديه مشاعرللعديد من الأشياء",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "قلبي"
+        },
+        {
+          "index": 1,
+          "text": "لديه"
+        },
+        {
+          "index": 2,
+          "text": "مشاعرللعديد"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "الأشياء"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I feel happy when my granny tells us stories in the evening.",
+      "targetText": "أنا أشعر بالسعادة عندما تحكي لنا جدتي القصص كل ليلة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أشعر"
+        },
+        {
+          "index": 2,
+          "text": "بالسعادة"
+        },
+        {
+          "index": 3,
+          "text": "عندما"
+        },
+        {
+          "index": 4,
+          "text": "تحكي"
+        },
+        {
+          "index": 5,
+          "text": "لنا"
+        },
+        {
+          "index": 6,
+          "text": "جدتي"
+        },
+        {
+          "index": 7,
+          "text": "القصص"
+        },
+        {
+          "index": 8,
+          "text": "كل"
+        },
+        {
+          "index": 9,
+          "text": "ليلة"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I feel silly when I play with my friend.",
+      "targetText": "أنا أشعر بالطيش عندما ألعب مع أصدقائي",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أشعر"
+        },
+        {
+          "index": 2,
+          "text": "بالطيش"
+        },
+        {
+          "index": 3,
+          "text": "عندما"
+        },
+        {
+          "index": 4,
+          "text": "ألعب"
+        },
+        {
+          "index": 5,
+          "text": "مع"
+        },
+        {
+          "index": 6,
+          "text": "أصدقائي"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I feel bad when my dad says he does not have money.",
+      "targetText": "أنا أشغر بالإنزعاج عندما يقول أبي أنه لايملك المال",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أشغر"
+        },
+        {
+          "index": 2,
+          "text": "بالإنزعاج"
+        },
+        {
+          "index": 3,
+          "text": "عندما"
+        },
+        {
+          "index": 4,
+          "text": "يقول"
+        },
+        {
+          "index": 5,
+          "text": "أبي"
+        },
+        {
+          "index": 6,
+          "text": "أنه"
+        },
+        {
+          "index": 7,
+          "text": "لايملك"
+        },
+        {
+          "index": 8,
+          "text": "المال"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I feel loved when my mom gives me a hug.",
+      "targetText": "أنا أشعر بالحب عندما تعانقني",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أشعر"
+        },
+        {
+          "index": 2,
+          "text": "بالحب"
+        },
+        {
+          "index": 3,
+          "text": "عندما"
+        },
+        {
+          "index": 4,
+          "text": "تعانقني"
+        }
+      ]
+    }
+  ],
+  "wordCount": 36,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "id": "de-ein-besuch-beim-bauern",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Ein Besuch beim Bauern",
+  "sourceTitle": "Ein Besuch beim Bauern",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "On Saturday Lina comes with her mom to a small stand. A friendly farmer sits behind a table full of apples and cheese.",
+      "targetText": "Am Samstag kommt Lina mit ihrer Mama zu einem kleinen Stand. Ein freundlicher Bauer sitzt hinter einem Tisch voller Äpfel und Käse.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Am"
+        },
+        {
+          "index": 1,
+          "text": "Samstag"
+        },
+        {
+          "index": 2,
+          "text": "kommt"
+        },
+        {
+          "index": 3,
+          "text": "Lina"
+        },
+        {
+          "index": 4,
+          "text": "mit"
+        },
+        {
+          "index": 5,
+          "text": "ihrer"
+        },
+        {
+          "index": 6,
+          "text": "Mama"
+        },
+        {
+          "index": 7,
+          "text": "zu"
+        },
+        {
+          "index": 8,
+          "text": "einem"
+        },
+        {
+          "index": 9,
+          "text": "kleinen"
+        },
+        {
+          "index": 10,
+          "text": "Stand",
+          "trailingPunct": ".",
+          "gloss": "stand (market stall)"
+        },
+        {
+          "index": 11,
+          "text": "Ein"
+        },
+        {
+          "index": 12,
+          "text": "freundlicher"
+        },
+        {
+          "index": 13,
+          "text": "Bauer",
+          "gloss": "farmer"
+        },
+        {
+          "index": 14,
+          "text": "sitzt"
+        },
+        {
+          "index": 15,
+          "text": "hinter"
+        },
+        {
+          "index": 16,
+          "text": "einem"
+        },
+        {
+          "index": 17,
+          "text": "Tisch"
+        },
+        {
+          "index": 18,
+          "text": "voller"
+        },
+        {
+          "index": 19,
+          "text": "Äpfel"
+        },
+        {
+          "index": 20,
+          "text": "und"
+        },
+        {
+          "index": 21,
+          "text": "Käse",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Lina wants to buy fresh milk. The farmer smiles and says: \"Come, I'll show you my cows!\"",
+      "targetText": "Lina möchte frische Milch kaufen. Der Bauer lächelt und sagt: „Komm, ich zeige dir meine Kühe!“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lina"
+        },
+        {
+          "index": 1,
+          "text": "möchte"
+        },
+        {
+          "index": 2,
+          "text": "frische"
+        },
+        {
+          "index": 3,
+          "text": "Milch",
+          "gloss": "milk"
+        },
+        {
+          "index": 4,
+          "text": "kaufen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Der"
+        },
+        {
+          "index": 6,
+          "text": "Bauer",
+          "gloss": "farmer"
+        },
+        {
+          "index": 7,
+          "text": "lächelt"
+        },
+        {
+          "index": 8,
+          "text": "und"
+        },
+        {
+          "index": 9,
+          "text": "sagt",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 10,
+          "text": "Komm",
+          "leadingPunct": "„",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "ich"
+        },
+        {
+          "index": 12,
+          "text": "zeige"
+        },
+        {
+          "index": 13,
+          "text": "dir"
+        },
+        {
+          "index": 14,
+          "text": "meine"
+        },
+        {
+          "index": 15,
+          "text": "Kühe",
+          "trailingPunct": "!“"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Behind the stand stands a big cow with brown and white spots. The cow looks at Lina and goes \"Moo!\".",
+      "targetText": "Hinter dem Stand steht eine große Kuh mit braunen und weißen Flecken. Die Kuh schaut Lina an und macht „Muh!“.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hinter"
+        },
+        {
+          "index": 1,
+          "text": "dem"
+        },
+        {
+          "index": 2,
+          "text": "Stand",
+          "gloss": "stand (market stall)"
+        },
+        {
+          "index": 3,
+          "text": "steht"
+        },
+        {
+          "index": 4,
+          "text": "eine"
+        },
+        {
+          "index": 5,
+          "text": "große"
+        },
+        {
+          "index": 6,
+          "text": "Kuh",
+          "gloss": "cow"
+        },
+        {
+          "index": 7,
+          "text": "mit"
+        },
+        {
+          "index": 8,
+          "text": "braunen"
+        },
+        {
+          "index": 9,
+          "text": "und"
+        },
+        {
+          "index": 10,
+          "text": "weißen"
+        },
+        {
+          "index": 11,
+          "text": "Flecken",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Die"
+        },
+        {
+          "index": 13,
+          "text": "Kuh",
+          "gloss": "cow"
+        },
+        {
+          "index": 14,
+          "text": "schaut"
+        },
+        {
+          "index": 15,
+          "text": "Lina"
+        },
+        {
+          "index": 16,
+          "text": "an"
+        },
+        {
+          "index": 17,
+          "text": "und"
+        },
+        {
+          "index": 18,
+          "text": "macht"
+        },
+        {
+          "index": 19,
+          "text": "Muh",
+          "leadingPunct": "„",
+          "trailingPunct": "!“."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Lina is a little scared and takes a step back. The farmer laughs quietly and says: \"No fear, she is very gentle.\"",
+      "targetText": "Lina hat ein bisschen Angst und geht einen Schritt zurück. Der Bauer lacht leise und sagt: „Keine Angst, sie ist ganz sanft.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lina"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "ein"
+        },
+        {
+          "index": 3,
+          "text": "bisschen"
+        },
+        {
+          "index": 4,
+          "text": "Angst"
+        },
+        {
+          "index": 5,
+          "text": "und"
+        },
+        {
+          "index": 6,
+          "text": "geht"
+        },
+        {
+          "index": 7,
+          "text": "einen"
+        },
+        {
+          "index": 8,
+          "text": "Schritt"
+        },
+        {
+          "index": 9,
+          "text": "zurück",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Der"
+        },
+        {
+          "index": 11,
+          "text": "Bauer",
+          "gloss": "farmer"
+        },
+        {
+          "index": 12,
+          "text": "lacht"
+        },
+        {
+          "index": 13,
+          "text": "leise"
+        },
+        {
+          "index": 14,
+          "text": "und"
+        },
+        {
+          "index": 15,
+          "text": "sagt",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 16,
+          "text": "Keine",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 17,
+          "text": "Angst",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "sie"
+        },
+        {
+          "index": 19,
+          "text": "ist"
+        },
+        {
+          "index": 20,
+          "text": "ganz"
+        },
+        {
+          "index": 21,
+          "text": "sanft",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Lina takes a deep breath and takes a step forward. Slowly she reaches out her hand and the cow licks her fingers.",
+      "targetText": "Lina atmet tief ein und macht einen Schritt nach vorne. Langsam streckt sie ihre Hand aus und die Kuh leckt ihre Finger.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lina"
+        },
+        {
+          "index": 1,
+          "text": "atmet"
+        },
+        {
+          "index": 2,
+          "text": "tief"
+        },
+        {
+          "index": 3,
+          "text": "ein"
+        },
+        {
+          "index": 4,
+          "text": "und"
+        },
+        {
+          "index": 5,
+          "text": "macht"
+        },
+        {
+          "index": 6,
+          "text": "einen"
+        },
+        {
+          "index": 7,
+          "text": "Schritt"
+        },
+        {
+          "index": 8,
+          "text": "nach"
+        },
+        {
+          "index": 9,
+          "text": "vorne",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Langsam"
+        },
+        {
+          "index": 11,
+          "text": "streckt"
+        },
+        {
+          "index": 12,
+          "text": "sie"
+        },
+        {
+          "index": 13,
+          "text": "ihre"
+        },
+        {
+          "index": 14,
+          "text": "Hand"
+        },
+        {
+          "index": 15,
+          "text": "aus"
+        },
+        {
+          "index": 16,
+          "text": "und"
+        },
+        {
+          "index": 17,
+          "text": "die"
+        },
+        {
+          "index": 18,
+          "text": "Kuh",
+          "gloss": "cow"
+        },
+        {
+          "index": 19,
+          "text": "leckt"
+        },
+        {
+          "index": 20,
+          "text": "ihre"
+        },
+        {
+          "index": 21,
+          "text": "Finger",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The cow has a warm, soft tongue. Lina has to laugh and turns to her mom. \"The cow likes me!\"",
+      "targetText": "Die Kuh hat warme, weiche Zunge. Lina muss lachen und dreht sich zu ihrer Mama um. „Die Kuh mag mich!“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Kuh",
+          "gloss": "cow"
+        },
+        {
+          "index": 2,
+          "text": "hat"
+        },
+        {
+          "index": 3,
+          "text": "warme",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "weiche"
+        },
+        {
+          "index": 5,
+          "text": "Zunge",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Lina"
+        },
+        {
+          "index": 7,
+          "text": "muss"
+        },
+        {
+          "index": 8,
+          "text": "lachen"
+        },
+        {
+          "index": 9,
+          "text": "und"
+        },
+        {
+          "index": 10,
+          "text": "dreht"
+        },
+        {
+          "index": 11,
+          "text": "sich"
+        },
+        {
+          "index": 12,
+          "text": "zu"
+        },
+        {
+          "index": 13,
+          "text": "ihrer"
+        },
+        {
+          "index": 14,
+          "text": "Mama"
+        },
+        {
+          "index": 15,
+          "text": "um",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Die",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 17,
+          "text": "Kuh",
+          "gloss": "cow"
+        },
+        {
+          "index": 18,
+          "text": "mag"
+        },
+        {
+          "index": 19,
+          "text": "mich",
+          "trailingPunct": "!“"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The farmer nods and gives Lina a bottle of milk. \"The milk comes from this cow. Her name is Rosa.\"",
+      "targetText": "Der Bauer nickt und gibt Lina eine Flasche Milch. „Die Milch kommt von dieser Kuh. Sie heißt Rosa.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Der"
+        },
+        {
+          "index": 1,
+          "text": "Bauer",
+          "gloss": "farmer"
+        },
+        {
+          "index": 2,
+          "text": "nickt"
+        },
+        {
+          "index": 3,
+          "text": "und"
+        },
+        {
+          "index": 4,
+          "text": "gibt"
+        },
+        {
+          "index": 5,
+          "text": "Lina"
+        },
+        {
+          "index": 6,
+          "text": "eine"
+        },
+        {
+          "index": 7,
+          "text": "Flasche"
+        },
+        {
+          "index": 8,
+          "text": "Milch",
+          "trailingPunct": ".",
+          "gloss": "milk"
+        },
+        {
+          "index": 9,
+          "text": "Die",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 10,
+          "text": "Milch",
+          "gloss": "milk"
+        },
+        {
+          "index": 11,
+          "text": "kommt"
+        },
+        {
+          "index": 12,
+          "text": "von"
+        },
+        {
+          "index": 13,
+          "text": "dieser"
+        },
+        {
+          "index": 14,
+          "text": "Kuh",
+          "trailingPunct": ".",
+          "gloss": "cow"
+        },
+        {
+          "index": 15,
+          "text": "Sie"
+        },
+        {
+          "index": 16,
+          "text": "heißt"
+        },
+        {
+          "index": 17,
+          "text": "Rosa",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Lina takes the milk, looks at Rosa and says: \"Thank you, Rosa!\" The cow blinks slowly with her eyes.",
+      "targetText": "Lina nimmt die Milch, schaut Rosa an und sagt: „Danke, Rosa!“ Die Kuh blinzelt langsam mit den Augen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lina"
+        },
+        {
+          "index": 1,
+          "text": "nimmt"
+        },
+        {
+          "index": 2,
+          "text": "die"
+        },
+        {
+          "index": 3,
+          "text": "Milch",
+          "trailingPunct": ",",
+          "gloss": "milk"
+        },
+        {
+          "index": 4,
+          "text": "schaut"
+        },
+        {
+          "index": 5,
+          "text": "Rosa"
+        },
+        {
+          "index": 6,
+          "text": "an"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "sagt",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 9,
+          "text": "Danke",
+          "leadingPunct": "„",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "Rosa",
+          "trailingPunct": "!“"
+        },
+        {
+          "index": 11,
+          "text": "Die"
+        },
+        {
+          "index": 12,
+          "text": "Kuh",
+          "gloss": "cow"
+        },
+        {
+          "index": 13,
+          "text": "blinzelt"
+        },
+        {
+          "index": 14,
+          "text": "langsam"
+        },
+        {
+          "index": 15,
+          "text": "mit"
+        },
+        {
+          "index": 16,
+          "text": "den"
+        },
+        {
+          "index": 17,
+          "text": "Augen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "The farmer shows Lina three more chickens and a small pig. Lina counts: \"One, two, three, four!\"",
+      "targetText": "Der Bauer zeigt Lina noch drei Hühner und ein kleines Schwein. Lina zählt: „Ein, zwei, drei, vier!“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Der"
+        },
+        {
+          "index": 1,
+          "text": "Bauer",
+          "gloss": "farmer"
+        },
+        {
+          "index": 2,
+          "text": "zeigt"
+        },
+        {
+          "index": 3,
+          "text": "Lina"
+        },
+        {
+          "index": 4,
+          "text": "noch"
+        },
+        {
+          "index": 5,
+          "text": "drei"
+        },
+        {
+          "index": 6,
+          "text": "Hühner"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "ein"
+        },
+        {
+          "index": 9,
+          "text": "kleines"
+        },
+        {
+          "index": 10,
+          "text": "Schwein",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Lina"
+        },
+        {
+          "index": 12,
+          "text": "zählt",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "Ein",
+          "leadingPunct": "„",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "zwei",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "drei",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "vier",
+          "trailingPunct": "!“"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "On the way home Lina smiles the whole time. \"Mom, next week we'll visit Rosa again!\"",
+      "targetText": "Auf dem Weg nach Hause lächelt Lina die ganze Zeit. „Mama, nächste Woche besuchen wir Rosa wieder!“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Auf"
+        },
+        {
+          "index": 1,
+          "text": "dem"
+        },
+        {
+          "index": 2,
+          "text": "Weg"
+        },
+        {
+          "index": 3,
+          "text": "nach"
+        },
+        {
+          "index": 4,
+          "text": "Hause"
+        },
+        {
+          "index": 5,
+          "text": "lächelt"
+        },
+        {
+          "index": 6,
+          "text": "Lina"
+        },
+        {
+          "index": 7,
+          "text": "die"
+        },
+        {
+          "index": 8,
+          "text": "ganze"
+        },
+        {
+          "index": 9,
+          "text": "Zeit",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Mama",
+          "leadingPunct": "„",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "nächste"
+        },
+        {
+          "index": 12,
+          "text": "Woche"
+        },
+        {
+          "index": 13,
+          "text": "besuchen"
+        },
+        {
+          "index": 14,
+          "text": "wir"
+        },
+        {
+          "index": 15,
+          "text": "Rosa"
+        },
+        {
+          "index": 16,
+          "text": "wieder",
+          "trailingPunct": "!“"
+        }
+      ]
+    }
+  ],
+  "wordCount": 192,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/ein-besuch-beim-bauern"
+  },
+  "summary": "A city child visits a Bavarian farm stand for the first time and must overcome her fear of a friendly cow to buy fresh milk.",
+  "readingMinutes": 1,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

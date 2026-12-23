@@ -1,0 +1,183 @@
+{
+  "id": "ar-gasp-0087-i-like-to-read",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A1",
+  "title": "!أحب أن أقرأ",
+  "sourceTitle": "I like to read!",
+  "summary": "I like to read.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I like to read.",
+      "targetText": "!أحب أن أقرأ",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أحب",
+          "leadingPunct": "!"
+        },
+        {
+          "index": 1,
+          "text": "أن"
+        },
+        {
+          "index": 2,
+          "text": "أقرأ"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Who can I read to?",
+      "targetText": "لمن سأقرأ؟",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لمن"
+        },
+        {
+          "index": 1,
+          "text": "سأقرأ",
+          "trailingPunct": "؟"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "My sister is asleep.",
+      "targetText": "أختي نائمة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أختي"
+        },
+        {
+          "index": 1,
+          "text": "نائمة"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "لمن سأقرأ؟",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لمن"
+        },
+        {
+          "index": 1,
+          "text": "سأقرأ",
+          "trailingPunct": "؟"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "My mother and grandmother are busy.",
+      "targetText": "أمي وجدتي مشغولتان",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أمي"
+        },
+        {
+          "index": 1,
+          "text": "وجدتي"
+        },
+        {
+          "index": 2,
+          "text": "مشغولتان"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "لمن سأقرأ؟",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لمن"
+        },
+        {
+          "index": 1,
+          "text": "سأقرأ",
+          "trailingPunct": "؟"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "My father and grandfather are busy.",
+      "targetText": "أبي وجدي مشغولان",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أبي"
+        },
+        {
+          "index": 1,
+          "text": "وجدي"
+        },
+        {
+          "index": 2,
+          "text": "مشغولان"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Who can I read to? I can read to myself!",
+      "targetText": "!لمن سأقرأ؟ سأقرأ لنفسي",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لمن",
+          "leadingPunct": "!"
+        },
+        {
+          "index": 1,
+          "text": "سأقرأ",
+          "trailingPunct": "؟"
+        },
+        {
+          "index": 2,
+          "text": "سأقرأ"
+        },
+        {
+          "index": 3,
+          "text": "لنفسي"
+        }
+      ]
+    }
+  ],
+  "wordCount": 21,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

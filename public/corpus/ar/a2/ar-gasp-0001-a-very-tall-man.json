@@ -1,0 +1,373 @@
+{
+  "id": "ar-gasp-0001-a-very-tall-man",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "الرجل ذو القامة الطويلة",
+  "sourceTitle": "A very tall man",
+  "summary": "His hoe was too short.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "His hoe was too short.",
+      "targetText": "كان معوله قصيرا جدا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "معوله"
+        },
+        {
+          "index": 2,
+          "text": "قصيرا"
+        },
+        {
+          "index": 3,
+          "text": "جدا"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "His doorway was too low.",
+      "targetText": "ومدخل منزله منخفض جدا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ومدخل"
+        },
+        {
+          "index": 1,
+          "text": "منزله"
+        },
+        {
+          "index": 2,
+          "text": "منخفض"
+        },
+        {
+          "index": 3,
+          "text": "جدا"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "His bed was too short.",
+      "targetText": "كان فراشه قصيرا جدا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "فراشه"
+        },
+        {
+          "index": 2,
+          "text": "قصيرا"
+        },
+        {
+          "index": 3,
+          "text": "جدا"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "His bicycle was too short.",
+      "targetText": "وكذلك دراجته الهوائية",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وكذلك"
+        },
+        {
+          "index": 1,
+          "text": "دراجته"
+        },
+        {
+          "index": 2,
+          "text": "الهوائية"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "This man was too tall!",
+      "targetText": "إنه لرجل طويل جدا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "إنه"
+        },
+        {
+          "index": 1,
+          "text": "لرجل"
+        },
+        {
+          "index": 2,
+          "text": "طويل"
+        },
+        {
+          "index": 3,
+          "text": "جدا"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "He made a very long hoe handle.",
+      "targetText": "ولذلك فقد قام بصناعة مسكة طويلة لمجرفته",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ولذلك"
+        },
+        {
+          "index": 1,
+          "text": "فقد"
+        },
+        {
+          "index": 2,
+          "text": "قام"
+        },
+        {
+          "index": 3,
+          "text": "بصناعة"
+        },
+        {
+          "index": 4,
+          "text": "مسكة"
+        },
+        {
+          "index": 5,
+          "text": "طويلة"
+        },
+        {
+          "index": 6,
+          "text": "لمجرفته"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "He made very high door frames.",
+      "targetText": "ووسّع باب منزله",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ووسع"
+        },
+        {
+          "index": 1,
+          "text": "باب"
+        },
+        {
+          "index": 2,
+          "text": "منزله"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "He made a very long bed.",
+      "targetText": "كما قام بصناعة فراش طويل جدا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كما"
+        },
+        {
+          "index": 1,
+          "text": "قام"
+        },
+        {
+          "index": 2,
+          "text": "بصناعة"
+        },
+        {
+          "index": 3,
+          "text": "فراش"
+        },
+        {
+          "index": 4,
+          "text": "طويل"
+        },
+        {
+          "index": 5,
+          "text": "جدا"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "He bought a very high bicycle.",
+      "targetText": "واشترى دراجة هوائية عالية",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "واشترى"
+        },
+        {
+          "index": 1,
+          "text": "دراجة"
+        },
+        {
+          "index": 2,
+          "text": "هوائية"
+        },
+        {
+          "index": 3,
+          "text": "عالية"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "He sat on a very high chair. He ate with a very long fork.",
+      "targetText": "لقد جلس على كرسي مرتفع وتناول طعامه بشوكة طويلة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لقد"
+        },
+        {
+          "index": 1,
+          "text": "جلس"
+        },
+        {
+          "index": 2,
+          "text": "على"
+        },
+        {
+          "index": 3,
+          "text": "كرسي"
+        },
+        {
+          "index": 4,
+          "text": "مرتفع"
+        },
+        {
+          "index": 5,
+          "text": "وتناول"
+        },
+        {
+          "index": 6,
+          "text": "طعامه"
+        },
+        {
+          "index": 7,
+          "text": "بشوكة"
+        },
+        {
+          "index": 8,
+          "text": "طويلة"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "He left his house and lived in a big forest. He lived for many years.",
+      "targetText": "الرجل الطويل ترك منزله وذهب للعيش في غابة كبيرة حيث أمضى سنينا عديدة من عمره هناك",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "الرجل"
+        },
+        {
+          "index": 1,
+          "text": "الطويل"
+        },
+        {
+          "index": 2,
+          "text": "ترك"
+        },
+        {
+          "index": 3,
+          "text": "منزله"
+        },
+        {
+          "index": 4,
+          "text": "وذهب"
+        },
+        {
+          "index": 5,
+          "text": "للعيش"
+        },
+        {
+          "index": 6,
+          "text": "في"
+        },
+        {
+          "index": 7,
+          "text": "غابة"
+        },
+        {
+          "index": 8,
+          "text": "كبيرة"
+        },
+        {
+          "index": 9,
+          "text": "حيث"
+        },
+        {
+          "index": 10,
+          "text": "أمضى"
+        },
+        {
+          "index": 11,
+          "text": "سنينا"
+        },
+        {
+          "index": 12,
+          "text": "عديدة"
+        },
+        {
+          "index": 13,
+          "text": "من"
+        },
+        {
+          "index": 14,
+          "text": "عمره"
+        },
+        {
+          "index": 15,
+          "text": "هناك"
+        }
+      ]
+    }
+  ],
+  "wordCount": 64,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

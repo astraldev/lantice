@@ -1,0 +1,1149 @@
+{
+  "id": "es-el-puente-de-septiembre",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "El puente de septiembre",
+  "sourceTitle": "El puente de septiembre",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "They had planned the September long weekend in Cádiz since the summer began, with the idea of lying in the sun and swimming all weekend.",
+      "targetText": "Habían planeado el puente de septiembre en Cádiz desde que empezó el verano, con la idea de tumbarse al sol y nadar todo el fin de semana.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Habían"
+        },
+        {
+          "index": 1,
+          "text": "planeado"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "puente",
+          "gloss": "long weekend (bridge holiday)"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "septiembre"
+        },
+        {
+          "index": 6,
+          "text": "en"
+        },
+        {
+          "index": 7,
+          "text": "Cádiz"
+        },
+        {
+          "index": 8,
+          "text": "desde"
+        },
+        {
+          "index": 9,
+          "text": "que"
+        },
+        {
+          "index": 10,
+          "text": "empezó"
+        },
+        {
+          "index": 11,
+          "text": "el"
+        },
+        {
+          "index": 12,
+          "text": "verano",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "con"
+        },
+        {
+          "index": 14,
+          "text": "la"
+        },
+        {
+          "index": 15,
+          "text": "idea"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "tumbarse"
+        },
+        {
+          "index": 18,
+          "text": "al"
+        },
+        {
+          "index": 19,
+          "text": "sol"
+        },
+        {
+          "index": 20,
+          "text": "y"
+        },
+        {
+          "index": 21,
+          "text": "nadar"
+        },
+        {
+          "index": 22,
+          "text": "todo"
+        },
+        {
+          "index": 23,
+          "text": "el"
+        },
+        {
+          "index": 24,
+          "text": "fin"
+        },
+        {
+          "index": 25,
+          "text": "de"
+        },
+        {
+          "index": 26,
+          "text": "semana",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "They arrived at the hostel on Friday afternoon and the owner, a woman about sixty, gave them the keys with a smile and wished them a good weekend.",
+      "targetText": "Llegaron al hostal el viernes por la tarde y la dueña, una mujer de unos sesenta años, les dio las llaves con una sonrisa y les deseó buen fin de semana.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Llegaron"
+        },
+        {
+          "index": 1,
+          "text": "al"
+        },
+        {
+          "index": 2,
+          "text": "hostal",
+          "gloss": "hostel / budget hotel"
+        },
+        {
+          "index": 3,
+          "text": "el"
+        },
+        {
+          "index": 4,
+          "text": "viernes"
+        },
+        {
+          "index": 5,
+          "text": "por"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "tarde"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "dueña",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "una"
+        },
+        {
+          "index": 12,
+          "text": "mujer"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "unos"
+        },
+        {
+          "index": 15,
+          "text": "sesenta"
+        },
+        {
+          "index": 16,
+          "text": "años",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "les"
+        },
+        {
+          "index": 18,
+          "text": "dio"
+        },
+        {
+          "index": 19,
+          "text": "las"
+        },
+        {
+          "index": 20,
+          "text": "llaves"
+        },
+        {
+          "index": 21,
+          "text": "con"
+        },
+        {
+          "index": 22,
+          "text": "una"
+        },
+        {
+          "index": 23,
+          "text": "sonrisa"
+        },
+        {
+          "index": 24,
+          "text": "y"
+        },
+        {
+          "index": 25,
+          "text": "les"
+        },
+        {
+          "index": 26,
+          "text": "deseó"
+        },
+        {
+          "index": 27,
+          "text": "buen"
+        },
+        {
+          "index": 28,
+          "text": "fin"
+        },
+        {
+          "index": 29,
+          "text": "de"
+        },
+        {
+          "index": 30,
+          "text": "semana",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Saturday dawned cloudy and the wind was blowing hard. 'This doesn't look good,' said Marcos while looking at the sky.",
+      "targetText": "El sábado amaneció nublado y el viento soplaba con fuerza. «Esto no pinta bien», dijo Marcos mientras miraba el cielo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "sábado"
+        },
+        {
+          "index": 2,
+          "text": "amaneció"
+        },
+        {
+          "index": 3,
+          "text": "nublado"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "el"
+        },
+        {
+          "index": 6,
+          "text": "viento"
+        },
+        {
+          "index": 7,
+          "text": "soplaba"
+        },
+        {
+          "index": 8,
+          "text": "con"
+        },
+        {
+          "index": 9,
+          "text": "fuerza",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Esto",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 11,
+          "text": "no"
+        },
+        {
+          "index": 12,
+          "text": "pinta"
+        },
+        {
+          "index": 13,
+          "text": "bien",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 14,
+          "text": "dijo"
+        },
+        {
+          "index": 15,
+          "text": "Marcos"
+        },
+        {
+          "index": 16,
+          "text": "mientras"
+        },
+        {
+          "index": 17,
+          "text": "miraba"
+        },
+        {
+          "index": 18,
+          "text": "el"
+        },
+        {
+          "index": 19,
+          "text": "cielo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Mid-morning it started to rain and they had to take shelter in a bar near the promenade.",
+      "targetText": "A media mañana empezó a llover y tuvieron que refugiarse en un bar cerca del paseo marítimo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "A"
+        },
+        {
+          "index": 1,
+          "text": "media"
+        },
+        {
+          "index": 2,
+          "text": "mañana"
+        },
+        {
+          "index": 3,
+          "text": "empezó"
+        },
+        {
+          "index": 4,
+          "text": "a"
+        },
+        {
+          "index": 5,
+          "text": "llover"
+        },
+        {
+          "index": 6,
+          "text": "y"
+        },
+        {
+          "index": 7,
+          "text": "tuvieron"
+        },
+        {
+          "index": 8,
+          "text": "que"
+        },
+        {
+          "index": 9,
+          "text": "refugiarse"
+        },
+        {
+          "index": 10,
+          "text": "en"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "bar"
+        },
+        {
+          "index": 13,
+          "text": "cerca"
+        },
+        {
+          "index": 14,
+          "text": "del"
+        },
+        {
+          "index": 15,
+          "text": "paseo"
+        },
+        {
+          "index": 16,
+          "text": "marítimo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "There, an elderly local man heard them talking about the beach and told them: 'If you want to see something truly beautiful, go to the Birds' Cove. It's hidden, but it's worth it.'",
+      "targetText": "Allí, un anciano del pueblo les oyó hablar de la playa y les dijo: «Si queréis ver algo bonito de verdad, id a la cala de los Pájaros. Está escondida, pero merece la pena».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Allí",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "anciano"
+        },
+        {
+          "index": 3,
+          "text": "del"
+        },
+        {
+          "index": 4,
+          "text": "pueblo"
+        },
+        {
+          "index": 5,
+          "text": "les"
+        },
+        {
+          "index": 6,
+          "text": "oyó"
+        },
+        {
+          "index": 7,
+          "text": "hablar"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "playa"
+        },
+        {
+          "index": 11,
+          "text": "y"
+        },
+        {
+          "index": 12,
+          "text": "les"
+        },
+        {
+          "index": 13,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 14,
+          "text": "Si",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 15,
+          "text": "queréis"
+        },
+        {
+          "index": 16,
+          "text": "ver"
+        },
+        {
+          "index": 17,
+          "text": "algo"
+        },
+        {
+          "index": 18,
+          "text": "bonito"
+        },
+        {
+          "index": 19,
+          "text": "de"
+        },
+        {
+          "index": 20,
+          "text": "verdad",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "id"
+        },
+        {
+          "index": 22,
+          "text": "a"
+        },
+        {
+          "index": 23,
+          "text": "la"
+        },
+        {
+          "index": 24,
+          "text": "cala",
+          "gloss": "cove / small beach"
+        },
+        {
+          "index": 25,
+          "text": "de"
+        },
+        {
+          "index": 26,
+          "text": "los"
+        },
+        {
+          "index": 27,
+          "text": "Pájaros",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Está"
+        },
+        {
+          "index": 29,
+          "text": "escondida",
+          "trailingPunct": ","
+        },
+        {
+          "index": 30,
+          "text": "pero"
+        },
+        {
+          "index": 31,
+          "text": "merece"
+        },
+        {
+          "index": 32,
+          "text": "la"
+        },
+        {
+          "index": 33,
+          "text": "pena",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Marcos and Carla looked at each other. They didn't have a Plan B and the rain didn't seem like it was going to stop. 'We could try,' said Carla shrugging.",
+      "targetText": "Marcos y Carla se miraron. No tenían plan B y la lluvia no parecía que fuera a parar. «Podríamos probar», dijo Carla encogiéndose de hombros.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marcos"
+        },
+        {
+          "index": 1,
+          "text": "y"
+        },
+        {
+          "index": 2,
+          "text": "Carla"
+        },
+        {
+          "index": 3,
+          "text": "se"
+        },
+        {
+          "index": 4,
+          "text": "miraron",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "No"
+        },
+        {
+          "index": 6,
+          "text": "tenían"
+        },
+        {
+          "index": 7,
+          "text": "plan"
+        },
+        {
+          "index": 8,
+          "text": "B"
+        },
+        {
+          "index": 9,
+          "text": "y"
+        },
+        {
+          "index": 10,
+          "text": "la"
+        },
+        {
+          "index": 11,
+          "text": "lluvia"
+        },
+        {
+          "index": 12,
+          "text": "no"
+        },
+        {
+          "index": 13,
+          "text": "parecía"
+        },
+        {
+          "index": 14,
+          "text": "que"
+        },
+        {
+          "index": 15,
+          "text": "fuera"
+        },
+        {
+          "index": 16,
+          "text": "a"
+        },
+        {
+          "index": 17,
+          "text": "parar",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Podríamos",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 19,
+          "text": "probar",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 20,
+          "text": "dijo"
+        },
+        {
+          "index": 21,
+          "text": "Carla"
+        },
+        {
+          "index": 22,
+          "text": "encogiéndose"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "hombros",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "They went back to the hostel to ask the owner how to get there. She smiled and drew a map on a napkin.",
+      "targetText": "Volvieron al hostal a preguntarle a la dueña cómo llegar. Ella sonrió y dibujó un mapa en una servilleta.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Volvieron"
+        },
+        {
+          "index": 1,
+          "text": "al"
+        },
+        {
+          "index": 2,
+          "text": "hostal",
+          "gloss": "hostel / budget hotel"
+        },
+        {
+          "index": 3,
+          "text": "a"
+        },
+        {
+          "index": 4,
+          "text": "preguntarle"
+        },
+        {
+          "index": 5,
+          "text": "a"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "dueña"
+        },
+        {
+          "index": 8,
+          "text": "cómo"
+        },
+        {
+          "index": 9,
+          "text": "llegar",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Ella"
+        },
+        {
+          "index": 11,
+          "text": "sonrió"
+        },
+        {
+          "index": 12,
+          "text": "y"
+        },
+        {
+          "index": 13,
+          "text": "dibujó"
+        },
+        {
+          "index": 14,
+          "text": "un"
+        },
+        {
+          "index": 15,
+          "text": "mapa"
+        },
+        {
+          "index": 16,
+          "text": "en"
+        },
+        {
+          "index": 17,
+          "text": "una"
+        },
+        {
+          "index": 18,
+          "text": "servilleta",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The trail was narrow and slippery from the rain. Sometimes they had to hold onto the rocks to keep from falling, but the landscape was stunning.",
+      "targetText": "El sendero era estrecho y resbaladizo por la lluvia. A veces tenían que sujetarse a las rocas para no caerse, pero el paisaje era impresionante.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "sendero"
+        },
+        {
+          "index": 2,
+          "text": "era"
+        },
+        {
+          "index": 3,
+          "text": "estrecho"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "resbaladizo",
+          "gloss": "slippery"
+        },
+        {
+          "index": 6,
+          "text": "por"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "lluvia",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "A"
+        },
+        {
+          "index": 10,
+          "text": "veces"
+        },
+        {
+          "index": 11,
+          "text": "tenían"
+        },
+        {
+          "index": 12,
+          "text": "que"
+        },
+        {
+          "index": 13,
+          "text": "sujetarse"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "las"
+        },
+        {
+          "index": 16,
+          "text": "rocas"
+        },
+        {
+          "index": 17,
+          "text": "para"
+        },
+        {
+          "index": 18,
+          "text": "no"
+        },
+        {
+          "index": 19,
+          "text": "caerse",
+          "trailingPunct": ","
+        },
+        {
+          "index": 20,
+          "text": "pero"
+        },
+        {
+          "index": 21,
+          "text": "el"
+        },
+        {
+          "index": 22,
+          "text": "paisaje"
+        },
+        {
+          "index": 23,
+          "text": "era"
+        },
+        {
+          "index": 24,
+          "text": "impresionante",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "When they reached the cove, it stopped raining and the sun broke through the clouds. The water was turquoise and the rocks formed a natural pool.",
+      "targetText": "Cuando llegaron a la cala, dejó de llover y el sol se abrió paso entre las nubes. El agua era turquesa y las rocas formaban una piscina natural.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cuando"
+        },
+        {
+          "index": 1,
+          "text": "llegaron"
+        },
+        {
+          "index": 2,
+          "text": "a"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "cala",
+          "trailingPunct": ",",
+          "gloss": "cove / small beach"
+        },
+        {
+          "index": 5,
+          "text": "dejó"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "llover"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "el"
+        },
+        {
+          "index": 10,
+          "text": "sol"
+        },
+        {
+          "index": 11,
+          "text": "se"
+        },
+        {
+          "index": 12,
+          "text": "abrió"
+        },
+        {
+          "index": 13,
+          "text": "paso"
+        },
+        {
+          "index": 14,
+          "text": "entre"
+        },
+        {
+          "index": 15,
+          "text": "las"
+        },
+        {
+          "index": 16,
+          "text": "nubes",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "El"
+        },
+        {
+          "index": 18,
+          "text": "agua"
+        },
+        {
+          "index": 19,
+          "text": "era"
+        },
+        {
+          "index": 20,
+          "text": "turquesa"
+        },
+        {
+          "index": 21,
+          "text": "y"
+        },
+        {
+          "index": 22,
+          "text": "las"
+        },
+        {
+          "index": 23,
+          "text": "rocas"
+        },
+        {
+          "index": 24,
+          "text": "formaban"
+        },
+        {
+          "index": 25,
+          "text": "una"
+        },
+        {
+          "index": 26,
+          "text": "piscina"
+        },
+        {
+          "index": 27,
+          "text": "natural",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "'Good thing we didn't stay at the beach,' said Marcos. Carla nodded. Sometimes a failed plan is the best plan of all.",
+      "targetText": "«Menos mal que no nos quedamos en la playa», dijo Marcos. Carla asintió. A veces un plan frustrado es el mejor plan de todos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Menos",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "mal"
+        },
+        {
+          "index": 2,
+          "text": "que"
+        },
+        {
+          "index": 3,
+          "text": "no"
+        },
+        {
+          "index": 4,
+          "text": "nos"
+        },
+        {
+          "index": 5,
+          "text": "quedamos"
+        },
+        {
+          "index": 6,
+          "text": "en"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "playa",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 9,
+          "text": "dijo"
+        },
+        {
+          "index": 10,
+          "text": "Marcos",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Carla"
+        },
+        {
+          "index": 12,
+          "text": "asintió",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "A"
+        },
+        {
+          "index": 14,
+          "text": "veces"
+        },
+        {
+          "index": 15,
+          "text": "un"
+        },
+        {
+          "index": 16,
+          "text": "plan"
+        },
+        {
+          "index": 17,
+          "text": "frustrado"
+        },
+        {
+          "index": 18,
+          "text": "es"
+        },
+        {
+          "index": 19,
+          "text": "el"
+        },
+        {
+          "index": 20,
+          "text": "mejor"
+        },
+        {
+          "index": 21,
+          "text": "plan"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "todos",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 250,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/el-puente-de-septiembre"
+  },
+  "summary": "A planned beach weekend in Cádiz turns into an unexpected exploration of a hidden cove when rain forces two friends off the sand.",
+  "readingMinutes": 2,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

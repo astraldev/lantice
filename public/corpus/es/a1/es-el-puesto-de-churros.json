@@ -1,0 +1,467 @@
+{
+  "id": "es-el-puesto-de-churros",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "El puesto de churros",
+  "sourceTitle": "El puesto de churros",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Luciana follows the aroma of hot oil as she crosses the plaza.",
+      "targetText": "Luciana sigue el aroma del aceite caliente mientras cruza la plaza.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Luciana"
+        },
+        {
+          "index": 1,
+          "text": "sigue"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "aroma"
+        },
+        {
+          "index": 4,
+          "text": "del"
+        },
+        {
+          "index": 5,
+          "text": "aceite"
+        },
+        {
+          "index": 6,
+          "text": "caliente"
+        },
+        {
+          "index": 7,
+          "text": "mientras"
+        },
+        {
+          "index": 8,
+          "text": "cruza"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "plaza",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "There is a little golden cart where a man sells churros and thick hot chocolate.",
+      "targetText": "Hay un carrito dorado donde un señor vende churros y chocolate espeso.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hay"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "carrito",
+          "gloss": "small cart / stall wagon"
+        },
+        {
+          "index": 3,
+          "text": "dorado"
+        },
+        {
+          "index": 4,
+          "text": "donde"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "señor"
+        },
+        {
+          "index": 7,
+          "text": "vende"
+        },
+        {
+          "index": 8,
+          "text": "churros"
+        },
+        {
+          "index": 9,
+          "text": "y"
+        },
+        {
+          "index": 10,
+          "text": "chocolate"
+        },
+        {
+          "index": 11,
+          "text": "espeso",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "“Would you like three churros or six?” he asks with a broad smile. Luciana replies “three” because it is her first time.",
+      "targetText": "«¿Quieres tres churros o seis?», pregunta con una sonrisa amplia. Luciana responde «tres» porque es su primera vez.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Quieres",
+          "leadingPunct": "«¿"
+        },
+        {
+          "index": 1,
+          "text": "tres"
+        },
+        {
+          "index": 2,
+          "text": "churros"
+        },
+        {
+          "index": 3,
+          "text": "o"
+        },
+        {
+          "index": 4,
+          "text": "seis",
+          "trailingPunct": "?»,"
+        },
+        {
+          "index": 5,
+          "text": "pregunta"
+        },
+        {
+          "index": 6,
+          "text": "con"
+        },
+        {
+          "index": 7,
+          "text": "una"
+        },
+        {
+          "index": 8,
+          "text": "sonrisa"
+        },
+        {
+          "index": 9,
+          "text": "amplia",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Luciana"
+        },
+        {
+          "index": 11,
+          "text": "responde"
+        },
+        {
+          "index": 12,
+          "text": "tres",
+          "leadingPunct": "«",
+          "trailingPunct": "»"
+        },
+        {
+          "index": 13,
+          "text": "porque"
+        },
+        {
+          "index": 14,
+          "text": "es"
+        },
+        {
+          "index": 15,
+          "text": "su"
+        },
+        {
+          "index": 16,
+          "text": "primera"
+        },
+        {
+          "index": 17,
+          "text": "vez",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The man carefully wraps the churros in paper and explains that the chocolate is hot but not too sweet.",
+      "targetText": "El señor envuelve los churros en papel con cuidado y explica que el chocolate está caliente pero no muy dulce.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "señor"
+        },
+        {
+          "index": 2,
+          "text": "envuelve"
+        },
+        {
+          "index": 3,
+          "text": "los"
+        },
+        {
+          "index": 4,
+          "text": "churros"
+        },
+        {
+          "index": 5,
+          "text": "en"
+        },
+        {
+          "index": 6,
+          "text": "papel"
+        },
+        {
+          "index": 7,
+          "text": "con"
+        },
+        {
+          "index": 8,
+          "text": "cuidado"
+        },
+        {
+          "index": 9,
+          "text": "y"
+        },
+        {
+          "index": 10,
+          "text": "explica"
+        },
+        {
+          "index": 11,
+          "text": "que"
+        },
+        {
+          "index": 12,
+          "text": "el"
+        },
+        {
+          "index": 13,
+          "text": "chocolate"
+        },
+        {
+          "index": 14,
+          "text": "está"
+        },
+        {
+          "index": 15,
+          "text": "caliente"
+        },
+        {
+          "index": 16,
+          "text": "pero"
+        },
+        {
+          "index": 17,
+          "text": "no"
+        },
+        {
+          "index": 18,
+          "text": "muy"
+        },
+        {
+          "index": 19,
+          "text": "dulce",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Luciana hands over the coins, says thank you very much, and waits by the old bench in the plaza.",
+      "targetText": "Luciana entrega las monedas, dice muchas gracias y espera junto al banco viejo de la plaza.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Luciana"
+        },
+        {
+          "index": 1,
+          "text": "entrega"
+        },
+        {
+          "index": 2,
+          "text": "las"
+        },
+        {
+          "index": 3,
+          "text": "monedas",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "dice"
+        },
+        {
+          "index": 5,
+          "text": "muchas"
+        },
+        {
+          "index": 6,
+          "text": "gracias"
+        },
+        {
+          "index": 7,
+          "text": "y"
+        },
+        {
+          "index": 8,
+          "text": "espera"
+        },
+        {
+          "index": 9,
+          "text": "junto"
+        },
+        {
+          "index": 10,
+          "text": "al"
+        },
+        {
+          "index": 11,
+          "text": "banco"
+        },
+        {
+          "index": 12,
+          "text": "viejo"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "la"
+        },
+        {
+          "index": 15,
+          "text": "plaza",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "She dips a crispy churro into the chocolate and decides it is her favorite snack in the neighborhood.",
+      "targetText": "Ella prueba el chocolate con un churro crujiente y decide que es su merienda favorita del barrio.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ella"
+        },
+        {
+          "index": 1,
+          "text": "prueba"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "chocolate"
+        },
+        {
+          "index": 4,
+          "text": "con"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "churro"
+        },
+        {
+          "index": 7,
+          "text": "crujiente",
+          "gloss": "crispy"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "decide"
+        },
+        {
+          "index": 10,
+          "text": "que"
+        },
+        {
+          "index": 11,
+          "text": "es"
+        },
+        {
+          "index": 12,
+          "text": "su"
+        },
+        {
+          "index": 13,
+          "text": "merienda",
+          "gloss": "afternoon snack"
+        },
+        {
+          "index": 14,
+          "text": "favorita"
+        },
+        {
+          "index": 15,
+          "text": "del"
+        },
+        {
+          "index": 16,
+          "text": "barrio",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 94,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-puesto-de-churros"
+  },
+  "summary": "Luciana follows the smell of hot oil across the plaza and orders three churros with thick chocolate for the first time.",
+  "readingMinutes": 1,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

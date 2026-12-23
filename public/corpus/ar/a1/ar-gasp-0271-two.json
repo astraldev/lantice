@@ -1,0 +1,153 @@
+{
+  "id": "ar-gasp-0271-two",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A1",
+  "title": "اثنان",
+  "sourceTitle": "Two",
+  "summary": "Two little hands to hold.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Two little hands to hold.",
+      "targetText": "يدان صغيرتان لنمسك بهما",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "يدان"
+        },
+        {
+          "index": 1,
+          "text": "صغيرتان"
+        },
+        {
+          "index": 2,
+          "text": "لنمسك"
+        },
+        {
+          "index": 3,
+          "text": "بهما"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Two little feet to kick.",
+      "targetText": "قدمان صغيرتان لنركل بهما",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "قدمان"
+        },
+        {
+          "index": 1,
+          "text": "صغيرتان"
+        },
+        {
+          "index": 2,
+          "text": "لنركل"
+        },
+        {
+          "index": 3,
+          "text": "بهما"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Two little eyes to see.",
+      "targetText": "عينان صغيرتان لنرى بهما",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عينان"
+        },
+        {
+          "index": 1,
+          "text": "صغيرتان"
+        },
+        {
+          "index": 2,
+          "text": "لنرى"
+        },
+        {
+          "index": 3,
+          "text": "بهما"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Two little ears to hear.",
+      "targetText": "اذنان صغيرتان لنسمع بهما",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "اذنان"
+        },
+        {
+          "index": 1,
+          "text": "صغيرتان"
+        },
+        {
+          "index": 2,
+          "text": "لنسمع"
+        },
+        {
+          "index": 3,
+          "text": "بهما"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "And two loving arms to HUG!",
+      "targetText": "وذراعا حب صغيرتان لنعانق بهما",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وذراعا"
+        },
+        {
+          "index": 1,
+          "text": "حب"
+        },
+        {
+          "index": 2,
+          "text": "صغيرتان"
+        },
+        {
+          "index": 3,
+          "text": "لنعانق"
+        },
+        {
+          "index": 4,
+          "text": "بهما"
+        }
+      ]
+    }
+  ],
+  "wordCount": 21,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

@@ -1,0 +1,955 @@
+{
+  "id": "fr-la-rencontre-au-marche",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "La rencontre au marché",
+  "sourceTitle": "La rencontre au marché",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "It was Saturday morning, and the Croix-Rousse market was in full swing. The stalls overflowed with colorful vegetables and fragrant spices.",
+      "targetText": "C'était samedi matin, et le marché de la Croix-Rousse battait son plein. Les étals débordaient de légumes colorés et d'épices odorantes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "était",
+          "leadingPunct": "C'"
+        },
+        {
+          "index": 1,
+          "text": "samedi"
+        },
+        {
+          "index": 2,
+          "text": "matin",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "et"
+        },
+        {
+          "index": 4,
+          "text": "le"
+        },
+        {
+          "index": 5,
+          "text": "marché",
+          "gloss": "the market"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "Croix-Rousse"
+        },
+        {
+          "index": 9,
+          "text": "battait"
+        },
+        {
+          "index": 10,
+          "text": "son"
+        },
+        {
+          "index": 11,
+          "text": "plein",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Les"
+        },
+        {
+          "index": 13,
+          "text": "étals"
+        },
+        {
+          "index": 14,
+          "text": "débordaient"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "légumes"
+        },
+        {
+          "index": 17,
+          "text": "colorés"
+        },
+        {
+          "index": 18,
+          "text": "et"
+        },
+        {
+          "index": 19,
+          "text": "épices",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 20,
+          "text": "odorantes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "In front of the cheese stall, about ten people were waiting their turn. Chloé eyed the last portion of Comté eagerly.",
+      "targetText": "Devant le stand de fromages, une dizaine de personnes attendaient leur tour. Chloé regardait la dernière portion de Comté avec envie.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Devant"
+        },
+        {
+          "index": 1,
+          "text": "le"
+        },
+        {
+          "index": 2,
+          "text": "stand",
+          "gloss": "the stall"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "fromages",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "une"
+        },
+        {
+          "index": 6,
+          "text": "dizaine"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "personnes"
+        },
+        {
+          "index": 9,
+          "text": "attendaient"
+        },
+        {
+          "index": 10,
+          "text": "leur"
+        },
+        {
+          "index": 11,
+          "text": "tour",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Chloé"
+        },
+        {
+          "index": 13,
+          "text": "regardait"
+        },
+        {
+          "index": 14,
+          "text": "la"
+        },
+        {
+          "index": 15,
+          "text": "dernière"
+        },
+        {
+          "index": 16,
+          "text": "portion",
+          "gloss": "the portion"
+        },
+        {
+          "index": 17,
+          "text": "de"
+        },
+        {
+          "index": 18,
+          "text": "Comté"
+        },
+        {
+          "index": 19,
+          "text": "avec"
+        },
+        {
+          "index": 20,
+          "text": "envie",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "“I only have one portion of Comté left,” the cheesemonger announced.",
+      "targetText": "« Il ne me reste qu'une portion de Comté », annonça le fromager.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Il",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "ne"
+        },
+        {
+          "index": 2,
+          "text": "me"
+        },
+        {
+          "index": 3,
+          "text": "reste"
+        },
+        {
+          "index": 4,
+          "text": "une",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 5,
+          "text": "portion",
+          "gloss": "the portion"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "Comté",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 8,
+          "text": "annonça"
+        },
+        {
+          "index": 9,
+          "text": "le"
+        },
+        {
+          "index": 10,
+          "text": "fromager",
+          "trailingPunct": ".",
+          "gloss": "the cheesemonger"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "When their turn came, Chloé and a young man—Hugo—asked for the Comté at the same time. They exchanged an awkward look.",
+      "targetText": "Quand leur tour arriva, Chloé et un jeune homme — Hugo — demandèrent le Comté en même temps. Ils échangèrent un regard gêné.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Quand"
+        },
+        {
+          "index": 1,
+          "text": "leur"
+        },
+        {
+          "index": 2,
+          "text": "tour"
+        },
+        {
+          "index": 3,
+          "text": "arriva",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "Chloé"
+        },
+        {
+          "index": 5,
+          "text": "et"
+        },
+        {
+          "index": 6,
+          "text": "un"
+        },
+        {
+          "index": 7,
+          "text": "jeune"
+        },
+        {
+          "index": 8,
+          "text": "homme",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 9,
+          "text": "Hugo",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 10,
+          "text": "demandèrent"
+        },
+        {
+          "index": 11,
+          "text": "le"
+        },
+        {
+          "index": 12,
+          "text": "Comté"
+        },
+        {
+          "index": 13,
+          "text": "en"
+        },
+        {
+          "index": 14,
+          "text": "même"
+        },
+        {
+          "index": 15,
+          "text": "temps",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Ils"
+        },
+        {
+          "index": 17,
+          "text": "échangèrent"
+        },
+        {
+          "index": 18,
+          "text": "un"
+        },
+        {
+          "index": 19,
+          "text": "regard"
+        },
+        {
+          "index": 20,
+          "text": "gêné",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "\"After you, madam,\" Hugo offered politely. Chloé hesitated. \"No, really, you were here before me, I think.\"",
+      "targetText": "« Après vous, madame, » proposa Hugo poliment. Chloé hésita. « Non, vraiment, vous étiez là avant moi, je crois. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Après",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "vous",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "madame",
+          "trailingPunct": ", »"
+        },
+        {
+          "index": 3,
+          "text": "proposa"
+        },
+        {
+          "index": 4,
+          "text": "Hugo"
+        },
+        {
+          "index": 5,
+          "text": "poliment",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Chloé"
+        },
+        {
+          "index": 7,
+          "text": "hésita",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Non",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "vraiment",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "vous"
+        },
+        {
+          "index": 11,
+          "text": "étiez"
+        },
+        {
+          "index": 12,
+          "text": "là"
+        },
+        {
+          "index": 13,
+          "text": "avant"
+        },
+        {
+          "index": 14,
+          "text": "moi",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "je"
+        },
+        {
+          "index": 16,
+          "text": "crois",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Finally, Hugo made an elegant gesture and said, “I'll let you go first. But perhaps we could share the portion?”",
+      "targetText": "Finalement, Hugo fit un geste élégant et dit : « Je vous cède la place. Mais peut-être pourrions-nous partager la portion ? »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Finalement",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "Hugo"
+        },
+        {
+          "index": 2,
+          "text": "fit"
+        },
+        {
+          "index": 3,
+          "text": "un"
+        },
+        {
+          "index": 4,
+          "text": "geste"
+        },
+        {
+          "index": 5,
+          "text": "élégant"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "dit",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 8,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 9,
+          "text": "vous"
+        },
+        {
+          "index": 10,
+          "text": "cède"
+        },
+        {
+          "index": 11,
+          "text": "la"
+        },
+        {
+          "index": 12,
+          "text": "place",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Mais"
+        },
+        {
+          "index": 14,
+          "text": "peut-être"
+        },
+        {
+          "index": 15,
+          "text": "pourrions-nous"
+        },
+        {
+          "index": 16,
+          "text": "partager"
+        },
+        {
+          "index": 17,
+          "text": "la"
+        },
+        {
+          "index": 18,
+          "text": "portion",
+          "gloss": "the portion",
+          "trailingPunct": " ? »"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Chloé smiled. “Share? That's an idea I like.” The cheesemonger watched them, amused, and cut the portion in two.",
+      "targetText": "Chloé sourit. « Partager ? C'est une idée qui me plaît. » Le fromager les regarda, amusé, et coupa la portion en deux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Chloé"
+        },
+        {
+          "index": 1,
+          "text": "sourit",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "Partager",
+          "leadingPunct": "« ",
+          "trailingPunct": " ?"
+        },
+        {
+          "index": 3,
+          "text": "est",
+          "leadingPunct": "C'"
+        },
+        {
+          "index": 4,
+          "text": "une"
+        },
+        {
+          "index": 5,
+          "text": "idée"
+        },
+        {
+          "index": 6,
+          "text": "qui"
+        },
+        {
+          "index": 7,
+          "text": "me"
+        },
+        {
+          "index": 8,
+          "text": "plaît",
+          "trailingPunct": ". »"
+        },
+        {
+          "index": 9,
+          "text": "Le"
+        },
+        {
+          "index": 10,
+          "text": "fromager",
+          "gloss": "the cheesemonger"
+        },
+        {
+          "index": 11,
+          "text": "les"
+        },
+        {
+          "index": 12,
+          "text": "regarda",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "amusé",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "et"
+        },
+        {
+          "index": 15,
+          "text": "coupa"
+        },
+        {
+          "index": 16,
+          "text": "la"
+        },
+        {
+          "index": 17,
+          "text": "portion",
+          "gloss": "the portion"
+        },
+        {
+          "index": 18,
+          "text": "en"
+        },
+        {
+          "index": 19,
+          "text": "deux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "While he wrapped the portions, Hugo and Chloé started chatting. He was an architect; she worked in a bookshop in Old Lyon.",
+      "targetText": "Pendant qu'il emballait les parts, Hugo et Chloé se mirent à discuter. Il était architecte ; elle travaillait dans une librairie du Vieux Lyon.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pendant"
+        },
+        {
+          "index": 1,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 2,
+          "text": "emballait"
+        },
+        {
+          "index": 3,
+          "text": "les"
+        },
+        {
+          "index": 4,
+          "text": "parts",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "Hugo"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "Chloé"
+        },
+        {
+          "index": 8,
+          "text": "se"
+        },
+        {
+          "index": 9,
+          "text": "mirent"
+        },
+        {
+          "index": 10,
+          "text": "à"
+        },
+        {
+          "index": 11,
+          "text": "discuter",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Il"
+        },
+        {
+          "index": 13,
+          "text": "était"
+        },
+        {
+          "index": 14,
+          "text": "architecte",
+          "trailingPunct": " ;"
+        },
+        {
+          "index": 15,
+          "text": "elle"
+        },
+        {
+          "index": 16,
+          "text": "travaillait"
+        },
+        {
+          "index": 17,
+          "text": "dans"
+        },
+        {
+          "index": 18,
+          "text": "une"
+        },
+        {
+          "index": 19,
+          "text": "librairie"
+        },
+        {
+          "index": 20,
+          "text": "du"
+        },
+        {
+          "index": 21,
+          "text": "Vieux"
+        },
+        {
+          "index": 22,
+          "text": "Lyon",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "\"Do you know a good place to taste Comté with a glass of wine?\" asked Hugo. Chloé thought for a second.",
+      "targetText": "« Vous connaissez un bon endroit pour déguster du Comté avec un verre de vin ? » demanda Hugo. Chloé réfléchit une seconde.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Vous",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "connaissez"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "bon"
+        },
+        {
+          "index": 4,
+          "text": "endroit"
+        },
+        {
+          "index": 5,
+          "text": "pour"
+        },
+        {
+          "index": 6,
+          "text": "déguster"
+        },
+        {
+          "index": 7,
+          "text": "du"
+        },
+        {
+          "index": 8,
+          "text": "Comté"
+        },
+        {
+          "index": 9,
+          "text": "avec"
+        },
+        {
+          "index": 10,
+          "text": "un"
+        },
+        {
+          "index": 11,
+          "text": "verre"
+        },
+        {
+          "index": 12,
+          "text": "de"
+        },
+        {
+          "index": 13,
+          "text": "vin",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 14,
+          "text": "demanda"
+        },
+        {
+          "index": 15,
+          "text": "Hugo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Chloé"
+        },
+        {
+          "index": 17,
+          "text": "réfléchit"
+        },
+        {
+          "index": 18,
+          "text": "une"
+        },
+        {
+          "index": 19,
+          "text": "seconde",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "\"Yes, actually, the bistro at the bottom of my street. If you want, I'll show you.\" Their competition had turned into a date.",
+      "targetText": "« Oui, justement, le bistro en bas de ma rue. Si vous voulez, je vous montrerai. » Leur compétition s'était transformée en rendez-vous.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Oui",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "justement",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "bistro"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "bas"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "ma"
+        },
+        {
+          "index": 8,
+          "text": "rue",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Si"
+        },
+        {
+          "index": 10,
+          "text": "vous"
+        },
+        {
+          "index": 11,
+          "text": "voulez",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "je"
+        },
+        {
+          "index": 13,
+          "text": "vous"
+        },
+        {
+          "index": 14,
+          "text": "montrerai",
+          "trailingPunct": ". »"
+        },
+        {
+          "index": 15,
+          "text": "Leur"
+        },
+        {
+          "index": 16,
+          "text": "compétition"
+        },
+        {
+          "index": 17,
+          "text": "était",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 18,
+          "text": "transformée"
+        },
+        {
+          "index": 19,
+          "text": "en"
+        },
+        {
+          "index": 20,
+          "text": "rendez-vous",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 194,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/la-rencontre-au-marche"
+  },
+  "summary": "Two strangers meet at a cheese stall in a Lyon market and discover they both want the last portion of Comté.",
+  "readingMinutes": 2,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

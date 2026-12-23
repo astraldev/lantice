@@ -1,0 +1,1277 @@
+{
+  "id": "ja-gasp-0234-andiswa-soccer-star",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "サッカースターのアンディスワ",
+  "sourceTitle": "Andiswa Soccer Star",
+  "summary": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+      "targetText": "アンディスワは男の子たちがサッカーをするのを見つめていました。彼女はチームに参加できたらいいのにな、と思いました。そこで、男の子たちと一緒に練習できないかコーチに聞きました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "アン"
+        },
+        {
+          "index": 1,
+          "text": "ディス"
+        },
+        {
+          "index": 2,
+          "text": "ワ"
+        },
+        {
+          "index": 3,
+          "text": "は"
+        },
+        {
+          "index": 4,
+          "text": "男の子"
+        },
+        {
+          "index": 5,
+          "text": "たち"
+        },
+        {
+          "index": 6,
+          "text": "が"
+        },
+        {
+          "index": 7,
+          "text": "サッカー"
+        },
+        {
+          "index": 8,
+          "text": "を"
+        },
+        {
+          "index": 9,
+          "text": "する"
+        },
+        {
+          "index": 10,
+          "text": "の"
+        },
+        {
+          "index": 11,
+          "text": "を"
+        },
+        {
+          "index": 12,
+          "text": "見"
+        },
+        {
+          "index": 13,
+          "text": "つめ"
+        },
+        {
+          "index": 14,
+          "text": "てい"
+        },
+        {
+          "index": 15,
+          "text": "ま"
+        },
+        {
+          "index": 16,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 17,
+          "text": "彼女"
+        },
+        {
+          "index": 18,
+          "text": "は"
+        },
+        {
+          "index": 19,
+          "text": "チーム"
+        },
+        {
+          "index": 20,
+          "text": "に"
+        },
+        {
+          "index": 21,
+          "text": "参加"
+        },
+        {
+          "index": 22,
+          "text": "でき"
+        },
+        {
+          "index": 23,
+          "text": "たら"
+        },
+        {
+          "index": 24,
+          "text": "いい"
+        },
+        {
+          "index": 25,
+          "text": "の"
+        },
+        {
+          "index": 26,
+          "text": "に"
+        },
+        {
+          "index": 27,
+          "text": "な",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 28,
+          "text": "と"
+        },
+        {
+          "index": 29,
+          "text": "思い"
+        },
+        {
+          "index": 30,
+          "text": "ま"
+        },
+        {
+          "index": 31,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 32,
+          "text": "そこで",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 33,
+          "text": "男の子"
+        },
+        {
+          "index": 34,
+          "text": "たち"
+        },
+        {
+          "index": 35,
+          "text": "と"
+        },
+        {
+          "index": 36,
+          "text": "一緒"
+        },
+        {
+          "index": 37,
+          "text": "に"
+        },
+        {
+          "index": 38,
+          "text": "練習"
+        },
+        {
+          "index": 39,
+          "text": "でき"
+        },
+        {
+          "index": 40,
+          "text": "ない"
+        },
+        {
+          "index": 41,
+          "text": "か"
+        },
+        {
+          "index": 42,
+          "text": "コーチ"
+        },
+        {
+          "index": 43,
+          "text": "に"
+        },
+        {
+          "index": 44,
+          "text": "聞"
+        },
+        {
+          "index": 45,
+          "text": "き"
+        },
+        {
+          "index": 46,
+          "text": "ま"
+        },
+        {
+          "index": 47,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The coach put his hands on his hips. \"At this school, only boys are allowed to play soccer,\" he said.",
+      "targetText": "コーチは腰に手を当てて「この学校では、男の子だけがサッカーをすることができるんだよ」と言いました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "コーチ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "腰"
+        },
+        {
+          "index": 3,
+          "text": "に"
+        },
+        {
+          "index": 4,
+          "text": "手"
+        },
+        {
+          "index": 5,
+          "text": "を"
+        },
+        {
+          "index": 6,
+          "text": "当て"
+        },
+        {
+          "index": 7,
+          "text": "て"
+        },
+        {
+          "index": 8,
+          "text": "この",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 9,
+          "text": "学校"
+        },
+        {
+          "index": 10,
+          "text": "では",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 11,
+          "text": "男の子"
+        },
+        {
+          "index": 12,
+          "text": "だけ"
+        },
+        {
+          "index": 13,
+          "text": "が"
+        },
+        {
+          "index": 14,
+          "text": "サッカー"
+        },
+        {
+          "index": 15,
+          "text": "を"
+        },
+        {
+          "index": 16,
+          "text": "する"
+        },
+        {
+          "index": 17,
+          "text": "こと"
+        },
+        {
+          "index": 18,
+          "text": "が"
+        },
+        {
+          "index": 19,
+          "text": "できる"
+        },
+        {
+          "index": 20,
+          "text": "ん"
+        },
+        {
+          "index": 21,
+          "text": "だ"
+        },
+        {
+          "index": 22,
+          "text": "よ",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 23,
+          "text": "と"
+        },
+        {
+          "index": 24,
+          "text": "言"
+        },
+        {
+          "index": 25,
+          "text": "いま"
+        },
+        {
+          "index": 26,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The boys told her to go play netball. They said that netball is for girls and soccer is for boys. Andiswa was upset.",
+      "targetText": "男の子たちはアンディスワにネットボールでもして遊んでろ、と言いました。ネットボールは女の子がするもので、サッカーは男の子がするものだと言われ、アンディスワはがっかりしました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "男の子"
+        },
+        {
+          "index": 1,
+          "text": "たち"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "アン"
+        },
+        {
+          "index": 4,
+          "text": "ディス"
+        },
+        {
+          "index": 5,
+          "text": "ワ"
+        },
+        {
+          "index": 6,
+          "text": "に"
+        },
+        {
+          "index": 7,
+          "text": "ネット"
+        },
+        {
+          "index": 8,
+          "text": "ボール"
+        },
+        {
+          "index": 9,
+          "text": "でも"
+        },
+        {
+          "index": 10,
+          "text": "し"
+        },
+        {
+          "index": 11,
+          "text": "て"
+        },
+        {
+          "index": 12,
+          "text": "遊"
+        },
+        {
+          "index": 13,
+          "text": "んで"
+        },
+        {
+          "index": 14,
+          "text": "ろ",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 15,
+          "text": "と"
+        },
+        {
+          "index": 16,
+          "text": "言"
+        },
+        {
+          "index": 17,
+          "text": "いま"
+        },
+        {
+          "index": 18,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 19,
+          "text": "ネット"
+        },
+        {
+          "index": 20,
+          "text": "ボール"
+        },
+        {
+          "index": 21,
+          "text": "は"
+        },
+        {
+          "index": 22,
+          "text": "女の子"
+        },
+        {
+          "index": 23,
+          "text": "が"
+        },
+        {
+          "index": 24,
+          "text": "する"
+        },
+        {
+          "index": 25,
+          "text": "もの"
+        },
+        {
+          "index": 26,
+          "text": "で",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 27,
+          "text": "サッカー"
+        },
+        {
+          "index": 28,
+          "text": "は"
+        },
+        {
+          "index": 29,
+          "text": "男の子"
+        },
+        {
+          "index": 30,
+          "text": "が"
+        },
+        {
+          "index": 31,
+          "text": "する"
+        },
+        {
+          "index": 32,
+          "text": "もの"
+        },
+        {
+          "index": 33,
+          "text": "だ"
+        },
+        {
+          "index": 34,
+          "text": "と"
+        },
+        {
+          "index": 35,
+          "text": "言"
+        },
+        {
+          "index": 36,
+          "text": "われ",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 37,
+          "text": "アン"
+        },
+        {
+          "index": 38,
+          "text": "ディス"
+        },
+        {
+          "index": 39,
+          "text": "ワ"
+        },
+        {
+          "index": 40,
+          "text": "は"
+        },
+        {
+          "index": 41,
+          "text": "がっかり"
+        },
+        {
+          "index": 42,
+          "text": "しま"
+        },
+        {
+          "index": 43,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The next day, the school had a big soccer match. The coach was worried because his best player was sick and could not play.",
+      "targetText": "次の日、その学校でサッカーの大会が開かれました。チームで一番の選手が病気で試合に出られなくなったので、コーチは困っていました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "次"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "日",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 3,
+          "text": "その"
+        },
+        {
+          "index": 4,
+          "text": "学校"
+        },
+        {
+          "index": 5,
+          "text": "で"
+        },
+        {
+          "index": 6,
+          "text": "サッカー"
+        },
+        {
+          "index": 7,
+          "text": "の"
+        },
+        {
+          "index": 8,
+          "text": "大会"
+        },
+        {
+          "index": 9,
+          "text": "が"
+        },
+        {
+          "index": 10,
+          "text": "開"
+        },
+        {
+          "index": 11,
+          "text": "か"
+        },
+        {
+          "index": 12,
+          "text": "れ"
+        },
+        {
+          "index": 13,
+          "text": "ま"
+        },
+        {
+          "index": 14,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 15,
+          "text": "チーム"
+        },
+        {
+          "index": 16,
+          "text": "で"
+        },
+        {
+          "index": 17,
+          "text": "一番"
+        },
+        {
+          "index": 18,
+          "text": "の"
+        },
+        {
+          "index": 19,
+          "text": "選手"
+        },
+        {
+          "index": 20,
+          "text": "が"
+        },
+        {
+          "index": 21,
+          "text": "病気"
+        },
+        {
+          "index": 22,
+          "text": "で"
+        },
+        {
+          "index": 23,
+          "text": "試合"
+        },
+        {
+          "index": 24,
+          "text": "に"
+        },
+        {
+          "index": 25,
+          "text": "出"
+        },
+        {
+          "index": 26,
+          "text": "ら"
+        },
+        {
+          "index": 27,
+          "text": "れ"
+        },
+        {
+          "index": 28,
+          "text": "なく"
+        },
+        {
+          "index": 29,
+          "text": "なった"
+        },
+        {
+          "index": 30,
+          "text": "ので",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 31,
+          "text": "コーチ"
+        },
+        {
+          "index": 32,
+          "text": "は"
+        },
+        {
+          "index": 33,
+          "text": "困"
+        },
+        {
+          "index": 34,
+          "text": "って"
+        },
+        {
+          "index": 35,
+          "text": "いま"
+        },
+        {
+          "index": 36,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do. Then he decided that Andiswa could join the team.",
+      "targetText": "アンディスワはコーチのもとに駆け寄り、試合に出させてくれるように頼みました。コーチはどうしようかと悩んでいましたが、結局、アンディスワをチームに加える決心をしました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "アン"
+        },
+        {
+          "index": 1,
+          "text": "ディス"
+        },
+        {
+          "index": 2,
+          "text": "ワ"
+        },
+        {
+          "index": 3,
+          "text": "は"
+        },
+        {
+          "index": 4,
+          "text": "コーチ"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "も"
+        },
+        {
+          "index": 7,
+          "text": "と"
+        },
+        {
+          "index": 8,
+          "text": "に"
+        },
+        {
+          "index": 9,
+          "text": "駆"
+        },
+        {
+          "index": 10,
+          "text": "け"
+        },
+        {
+          "index": 11,
+          "text": "寄り",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 12,
+          "text": "試合"
+        },
+        {
+          "index": 13,
+          "text": "に"
+        },
+        {
+          "index": 14,
+          "text": "出"
+        },
+        {
+          "index": 15,
+          "text": "さ"
+        },
+        {
+          "index": 16,
+          "text": "せ"
+        },
+        {
+          "index": 17,
+          "text": "て"
+        },
+        {
+          "index": 18,
+          "text": "くれる"
+        },
+        {
+          "index": 19,
+          "text": "よう"
+        },
+        {
+          "index": 20,
+          "text": "に"
+        },
+        {
+          "index": 21,
+          "text": "頼み"
+        },
+        {
+          "index": 22,
+          "text": "ま"
+        },
+        {
+          "index": 23,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 24,
+          "text": "コーチ"
+        },
+        {
+          "index": 25,
+          "text": "は"
+        },
+        {
+          "index": 26,
+          "text": "どう"
+        },
+        {
+          "index": 27,
+          "text": "しよう"
+        },
+        {
+          "index": 28,
+          "text": "か"
+        },
+        {
+          "index": 29,
+          "text": "と"
+        },
+        {
+          "index": 30,
+          "text": "悩"
+        },
+        {
+          "index": 31,
+          "text": "んで"
+        },
+        {
+          "index": 32,
+          "text": "いま"
+        },
+        {
+          "index": 33,
+          "text": "した"
+        },
+        {
+          "index": 34,
+          "text": "が",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 35,
+          "text": "結局",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 36,
+          "text": "アン"
+        },
+        {
+          "index": 37,
+          "text": "ディス"
+        },
+        {
+          "index": 38,
+          "text": "ワ"
+        },
+        {
+          "index": 39,
+          "text": "を"
+        },
+        {
+          "index": 40,
+          "text": "チーム"
+        },
+        {
+          "index": 41,
+          "text": "に"
+        },
+        {
+          "index": 42,
+          "text": "加える"
+        },
+        {
+          "index": 43,
+          "text": "決心"
+        },
+        {
+          "index": 44,
+          "text": "を"
+        },
+        {
+          "index": 45,
+          "text": "しま"
+        },
+        {
+          "index": 46,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The game was tough. Nobody had scored a goal by half time.",
+      "targetText": "試合は厳しく、ハーフタイムまで誰もゴールを決めることができませんでした。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "試合"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "厳"
+        },
+        {
+          "index": 3,
+          "text": "しく",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 4,
+          "text": "ハーフタイム"
+        },
+        {
+          "index": 5,
+          "text": "まで"
+        },
+        {
+          "index": 6,
+          "text": "誰"
+        },
+        {
+          "index": 7,
+          "text": "も"
+        },
+        {
+          "index": 8,
+          "text": "ゴール"
+        },
+        {
+          "index": 9,
+          "text": "を"
+        },
+        {
+          "index": 10,
+          "text": "決める"
+        },
+        {
+          "index": 11,
+          "text": "こと"
+        },
+        {
+          "index": 12,
+          "text": "が"
+        },
+        {
+          "index": 13,
+          "text": "でき"
+        },
+        {
+          "index": 14,
+          "text": "ま"
+        },
+        {
+          "index": 15,
+          "text": "せん"
+        },
+        {
+          "index": 16,
+          "text": "で"
+        },
+        {
+          "index": 17,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "During the second half of the match one of the boys passed the ball to Andiswa. She moved very fast towards the goal post. She kicked the ball hard and scored a goal.",
+      "targetText": "試合の後半になって、ひとりの男の子がアンディスワにボールをパスしました。彼女はゴールポストに向かって素早くボールを運び、強くボールを蹴って、ゴールを決めました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "試合"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "後半"
+        },
+        {
+          "index": 3,
+          "text": "に"
+        },
+        {
+          "index": 4,
+          "text": "な"
+        },
+        {
+          "index": 5,
+          "text": "って",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 6,
+          "text": "ひとり"
+        },
+        {
+          "index": 7,
+          "text": "の"
+        },
+        {
+          "index": 8,
+          "text": "男の子"
+        },
+        {
+          "index": 9,
+          "text": "が"
+        },
+        {
+          "index": 10,
+          "text": "アン"
+        },
+        {
+          "index": 11,
+          "text": "ディス"
+        },
+        {
+          "index": 12,
+          "text": "ワ"
+        },
+        {
+          "index": 13,
+          "text": "に"
+        },
+        {
+          "index": 14,
+          "text": "ボール"
+        },
+        {
+          "index": 15,
+          "text": "を"
+        },
+        {
+          "index": 16,
+          "text": "パス"
+        },
+        {
+          "index": 17,
+          "text": "しま"
+        },
+        {
+          "index": 18,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 19,
+          "text": "彼女"
+        },
+        {
+          "index": 20,
+          "text": "は"
+        },
+        {
+          "index": 21,
+          "text": "ゴール"
+        },
+        {
+          "index": 22,
+          "text": "ポスト"
+        },
+        {
+          "index": 23,
+          "text": "に"
+        },
+        {
+          "index": 24,
+          "text": "向"
+        },
+        {
+          "index": 25,
+          "text": "かって"
+        },
+        {
+          "index": 26,
+          "text": "素"
+        },
+        {
+          "index": 27,
+          "text": "早く"
+        },
+        {
+          "index": 28,
+          "text": "ボール"
+        },
+        {
+          "index": 29,
+          "text": "を"
+        },
+        {
+          "index": 30,
+          "text": "運び",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 31,
+          "text": "強"
+        },
+        {
+          "index": 32,
+          "text": "く"
+        },
+        {
+          "index": 33,
+          "text": "ボール"
+        },
+        {
+          "index": 34,
+          "text": "を"
+        },
+        {
+          "index": 35,
+          "text": "蹴"
+        },
+        {
+          "index": 36,
+          "text": "って",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 37,
+          "text": "ゴール"
+        },
+        {
+          "index": 38,
+          "text": "を"
+        },
+        {
+          "index": 39,
+          "text": "決め"
+        },
+        {
+          "index": 40,
+          "text": "ま"
+        },
+        {
+          "index": 41,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The crowd went wild with joy. Since that day, girls were also allowed to play soccer at the school.",
+      "targetText": "観衆は歓喜に沸きました。その日から、その学校では、女の子たちもサッカーをすることができるようになりました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "観衆"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "歓喜"
+        },
+        {
+          "index": 3,
+          "text": "に"
+        },
+        {
+          "index": 4,
+          "text": "沸"
+        },
+        {
+          "index": 5,
+          "text": "き"
+        },
+        {
+          "index": 6,
+          "text": "ま"
+        },
+        {
+          "index": 7,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 8,
+          "text": "その日"
+        },
+        {
+          "index": 9,
+          "text": "から",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 10,
+          "text": "その"
+        },
+        {
+          "index": 11,
+          "text": "学校"
+        },
+        {
+          "index": 12,
+          "text": "では",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 13,
+          "text": "女の子"
+        },
+        {
+          "index": 14,
+          "text": "たち"
+        },
+        {
+          "index": 15,
+          "text": "も"
+        },
+        {
+          "index": 16,
+          "text": "サッカー"
+        },
+        {
+          "index": 17,
+          "text": "を"
+        },
+        {
+          "index": 18,
+          "text": "する"
+        },
+        {
+          "index": 19,
+          "text": "こと"
+        },
+        {
+          "index": 20,
+          "text": "が"
+        },
+        {
+          "index": 21,
+          "text": "できる"
+        },
+        {
+          "index": 22,
+          "text": "よう"
+        },
+        {
+          "index": 23,
+          "text": "に"
+        },
+        {
+          "index": 24,
+          "text": "なり"
+        },
+        {
+          "index": 25,
+          "text": "ま"
+        },
+        {
+          "index": 26,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 290,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

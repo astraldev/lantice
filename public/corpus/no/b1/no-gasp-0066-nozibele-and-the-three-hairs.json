@@ -1,0 +1,1755 @@
+{
+  "id": "no-gasp-0066-nozibele-and-the-three-hairs",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Nozibele og de tre hårstråene",
+  "sourceTitle": "Nozibele and the three hairs",
+  "summary": "A long time ago, three girls went out to collect wood.",
+  "readingMinutes": 3,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "A long time ago, three girls went out to collect wood.",
+      "targetText": "For lenge, lenge siden gikk tre jenter ut for å samle ved.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "For"
+        },
+        {
+          "index": 1,
+          "text": "lenge",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "lenge"
+        },
+        {
+          "index": 3,
+          "text": "siden"
+        },
+        {
+          "index": 4,
+          "text": "gikk"
+        },
+        {
+          "index": 5,
+          "text": "tre"
+        },
+        {
+          "index": 6,
+          "text": "jenter"
+        },
+        {
+          "index": 7,
+          "text": "ut"
+        },
+        {
+          "index": 8,
+          "text": "for"
+        },
+        {
+          "index": 9,
+          "text": "å"
+        },
+        {
+          "index": 10,
+          "text": "samle"
+        },
+        {
+          "index": 11,
+          "text": "ved",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "It was a hot day so they went down to the river to swim. They played and splashed and swam in the water.",
+      "targetText": "Det var en varm dag, så de gikk ned til elven for å svømme. De lekte og plasket og svømte i vannet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "varm"
+        },
+        {
+          "index": 4,
+          "text": "dag",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "så"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "gikk"
+        },
+        {
+          "index": 8,
+          "text": "ned"
+        },
+        {
+          "index": 9,
+          "text": "til"
+        },
+        {
+          "index": 10,
+          "text": "elven"
+        },
+        {
+          "index": 11,
+          "text": "for"
+        },
+        {
+          "index": 12,
+          "text": "å"
+        },
+        {
+          "index": 13,
+          "text": "svømme",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "De"
+        },
+        {
+          "index": 15,
+          "text": "lekte"
+        },
+        {
+          "index": 16,
+          "text": "og"
+        },
+        {
+          "index": 17,
+          "text": "plasket"
+        },
+        {
+          "index": 18,
+          "text": "og"
+        },
+        {
+          "index": 19,
+          "text": "svømte"
+        },
+        {
+          "index": 20,
+          "text": "i"
+        },
+        {
+          "index": 21,
+          "text": "vannet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Suddenly, they realised that it was late. They hurried back to the village.",
+      "targetText": "Plutselig merket de at det var blitt sent. De skyndte seg tilbake til landsbyen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Plutselig"
+        },
+        {
+          "index": 1,
+          "text": "merket"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "at"
+        },
+        {
+          "index": 4,
+          "text": "det"
+        },
+        {
+          "index": 5,
+          "text": "var"
+        },
+        {
+          "index": 6,
+          "text": "blitt"
+        },
+        {
+          "index": 7,
+          "text": "sent",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "De"
+        },
+        {
+          "index": 9,
+          "text": "skyndte"
+        },
+        {
+          "index": 10,
+          "text": "seg"
+        },
+        {
+          "index": 11,
+          "text": "tilbake"
+        },
+        {
+          "index": 12,
+          "text": "til"
+        },
+        {
+          "index": 13,
+          "text": "landsbyen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "When they were nearly home, Nozibele put her hand to her neck. She had forgotten her necklace! \"Please come back with me!\" she begged her friends. But her friends said it was too late.",
+      "targetText": "Da de var nesten hjemme, la Nozibele hånden på halsen. Hun hadde glemt halsbåndet! «Vær så snill å dra tilbake sammen med meg!» tryglet hun venninnene sine. Men venninnene hennes sa at det var for sent.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "de"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "nesten"
+        },
+        {
+          "index": 4,
+          "text": "hjemme",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "la"
+        },
+        {
+          "index": 6,
+          "text": "Nozibele"
+        },
+        {
+          "index": 7,
+          "text": "hånden"
+        },
+        {
+          "index": 8,
+          "text": "på"
+        },
+        {
+          "index": 9,
+          "text": "halsen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Hun"
+        },
+        {
+          "index": 11,
+          "text": "hadde"
+        },
+        {
+          "index": 12,
+          "text": "glemt"
+        },
+        {
+          "index": 13,
+          "text": "halsbåndet",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 14,
+          "text": "Vær",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 15,
+          "text": "så"
+        },
+        {
+          "index": 16,
+          "text": "snill"
+        },
+        {
+          "index": 17,
+          "text": "å"
+        },
+        {
+          "index": 18,
+          "text": "dra"
+        },
+        {
+          "index": 19,
+          "text": "tilbake"
+        },
+        {
+          "index": 20,
+          "text": "sammen"
+        },
+        {
+          "index": 21,
+          "text": "med"
+        },
+        {
+          "index": 22,
+          "text": "meg",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 23,
+          "text": "tryglet"
+        },
+        {
+          "index": 24,
+          "text": "hun"
+        },
+        {
+          "index": 25,
+          "text": "venninnene"
+        },
+        {
+          "index": 26,
+          "text": "sine",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "Men"
+        },
+        {
+          "index": 28,
+          "text": "venninnene"
+        },
+        {
+          "index": 29,
+          "text": "hennes"
+        },
+        {
+          "index": 30,
+          "text": "sa"
+        },
+        {
+          "index": 31,
+          "text": "at"
+        },
+        {
+          "index": 32,
+          "text": "det"
+        },
+        {
+          "index": 33,
+          "text": "var"
+        },
+        {
+          "index": 34,
+          "text": "for"
+        },
+        {
+          "index": 35,
+          "text": "sent",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "So Nozibele went back to the river alone. She found her necklace and hurried home. But she got lost in the dark.",
+      "targetText": "Så Nozibele gikk tilbake til elven alene. Hun fant halsbåndet og skyndte seg hjem. Men hun gikk seg vill i mørket.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Så"
+        },
+        {
+          "index": 1,
+          "text": "Nozibele"
+        },
+        {
+          "index": 2,
+          "text": "gikk"
+        },
+        {
+          "index": 3,
+          "text": "tilbake"
+        },
+        {
+          "index": 4,
+          "text": "til"
+        },
+        {
+          "index": 5,
+          "text": "elven"
+        },
+        {
+          "index": 6,
+          "text": "alene",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Hun"
+        },
+        {
+          "index": 8,
+          "text": "fant"
+        },
+        {
+          "index": 9,
+          "text": "halsbåndet"
+        },
+        {
+          "index": 10,
+          "text": "og"
+        },
+        {
+          "index": 11,
+          "text": "skyndte"
+        },
+        {
+          "index": 12,
+          "text": "seg"
+        },
+        {
+          "index": 13,
+          "text": "hjem",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Men"
+        },
+        {
+          "index": 15,
+          "text": "hun"
+        },
+        {
+          "index": 16,
+          "text": "gikk"
+        },
+        {
+          "index": 17,
+          "text": "seg"
+        },
+        {
+          "index": 18,
+          "text": "vill"
+        },
+        {
+          "index": 19,
+          "text": "i"
+        },
+        {
+          "index": 20,
+          "text": "mørket",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "In the distance she saw light coming from a hut. She hurried towards it and knocked at the door.",
+      "targetText": "I det fjerne så hun lys som kom fra en hytte. Hun løp mot hytta og banket på døra.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "I"
+        },
+        {
+          "index": 1,
+          "text": "det"
+        },
+        {
+          "index": 2,
+          "text": "fjerne"
+        },
+        {
+          "index": 3,
+          "text": "så"
+        },
+        {
+          "index": 4,
+          "text": "hun"
+        },
+        {
+          "index": 5,
+          "text": "lys"
+        },
+        {
+          "index": 6,
+          "text": "som"
+        },
+        {
+          "index": 7,
+          "text": "kom"
+        },
+        {
+          "index": 8,
+          "text": "fra"
+        },
+        {
+          "index": 9,
+          "text": "en"
+        },
+        {
+          "index": 10,
+          "text": "hytte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Hun"
+        },
+        {
+          "index": 12,
+          "text": "løp"
+        },
+        {
+          "index": 13,
+          "text": "mot"
+        },
+        {
+          "index": 14,
+          "text": "hytta"
+        },
+        {
+          "index": 15,
+          "text": "og"
+        },
+        {
+          "index": 16,
+          "text": "banket"
+        },
+        {
+          "index": 17,
+          "text": "på"
+        },
+        {
+          "index": 18,
+          "text": "døra",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "To her surprise, a dog opened the door and said, \"What do you want?\" \"I'm lost and I need a place to sleep,\" said Nozibele. \"Come in, or I'll bite you!\" said the dog. So Nozibele went in.",
+      "targetText": "Så forundret hun ble da det var en hund som åpnet døra og sa: «Hva er det du vil?» «Jeg har gått meg vill og trenger et sted å sove», sa Nozibele. «Kom inn, ellers biter jeg deg!» sa hunden. Så Nozibele gikk inn.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Så"
+        },
+        {
+          "index": 1,
+          "text": "forundret"
+        },
+        {
+          "index": 2,
+          "text": "hun"
+        },
+        {
+          "index": 3,
+          "text": "ble"
+        },
+        {
+          "index": 4,
+          "text": "da"
+        },
+        {
+          "index": 5,
+          "text": "det"
+        },
+        {
+          "index": 6,
+          "text": "var"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "hund"
+        },
+        {
+          "index": 9,
+          "text": "som"
+        },
+        {
+          "index": 10,
+          "text": "åpnet"
+        },
+        {
+          "index": 11,
+          "text": "døra"
+        },
+        {
+          "index": 12,
+          "text": "og"
+        },
+        {
+          "index": 13,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 14,
+          "text": "Hva",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 15,
+          "text": "er"
+        },
+        {
+          "index": 16,
+          "text": "det"
+        },
+        {
+          "index": 17,
+          "text": "du"
+        },
+        {
+          "index": 18,
+          "text": "vil",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 19,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 20,
+          "text": "har"
+        },
+        {
+          "index": 21,
+          "text": "gått"
+        },
+        {
+          "index": 22,
+          "text": "meg"
+        },
+        {
+          "index": 23,
+          "text": "vill"
+        },
+        {
+          "index": 24,
+          "text": "og"
+        },
+        {
+          "index": 25,
+          "text": "trenger"
+        },
+        {
+          "index": 26,
+          "text": "et"
+        },
+        {
+          "index": 27,
+          "text": "sted"
+        },
+        {
+          "index": 28,
+          "text": "å"
+        },
+        {
+          "index": 29,
+          "text": "sove",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 30,
+          "text": "sa"
+        },
+        {
+          "index": 31,
+          "text": "Nozibele",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "Kom",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 33,
+          "text": "inn",
+          "trailingPunct": ","
+        },
+        {
+          "index": 34,
+          "text": "ellers"
+        },
+        {
+          "index": 35,
+          "text": "biter"
+        },
+        {
+          "index": 36,
+          "text": "jeg"
+        },
+        {
+          "index": 37,
+          "text": "deg",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 38,
+          "text": "sa"
+        },
+        {
+          "index": 39,
+          "text": "hunden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 40,
+          "text": "Så"
+        },
+        {
+          "index": 41,
+          "text": "Nozibele"
+        },
+        {
+          "index": 42,
+          "text": "gikk"
+        },
+        {
+          "index": 43,
+          "text": "inn",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Then the dog said, \"Cook for me!\" \"But I've never cooked for a dog before,\" she answered. \"Cook, or I'll bite you!\" said the dog. So Nozibele cooked some food for the dog.",
+      "targetText": "Da sa hunden: «Lag mat til meg!» «Men jeg har aldri lagd mat til en hund før», svarte hun. «Lag mat, ellers biter jeg deg!» sa hunden. Så Nozibele lagde litt mat til hunden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "sa"
+        },
+        {
+          "index": 2,
+          "text": "hunden",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "Lag",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 4,
+          "text": "mat"
+        },
+        {
+          "index": 5,
+          "text": "til"
+        },
+        {
+          "index": 6,
+          "text": "meg",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 7,
+          "text": "Men",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 8,
+          "text": "jeg"
+        },
+        {
+          "index": 9,
+          "text": "har"
+        },
+        {
+          "index": 10,
+          "text": "aldri"
+        },
+        {
+          "index": 11,
+          "text": "lagd"
+        },
+        {
+          "index": 12,
+          "text": "mat"
+        },
+        {
+          "index": 13,
+          "text": "til"
+        },
+        {
+          "index": 14,
+          "text": "en"
+        },
+        {
+          "index": 15,
+          "text": "hund"
+        },
+        {
+          "index": 16,
+          "text": "før",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 17,
+          "text": "svarte"
+        },
+        {
+          "index": 18,
+          "text": "hun",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Lag",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 20,
+          "text": "mat",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "ellers"
+        },
+        {
+          "index": 22,
+          "text": "biter"
+        },
+        {
+          "index": 23,
+          "text": "jeg"
+        },
+        {
+          "index": 24,
+          "text": "deg",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 25,
+          "text": "sa"
+        },
+        {
+          "index": 26,
+          "text": "hunden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "Så"
+        },
+        {
+          "index": 28,
+          "text": "Nozibele"
+        },
+        {
+          "index": 29,
+          "text": "lagde"
+        },
+        {
+          "index": 30,
+          "text": "litt"
+        },
+        {
+          "index": 31,
+          "text": "mat"
+        },
+        {
+          "index": 32,
+          "text": "til"
+        },
+        {
+          "index": 33,
+          "text": "hunden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Then the dog said, \"Make the bed for me!\" Nozibele answered, \"I've never made a bed for a dog.\" \"Make the bed, or I'll bite you!\" the dog said. So Nozibele made the bed.",
+      "targetText": "Da sa hunden: «Re opp sengen for meg!» Nozibele svarte: «Jeg har aldri redd opp sengen for en hund.» «Re opp sengen, ellers biter jeg deg!» sa hunden. Så Nozibele redde opp sengen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "sa"
+        },
+        {
+          "index": 2,
+          "text": "hunden",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "Re",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 4,
+          "text": "opp"
+        },
+        {
+          "index": 5,
+          "text": "sengen"
+        },
+        {
+          "index": 6,
+          "text": "for"
+        },
+        {
+          "index": 7,
+          "text": "meg",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 8,
+          "text": "Nozibele"
+        },
+        {
+          "index": 9,
+          "text": "svarte",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 10,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 11,
+          "text": "har"
+        },
+        {
+          "index": 12,
+          "text": "aldri"
+        },
+        {
+          "index": 13,
+          "text": "redd"
+        },
+        {
+          "index": 14,
+          "text": "opp"
+        },
+        {
+          "index": 15,
+          "text": "sengen"
+        },
+        {
+          "index": 16,
+          "text": "for"
+        },
+        {
+          "index": 17,
+          "text": "en"
+        },
+        {
+          "index": 18,
+          "text": "hund",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 19,
+          "text": "Re",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 20,
+          "text": "opp"
+        },
+        {
+          "index": 21,
+          "text": "sengen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 22,
+          "text": "ellers"
+        },
+        {
+          "index": 23,
+          "text": "biter"
+        },
+        {
+          "index": 24,
+          "text": "jeg"
+        },
+        {
+          "index": 25,
+          "text": "deg",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 26,
+          "text": "sa"
+        },
+        {
+          "index": 27,
+          "text": "hunden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Så"
+        },
+        {
+          "index": 29,
+          "text": "Nozibele"
+        },
+        {
+          "index": 30,
+          "text": "redde"
+        },
+        {
+          "index": 31,
+          "text": "opp"
+        },
+        {
+          "index": 32,
+          "text": "sengen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Every day she had to cook and sweep and wash for the dog. Then one day the dog said, \"Nozibele, today I have to visit some friends. Sweep the house, cook the food and wash my things before I come back.\"",
+      "targetText": "Hver dag måtte hun lage mat og feie og gjøre rent for hunden. Så en dag sa hunden: «Nozibele, i dag må jeg besøke noen venner. Fei huset, lag mat og gjør rent før jeg kommer tilbake.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hver"
+        },
+        {
+          "index": 1,
+          "text": "dag"
+        },
+        {
+          "index": 2,
+          "text": "måtte"
+        },
+        {
+          "index": 3,
+          "text": "hun"
+        },
+        {
+          "index": 4,
+          "text": "lage"
+        },
+        {
+          "index": 5,
+          "text": "mat"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "feie"
+        },
+        {
+          "index": 8,
+          "text": "og"
+        },
+        {
+          "index": 9,
+          "text": "gjøre"
+        },
+        {
+          "index": 10,
+          "text": "rent"
+        },
+        {
+          "index": 11,
+          "text": "for"
+        },
+        {
+          "index": 12,
+          "text": "hunden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Så"
+        },
+        {
+          "index": 14,
+          "text": "en"
+        },
+        {
+          "index": 15,
+          "text": "dag"
+        },
+        {
+          "index": 16,
+          "text": "sa"
+        },
+        {
+          "index": 17,
+          "text": "hunden",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 18,
+          "text": "Nozibele",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "i"
+        },
+        {
+          "index": 20,
+          "text": "dag"
+        },
+        {
+          "index": 21,
+          "text": "må"
+        },
+        {
+          "index": 22,
+          "text": "jeg"
+        },
+        {
+          "index": 23,
+          "text": "besøke"
+        },
+        {
+          "index": 24,
+          "text": "noen"
+        },
+        {
+          "index": 25,
+          "text": "venner",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "Fei"
+        },
+        {
+          "index": 27,
+          "text": "huset",
+          "trailingPunct": ","
+        },
+        {
+          "index": 28,
+          "text": "lag"
+        },
+        {
+          "index": 29,
+          "text": "mat"
+        },
+        {
+          "index": 30,
+          "text": "og"
+        },
+        {
+          "index": 31,
+          "text": "gjør"
+        },
+        {
+          "index": 32,
+          "text": "rent"
+        },
+        {
+          "index": 33,
+          "text": "før"
+        },
+        {
+          "index": 34,
+          "text": "jeg"
+        },
+        {
+          "index": 35,
+          "text": "kommer"
+        },
+        {
+          "index": 36,
+          "text": "tilbake",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "As soon as the dog had gone, Nozibele took three hairs from her head. She put one hair under the bed, one behind the door, and one in the kraal. Then she ran home as fast as she could.",
+      "targetText": "Så snart hunden var dratt, tok Nozibele tre hårstrå fra hodet sitt. Hun la ett hårstrå under sengen, ett bak døra og ett i innhegningen. Så løp hun hjem så fort hun orket.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Så"
+        },
+        {
+          "index": 1,
+          "text": "snart"
+        },
+        {
+          "index": 2,
+          "text": "hunden"
+        },
+        {
+          "index": 3,
+          "text": "var"
+        },
+        {
+          "index": 4,
+          "text": "dratt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "tok"
+        },
+        {
+          "index": 6,
+          "text": "Nozibele"
+        },
+        {
+          "index": 7,
+          "text": "tre"
+        },
+        {
+          "index": 8,
+          "text": "hårstrå"
+        },
+        {
+          "index": 9,
+          "text": "fra"
+        },
+        {
+          "index": 10,
+          "text": "hodet"
+        },
+        {
+          "index": 11,
+          "text": "sitt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Hun"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "ett"
+        },
+        {
+          "index": 15,
+          "text": "hårstrå"
+        },
+        {
+          "index": 16,
+          "text": "under"
+        },
+        {
+          "index": 17,
+          "text": "sengen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "ett"
+        },
+        {
+          "index": 19,
+          "text": "bak"
+        },
+        {
+          "index": 20,
+          "text": "døra"
+        },
+        {
+          "index": 21,
+          "text": "og"
+        },
+        {
+          "index": 22,
+          "text": "ett"
+        },
+        {
+          "index": 23,
+          "text": "i"
+        },
+        {
+          "index": 24,
+          "text": "innhegningen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Så"
+        },
+        {
+          "index": 26,
+          "text": "løp"
+        },
+        {
+          "index": 27,
+          "text": "hun"
+        },
+        {
+          "index": 28,
+          "text": "hjem"
+        },
+        {
+          "index": 29,
+          "text": "så"
+        },
+        {
+          "index": 30,
+          "text": "fort"
+        },
+        {
+          "index": 31,
+          "text": "hun"
+        },
+        {
+          "index": 32,
+          "text": "orket",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "When the dog came back, he looked for Nozibele. \"Nozibele, where are you?\" he shouted. \"I'm here, under the bed,\" said the first hair. \"I'm here, behind the door,\" said the second hair. \"I'm here, in the kraal,\" said the third hair.",
+      "targetText": "Da hunden kom tilbake, lette han etter Nozibele. «Nozibele, hvor er du?» ropte han. «Jeg er her, under sengen», sa det første hårstrået. «Jeg er her, bak døra», sa det andre hårstrået. «Jeg er her, i innhegningen», sa det tredje hårstrået.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "hunden"
+        },
+        {
+          "index": 2,
+          "text": "kom"
+        },
+        {
+          "index": 3,
+          "text": "tilbake",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "lette"
+        },
+        {
+          "index": 5,
+          "text": "han"
+        },
+        {
+          "index": 6,
+          "text": "etter"
+        },
+        {
+          "index": 7,
+          "text": "Nozibele",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Nozibele",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "hvor"
+        },
+        {
+          "index": 10,
+          "text": "er"
+        },
+        {
+          "index": 11,
+          "text": "du",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 12,
+          "text": "ropte"
+        },
+        {
+          "index": 13,
+          "text": "han",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 15,
+          "text": "er"
+        },
+        {
+          "index": 16,
+          "text": "her",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "under"
+        },
+        {
+          "index": 18,
+          "text": "sengen",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 19,
+          "text": "sa"
+        },
+        {
+          "index": 20,
+          "text": "det"
+        },
+        {
+          "index": 21,
+          "text": "første"
+        },
+        {
+          "index": 22,
+          "text": "hårstrået",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 24,
+          "text": "er"
+        },
+        {
+          "index": 25,
+          "text": "her",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "bak"
+        },
+        {
+          "index": 27,
+          "text": "døra",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 28,
+          "text": "sa"
+        },
+        {
+          "index": 29,
+          "text": "det"
+        },
+        {
+          "index": 30,
+          "text": "andre"
+        },
+        {
+          "index": 31,
+          "text": "hårstrået",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 33,
+          "text": "er"
+        },
+        {
+          "index": 34,
+          "text": "her",
+          "trailingPunct": ","
+        },
+        {
+          "index": 35,
+          "text": "i"
+        },
+        {
+          "index": 36,
+          "text": "innhegningen",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 37,
+          "text": "sa"
+        },
+        {
+          "index": 38,
+          "text": "det"
+        },
+        {
+          "index": 39,
+          "text": "tredje"
+        },
+        {
+          "index": 40,
+          "text": "hårstrået",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "Then the dog knew that Nozibele had tricked him. So he ran and ran all the way to the village. But Nozibele's brothers were waiting there with big sticks. The dog turned and ran away and has never been seen since.",
+      "targetText": "Da skjønte hunden at Nozibele hadde lurt ham. Så han løp og løp hele veien til landsbyen. Men der ventet brødrene til Nozibele med store kjepper. Hunden snudde seg og løp bort, og han har ikke blitt sett siden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "skjønte"
+        },
+        {
+          "index": 2,
+          "text": "hunden"
+        },
+        {
+          "index": 3,
+          "text": "at"
+        },
+        {
+          "index": 4,
+          "text": "Nozibele"
+        },
+        {
+          "index": 5,
+          "text": "hadde"
+        },
+        {
+          "index": 6,
+          "text": "lurt"
+        },
+        {
+          "index": 7,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Så"
+        },
+        {
+          "index": 9,
+          "text": "han"
+        },
+        {
+          "index": 10,
+          "text": "løp"
+        },
+        {
+          "index": 11,
+          "text": "og"
+        },
+        {
+          "index": 12,
+          "text": "løp"
+        },
+        {
+          "index": 13,
+          "text": "hele"
+        },
+        {
+          "index": 14,
+          "text": "veien"
+        },
+        {
+          "index": 15,
+          "text": "til"
+        },
+        {
+          "index": 16,
+          "text": "landsbyen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Men"
+        },
+        {
+          "index": 18,
+          "text": "der"
+        },
+        {
+          "index": 19,
+          "text": "ventet"
+        },
+        {
+          "index": 20,
+          "text": "brødrene"
+        },
+        {
+          "index": 21,
+          "text": "til"
+        },
+        {
+          "index": 22,
+          "text": "Nozibele"
+        },
+        {
+          "index": 23,
+          "text": "med"
+        },
+        {
+          "index": 24,
+          "text": "store"
+        },
+        {
+          "index": 25,
+          "text": "kjepper",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "Hunden"
+        },
+        {
+          "index": 27,
+          "text": "snudde"
+        },
+        {
+          "index": 28,
+          "text": "seg"
+        },
+        {
+          "index": 29,
+          "text": "og"
+        },
+        {
+          "index": 30,
+          "text": "løp"
+        },
+        {
+          "index": 31,
+          "text": "bort",
+          "trailingPunct": ","
+        },
+        {
+          "index": 32,
+          "text": "og"
+        },
+        {
+          "index": 33,
+          "text": "han"
+        },
+        {
+          "index": 34,
+          "text": "har"
+        },
+        {
+          "index": 35,
+          "text": "ikke"
+        },
+        {
+          "index": 36,
+          "text": "blitt"
+        },
+        {
+          "index": 37,
+          "text": "sett"
+        },
+        {
+          "index": 38,
+          "text": "siden",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 385,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

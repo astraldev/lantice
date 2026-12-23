@@ -1,0 +1,522 @@
+{
+  "id": "es-el-mercado",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "El Mercado",
+  "sourceTitle": "El Mercado",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "It's Saturday morning and Pedro walks to the market.",
+      "targetText": "Es sábado por la mañana y Pedro camina hacia el mercado.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "sábado"
+        },
+        {
+          "index": 2,
+          "text": "por"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "mañana"
+        },
+        {
+          "index": 5,
+          "text": "y"
+        },
+        {
+          "index": 6,
+          "text": "Pedro"
+        },
+        {
+          "index": 7,
+          "text": "camina"
+        },
+        {
+          "index": 8,
+          "text": "hacia"
+        },
+        {
+          "index": 9,
+          "text": "el"
+        },
+        {
+          "index": 10,
+          "text": "mercado",
+          "trailingPunct": ".",
+          "gloss": "market"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The market is full of life and vibrant colors.",
+      "targetText": "El mercado está lleno de vida y colores vibrantes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "mercado",
+          "gloss": "market"
+        },
+        {
+          "index": 2,
+          "text": "está"
+        },
+        {
+          "index": 3,
+          "text": "lleno",
+          "gloss": "full"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "vida"
+        },
+        {
+          "index": 6,
+          "text": "y"
+        },
+        {
+          "index": 7,
+          "text": "colores"
+        },
+        {
+          "index": 8,
+          "text": "vibrantes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "There are juicy fruits, fresh vegetables, and fragrant flowers. Pedro needs ripe tomatoes, onions, and crusty bread.",
+      "targetText": "Hay frutas jugosas, verduras frescas y flores aromáticas. Pedro necesita tomates maduros, cebollas y pan crujiente.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hay"
+        },
+        {
+          "index": 1,
+          "text": "frutas"
+        },
+        {
+          "index": 2,
+          "text": "jugosas",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "verduras",
+          "gloss": "vegetables"
+        },
+        {
+          "index": 4,
+          "text": "frescas"
+        },
+        {
+          "index": 5,
+          "text": "y"
+        },
+        {
+          "index": 6,
+          "text": "flores"
+        },
+        {
+          "index": 7,
+          "text": "aromáticas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Pedro"
+        },
+        {
+          "index": 9,
+          "text": "necesita"
+        },
+        {
+          "index": 10,
+          "text": "tomates"
+        },
+        {
+          "index": 11,
+          "text": "maduros",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "cebollas"
+        },
+        {
+          "index": 13,
+          "text": "y"
+        },
+        {
+          "index": 14,
+          "text": "pan"
+        },
+        {
+          "index": 15,
+          "text": "crujiente",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "“Good morning, sir,” Pedro says with a smile. “I would like a kilo of tomatoes, please,” he adds politely.",
+      "targetText": "«Buenos días, señor», saluda Pedro con una sonrisa. «Quiero un kilo de tomates, por favor», pide con amabilidad.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Buenos",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "días",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "señor",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 3,
+          "text": "saluda"
+        },
+        {
+          "index": 4,
+          "text": "Pedro"
+        },
+        {
+          "index": 5,
+          "text": "con"
+        },
+        {
+          "index": 6,
+          "text": "una"
+        },
+        {
+          "index": 7,
+          "text": "sonrisa",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Quiero",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "kilo"
+        },
+        {
+          "index": 11,
+          "text": "de"
+        },
+        {
+          "index": 12,
+          "text": "tomates",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "por"
+        },
+        {
+          "index": 14,
+          "text": "favor",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 15,
+          "text": "pide"
+        },
+        {
+          "index": 16,
+          "text": "con"
+        },
+        {
+          "index": 17,
+          "text": "amabilidad",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The seller, a kind man, hands him the tomatoes. They are red, large, and smell like summer.",
+      "targetText": "El vendedor, un hombre amable, le entrega los tomates. Son rojos, grandes y huelen a verano.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "vendedor",
+          "trailingPunct": ",",
+          "gloss": "seller"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "hombre"
+        },
+        {
+          "index": 4,
+          "text": "amable",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "le"
+        },
+        {
+          "index": 6,
+          "text": "entrega"
+        },
+        {
+          "index": 7,
+          "text": "los"
+        },
+        {
+          "index": 8,
+          "text": "tomates",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Son"
+        },
+        {
+          "index": 10,
+          "text": "rojos",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "grandes"
+        },
+        {
+          "index": 12,
+          "text": "y"
+        },
+        {
+          "index": 13,
+          "text": "huelen"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "verano",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Pedro also buys fresh onions and golden bread.",
+      "targetText": "Pedro también compra cebollas frescas y un pan dorado.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pedro"
+        },
+        {
+          "index": 1,
+          "text": "también"
+        },
+        {
+          "index": 2,
+          "text": "compra",
+          "gloss": "buys"
+        },
+        {
+          "index": 3,
+          "text": "cebollas"
+        },
+        {
+          "index": 4,
+          "text": "frescas"
+        },
+        {
+          "index": 5,
+          "text": "y"
+        },
+        {
+          "index": 6,
+          "text": "un"
+        },
+        {
+          "index": 7,
+          "text": "pan"
+        },
+        {
+          "index": 8,
+          "text": "dorado",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "He pays with shiny coins and stores everything in his bag.",
+      "targetText": "Paga con monedas brillantes y guarda todo en su bolsa.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Paga"
+        },
+        {
+          "index": 1,
+          "text": "con"
+        },
+        {
+          "index": 2,
+          "text": "monedas"
+        },
+        {
+          "index": 3,
+          "text": "brillantes"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "guarda"
+        },
+        {
+          "index": 6,
+          "text": "todo"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "su"
+        },
+        {
+          "index": 9,
+          "text": "bolsa",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Upon arriving home, Pedro cooks a soup that smells delicious.",
+      "targetText": "Al llegar a casa, Pedro cocina una sopa que huele deliciosa.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Al"
+        },
+        {
+          "index": 1,
+          "text": "llegar"
+        },
+        {
+          "index": 2,
+          "text": "a"
+        },
+        {
+          "index": 3,
+          "text": "casa",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "Pedro"
+        },
+        {
+          "index": 5,
+          "text": "cocina",
+          "gloss": "cooks"
+        },
+        {
+          "index": 6,
+          "text": "una"
+        },
+        {
+          "index": 7,
+          "text": "sopa"
+        },
+        {
+          "index": 8,
+          "text": "que"
+        },
+        {
+          "index": 9,
+          "text": "huele"
+        },
+        {
+          "index": 10,
+          "text": "deliciosa",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 100,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/el-mercado"
+  },
+  "summary": "Pedro visits a bustling market on a vibrant Saturday morning, seeking fresh ingredients for a delicious homemade soup.",
+  "readingMinutes": 1,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

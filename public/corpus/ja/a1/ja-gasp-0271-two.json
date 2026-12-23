@@ -1,0 +1,224 @@
+{
+  "id": "ja-gasp-0271-two",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "二つ",
+  "sourceTitle": "Two",
+  "summary": "Two little hands to hold.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Two little hands to hold.",
+      "targetText": "握るための二つの小さな手。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "握る"
+        },
+        {
+          "index": 1,
+          "text": "ため"
+        },
+        {
+          "index": 2,
+          "text": "の"
+        },
+        {
+          "index": 3,
+          "text": "二つ"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "小さな"
+        },
+        {
+          "index": 6,
+          "text": "手",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Two little feet to kick.",
+      "targetText": "蹴るための二つの小さな足。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "蹴る"
+        },
+        {
+          "index": 1,
+          "text": "ため"
+        },
+        {
+          "index": 2,
+          "text": "の"
+        },
+        {
+          "index": 3,
+          "text": "二つ"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "小さな"
+        },
+        {
+          "index": 6,
+          "text": "足",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Two little eyes to see.",
+      "targetText": "見るための二つの小さな目。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "見る"
+        },
+        {
+          "index": 1,
+          "text": "ため"
+        },
+        {
+          "index": 2,
+          "text": "の"
+        },
+        {
+          "index": 3,
+          "text": "二つ"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "小さな"
+        },
+        {
+          "index": 6,
+          "text": "目",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Two little ears to hear.",
+      "targetText": "聞くための二つの小さな耳。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "聞く"
+        },
+        {
+          "index": 1,
+          "text": "ため"
+        },
+        {
+          "index": 2,
+          "text": "の"
+        },
+        {
+          "index": 3,
+          "text": "二つ"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "小さな"
+        },
+        {
+          "index": 6,
+          "text": "耳",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "And two loving arms to HUG!",
+      "targetText": "そして抱きしめるための二つの愛情に満ちた腕！",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "そして"
+        },
+        {
+          "index": 1,
+          "text": "抱きしめる"
+        },
+        {
+          "index": 2,
+          "text": "ため"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "二つ"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "愛情"
+        },
+        {
+          "index": 7,
+          "text": "に"
+        },
+        {
+          "index": 8,
+          "text": "満"
+        },
+        {
+          "index": 9,
+          "text": "ち"
+        },
+        {
+          "index": 10,
+          "text": "た"
+        },
+        {
+          "index": 11,
+          "text": "腕",
+          "trailingPunct": "！"
+        }
+      ]
+    }
+  ],
+  "wordCount": 40,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

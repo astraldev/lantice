@@ -1,0 +1,513 @@
+{
+  "id": "de-spaete-im-supermarkt",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Spät im Supermarkt",
+  "sourceTitle": "Spät im Supermarkt",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "After a long day at the office, Lea steps into the corner supermarket around eight because the fridge is nearly empty.",
+      "targetText": "Nach einem langen Bürotag betritt Lea gegen acht Uhr den Supermarkt um die Ecke, weil der Kühlschrank fast leer ist.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Nach"
+        },
+        {
+          "index": 1,
+          "text": "einem"
+        },
+        {
+          "index": 2,
+          "text": "langen"
+        },
+        {
+          "index": 3,
+          "text": "Bürotag"
+        },
+        {
+          "index": 4,
+          "text": "betritt"
+        },
+        {
+          "index": 5,
+          "text": "Lea"
+        },
+        {
+          "index": 6,
+          "text": "gegen"
+        },
+        {
+          "index": 7,
+          "text": "acht"
+        },
+        {
+          "index": 8,
+          "text": "Uhr"
+        },
+        {
+          "index": 9,
+          "text": "den"
+        },
+        {
+          "index": 10,
+          "text": "Supermarkt",
+          "gloss": "supermarket"
+        },
+        {
+          "index": 11,
+          "text": "um"
+        },
+        {
+          "index": 12,
+          "text": "die"
+        },
+        {
+          "index": 13,
+          "text": "Ecke",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "weil"
+        },
+        {
+          "index": 15,
+          "text": "der"
+        },
+        {
+          "index": 16,
+          "text": "Kühlschrank",
+          "gloss": "refrigerator"
+        },
+        {
+          "index": 17,
+          "text": "fast"
+        },
+        {
+          "index": 18,
+          "text": "leer"
+        },
+        {
+          "index": 19,
+          "text": "ist",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "She needs milk, yogurt, and fresh bread, and she also wants to find a small pack of tomatoes for tomorrow's salad.",
+      "targetText": "Sie braucht Milch, Joghurt und frisches Brot und möchte auch eine kleine Packung Tomaten für den Salat morgen finden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "braucht"
+        },
+        {
+          "index": 2,
+          "text": "Milch",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Joghurt",
+          "gloss": "yogurt"
+        },
+        {
+          "index": 4,
+          "text": "und"
+        },
+        {
+          "index": 5,
+          "text": "frisches"
+        },
+        {
+          "index": 6,
+          "text": "Brot"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "möchte"
+        },
+        {
+          "index": 9,
+          "text": "auch"
+        },
+        {
+          "index": 10,
+          "text": "eine"
+        },
+        {
+          "index": 11,
+          "text": "kleine"
+        },
+        {
+          "index": 12,
+          "text": "Packung"
+        },
+        {
+          "index": 13,
+          "text": "Tomaten"
+        },
+        {
+          "index": 14,
+          "text": "für"
+        },
+        {
+          "index": 15,
+          "text": "den"
+        },
+        {
+          "index": 16,
+          "text": "Salat"
+        },
+        {
+          "index": 17,
+          "text": "morgen"
+        },
+        {
+          "index": 18,
+          "text": "finden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "At the checkout, she politely asks if she can return the deposit bottle she has in her bag.",
+      "targetText": "An der Kasse fragt sie höflich, ob sie die Pfandflasche zurückgeben kann, die sie in ihrer Tasche hat.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "An"
+        },
+        {
+          "index": 1,
+          "text": "der"
+        },
+        {
+          "index": 2,
+          "text": "Kasse"
+        },
+        {
+          "index": 3,
+          "text": "fragt"
+        },
+        {
+          "index": 4,
+          "text": "sie"
+        },
+        {
+          "index": 5,
+          "text": "höflich",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "ob"
+        },
+        {
+          "index": 7,
+          "text": "sie"
+        },
+        {
+          "index": 8,
+          "text": "die"
+        },
+        {
+          "index": 9,
+          "text": "Pfandflasche",
+          "gloss": "deposit-return bottle"
+        },
+        {
+          "index": 10,
+          "text": "zurückgeben"
+        },
+        {
+          "index": 11,
+          "text": "kann",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "die"
+        },
+        {
+          "index": 13,
+          "text": "sie"
+        },
+        {
+          "index": 14,
+          "text": "in"
+        },
+        {
+          "index": 15,
+          "text": "ihrer"
+        },
+        {
+          "index": 16,
+          "text": "Tasche"
+        },
+        {
+          "index": 17,
+          "text": "hat",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The cashier explains with a friendly smile how the machine prints the deposit voucher.",
+      "targetText": "Die Kassiererin erklärt mit einem freundlichen Lächeln, wie die Maschine den Pfandbon druckt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Kassiererin",
+          "gloss": "cashier (female)"
+        },
+        {
+          "index": 2,
+          "text": "erklärt"
+        },
+        {
+          "index": 3,
+          "text": "mit"
+        },
+        {
+          "index": 4,
+          "text": "einem"
+        },
+        {
+          "index": 5,
+          "text": "freundlichen"
+        },
+        {
+          "index": 6,
+          "text": "Lächeln",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "wie"
+        },
+        {
+          "index": 8,
+          "text": "die"
+        },
+        {
+          "index": 9,
+          "text": "Maschine"
+        },
+        {
+          "index": 10,
+          "text": "den"
+        },
+        {
+          "index": 11,
+          "text": "Pfandbon",
+          "gloss": "deposit voucher slip"
+        },
+        {
+          "index": 12,
+          "text": "druckt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Outside, it smells of fresh rain, and Lea nods contentedly because her shopping is done quickly despite the stress.",
+      "targetText": "Draußen riecht es nach frischem Regen, und Lea nickt zufrieden, weil ihr Einkauf trotz des Stresses schnell erledigt ist.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Draußen"
+        },
+        {
+          "index": 1,
+          "text": "riecht"
+        },
+        {
+          "index": 2,
+          "text": "es"
+        },
+        {
+          "index": 3,
+          "text": "nach"
+        },
+        {
+          "index": 4,
+          "text": "frischem"
+        },
+        {
+          "index": 5,
+          "text": "Regen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "Lea"
+        },
+        {
+          "index": 8,
+          "text": "nickt"
+        },
+        {
+          "index": 9,
+          "text": "zufrieden",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "weil"
+        },
+        {
+          "index": 11,
+          "text": "ihr"
+        },
+        {
+          "index": 12,
+          "text": "Einkauf"
+        },
+        {
+          "index": 13,
+          "text": "trotz"
+        },
+        {
+          "index": 14,
+          "text": "des"
+        },
+        {
+          "index": 15,
+          "text": "Stresses"
+        },
+        {
+          "index": 16,
+          "text": "schnell"
+        },
+        {
+          "index": 17,
+          "text": "erledigt"
+        },
+        {
+          "index": 18,
+          "text": "ist",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "At home, Lea puts the groceries in the fridge and prepares tomorrow's salad.",
+      "targetText": "Zu Hause räumt Lea die Lebensmittel in den Kühlschrank und bereitet den Salat für morgen vor.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zu"
+        },
+        {
+          "index": 1,
+          "text": "Hause"
+        },
+        {
+          "index": 2,
+          "text": "räumt"
+        },
+        {
+          "index": 3,
+          "text": "Lea"
+        },
+        {
+          "index": 4,
+          "text": "die"
+        },
+        {
+          "index": 5,
+          "text": "Lebensmittel"
+        },
+        {
+          "index": 6,
+          "text": "in"
+        },
+        {
+          "index": 7,
+          "text": "den"
+        },
+        {
+          "index": 8,
+          "text": "Kühlschrank",
+          "gloss": "refrigerator"
+        },
+        {
+          "index": 9,
+          "text": "und"
+        },
+        {
+          "index": 10,
+          "text": "bereitet"
+        },
+        {
+          "index": 11,
+          "text": "den"
+        },
+        {
+          "index": 12,
+          "text": "Salat"
+        },
+        {
+          "index": 13,
+          "text": "für"
+        },
+        {
+          "index": 14,
+          "text": "morgen"
+        },
+        {
+          "index": 15,
+          "text": "vor",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 105,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/spaete-im-supermarkt"
+  },
+  "summary": "Lea kauft nach einem langen Bürotag Milch, Brot und Tomaten, gibt eine Pfandflasche ab und genießt den frischen Duft des Regens.",
+  "readingMinutes": 1,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

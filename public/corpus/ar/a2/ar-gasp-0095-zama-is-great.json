@@ -1,0 +1,553 @@
+{
+  "id": "ar-gasp-0095-zama-is-great",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "!زاما المميز",
+  "sourceTitle": "Zama is great!",
+  "summary": "My little brother sleeps very late. I wake early, because I am great!",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "My little brother sleeps very late. I wake early, because I am great!",
+      "targetText": "ينام أخي الصغير متأخرا جدا. أنا استيقظ باكرا لأنني مميزة!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ينام"
+        },
+        {
+          "index": 1,
+          "text": "أخي"
+        },
+        {
+          "index": 2,
+          "text": "الصغير"
+        },
+        {
+          "index": 3,
+          "text": "متأخرا"
+        },
+        {
+          "index": 4,
+          "text": "جدا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "أنا"
+        },
+        {
+          "index": 6,
+          "text": "استيقظ"
+        },
+        {
+          "index": 7,
+          "text": "باكرا"
+        },
+        {
+          "index": 8,
+          "text": "لأنني"
+        },
+        {
+          "index": 9,
+          "text": "مميزة",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I am the one who lets in the sun.",
+      "targetText": "أنا واحدة من الذين يسمحون للشمس أن تدخل.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "واحدة"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الذين"
+        },
+        {
+          "index": 4,
+          "text": "يسمحون"
+        },
+        {
+          "index": 5,
+          "text": "للشمس"
+        },
+        {
+          "index": 6,
+          "text": "أن"
+        },
+        {
+          "index": 7,
+          "text": "تدخل",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"You're my morning star,\" says Ma.",
+      "targetText": "ماما تقول لي:أنت نجمتي الصباحية.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ماما"
+        },
+        {
+          "index": 1,
+          "text": "تقول"
+        },
+        {
+          "index": 2,
+          "text": "لي:أنت"
+        },
+        {
+          "index": 3,
+          "text": "نجمتي"
+        },
+        {
+          "index": 4,
+          "text": "الصباحية",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I wash myself, I don't need any help.",
+      "targetText": "أنا استحم وحدي ،أنا لا احتاج لمساعدة أحد.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "استحم"
+        },
+        {
+          "index": 2,
+          "text": "وحدي"
+        },
+        {
+          "index": 3,
+          "text": "أنا",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "لا"
+        },
+        {
+          "index": 5,
+          "text": "احتاج"
+        },
+        {
+          "index": 6,
+          "text": "لمساعدة"
+        },
+        {
+          "index": 7,
+          "text": "أحد",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I can cope with cold water and blue smelly soap.",
+      "targetText": "أنا يمكنني أن أتعامل مع الماء البارد والرائحة الكريهة للصابونة الزرقاء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "يمكنني"
+        },
+        {
+          "index": 2,
+          "text": "أن"
+        },
+        {
+          "index": 3,
+          "text": "أتعامل"
+        },
+        {
+          "index": 4,
+          "text": "مع"
+        },
+        {
+          "index": 5,
+          "text": "الماء"
+        },
+        {
+          "index": 6,
+          "text": "البارد"
+        },
+        {
+          "index": 7,
+          "text": "والرائحة"
+        },
+        {
+          "index": 8,
+          "text": "الكريهة"
+        },
+        {
+          "index": 9,
+          "text": "للصابونة"
+        },
+        {
+          "index": 10,
+          "text": "الزرقاء",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Ma reminds, \"Don't forget teeth.\" I reply, \"Never, not me!\"",
+      "targetText": "ماما تذكرني:لاتنسي أسنانك ، فأجيبها : أنا! مستحيل.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ماما"
+        },
+        {
+          "index": 1,
+          "text": "تذكرني:لاتنسي"
+        },
+        {
+          "index": 2,
+          "text": "أسنانك",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 3,
+          "text": "فأجيبها",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 4,
+          "text": "أنا",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 5,
+          "text": "مستحيل",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "After washing, I greet Grandpa and Auntie, and wish them a good day.",
+      "targetText": "بعد الاستحمام ،أسلم على جدي وعمتي ،وأودعهم.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بعد"
+        },
+        {
+          "index": 1,
+          "text": "الاستحمام"
+        },
+        {
+          "index": 2,
+          "text": "أسلم",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "على"
+        },
+        {
+          "index": 4,
+          "text": "جدي"
+        },
+        {
+          "index": 5,
+          "text": "وعمتي"
+        },
+        {
+          "index": 6,
+          "text": "وأودعهم",
+          "leadingPunct": "،",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Then I dress myself, \"I'm big now Ma,\" I say.",
+      "targetText": "ثم ألبس بنفسي ،وأقول:أنا الآن كبيرة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ثم"
+        },
+        {
+          "index": 1,
+          "text": "ألبس"
+        },
+        {
+          "index": 2,
+          "text": "بنفسي"
+        },
+        {
+          "index": 3,
+          "text": "وأقول:أنا",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "الآن"
+        },
+        {
+          "index": 5,
+          "text": "كبيرة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "I can close my buttons and buckle my shoes.",
+      "targetText": "أنا استطيع أن أغلق أزراري و أربط حزائي.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "استطيع"
+        },
+        {
+          "index": 2,
+          "text": "أن"
+        },
+        {
+          "index": 3,
+          "text": "أغلق"
+        },
+        {
+          "index": 4,
+          "text": "أزراري"
+        },
+        {
+          "index": 5,
+          "text": "و"
+        },
+        {
+          "index": 6,
+          "text": "أربط"
+        },
+        {
+          "index": 7,
+          "text": "حزائي",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "And I make sure little brother knows all the school news.",
+      "targetText": "أنا أتأكد من أن أخي الصغير يعرف كل أخبار المدرسة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أتأكد"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "أن"
+        },
+        {
+          "index": 4,
+          "text": "أخي"
+        },
+        {
+          "index": 5,
+          "text": "الصغير"
+        },
+        {
+          "index": 6,
+          "text": "يعرف"
+        },
+        {
+          "index": 7,
+          "text": "كل"
+        },
+        {
+          "index": 8,
+          "text": "أخبار"
+        },
+        {
+          "index": 9,
+          "text": "المدرسة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "In class I do my best in every way.",
+      "targetText": "أبذل جهدي في الصف لأقوم بالأفضل بكل شيء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أبذل"
+        },
+        {
+          "index": 1,
+          "text": "جهدي"
+        },
+        {
+          "index": 2,
+          "text": "في"
+        },
+        {
+          "index": 3,
+          "text": "الصف"
+        },
+        {
+          "index": 4,
+          "text": "لأقوم"
+        },
+        {
+          "index": 5,
+          "text": "بالأفضل"
+        },
+        {
+          "index": 6,
+          "text": "بكل"
+        },
+        {
+          "index": 7,
+          "text": "شيء",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "I do all these good things every day. But the thing I like most, is to play and play!",
+      "targetText": "أنا أقوم بكل هذه الأفعال كل يوم. لكن أكثر الأشياء التي أحبها اللعب ثم اللعب",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أقوم"
+        },
+        {
+          "index": 2,
+          "text": "بكل"
+        },
+        {
+          "index": 3,
+          "text": "هذه"
+        },
+        {
+          "index": 4,
+          "text": "الأفعال"
+        },
+        {
+          "index": 5,
+          "text": "كل"
+        },
+        {
+          "index": 6,
+          "text": "يوم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "لكن"
+        },
+        {
+          "index": 8,
+          "text": "أكثر"
+        },
+        {
+          "index": 9,
+          "text": "الأشياء"
+        },
+        {
+          "index": 10,
+          "text": "التي"
+        },
+        {
+          "index": 11,
+          "text": "أحبها"
+        },
+        {
+          "index": 12,
+          "text": "اللعب"
+        },
+        {
+          "index": 13,
+          "text": "ثم"
+        },
+        {
+          "index": 14,
+          "text": "اللعب"
+        }
+      ]
+    }
+  ],
+  "wordCount": 102,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

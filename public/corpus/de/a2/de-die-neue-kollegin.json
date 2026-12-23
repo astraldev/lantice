@@ -1,0 +1,703 @@
+{
+  "id": "de-die-neue-kollegin",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Die Neue Kollegin",
+  "sourceTitle": "Die Neue Kollegin",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Mira started her new job at a small, bustling design agency on Monday.",
+      "targetText": "Mira begann am Montag ihre neue Arbeit in einer kleinen, lebhaften Designagentur.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mira"
+        },
+        {
+          "index": 1,
+          "text": "begann"
+        },
+        {
+          "index": 2,
+          "text": "am"
+        },
+        {
+          "index": 3,
+          "text": "Montag"
+        },
+        {
+          "index": 4,
+          "text": "ihre"
+        },
+        {
+          "index": 5,
+          "text": "neue"
+        },
+        {
+          "index": 6,
+          "text": "Arbeit"
+        },
+        {
+          "index": 7,
+          "text": "in"
+        },
+        {
+          "index": 8,
+          "text": "einer"
+        },
+        {
+          "index": 9,
+          "text": "kleinen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "lebhaften"
+        },
+        {
+          "index": 11,
+          "text": "Designagentur",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "She was nervous because she didn't know anyone, and the air smelled of fresh coffee.",
+      "targetText": "Sie war nervös, weil sie niemanden kannte und die Luft nach frischem Kaffee roch.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "war"
+        },
+        {
+          "index": 2,
+          "text": "nervös",
+          "trailingPunct": ",",
+          "gloss": "nervous"
+        },
+        {
+          "index": 3,
+          "text": "weil"
+        },
+        {
+          "index": 4,
+          "text": "sie"
+        },
+        {
+          "index": 5,
+          "text": "niemanden"
+        },
+        {
+          "index": 6,
+          "text": "kannte"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "die"
+        },
+        {
+          "index": 9,
+          "text": "Luft"
+        },
+        {
+          "index": 10,
+          "text": "nach"
+        },
+        {
+          "index": 11,
+          "text": "frischem"
+        },
+        {
+          "index": 12,
+          "text": "Kaffee"
+        },
+        {
+          "index": 13,
+          "text": "roch",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Her desk was next to the window, and there was a note on the screen: \"Welcome, Mira!\"",
+      "targetText": "Ihr Schreibtisch stand neben dem Fenster, und auf dem Bildschirm lag ein Zettel: „Willkommen, Mira!“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ihr"
+        },
+        {
+          "index": 1,
+          "text": "Schreibtisch",
+          "gloss": "the desk"
+        },
+        {
+          "index": 2,
+          "text": "stand"
+        },
+        {
+          "index": 3,
+          "text": "neben"
+        },
+        {
+          "index": 4,
+          "text": "dem"
+        },
+        {
+          "index": 5,
+          "text": "Fenster",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "auf"
+        },
+        {
+          "index": 8,
+          "text": "dem"
+        },
+        {
+          "index": 9,
+          "text": "Bildschirm"
+        },
+        {
+          "index": 10,
+          "text": "lag"
+        },
+        {
+          "index": 11,
+          "text": "ein"
+        },
+        {
+          "index": 12,
+          "text": "Zettel",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "Willkommen",
+          "leadingPunct": "„",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "Mira",
+          "trailingPunct": "!“"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "In the morning, her colleague Ben showed her the office, the kitchen, and the cozy meeting room.",
+      "targetText": "Am Vormittag zeigte ihr Kollege Ben ihr das Büro, die Küche und den gemütlichen Besprechungsraum.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Am"
+        },
+        {
+          "index": 1,
+          "text": "Vormittag"
+        },
+        {
+          "index": 2,
+          "text": "zeigte"
+        },
+        {
+          "index": 3,
+          "text": "ihr"
+        },
+        {
+          "index": 4,
+          "text": "Kollege"
+        },
+        {
+          "index": 5,
+          "text": "Ben"
+        },
+        {
+          "index": 6,
+          "text": "ihr"
+        },
+        {
+          "index": 7,
+          "text": "das"
+        },
+        {
+          "index": 8,
+          "text": "Büro",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "die"
+        },
+        {
+          "index": 10,
+          "text": "Küche"
+        },
+        {
+          "index": 11,
+          "text": "und"
+        },
+        {
+          "index": 12,
+          "text": "den"
+        },
+        {
+          "index": 13,
+          "text": "gemütlichen"
+        },
+        {
+          "index": 14,
+          "text": "Besprechungsraum",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Afterwards, Ben introduced her to the other colleagues.",
+      "targetText": "Danach stellte Ben ihr die anderen Kolleginnen und Kollegen vor.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Danach"
+        },
+        {
+          "index": 1,
+          "text": "stellte"
+        },
+        {
+          "index": 2,
+          "text": "Ben"
+        },
+        {
+          "index": 3,
+          "text": "ihr"
+        },
+        {
+          "index": 4,
+          "text": "die"
+        },
+        {
+          "index": 5,
+          "text": "anderen"
+        },
+        {
+          "index": 6,
+          "text": "Kolleginnen"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "Kollegen"
+        },
+        {
+          "index": 9,
+          "text": "vor",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Then Mira received her first task: she was to gather ideas for a poster.",
+      "targetText": "Dann bekam Mira ihre erste Aufgabe: Sie sollte Ideen für ein Plakat sammeln.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dann"
+        },
+        {
+          "index": 1,
+          "text": "bekam"
+        },
+        {
+          "index": 2,
+          "text": "Mira"
+        },
+        {
+          "index": 3,
+          "text": "ihre"
+        },
+        {
+          "index": 4,
+          "text": "erste"
+        },
+        {
+          "index": 5,
+          "text": "Aufgabe",
+          "trailingPunct": ":",
+          "gloss": "the task"
+        },
+        {
+          "index": 6,
+          "text": "Sie"
+        },
+        {
+          "index": 7,
+          "text": "sollte"
+        },
+        {
+          "index": 8,
+          "text": "Ideen"
+        },
+        {
+          "index": 9,
+          "text": "für"
+        },
+        {
+          "index": 10,
+          "text": "ein"
+        },
+        {
+          "index": 11,
+          "text": "Plakat"
+        },
+        {
+          "index": 12,
+          "text": "sammeln",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "At first, she didn't know what to say as the clock ticked softly.",
+      "targetText": "Zuerst wusste sie nicht, was sie sagen sollte, während die Uhr leise tickte.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zuerst"
+        },
+        {
+          "index": 1,
+          "text": "wusste"
+        },
+        {
+          "index": 2,
+          "text": "sie"
+        },
+        {
+          "index": 3,
+          "text": "nicht",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "was"
+        },
+        {
+          "index": 5,
+          "text": "sie"
+        },
+        {
+          "index": 6,
+          "text": "sagen"
+        },
+        {
+          "index": 7,
+          "text": "sollte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "während"
+        },
+        {
+          "index": 9,
+          "text": "die"
+        },
+        {
+          "index": 10,
+          "text": "Uhr"
+        },
+        {
+          "index": 11,
+          "text": "leise"
+        },
+        {
+          "index": 12,
+          "text": "tickte",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "But Ben asked for her opinion, and Mira explained a simple idea with bright colors.",
+      "targetText": "Aber Ben fragte nach ihrer Meinung, und Mira erklärte eine einfache Idee mit hellen Farben.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Aber"
+        },
+        {
+          "index": 1,
+          "text": "Ben"
+        },
+        {
+          "index": 2,
+          "text": "fragte"
+        },
+        {
+          "index": 3,
+          "text": "nach"
+        },
+        {
+          "index": 4,
+          "text": "ihrer"
+        },
+        {
+          "index": 5,
+          "text": "Meinung",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "Mira"
+        },
+        {
+          "index": 8,
+          "text": "erklärte"
+        },
+        {
+          "index": 9,
+          "text": "eine"
+        },
+        {
+          "index": 10,
+          "text": "einfache"
+        },
+        {
+          "index": 11,
+          "text": "Idee"
+        },
+        {
+          "index": 12,
+          "text": "mit"
+        },
+        {
+          "index": 13,
+          "text": "hellen"
+        },
+        {
+          "index": 14,
+          "text": "Farben",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "The team liked the suggestion and nodded in agreement. At the end of the day, Mira was tired but proud of herself.",
+      "targetText": "Das Team fand den Vorschlag gut und nickte zustimmend. Am Ende des Tages war Mira müde, aber stolz auf sich.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Das"
+        },
+        {
+          "index": 1,
+          "text": "Team"
+        },
+        {
+          "index": 2,
+          "text": "fand"
+        },
+        {
+          "index": 3,
+          "text": "den"
+        },
+        {
+          "index": 4,
+          "text": "Vorschlag",
+          "gloss": "the suggestion"
+        },
+        {
+          "index": 5,
+          "text": "gut"
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "nickte"
+        },
+        {
+          "index": 8,
+          "text": "zustimmend",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Am"
+        },
+        {
+          "index": 10,
+          "text": "Ende"
+        },
+        {
+          "index": 11,
+          "text": "des"
+        },
+        {
+          "index": 12,
+          "text": "Tages"
+        },
+        {
+          "index": 13,
+          "text": "war"
+        },
+        {
+          "index": 14,
+          "text": "Mira"
+        },
+        {
+          "index": 15,
+          "text": "müde",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "aber"
+        },
+        {
+          "index": 17,
+          "text": "stolz",
+          "gloss": "proud"
+        },
+        {
+          "index": 18,
+          "text": "auf"
+        },
+        {
+          "index": 19,
+          "text": "sich",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "She had learned that a new beginning doesn't have to be perfect to be good.",
+      "targetText": "Sie hatte gelernt, dass ein neuer Anfang nicht perfekt sein muss, um gut zu werden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "hatte"
+        },
+        {
+          "index": 2,
+          "text": "gelernt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "dass"
+        },
+        {
+          "index": 4,
+          "text": "ein"
+        },
+        {
+          "index": 5,
+          "text": "neuer"
+        },
+        {
+          "index": 6,
+          "text": "Anfang"
+        },
+        {
+          "index": 7,
+          "text": "nicht"
+        },
+        {
+          "index": 8,
+          "text": "perfekt"
+        },
+        {
+          "index": 9,
+          "text": "sein"
+        },
+        {
+          "index": 10,
+          "text": "muss",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "um"
+        },
+        {
+          "index": 12,
+          "text": "gut"
+        },
+        {
+          "index": 13,
+          "text": "zu"
+        },
+        {
+          "index": 14,
+          "text": "werden",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 142,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/die-neue-kollegin"
+  },
+  "summary": "Mira starts a new job and finds confidence through a small team project.",
+  "readingMinutes": 2,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

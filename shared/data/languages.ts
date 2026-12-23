@@ -1,4 +1,4 @@
-import type { CefrLevel } from '../types/corpus'
+import type { CefrLevel, TextDirection } from '../types/corpus'
 
 /** Supported target language entry in the static corpus catalog. */
 export interface LanguageCatalogEntry {
@@ -10,9 +10,15 @@ export interface LanguageCatalogEntry {
   nativeName: string
   /** Short script emblem rendered in language cards. */
   monogram: string
+  /** Writing script used by the language. */
+  script: string
+  /** Text reading direction for the target language. */
+  dir: TextDirection
   /** Authentic sample sentence preview shown during onboarding. */
   samplePhrase: string
-  /** CEFR bands planned for this language. */
+  /** Special characters shown in the strict-accents bar. */
+  accents: string[]
+  /** CEFR bands bundled for this language. */
   levels: CefrLevel[]
   /** True when at least one playable story is bundled. */
   available: boolean
@@ -32,14 +38,41 @@ export interface CefrLevelDescriptor {
   available: boolean
 }
 
-/** Target languages supported by the MeloLingua corpus. */
+/** Target languages supported by the static open-dataset corpus. */
 export const SUPPORTED_LANGUAGES: LanguageCatalogEntry[] = [
   {
     code: 'fr',
     name: 'French',
     nativeName: 'Français',
     monogram: 'Fr',
+    script: 'Latin',
+    dir: 'ltr',
     samplePhrase: "Aujourd'hui, il fait beau à Paris.",
+    accents: ['é', 'è', 'ê', 'ë', 'à', 'â', 'ç', 'ù', 'û', 'ô', 'î', 'ï', 'œ'],
+    levels: ['A1', 'A2', 'B1', 'B2'],
+    available: true,
+  },
+  {
+    code: 'ja',
+    name: 'Japanese',
+    nativeName: '日本語',
+    monogram: '日',
+    script: 'Japanese',
+    dir: 'ltr',
+    samplePhrase: '朝の静かな公園をゆっくり歩きます。',
+    accents: [],
+    levels: ['A1', 'A2', 'B1', 'B2'],
+    available: true,
+  },
+  {
+    code: 'no',
+    name: 'Norwegian',
+    nativeName: 'Norsk',
+    monogram: 'No',
+    script: 'Latin',
+    dir: 'ltr',
+    samplePhrase: 'Om morgenen drikker jeg kaffe ved vinduet.',
+    accents: ['æ', 'ø', 'å'],
     levels: ['A1', 'A2', 'B1', 'B2'],
     available: true,
   },
@@ -48,45 +81,36 @@ export const SUPPORTED_LANGUAGES: LanguageCatalogEntry[] = [
     name: 'Spanish',
     nativeName: 'Español',
     monogram: 'Es',
+    script: 'Latin',
+    dir: 'ltr',
     samplePhrase: 'Por la mañana, tomo café en la plaza.',
+    accents: ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ'],
     levels: ['A1', 'A2', 'B1', 'B2'],
-    available: false,
+    available: true,
   },
   {
     code: 'de',
     name: 'German',
     nativeName: 'Deutsch',
     monogram: 'De',
+    script: 'Latin',
+    dir: 'ltr',
     samplePhrase: 'Am Morgen gehe ich in die Bäckerei.',
+    accents: ['ä', 'ö', 'ü', 'ß'],
     levels: ['A1', 'A2', 'B1', 'B2'],
-    available: false,
+    available: true,
   },
   {
-    code: 'it',
-    name: 'Italian',
-    nativeName: 'Italiano',
-    monogram: 'It',
-    samplePhrase: 'Ogni mattina leggo un libro al parco.',
+    code: 'ar',
+    name: 'Arabic',
+    nativeName: 'العربية',
+    monogram: 'عر',
+    script: 'Arabic',
+    dir: 'rtl',
+    samplePhrase: 'في الصباح أقرأ قصة قصيرة مع الشاي.',
+    accents: ['أ', 'إ', 'آ', 'ة', 'ى', 'ئ', 'ؤ', 'ء'],
     levels: ['A1', 'A2', 'B1', 'B2'],
-    available: false,
-  },
-  {
-    code: 'ko',
-    name: 'Korean',
-    nativeName: '한국어',
-    monogram: '한',
-    samplePhrase: '오늘 아침에는 날씨가 정말 좋습니다.',
-    levels: ['A1', 'A2', 'B1', 'B2'],
-    available: false,
-  },
-  {
-    code: 'ru',
-    name: 'Russian',
-    nativeName: 'Русский',
-    monogram: 'Ру',
-    samplePhrase: 'Утром я пью чай и читаю рассказ.',
-    levels: ['A1', 'A2', 'B1', 'B2'],
-    available: false,
+    available: true,
   },
 ]
 
@@ -104,20 +128,20 @@ export const CEFR_LEVELS: CefrLevelDescriptor[] = [
     label: 'Elementary',
     summary: 'Routine stories and simple past or future phrasing.',
     tier: 2,
-    available: false,
+    available: true,
   },
   {
     code: 'B1',
     label: 'Intermediate',
     summary: 'Connected narratives on familiar topics.',
     tier: 3,
-    available: false,
+    available: true,
   },
   {
     code: 'B2',
     label: 'Upper intermediate',
     summary: 'Longer stories with nuanced phrasing and idioms.',
     tier: 4,
-    available: false,
+    available: true,
   },
 ]

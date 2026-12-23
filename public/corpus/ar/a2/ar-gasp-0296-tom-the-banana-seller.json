@@ -1,0 +1,554 @@
+{
+  "id": "ar-gasp-0296-tom-the-banana-seller",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "توم، بائع الموز",
+  "sourceTitle": "Tom the banana seller",
+  "summary": "Tom carries a tray of ripe bananas.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Tom carries a tray of ripe bananas.",
+      "targetText": "يحمل توم طبق الموز الناضج.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "يحمل"
+        },
+        {
+          "index": 1,
+          "text": "توم"
+        },
+        {
+          "index": 2,
+          "text": "طبق"
+        },
+        {
+          "index": 3,
+          "text": "الموز"
+        },
+        {
+          "index": 4,
+          "text": "الناضج",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Tom goes to the market to sell bananas.",
+      "targetText": "يتجه توم إلى السوق لبيع الموز.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "يتجه"
+        },
+        {
+          "index": 1,
+          "text": "توم"
+        },
+        {
+          "index": 2,
+          "text": "إلى"
+        },
+        {
+          "index": 3,
+          "text": "السوق"
+        },
+        {
+          "index": 4,
+          "text": "لبيع"
+        },
+        {
+          "index": 5,
+          "text": "الموز",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "People at the market are buying fruit.",
+      "targetText": "الناس في السوق يشترون الفاكهة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "الناس"
+        },
+        {
+          "index": 1,
+          "text": "في"
+        },
+        {
+          "index": 2,
+          "text": "السوق"
+        },
+        {
+          "index": 3,
+          "text": "يشترون"
+        },
+        {
+          "index": 4,
+          "text": "الفاكهة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "But no one is buying Tom's bananas. They prefer to buy fruit from women.",
+      "targetText": "لكن لا أحد يشتري موزات توم. إنهم يحبذون شراء الفاكهة من النساء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لكن"
+        },
+        {
+          "index": 1,
+          "text": "لا"
+        },
+        {
+          "index": 2,
+          "text": "أحد"
+        },
+        {
+          "index": 3,
+          "text": "يشتري"
+        },
+        {
+          "index": 4,
+          "text": "موزات"
+        },
+        {
+          "index": 5,
+          "text": "توم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "إنهم"
+        },
+        {
+          "index": 7,
+          "text": "يحبذون"
+        },
+        {
+          "index": 8,
+          "text": "شراء"
+        },
+        {
+          "index": 9,
+          "text": "الفاكهة"
+        },
+        {
+          "index": 10,
+          "text": "من"
+        },
+        {
+          "index": 11,
+          "text": "النساء",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "\"In our community, only women sell fruit,\" people say. \"What kind of a man is this?\" people ask.",
+      "targetText": "يقول الناس \"في مجتمعنا لا يبيع الفاكهة إلا النساء\" ويتساءلون \"ما نوع هذا الرجل؟\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "يقول"
+        },
+        {
+          "index": 1,
+          "text": "الناس"
+        },
+        {
+          "index": 2,
+          "text": "في",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 3,
+          "text": "مجتمعنا"
+        },
+        {
+          "index": 4,
+          "text": "لا"
+        },
+        {
+          "index": 5,
+          "text": "يبيع"
+        },
+        {
+          "index": 6,
+          "text": "الفاكهة"
+        },
+        {
+          "index": 7,
+          "text": "إلا"
+        },
+        {
+          "index": 8,
+          "text": "النساء",
+          "trailingPunct": "\""
+        },
+        {
+          "index": 9,
+          "text": "ويتساءلون"
+        },
+        {
+          "index": 10,
+          "text": "ما",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 11,
+          "text": "نوع"
+        },
+        {
+          "index": 12,
+          "text": "هذا"
+        },
+        {
+          "index": 13,
+          "text": "الرجل",
+          "trailingPunct": "؟\""
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "But Tom does not give up. He calls, \"Buy my bananas! Buy my sweet ripe bananas!\"",
+      "targetText": "لكن توم لا يستسلم. ها هو ينادي \"اشتروا موزي ... اشتروا موزي الناضج اللذيذ.\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لكن"
+        },
+        {
+          "index": 1,
+          "text": "توم"
+        },
+        {
+          "index": 2,
+          "text": "لا"
+        },
+        {
+          "index": 3,
+          "text": "يستسلم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "ها"
+        },
+        {
+          "index": 5,
+          "text": "هو"
+        },
+        {
+          "index": 6,
+          "text": "ينادي"
+        },
+        {
+          "index": 7,
+          "text": "اشتروا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 8,
+          "text": "موزي",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 9,
+          "text": "اشتروا"
+        },
+        {
+          "index": 10,
+          "text": "موزي"
+        },
+        {
+          "index": 11,
+          "text": "الناضج"
+        },
+        {
+          "index": 12,
+          "text": "اللذيذ",
+          "trailingPunct": ".\""
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "One woman picks up a bunch of bananas from the tray. She looks at the bananas carefully.",
+      "targetText": "أخذت امرأة حزمة الموز من على الطبق وتفحصتها بعناية.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أخذت"
+        },
+        {
+          "index": 1,
+          "text": "امرأة"
+        },
+        {
+          "index": 2,
+          "text": "حزمة"
+        },
+        {
+          "index": 3,
+          "text": "الموز"
+        },
+        {
+          "index": 4,
+          "text": "من"
+        },
+        {
+          "index": 5,
+          "text": "على"
+        },
+        {
+          "index": 6,
+          "text": "الطبق"
+        },
+        {
+          "index": 7,
+          "text": "وتفحصتها"
+        },
+        {
+          "index": 8,
+          "text": "بعناية",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The woman buys the bananas.",
+      "targetText": "اشترت المرأة الموز.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "اشترت"
+        },
+        {
+          "index": 1,
+          "text": "المرأة"
+        },
+        {
+          "index": 2,
+          "text": "الموز",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "More people come to the stall. They buy Tom's bananas and eat them.",
+      "targetText": "توافد الناس على المنضدة. يشترون موزات توم ويأكلونها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "توافد"
+        },
+        {
+          "index": 1,
+          "text": "الناس"
+        },
+        {
+          "index": 2,
+          "text": "على"
+        },
+        {
+          "index": 3,
+          "text": "المنضدة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "يشترون"
+        },
+        {
+          "index": 5,
+          "text": "موزات"
+        },
+        {
+          "index": 6,
+          "text": "توم"
+        },
+        {
+          "index": 7,
+          "text": "ويأكلونها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Soon, the tray is empty. Tom counts the money he earned.",
+      "targetText": "أفرغ الطبق بسرعة. أخذ توم يحصي المال الذي ربحه.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أفرغ"
+        },
+        {
+          "index": 1,
+          "text": "الطبق"
+        },
+        {
+          "index": 2,
+          "text": "بسرعة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 3,
+          "text": "أخذ"
+        },
+        {
+          "index": 4,
+          "text": "توم"
+        },
+        {
+          "index": 5,
+          "text": "يحصي"
+        },
+        {
+          "index": 6,
+          "text": "المال"
+        },
+        {
+          "index": 7,
+          "text": "الذي"
+        },
+        {
+          "index": 8,
+          "text": "ربحه",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Then Tom buys soap, sugar, and bread. He puts the things in his tray.",
+      "targetText": "ثم اشترى توم صابونا وسكرا وخبزا ووضع المشتريات في الطبق.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ثم"
+        },
+        {
+          "index": 1,
+          "text": "اشترى"
+        },
+        {
+          "index": 2,
+          "text": "توم"
+        },
+        {
+          "index": 3,
+          "text": "صابونا"
+        },
+        {
+          "index": 4,
+          "text": "وسكرا"
+        },
+        {
+          "index": 5,
+          "text": "وخبزا"
+        },
+        {
+          "index": 6,
+          "text": "ووضع"
+        },
+        {
+          "index": 7,
+          "text": "المشتريات"
+        },
+        {
+          "index": 8,
+          "text": "في"
+        },
+        {
+          "index": 9,
+          "text": "الطبق",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Tom balances the tray on his head and goes home.",
+      "targetText": "وضع توم الطبق على رأسه ورجع إلى منزله.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وضع"
+        },
+        {
+          "index": 1,
+          "text": "توم"
+        },
+        {
+          "index": 2,
+          "text": "الطبق"
+        },
+        {
+          "index": 3,
+          "text": "على"
+        },
+        {
+          "index": 4,
+          "text": "رأسه"
+        },
+        {
+          "index": 5,
+          "text": "ورجع"
+        },
+        {
+          "index": 6,
+          "text": "إلى"
+        },
+        {
+          "index": 7,
+          "text": "منزله",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 102,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

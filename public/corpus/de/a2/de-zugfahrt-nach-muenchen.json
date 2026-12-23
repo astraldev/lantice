@@ -1,0 +1,554 @@
+{
+  "id": "de-zugfahrt-nach-muenchen",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Zugfahrt nach München",
+  "sourceTitle": "Zugfahrt nach München",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Laura stands at Frankfurt central, her light backpack on her shoulders, holding a reservation for the ICE to Munich.",
+      "targetText": "Laura steht am Frankfurter Hauptbahnhof, ihr leichter Rucksack auf dem Rücken, und hält eine Reservierung für den ICE nach München in der Hand.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Laura"
+        },
+        {
+          "index": 1,
+          "text": "steht"
+        },
+        {
+          "index": 2,
+          "text": "am"
+        },
+        {
+          "index": 3,
+          "text": "Frankfurter"
+        },
+        {
+          "index": 4,
+          "text": "Hauptbahnhof",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "ihr"
+        },
+        {
+          "index": 6,
+          "text": "leichter"
+        },
+        {
+          "index": 7,
+          "text": "Rucksack",
+          "gloss": "backpack"
+        },
+        {
+          "index": 8,
+          "text": "auf"
+        },
+        {
+          "index": 9,
+          "text": "dem"
+        },
+        {
+          "index": 10,
+          "text": "Rücken",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "und"
+        },
+        {
+          "index": 12,
+          "text": "hält"
+        },
+        {
+          "index": 13,
+          "text": "eine"
+        },
+        {
+          "index": 14,
+          "text": "Reservierung",
+          "gloss": "seat reservation"
+        },
+        {
+          "index": 15,
+          "text": "für"
+        },
+        {
+          "index": 16,
+          "text": "den"
+        },
+        {
+          "index": 17,
+          "text": "ICE"
+        },
+        {
+          "index": 18,
+          "text": "nach"
+        },
+        {
+          "index": 19,
+          "text": "München"
+        },
+        {
+          "index": 20,
+          "text": "in"
+        },
+        {
+          "index": 21,
+          "text": "der"
+        },
+        {
+          "index": 22,
+          "text": "Hand",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "A sudden announcement changes the platform, so she hurries and asks a conductor about the right coach for seat twelve.",
+      "targetText": "Eine plötzliche Durchsage ändert das Gleis, also eilt sie los und fragt einen Schaffner nach dem richtigen Wagen für Platz zwölf.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Eine"
+        },
+        {
+          "index": 1,
+          "text": "plötzliche"
+        },
+        {
+          "index": 2,
+          "text": "Durchsage",
+          "gloss": "announcement"
+        },
+        {
+          "index": 3,
+          "text": "ändert"
+        },
+        {
+          "index": 4,
+          "text": "das"
+        },
+        {
+          "index": 5,
+          "text": "Gleis",
+          "trailingPunct": ",",
+          "gloss": "platform; track"
+        },
+        {
+          "index": 6,
+          "text": "also"
+        },
+        {
+          "index": 7,
+          "text": "eilt"
+        },
+        {
+          "index": 8,
+          "text": "sie"
+        },
+        {
+          "index": 9,
+          "text": "los"
+        },
+        {
+          "index": 10,
+          "text": "und"
+        },
+        {
+          "index": 11,
+          "text": "fragt"
+        },
+        {
+          "index": 12,
+          "text": "einen"
+        },
+        {
+          "index": 13,
+          "text": "Schaffner",
+          "gloss": "conductor; train attendant"
+        },
+        {
+          "index": 14,
+          "text": "nach"
+        },
+        {
+          "index": 15,
+          "text": "dem"
+        },
+        {
+          "index": 16,
+          "text": "richtigen"
+        },
+        {
+          "index": 17,
+          "text": "Wagen"
+        },
+        {
+          "index": 18,
+          "text": "für"
+        },
+        {
+          "index": 19,
+          "text": "Platz"
+        },
+        {
+          "index": 20,
+          "text": "zwölf",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "In the compartment, the aroma of freshly brewed coffee fills the air; an older lady offers her a slice of apple cake, but Laura opts for a bistro sandwich later.",
+      "targetText": "Im Abteil duftet es nach frisch gebrühtem Kaffee; eine ältere Dame bietet ihr ein Stück Apfelkuchen an, aber Laura entscheidet sich später für ein Sandwich aus dem Bistro.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Im"
+        },
+        {
+          "index": 1,
+          "text": "Abteil",
+          "gloss": "train compartment"
+        },
+        {
+          "index": 2,
+          "text": "duftet"
+        },
+        {
+          "index": 3,
+          "text": "es"
+        },
+        {
+          "index": 4,
+          "text": "nach"
+        },
+        {
+          "index": 5,
+          "text": "frisch"
+        },
+        {
+          "index": 6,
+          "text": "gebrühtem"
+        },
+        {
+          "index": 7,
+          "text": "Kaffee",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 8,
+          "text": "eine"
+        },
+        {
+          "index": 9,
+          "text": "ältere"
+        },
+        {
+          "index": 10,
+          "text": "Dame"
+        },
+        {
+          "index": 11,
+          "text": "bietet"
+        },
+        {
+          "index": 12,
+          "text": "ihr"
+        },
+        {
+          "index": 13,
+          "text": "ein"
+        },
+        {
+          "index": 14,
+          "text": "Stück"
+        },
+        {
+          "index": 15,
+          "text": "Apfelkuchen"
+        },
+        {
+          "index": 16,
+          "text": "an",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "aber"
+        },
+        {
+          "index": 18,
+          "text": "Laura"
+        },
+        {
+          "index": 19,
+          "text": "entscheidet"
+        },
+        {
+          "index": 20,
+          "text": "sich"
+        },
+        {
+          "index": 21,
+          "text": "später"
+        },
+        {
+          "index": 22,
+          "text": "für"
+        },
+        {
+          "index": 23,
+          "text": "ein"
+        },
+        {
+          "index": 24,
+          "text": "Sandwich"
+        },
+        {
+          "index": 25,
+          "text": "aus"
+        },
+        {
+          "index": 26,
+          "text": "dem"
+        },
+        {
+          "index": 27,
+          "text": "Bistro",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Between vast fields and dense forests, she murmurs new words like \"exit,\" \"punctual,\" and \"ID,\" so German doesn't stay just in class.",
+      "targetText": "Zwischen weiten Feldern und dichten Wäldern murmelt sie neue Wörter wie „Ausgang“, „pünktlich“ und „Ausweis“, damit Deutsch nicht nur im Unterricht bleibt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Zwischen"
+        },
+        {
+          "index": 1,
+          "text": "weiten"
+        },
+        {
+          "index": 2,
+          "text": "Feldern"
+        },
+        {
+          "index": 3,
+          "text": "und"
+        },
+        {
+          "index": 4,
+          "text": "dichten"
+        },
+        {
+          "index": 5,
+          "text": "Wäldern"
+        },
+        {
+          "index": 6,
+          "text": "murmelt"
+        },
+        {
+          "index": 7,
+          "text": "sie"
+        },
+        {
+          "index": 8,
+          "text": "neue"
+        },
+        {
+          "index": 9,
+          "text": "Wörter"
+        },
+        {
+          "index": 10,
+          "text": "wie"
+        },
+        {
+          "index": 11,
+          "text": "Ausgang",
+          "leadingPunct": "„",
+          "trailingPunct": "“,",
+          "gloss": "exit"
+        },
+        {
+          "index": 12,
+          "text": "pünktlich",
+          "leadingPunct": "„",
+          "trailingPunct": "“"
+        },
+        {
+          "index": 13,
+          "text": "und"
+        },
+        {
+          "index": 14,
+          "text": "Ausweis",
+          "leadingPunct": "„",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 15,
+          "text": "damit"
+        },
+        {
+          "index": 16,
+          "text": "Deutsch"
+        },
+        {
+          "index": 17,
+          "text": "nicht"
+        },
+        {
+          "index": 18,
+          "text": "nur"
+        },
+        {
+          "index": 19,
+          "text": "im"
+        },
+        {
+          "index": 20,
+          "text": "Unterricht"
+        },
+        {
+          "index": 21,
+          "text": "bleibt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "As the train pulls into Munich, she dares to ask without English: \"Excuse me, where is the subway exit?\"",
+      "targetText": "Als der Zug in München einfährt, wagt sie es, ohne Englisch zu fragen: „Entschuldigung, wo ist hier der Ausgang zur U-Bahn?“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Als"
+        },
+        {
+          "index": 1,
+          "text": "der"
+        },
+        {
+          "index": 2,
+          "text": "Zug"
+        },
+        {
+          "index": 3,
+          "text": "in"
+        },
+        {
+          "index": 4,
+          "text": "München"
+        },
+        {
+          "index": 5,
+          "text": "einfährt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "wagt"
+        },
+        {
+          "index": 7,
+          "text": "sie"
+        },
+        {
+          "index": 8,
+          "text": "es",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "ohne"
+        },
+        {
+          "index": 10,
+          "text": "Englisch"
+        },
+        {
+          "index": 11,
+          "text": "zu"
+        },
+        {
+          "index": 12,
+          "text": "fragen",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "Entschuldigung",
+          "leadingPunct": "„",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "wo"
+        },
+        {
+          "index": 15,
+          "text": "ist"
+        },
+        {
+          "index": 16,
+          "text": "hier"
+        },
+        {
+          "index": 17,
+          "text": "der"
+        },
+        {
+          "index": 18,
+          "text": "Ausgang",
+          "gloss": "exit"
+        },
+        {
+          "index": 19,
+          "text": "zur"
+        },
+        {
+          "index": 20,
+          "text": "U-Bahn",
+          "trailingPunct": "?“"
+        }
+      ]
+    }
+  ],
+  "wordCount": 115,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/zugfahrt-nach-muenchen"
+  },
+  "summary": "Laura double-checks the platform flip, survives a cheerful snack trolley, and steps into München Hauptbahnhof with fewer translation crutches.",
+  "readingMinutes": 1,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

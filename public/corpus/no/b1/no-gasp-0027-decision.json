@@ -1,0 +1,983 @@
+{
+  "id": "no-gasp-0027-decision",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Avgjørelse",
+  "sourceTitle": "Decision",
+  "summary": "My village had many problems. We made a long line to fetch water from one tap.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "My village had many problems. We made a long line to fetch water from one tap.",
+      "targetText": "Landsbyen min hadde mange problemer. Vi stilte oss på en lang rekke for å hente vann fra én pumpe.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Landsbyen"
+        },
+        {
+          "index": 1,
+          "text": "min"
+        },
+        {
+          "index": 2,
+          "text": "hadde"
+        },
+        {
+          "index": 3,
+          "text": "mange"
+        },
+        {
+          "index": 4,
+          "text": "problemer",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Vi"
+        },
+        {
+          "index": 6,
+          "text": "stilte"
+        },
+        {
+          "index": 7,
+          "text": "oss"
+        },
+        {
+          "index": 8,
+          "text": "på"
+        },
+        {
+          "index": 9,
+          "text": "en"
+        },
+        {
+          "index": 10,
+          "text": "lang"
+        },
+        {
+          "index": 11,
+          "text": "rekke"
+        },
+        {
+          "index": 12,
+          "text": "for"
+        },
+        {
+          "index": 13,
+          "text": "å"
+        },
+        {
+          "index": 14,
+          "text": "hente"
+        },
+        {
+          "index": 15,
+          "text": "vann"
+        },
+        {
+          "index": 16,
+          "text": "fra"
+        },
+        {
+          "index": 17,
+          "text": "én"
+        },
+        {
+          "index": 18,
+          "text": "pumpe",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "We waited for food donated by others.",
+      "targetText": "Vi ventet på mat som andre hadde gitt oss.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Vi"
+        },
+        {
+          "index": 1,
+          "text": "ventet"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "mat"
+        },
+        {
+          "index": 4,
+          "text": "som"
+        },
+        {
+          "index": 5,
+          "text": "andre"
+        },
+        {
+          "index": 6,
+          "text": "hadde"
+        },
+        {
+          "index": 7,
+          "text": "gitt"
+        },
+        {
+          "index": 8,
+          "text": "oss",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "We locked our houses early because of thieves.",
+      "targetText": "Vi låste husene våre tidlig på grunn av tyver.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Vi"
+        },
+        {
+          "index": 1,
+          "text": "låste"
+        },
+        {
+          "index": 2,
+          "text": "husene"
+        },
+        {
+          "index": 3,
+          "text": "våre"
+        },
+        {
+          "index": 4,
+          "text": "tidlig"
+        },
+        {
+          "index": 5,
+          "text": "på"
+        },
+        {
+          "index": 6,
+          "text": "grunn"
+        },
+        {
+          "index": 7,
+          "text": "av"
+        },
+        {
+          "index": 8,
+          "text": "tyver",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Many children dropped out of school.",
+      "targetText": "Mange barn droppet ut av skolen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mange"
+        },
+        {
+          "index": 1,
+          "text": "barn"
+        },
+        {
+          "index": 2,
+          "text": "droppet"
+        },
+        {
+          "index": 3,
+          "text": "ut"
+        },
+        {
+          "index": 4,
+          "text": "av"
+        },
+        {
+          "index": 5,
+          "text": "skolen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Young girls worked as maids in other villages.",
+      "targetText": "Unge jenter jobbet som hushjelper i andre landsbyer.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Unge"
+        },
+        {
+          "index": 1,
+          "text": "jenter"
+        },
+        {
+          "index": 2,
+          "text": "jobbet"
+        },
+        {
+          "index": 3,
+          "text": "som"
+        },
+        {
+          "index": 4,
+          "text": "hushjelper"
+        },
+        {
+          "index": 5,
+          "text": "i"
+        },
+        {
+          "index": 6,
+          "text": "andre"
+        },
+        {
+          "index": 7,
+          "text": "landsbyer",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Young boys roamed around the village while others worked on people's farms.",
+      "targetText": "Unge gutter drev rundt i landsbyen mens andre jobbet på gårdene til folk.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Unge"
+        },
+        {
+          "index": 1,
+          "text": "gutter"
+        },
+        {
+          "index": 2,
+          "text": "drev"
+        },
+        {
+          "index": 3,
+          "text": "rundt"
+        },
+        {
+          "index": 4,
+          "text": "i"
+        },
+        {
+          "index": 5,
+          "text": "landsbyen"
+        },
+        {
+          "index": 6,
+          "text": "mens"
+        },
+        {
+          "index": 7,
+          "text": "andre"
+        },
+        {
+          "index": 8,
+          "text": "jobbet"
+        },
+        {
+          "index": 9,
+          "text": "på"
+        },
+        {
+          "index": 10,
+          "text": "gårdene"
+        },
+        {
+          "index": 11,
+          "text": "til"
+        },
+        {
+          "index": 12,
+          "text": "folk",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "When the wind blew, waste paper hung on trees and fences.",
+      "targetText": "Når vinden blåste, ble papirbiter hengende fast på trær og gjerder.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Når"
+        },
+        {
+          "index": 1,
+          "text": "vinden"
+        },
+        {
+          "index": 2,
+          "text": "blåste",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "ble"
+        },
+        {
+          "index": 4,
+          "text": "papirbiter"
+        },
+        {
+          "index": 5,
+          "text": "hengende"
+        },
+        {
+          "index": 6,
+          "text": "fast"
+        },
+        {
+          "index": 7,
+          "text": "på"
+        },
+        {
+          "index": 8,
+          "text": "trær"
+        },
+        {
+          "index": 9,
+          "text": "og"
+        },
+        {
+          "index": 10,
+          "text": "gjerder",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "People were cut by broken glass that was thrown carelessly.",
+      "targetText": "Folk skar seg på glasskår som folk hadde slengt fra seg.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Folk"
+        },
+        {
+          "index": 1,
+          "text": "skar"
+        },
+        {
+          "index": 2,
+          "text": "seg"
+        },
+        {
+          "index": 3,
+          "text": "på"
+        },
+        {
+          "index": 4,
+          "text": "glasskår"
+        },
+        {
+          "index": 5,
+          "text": "som"
+        },
+        {
+          "index": 6,
+          "text": "folk"
+        },
+        {
+          "index": 7,
+          "text": "hadde"
+        },
+        {
+          "index": 8,
+          "text": "slengt"
+        },
+        {
+          "index": 9,
+          "text": "fra"
+        },
+        {
+          "index": 10,
+          "text": "seg",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Then one day, the tap dried up and our containers were empty.",
+      "targetText": "Så en dag tørket vannet i pumpa opp og beholderne våre ble tomme.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Så"
+        },
+        {
+          "index": 1,
+          "text": "en"
+        },
+        {
+          "index": 2,
+          "text": "dag"
+        },
+        {
+          "index": 3,
+          "text": "tørket"
+        },
+        {
+          "index": 4,
+          "text": "vannet"
+        },
+        {
+          "index": 5,
+          "text": "i"
+        },
+        {
+          "index": 6,
+          "text": "pumpa"
+        },
+        {
+          "index": 7,
+          "text": "opp"
+        },
+        {
+          "index": 8,
+          "text": "og"
+        },
+        {
+          "index": 9,
+          "text": "beholderne"
+        },
+        {
+          "index": 10,
+          "text": "våre"
+        },
+        {
+          "index": 11,
+          "text": "ble"
+        },
+        {
+          "index": 12,
+          "text": "tomme",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "My father walked from house to house asking people to attend a village meeting.",
+      "targetText": "Faren min gikk fra hus til hus for å be folk delta på et folkemøte.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Faren"
+        },
+        {
+          "index": 1,
+          "text": "min"
+        },
+        {
+          "index": 2,
+          "text": "gikk"
+        },
+        {
+          "index": 3,
+          "text": "fra"
+        },
+        {
+          "index": 4,
+          "text": "hus"
+        },
+        {
+          "index": 5,
+          "text": "til"
+        },
+        {
+          "index": 6,
+          "text": "hus"
+        },
+        {
+          "index": 7,
+          "text": "for"
+        },
+        {
+          "index": 8,
+          "text": "å"
+        },
+        {
+          "index": 9,
+          "text": "be"
+        },
+        {
+          "index": 10,
+          "text": "folk"
+        },
+        {
+          "index": 11,
+          "text": "delta"
+        },
+        {
+          "index": 12,
+          "text": "på"
+        },
+        {
+          "index": 13,
+          "text": "et"
+        },
+        {
+          "index": 14,
+          "text": "folkemøte",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "People gathered under a big tree and listened.",
+      "targetText": "Folk samlet seg under et stort tre og lyttet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Folk"
+        },
+        {
+          "index": 1,
+          "text": "samlet"
+        },
+        {
+          "index": 2,
+          "text": "seg"
+        },
+        {
+          "index": 3,
+          "text": "under"
+        },
+        {
+          "index": 4,
+          "text": "et"
+        },
+        {
+          "index": 5,
+          "text": "stort"
+        },
+        {
+          "index": 6,
+          "text": "tre"
+        },
+        {
+          "index": 7,
+          "text": "og"
+        },
+        {
+          "index": 8,
+          "text": "lyttet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "My father stood up and said, \"We need to work together to solve our problems.\"",
+      "targetText": "Faren min reiste seg og sa: «Vi må samarbeide for å løse problemene våre.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Faren"
+        },
+        {
+          "index": 1,
+          "text": "min"
+        },
+        {
+          "index": 2,
+          "text": "reiste"
+        },
+        {
+          "index": 3,
+          "text": "seg"
+        },
+        {
+          "index": 4,
+          "text": "og"
+        },
+        {
+          "index": 5,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 6,
+          "text": "Vi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 7,
+          "text": "må"
+        },
+        {
+          "index": 8,
+          "text": "samarbeide"
+        },
+        {
+          "index": 9,
+          "text": "for"
+        },
+        {
+          "index": 10,
+          "text": "å"
+        },
+        {
+          "index": 11,
+          "text": "løse"
+        },
+        {
+          "index": 12,
+          "text": "problemene"
+        },
+        {
+          "index": 13,
+          "text": "våre",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "Eight-year-old Juma, sitting on a tree trunk shouted, \"I can help with cleaning up.\"",
+      "targetText": "Åtteårige Juma, som satt på stammen til et tre, ropte: «Jeg kan hjelpe til med å samle søppel.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Åtteårige"
+        },
+        {
+          "index": 1,
+          "text": "Juma",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "som"
+        },
+        {
+          "index": 3,
+          "text": "satt"
+        },
+        {
+          "index": 4,
+          "text": "på"
+        },
+        {
+          "index": 5,
+          "text": "stammen"
+        },
+        {
+          "index": 6,
+          "text": "til"
+        },
+        {
+          "index": 7,
+          "text": "et"
+        },
+        {
+          "index": 8,
+          "text": "tre",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "ropte",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 10,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 11,
+          "text": "kan"
+        },
+        {
+          "index": 12,
+          "text": "hjelpe"
+        },
+        {
+          "index": 13,
+          "text": "til"
+        },
+        {
+          "index": 14,
+          "text": "med"
+        },
+        {
+          "index": 15,
+          "text": "å"
+        },
+        {
+          "index": 16,
+          "text": "samle"
+        },
+        {
+          "index": 17,
+          "text": "søppel",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "One woman said, \"The women can join me to grow food.\"",
+      "targetText": "En kvinne sa: «Kvinnene kan bli med meg og dyrke mat.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "kvinne"
+        },
+        {
+          "index": 2,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "Kvinnene",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 4,
+          "text": "kan"
+        },
+        {
+          "index": 5,
+          "text": "bli"
+        },
+        {
+          "index": 6,
+          "text": "med"
+        },
+        {
+          "index": 7,
+          "text": "meg"
+        },
+        {
+          "index": 8,
+          "text": "og"
+        },
+        {
+          "index": 9,
+          "text": "dyrke"
+        },
+        {
+          "index": 10,
+          "text": "mat",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "Another man stood up and said, \"The men will dig a well.\"",
+      "targetText": "En annen mann reiste seg og sa: «Mennene skal grave en brønn.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "annen"
+        },
+        {
+          "index": 2,
+          "text": "mann"
+        },
+        {
+          "index": 3,
+          "text": "reiste"
+        },
+        {
+          "index": 4,
+          "text": "seg"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "Mennene",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 8,
+          "text": "skal"
+        },
+        {
+          "index": 9,
+          "text": "grave"
+        },
+        {
+          "index": 10,
+          "text": "en"
+        },
+        {
+          "index": 11,
+          "text": "brønn",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "We all shouted with one voice, \"We must change our lives.\" From that day we worked together to solve our problems.",
+      "targetText": "Vi ropte alle sammen med én stemme: «Vi må forandre livene våre.» Fra den dagen samarbeidet vi for å løse problemene våre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Vi"
+        },
+        {
+          "index": 1,
+          "text": "ropte"
+        },
+        {
+          "index": 2,
+          "text": "alle"
+        },
+        {
+          "index": 3,
+          "text": "sammen"
+        },
+        {
+          "index": 4,
+          "text": "med"
+        },
+        {
+          "index": 5,
+          "text": "én"
+        },
+        {
+          "index": 6,
+          "text": "stemme",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "Vi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 8,
+          "text": "må"
+        },
+        {
+          "index": 9,
+          "text": "forandre"
+        },
+        {
+          "index": 10,
+          "text": "livene"
+        },
+        {
+          "index": 11,
+          "text": "våre",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 12,
+          "text": "Fra"
+        },
+        {
+          "index": 13,
+          "text": "den"
+        },
+        {
+          "index": 14,
+          "text": "dagen"
+        },
+        {
+          "index": 15,
+          "text": "samarbeidet"
+        },
+        {
+          "index": 16,
+          "text": "vi"
+        },
+        {
+          "index": 17,
+          "text": "for"
+        },
+        {
+          "index": 18,
+          "text": "å"
+        },
+        {
+          "index": 19,
+          "text": "løse"
+        },
+        {
+          "index": 20,
+          "text": "problemene"
+        },
+        {
+          "index": 21,
+          "text": "våre",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 200,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

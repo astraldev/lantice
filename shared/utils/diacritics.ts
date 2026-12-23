@@ -17,19 +17,28 @@ const COLLATORS = {
   variant: new Intl.Collator(undefined, { sensitivity: 'variant' }),
 }
 
+const ARABIC_ALEF_VARIANTS = new Set(['أ', 'إ', 'آ', 'ٱ'])
+
+function normalizeLenientArabic(char: string): string {
+  return ARABIC_ALEF_VARIANTS.has(char) ? 'ا' : char
+}
+
 /** Return true when a typed character matches the expected target character. */
 export function doesCharMatch(options: CharMatchOptions): boolean {
   const strictAccents = options.strictAccents ?? false
   const ignoreCase = options.ignoreCase ?? true
 
+  const typed = strictAccents ? options.typed : normalizeLenientArabic(options.typed)
+  const expected = strictAccents ? options.expected : normalizeLenientArabic(options.expected)
+
   if (!strictAccents && ignoreCase) {
-    return COLLATORS.base.compare(options.typed, options.expected) === 0
+    return COLLATORS.base.compare(typed, expected) === 0
   }
   if (strictAccents && ignoreCase) {
-    return COLLATORS.accent.compare(options.typed, options.expected) === 0
+    return COLLATORS.accent.compare(typed, expected) === 0
   }
   if (!strictAccents && !ignoreCase) {
-    return COLLATORS.case.compare(options.typed, options.expected) === 0
+    return COLLATORS.case.compare(typed, expected) === 0
   }
-  return COLLATORS.variant.compare(options.typed, options.expected) === 0
+  return COLLATORS.variant.compare(typed, expected) === 0
 }

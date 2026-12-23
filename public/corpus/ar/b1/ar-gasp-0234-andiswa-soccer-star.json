@@ -1,0 +1,631 @@
+{
+  "id": "ar-gasp-0234-andiswa-soccer-star",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B1",
+  "title": "أنديسوا نجمة كرة القدم",
+  "sourceTitle": "Andiswa Soccer Star",
+  "summary": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+      "targetText": "شاهدت أنديسوا الصبية يلعبون كرة القدم كانت تتمنى لو أنها تستطيع أن تنضم إليهم فسألت المدرب إن كانت تستطيع أن تدرب معهم",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "شاهدت"
+        },
+        {
+          "index": 1,
+          "text": "أنديسوا"
+        },
+        {
+          "index": 2,
+          "text": "الصبية"
+        },
+        {
+          "index": 3,
+          "text": "يلعبون"
+        },
+        {
+          "index": 4,
+          "text": "كرة"
+        },
+        {
+          "index": 5,
+          "text": "القدم"
+        },
+        {
+          "index": 6,
+          "text": "كانت"
+        },
+        {
+          "index": 7,
+          "text": "تتمنى"
+        },
+        {
+          "index": 8,
+          "text": "لو"
+        },
+        {
+          "index": 9,
+          "text": "أنها"
+        },
+        {
+          "index": 10,
+          "text": "تستطيع"
+        },
+        {
+          "index": 11,
+          "text": "أن"
+        },
+        {
+          "index": 12,
+          "text": "تنضم"
+        },
+        {
+          "index": 13,
+          "text": "إليهم"
+        },
+        {
+          "index": 14,
+          "text": "فسألت"
+        },
+        {
+          "index": 15,
+          "text": "المدرب"
+        },
+        {
+          "index": 16,
+          "text": "إن"
+        },
+        {
+          "index": 17,
+          "text": "كانت"
+        },
+        {
+          "index": 18,
+          "text": "تستطيع"
+        },
+        {
+          "index": 19,
+          "text": "أن"
+        },
+        {
+          "index": 20,
+          "text": "تدرب"
+        },
+        {
+          "index": 21,
+          "text": "معهم"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The coach put his hands on his hips. \"At this school, only boys are allowed to play soccer,\" he said.",
+      "targetText": "أجابها المدرب : في هذه المدرسة لا يسمح إلا للصبية أن يلعبوا كرة القدم",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أجابها"
+        },
+        {
+          "index": 1,
+          "text": "المدرب",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 2,
+          "text": "في"
+        },
+        {
+          "index": 3,
+          "text": "هذه"
+        },
+        {
+          "index": 4,
+          "text": "المدرسة"
+        },
+        {
+          "index": 5,
+          "text": "لا"
+        },
+        {
+          "index": 6,
+          "text": "يسمح"
+        },
+        {
+          "index": 7,
+          "text": "إلا"
+        },
+        {
+          "index": 8,
+          "text": "للصبية"
+        },
+        {
+          "index": 9,
+          "text": "أن"
+        },
+        {
+          "index": 10,
+          "text": "يلعبوا"
+        },
+        {
+          "index": 11,
+          "text": "كرة"
+        },
+        {
+          "index": 12,
+          "text": "القدم"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The boys told her to go play netball. They said that netball is for girls and soccer is for boys. Andiswa was upset.",
+      "targetText": "قال الصبية لها: العبي كرة الشبكة كرة الشبكة للبنات،وكرة القدم للصبيان",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "قال"
+        },
+        {
+          "index": 1,
+          "text": "الصبية"
+        },
+        {
+          "index": 2,
+          "text": "لها",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "العبي"
+        },
+        {
+          "index": 4,
+          "text": "كرة"
+        },
+        {
+          "index": 5,
+          "text": "الشبكة"
+        },
+        {
+          "index": 6,
+          "text": "كرة"
+        },
+        {
+          "index": 7,
+          "text": "الشبكة"
+        },
+        {
+          "index": 8,
+          "text": "للبنات،وكرة"
+        },
+        {
+          "index": 9,
+          "text": "القدم"
+        },
+        {
+          "index": 10,
+          "text": "للصبيان"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The next day, the school had a big soccer match. The coach was worried because his best player was sick and could not play.",
+      "targetText": "في اليوم التالي أقيم في المدرسة مبارة كبيرة لكرة القدم كان المدرب قلقا ،لأن أفضل لاعب عنده كان مريضا ، ولا يستطيع اللعب",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "اليوم"
+        },
+        {
+          "index": 2,
+          "text": "التالي"
+        },
+        {
+          "index": 3,
+          "text": "أقيم"
+        },
+        {
+          "index": 4,
+          "text": "في"
+        },
+        {
+          "index": 5,
+          "text": "المدرسة"
+        },
+        {
+          "index": 6,
+          "text": "مبارة"
+        },
+        {
+          "index": 7,
+          "text": "كبيرة"
+        },
+        {
+          "index": 8,
+          "text": "لكرة"
+        },
+        {
+          "index": 9,
+          "text": "القدم"
+        },
+        {
+          "index": 10,
+          "text": "كان"
+        },
+        {
+          "index": 11,
+          "text": "المدرب"
+        },
+        {
+          "index": 12,
+          "text": "قلقا"
+        },
+        {
+          "index": 13,
+          "text": "لأن",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 14,
+          "text": "أفضل"
+        },
+        {
+          "index": 15,
+          "text": "لاعب"
+        },
+        {
+          "index": 16,
+          "text": "عنده"
+        },
+        {
+          "index": 17,
+          "text": "كان"
+        },
+        {
+          "index": 18,
+          "text": "مريضا",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 19,
+          "text": "ولا"
+        },
+        {
+          "index": 20,
+          "text": "يستطيع"
+        },
+        {
+          "index": 21,
+          "text": "اللعب"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do. Then he decided that Andiswa could join the team.",
+      "targetText": "ركضت أنديسوا وترجته أن يدعها تلعب لم يكن المدرب وثقا مما عليه فعله بعد ذلك قرر أن يسمح لها بالانضمام إلى الفريق",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ركضت"
+        },
+        {
+          "index": 1,
+          "text": "أنديسوا"
+        },
+        {
+          "index": 2,
+          "text": "وترجته"
+        },
+        {
+          "index": 3,
+          "text": "أن"
+        },
+        {
+          "index": 4,
+          "text": "يدعها"
+        },
+        {
+          "index": 5,
+          "text": "تلعب"
+        },
+        {
+          "index": 6,
+          "text": "لم"
+        },
+        {
+          "index": 7,
+          "text": "يكن"
+        },
+        {
+          "index": 8,
+          "text": "المدرب"
+        },
+        {
+          "index": 9,
+          "text": "وثقا"
+        },
+        {
+          "index": 10,
+          "text": "مما"
+        },
+        {
+          "index": 11,
+          "text": "عليه"
+        },
+        {
+          "index": 12,
+          "text": "فعله"
+        },
+        {
+          "index": 13,
+          "text": "بعد"
+        },
+        {
+          "index": 14,
+          "text": "ذلك"
+        },
+        {
+          "index": 15,
+          "text": "قرر"
+        },
+        {
+          "index": 16,
+          "text": "أن"
+        },
+        {
+          "index": 17,
+          "text": "يسمح"
+        },
+        {
+          "index": 18,
+          "text": "لها"
+        },
+        {
+          "index": 19,
+          "text": "بالانضمام"
+        },
+        {
+          "index": 20,
+          "text": "إلى"
+        },
+        {
+          "index": 21,
+          "text": "الفريق"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The game was tough. Nobody had scored a goal by half time.",
+      "targetText": "المبارة كانت صعبة جدا أصبحت في منتصفها، ولم يدخل أي هدف",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "المبارة"
+        },
+        {
+          "index": 1,
+          "text": "كانت"
+        },
+        {
+          "index": 2,
+          "text": "صعبة"
+        },
+        {
+          "index": 3,
+          "text": "جدا"
+        },
+        {
+          "index": 4,
+          "text": "أصبحت"
+        },
+        {
+          "index": 5,
+          "text": "في"
+        },
+        {
+          "index": 6,
+          "text": "منتصفها",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 7,
+          "text": "ولم"
+        },
+        {
+          "index": 8,
+          "text": "يدخل"
+        },
+        {
+          "index": 9,
+          "text": "أي"
+        },
+        {
+          "index": 10,
+          "text": "هدف"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "During the second half of the match one of the boys passed the ball to Andiswa. She moved very fast towards the goal post. She kicked the ball hard and scored a goal.",
+      "targetText": "في النصف الثاني من المباراة ،مررأحد الصبية الكرة إلى أنديسوا تحركت بسرعة كبيرة باتجاه المرمى ثم ركلت الكرة بقوة وحققت هدفا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "النصف"
+        },
+        {
+          "index": 2,
+          "text": "الثاني"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "المباراة"
+        },
+        {
+          "index": 5,
+          "text": "مررأحد",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "الصبية"
+        },
+        {
+          "index": 7,
+          "text": "الكرة"
+        },
+        {
+          "index": 8,
+          "text": "إلى"
+        },
+        {
+          "index": 9,
+          "text": "أنديسوا"
+        },
+        {
+          "index": 10,
+          "text": "تحركت"
+        },
+        {
+          "index": 11,
+          "text": "بسرعة"
+        },
+        {
+          "index": 12,
+          "text": "كبيرة"
+        },
+        {
+          "index": 13,
+          "text": "باتجاه"
+        },
+        {
+          "index": 14,
+          "text": "المرمى"
+        },
+        {
+          "index": 15,
+          "text": "ثم"
+        },
+        {
+          "index": 16,
+          "text": "ركلت"
+        },
+        {
+          "index": 17,
+          "text": "الكرة"
+        },
+        {
+          "index": 18,
+          "text": "بقوة"
+        },
+        {
+          "index": 19,
+          "text": "وحققت"
+        },
+        {
+          "index": 20,
+          "text": "هدفا"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The crowd went wild with joy. Since that day, girls were also allowed to play soccer at the school.",
+      "targetText": "و منذ ذلك اليوم سمحت الجماهير للفتيات بلعب كرة في المدرسة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "و"
+        },
+        {
+          "index": 1,
+          "text": "منذ"
+        },
+        {
+          "index": 2,
+          "text": "ذلك"
+        },
+        {
+          "index": 3,
+          "text": "اليوم"
+        },
+        {
+          "index": 4,
+          "text": "سمحت"
+        },
+        {
+          "index": 5,
+          "text": "الجماهير"
+        },
+        {
+          "index": 6,
+          "text": "للفتيات"
+        },
+        {
+          "index": 7,
+          "text": "بلعب"
+        },
+        {
+          "index": 8,
+          "text": "كرة"
+        },
+        {
+          "index": 9,
+          "text": "في"
+        },
+        {
+          "index": 10,
+          "text": "المدرسة"
+        }
+      ]
+    }
+  ],
+  "wordCount": 133,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

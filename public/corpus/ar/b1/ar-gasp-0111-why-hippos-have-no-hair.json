@@ -1,0 +1,773 @@
+{
+  "id": "ar-gasp-0111-why-hippos-have-no-hair",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B1",
+  "title": "لماذا لاتملك أفراس النهرشعرا",
+  "sourceTitle": "Why hippos have no hair",
+  "summary": "One day, Rabbit was walking by the riverside.",
+  "readingMinutes": 2,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "One day, Rabbit was walking by the riverside.",
+      "targetText": "في أحد الأيام كان أرنب يمشي بالقرب من حافة النهر",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "أحد"
+        },
+        {
+          "index": 2,
+          "text": "الأيام"
+        },
+        {
+          "index": 3,
+          "text": "كان"
+        },
+        {
+          "index": 4,
+          "text": "أرنب"
+        },
+        {
+          "index": 5,
+          "text": "يمشي"
+        },
+        {
+          "index": 6,
+          "text": "بالقرب"
+        },
+        {
+          "index": 7,
+          "text": "من"
+        },
+        {
+          "index": 8,
+          "text": "حافة"
+        },
+        {
+          "index": 9,
+          "text": "النهر"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Hippo was there too, going for a stroll and eating some nice green grass.",
+      "targetText": "كان هناك أيضا فرس نهرجاءت في نزهة، وكانت تأكل بعض العشب الأخضراللذيذ",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "هناك"
+        },
+        {
+          "index": 2,
+          "text": "أيضا"
+        },
+        {
+          "index": 3,
+          "text": "فرس"
+        },
+        {
+          "index": 4,
+          "text": "نهرجاءت"
+        },
+        {
+          "index": 5,
+          "text": "في"
+        },
+        {
+          "index": 6,
+          "text": "نزهة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 7,
+          "text": "وكانت"
+        },
+        {
+          "index": 8,
+          "text": "تأكل"
+        },
+        {
+          "index": 9,
+          "text": "بعض"
+        },
+        {
+          "index": 10,
+          "text": "العشب"
+        },
+        {
+          "index": 11,
+          "text": "الأخضراللذيذ"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Hippo didn't see that Rabbit was there and she accidentally stepped on Rabbit's foot. Rabbit started screaming at Hippo, \"You Hippo! Can't you see that you're stepping on my foot?\"",
+      "targetText": "لم تكن الفرس تعرف بوجود الأرنب فداست بطريق الخطأ على قدمه صرخ الأرنب بوجه فرس النهر،أنت يا فراس النهر! ألاترين أنك دست على قدمي ؟",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لم"
+        },
+        {
+          "index": 1,
+          "text": "تكن"
+        },
+        {
+          "index": 2,
+          "text": "الفرس"
+        },
+        {
+          "index": 3,
+          "text": "تعرف"
+        },
+        {
+          "index": 4,
+          "text": "بوجود"
+        },
+        {
+          "index": 5,
+          "text": "الأرنب"
+        },
+        {
+          "index": 6,
+          "text": "فداست"
+        },
+        {
+          "index": 7,
+          "text": "بطريق"
+        },
+        {
+          "index": 8,
+          "text": "الخطأ"
+        },
+        {
+          "index": 9,
+          "text": "على"
+        },
+        {
+          "index": 10,
+          "text": "قدمه"
+        },
+        {
+          "index": 11,
+          "text": "صرخ"
+        },
+        {
+          "index": 12,
+          "text": "الأرنب"
+        },
+        {
+          "index": 13,
+          "text": "بوجه"
+        },
+        {
+          "index": 14,
+          "text": "فرس"
+        },
+        {
+          "index": 15,
+          "text": "النهر،أنت"
+        },
+        {
+          "index": 16,
+          "text": "يا"
+        },
+        {
+          "index": 17,
+          "text": "فراس"
+        },
+        {
+          "index": 18,
+          "text": "النهر",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 19,
+          "text": "ألاترين"
+        },
+        {
+          "index": 20,
+          "text": "أنك"
+        },
+        {
+          "index": 21,
+          "text": "دست"
+        },
+        {
+          "index": 22,
+          "text": "على"
+        },
+        {
+          "index": 23,
+          "text": "قدمي",
+          "trailingPunct": " ؟"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Hippo apologised to Rabbit, \"I'm so sorry. I didn't see you. Please forgive me!\" But Rabbit wouldn't listen and he shouted at Hippo, \"You did that on purpose! Someday, you'll see! You're going to pay!\"",
+      "targetText": "اعتذرت فرس النهر، و قالت أنا آسفة ياصديقي ،فأنا لم أرك أرجوك سامحني لكن الأرنب لم يسمع كلامها و صرخ بها أنت قصدت هذا وستدفعين الثمن!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "اعتذرت"
+        },
+        {
+          "index": 1,
+          "text": "فرس"
+        },
+        {
+          "index": 2,
+          "text": "النهر",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "و"
+        },
+        {
+          "index": 4,
+          "text": "قالت"
+        },
+        {
+          "index": 5,
+          "text": "أنا"
+        },
+        {
+          "index": 6,
+          "text": "آسفة"
+        },
+        {
+          "index": 7,
+          "text": "ياصديقي"
+        },
+        {
+          "index": 8,
+          "text": "فأنا",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 9,
+          "text": "لم"
+        },
+        {
+          "index": 10,
+          "text": "أرك"
+        },
+        {
+          "index": 11,
+          "text": "أرجوك"
+        },
+        {
+          "index": 12,
+          "text": "سامحني"
+        },
+        {
+          "index": 13,
+          "text": "لكن"
+        },
+        {
+          "index": 14,
+          "text": "الأرنب"
+        },
+        {
+          "index": 15,
+          "text": "لم"
+        },
+        {
+          "index": 16,
+          "text": "يسمع"
+        },
+        {
+          "index": 17,
+          "text": "كلامها"
+        },
+        {
+          "index": 18,
+          "text": "و"
+        },
+        {
+          "index": 19,
+          "text": "صرخ"
+        },
+        {
+          "index": 20,
+          "text": "بها"
+        },
+        {
+          "index": 21,
+          "text": "أنت"
+        },
+        {
+          "index": 22,
+          "text": "قصدت"
+        },
+        {
+          "index": 23,
+          "text": "هذا"
+        },
+        {
+          "index": 24,
+          "text": "وستدفعين"
+        },
+        {
+          "index": 25,
+          "text": "الثمن",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Rabbit went to find Fire and said, \"Go, burn Hippo when she comes out of the water to eat grass. She stepped on me!\" Fire answered, \"No problem, Rabbit, my friend. I'll do just what you ask.\"",
+      "targetText": "ذهب الأرنب ليبحث عن الناروقال اذهبي واحرقي فرس النهر عندما تأتي إلى الماء لتأكل العشب لأنها داست علي ،أجابتها النارسأفعل ماطلبت مني يا صديقي",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ذهب"
+        },
+        {
+          "index": 1,
+          "text": "الأرنب"
+        },
+        {
+          "index": 2,
+          "text": "ليبحث"
+        },
+        {
+          "index": 3,
+          "text": "عن"
+        },
+        {
+          "index": 4,
+          "text": "الناروقال"
+        },
+        {
+          "index": 5,
+          "text": "اذهبي"
+        },
+        {
+          "index": 6,
+          "text": "واحرقي"
+        },
+        {
+          "index": 7,
+          "text": "فرس"
+        },
+        {
+          "index": 8,
+          "text": "النهر"
+        },
+        {
+          "index": 9,
+          "text": "عندما"
+        },
+        {
+          "index": 10,
+          "text": "تأتي"
+        },
+        {
+          "index": 11,
+          "text": "إلى"
+        },
+        {
+          "index": 12,
+          "text": "الماء"
+        },
+        {
+          "index": 13,
+          "text": "لتأكل"
+        },
+        {
+          "index": 14,
+          "text": "العشب"
+        },
+        {
+          "index": 15,
+          "text": "لأنها"
+        },
+        {
+          "index": 16,
+          "text": "داست"
+        },
+        {
+          "index": 17,
+          "text": "علي"
+        },
+        {
+          "index": 18,
+          "text": "أجابتها",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 19,
+          "text": "النارسأفعل"
+        },
+        {
+          "index": 20,
+          "text": "ماطلبت"
+        },
+        {
+          "index": 21,
+          "text": "مني"
+        },
+        {
+          "index": 22,
+          "text": "يا"
+        },
+        {
+          "index": 23,
+          "text": "صديقي"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Later, Hippo was eating grass far from the river when, \"Whoosh!\" Fire burst into flame. The flames began to burn Hippo's hair.",
+      "targetText": "وبعد ذلك بينما كانت فرس النهر تأكل العشب اندلعت النيران و بداتء بحرق شعر فرس النهر",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وبعد"
+        },
+        {
+          "index": 1,
+          "text": "ذلك"
+        },
+        {
+          "index": 2,
+          "text": "بينما"
+        },
+        {
+          "index": 3,
+          "text": "كانت"
+        },
+        {
+          "index": 4,
+          "text": "فرس"
+        },
+        {
+          "index": 5,
+          "text": "النهر"
+        },
+        {
+          "index": 6,
+          "text": "تأكل"
+        },
+        {
+          "index": 7,
+          "text": "العشب"
+        },
+        {
+          "index": 8,
+          "text": "اندلعت"
+        },
+        {
+          "index": 9,
+          "text": "النيران"
+        },
+        {
+          "index": 10,
+          "text": "و"
+        },
+        {
+          "index": 11,
+          "text": "بداتء"
+        },
+        {
+          "index": 12,
+          "text": "بحرق"
+        },
+        {
+          "index": 13,
+          "text": "شعر"
+        },
+        {
+          "index": 14,
+          "text": "فرس"
+        },
+        {
+          "index": 15,
+          "text": "النهر"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Hippo started to cry and ran for the water. All her hair was burned off by the fire. Hippo kept crying, \"My hair has burned in the fire! My hair is all gone! My beautiful hair!\"",
+      "targetText": "بدأت فرس النهر بالبكاء ثم ركضت إلى الماء لقد حرقت النار كل شعرها ظلت فرس النهر تبكي لقد احترق كل شعري بالنار، لقد أحرقت كل شعري! ذهب كل شعري ! شعري الجميل ، شعري الجميل!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بدأت"
+        },
+        {
+          "index": 1,
+          "text": "فرس"
+        },
+        {
+          "index": 2,
+          "text": "النهر"
+        },
+        {
+          "index": 3,
+          "text": "بالبكاء"
+        },
+        {
+          "index": 4,
+          "text": "ثم"
+        },
+        {
+          "index": 5,
+          "text": "ركضت"
+        },
+        {
+          "index": 6,
+          "text": "إلى"
+        },
+        {
+          "index": 7,
+          "text": "الماء"
+        },
+        {
+          "index": 8,
+          "text": "لقد"
+        },
+        {
+          "index": 9,
+          "text": "حرقت"
+        },
+        {
+          "index": 10,
+          "text": "النار"
+        },
+        {
+          "index": 11,
+          "text": "كل"
+        },
+        {
+          "index": 12,
+          "text": "شعرها"
+        },
+        {
+          "index": 13,
+          "text": "ظلت"
+        },
+        {
+          "index": 14,
+          "text": "فرس"
+        },
+        {
+          "index": 15,
+          "text": "النهر"
+        },
+        {
+          "index": 16,
+          "text": "تبكي"
+        },
+        {
+          "index": 17,
+          "text": "لقد"
+        },
+        {
+          "index": 18,
+          "text": "احترق"
+        },
+        {
+          "index": 19,
+          "text": "كل"
+        },
+        {
+          "index": 20,
+          "text": "شعري"
+        },
+        {
+          "index": 21,
+          "text": "بالنار",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 22,
+          "text": "لقد"
+        },
+        {
+          "index": 23,
+          "text": "أحرقت"
+        },
+        {
+          "index": 24,
+          "text": "كل"
+        },
+        {
+          "index": 25,
+          "text": "شعري",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 26,
+          "text": "ذهب"
+        },
+        {
+          "index": 27,
+          "text": "كل"
+        },
+        {
+          "index": 28,
+          "text": "شعري",
+          "trailingPunct": " !"
+        },
+        {
+          "index": 29,
+          "text": "شعري"
+        },
+        {
+          "index": 30,
+          "text": "الجميل",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 31,
+          "text": "شعري"
+        },
+        {
+          "index": 32,
+          "text": "الجميل",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Rabbit was happy that Hippo's hair was burned. And to this day, for fear of fire, the hippo never goes far from the water.",
+      "targetText": "فرح الأرنب أن شعر فرس النهر قد احترق. وحتى يومنا هذا، وخوفا من النار، لا تبتعد فرس النهر عن الماء أبدا.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "فرح"
+        },
+        {
+          "index": 1,
+          "text": "الأرنب"
+        },
+        {
+          "index": 2,
+          "text": "أن"
+        },
+        {
+          "index": 3,
+          "text": "شعر"
+        },
+        {
+          "index": 4,
+          "text": "فرس"
+        },
+        {
+          "index": 5,
+          "text": "النهر"
+        },
+        {
+          "index": 6,
+          "text": "قد"
+        },
+        {
+          "index": 7,
+          "text": "احترق",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "وحتى"
+        },
+        {
+          "index": 9,
+          "text": "يومنا"
+        },
+        {
+          "index": 10,
+          "text": "هذا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 11,
+          "text": "وخوفا"
+        },
+        {
+          "index": 12,
+          "text": "من"
+        },
+        {
+          "index": 13,
+          "text": "النار",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 14,
+          "text": "لا"
+        },
+        {
+          "index": 15,
+          "text": "تبتعد"
+        },
+        {
+          "index": 16,
+          "text": "فرس"
+        },
+        {
+          "index": 17,
+          "text": "النهر"
+        },
+        {
+          "index": 18,
+          "text": "عن"
+        },
+        {
+          "index": 19,
+          "text": "الماء"
+        },
+        {
+          "index": 20,
+          "text": "أبدا",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 166,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

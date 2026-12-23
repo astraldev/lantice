@@ -1,0 +1,548 @@
+{
+  "id": "fr-une-rencontre-au-cafe",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Une rencontre au café",
+  "sourceTitle": "Une rencontre au café",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Marie is seated at the bustling terrace of a café. She sips a fragrant coffee with cream and reads the newspaper.",
+      "targetText": "Marie est assise à la terrasse d'un café animé. Elle boit un café crème parfumé et lit le journal.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marie"
+        },
+        {
+          "index": 1,
+          "text": "est"
+        },
+        {
+          "index": 2,
+          "text": "assise"
+        },
+        {
+          "index": 3,
+          "text": "à"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "terrasse",
+          "gloss": "the terrace"
+        },
+        {
+          "index": 6,
+          "text": "un",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 7,
+          "text": "café"
+        },
+        {
+          "index": 8,
+          "text": "animé",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Elle"
+        },
+        {
+          "index": 10,
+          "text": "boit"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "café"
+        },
+        {
+          "index": 13,
+          "text": "crème"
+        },
+        {
+          "index": 14,
+          "text": "parfumé"
+        },
+        {
+          "index": 15,
+          "text": "et"
+        },
+        {
+          "index": 16,
+          "text": "lit"
+        },
+        {
+          "index": 17,
+          "text": "le"
+        },
+        {
+          "index": 18,
+          "text": "journal",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "A well-dressed man arrives and asks, \"Excuse me, is this seat free?\"",
+      "targetText": "Un homme élégant arrive et demande : « Excusez-moi, cette place est libre ? »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Un"
+        },
+        {
+          "index": 1,
+          "text": "homme"
+        },
+        {
+          "index": 2,
+          "text": "élégant"
+        },
+        {
+          "index": 3,
+          "text": "arrive"
+        },
+        {
+          "index": 4,
+          "text": "et"
+        },
+        {
+          "index": 5,
+          "text": "demande",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 6,
+          "text": "Excusez-moi",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "cette"
+        },
+        {
+          "index": 8,
+          "text": "place"
+        },
+        {
+          "index": 9,
+          "text": "est"
+        },
+        {
+          "index": 10,
+          "text": "libre",
+          "trailingPunct": " ? »"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"Yes, of course,\" Marie replies with a smile.",
+      "targetText": "« Oui, bien sûr », répond Marie avec un sourire.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Oui",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "bien"
+        },
+        {
+          "index": 2,
+          "text": "sûr",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 3,
+          "text": "répond"
+        },
+        {
+          "index": 4,
+          "text": "Marie"
+        },
+        {
+          "index": 5,
+          "text": "avec"
+        },
+        {
+          "index": 6,
+          "text": "un"
+        },
+        {
+          "index": 7,
+          "text": "sourire",
+          "trailingPunct": ".",
+          "gloss": "a smile"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The man sits down. His name is Thomas. Marie asks, “What do you do for a living?” “I’m a music teacher.”",
+      "targetText": "L'homme s'assoit. Il s'appelle Thomas. Marie demande : « Que faites-vous dans la vie ? » « Je suis professeur de musique. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "homme",
+          "leadingPunct": "L'"
+        },
+        {
+          "index": 1,
+          "text": "assoit",
+          "leadingPunct": "s'",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "Il"
+        },
+        {
+          "index": 3,
+          "text": "appelle",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 4,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Marie"
+        },
+        {
+          "index": 6,
+          "text": "demande",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 7,
+          "text": "Que",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 8,
+          "text": "faites-vous"
+        },
+        {
+          "index": 9,
+          "text": "dans"
+        },
+        {
+          "index": 10,
+          "text": "la"
+        },
+        {
+          "index": 11,
+          "text": "vie",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 12,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 13,
+          "text": "suis"
+        },
+        {
+          "index": 14,
+          "text": "professeur",
+          "gloss": "teacher"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "musique",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "“And you?” “I’m a photographer,” Marie replies. Thomas smiles. “That’s a wonderful profession!”",
+      "targetText": "« Et vous ? » « Je suis photographe », répond Marie. Thomas sourit. « C'est un beau métier ! »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Et",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "vous",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 2,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 3,
+          "text": "suis"
+        },
+        {
+          "index": 4,
+          "text": "photographe",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 5,
+          "text": "répond"
+        },
+        {
+          "index": 6,
+          "text": "Marie",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Thomas"
+        },
+        {
+          "index": 8,
+          "text": "sourit",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "est",
+          "leadingPunct": "« C'"
+        },
+        {
+          "index": 10,
+          "text": "un"
+        },
+        {
+          "index": 11,
+          "text": "beau"
+        },
+        {
+          "index": 12,
+          "text": "métier",
+          "gloss": "a profession",
+          "trailingPunct": " ! »"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "They chat about Paris, music, and travel. Time flies by.",
+      "targetText": "Ils parlent de Paris, de musique et de voyages. Le temps passe vite.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ils"
+        },
+        {
+          "index": 1,
+          "text": "parlent"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "Paris",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "musique"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "voyages",
+          "trailingPunct": ".",
+          "gloss": "travel / trips"
+        },
+        {
+          "index": 9,
+          "text": "Le"
+        },
+        {
+          "index": 10,
+          "text": "temps"
+        },
+        {
+          "index": 11,
+          "text": "passe"
+        },
+        {
+          "index": 12,
+          "text": "vite",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "“I have to go,” Marie says, “but it was very pleasant.”",
+      "targetText": "« Je dois partir, dit Marie, mais c'était très agréable. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "dois"
+        },
+        {
+          "index": 2,
+          "text": "partir",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "dit"
+        },
+        {
+          "index": 4,
+          "text": "Marie",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "mais"
+        },
+        {
+          "index": 6,
+          "text": "était",
+          "leadingPunct": "c'"
+        },
+        {
+          "index": 7,
+          "text": "très"
+        },
+        {
+          "index": 8,
+          "text": "agréable",
+          "trailingPunct": ". »",
+          "gloss": "pleasant"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "They exchange phone numbers. Marie leaves with a smile.",
+      "targetText": "Ils échangent leurs numéros de téléphone. Marie repart avec un sourire.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ils"
+        },
+        {
+          "index": 1,
+          "text": "échangent"
+        },
+        {
+          "index": 2,
+          "text": "leurs"
+        },
+        {
+          "index": 3,
+          "text": "numéros"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "téléphone",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Marie"
+        },
+        {
+          "index": 7,
+          "text": "repart"
+        },
+        {
+          "index": 8,
+          "text": "avec"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "sourire",
+          "trailingPunct": ".",
+          "gloss": "a smile"
+        }
+      ]
+    }
+  ],
+  "wordCount": 101,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/une-rencontre-au-cafe"
+  },
+  "summary": "Marie is sitting at the terrace of a café. She is drinking a coffee with cream and reading the newspaper.",
+  "readingMinutes": 3,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

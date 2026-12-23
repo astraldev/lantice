@@ -1,0 +1,619 @@
+{
+  "id": "ar-gasp-0089-khalai-talks-to-plants",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "خلاي تتحدث إلى النباتات",
+  "sourceTitle": "Khalai talks to plants",
+  "summary": "This is Khalai. She is seven years old. Her name means 'the good one' in her language, Lubukusu.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "This is Khalai. She is seven years old. Her name means 'the good one' in her language, Lubukusu.",
+      "targetText": "هذه خلاي عمرها سبع سنين معنى اسمها الشخص الجيد يدعا في لغتها لوبوكوزو",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "هذه"
+        },
+        {
+          "index": 1,
+          "text": "خلاي"
+        },
+        {
+          "index": 2,
+          "text": "عمرها"
+        },
+        {
+          "index": 3,
+          "text": "سبع"
+        },
+        {
+          "index": 4,
+          "text": "سنين"
+        },
+        {
+          "index": 5,
+          "text": "معنى"
+        },
+        {
+          "index": 6,
+          "text": "اسمها"
+        },
+        {
+          "index": 7,
+          "text": "الشخص"
+        },
+        {
+          "index": 8,
+          "text": "الجيد"
+        },
+        {
+          "index": 9,
+          "text": "يدعا"
+        },
+        {
+          "index": 10,
+          "text": "في"
+        },
+        {
+          "index": 11,
+          "text": "لغتها"
+        },
+        {
+          "index": 12,
+          "text": "لوبوكوزو"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Khalai wakes up and talks to the orange tree. \"Please orange tree, grow big and give us lots of ripe oranges.\"",
+      "targetText": "تستيقظ خلاي كل صباح و تقول لشجرة البرتقال: أرجوك يا شجرة البرتقال اكبري وأعطينا الكثير من البرتقال الطازج",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تستيقظ"
+        },
+        {
+          "index": 1,
+          "text": "خلاي"
+        },
+        {
+          "index": 2,
+          "text": "كل"
+        },
+        {
+          "index": 3,
+          "text": "صباح"
+        },
+        {
+          "index": 4,
+          "text": "و"
+        },
+        {
+          "index": 5,
+          "text": "تقول"
+        },
+        {
+          "index": 6,
+          "text": "لشجرة"
+        },
+        {
+          "index": 7,
+          "text": "البرتقال",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 8,
+          "text": "أرجوك"
+        },
+        {
+          "index": 9,
+          "text": "يا"
+        },
+        {
+          "index": 10,
+          "text": "شجرة"
+        },
+        {
+          "index": 11,
+          "text": "البرتقال"
+        },
+        {
+          "index": 12,
+          "text": "اكبري"
+        },
+        {
+          "index": 13,
+          "text": "وأعطينا"
+        },
+        {
+          "index": 14,
+          "text": "الكثير"
+        },
+        {
+          "index": 15,
+          "text": "من"
+        },
+        {
+          "index": 16,
+          "text": "البرتقال"
+        },
+        {
+          "index": 17,
+          "text": "الطازج"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Khalai walks to school. On the way she talks to the grass. \"Please grass, grow greener and don't dry up.\"",
+      "targetText": "تمشي خلاي إلى المدرسة ،وفي طريقها تتحدث مع الأعشاب أرجوك أيتها الأعشاب اكبري وابقي خضراء ولاتجف.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تمشي"
+        },
+        {
+          "index": 1,
+          "text": "خلاي"
+        },
+        {
+          "index": 2,
+          "text": "إلى"
+        },
+        {
+          "index": 3,
+          "text": "المدرسة"
+        },
+        {
+          "index": 4,
+          "text": "وفي",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 5,
+          "text": "طريقها"
+        },
+        {
+          "index": 6,
+          "text": "تتحدث"
+        },
+        {
+          "index": 7,
+          "text": "مع"
+        },
+        {
+          "index": 8,
+          "text": "الأعشاب"
+        },
+        {
+          "index": 9,
+          "text": "أرجوك"
+        },
+        {
+          "index": 10,
+          "text": "أيتها"
+        },
+        {
+          "index": 11,
+          "text": "الأعشاب"
+        },
+        {
+          "index": 12,
+          "text": "اكبري"
+        },
+        {
+          "index": 13,
+          "text": "وابقي"
+        },
+        {
+          "index": 14,
+          "text": "خضراء"
+        },
+        {
+          "index": 15,
+          "text": "ولاتجف",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Khalai passes wild flowers. \"Please flowers, keep blooming so I can put you in my hair.\"",
+      "targetText": "تمر خلاي أمام الأزهار البرية أرجوك أيتها الأزهار ابقي مزهرة لأستطيع أن أضعك فوق شعري",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تمر"
+        },
+        {
+          "index": 1,
+          "text": "خلاي"
+        },
+        {
+          "index": 2,
+          "text": "أمام"
+        },
+        {
+          "index": 3,
+          "text": "الأزهار"
+        },
+        {
+          "index": 4,
+          "text": "البرية"
+        },
+        {
+          "index": 5,
+          "text": "أرجوك"
+        },
+        {
+          "index": 6,
+          "text": "أيتها"
+        },
+        {
+          "index": 7,
+          "text": "الأزهار"
+        },
+        {
+          "index": 8,
+          "text": "ابقي"
+        },
+        {
+          "index": 9,
+          "text": "مزهرة"
+        },
+        {
+          "index": 10,
+          "text": "لأستطيع"
+        },
+        {
+          "index": 11,
+          "text": "أن"
+        },
+        {
+          "index": 12,
+          "text": "أضعك"
+        },
+        {
+          "index": 13,
+          "text": "فوق"
+        },
+        {
+          "index": 14,
+          "text": "شعري"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "At school, Khalai talks to the tree in the middle of the compound. \"Please tree, put out big branches so we can read under your shade.\"",
+      "targetText": "في المدرسة تتحدث مع الشجرة التي في منتصف المبنى أرجوكي أيتها الشجرة مدي أغصانك الكبيرة لنستطيع القراءة تحت ظلك.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "المدرسة"
+        },
+        {
+          "index": 2,
+          "text": "تتحدث"
+        },
+        {
+          "index": 3,
+          "text": "مع"
+        },
+        {
+          "index": 4,
+          "text": "الشجرة"
+        },
+        {
+          "index": 5,
+          "text": "التي"
+        },
+        {
+          "index": 6,
+          "text": "في"
+        },
+        {
+          "index": 7,
+          "text": "منتصف"
+        },
+        {
+          "index": 8,
+          "text": "المبنى"
+        },
+        {
+          "index": 9,
+          "text": "أرجوكي"
+        },
+        {
+          "index": 10,
+          "text": "أيتها"
+        },
+        {
+          "index": 11,
+          "text": "الشجرة"
+        },
+        {
+          "index": 12,
+          "text": "مدي"
+        },
+        {
+          "index": 13,
+          "text": "أغصانك"
+        },
+        {
+          "index": 14,
+          "text": "الكبيرة"
+        },
+        {
+          "index": 15,
+          "text": "لنستطيع"
+        },
+        {
+          "index": 16,
+          "text": "القراءة"
+        },
+        {
+          "index": 17,
+          "text": "تحت"
+        },
+        {
+          "index": 18,
+          "text": "ظلك",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Khalai talks to the hedge around her school. \"Please grow strong and stop bad people from coming in.\"",
+      "targetText": "تتحدث خلاي مع الشجيرات الصغيرة أرجوك اكبري وكوني قوية لتمنعي الأشخاص السيئين من الدخول.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تتحدث"
+        },
+        {
+          "index": 1,
+          "text": "خلاي"
+        },
+        {
+          "index": 2,
+          "text": "مع"
+        },
+        {
+          "index": 3,
+          "text": "الشجيرات"
+        },
+        {
+          "index": 4,
+          "text": "الصغيرة"
+        },
+        {
+          "index": 5,
+          "text": "أرجوك"
+        },
+        {
+          "index": 6,
+          "text": "اكبري"
+        },
+        {
+          "index": 7,
+          "text": "وكوني"
+        },
+        {
+          "index": 8,
+          "text": "قوية"
+        },
+        {
+          "index": 9,
+          "text": "لتمنعي"
+        },
+        {
+          "index": 10,
+          "text": "الأشخاص"
+        },
+        {
+          "index": 11,
+          "text": "السيئين"
+        },
+        {
+          "index": 12,
+          "text": "من"
+        },
+        {
+          "index": 13,
+          "text": "الدخول",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "When Khalai returns home from school, she visits the orange tree. \"Are your oranges ripe yet?\" asks Khalai.",
+      "targetText": "عندما تعود خلاي إلى البيت ،تزور شجرة البرتقال ، وتسألها ألم يصبح برتقالك طازجا بعد؟",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "تعود"
+        },
+        {
+          "index": 2,
+          "text": "خلاي"
+        },
+        {
+          "index": 3,
+          "text": "إلى"
+        },
+        {
+          "index": 4,
+          "text": "البيت"
+        },
+        {
+          "index": 5,
+          "text": "تزور",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "شجرة"
+        },
+        {
+          "index": 7,
+          "text": "البرتقال",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 8,
+          "text": "وتسألها"
+        },
+        {
+          "index": 9,
+          "text": "ألم"
+        },
+        {
+          "index": 10,
+          "text": "يصبح"
+        },
+        {
+          "index": 11,
+          "text": "برتقالك"
+        },
+        {
+          "index": 12,
+          "text": "طازجا"
+        },
+        {
+          "index": 13,
+          "text": "بعد",
+          "trailingPunct": "؟"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"The oranges are still green,\" sighs Khalai. \"I will see you tomorrow orange tree,\" says Khalai. \"Perhaps then you will have a ripe orange for me!\"",
+      "targetText": "تتنهد خلاي :البرتقال بقي أخضرا ثم تقول: سوف أراك يا شجرة البرتقال غدا بعدها ربما سيكون لديك برتقالا طازجا لي",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تتنهد"
+        },
+        {
+          "index": 1,
+          "text": "خلاي"
+        },
+        {
+          "index": 2,
+          "text": "البرتقال",
+          "leadingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "بقي"
+        },
+        {
+          "index": 4,
+          "text": "أخضرا"
+        },
+        {
+          "index": 5,
+          "text": "ثم"
+        },
+        {
+          "index": 6,
+          "text": "تقول",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "سوف"
+        },
+        {
+          "index": 8,
+          "text": "أراك"
+        },
+        {
+          "index": 9,
+          "text": "يا"
+        },
+        {
+          "index": 10,
+          "text": "شجرة"
+        },
+        {
+          "index": 11,
+          "text": "البرتقال"
+        },
+        {
+          "index": 12,
+          "text": "غدا"
+        },
+        {
+          "index": 13,
+          "text": "بعدها"
+        },
+        {
+          "index": 14,
+          "text": "ربما"
+        },
+        {
+          "index": 15,
+          "text": "سيكون"
+        },
+        {
+          "index": 16,
+          "text": "لديك"
+        },
+        {
+          "index": 17,
+          "text": "برتقالا"
+        },
+        {
+          "index": 18,
+          "text": "طازجا"
+        },
+        {
+          "index": 19,
+          "text": "لي"
+        }
+      ]
+    }
+  ],
+  "wordCount": 129,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

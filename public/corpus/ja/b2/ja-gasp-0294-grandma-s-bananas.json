@@ -1,0 +1,3398 @@
+{
+  "id": "ja-gasp-0294-grandma-s-bananas",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "おばあちゃんのバナナ",
+  "sourceTitle": "Grandma's bananas",
+  "summary": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
+  "readingMinutes": 4,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
+      "targetText": "おばあちゃんの庭はとても素敵なの。モロコシやキビ、キャッサバなどでいっぱい。でもね、その中でも特にバナナが最高なのよ。おばあちゃんにはたくさんの孫がいるけれど、私がおばあちゃんの一番のお気に入りだということを私はひそかに知っているの。だっておばあちゃんはよく私を家に呼ぶから。そしておばあちゃんは小さな秘密を私に話してくれるのよ。でもね、教えてくれないひとつの秘密があったの。それはどこに熟したバナナがあるかということ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お"
+        },
+        {
+          "index": 1,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 2,
+          "text": "の"
+        },
+        {
+          "index": 3,
+          "text": "庭"
+        },
+        {
+          "index": 4,
+          "text": "は"
+        },
+        {
+          "index": 5,
+          "text": "とても"
+        },
+        {
+          "index": 6,
+          "text": "素敵"
+        },
+        {
+          "index": 7,
+          "text": "な"
+        },
+        {
+          "index": 8,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 9,
+          "text": "モロコシ"
+        },
+        {
+          "index": 10,
+          "text": "や"
+        },
+        {
+          "index": 11,
+          "text": "キビ",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 12,
+          "text": "キャッ"
+        },
+        {
+          "index": 13,
+          "text": "サバ"
+        },
+        {
+          "index": 14,
+          "text": "など"
+        },
+        {
+          "index": 15,
+          "text": "で"
+        },
+        {
+          "index": 16,
+          "text": "いっぱい",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 17,
+          "text": "でも"
+        },
+        {
+          "index": 18,
+          "text": "ね",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 19,
+          "text": "その"
+        },
+        {
+          "index": 20,
+          "text": "中でも"
+        },
+        {
+          "index": 21,
+          "text": "特に"
+        },
+        {
+          "index": 22,
+          "text": "バナナ"
+        },
+        {
+          "index": 23,
+          "text": "が"
+        },
+        {
+          "index": 24,
+          "text": "最高"
+        },
+        {
+          "index": 25,
+          "text": "な"
+        },
+        {
+          "index": 26,
+          "text": "の"
+        },
+        {
+          "index": 27,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 28,
+          "text": "お"
+        },
+        {
+          "index": 29,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 30,
+          "text": "に"
+        },
+        {
+          "index": 31,
+          "text": "は"
+        },
+        {
+          "index": 32,
+          "text": "たくさん"
+        },
+        {
+          "index": 33,
+          "text": "の"
+        },
+        {
+          "index": 34,
+          "text": "孫"
+        },
+        {
+          "index": 35,
+          "text": "が"
+        },
+        {
+          "index": 36,
+          "text": "いる"
+        },
+        {
+          "index": 37,
+          "text": "けれど",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 38,
+          "text": "私"
+        },
+        {
+          "index": 39,
+          "text": "が"
+        },
+        {
+          "index": 40,
+          "text": "お"
+        },
+        {
+          "index": 41,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 42,
+          "text": "の"
+        },
+        {
+          "index": 43,
+          "text": "一番"
+        },
+        {
+          "index": 44,
+          "text": "の"
+        },
+        {
+          "index": 45,
+          "text": "お気に入り"
+        },
+        {
+          "index": 46,
+          "text": "だ"
+        },
+        {
+          "index": 47,
+          "text": "という"
+        },
+        {
+          "index": 48,
+          "text": "こと"
+        },
+        {
+          "index": 49,
+          "text": "を"
+        },
+        {
+          "index": 50,
+          "text": "私"
+        },
+        {
+          "index": 51,
+          "text": "は"
+        },
+        {
+          "index": 52,
+          "text": "ひそか"
+        },
+        {
+          "index": 53,
+          "text": "に"
+        },
+        {
+          "index": 54,
+          "text": "知"
+        },
+        {
+          "index": 55,
+          "text": "って"
+        },
+        {
+          "index": 56,
+          "text": "いる"
+        },
+        {
+          "index": 57,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 58,
+          "text": "だって"
+        },
+        {
+          "index": 59,
+          "text": "お"
+        },
+        {
+          "index": 60,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 61,
+          "text": "は"
+        },
+        {
+          "index": 62,
+          "text": "よく"
+        },
+        {
+          "index": 63,
+          "text": "私"
+        },
+        {
+          "index": 64,
+          "text": "を"
+        },
+        {
+          "index": 65,
+          "text": "家"
+        },
+        {
+          "index": 66,
+          "text": "に"
+        },
+        {
+          "index": 67,
+          "text": "呼ぶ"
+        },
+        {
+          "index": 68,
+          "text": "から",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 69,
+          "text": "そして"
+        },
+        {
+          "index": 70,
+          "text": "お"
+        },
+        {
+          "index": 71,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 72,
+          "text": "は"
+        },
+        {
+          "index": 73,
+          "text": "小さな"
+        },
+        {
+          "index": 74,
+          "text": "秘密"
+        },
+        {
+          "index": 75,
+          "text": "を"
+        },
+        {
+          "index": 76,
+          "text": "私"
+        },
+        {
+          "index": 77,
+          "text": "に"
+        },
+        {
+          "index": 78,
+          "text": "話"
+        },
+        {
+          "index": 79,
+          "text": "し"
+        },
+        {
+          "index": 80,
+          "text": "て"
+        },
+        {
+          "index": 81,
+          "text": "くれる"
+        },
+        {
+          "index": 82,
+          "text": "の"
+        },
+        {
+          "index": 83,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 84,
+          "text": "でも"
+        },
+        {
+          "index": 85,
+          "text": "ね",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 86,
+          "text": "教え"
+        },
+        {
+          "index": 87,
+          "text": "てく"
+        },
+        {
+          "index": 88,
+          "text": "れ"
+        },
+        {
+          "index": 89,
+          "text": "ない"
+        },
+        {
+          "index": 90,
+          "text": "ひとつ"
+        },
+        {
+          "index": 91,
+          "text": "の"
+        },
+        {
+          "index": 92,
+          "text": "秘密"
+        },
+        {
+          "index": 93,
+          "text": "が"
+        },
+        {
+          "index": 94,
+          "text": "あっ"
+        },
+        {
+          "index": 95,
+          "text": "た"
+        },
+        {
+          "index": 96,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 97,
+          "text": "それ"
+        },
+        {
+          "index": 98,
+          "text": "は"
+        },
+        {
+          "index": 99,
+          "text": "どこ"
+        },
+        {
+          "index": 100,
+          "text": "に"
+        },
+        {
+          "index": 101,
+          "text": "熟"
+        },
+        {
+          "index": 102,
+          "text": "した"
+        },
+        {
+          "index": 103,
+          "text": "バナナ"
+        },
+        {
+          "index": 104,
+          "text": "が"
+        },
+        {
+          "index": 105,
+          "text": "ある"
+        },
+        {
+          "index": 106,
+          "text": "か"
+        },
+        {
+          "index": 107,
+          "text": "という"
+        },
+        {
+          "index": 108,
+          "text": "こと",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One day I saw a big straw basket placed in the sun outside Grandma's house. When I asked what it was for, the only answer I got was, \"It's my magic basket.\" Next to the basket, there were several banana leaves that Grandma turned from time to time. I was curious. \"What are the leaves for, Grandma?\" I asked. The only answer I got was, \"They are my magic leaves.\"",
+      "targetText": "ある日、大きなわらのカゴがおばあさんの家の外の日なたにおいてあるのを見たの。でも「これは何に使うの？」と聞いても、「これは私の魔法のカゴよ。」というだけ。カゴの横にあばあさんが時々ひっくり返す何枚かのバナナの葉っぱがあったから、すごく気になって「この葉っぱは何のためのもの？」と聞いたけど、やっぱり「魔法の葉っぱよ。」というだけ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ある"
+        },
+        {
+          "index": 1,
+          "text": "日",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "大きな"
+        },
+        {
+          "index": 3,
+          "text": "わら"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "カゴ"
+        },
+        {
+          "index": 6,
+          "text": "が"
+        },
+        {
+          "index": 7,
+          "text": "おばあさん"
+        },
+        {
+          "index": 8,
+          "text": "の"
+        },
+        {
+          "index": 9,
+          "text": "家"
+        },
+        {
+          "index": 10,
+          "text": "の"
+        },
+        {
+          "index": 11,
+          "text": "外"
+        },
+        {
+          "index": 12,
+          "text": "の"
+        },
+        {
+          "index": 13,
+          "text": "日"
+        },
+        {
+          "index": 14,
+          "text": "な"
+        },
+        {
+          "index": 15,
+          "text": "た"
+        },
+        {
+          "index": 16,
+          "text": "において"
+        },
+        {
+          "index": 17,
+          "text": "ある"
+        },
+        {
+          "index": 18,
+          "text": "の"
+        },
+        {
+          "index": 19,
+          "text": "を"
+        },
+        {
+          "index": 20,
+          "text": "見"
+        },
+        {
+          "index": 21,
+          "text": "た"
+        },
+        {
+          "index": 22,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 23,
+          "text": "でも"
+        },
+        {
+          "index": 24,
+          "text": "これ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 25,
+          "text": "は"
+        },
+        {
+          "index": 26,
+          "text": "何"
+        },
+        {
+          "index": 27,
+          "text": "に"
+        },
+        {
+          "index": 28,
+          "text": "使う"
+        },
+        {
+          "index": 29,
+          "text": "の",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 30,
+          "text": "と"
+        },
+        {
+          "index": 31,
+          "text": "聞"
+        },
+        {
+          "index": 32,
+          "text": "い"
+        },
+        {
+          "index": 33,
+          "text": "て"
+        },
+        {
+          "index": 34,
+          "text": "も",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 35,
+          "text": "これ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 36,
+          "text": "は"
+        },
+        {
+          "index": 37,
+          "text": "私"
+        },
+        {
+          "index": 38,
+          "text": "の"
+        },
+        {
+          "index": 39,
+          "text": "魔法"
+        },
+        {
+          "index": 40,
+          "text": "の"
+        },
+        {
+          "index": 41,
+          "text": "カゴ"
+        },
+        {
+          "index": 42,
+          "text": "よ",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 43,
+          "text": "という"
+        },
+        {
+          "index": 44,
+          "text": "だけ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 45,
+          "text": "カゴ"
+        },
+        {
+          "index": 46,
+          "text": "の"
+        },
+        {
+          "index": 47,
+          "text": "横"
+        },
+        {
+          "index": 48,
+          "text": "に"
+        },
+        {
+          "index": 49,
+          "text": "あ"
+        },
+        {
+          "index": 50,
+          "text": "ばあさん"
+        },
+        {
+          "index": 51,
+          "text": "が"
+        },
+        {
+          "index": 52,
+          "text": "時々"
+        },
+        {
+          "index": 53,
+          "text": "ひっくり返す"
+        },
+        {
+          "index": 54,
+          "text": "何"
+        },
+        {
+          "index": 55,
+          "text": "枚"
+        },
+        {
+          "index": 56,
+          "text": "か"
+        },
+        {
+          "index": 57,
+          "text": "の"
+        },
+        {
+          "index": 58,
+          "text": "バナナ"
+        },
+        {
+          "index": 59,
+          "text": "の"
+        },
+        {
+          "index": 60,
+          "text": "葉っぱ"
+        },
+        {
+          "index": 61,
+          "text": "が"
+        },
+        {
+          "index": 62,
+          "text": "あっ"
+        },
+        {
+          "index": 63,
+          "text": "た"
+        },
+        {
+          "index": 64,
+          "text": "から",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 65,
+          "text": "す"
+        },
+        {
+          "index": 66,
+          "text": "ごく"
+        },
+        {
+          "index": 67,
+          "text": "気"
+        },
+        {
+          "index": 68,
+          "text": "に"
+        },
+        {
+          "index": 69,
+          "text": "な"
+        },
+        {
+          "index": 70,
+          "text": "って"
+        },
+        {
+          "index": 71,
+          "text": "この",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 72,
+          "text": "葉っぱ"
+        },
+        {
+          "index": 73,
+          "text": "は"
+        },
+        {
+          "index": 74,
+          "text": "何"
+        },
+        {
+          "index": 75,
+          "text": "の"
+        },
+        {
+          "index": 76,
+          "text": "ため"
+        },
+        {
+          "index": 77,
+          "text": "の"
+        },
+        {
+          "index": 78,
+          "text": "もの",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 79,
+          "text": "と"
+        },
+        {
+          "index": 80,
+          "text": "聞"
+        },
+        {
+          "index": 81,
+          "text": "い"
+        },
+        {
+          "index": 82,
+          "text": "た"
+        },
+        {
+          "index": 83,
+          "text": "けど",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 84,
+          "text": "やっぱり"
+        },
+        {
+          "index": 85,
+          "text": "魔法",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 86,
+          "text": "の"
+        },
+        {
+          "index": 87,
+          "text": "葉っぱ"
+        },
+        {
+          "index": 88,
+          "text": "よ",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 89,
+          "text": "という"
+        },
+        {
+          "index": 90,
+          "text": "だけ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "It was so interesting watching Grandma, the bananas, the banana leaves and the big straw basket. But Grandma sent me off to my mother on an errand. \"Grandma, please, let me watch as you prepare...\" \"Don't be stubborn, child, do as you are told,\" she insisted. I took off running.",
+      "targetText": "おばあちゃんの行動、バナナとバナナの葉っぱ、大きなわらのカゴを見ることはとても楽しかった。でも、おばあちゃんはいつも私にお母さんのところに行く用事を頼むの。「おばあちゃん、用意をしているところを見せて！」そう言っても「聞き分けが悪くてはだめよ。言うことを聞きなさい。」と言ってどうしても見せてくれなかった。だから、私は走り去ったの。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お"
+        },
+        {
+          "index": 1,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 2,
+          "text": "の"
+        },
+        {
+          "index": 3,
+          "text": "行動",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 4,
+          "text": "バナナ"
+        },
+        {
+          "index": 5,
+          "text": "と"
+        },
+        {
+          "index": 6,
+          "text": "バナナ"
+        },
+        {
+          "index": 7,
+          "text": "の"
+        },
+        {
+          "index": 8,
+          "text": "葉っぱ",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 9,
+          "text": "大きな"
+        },
+        {
+          "index": 10,
+          "text": "わら"
+        },
+        {
+          "index": 11,
+          "text": "の"
+        },
+        {
+          "index": 12,
+          "text": "カゴ"
+        },
+        {
+          "index": 13,
+          "text": "を"
+        },
+        {
+          "index": 14,
+          "text": "見る"
+        },
+        {
+          "index": 15,
+          "text": "こと"
+        },
+        {
+          "index": 16,
+          "text": "は"
+        },
+        {
+          "index": 17,
+          "text": "とても"
+        },
+        {
+          "index": 18,
+          "text": "楽"
+        },
+        {
+          "index": 19,
+          "text": "しかった",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 20,
+          "text": "でも",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 21,
+          "text": "お"
+        },
+        {
+          "index": 22,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 23,
+          "text": "は"
+        },
+        {
+          "index": 24,
+          "text": "いつも"
+        },
+        {
+          "index": 25,
+          "text": "私"
+        },
+        {
+          "index": 26,
+          "text": "に"
+        },
+        {
+          "index": 27,
+          "text": "お母さん"
+        },
+        {
+          "index": 28,
+          "text": "の"
+        },
+        {
+          "index": 29,
+          "text": "ところ"
+        },
+        {
+          "index": 30,
+          "text": "に"
+        },
+        {
+          "index": 31,
+          "text": "行く"
+        },
+        {
+          "index": 32,
+          "text": "用事"
+        },
+        {
+          "index": 33,
+          "text": "を"
+        },
+        {
+          "index": 34,
+          "text": "頼む"
+        },
+        {
+          "index": 35,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 36,
+          "text": "お",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 37,
+          "text": "ばあちゃん",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 38,
+          "text": "用意"
+        },
+        {
+          "index": 39,
+          "text": "を"
+        },
+        {
+          "index": 40,
+          "text": "し"
+        },
+        {
+          "index": 41,
+          "text": "て"
+        },
+        {
+          "index": 42,
+          "text": "いる"
+        },
+        {
+          "index": 43,
+          "text": "ところ"
+        },
+        {
+          "index": 44,
+          "text": "を"
+        },
+        {
+          "index": 45,
+          "text": "見"
+        },
+        {
+          "index": 46,
+          "text": "せ"
+        },
+        {
+          "index": 47,
+          "text": "て",
+          "trailingPunct": "！」"
+        },
+        {
+          "index": 48,
+          "text": "そう"
+        },
+        {
+          "index": 49,
+          "text": "言"
+        },
+        {
+          "index": 50,
+          "text": "って"
+        },
+        {
+          "index": 51,
+          "text": "も"
+        },
+        {
+          "index": 52,
+          "text": "聞き分け",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 53,
+          "text": "が"
+        },
+        {
+          "index": 54,
+          "text": "悪"
+        },
+        {
+          "index": 55,
+          "text": "く"
+        },
+        {
+          "index": 56,
+          "text": "て"
+        },
+        {
+          "index": 57,
+          "text": "は"
+        },
+        {
+          "index": 58,
+          "text": "だめ"
+        },
+        {
+          "index": 59,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 60,
+          "text": "言う"
+        },
+        {
+          "index": 61,
+          "text": "こと"
+        },
+        {
+          "index": 62,
+          "text": "を"
+        },
+        {
+          "index": 63,
+          "text": "聞"
+        },
+        {
+          "index": 64,
+          "text": "き"
+        },
+        {
+          "index": 65,
+          "text": "な"
+        },
+        {
+          "index": 66,
+          "text": "さい",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 67,
+          "text": "と"
+        },
+        {
+          "index": 68,
+          "text": "言"
+        },
+        {
+          "index": 69,
+          "text": "って"
+        },
+        {
+          "index": 70,
+          "text": "どうしても"
+        },
+        {
+          "index": 71,
+          "text": "見"
+        },
+        {
+          "index": 72,
+          "text": "せ"
+        },
+        {
+          "index": 73,
+          "text": "てく"
+        },
+        {
+          "index": 74,
+          "text": "れ"
+        },
+        {
+          "index": 75,
+          "text": "なかった",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 76,
+          "text": "だから",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 77,
+          "text": "私"
+        },
+        {
+          "index": 78,
+          "text": "は"
+        },
+        {
+          "index": 79,
+          "text": "走り"
+        },
+        {
+          "index": 80,
+          "text": "去った"
+        },
+        {
+          "index": 81,
+          "text": "の",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas. \"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\" It was so disappointing!",
+      "targetText": "私がお母さんのところから帰ってきたとき、おばあちゃんはまだ外にすわっていた。でもそこにはかごもバナナもなかったの。「おばあちゃん、かごはどこ？バナナはどこ？それと……」「それらはみんな魔法の場所にあるのよ。」と、いつものようにいうだけ。私はとてもがっかりした。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "私"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "お母さん"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "ところ"
+        },
+        {
+          "index": 5,
+          "text": "から"
+        },
+        {
+          "index": 6,
+          "text": "帰"
+        },
+        {
+          "index": 7,
+          "text": "って"
+        },
+        {
+          "index": 8,
+          "text": "きた"
+        },
+        {
+          "index": 9,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 10,
+          "text": "お"
+        },
+        {
+          "index": 11,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 12,
+          "text": "は"
+        },
+        {
+          "index": 13,
+          "text": "まだ"
+        },
+        {
+          "index": 14,
+          "text": "外"
+        },
+        {
+          "index": 15,
+          "text": "に"
+        },
+        {
+          "index": 16,
+          "text": "す"
+        },
+        {
+          "index": 17,
+          "text": "わっ"
+        },
+        {
+          "index": 18,
+          "text": "てい"
+        },
+        {
+          "index": 19,
+          "text": "た",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 20,
+          "text": "でも"
+        },
+        {
+          "index": 21,
+          "text": "そこ"
+        },
+        {
+          "index": 22,
+          "text": "に"
+        },
+        {
+          "index": 23,
+          "text": "は"
+        },
+        {
+          "index": 24,
+          "text": "かご"
+        },
+        {
+          "index": 25,
+          "text": "も"
+        },
+        {
+          "index": 26,
+          "text": "バナナ"
+        },
+        {
+          "index": 27,
+          "text": "も"
+        },
+        {
+          "index": 28,
+          "text": "なかった"
+        },
+        {
+          "index": 29,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 30,
+          "text": "お",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 31,
+          "text": "ばあちゃん",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 32,
+          "text": "かご"
+        },
+        {
+          "index": 33,
+          "text": "は"
+        },
+        {
+          "index": 34,
+          "text": "どこ",
+          "trailingPunct": "？"
+        },
+        {
+          "index": 35,
+          "text": "バナナ"
+        },
+        {
+          "index": 36,
+          "text": "は"
+        },
+        {
+          "index": 37,
+          "text": "どこ",
+          "trailingPunct": "？"
+        },
+        {
+          "index": 38,
+          "text": "それと",
+          "trailingPunct": "……」"
+        },
+        {
+          "index": 39,
+          "text": "それら",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 40,
+          "text": "は"
+        },
+        {
+          "index": 41,
+          "text": "みんな"
+        },
+        {
+          "index": 42,
+          "text": "魔法"
+        },
+        {
+          "index": 43,
+          "text": "の"
+        },
+        {
+          "index": 44,
+          "text": "場所"
+        },
+        {
+          "index": 45,
+          "text": "に"
+        },
+        {
+          "index": 46,
+          "text": "ある"
+        },
+        {
+          "index": 47,
+          "text": "の"
+        },
+        {
+          "index": 48,
+          "text": "よ",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 49,
+          "text": "と",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 50,
+          "text": "いつも"
+        },
+        {
+          "index": 51,
+          "text": "の"
+        },
+        {
+          "index": 52,
+          "text": "よう"
+        },
+        {
+          "index": 53,
+          "text": "に"
+        },
+        {
+          "index": 54,
+          "text": "いう"
+        },
+        {
+          "index": 55,
+          "text": "だけ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 56,
+          "text": "私"
+        },
+        {
+          "index": 57,
+          "text": "は"
+        },
+        {
+          "index": 58,
+          "text": "とても"
+        },
+        {
+          "index": 59,
+          "text": "がっかり"
+        },
+        {
+          "index": 60,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Two days later, Grandma sent me to fetch her walking stick from her bedroom. As soon as I opened the door, I was welcomed by the strong smell of ripening bananas. In the inner room was grandma's big magic straw basket. It was well hidden by an old blanket. I lifted it and sniffed that glorious smell.",
+      "targetText": "二日後、おばあちゃんは「杖を取ってきて」と私に頼んだからおばあちゃんの寝る部屋に行ったの。そしたらね、ドアを開けたとたん、熟したバナナの強い香りがいっぱいに広がったの。そして、奥の部屋には古い毛布で上手に隠してある、あの魔法の大きなわらのカゴがあったの。私は毛布をめくり、そのすばらしい香りをくんくん嗅いだわ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "二"
+        },
+        {
+          "index": 1,
+          "text": "日後",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "お"
+        },
+        {
+          "index": 3,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 4,
+          "text": "は"
+        },
+        {
+          "index": 5,
+          "text": "杖",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 6,
+          "text": "を"
+        },
+        {
+          "index": 7,
+          "text": "取"
+        },
+        {
+          "index": 8,
+          "text": "って"
+        },
+        {
+          "index": 9,
+          "text": "き"
+        },
+        {
+          "index": 10,
+          "text": "て",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 11,
+          "text": "と"
+        },
+        {
+          "index": 12,
+          "text": "私"
+        },
+        {
+          "index": 13,
+          "text": "に"
+        },
+        {
+          "index": 14,
+          "text": "頼"
+        },
+        {
+          "index": 15,
+          "text": "ん"
+        },
+        {
+          "index": 16,
+          "text": "だから"
+        },
+        {
+          "index": 17,
+          "text": "お"
+        },
+        {
+          "index": 18,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 19,
+          "text": "の"
+        },
+        {
+          "index": 20,
+          "text": "寝る"
+        },
+        {
+          "index": 21,
+          "text": "部屋"
+        },
+        {
+          "index": 22,
+          "text": "に"
+        },
+        {
+          "index": 23,
+          "text": "行った"
+        },
+        {
+          "index": 24,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 25,
+          "text": "そしたら"
+        },
+        {
+          "index": 26,
+          "text": "ね",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 27,
+          "text": "ドア"
+        },
+        {
+          "index": 28,
+          "text": "を"
+        },
+        {
+          "index": 29,
+          "text": "開"
+        },
+        {
+          "index": 30,
+          "text": "けた"
+        },
+        {
+          "index": 31,
+          "text": "と"
+        },
+        {
+          "index": 32,
+          "text": "たん",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 33,
+          "text": "熟"
+        },
+        {
+          "index": 34,
+          "text": "した"
+        },
+        {
+          "index": 35,
+          "text": "バナナ"
+        },
+        {
+          "index": 36,
+          "text": "の"
+        },
+        {
+          "index": 37,
+          "text": "強い"
+        },
+        {
+          "index": 38,
+          "text": "香り"
+        },
+        {
+          "index": 39,
+          "text": "が"
+        },
+        {
+          "index": 40,
+          "text": "いっぱい"
+        },
+        {
+          "index": 41,
+          "text": "に"
+        },
+        {
+          "index": 42,
+          "text": "広"
+        },
+        {
+          "index": 43,
+          "text": "がった"
+        },
+        {
+          "index": 44,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 45,
+          "text": "そして",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 46,
+          "text": "奥"
+        },
+        {
+          "index": 47,
+          "text": "の"
+        },
+        {
+          "index": 48,
+          "text": "部屋"
+        },
+        {
+          "index": 49,
+          "text": "に"
+        },
+        {
+          "index": 50,
+          "text": "は"
+        },
+        {
+          "index": 51,
+          "text": "古い"
+        },
+        {
+          "index": 52,
+          "text": "毛布"
+        },
+        {
+          "index": 53,
+          "text": "で"
+        },
+        {
+          "index": 54,
+          "text": "上手"
+        },
+        {
+          "index": 55,
+          "text": "に"
+        },
+        {
+          "index": 56,
+          "text": "隠し"
+        },
+        {
+          "index": 57,
+          "text": "て"
+        },
+        {
+          "index": 58,
+          "text": "ある",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 59,
+          "text": "あの"
+        },
+        {
+          "index": 60,
+          "text": "魔法"
+        },
+        {
+          "index": 61,
+          "text": "の"
+        },
+        {
+          "index": 62,
+          "text": "大きな"
+        },
+        {
+          "index": 63,
+          "text": "わら"
+        },
+        {
+          "index": 64,
+          "text": "の"
+        },
+        {
+          "index": 65,
+          "text": "カゴ"
+        },
+        {
+          "index": 66,
+          "text": "が"
+        },
+        {
+          "index": 67,
+          "text": "あっ"
+        },
+        {
+          "index": 68,
+          "text": "た"
+        },
+        {
+          "index": 69,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 70,
+          "text": "私"
+        },
+        {
+          "index": 71,
+          "text": "は"
+        },
+        {
+          "index": 72,
+          "text": "毛布"
+        },
+        {
+          "index": 73,
+          "text": "を"
+        },
+        {
+          "index": 74,
+          "text": "め"
+        },
+        {
+          "index": 75,
+          "text": "くり",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 76,
+          "text": "その"
+        },
+        {
+          "index": 77,
+          "text": "すばらしい"
+        },
+        {
+          "index": 78,
+          "text": "香り"
+        },
+        {
+          "index": 79,
+          "text": "を"
+        },
+        {
+          "index": 80,
+          "text": "くん"
+        },
+        {
+          "index": 81,
+          "text": "くん"
+        },
+        {
+          "index": 82,
+          "text": "嗅"
+        },
+        {
+          "index": 83,
+          "text": "い"
+        },
+        {
+          "index": 84,
+          "text": "だ"
+        },
+        {
+          "index": 85,
+          "text": "わ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Grandma's voice startled me when she called, \"What are you doing? Hurry up and bring me the stick.\" I hurried out with her walking stick. \"What are you smiling about?\" Grandma asked. Her question made me realise that I was still smiling at the discovery of her magic place.",
+      "targetText": "「何してるの？早く杖を持ってきてちょうだい。」おばあちゃんにそう呼ばれたとき、私はその声にはっとして急いで杖を持っていった。「なんでそんなに笑っているの？」とおばあちゃんに尋ねられたとき、魔法の場所を見つけた嬉しさのあまりまだ自分が笑っていることに気がついたの。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "何",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 1,
+          "text": "し"
+        },
+        {
+          "index": 2,
+          "text": "てる"
+        },
+        {
+          "index": 3,
+          "text": "の",
+          "trailingPunct": "？"
+        },
+        {
+          "index": 4,
+          "text": "早く"
+        },
+        {
+          "index": 5,
+          "text": "杖"
+        },
+        {
+          "index": 6,
+          "text": "を"
+        },
+        {
+          "index": 7,
+          "text": "持"
+        },
+        {
+          "index": 8,
+          "text": "って"
+        },
+        {
+          "index": 9,
+          "text": "き"
+        },
+        {
+          "index": 10,
+          "text": "て"
+        },
+        {
+          "index": 11,
+          "text": "ちょうだい",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 12,
+          "text": "お"
+        },
+        {
+          "index": 13,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 14,
+          "text": "に"
+        },
+        {
+          "index": 15,
+          "text": "そう"
+        },
+        {
+          "index": 16,
+          "text": "呼"
+        },
+        {
+          "index": 17,
+          "text": "ば"
+        },
+        {
+          "index": 18,
+          "text": "れ"
+        },
+        {
+          "index": 19,
+          "text": "た"
+        },
+        {
+          "index": 20,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 21,
+          "text": "私"
+        },
+        {
+          "index": 22,
+          "text": "は"
+        },
+        {
+          "index": 23,
+          "text": "その"
+        },
+        {
+          "index": 24,
+          "text": "声"
+        },
+        {
+          "index": 25,
+          "text": "に"
+        },
+        {
+          "index": 26,
+          "text": "はっ"
+        },
+        {
+          "index": 27,
+          "text": "として"
+        },
+        {
+          "index": 28,
+          "text": "急"
+        },
+        {
+          "index": 29,
+          "text": "い"
+        },
+        {
+          "index": 30,
+          "text": "で"
+        },
+        {
+          "index": 31,
+          "text": "杖"
+        },
+        {
+          "index": 32,
+          "text": "を"
+        },
+        {
+          "index": 33,
+          "text": "持"
+        },
+        {
+          "index": 34,
+          "text": "って"
+        },
+        {
+          "index": 35,
+          "text": "いった",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 36,
+          "text": "なんで",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 37,
+          "text": "そんなに"
+        },
+        {
+          "index": 38,
+          "text": "笑"
+        },
+        {
+          "index": 39,
+          "text": "って"
+        },
+        {
+          "index": 40,
+          "text": "いる"
+        },
+        {
+          "index": 41,
+          "text": "の",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 42,
+          "text": "と"
+        },
+        {
+          "index": 43,
+          "text": "お"
+        },
+        {
+          "index": 44,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 45,
+          "text": "に"
+        },
+        {
+          "index": 46,
+          "text": "尋"
+        },
+        {
+          "index": 47,
+          "text": "ね"
+        },
+        {
+          "index": 48,
+          "text": "ら"
+        },
+        {
+          "index": 49,
+          "text": "れ"
+        },
+        {
+          "index": 50,
+          "text": "た"
+        },
+        {
+          "index": 51,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 52,
+          "text": "魔法"
+        },
+        {
+          "index": 53,
+          "text": "の"
+        },
+        {
+          "index": 54,
+          "text": "場所"
+        },
+        {
+          "index": 55,
+          "text": "を"
+        },
+        {
+          "index": 56,
+          "text": "見"
+        },
+        {
+          "index": 57,
+          "text": "つけ"
+        },
+        {
+          "index": 58,
+          "text": "た"
+        },
+        {
+          "index": 59,
+          "text": "嬉"
+        },
+        {
+          "index": 60,
+          "text": "し"
+        },
+        {
+          "index": 61,
+          "text": "さ"
+        },
+        {
+          "index": 62,
+          "text": "の"
+        },
+        {
+          "index": 63,
+          "text": "あまり"
+        },
+        {
+          "index": 64,
+          "text": "まだ"
+        },
+        {
+          "index": 65,
+          "text": "自分"
+        },
+        {
+          "index": 66,
+          "text": "が"
+        },
+        {
+          "index": 67,
+          "text": "笑"
+        },
+        {
+          "index": 68,
+          "text": "って"
+        },
+        {
+          "index": 69,
+          "text": "いる"
+        },
+        {
+          "index": 70,
+          "text": "ことに"
+        },
+        {
+          "index": 71,
+          "text": "気"
+        },
+        {
+          "index": 72,
+          "text": "が"
+        },
+        {
+          "index": 73,
+          "text": "つい"
+        },
+        {
+          "index": 74,
+          "text": "た"
+        },
+        {
+          "index": 75,
+          "text": "の",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more. There was a bunch of very ripe ones. I picked one and hid it in my dress. After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
+      "targetText": "次の日、おばあちゃんがお母さんのところに来たとき、私はおばあちゃんの家に急いで行って、もう一度バナナを確認した。そこには見事に熟したバナナがあった。私は一つを取って、ワンピースの中に隠した。そして、かごに毛布をかけてから、家の裏に行き、急いでバナナを食べた。そのバナナは今まで食べたバナナで一番甘くて美味しかったわ！",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "次"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "日",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 3,
+          "text": "お"
+        },
+        {
+          "index": 4,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 5,
+          "text": "が"
+        },
+        {
+          "index": 6,
+          "text": "お母さん"
+        },
+        {
+          "index": 7,
+          "text": "の"
+        },
+        {
+          "index": 8,
+          "text": "ところ"
+        },
+        {
+          "index": 9,
+          "text": "に"
+        },
+        {
+          "index": 10,
+          "text": "来"
+        },
+        {
+          "index": 11,
+          "text": "た"
+        },
+        {
+          "index": 12,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 13,
+          "text": "私"
+        },
+        {
+          "index": 14,
+          "text": "は"
+        },
+        {
+          "index": 15,
+          "text": "お"
+        },
+        {
+          "index": 16,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 17,
+          "text": "の"
+        },
+        {
+          "index": 18,
+          "text": "家"
+        },
+        {
+          "index": 19,
+          "text": "に"
+        },
+        {
+          "index": 20,
+          "text": "急"
+        },
+        {
+          "index": 21,
+          "text": "い"
+        },
+        {
+          "index": 22,
+          "text": "で"
+        },
+        {
+          "index": 23,
+          "text": "行"
+        },
+        {
+          "index": 24,
+          "text": "って",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 25,
+          "text": "もう一度"
+        },
+        {
+          "index": 26,
+          "text": "バナナ"
+        },
+        {
+          "index": 27,
+          "text": "を"
+        },
+        {
+          "index": 28,
+          "text": "確認"
+        },
+        {
+          "index": 29,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 30,
+          "text": "そこ"
+        },
+        {
+          "index": 31,
+          "text": "に"
+        },
+        {
+          "index": 32,
+          "text": "は"
+        },
+        {
+          "index": 33,
+          "text": "見事"
+        },
+        {
+          "index": 34,
+          "text": "に"
+        },
+        {
+          "index": 35,
+          "text": "熟"
+        },
+        {
+          "index": 36,
+          "text": "した"
+        },
+        {
+          "index": 37,
+          "text": "バナナ"
+        },
+        {
+          "index": 38,
+          "text": "が"
+        },
+        {
+          "index": 39,
+          "text": "あっ"
+        },
+        {
+          "index": 40,
+          "text": "た",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 41,
+          "text": "私"
+        },
+        {
+          "index": 42,
+          "text": "は"
+        },
+        {
+          "index": 43,
+          "text": "一つ"
+        },
+        {
+          "index": 44,
+          "text": "を"
+        },
+        {
+          "index": 45,
+          "text": "取"
+        },
+        {
+          "index": 46,
+          "text": "って",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 47,
+          "text": "ワンピース"
+        },
+        {
+          "index": 48,
+          "text": "の"
+        },
+        {
+          "index": 49,
+          "text": "中"
+        },
+        {
+          "index": 50,
+          "text": "に"
+        },
+        {
+          "index": 51,
+          "text": "隠し"
+        },
+        {
+          "index": 52,
+          "text": "た",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 53,
+          "text": "そして",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 54,
+          "text": "かご"
+        },
+        {
+          "index": 55,
+          "text": "に"
+        },
+        {
+          "index": 56,
+          "text": "毛布"
+        },
+        {
+          "index": 57,
+          "text": "を"
+        },
+        {
+          "index": 58,
+          "text": "かけ"
+        },
+        {
+          "index": 59,
+          "text": "て"
+        },
+        {
+          "index": 60,
+          "text": "から",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 61,
+          "text": "家"
+        },
+        {
+          "index": 62,
+          "text": "の"
+        },
+        {
+          "index": 63,
+          "text": "裏"
+        },
+        {
+          "index": 64,
+          "text": "に"
+        },
+        {
+          "index": 65,
+          "text": "行き",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 66,
+          "text": "急"
+        },
+        {
+          "index": 67,
+          "text": "い"
+        },
+        {
+          "index": 68,
+          "text": "で"
+        },
+        {
+          "index": 69,
+          "text": "バナナ"
+        },
+        {
+          "index": 70,
+          "text": "を"
+        },
+        {
+          "index": 71,
+          "text": "食"
+        },
+        {
+          "index": 72,
+          "text": "べた",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 73,
+          "text": "その"
+        },
+        {
+          "index": 74,
+          "text": "バナナ"
+        },
+        {
+          "index": 75,
+          "text": "は"
+        },
+        {
+          "index": 76,
+          "text": "今まで"
+        },
+        {
+          "index": 77,
+          "text": "食"
+        },
+        {
+          "index": 78,
+          "text": "べた"
+        },
+        {
+          "index": 79,
+          "text": "バナナ"
+        },
+        {
+          "index": 80,
+          "text": "で"
+        },
+        {
+          "index": 81,
+          "text": "一番"
+        },
+        {
+          "index": 82,
+          "text": "甘"
+        },
+        {
+          "index": 83,
+          "text": "く"
+        },
+        {
+          "index": 84,
+          "text": "て"
+        },
+        {
+          "index": 85,
+          "text": "美味"
+        },
+        {
+          "index": 86,
+          "text": "しかった"
+        },
+        {
+          "index": 87,
+          "text": "わ",
+          "trailingPunct": "！"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe. I couldn't help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside. I just managed to hide the bananas under my dress and walked past her.",
+      "targetText": "次の日、おばあちゃんが庭で野菜を採っている時、私はこっそりとバナナのとこへ行ってよく見ると、ほとんどが熟していた。私は我慢できずにひとふさになった４本のバナナを取ってしまったの。忍び足でドアのほうに歩いていた時、おばあちゃんが外で咳をしたのが聞こえた。私は必死にバナナを服の中に隠して、おばあちゃんに気づかれないようにこっそりそーっとそばを通った。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "次"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "日",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 3,
+          "text": "お"
+        },
+        {
+          "index": 4,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 5,
+          "text": "が"
+        },
+        {
+          "index": 6,
+          "text": "庭"
+        },
+        {
+          "index": 7,
+          "text": "で"
+        },
+        {
+          "index": 8,
+          "text": "野菜"
+        },
+        {
+          "index": 9,
+          "text": "を"
+        },
+        {
+          "index": 10,
+          "text": "採"
+        },
+        {
+          "index": 11,
+          "text": "って"
+        },
+        {
+          "index": 12,
+          "text": "いる"
+        },
+        {
+          "index": 13,
+          "text": "時",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "私"
+        },
+        {
+          "index": 15,
+          "text": "は"
+        },
+        {
+          "index": 16,
+          "text": "こっそり"
+        },
+        {
+          "index": 17,
+          "text": "と"
+        },
+        {
+          "index": 18,
+          "text": "バナナ"
+        },
+        {
+          "index": 19,
+          "text": "の"
+        },
+        {
+          "index": 20,
+          "text": "とこ"
+        },
+        {
+          "index": 21,
+          "text": "へ"
+        },
+        {
+          "index": 22,
+          "text": "行"
+        },
+        {
+          "index": 23,
+          "text": "って"
+        },
+        {
+          "index": 24,
+          "text": "よく"
+        },
+        {
+          "index": 25,
+          "text": "見る"
+        },
+        {
+          "index": 26,
+          "text": "と",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 27,
+          "text": "ほとんど"
+        },
+        {
+          "index": 28,
+          "text": "が"
+        },
+        {
+          "index": 29,
+          "text": "熟"
+        },
+        {
+          "index": 30,
+          "text": "し"
+        },
+        {
+          "index": 31,
+          "text": "てい"
+        },
+        {
+          "index": 32,
+          "text": "た",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 33,
+          "text": "私"
+        },
+        {
+          "index": 34,
+          "text": "は"
+        },
+        {
+          "index": 35,
+          "text": "我慢"
+        },
+        {
+          "index": 36,
+          "text": "でき"
+        },
+        {
+          "index": 37,
+          "text": "ず"
+        },
+        {
+          "index": 38,
+          "text": "に"
+        },
+        {
+          "index": 39,
+          "text": "ひと"
+        },
+        {
+          "index": 40,
+          "text": "ふさ"
+        },
+        {
+          "index": 41,
+          "text": "に"
+        },
+        {
+          "index": 42,
+          "text": "なった"
+        },
+        {
+          "index": 43,
+          "text": "４"
+        },
+        {
+          "index": 44,
+          "text": "本"
+        },
+        {
+          "index": 45,
+          "text": "の"
+        },
+        {
+          "index": 46,
+          "text": "バナナ"
+        },
+        {
+          "index": 47,
+          "text": "を"
+        },
+        {
+          "index": 48,
+          "text": "取"
+        },
+        {
+          "index": 49,
+          "text": "って"
+        },
+        {
+          "index": 50,
+          "text": "し"
+        },
+        {
+          "index": 51,
+          "text": "まっ"
+        },
+        {
+          "index": 52,
+          "text": "た"
+        },
+        {
+          "index": 53,
+          "text": "の",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 54,
+          "text": "忍び足"
+        },
+        {
+          "index": 55,
+          "text": "で"
+        },
+        {
+          "index": 56,
+          "text": "ドア"
+        },
+        {
+          "index": 57,
+          "text": "の"
+        },
+        {
+          "index": 58,
+          "text": "ほう"
+        },
+        {
+          "index": 59,
+          "text": "に"
+        },
+        {
+          "index": 60,
+          "text": "歩"
+        },
+        {
+          "index": 61,
+          "text": "い"
+        },
+        {
+          "index": 62,
+          "text": "てい"
+        },
+        {
+          "index": 63,
+          "text": "た"
+        },
+        {
+          "index": 64,
+          "text": "時",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 65,
+          "text": "お"
+        },
+        {
+          "index": 66,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 67,
+          "text": "が"
+        },
+        {
+          "index": 68,
+          "text": "外"
+        },
+        {
+          "index": 69,
+          "text": "で"
+        },
+        {
+          "index": 70,
+          "text": "咳"
+        },
+        {
+          "index": 71,
+          "text": "を"
+        },
+        {
+          "index": 72,
+          "text": "した"
+        },
+        {
+          "index": 73,
+          "text": "の"
+        },
+        {
+          "index": 74,
+          "text": "が"
+        },
+        {
+          "index": 75,
+          "text": "聞"
+        },
+        {
+          "index": 76,
+          "text": "こ"
+        },
+        {
+          "index": 77,
+          "text": "え"
+        },
+        {
+          "index": 78,
+          "text": "た",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 79,
+          "text": "私"
+        },
+        {
+          "index": 80,
+          "text": "は"
+        },
+        {
+          "index": 81,
+          "text": "必死"
+        },
+        {
+          "index": 82,
+          "text": "に"
+        },
+        {
+          "index": 83,
+          "text": "バナナ"
+        },
+        {
+          "index": 84,
+          "text": "を"
+        },
+        {
+          "index": 85,
+          "text": "服"
+        },
+        {
+          "index": 86,
+          "text": "の"
+        },
+        {
+          "index": 87,
+          "text": "中"
+        },
+        {
+          "index": 88,
+          "text": "に"
+        },
+        {
+          "index": 89,
+          "text": "隠し"
+        },
+        {
+          "index": 90,
+          "text": "て",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 91,
+          "text": "お"
+        },
+        {
+          "index": 92,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 93,
+          "text": "に"
+        },
+        {
+          "index": 94,
+          "text": "気"
+        },
+        {
+          "index": 95,
+          "text": "づ"
+        },
+        {
+          "index": 96,
+          "text": "か"
+        },
+        {
+          "index": 97,
+          "text": "れ"
+        },
+        {
+          "index": 98,
+          "text": "ない"
+        },
+        {
+          "index": 99,
+          "text": "よう"
+        },
+        {
+          "index": 100,
+          "text": "に"
+        },
+        {
+          "index": 101,
+          "text": "こっそり"
+        },
+        {
+          "index": 102,
+          "text": "そー"
+        },
+        {
+          "index": 103,
+          "text": "っと"
+        },
+        {
+          "index": 104,
+          "text": "そば"
+        },
+        {
+          "index": 105,
+          "text": "を"
+        },
+        {
+          "index": 106,
+          "text": "通った",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market. I did not hurry to visit her that day. But I could not avoid her for long.",
+      "targetText": "次の日は市の日だった。おばあちゃんは早起きして、いつも熟れたバナナとキャッサバをとり、市場に売りに行く。私はその日はおばあちゃんの家に行きたくなかった。でもずっとおばあちゃんから逃げ続けるなんてことはできなかった。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "次"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "日"
+        },
+        {
+          "index": 3,
+          "text": "は"
+        },
+        {
+          "index": 4,
+          "text": "市"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "日"
+        },
+        {
+          "index": 7,
+          "text": "だった",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 8,
+          "text": "お"
+        },
+        {
+          "index": 9,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 10,
+          "text": "は"
+        },
+        {
+          "index": 11,
+          "text": "早起き"
+        },
+        {
+          "index": 12,
+          "text": "し"
+        },
+        {
+          "index": 13,
+          "text": "て",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "いつも"
+        },
+        {
+          "index": 15,
+          "text": "熟"
+        },
+        {
+          "index": 16,
+          "text": "れ"
+        },
+        {
+          "index": 17,
+          "text": "た"
+        },
+        {
+          "index": 18,
+          "text": "バナナ"
+        },
+        {
+          "index": 19,
+          "text": "と"
+        },
+        {
+          "index": 20,
+          "text": "キャッ"
+        },
+        {
+          "index": 21,
+          "text": "サバ"
+        },
+        {
+          "index": 22,
+          "text": "を"
+        },
+        {
+          "index": 23,
+          "text": "とり",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 24,
+          "text": "市場"
+        },
+        {
+          "index": 25,
+          "text": "に"
+        },
+        {
+          "index": 26,
+          "text": "売り"
+        },
+        {
+          "index": 27,
+          "text": "に"
+        },
+        {
+          "index": 28,
+          "text": "行く",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 29,
+          "text": "私"
+        },
+        {
+          "index": 30,
+          "text": "は"
+        },
+        {
+          "index": 31,
+          "text": "その日"
+        },
+        {
+          "index": 32,
+          "text": "は"
+        },
+        {
+          "index": 33,
+          "text": "お"
+        },
+        {
+          "index": 34,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 35,
+          "text": "の"
+        },
+        {
+          "index": 36,
+          "text": "家"
+        },
+        {
+          "index": 37,
+          "text": "に"
+        },
+        {
+          "index": 38,
+          "text": "行き"
+        },
+        {
+          "index": 39,
+          "text": "たく"
+        },
+        {
+          "index": 40,
+          "text": "なかった",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 41,
+          "text": "でも"
+        },
+        {
+          "index": 42,
+          "text": "ずっと"
+        },
+        {
+          "index": 43,
+          "text": "お"
+        },
+        {
+          "index": 44,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 45,
+          "text": "から"
+        },
+        {
+          "index": 46,
+          "text": "逃げ"
+        },
+        {
+          "index": 47,
+          "text": "続ける"
+        },
+        {
+          "index": 48,
+          "text": "なんて"
+        },
+        {
+          "index": 49,
+          "text": "こと"
+        },
+        {
+          "index": 50,
+          "text": "は"
+        },
+        {
+          "index": 51,
+          "text": "でき"
+        },
+        {
+          "index": 52,
+          "text": "なかった",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why. That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
+      "targetText": "その日の夜、お母さんとお父さん、おばあちゃんに呼ばれた。理由はもちろん分かっていた。その夜寝るとき、盗みは絶対してはいけないと思った。おばあちゃんから、お母さんお父さんから、もちろん誰からも。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "その日"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "夜",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 3,
+          "text": "お母さん"
+        },
+        {
+          "index": 4,
+          "text": "と"
+        },
+        {
+          "index": 5,
+          "text": "お父さん",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 6,
+          "text": "お"
+        },
+        {
+          "index": 7,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 8,
+          "text": "に"
+        },
+        {
+          "index": 9,
+          "text": "呼"
+        },
+        {
+          "index": 10,
+          "text": "ば"
+        },
+        {
+          "index": 11,
+          "text": "れ"
+        },
+        {
+          "index": 12,
+          "text": "た",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 13,
+          "text": "理由"
+        },
+        {
+          "index": 14,
+          "text": "は"
+        },
+        {
+          "index": 15,
+          "text": "もちろん"
+        },
+        {
+          "index": 16,
+          "text": "分"
+        },
+        {
+          "index": 17,
+          "text": "かって"
+        },
+        {
+          "index": 18,
+          "text": "い"
+        },
+        {
+          "index": 19,
+          "text": "た",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 20,
+          "text": "その"
+        },
+        {
+          "index": 21,
+          "text": "夜"
+        },
+        {
+          "index": 22,
+          "text": "寝る"
+        },
+        {
+          "index": 23,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 24,
+          "text": "盗み"
+        },
+        {
+          "index": 25,
+          "text": "は"
+        },
+        {
+          "index": 26,
+          "text": "絶対"
+        },
+        {
+          "index": 27,
+          "text": "し"
+        },
+        {
+          "index": 28,
+          "text": "て"
+        },
+        {
+          "index": 29,
+          "text": "はい"
+        },
+        {
+          "index": 30,
+          "text": "け"
+        },
+        {
+          "index": 31,
+          "text": "ない"
+        },
+        {
+          "index": 32,
+          "text": "と"
+        },
+        {
+          "index": 33,
+          "text": "思った",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 34,
+          "text": "お"
+        },
+        {
+          "index": 35,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 36,
+          "text": "から",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 37,
+          "text": "お母さん"
+        },
+        {
+          "index": 38,
+          "text": "お父さん"
+        },
+        {
+          "index": 39,
+          "text": "から",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 40,
+          "text": "もちろん"
+        },
+        {
+          "index": 41,
+          "text": "誰"
+        },
+        {
+          "index": 42,
+          "text": "から"
+        },
+        {
+          "index": 43,
+          "text": "も",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 797,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

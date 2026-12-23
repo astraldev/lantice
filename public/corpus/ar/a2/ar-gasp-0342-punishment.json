@@ -1,0 +1,528 @@
+{
+  "id": "ar-gasp-0342-punishment",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "العقاب",
+  "sourceTitle": "Punishment",
+  "summary": "One day, mama got a lot of fruit.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "One day, mama got a lot of fruit.",
+      "targetText": "في أحد الأيام حصلت ماما على الكثير من الفواكه.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "أحد"
+        },
+        {
+          "index": 2,
+          "text": "الأيام"
+        },
+        {
+          "index": 3,
+          "text": "حصلت"
+        },
+        {
+          "index": 4,
+          "text": "ماما"
+        },
+        {
+          "index": 5,
+          "text": "على"
+        },
+        {
+          "index": 6,
+          "text": "الكثير"
+        },
+        {
+          "index": 7,
+          "text": "من"
+        },
+        {
+          "index": 8,
+          "text": "الفواكه",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "\"When can we have some fruit?\" we ask. \"We will have the fruit tonight,\" says mama.",
+      "targetText": "سألناها: متى يمكننا أن نأخذ القليل منها. أجابت :سنأكل الفواكه في المساء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "سألناها",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 1,
+          "text": "متى"
+        },
+        {
+          "index": 2,
+          "text": "يمكننا"
+        },
+        {
+          "index": 3,
+          "text": "أن"
+        },
+        {
+          "index": 4,
+          "text": "نأخذ"
+        },
+        {
+          "index": 5,
+          "text": "القليل"
+        },
+        {
+          "index": 6,
+          "text": "منها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "أجابت"
+        },
+        {
+          "index": 8,
+          "text": "سنأكل",
+          "leadingPunct": ":"
+        },
+        {
+          "index": 9,
+          "text": "الفواكه"
+        },
+        {
+          "index": 10,
+          "text": "في"
+        },
+        {
+          "index": 11,
+          "text": "المساء",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "My brother Rahim is greedy. He tastes all the fruit. He eats a lot of it.",
+      "targetText": "أخي رهيم كان طماعا، تذوق كل الفواكه ، وأكل الكثير منها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أخي"
+        },
+        {
+          "index": 1,
+          "text": "رهيم"
+        },
+        {
+          "index": 2,
+          "text": "كان"
+        },
+        {
+          "index": 3,
+          "text": "طماعا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "تذوق"
+        },
+        {
+          "index": 5,
+          "text": "كل"
+        },
+        {
+          "index": 6,
+          "text": "الفواكه",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 7,
+          "text": "وأكل"
+        },
+        {
+          "index": 8,
+          "text": "الكثير"
+        },
+        {
+          "index": 9,
+          "text": "منها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "\"Look at what Rahim did!\" shouts my little brother. \"Rahim is naughty and selfish,\" I say.",
+      "targetText": "صرخ أخي الصغير : انظرماذا فعل رهيم! أما أنا فقلت: رهيم غير محترم وأناني.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صرخ"
+        },
+        {
+          "index": 1,
+          "text": "أخي"
+        },
+        {
+          "index": 2,
+          "text": "الصغير",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 3,
+          "text": "انظرماذا"
+        },
+        {
+          "index": 4,
+          "text": "فعل"
+        },
+        {
+          "index": 5,
+          "text": "رهيم",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 6,
+          "text": "أما"
+        },
+        {
+          "index": 7,
+          "text": "أنا"
+        },
+        {
+          "index": 8,
+          "text": "فقلت",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 9,
+          "text": "رهيم"
+        },
+        {
+          "index": 10,
+          "text": "غير"
+        },
+        {
+          "index": 11,
+          "text": "محترم"
+        },
+        {
+          "index": 12,
+          "text": "وأناني",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Mother is angry with Rahim.",
+      "targetText": "غضبت ماما من رهيم.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "غضبت"
+        },
+        {
+          "index": 1,
+          "text": "ماما"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "رهيم",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "We are also angry with Rahim. But Rahim is not sorry.",
+      "targetText": "ونحن أيضا غضبنا من رهيم ولكنه لم يعتذر.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ونحن"
+        },
+        {
+          "index": 1,
+          "text": "أيضا"
+        },
+        {
+          "index": 2,
+          "text": "غضبنا"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "رهيم"
+        },
+        {
+          "index": 5,
+          "text": "ولكنه"
+        },
+        {
+          "index": 6,
+          "text": "لم"
+        },
+        {
+          "index": 7,
+          "text": "يعتذر",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "\"Aren't you going to punish Rahim?\" asks little brother.",
+      "targetText": "سأل أخي الصغير :ألن تعاقبي رهيم؟",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "سأل"
+        },
+        {
+          "index": 1,
+          "text": "أخي"
+        },
+        {
+          "index": 2,
+          "text": "الصغير"
+        },
+        {
+          "index": 3,
+          "text": "ألن",
+          "leadingPunct": ":"
+        },
+        {
+          "index": 4,
+          "text": "تعاقبي"
+        },
+        {
+          "index": 5,
+          "text": "رهيم",
+          "trailingPunct": "؟"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"Rahim, soon you will be sorry,\" warns mama.",
+      "targetText": "حذرت ماما رهيم فقالت:عليك أن تعتذر حالا.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "حذرت"
+        },
+        {
+          "index": 1,
+          "text": "ماما"
+        },
+        {
+          "index": 2,
+          "text": "رهيم"
+        },
+        {
+          "index": 3,
+          "text": "فقالت:عليك"
+        },
+        {
+          "index": 4,
+          "text": "أن"
+        },
+        {
+          "index": 5,
+          "text": "تعتذر"
+        },
+        {
+          "index": 6,
+          "text": "حالا",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Rahim starts to feel sick.",
+      "targetText": "بدأ رهيم بالشعور بالمرض.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بدأ"
+        },
+        {
+          "index": 1,
+          "text": "رهيم"
+        },
+        {
+          "index": 2,
+          "text": "بالشعور"
+        },
+        {
+          "index": 3,
+          "text": "بالمرض",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "\"My tummy is so sore,\" whispers Rahim.",
+      "targetText": "همس رهيم :معدتي تؤلموني.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "همس"
+        },
+        {
+          "index": 1,
+          "text": "رهيم"
+        },
+        {
+          "index": 2,
+          "text": "معدتي",
+          "leadingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "تؤلموني",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Mama knew this would happen. The fruit is punishing Rahim!",
+      "targetText": "عرفت ماما ماذا حصل إن الفواكه عاقبت رهيم!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عرفت"
+        },
+        {
+          "index": 1,
+          "text": "ماما"
+        },
+        {
+          "index": 2,
+          "text": "ماذا"
+        },
+        {
+          "index": 3,
+          "text": "حصل"
+        },
+        {
+          "index": 4,
+          "text": "إن"
+        },
+        {
+          "index": 5,
+          "text": "الفواكه"
+        },
+        {
+          "index": 6,
+          "text": "عاقبت"
+        },
+        {
+          "index": 7,
+          "text": "رهيم",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Later, Rahim says sorry to us. \"I will never be so greedy again,\" he promises. And we all believe him.",
+      "targetText": "أخيرا اعتذر رهيم فقال لنا : لن أكون طماعا بعد اليوم.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أخيرا"
+        },
+        {
+          "index": 1,
+          "text": "اعتذر"
+        },
+        {
+          "index": 2,
+          "text": "رهيم"
+        },
+        {
+          "index": 3,
+          "text": "فقال"
+        },
+        {
+          "index": 4,
+          "text": "لنا",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 5,
+          "text": "لن"
+        },
+        {
+          "index": 6,
+          "text": "أكون"
+        },
+        {
+          "index": 7,
+          "text": "طماعا"
+        },
+        {
+          "index": 8,
+          "text": "بعد"
+        },
+        {
+          "index": 9,
+          "text": "اليوم",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 95,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

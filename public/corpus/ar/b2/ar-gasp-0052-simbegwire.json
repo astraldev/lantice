@@ -1,0 +1,3077 @@
+{
+  "id": "ar-gasp-0052-simbegwire",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B2",
+  "title": "سمبقواير",
+  "sourceTitle": "Simbegwire",
+  "summary": "When Simbegwire's mother died, she was very sad. Simbegwire's father did his best to take care of his daughter. Slowly, they learned to feel happy again, without Simbegwire's mother. Every morning they sat and talked about the day ahead. Every evening they made dinner together. After they washed the dishes, Simbegwire's father helped her with homework.",
+  "readingMinutes": 7,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "When Simbegwire's mother died, she was very sad. Simbegwire's father did his best to take care of his daughter. Slowly, they learned to feel happy again, without Simbegwire's mother. Every morning they sat and talked about the day ahead. Every evening they made dinner together. After they washed the dishes, Simbegwire's father helped her with homework.",
+      "targetText": "توفيت أم سمبقواير، فحزنت البنت حزنا شديدا. فعل أبوها كل ما في وسعه للعناية بها، فبدآ رويدا رويدا يسترجعان معا شعورهما بالفرح رغم غياب الأم. كانا يجلسان كل صباح ويتناقشان فيما سيفعلانه خلال اليوم. وفي المساء، كانا يحضران العشاء معا ويغسلان الأطباق ثم يقوم أب سمبقواير بمساعدتها في القيام بفروضها المنزلية.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "توفيت"
+        },
+        {
+          "index": 1,
+          "text": "أم"
+        },
+        {
+          "index": 2,
+          "text": "سمبقواير",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "فحزنت"
+        },
+        {
+          "index": 4,
+          "text": "البنت"
+        },
+        {
+          "index": 5,
+          "text": "حزنا"
+        },
+        {
+          "index": 6,
+          "text": "شديدا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "فعل"
+        },
+        {
+          "index": 8,
+          "text": "أبوها"
+        },
+        {
+          "index": 9,
+          "text": "كل"
+        },
+        {
+          "index": 10,
+          "text": "ما"
+        },
+        {
+          "index": 11,
+          "text": "في"
+        },
+        {
+          "index": 12,
+          "text": "وسعه"
+        },
+        {
+          "index": 13,
+          "text": "للعناية"
+        },
+        {
+          "index": 14,
+          "text": "بها",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 15,
+          "text": "فبدآ"
+        },
+        {
+          "index": 16,
+          "text": "رويدا"
+        },
+        {
+          "index": 17,
+          "text": "رويدا"
+        },
+        {
+          "index": 18,
+          "text": "يسترجعان"
+        },
+        {
+          "index": 19,
+          "text": "معا"
+        },
+        {
+          "index": 20,
+          "text": "شعورهما"
+        },
+        {
+          "index": 21,
+          "text": "بالفرح"
+        },
+        {
+          "index": 22,
+          "text": "رغم"
+        },
+        {
+          "index": 23,
+          "text": "غياب"
+        },
+        {
+          "index": 24,
+          "text": "الأم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "كانا"
+        },
+        {
+          "index": 26,
+          "text": "يجلسان"
+        },
+        {
+          "index": 27,
+          "text": "كل"
+        },
+        {
+          "index": 28,
+          "text": "صباح"
+        },
+        {
+          "index": 29,
+          "text": "ويتناقشان"
+        },
+        {
+          "index": 30,
+          "text": "فيما"
+        },
+        {
+          "index": 31,
+          "text": "سيفعلانه"
+        },
+        {
+          "index": 32,
+          "text": "خلال"
+        },
+        {
+          "index": 33,
+          "text": "اليوم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "وفي"
+        },
+        {
+          "index": 35,
+          "text": "المساء",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 36,
+          "text": "كانا"
+        },
+        {
+          "index": 37,
+          "text": "يحضران"
+        },
+        {
+          "index": 38,
+          "text": "العشاء"
+        },
+        {
+          "index": 39,
+          "text": "معا"
+        },
+        {
+          "index": 40,
+          "text": "ويغسلان"
+        },
+        {
+          "index": 41,
+          "text": "الأطباق"
+        },
+        {
+          "index": 42,
+          "text": "ثم"
+        },
+        {
+          "index": 43,
+          "text": "يقوم"
+        },
+        {
+          "index": 44,
+          "text": "أب"
+        },
+        {
+          "index": 45,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 46,
+          "text": "بمساعدتها"
+        },
+        {
+          "index": 47,
+          "text": "في"
+        },
+        {
+          "index": 48,
+          "text": "القيام"
+        },
+        {
+          "index": 49,
+          "text": "بفروضها"
+        },
+        {
+          "index": 50,
+          "text": "المنزلية",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One day, Simbegwire's father came home later than usual. \"Where are you my child?\" he called. Simbegwire ran to her father. She stopped still when she saw that he was holding a woman's hand. \"I want you to meet someone special, my child. This is Anita,\" he said smiling.",
+      "targetText": "وفي يوم من الأيام، عاد أب سمبقواير إلى المنزل متأخرا على غير عادته وهتف: \"أين أنت صغيرتي؟\". أسرعت سمبقواير لاستقبال أبيها غير أنها توقفت فجأة عند ما رأت والدها يمسك بيد امرأة لا تعرفها. قال الأب مبتسما: \"صغيرتي، أريدك أن تلتقي بشخص مميز ... هذه أنيتا\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وفي"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "عاد"
+        },
+        {
+          "index": 5,
+          "text": "أب"
+        },
+        {
+          "index": 6,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 7,
+          "text": "إلى"
+        },
+        {
+          "index": 8,
+          "text": "المنزل"
+        },
+        {
+          "index": 9,
+          "text": "متأخرا"
+        },
+        {
+          "index": 10,
+          "text": "على"
+        },
+        {
+          "index": 11,
+          "text": "غير"
+        },
+        {
+          "index": 12,
+          "text": "عادته"
+        },
+        {
+          "index": 13,
+          "text": "وهتف",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 14,
+          "text": "أين",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 15,
+          "text": "أنت"
+        },
+        {
+          "index": 16,
+          "text": "صغيرتي",
+          "trailingPunct": "؟\"."
+        },
+        {
+          "index": 17,
+          "text": "أسرعت"
+        },
+        {
+          "index": 18,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 19,
+          "text": "لاستقبال"
+        },
+        {
+          "index": 20,
+          "text": "أبيها"
+        },
+        {
+          "index": 21,
+          "text": "غير"
+        },
+        {
+          "index": 22,
+          "text": "أنها"
+        },
+        {
+          "index": 23,
+          "text": "توقفت"
+        },
+        {
+          "index": 24,
+          "text": "فجأة"
+        },
+        {
+          "index": 25,
+          "text": "عند"
+        },
+        {
+          "index": 26,
+          "text": "ما"
+        },
+        {
+          "index": 27,
+          "text": "رأت"
+        },
+        {
+          "index": 28,
+          "text": "والدها"
+        },
+        {
+          "index": 29,
+          "text": "يمسك"
+        },
+        {
+          "index": 30,
+          "text": "بيد"
+        },
+        {
+          "index": 31,
+          "text": "امرأة"
+        },
+        {
+          "index": 32,
+          "text": "لا"
+        },
+        {
+          "index": 33,
+          "text": "تعرفها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "قال"
+        },
+        {
+          "index": 35,
+          "text": "الأب"
+        },
+        {
+          "index": 36,
+          "text": "مبتسما",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 37,
+          "text": "صغيرتي",
+          "leadingPunct": "\"",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 38,
+          "text": "أريدك"
+        },
+        {
+          "index": 39,
+          "text": "أن"
+        },
+        {
+          "index": 40,
+          "text": "تلتقي"
+        },
+        {
+          "index": 41,
+          "text": "بشخص"
+        },
+        {
+          "index": 42,
+          "text": "مميز",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 43,
+          "text": "هذه"
+        },
+        {
+          "index": 44,
+          "text": "أنيتا",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"Hello Simbegwire, your father told me a lot about you,\" said Anita. But she did not smile or take the girl's hand. Simbegwire's father was happy and excited. He talked about the three of them living together, and how good their life would be. \"My child, I hope you will accept Anita as your mother,\" he said.",
+      "targetText": "قالت أنيتا: \"أهلا سمبقواير. لقد حدثني أبوك عنك كثيرا\"، غير أنها لم تبتسم ولم تمسك بيد سمبقواير. وكان أب سمبقواير فرحا متحمسا، يتحدث عن حياتهم الثلاثة معا وكيف أنها ستكون رائعة وسعيدة. ثم أضاف: \"صغيرتي، أرجو أن تقبلي أنيتا كأم لك\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "قالت"
+        },
+        {
+          "index": 1,
+          "text": "أنيتا",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 2,
+          "text": "أهلا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 3,
+          "text": "سمبقواير",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "لقد"
+        },
+        {
+          "index": 5,
+          "text": "حدثني"
+        },
+        {
+          "index": 6,
+          "text": "أبوك"
+        },
+        {
+          "index": 7,
+          "text": "عنك"
+        },
+        {
+          "index": 8,
+          "text": "كثيرا",
+          "trailingPunct": "\"،"
+        },
+        {
+          "index": 9,
+          "text": "غير"
+        },
+        {
+          "index": 10,
+          "text": "أنها"
+        },
+        {
+          "index": 11,
+          "text": "لم"
+        },
+        {
+          "index": 12,
+          "text": "تبتسم"
+        },
+        {
+          "index": 13,
+          "text": "ولم"
+        },
+        {
+          "index": 14,
+          "text": "تمسك"
+        },
+        {
+          "index": 15,
+          "text": "بيد"
+        },
+        {
+          "index": 16,
+          "text": "سمبقواير",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "وكان"
+        },
+        {
+          "index": 18,
+          "text": "أب"
+        },
+        {
+          "index": 19,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 20,
+          "text": "فرحا"
+        },
+        {
+          "index": 21,
+          "text": "متحمسا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 22,
+          "text": "يتحدث"
+        },
+        {
+          "index": 23,
+          "text": "عن"
+        },
+        {
+          "index": 24,
+          "text": "حياتهم"
+        },
+        {
+          "index": 25,
+          "text": "الثلاثة"
+        },
+        {
+          "index": 26,
+          "text": "معا"
+        },
+        {
+          "index": 27,
+          "text": "وكيف"
+        },
+        {
+          "index": 28,
+          "text": "أنها"
+        },
+        {
+          "index": 29,
+          "text": "ستكون"
+        },
+        {
+          "index": 30,
+          "text": "رائعة"
+        },
+        {
+          "index": 31,
+          "text": "وسعيدة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "ثم"
+        },
+        {
+          "index": 33,
+          "text": "أضاف",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 34,
+          "text": "صغيرتي",
+          "leadingPunct": "\"",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 35,
+          "text": "أرجو"
+        },
+        {
+          "index": 36,
+          "text": "أن"
+        },
+        {
+          "index": 37,
+          "text": "تقبلي"
+        },
+        {
+          "index": 38,
+          "text": "أنيتا"
+        },
+        {
+          "index": 39,
+          "text": "كأم"
+        },
+        {
+          "index": 40,
+          "text": "لك",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Simbegwire's life changed. She no longer had time to sit with her father in the mornings. Anita gave her so many household chores that she was too tired to do her school work in the evenings. She went straight to bed after dinner. Her only comfort was the colourful blanket her mother gave her. Simbegwire's father did not seem to notice that his daughter was unhappy.",
+      "targetText": "تغيرت حياة سمبقواير ولم يعد لديها الوقت لتجلس لأبيها كل صباح. فقد كانت أنيتا تكلفها بأعمال منزلية كثيرة ترهقها وتمنعها من القيام بواجباتها المدرسية عند المساء. لذلك كانت سمبقواير تنام مباشرة بعد إنهاء الأعمال المنزلية. كان عزاءها الوحيد غطاء ملون منحتها إياه أمها قبل وفاتها. أما الأب فلم يكن بادياً عليه أنه لاحظ حزن ابنته.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تغيرت"
+        },
+        {
+          "index": 1,
+          "text": "حياة"
+        },
+        {
+          "index": 2,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 3,
+          "text": "ولم"
+        },
+        {
+          "index": 4,
+          "text": "يعد"
+        },
+        {
+          "index": 5,
+          "text": "لديها"
+        },
+        {
+          "index": 6,
+          "text": "الوقت"
+        },
+        {
+          "index": 7,
+          "text": "لتجلس"
+        },
+        {
+          "index": 8,
+          "text": "لأبيها"
+        },
+        {
+          "index": 9,
+          "text": "كل"
+        },
+        {
+          "index": 10,
+          "text": "صباح",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "فقد"
+        },
+        {
+          "index": 12,
+          "text": "كانت"
+        },
+        {
+          "index": 13,
+          "text": "أنيتا"
+        },
+        {
+          "index": 14,
+          "text": "تكلفها"
+        },
+        {
+          "index": 15,
+          "text": "بأعمال"
+        },
+        {
+          "index": 16,
+          "text": "منزلية"
+        },
+        {
+          "index": 17,
+          "text": "كثيرة"
+        },
+        {
+          "index": 18,
+          "text": "ترهقها"
+        },
+        {
+          "index": 19,
+          "text": "وتمنعها"
+        },
+        {
+          "index": 20,
+          "text": "من"
+        },
+        {
+          "index": 21,
+          "text": "القيام"
+        },
+        {
+          "index": 22,
+          "text": "بواجباتها"
+        },
+        {
+          "index": 23,
+          "text": "المدرسية"
+        },
+        {
+          "index": 24,
+          "text": "عند"
+        },
+        {
+          "index": 25,
+          "text": "المساء",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "لذلك"
+        },
+        {
+          "index": 27,
+          "text": "كانت"
+        },
+        {
+          "index": 28,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 29,
+          "text": "تنام"
+        },
+        {
+          "index": 30,
+          "text": "مباشرة"
+        },
+        {
+          "index": 31,
+          "text": "بعد"
+        },
+        {
+          "index": 32,
+          "text": "إنهاء"
+        },
+        {
+          "index": 33,
+          "text": "الأعمال"
+        },
+        {
+          "index": 34,
+          "text": "المنزلية",
+          "trailingPunct": "."
+        },
+        {
+          "index": 35,
+          "text": "كان"
+        },
+        {
+          "index": 36,
+          "text": "عزاءها"
+        },
+        {
+          "index": 37,
+          "text": "الوحيد"
+        },
+        {
+          "index": 38,
+          "text": "غطاء"
+        },
+        {
+          "index": 39,
+          "text": "ملون"
+        },
+        {
+          "index": 40,
+          "text": "منحتها"
+        },
+        {
+          "index": 41,
+          "text": "إياه"
+        },
+        {
+          "index": 42,
+          "text": "أمها"
+        },
+        {
+          "index": 43,
+          "text": "قبل"
+        },
+        {
+          "index": 44,
+          "text": "وفاتها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 45,
+          "text": "أما"
+        },
+        {
+          "index": 46,
+          "text": "الأب"
+        },
+        {
+          "index": 47,
+          "text": "فلم"
+        },
+        {
+          "index": 48,
+          "text": "يكن"
+        },
+        {
+          "index": 49,
+          "text": "باديا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 50,
+          "text": "عليه"
+        },
+        {
+          "index": 51,
+          "text": "أنه"
+        },
+        {
+          "index": 52,
+          "text": "لاحظ"
+        },
+        {
+          "index": 53,
+          "text": "حزن"
+        },
+        {
+          "index": 54,
+          "text": "ابنته",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "After a few months, Simbegwire's father told them that he would be away from home for a while. \"I have to travel for my job,\" he said. \"But I know you will look after each other.\" Simbegwire's face fell, but her father did not notice. Anita did not say anything. She was not happy either.",
+      "targetText": "وبعد بضعة أشهر أعلم الأب زوجته وابنته أنه سيبتعد لبعض الوقت. قال لهما: \"سأسافر للقيام ببعض الأعمال. لكنني على ثقة من أنكما ستعتنيان ببعضكما.\" تغير وجه سمبقواير لكن أباها لم يلحظ ذلك. أنيتا أيضا لم تكن سعيدة بهذا الخبر لكنها لم تنبس بكلمة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وبعد"
+        },
+        {
+          "index": 1,
+          "text": "بضعة"
+        },
+        {
+          "index": 2,
+          "text": "أشهر"
+        },
+        {
+          "index": 3,
+          "text": "أعلم"
+        },
+        {
+          "index": 4,
+          "text": "الأب"
+        },
+        {
+          "index": 5,
+          "text": "زوجته"
+        },
+        {
+          "index": 6,
+          "text": "وابنته"
+        },
+        {
+          "index": 7,
+          "text": "أنه"
+        },
+        {
+          "index": 8,
+          "text": "سيبتعد"
+        },
+        {
+          "index": 9,
+          "text": "لبعض"
+        },
+        {
+          "index": 10,
+          "text": "الوقت",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "قال"
+        },
+        {
+          "index": 12,
+          "text": "لهما",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "سأسافر",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 14,
+          "text": "للقيام"
+        },
+        {
+          "index": 15,
+          "text": "ببعض"
+        },
+        {
+          "index": 16,
+          "text": "الأعمال",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "لكنني"
+        },
+        {
+          "index": 18,
+          "text": "على"
+        },
+        {
+          "index": 19,
+          "text": "ثقة"
+        },
+        {
+          "index": 20,
+          "text": "من"
+        },
+        {
+          "index": 21,
+          "text": "أنكما"
+        },
+        {
+          "index": 22,
+          "text": "ستعتنيان"
+        },
+        {
+          "index": 23,
+          "text": "ببعضكما",
+          "trailingPunct": ".\""
+        },
+        {
+          "index": 24,
+          "text": "تغير"
+        },
+        {
+          "index": 25,
+          "text": "وجه"
+        },
+        {
+          "index": 26,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 27,
+          "text": "لكن"
+        },
+        {
+          "index": 28,
+          "text": "أباها"
+        },
+        {
+          "index": 29,
+          "text": "لم"
+        },
+        {
+          "index": 30,
+          "text": "يلحظ"
+        },
+        {
+          "index": 31,
+          "text": "ذلك",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "أنيتا"
+        },
+        {
+          "index": 33,
+          "text": "أيضا"
+        },
+        {
+          "index": 34,
+          "text": "لم"
+        },
+        {
+          "index": 35,
+          "text": "تكن"
+        },
+        {
+          "index": 36,
+          "text": "سعيدة"
+        },
+        {
+          "index": 37,
+          "text": "بهذا"
+        },
+        {
+          "index": 38,
+          "text": "الخبر"
+        },
+        {
+          "index": 39,
+          "text": "لكنها"
+        },
+        {
+          "index": 40,
+          "text": "لم"
+        },
+        {
+          "index": 41,
+          "text": "تنبس"
+        },
+        {
+          "index": 42,
+          "text": "بكلمة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Things got worse for Simbegwire. If she didn't finish her chores, or she complained, Anita hit her. And at dinner, the woman ate most of the food, leaving Simbegwire with only a few scraps. Each night Simbegwire cried herself to sleep, hugging her mother's blanket.",
+      "targetText": "تدهورت حياة سمبقواير، فقد كانت أنيتا تضربها كلما اشتكت أو أنها لم تتمكن من إنهاء العمل الذي كلفتها به. أما عند العشاء فقد كانت أنيتا تستأثر لنفسها بالكمية الأكبر من الأكل ولا تترك لسمبقواير غير الفُتات. كانت سمبقواير تنام كل ليلة باكية، محتضنة الغطاء الذي أهدتها إياه أمها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تدهورت"
+        },
+        {
+          "index": 1,
+          "text": "حياة"
+        },
+        {
+          "index": 2,
+          "text": "سمبقواير",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "فقد"
+        },
+        {
+          "index": 4,
+          "text": "كانت"
+        },
+        {
+          "index": 5,
+          "text": "أنيتا"
+        },
+        {
+          "index": 6,
+          "text": "تضربها"
+        },
+        {
+          "index": 7,
+          "text": "كلما"
+        },
+        {
+          "index": 8,
+          "text": "اشتكت"
+        },
+        {
+          "index": 9,
+          "text": "أو"
+        },
+        {
+          "index": 10,
+          "text": "أنها"
+        },
+        {
+          "index": 11,
+          "text": "لم"
+        },
+        {
+          "index": 12,
+          "text": "تتمكن"
+        },
+        {
+          "index": 13,
+          "text": "من"
+        },
+        {
+          "index": 14,
+          "text": "إنهاء"
+        },
+        {
+          "index": 15,
+          "text": "العمل"
+        },
+        {
+          "index": 16,
+          "text": "الذي"
+        },
+        {
+          "index": 17,
+          "text": "كلفتها"
+        },
+        {
+          "index": 18,
+          "text": "به",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "أما"
+        },
+        {
+          "index": 20,
+          "text": "عند"
+        },
+        {
+          "index": 21,
+          "text": "العشاء"
+        },
+        {
+          "index": 22,
+          "text": "فقد"
+        },
+        {
+          "index": 23,
+          "text": "كانت"
+        },
+        {
+          "index": 24,
+          "text": "أنيتا"
+        },
+        {
+          "index": 25,
+          "text": "تستأثر"
+        },
+        {
+          "index": 26,
+          "text": "لنفسها"
+        },
+        {
+          "index": 27,
+          "text": "بالكمية"
+        },
+        {
+          "index": 28,
+          "text": "الأكبر"
+        },
+        {
+          "index": 29,
+          "text": "من"
+        },
+        {
+          "index": 30,
+          "text": "الأكل"
+        },
+        {
+          "index": 31,
+          "text": "ولا"
+        },
+        {
+          "index": 32,
+          "text": "تترك"
+        },
+        {
+          "index": 33,
+          "text": "لسمبقواير"
+        },
+        {
+          "index": 34,
+          "text": "غير"
+        },
+        {
+          "index": 35,
+          "text": "الفتات",
+          "trailingPunct": "."
+        },
+        {
+          "index": 36,
+          "text": "كانت"
+        },
+        {
+          "index": 37,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 38,
+          "text": "تنام"
+        },
+        {
+          "index": 39,
+          "text": "كل"
+        },
+        {
+          "index": 40,
+          "text": "ليلة"
+        },
+        {
+          "index": 41,
+          "text": "باكية",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 42,
+          "text": "محتضنة"
+        },
+        {
+          "index": 43,
+          "text": "الغطاء"
+        },
+        {
+          "index": 44,
+          "text": "الذي"
+        },
+        {
+          "index": 45,
+          "text": "أهدتها"
+        },
+        {
+          "index": 46,
+          "text": "إياه"
+        },
+        {
+          "index": 47,
+          "text": "أمها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "One morning, Simbegwire was late getting out of bed. \"You lazy girl!\" Anita shouted. She pulled Simbegwire out of bed. The precious blanket caught on a nail, and tore in two.",
+      "targetText": "وفي إحدى الأيام استيقظت سمبقواير متأخرة فصرخت أنيتا بوجهها: \"أنت ... أيتها البنت الكسولة\" ودفعتها بقوة خارج السرير فعلق الغطاء الثمين بمسمار وتمزق إلى نصفين.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وفي"
+        },
+        {
+          "index": 1,
+          "text": "إحدى"
+        },
+        {
+          "index": 2,
+          "text": "الأيام"
+        },
+        {
+          "index": 3,
+          "text": "استيقظت"
+        },
+        {
+          "index": 4,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 5,
+          "text": "متأخرة"
+        },
+        {
+          "index": 6,
+          "text": "فصرخت"
+        },
+        {
+          "index": 7,
+          "text": "أنيتا"
+        },
+        {
+          "index": 8,
+          "text": "بوجهها",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 9,
+          "text": "أنت",
+          "leadingPunct": "\"",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 10,
+          "text": "أيتها"
+        },
+        {
+          "index": 11,
+          "text": "البنت"
+        },
+        {
+          "index": 12,
+          "text": "الكسولة",
+          "trailingPunct": "\""
+        },
+        {
+          "index": 13,
+          "text": "ودفعتها"
+        },
+        {
+          "index": 14,
+          "text": "بقوة"
+        },
+        {
+          "index": 15,
+          "text": "خارج"
+        },
+        {
+          "index": 16,
+          "text": "السرير"
+        },
+        {
+          "index": 17,
+          "text": "فعلق"
+        },
+        {
+          "index": 18,
+          "text": "الغطاء"
+        },
+        {
+          "index": 19,
+          "text": "الثمين"
+        },
+        {
+          "index": 20,
+          "text": "بمسمار"
+        },
+        {
+          "index": 21,
+          "text": "وتمزق"
+        },
+        {
+          "index": 22,
+          "text": "إلى"
+        },
+        {
+          "index": 23,
+          "text": "نصفين",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Simbegwire was very upset. She decided to run away from home. She took the pieces of her mother's blanket, packed some food, and left the house. She followed the road her father had taken.",
+      "targetText": "غضبت سمبقواير غضباً شديداً وقررت الهروب من المنزل. فأخذت جُزْءَيْ الغطاء وبعضاً من الطعام وغادرت المنزل متبعة الطريق التي سلكها أبوها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "غضبت"
+        },
+        {
+          "index": 1,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 2,
+          "text": "غضبا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 3,
+          "text": "شديدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 4,
+          "text": "وقررت"
+        },
+        {
+          "index": 5,
+          "text": "الهروب"
+        },
+        {
+          "index": 6,
+          "text": "من"
+        },
+        {
+          "index": 7,
+          "text": "المنزل",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "فأخذت"
+        },
+        {
+          "index": 9,
+          "text": "جزءي",
+          "trailingPunct": "ْ"
+        },
+        {
+          "index": 10,
+          "text": "الغطاء"
+        },
+        {
+          "index": 11,
+          "text": "وبعضا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 12,
+          "text": "من"
+        },
+        {
+          "index": 13,
+          "text": "الطعام"
+        },
+        {
+          "index": 14,
+          "text": "وغادرت"
+        },
+        {
+          "index": 15,
+          "text": "المنزل"
+        },
+        {
+          "index": 16,
+          "text": "متبعة"
+        },
+        {
+          "index": 17,
+          "text": "الطريق"
+        },
+        {
+          "index": 18,
+          "text": "التي"
+        },
+        {
+          "index": 19,
+          "text": "سلكها"
+        },
+        {
+          "index": 20,
+          "text": "أبوها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "When it came to evening, she climbed a tall tree near a stream and made a bed for herself in the branches. As she went to sleep, she sang: \"Maama, maama, maama, you left me. You left me and never came back. Father doesn't love me anymore. Mother, when are you coming back? You left me.\"",
+      "targetText": "عندما أقبل المساء، تسلقت الفتاة شجرةً باسقةً على ضفة نهر وجعلت لنفسها سريراً بين أغصانها وبدأت تغني وهي تستعد للنوم: \"ما ما، ماما، ماما، لقد تركتني ... تركتني ولن تعودي أبدا. أبي لم يعد يحبني. ماما متى ستعودين؟\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "أقبل"
+        },
+        {
+          "index": 2,
+          "text": "المساء",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "تسلقت"
+        },
+        {
+          "index": 4,
+          "text": "الفتاة"
+        },
+        {
+          "index": 5,
+          "text": "شجرة",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 6,
+          "text": "باسقة",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 7,
+          "text": "على"
+        },
+        {
+          "index": 8,
+          "text": "ضفة"
+        },
+        {
+          "index": 9,
+          "text": "نهر"
+        },
+        {
+          "index": 10,
+          "text": "وجعلت"
+        },
+        {
+          "index": 11,
+          "text": "لنفسها"
+        },
+        {
+          "index": 12,
+          "text": "سريرا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 13,
+          "text": "بين"
+        },
+        {
+          "index": 14,
+          "text": "أغصانها"
+        },
+        {
+          "index": 15,
+          "text": "وبدأت"
+        },
+        {
+          "index": 16,
+          "text": "تغني"
+        },
+        {
+          "index": 17,
+          "text": "وهي"
+        },
+        {
+          "index": 18,
+          "text": "تستعد"
+        },
+        {
+          "index": 19,
+          "text": "للنوم",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 20,
+          "text": "ما",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 21,
+          "text": "ما",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 22,
+          "text": "ماما",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 23,
+          "text": "ماما",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 24,
+          "text": "لقد"
+        },
+        {
+          "index": 25,
+          "text": "تركتني",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 26,
+          "text": "تركتني"
+        },
+        {
+          "index": 27,
+          "text": "ولن"
+        },
+        {
+          "index": 28,
+          "text": "تعودي"
+        },
+        {
+          "index": 29,
+          "text": "أبدا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "أبي"
+        },
+        {
+          "index": 31,
+          "text": "لم"
+        },
+        {
+          "index": 32,
+          "text": "يعد"
+        },
+        {
+          "index": 33,
+          "text": "يحبني",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "ماما"
+        },
+        {
+          "index": 35,
+          "text": "متى"
+        },
+        {
+          "index": 36,
+          "text": "ستعودين",
+          "trailingPunct": "؟\""
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "The next morning, Simbegwire sang the song again. When the women came to wash their clothes at the stream, they heard the sad song coming from the tall tree. They thought it was only the wind rustling the leaves, and carried on with their work. But one of the women listened very carefully to the song.",
+      "targetText": "ومن الغد غنت سمبقواير نفس الأغنية من جديد عندما كان بعض النسوة يغسلن الثياب بماء النهر. ولما سمعن الأغنية الحزينة تَصِلُهنَّ من أعلى الشجرة، ظنن أنها لا تعدو أن تكون وشوشة الريح في أوراق الشجرة وواصلن عملهن متجاهلات ما سمعن. لكن إحداهن استمعت إلى الأغنية بانتباه شديد.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ومن"
+        },
+        {
+          "index": 1,
+          "text": "الغد"
+        },
+        {
+          "index": 2,
+          "text": "غنت"
+        },
+        {
+          "index": 3,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 4,
+          "text": "نفس"
+        },
+        {
+          "index": 5,
+          "text": "الأغنية"
+        },
+        {
+          "index": 6,
+          "text": "من"
+        },
+        {
+          "index": 7,
+          "text": "جديد"
+        },
+        {
+          "index": 8,
+          "text": "عندما"
+        },
+        {
+          "index": 9,
+          "text": "كان"
+        },
+        {
+          "index": 10,
+          "text": "بعض"
+        },
+        {
+          "index": 11,
+          "text": "النسوة"
+        },
+        {
+          "index": 12,
+          "text": "يغسلن"
+        },
+        {
+          "index": 13,
+          "text": "الثياب"
+        },
+        {
+          "index": 14,
+          "text": "بماء"
+        },
+        {
+          "index": 15,
+          "text": "النهر",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "ولما"
+        },
+        {
+          "index": 17,
+          "text": "سمعن"
+        },
+        {
+          "index": 18,
+          "text": "الأغنية"
+        },
+        {
+          "index": 19,
+          "text": "الحزينة"
+        },
+        {
+          "index": 20,
+          "text": "تصلهن",
+          "trailingPunct": "َّ"
+        },
+        {
+          "index": 21,
+          "text": "من"
+        },
+        {
+          "index": 22,
+          "text": "أعلى"
+        },
+        {
+          "index": 23,
+          "text": "الشجرة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 24,
+          "text": "ظنن"
+        },
+        {
+          "index": 25,
+          "text": "أنها"
+        },
+        {
+          "index": 26,
+          "text": "لا"
+        },
+        {
+          "index": 27,
+          "text": "تعدو"
+        },
+        {
+          "index": 28,
+          "text": "أن"
+        },
+        {
+          "index": 29,
+          "text": "تكون"
+        },
+        {
+          "index": 30,
+          "text": "وشوشة"
+        },
+        {
+          "index": 31,
+          "text": "الريح"
+        },
+        {
+          "index": 32,
+          "text": "في"
+        },
+        {
+          "index": 33,
+          "text": "أوراق"
+        },
+        {
+          "index": 34,
+          "text": "الشجرة"
+        },
+        {
+          "index": 35,
+          "text": "وواصلن"
+        },
+        {
+          "index": 36,
+          "text": "عملهن"
+        },
+        {
+          "index": 37,
+          "text": "متجاهلات"
+        },
+        {
+          "index": 38,
+          "text": "ما"
+        },
+        {
+          "index": 39,
+          "text": "سمعن",
+          "trailingPunct": "."
+        },
+        {
+          "index": 40,
+          "text": "لكن"
+        },
+        {
+          "index": 41,
+          "text": "إحداهن"
+        },
+        {
+          "index": 42,
+          "text": "استمعت"
+        },
+        {
+          "index": 43,
+          "text": "إلى"
+        },
+        {
+          "index": 44,
+          "text": "الأغنية"
+        },
+        {
+          "index": 45,
+          "text": "بانتباه"
+        },
+        {
+          "index": 46,
+          "text": "شديد",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, \"Simbegwire, my brother's child!\" The other women stopped washing and helped Simbegwire to climb down from the tree. Her aunt hugged the little girl and tried to comfort her.",
+      "targetText": "رفعت المرأة نظرها إلى أعلى الشجرة، وعندما رأت الفتاة وقطعتَيْ الغطاء الملونتين صاحت: \"سمبقواير ... ابنة أخي!\". توقفت بقية النساء عن غسل الثياب وساعدن سمبقواير على النزول من أعلى الشجرة. عانقت العمة الطفلة الصغيرة وحاولت مواساتها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "رفعت"
+        },
+        {
+          "index": 1,
+          "text": "المرأة"
+        },
+        {
+          "index": 2,
+          "text": "نظرها"
+        },
+        {
+          "index": 3,
+          "text": "إلى"
+        },
+        {
+          "index": 4,
+          "text": "أعلى"
+        },
+        {
+          "index": 5,
+          "text": "الشجرة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "وعندما"
+        },
+        {
+          "index": 7,
+          "text": "رأت"
+        },
+        {
+          "index": 8,
+          "text": "الفتاة"
+        },
+        {
+          "index": 9,
+          "text": "وقطعتي",
+          "trailingPunct": "ْ"
+        },
+        {
+          "index": 10,
+          "text": "الغطاء"
+        },
+        {
+          "index": 11,
+          "text": "الملونتين"
+        },
+        {
+          "index": 12,
+          "text": "صاحت",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "سمبقواير",
+          "leadingPunct": "\"",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 14,
+          "text": "ابنة"
+        },
+        {
+          "index": 15,
+          "text": "أخي",
+          "trailingPunct": "!\"."
+        },
+        {
+          "index": 16,
+          "text": "توقفت"
+        },
+        {
+          "index": 17,
+          "text": "بقية"
+        },
+        {
+          "index": 18,
+          "text": "النساء"
+        },
+        {
+          "index": 19,
+          "text": "عن"
+        },
+        {
+          "index": 20,
+          "text": "غسل"
+        },
+        {
+          "index": 21,
+          "text": "الثياب"
+        },
+        {
+          "index": 22,
+          "text": "وساعدن"
+        },
+        {
+          "index": 23,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 24,
+          "text": "على"
+        },
+        {
+          "index": 25,
+          "text": "النزول"
+        },
+        {
+          "index": 26,
+          "text": "من"
+        },
+        {
+          "index": 27,
+          "text": "أعلى"
+        },
+        {
+          "index": 28,
+          "text": "الشجرة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 29,
+          "text": "عانقت"
+        },
+        {
+          "index": 30,
+          "text": "العمة"
+        },
+        {
+          "index": 31,
+          "text": "الطفلة"
+        },
+        {
+          "index": 32,
+          "text": "الصغيرة"
+        },
+        {
+          "index": 33,
+          "text": "وحاولت"
+        },
+        {
+          "index": 34,
+          "text": "مواساتها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Simbegwire's aunt took the child to her own house. She gave Simbegwire warm food, and tucked her in bed with her mother's blanket. That night, Simbegwire cried as she went to sleep. But they were tears of relief. She knew her aunt would look after her.",
+      "targetText": "أخذت العمة الصغيرة معها إلى منزلها وقدمت لها طعاما ساخنا ووضعتها في سرير لتنام وغطاء أمها معها. ليلتها بكت سمبقواير قبل أن تنام لكنها كانت دموع فرح وسعادة، إذ أنها أدركت بأن عمتها سوف تعتني بها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أخذت"
+        },
+        {
+          "index": 1,
+          "text": "العمة"
+        },
+        {
+          "index": 2,
+          "text": "الصغيرة"
+        },
+        {
+          "index": 3,
+          "text": "معها"
+        },
+        {
+          "index": 4,
+          "text": "إلى"
+        },
+        {
+          "index": 5,
+          "text": "منزلها"
+        },
+        {
+          "index": 6,
+          "text": "وقدمت"
+        },
+        {
+          "index": 7,
+          "text": "لها"
+        },
+        {
+          "index": 8,
+          "text": "طعاما"
+        },
+        {
+          "index": 9,
+          "text": "ساخنا"
+        },
+        {
+          "index": 10,
+          "text": "ووضعتها"
+        },
+        {
+          "index": 11,
+          "text": "في"
+        },
+        {
+          "index": 12,
+          "text": "سرير"
+        },
+        {
+          "index": 13,
+          "text": "لتنام"
+        },
+        {
+          "index": 14,
+          "text": "وغطاء"
+        },
+        {
+          "index": 15,
+          "text": "أمها"
+        },
+        {
+          "index": 16,
+          "text": "معها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "ليلتها"
+        },
+        {
+          "index": 18,
+          "text": "بكت"
+        },
+        {
+          "index": 19,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 20,
+          "text": "قبل"
+        },
+        {
+          "index": 21,
+          "text": "أن"
+        },
+        {
+          "index": 22,
+          "text": "تنام"
+        },
+        {
+          "index": 23,
+          "text": "لكنها"
+        },
+        {
+          "index": 24,
+          "text": "كانت"
+        },
+        {
+          "index": 25,
+          "text": "دموع"
+        },
+        {
+          "index": 26,
+          "text": "فرح"
+        },
+        {
+          "index": 27,
+          "text": "وسعادة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 28,
+          "text": "إذ"
+        },
+        {
+          "index": 29,
+          "text": "أنها"
+        },
+        {
+          "index": 30,
+          "text": "أدركت"
+        },
+        {
+          "index": 31,
+          "text": "بأن"
+        },
+        {
+          "index": 32,
+          "text": "عمتها"
+        },
+        {
+          "index": 33,
+          "text": "سوف"
+        },
+        {
+          "index": 34,
+          "text": "تعتني"
+        },
+        {
+          "index": 35,
+          "text": "بها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "When Simbegwire's father returned home, he found her room empty. \"What happened, Anita?\" he asked with a heavy heart. The woman explained that Simbegwire had run away. \"I wanted her to respect me,\" she said. \"But perhaps I was too strict.\" Simbegwire's father left the house and went in the direction of the stream. He continued to his sister's village to find out if she had seen Simbegwire.",
+      "targetText": "عندما عاد أب سمبقواير إلى المنزل، وجد غرفتها خالية. انزعج الأب وسأل أنيتا عن ابنته وقلبه مثقل بالحزن: \"أنيتا، ما الذي حصل؟\" أجابت أنيتا بأن سمبقواير قد هربت من المنزل، مضيفة: \"كنت أريدها أن تحترمني: لكن أظن أنني قد قسوت عليها بعض الشيء\". غادر الأب البيت مسرعاً في اتجاه النهر، وواصل طريقه نحو بيت أخته، أملا في أن تكون قد رأت سمبقواير.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "عاد"
+        },
+        {
+          "index": 2,
+          "text": "أب"
+        },
+        {
+          "index": 3,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 4,
+          "text": "إلى"
+        },
+        {
+          "index": 5,
+          "text": "المنزل",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "وجد"
+        },
+        {
+          "index": 7,
+          "text": "غرفتها"
+        },
+        {
+          "index": 8,
+          "text": "خالية",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "انزعج"
+        },
+        {
+          "index": 10,
+          "text": "الأب"
+        },
+        {
+          "index": 11,
+          "text": "وسأل"
+        },
+        {
+          "index": 12,
+          "text": "أنيتا"
+        },
+        {
+          "index": 13,
+          "text": "عن"
+        },
+        {
+          "index": 14,
+          "text": "ابنته"
+        },
+        {
+          "index": 15,
+          "text": "وقلبه"
+        },
+        {
+          "index": 16,
+          "text": "مثقل"
+        },
+        {
+          "index": 17,
+          "text": "بالحزن",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 18,
+          "text": "أنيتا",
+          "leadingPunct": "\"",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 19,
+          "text": "ما"
+        },
+        {
+          "index": 20,
+          "text": "الذي"
+        },
+        {
+          "index": 21,
+          "text": "حصل",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 22,
+          "text": "أجابت"
+        },
+        {
+          "index": 23,
+          "text": "أنيتا"
+        },
+        {
+          "index": 24,
+          "text": "بأن"
+        },
+        {
+          "index": 25,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 26,
+          "text": "قد"
+        },
+        {
+          "index": 27,
+          "text": "هربت"
+        },
+        {
+          "index": 28,
+          "text": "من"
+        },
+        {
+          "index": 29,
+          "text": "المنزل",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 30,
+          "text": "مضيفة",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 31,
+          "text": "كنت",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 32,
+          "text": "أريدها"
+        },
+        {
+          "index": 33,
+          "text": "أن"
+        },
+        {
+          "index": 34,
+          "text": "تحترمني",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 35,
+          "text": "لكن"
+        },
+        {
+          "index": 36,
+          "text": "أظن"
+        },
+        {
+          "index": 37,
+          "text": "أنني"
+        },
+        {
+          "index": 38,
+          "text": "قد"
+        },
+        {
+          "index": 39,
+          "text": "قسوت"
+        },
+        {
+          "index": 40,
+          "text": "عليها"
+        },
+        {
+          "index": 41,
+          "text": "بعض"
+        },
+        {
+          "index": 42,
+          "text": "الشيء",
+          "trailingPunct": "\"."
+        },
+        {
+          "index": 43,
+          "text": "غادر"
+        },
+        {
+          "index": 44,
+          "text": "الأب"
+        },
+        {
+          "index": 45,
+          "text": "البيت"
+        },
+        {
+          "index": 46,
+          "text": "مسرعا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 47,
+          "text": "في"
+        },
+        {
+          "index": 48,
+          "text": "اتجاه"
+        },
+        {
+          "index": 49,
+          "text": "النهر",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 50,
+          "text": "وواصل"
+        },
+        {
+          "index": 51,
+          "text": "طريقه"
+        },
+        {
+          "index": 52,
+          "text": "نحو"
+        },
+        {
+          "index": 53,
+          "text": "بيت"
+        },
+        {
+          "index": 54,
+          "text": "أخته",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 55,
+          "text": "أملا"
+        },
+        {
+          "index": 56,
+          "text": "في"
+        },
+        {
+          "index": 57,
+          "text": "أن"
+        },
+        {
+          "index": 58,
+          "text": "تكون"
+        },
+        {
+          "index": 59,
+          "text": "قد"
+        },
+        {
+          "index": 60,
+          "text": "رأت"
+        },
+        {
+          "index": 61,
+          "text": "سمبقواير",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "Simbegwire was playing with her cousins when she saw her father from far away. She was scared he might be angry, so she ran inside the house to hide. But her father went to her and said, \"Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you. I am proud of you and I love you.\" They agreed that Simbegwire would stay with her aunt as long as she wanted to.",
+      "targetText": "كانت سمبقواير تلعب مع أبناء عمتها عندما رأت أباها مقبلا من بعيد. أصابها ذعر شديد من أن يكون غاضباً منها فأسرعت بالاختباء داخل المنزل. لكن أباها أسرع إليها قائلا: \"عزيزتي سمبقواير، لقد وجدتِ أماً رائعة لك ... تحبك وتفهمك، أحبك صغيرتي وأنا فخور بك\". اتفق الجميع على أن تظل سمبقواير مع عمتها طالما أرادت ذلك.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كانت"
+        },
+        {
+          "index": 1,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 2,
+          "text": "تلعب"
+        },
+        {
+          "index": 3,
+          "text": "مع"
+        },
+        {
+          "index": 4,
+          "text": "أبناء"
+        },
+        {
+          "index": 5,
+          "text": "عمتها"
+        },
+        {
+          "index": 6,
+          "text": "عندما"
+        },
+        {
+          "index": 7,
+          "text": "رأت"
+        },
+        {
+          "index": 8,
+          "text": "أباها"
+        },
+        {
+          "index": 9,
+          "text": "مقبلا"
+        },
+        {
+          "index": 10,
+          "text": "من"
+        },
+        {
+          "index": 11,
+          "text": "بعيد",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "أصابها"
+        },
+        {
+          "index": 13,
+          "text": "ذعر"
+        },
+        {
+          "index": 14,
+          "text": "شديد"
+        },
+        {
+          "index": 15,
+          "text": "من"
+        },
+        {
+          "index": 16,
+          "text": "أن"
+        },
+        {
+          "index": 17,
+          "text": "يكون"
+        },
+        {
+          "index": 18,
+          "text": "غاضبا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 19,
+          "text": "منها"
+        },
+        {
+          "index": 20,
+          "text": "فأسرعت"
+        },
+        {
+          "index": 21,
+          "text": "بالاختباء"
+        },
+        {
+          "index": 22,
+          "text": "داخل"
+        },
+        {
+          "index": 23,
+          "text": "المنزل",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "لكن"
+        },
+        {
+          "index": 25,
+          "text": "أباها"
+        },
+        {
+          "index": 26,
+          "text": "أسرع"
+        },
+        {
+          "index": 27,
+          "text": "إليها"
+        },
+        {
+          "index": 28,
+          "text": "قائلا",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 29,
+          "text": "عزيزتي",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 30,
+          "text": "سمبقواير",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 31,
+          "text": "لقد"
+        },
+        {
+          "index": 32,
+          "text": "وجدت",
+          "trailingPunct": "ِ"
+        },
+        {
+          "index": 33,
+          "text": "أما",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 34,
+          "text": "رائعة"
+        },
+        {
+          "index": 35,
+          "text": "لك",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 36,
+          "text": "تحبك"
+        },
+        {
+          "index": 37,
+          "text": "وتفهمك",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 38,
+          "text": "أحبك"
+        },
+        {
+          "index": 39,
+          "text": "صغيرتي"
+        },
+        {
+          "index": 40,
+          "text": "وأنا"
+        },
+        {
+          "index": 41,
+          "text": "فخور"
+        },
+        {
+          "index": 42,
+          "text": "بك",
+          "trailingPunct": "\"."
+        },
+        {
+          "index": 43,
+          "text": "اتفق"
+        },
+        {
+          "index": 44,
+          "text": "الجميع"
+        },
+        {
+          "index": 45,
+          "text": "على"
+        },
+        {
+          "index": 46,
+          "text": "أن"
+        },
+        {
+          "index": 47,
+          "text": "تظل"
+        },
+        {
+          "index": 48,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 49,
+          "text": "مع"
+        },
+        {
+          "index": 50,
+          "text": "عمتها"
+        },
+        {
+          "index": 51,
+          "text": "طالما"
+        },
+        {
+          "index": 52,
+          "text": "أرادت"
+        },
+        {
+          "index": 53,
+          "text": "ذلك",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "Her father visited her every day. Eventually, he came with Anita. She reached out for Simbegwire's hand. \"I'm so sorry little one, I was wrong,\" she cried. \"Will you let me try again?\" Simbegwire looked at her father and his worried face. Then she stepped forward slowly and put her arms around Anita.",
+      "targetText": "كان أبوها يزورها كل يوم. وأخيرا اصطحب معه أنيتا إلى منزل أخته. أمسكت أنيتا بيد سمبقواير هذه المرة وقالت باكية: \"سامحيني صغيرتي، لقد أخطأت في حقك، هلا منحتني فرصة أخرى؟\" نظرت سمبقواير إلى أبيها فرأت قلقا يعلو وجهه. فتقدمت ببطء نحو أنيتا وأحاطتها بذراعيها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "أبوها"
+        },
+        {
+          "index": 2,
+          "text": "يزورها"
+        },
+        {
+          "index": 3,
+          "text": "كل"
+        },
+        {
+          "index": 4,
+          "text": "يوم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "وأخيرا"
+        },
+        {
+          "index": 6,
+          "text": "اصطحب"
+        },
+        {
+          "index": 7,
+          "text": "معه"
+        },
+        {
+          "index": 8,
+          "text": "أنيتا"
+        },
+        {
+          "index": 9,
+          "text": "إلى"
+        },
+        {
+          "index": 10,
+          "text": "منزل"
+        },
+        {
+          "index": 11,
+          "text": "أخته",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "أمسكت"
+        },
+        {
+          "index": 13,
+          "text": "أنيتا"
+        },
+        {
+          "index": 14,
+          "text": "بيد"
+        },
+        {
+          "index": 15,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 16,
+          "text": "هذه"
+        },
+        {
+          "index": 17,
+          "text": "المرة"
+        },
+        {
+          "index": 18,
+          "text": "وقالت"
+        },
+        {
+          "index": 19,
+          "text": "باكية",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 20,
+          "text": "سامحيني",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 21,
+          "text": "صغيرتي",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 22,
+          "text": "لقد"
+        },
+        {
+          "index": 23,
+          "text": "أخطأت"
+        },
+        {
+          "index": 24,
+          "text": "في"
+        },
+        {
+          "index": 25,
+          "text": "حقك",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 26,
+          "text": "هلا"
+        },
+        {
+          "index": 27,
+          "text": "منحتني"
+        },
+        {
+          "index": 28,
+          "text": "فرصة"
+        },
+        {
+          "index": 29,
+          "text": "أخرى",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 30,
+          "text": "نظرت"
+        },
+        {
+          "index": 31,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 32,
+          "text": "إلى"
+        },
+        {
+          "index": 33,
+          "text": "أبيها"
+        },
+        {
+          "index": 34,
+          "text": "فرأت"
+        },
+        {
+          "index": 35,
+          "text": "قلقا"
+        },
+        {
+          "index": 36,
+          "text": "يعلو"
+        },
+        {
+          "index": 37,
+          "text": "وجهه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 38,
+          "text": "فتقدمت"
+        },
+        {
+          "index": 39,
+          "text": "ببطء"
+        },
+        {
+          "index": 40,
+          "text": "نحو"
+        },
+        {
+          "index": 41,
+          "text": "أنيتا"
+        },
+        {
+          "index": 42,
+          "text": "وأحاطتها"
+        },
+        {
+          "index": 43,
+          "text": "بذراعيها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "The next week, Anita invited Simbegwire, with her cousins and aunt, to the house for a meal. What a feast! Anita prepared all of Simbegwire's favourite foods, and everyone ate until they were full. Then the children played while the adults talked. Simbegwire felt happy and brave. She decided that soon, very soon, she would return home to live with her father and her stepmother.",
+      "targetText": "ومن الغد، دعت أنيتا سمبقواير وعمتها وأبناء عمتها إلى وجبة غذاء بمنزلها. كانت مأدبةً رائعةً، إذ أن أنيتا أعدت كل الأطباق التي تحبها سمبقواير. أكل الجميع حد التخمة وانغمس الأطفال في اللعب بينما انصرف الكبار يتجاذبون أطراف الحديث. شعرت سمبقواير بالفرح وبالشجاعة وقررت أن تعود قريبا جدا للعيش مع أبيها وزوجة أبيها في منزل العائلة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ومن"
+        },
+        {
+          "index": 1,
+          "text": "الغد",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 2,
+          "text": "دعت"
+        },
+        {
+          "index": 3,
+          "text": "أنيتا"
+        },
+        {
+          "index": 4,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 5,
+          "text": "وعمتها"
+        },
+        {
+          "index": 6,
+          "text": "وأبناء"
+        },
+        {
+          "index": 7,
+          "text": "عمتها"
+        },
+        {
+          "index": 8,
+          "text": "إلى"
+        },
+        {
+          "index": 9,
+          "text": "وجبة"
+        },
+        {
+          "index": 10,
+          "text": "غذاء"
+        },
+        {
+          "index": 11,
+          "text": "بمنزلها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "كانت"
+        },
+        {
+          "index": 13,
+          "text": "مأدبة",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 14,
+          "text": "رائعة",
+          "trailingPunct": "ً،"
+        },
+        {
+          "index": 15,
+          "text": "إذ"
+        },
+        {
+          "index": 16,
+          "text": "أن"
+        },
+        {
+          "index": 17,
+          "text": "أنيتا"
+        },
+        {
+          "index": 18,
+          "text": "أعدت"
+        },
+        {
+          "index": 19,
+          "text": "كل"
+        },
+        {
+          "index": 20,
+          "text": "الأطباق"
+        },
+        {
+          "index": 21,
+          "text": "التي"
+        },
+        {
+          "index": 22,
+          "text": "تحبها"
+        },
+        {
+          "index": 23,
+          "text": "سمبقواير",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "أكل"
+        },
+        {
+          "index": 25,
+          "text": "الجميع"
+        },
+        {
+          "index": 26,
+          "text": "حد"
+        },
+        {
+          "index": 27,
+          "text": "التخمة"
+        },
+        {
+          "index": 28,
+          "text": "وانغمس"
+        },
+        {
+          "index": 29,
+          "text": "الأطفال"
+        },
+        {
+          "index": 30,
+          "text": "في"
+        },
+        {
+          "index": 31,
+          "text": "اللعب"
+        },
+        {
+          "index": 32,
+          "text": "بينما"
+        },
+        {
+          "index": 33,
+          "text": "انصرف"
+        },
+        {
+          "index": 34,
+          "text": "الكبار"
+        },
+        {
+          "index": 35,
+          "text": "يتجاذبون"
+        },
+        {
+          "index": 36,
+          "text": "أطراف"
+        },
+        {
+          "index": 37,
+          "text": "الحديث",
+          "trailingPunct": "."
+        },
+        {
+          "index": 38,
+          "text": "شعرت"
+        },
+        {
+          "index": 39,
+          "text": "سمبقواير"
+        },
+        {
+          "index": 40,
+          "text": "بالفرح"
+        },
+        {
+          "index": 41,
+          "text": "وبالشجاعة"
+        },
+        {
+          "index": 42,
+          "text": "وقررت"
+        },
+        {
+          "index": 43,
+          "text": "أن"
+        },
+        {
+          "index": 44,
+          "text": "تعود"
+        },
+        {
+          "index": 45,
+          "text": "قريبا"
+        },
+        {
+          "index": 46,
+          "text": "جدا"
+        },
+        {
+          "index": 47,
+          "text": "للعيش"
+        },
+        {
+          "index": 48,
+          "text": "مع"
+        },
+        {
+          "index": 49,
+          "text": "أبيها"
+        },
+        {
+          "index": 50,
+          "text": "وزوجة"
+        },
+        {
+          "index": 51,
+          "text": "أبيها"
+        },
+        {
+          "index": 52,
+          "text": "في"
+        },
+        {
+          "index": 53,
+          "text": "منزل"
+        },
+        {
+          "index": 54,
+          "text": "العائلة"
+        }
+      ]
+    }
+  ],
+  "wordCount": 698,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

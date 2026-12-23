@@ -1,0 +1,456 @@
+{
+  "id": "de-auf-dem-weihnachtsmarkt",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Auf dem Weihnachtsmarkt",
+  "sourceTitle": "Auf dem Weihnachtsmarkt",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "It's December, and Lukas strolls through the Christmas market.",
+      "targetText": "Es ist Dezember und Lukas schlendert über den Weihnachtsmarkt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "ist"
+        },
+        {
+          "index": 2,
+          "text": "Dezember"
+        },
+        {
+          "index": 3,
+          "text": "und"
+        },
+        {
+          "index": 4,
+          "text": "Lukas"
+        },
+        {
+          "index": 5,
+          "text": "schlendert"
+        },
+        {
+          "index": 6,
+          "text": "über"
+        },
+        {
+          "index": 7,
+          "text": "den"
+        },
+        {
+          "index": 8,
+          "text": "Weihnachtsmarkt",
+          "trailingPunct": ".",
+          "gloss": "Christmas market"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The market sparkles in a sea of lights. Joyful music echoes everywhere.",
+      "targetText": "Der Markt glitzert im Lichtermeer. Überall erklingt fröhliche Musik.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Der"
+        },
+        {
+          "index": 1,
+          "text": "Markt"
+        },
+        {
+          "index": 2,
+          "text": "glitzert"
+        },
+        {
+          "index": 3,
+          "text": "im"
+        },
+        {
+          "index": 4,
+          "text": "Lichtermeer",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Überall"
+        },
+        {
+          "index": 6,
+          "text": "erklingt"
+        },
+        {
+          "index": 7,
+          "text": "fröhliche"
+        },
+        {
+          "index": 8,
+          "text": "Musik",
+          "trailingPunct": ".",
+          "gloss": "music"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Lukas smells the aroma of mulled wine and roasted almonds.",
+      "targetText": "Lukas riecht den Duft von Glühwein und gebrannten Mandeln.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lukas"
+        },
+        {
+          "index": 1,
+          "text": "riecht"
+        },
+        {
+          "index": 2,
+          "text": "den"
+        },
+        {
+          "index": 3,
+          "text": "Duft"
+        },
+        {
+          "index": 4,
+          "text": "von"
+        },
+        {
+          "index": 5,
+          "text": "Glühwein",
+          "gloss": "mulled wine"
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "gebrannten"
+        },
+        {
+          "index": 8,
+          "text": "Mandeln",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "\"One mulled wine, please,\" he says to the saleswoman with a smile.",
+      "targetText": "„Einen Glühwein, bitte“, sagt er lächelnd zur Verkäuferin.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Einen",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 1,
+          "text": "Glühwein",
+          "trailingPunct": ",",
+          "gloss": "mulled wine"
+        },
+        {
+          "index": 2,
+          "text": "bitte",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 3,
+          "text": "sagt"
+        },
+        {
+          "index": 4,
+          "text": "er"
+        },
+        {
+          "index": 5,
+          "text": "lächelnd"
+        },
+        {
+          "index": 6,
+          "text": "zur"
+        },
+        {
+          "index": 7,
+          "text": "Verkäuferin",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The mulled wine warms his hands and is sweet. Lukas wanders from stall to stall.",
+      "targetText": "Der Glühwein wärmt seine Hände und ist süß. Lukas bummelt von Stand zu Stand.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Der"
+        },
+        {
+          "index": 1,
+          "text": "Glühwein",
+          "gloss": "mulled wine"
+        },
+        {
+          "index": 2,
+          "text": "wärmt"
+        },
+        {
+          "index": 3,
+          "text": "seine"
+        },
+        {
+          "index": 4,
+          "text": "Hände"
+        },
+        {
+          "index": 5,
+          "text": "und"
+        },
+        {
+          "index": 6,
+          "text": "ist"
+        },
+        {
+          "index": 7,
+          "text": "süß",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Lukas"
+        },
+        {
+          "index": 9,
+          "text": "bummelt"
+        },
+        {
+          "index": 10,
+          "text": "von"
+        },
+        {
+          "index": 11,
+          "text": "Stand"
+        },
+        {
+          "index": 12,
+          "text": "zu"
+        },
+        {
+          "index": 13,
+          "text": "Stand",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "He buys a wooden star for his mother and a candle for his sister.",
+      "targetText": "Er kauft einen Holzstern für seine Mutter und eine Kerze für seine Schwester.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Er"
+        },
+        {
+          "index": 1,
+          "text": "kauft"
+        },
+        {
+          "index": 2,
+          "text": "einen"
+        },
+        {
+          "index": 3,
+          "text": "Holzstern",
+          "gloss": "wooden star"
+        },
+        {
+          "index": 4,
+          "text": "für"
+        },
+        {
+          "index": 5,
+          "text": "seine"
+        },
+        {
+          "index": 6,
+          "text": "Mutter"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "eine"
+        },
+        {
+          "index": 9,
+          "text": "Kerze"
+        },
+        {
+          "index": 10,
+          "text": "für"
+        },
+        {
+          "index": 11,
+          "text": "seine"
+        },
+        {
+          "index": 12,
+          "text": "Schwester",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "A man plays Christmas songs on the guitar. Children laugh and nibble on gingerbread. Lukas smiles contentedly.",
+      "targetText": "Ein Mann spielt Weihnachtslieder auf der Gitarre. Kinder lachen und knabbern an Lebkuchen. Lukas lächelt zufrieden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ein"
+        },
+        {
+          "index": 1,
+          "text": "Mann"
+        },
+        {
+          "index": 2,
+          "text": "spielt"
+        },
+        {
+          "index": 3,
+          "text": "Weihnachtslieder"
+        },
+        {
+          "index": 4,
+          "text": "auf"
+        },
+        {
+          "index": 5,
+          "text": "der"
+        },
+        {
+          "index": 6,
+          "text": "Gitarre",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Kinder"
+        },
+        {
+          "index": 8,
+          "text": "lachen"
+        },
+        {
+          "index": 9,
+          "text": "und"
+        },
+        {
+          "index": 10,
+          "text": "knabbern"
+        },
+        {
+          "index": 11,
+          "text": "an"
+        },
+        {
+          "index": 12,
+          "text": "Lebkuchen",
+          "trailingPunct": ".",
+          "gloss": "gingerbread"
+        },
+        {
+          "index": 13,
+          "text": "Lukas"
+        },
+        {
+          "index": 14,
+          "text": "lächelt"
+        },
+        {
+          "index": 15,
+          "text": "zufrieden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "He loves the Christmas season with all its wonders.",
+      "targetText": "Er liebt die Weihnachtszeit mit all ihren Wundern.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Er"
+        },
+        {
+          "index": 1,
+          "text": "liebt"
+        },
+        {
+          "index": 2,
+          "text": "die"
+        },
+        {
+          "index": 3,
+          "text": "Weihnachtszeit",
+          "gloss": "Christmas season"
+        },
+        {
+          "index": 4,
+          "text": "mit"
+        },
+        {
+          "index": 5,
+          "text": "all"
+        },
+        {
+          "index": 6,
+          "text": "ihren"
+        },
+        {
+          "index": 7,
+          "text": "Wundern",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 86,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/auf-dem-weihnachtsmarkt"
+  },
+  "summary": "In December, Lukas visits a magical Christmas market filled with lights, music, and the scent of mulled wine and roasted almonds.",
+  "readingMinutes": 1,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "id": "de-im-biergarten",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Im Biergarten",
+  "sourceTitle": "Im Biergarten",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "It's Friday evening, and Felix is meeting his friends at the beer garden. The air is warm and smells of freshly baked bread.",
+      "targetText": "Es ist Freitagabend und Felix trifft seine Freunde im Biergarten. Die Luft ist warm und duftet nach frisch gebackenem Brot.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Es"
+        },
+        {
+          "index": 1,
+          "text": "ist"
+        },
+        {
+          "index": 2,
+          "text": "Freitagabend"
+        },
+        {
+          "index": 3,
+          "text": "und"
+        },
+        {
+          "index": 4,
+          "text": "Felix"
+        },
+        {
+          "index": 5,
+          "text": "trifft"
+        },
+        {
+          "index": 6,
+          "text": "seine"
+        },
+        {
+          "index": 7,
+          "text": "Freunde",
+          "gloss": "friends"
+        },
+        {
+          "index": 8,
+          "text": "im"
+        },
+        {
+          "index": 9,
+          "text": "Biergarten",
+          "trailingPunct": ".",
+          "gloss": "beer garden"
+        },
+        {
+          "index": 10,
+          "text": "Die"
+        },
+        {
+          "index": 11,
+          "text": "Luft"
+        },
+        {
+          "index": 12,
+          "text": "ist"
+        },
+        {
+          "index": 13,
+          "text": "warm"
+        },
+        {
+          "index": 14,
+          "text": "und"
+        },
+        {
+          "index": 15,
+          "text": "duftet"
+        },
+        {
+          "index": 16,
+          "text": "nach"
+        },
+        {
+          "index": 17,
+          "text": "frisch"
+        },
+        {
+          "index": 18,
+          "text": "gebackenem"
+        },
+        {
+          "index": 19,
+          "text": "Brot",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "They sit under a large chestnut tree that provides shade. \"What would you like to drink?\" Lisa asks with a smile.",
+      "targetText": "Sie sitzen unter einem großen Kastanienbaum, der Schatten spendet. „Was möchtest du trinken?“, fragt Lisa mit einem Lächeln.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "sitzen"
+        },
+        {
+          "index": 2,
+          "text": "unter"
+        },
+        {
+          "index": 3,
+          "text": "einem"
+        },
+        {
+          "index": 4,
+          "text": "großen"
+        },
+        {
+          "index": 5,
+          "text": "Kastanienbaum",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "der"
+        },
+        {
+          "index": 7,
+          "text": "Schatten"
+        },
+        {
+          "index": 8,
+          "text": "spendet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Was",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 10,
+          "text": "möchtest"
+        },
+        {
+          "index": 11,
+          "text": "du"
+        },
+        {
+          "index": 12,
+          "text": "trinken",
+          "trailingPunct": "?“,"
+        },
+        {
+          "index": 13,
+          "text": "fragt"
+        },
+        {
+          "index": 14,
+          "text": "Lisa"
+        },
+        {
+          "index": 15,
+          "text": "mit"
+        },
+        {
+          "index": 16,
+          "text": "einem"
+        },
+        {
+          "index": 17,
+          "text": "Lächeln",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"A pale lager, please,\" Felix replies cheerfully.",
+      "targetText": "„Ein helles Bier, bitte“, antwortet Felix fröhlich.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ein",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 1,
+          "text": "helles"
+        },
+        {
+          "index": 2,
+          "text": "Bier",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "bitte",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 4,
+          "text": "antwortet"
+        },
+        {
+          "index": 5,
+          "text": "Felix"
+        },
+        {
+          "index": 6,
+          "text": "fröhlich",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The waitress brings the beer and a large, salty pretzel.",
+      "targetText": "Die Kellnerin bringt das Bier und eine große, salzige Brezel.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Kellnerin",
+          "gloss": "waitress"
+        },
+        {
+          "index": 2,
+          "text": "bringt"
+        },
+        {
+          "index": 3,
+          "text": "das"
+        },
+        {
+          "index": 4,
+          "text": "Bier"
+        },
+        {
+          "index": 5,
+          "text": "und"
+        },
+        {
+          "index": 6,
+          "text": "eine"
+        },
+        {
+          "index": 7,
+          "text": "große",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "salzige"
+        },
+        {
+          "index": 9,
+          "text": "Brezel",
+          "trailingPunct": ".",
+          "gloss": "pretzel"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Felix also orders a portion of Obatzda with crusty bread.",
+      "targetText": "Felix bestellt auch eine Portion Obatzda mit knusprigem Brot.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Felix"
+        },
+        {
+          "index": 1,
+          "text": "bestellt"
+        },
+        {
+          "index": 2,
+          "text": "auch"
+        },
+        {
+          "index": 3,
+          "text": "eine"
+        },
+        {
+          "index": 4,
+          "text": "Portion"
+        },
+        {
+          "index": 5,
+          "text": "Obatzda"
+        },
+        {
+          "index": 6,
+          "text": "mit"
+        },
+        {
+          "index": 7,
+          "text": "knusprigem"
+        },
+        {
+          "index": 8,
+          "text": "Brot",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The friends chat about their week and laugh a lot.",
+      "targetText": "Die Freunde plaudern über ihre Woche und lachen viel.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Freunde",
+          "gloss": "friends"
+        },
+        {
+          "index": 2,
+          "text": "plaudern"
+        },
+        {
+          "index": 3,
+          "text": "über"
+        },
+        {
+          "index": 4,
+          "text": "ihre"
+        },
+        {
+          "index": 5,
+          "text": "Woche"
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "lachen"
+        },
+        {
+          "index": 8,
+          "text": "viel",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Markus talks enthusiastically about his new job.",
+      "targetText": "Markus erzählt begeistert von seinem neuen Job.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Markus"
+        },
+        {
+          "index": 1,
+          "text": "erzählt"
+        },
+        {
+          "index": 2,
+          "text": "begeistert"
+        },
+        {
+          "index": 3,
+          "text": "von"
+        },
+        {
+          "index": 4,
+          "text": "seinem"
+        },
+        {
+          "index": 5,
+          "text": "neuen"
+        },
+        {
+          "index": 6,
+          "text": "Job",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Lisa shows colorful photos from her vacation in Italy.",
+      "targetText": "Lisa zeigt bunte Fotos von ihrem Urlaub in Italien.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lisa"
+        },
+        {
+          "index": 1,
+          "text": "zeigt"
+        },
+        {
+          "index": 2,
+          "text": "bunte"
+        },
+        {
+          "index": 3,
+          "text": "Fotos"
+        },
+        {
+          "index": 4,
+          "text": "von"
+        },
+        {
+          "index": 5,
+          "text": "ihrem"
+        },
+        {
+          "index": 6,
+          "text": "Urlaub",
+          "gloss": "vacation"
+        },
+        {
+          "index": 7,
+          "text": "in"
+        },
+        {
+          "index": 8,
+          "text": "Italien",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Music plays softly in the background and creates a cozy atmosphere.",
+      "targetText": "Die Musik spielt leise im Hintergrund und schafft eine gemütliche Atmosphäre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Musik"
+        },
+        {
+          "index": 2,
+          "text": "spielt"
+        },
+        {
+          "index": 3,
+          "text": "leise"
+        },
+        {
+          "index": 4,
+          "text": "im"
+        },
+        {
+          "index": 5,
+          "text": "Hintergrund"
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "schafft"
+        },
+        {
+          "index": 8,
+          "text": "eine"
+        },
+        {
+          "index": 9,
+          "text": "gemütliche"
+        },
+        {
+          "index": 10,
+          "text": "Atmosphäre",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "The sun slowly sinks behind the trees. \"This is the best part of the week,\" Felix says contentedly.",
+      "targetText": "Die Sonne sinkt langsam hinter den Bäumen. „Das ist der beste Teil der Woche“, sagt Felix zufrieden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Sonne"
+        },
+        {
+          "index": 2,
+          "text": "sinkt"
+        },
+        {
+          "index": 3,
+          "text": "langsam"
+        },
+        {
+          "index": 4,
+          "text": "hinter"
+        },
+        {
+          "index": 5,
+          "text": "den"
+        },
+        {
+          "index": 6,
+          "text": "Bäumen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Das",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 8,
+          "text": "ist"
+        },
+        {
+          "index": 9,
+          "text": "der"
+        },
+        {
+          "index": 10,
+          "text": "beste"
+        },
+        {
+          "index": 11,
+          "text": "Teil"
+        },
+        {
+          "index": 12,
+          "text": "der"
+        },
+        {
+          "index": 13,
+          "text": "Woche",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 14,
+          "text": "sagt"
+        },
+        {
+          "index": 15,
+          "text": "Felix"
+        },
+        {
+          "index": 16,
+          "text": "zufrieden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Everyone laughs and enjoys the moment.",
+      "targetText": "Alle lachen und genießen den Moment.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Alle"
+        },
+        {
+          "index": 1,
+          "text": "lachen"
+        },
+        {
+          "index": 2,
+          "text": "und"
+        },
+        {
+          "index": 3,
+          "text": "genießen"
+        },
+        {
+          "index": 4,
+          "text": "den"
+        },
+        {
+          "index": 5,
+          "text": "Moment",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "They stay until the sky turns dark and the stars begin to shine.",
+      "targetText": "Sie bleiben, bis der Himmel dunkel wird und die Sterne leuchten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "bleiben",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "bis"
+        },
+        {
+          "index": 3,
+          "text": "der"
+        },
+        {
+          "index": 4,
+          "text": "Himmel"
+        },
+        {
+          "index": 5,
+          "text": "dunkel",
+          "gloss": "dark"
+        },
+        {
+          "index": 6,
+          "text": "wird"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "die"
+        },
+        {
+          "index": 9,
+          "text": "Sterne"
+        },
+        {
+          "index": 10,
+          "text": "leuchten",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 134,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/im-biergarten"
+  },
+  "summary": "Es ist Freitagabend und Felix trifft seine Freunde im Biergarten. Die Luft duftet nach frisch gebackenem Brot und die Sonne scheint warm durch die Blätter des Kastanienbaums.",
+  "readingMinutes": 2,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

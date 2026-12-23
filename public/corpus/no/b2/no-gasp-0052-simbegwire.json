@@ -1,0 +1,3855 @@
+{
+  "id": "no-gasp-0052-simbegwire",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "Simbegwire",
+  "sourceTitle": "Simbegwire",
+  "summary": "When Simbegwire's mother died, she was very sad. Simbegwire's father did his best to take care of his daughter. Slowly, they learned to feel happy again, without Simbegwire's mother. Every morning they sat and talked about the day ahead. Every evening they made dinner together. After they washed the dishes, Simbegwire's father helped her with homework.",
+  "readingMinutes": 7,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "When Simbegwire's mother died, she was very sad. Simbegwire's father did his best to take care of his daughter. Slowly, they learned to feel happy again, without Simbegwire's mother. Every morning they sat and talked about the day ahead. Every evening they made dinner together. After they washed the dishes, Simbegwire's father helped her with homework.",
+      "targetText": "Da Simbegwires mor døde, ble hun veldig lei seg. Simbegwires far gjorde sitt beste for å ta hånd om datteren sin. Litt etter litt ble de lykkelige igjen, uten Simbegwires mor. Hver morgen satt de og snakket om dagen som lå foran dem. Hver kveld lagde de middag sammen. Etter at de hadde tatt oppvasken, hjalp Simbegwires far henne med leksene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 2,
+          "text": "mor"
+        },
+        {
+          "index": 3,
+          "text": "døde",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "ble"
+        },
+        {
+          "index": 5,
+          "text": "hun"
+        },
+        {
+          "index": 6,
+          "text": "veldig"
+        },
+        {
+          "index": 7,
+          "text": "lei"
+        },
+        {
+          "index": 8,
+          "text": "seg",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 10,
+          "text": "far"
+        },
+        {
+          "index": 11,
+          "text": "gjorde"
+        },
+        {
+          "index": 12,
+          "text": "sitt"
+        },
+        {
+          "index": 13,
+          "text": "beste"
+        },
+        {
+          "index": 14,
+          "text": "for"
+        },
+        {
+          "index": 15,
+          "text": "å"
+        },
+        {
+          "index": 16,
+          "text": "ta"
+        },
+        {
+          "index": 17,
+          "text": "hånd"
+        },
+        {
+          "index": 18,
+          "text": "om"
+        },
+        {
+          "index": 19,
+          "text": "datteren"
+        },
+        {
+          "index": 20,
+          "text": "sin",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Litt"
+        },
+        {
+          "index": 22,
+          "text": "etter"
+        },
+        {
+          "index": 23,
+          "text": "litt"
+        },
+        {
+          "index": 24,
+          "text": "ble"
+        },
+        {
+          "index": 25,
+          "text": "de"
+        },
+        {
+          "index": 26,
+          "text": "lykkelige"
+        },
+        {
+          "index": 27,
+          "text": "igjen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 28,
+          "text": "uten"
+        },
+        {
+          "index": 29,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 30,
+          "text": "mor",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "Hver"
+        },
+        {
+          "index": 32,
+          "text": "morgen"
+        },
+        {
+          "index": 33,
+          "text": "satt"
+        },
+        {
+          "index": 34,
+          "text": "de"
+        },
+        {
+          "index": 35,
+          "text": "og"
+        },
+        {
+          "index": 36,
+          "text": "snakket"
+        },
+        {
+          "index": 37,
+          "text": "om"
+        },
+        {
+          "index": 38,
+          "text": "dagen"
+        },
+        {
+          "index": 39,
+          "text": "som"
+        },
+        {
+          "index": 40,
+          "text": "lå"
+        },
+        {
+          "index": 41,
+          "text": "foran"
+        },
+        {
+          "index": 42,
+          "text": "dem",
+          "trailingPunct": "."
+        },
+        {
+          "index": 43,
+          "text": "Hver"
+        },
+        {
+          "index": 44,
+          "text": "kveld"
+        },
+        {
+          "index": 45,
+          "text": "lagde"
+        },
+        {
+          "index": 46,
+          "text": "de"
+        },
+        {
+          "index": 47,
+          "text": "middag"
+        },
+        {
+          "index": 48,
+          "text": "sammen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 49,
+          "text": "Etter"
+        },
+        {
+          "index": 50,
+          "text": "at"
+        },
+        {
+          "index": 51,
+          "text": "de"
+        },
+        {
+          "index": 52,
+          "text": "hadde"
+        },
+        {
+          "index": 53,
+          "text": "tatt"
+        },
+        {
+          "index": 54,
+          "text": "oppvasken",
+          "trailingPunct": ","
+        },
+        {
+          "index": 55,
+          "text": "hjalp"
+        },
+        {
+          "index": 56,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 57,
+          "text": "far"
+        },
+        {
+          "index": 58,
+          "text": "henne"
+        },
+        {
+          "index": 59,
+          "text": "med"
+        },
+        {
+          "index": 60,
+          "text": "leksene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One day, Simbegwire's father came home later than usual. \"Where are you my child?\" he called. Simbegwire ran to her father. She stopped still when she saw that he was holding a woman's hand. \"I want you to meet someone special, my child. This is Anita,\" he said smiling.",
+      "targetText": "En dag kom Simbegwires far hjem senere enn vanlig. «Hvor er du, jenta mi?» ropte han. Simbegwire løp til faren sin. Hun stoppet opp da hun så at han holdt en dame i hånden. «Jeg vil at du skal møte en spesiell kvinne, jenta mi. Dette er Anita», sa han og smilte.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "dag"
+        },
+        {
+          "index": 2,
+          "text": "kom"
+        },
+        {
+          "index": 3,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 4,
+          "text": "far"
+        },
+        {
+          "index": 5,
+          "text": "hjem"
+        },
+        {
+          "index": 6,
+          "text": "senere"
+        },
+        {
+          "index": 7,
+          "text": "enn"
+        },
+        {
+          "index": 8,
+          "text": "vanlig",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Hvor",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 10,
+          "text": "er"
+        },
+        {
+          "index": 11,
+          "text": "du",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "jenta"
+        },
+        {
+          "index": 13,
+          "text": "mi",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 14,
+          "text": "ropte"
+        },
+        {
+          "index": 15,
+          "text": "han",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 17,
+          "text": "løp"
+        },
+        {
+          "index": 18,
+          "text": "til"
+        },
+        {
+          "index": 19,
+          "text": "faren"
+        },
+        {
+          "index": 20,
+          "text": "sin",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Hun"
+        },
+        {
+          "index": 22,
+          "text": "stoppet"
+        },
+        {
+          "index": 23,
+          "text": "opp"
+        },
+        {
+          "index": 24,
+          "text": "da"
+        },
+        {
+          "index": 25,
+          "text": "hun"
+        },
+        {
+          "index": 26,
+          "text": "så"
+        },
+        {
+          "index": 27,
+          "text": "at"
+        },
+        {
+          "index": 28,
+          "text": "han"
+        },
+        {
+          "index": 29,
+          "text": "holdt"
+        },
+        {
+          "index": 30,
+          "text": "en"
+        },
+        {
+          "index": 31,
+          "text": "dame"
+        },
+        {
+          "index": 32,
+          "text": "i"
+        },
+        {
+          "index": 33,
+          "text": "hånden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 35,
+          "text": "vil"
+        },
+        {
+          "index": 36,
+          "text": "at"
+        },
+        {
+          "index": 37,
+          "text": "du"
+        },
+        {
+          "index": 38,
+          "text": "skal"
+        },
+        {
+          "index": 39,
+          "text": "møte"
+        },
+        {
+          "index": 40,
+          "text": "en"
+        },
+        {
+          "index": 41,
+          "text": "spesiell"
+        },
+        {
+          "index": 42,
+          "text": "kvinne",
+          "trailingPunct": ","
+        },
+        {
+          "index": 43,
+          "text": "jenta"
+        },
+        {
+          "index": 44,
+          "text": "mi",
+          "trailingPunct": "."
+        },
+        {
+          "index": 45,
+          "text": "Dette"
+        },
+        {
+          "index": 46,
+          "text": "er"
+        },
+        {
+          "index": 47,
+          "text": "Anita",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 48,
+          "text": "sa"
+        },
+        {
+          "index": 49,
+          "text": "han"
+        },
+        {
+          "index": 50,
+          "text": "og"
+        },
+        {
+          "index": 51,
+          "text": "smilte",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"Hello Simbegwire, your father told me a lot about you,\" said Anita. But she did not smile or take the girl's hand. Simbegwire's father was happy and excited. He talked about the three of them living together, and how good their life would be. \"My child, I hope you will accept Anita as your mother,\" he said.",
+      "targetText": "«Hei Simbegwire, faren din har fortalt meg mye om deg», sa Anita. Men hun smilte ikke og tok ikke hånden til jenta. Simbegwires far var glad og begeistret. Han snakket om at de tre skulle bo sammen, og hvor godt de skulle få det. «Jenta mi, jeg håper du vil akseptere Anita som moren din», sa han.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hei",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "Simbegwire",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "faren"
+        },
+        {
+          "index": 3,
+          "text": "din"
+        },
+        {
+          "index": 4,
+          "text": "har"
+        },
+        {
+          "index": 5,
+          "text": "fortalt"
+        },
+        {
+          "index": 6,
+          "text": "meg"
+        },
+        {
+          "index": 7,
+          "text": "mye"
+        },
+        {
+          "index": 8,
+          "text": "om"
+        },
+        {
+          "index": 9,
+          "text": "deg",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 10,
+          "text": "sa"
+        },
+        {
+          "index": 11,
+          "text": "Anita",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Men"
+        },
+        {
+          "index": 13,
+          "text": "hun"
+        },
+        {
+          "index": 14,
+          "text": "smilte"
+        },
+        {
+          "index": 15,
+          "text": "ikke"
+        },
+        {
+          "index": 16,
+          "text": "og"
+        },
+        {
+          "index": 17,
+          "text": "tok"
+        },
+        {
+          "index": 18,
+          "text": "ikke"
+        },
+        {
+          "index": 19,
+          "text": "hånden"
+        },
+        {
+          "index": 20,
+          "text": "til"
+        },
+        {
+          "index": 21,
+          "text": "jenta",
+          "trailingPunct": "."
+        },
+        {
+          "index": 22,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 23,
+          "text": "far"
+        },
+        {
+          "index": 24,
+          "text": "var"
+        },
+        {
+          "index": 25,
+          "text": "glad"
+        },
+        {
+          "index": 26,
+          "text": "og"
+        },
+        {
+          "index": 27,
+          "text": "begeistret",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Han"
+        },
+        {
+          "index": 29,
+          "text": "snakket"
+        },
+        {
+          "index": 30,
+          "text": "om"
+        },
+        {
+          "index": 31,
+          "text": "at"
+        },
+        {
+          "index": 32,
+          "text": "de"
+        },
+        {
+          "index": 33,
+          "text": "tre"
+        },
+        {
+          "index": 34,
+          "text": "skulle"
+        },
+        {
+          "index": 35,
+          "text": "bo"
+        },
+        {
+          "index": 36,
+          "text": "sammen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 37,
+          "text": "og"
+        },
+        {
+          "index": 38,
+          "text": "hvor"
+        },
+        {
+          "index": 39,
+          "text": "godt"
+        },
+        {
+          "index": 40,
+          "text": "de"
+        },
+        {
+          "index": 41,
+          "text": "skulle"
+        },
+        {
+          "index": 42,
+          "text": "få"
+        },
+        {
+          "index": 43,
+          "text": "det",
+          "trailingPunct": "."
+        },
+        {
+          "index": 44,
+          "text": "Jenta",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 45,
+          "text": "mi",
+          "trailingPunct": ","
+        },
+        {
+          "index": 46,
+          "text": "jeg"
+        },
+        {
+          "index": 47,
+          "text": "håper"
+        },
+        {
+          "index": 48,
+          "text": "du"
+        },
+        {
+          "index": 49,
+          "text": "vil"
+        },
+        {
+          "index": 50,
+          "text": "akseptere"
+        },
+        {
+          "index": 51,
+          "text": "Anita"
+        },
+        {
+          "index": 52,
+          "text": "som"
+        },
+        {
+          "index": 53,
+          "text": "moren"
+        },
+        {
+          "index": 54,
+          "text": "din",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 55,
+          "text": "sa"
+        },
+        {
+          "index": 56,
+          "text": "han",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Simbegwire's life changed. She no longer had time to sit with her father in the mornings. Anita gave her so many household chores that she was too tired to do her school work in the evenings. She went straight to bed after dinner. Her only comfort was the colourful blanket her mother gave her. Simbegwire's father did not seem to notice that his daughter was unhappy.",
+      "targetText": "Livet til Simbegwire forandret seg. Hun hadde ikke lenger tid til å sitte sammen med faren sin om morgenen. Anita ga henne så mye husarbeid at hun ble for sliten til å gjøre leksene om kvelden. Hun gikk rett til sengs etter middag. Den eneste trøsten hun hadde var et fargerikt teppe moren hennes hadde gitt henne. Det virket ikke som Simbegwires far merket at datteren hans var ulykkelig.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Livet"
+        },
+        {
+          "index": 1,
+          "text": "til"
+        },
+        {
+          "index": 2,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 3,
+          "text": "forandret"
+        },
+        {
+          "index": 4,
+          "text": "seg",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Hun"
+        },
+        {
+          "index": 6,
+          "text": "hadde"
+        },
+        {
+          "index": 7,
+          "text": "ikke"
+        },
+        {
+          "index": 8,
+          "text": "lenger"
+        },
+        {
+          "index": 9,
+          "text": "tid"
+        },
+        {
+          "index": 10,
+          "text": "til"
+        },
+        {
+          "index": 11,
+          "text": "å"
+        },
+        {
+          "index": 12,
+          "text": "sitte"
+        },
+        {
+          "index": 13,
+          "text": "sammen"
+        },
+        {
+          "index": 14,
+          "text": "med"
+        },
+        {
+          "index": 15,
+          "text": "faren"
+        },
+        {
+          "index": 16,
+          "text": "sin"
+        },
+        {
+          "index": 17,
+          "text": "om"
+        },
+        {
+          "index": 18,
+          "text": "morgenen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Anita"
+        },
+        {
+          "index": 20,
+          "text": "ga"
+        },
+        {
+          "index": 21,
+          "text": "henne"
+        },
+        {
+          "index": 22,
+          "text": "så"
+        },
+        {
+          "index": 23,
+          "text": "mye"
+        },
+        {
+          "index": 24,
+          "text": "husarbeid"
+        },
+        {
+          "index": 25,
+          "text": "at"
+        },
+        {
+          "index": 26,
+          "text": "hun"
+        },
+        {
+          "index": 27,
+          "text": "ble"
+        },
+        {
+          "index": 28,
+          "text": "for"
+        },
+        {
+          "index": 29,
+          "text": "sliten"
+        },
+        {
+          "index": 30,
+          "text": "til"
+        },
+        {
+          "index": 31,
+          "text": "å"
+        },
+        {
+          "index": 32,
+          "text": "gjøre"
+        },
+        {
+          "index": 33,
+          "text": "leksene"
+        },
+        {
+          "index": 34,
+          "text": "om"
+        },
+        {
+          "index": 35,
+          "text": "kvelden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 36,
+          "text": "Hun"
+        },
+        {
+          "index": 37,
+          "text": "gikk"
+        },
+        {
+          "index": 38,
+          "text": "rett"
+        },
+        {
+          "index": 39,
+          "text": "til"
+        },
+        {
+          "index": 40,
+          "text": "sengs"
+        },
+        {
+          "index": 41,
+          "text": "etter"
+        },
+        {
+          "index": 42,
+          "text": "middag",
+          "trailingPunct": "."
+        },
+        {
+          "index": 43,
+          "text": "Den"
+        },
+        {
+          "index": 44,
+          "text": "eneste"
+        },
+        {
+          "index": 45,
+          "text": "trøsten"
+        },
+        {
+          "index": 46,
+          "text": "hun"
+        },
+        {
+          "index": 47,
+          "text": "hadde"
+        },
+        {
+          "index": 48,
+          "text": "var"
+        },
+        {
+          "index": 49,
+          "text": "et"
+        },
+        {
+          "index": 50,
+          "text": "fargerikt"
+        },
+        {
+          "index": 51,
+          "text": "teppe"
+        },
+        {
+          "index": 52,
+          "text": "moren"
+        },
+        {
+          "index": 53,
+          "text": "hennes"
+        },
+        {
+          "index": 54,
+          "text": "hadde"
+        },
+        {
+          "index": 55,
+          "text": "gitt"
+        },
+        {
+          "index": 56,
+          "text": "henne",
+          "trailingPunct": "."
+        },
+        {
+          "index": 57,
+          "text": "Det"
+        },
+        {
+          "index": 58,
+          "text": "virket"
+        },
+        {
+          "index": 59,
+          "text": "ikke"
+        },
+        {
+          "index": 60,
+          "text": "som"
+        },
+        {
+          "index": 61,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 62,
+          "text": "far"
+        },
+        {
+          "index": 63,
+          "text": "merket"
+        },
+        {
+          "index": 64,
+          "text": "at"
+        },
+        {
+          "index": 65,
+          "text": "datteren"
+        },
+        {
+          "index": 66,
+          "text": "hans"
+        },
+        {
+          "index": 67,
+          "text": "var"
+        },
+        {
+          "index": 68,
+          "text": "ulykkelig",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "After a few months, Simbegwire's father told them that he would be away from home for a while. \"I have to travel for my job,\" he said. \"But I know you will look after each other.\" Simbegwire's face fell, but her father did not notice. Anita did not say anything. She was not happy either.",
+      "targetText": "Etter noen måneder fortalte Simbegwires far dem at han skulle være borte en stund. «Jeg må reise på grunn av jobben min», sa han. «Men jeg vet at dere kommer til ta vare på hverandre.» Simbegwire så trist ut, men faren la ikke merke til det. Anita sa ikke noe. Hun var ikke glad hun heller.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Etter"
+        },
+        {
+          "index": 1,
+          "text": "noen"
+        },
+        {
+          "index": 2,
+          "text": "måneder"
+        },
+        {
+          "index": 3,
+          "text": "fortalte"
+        },
+        {
+          "index": 4,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 5,
+          "text": "far"
+        },
+        {
+          "index": 6,
+          "text": "dem"
+        },
+        {
+          "index": 7,
+          "text": "at"
+        },
+        {
+          "index": 8,
+          "text": "han"
+        },
+        {
+          "index": 9,
+          "text": "skulle"
+        },
+        {
+          "index": 10,
+          "text": "være"
+        },
+        {
+          "index": 11,
+          "text": "borte"
+        },
+        {
+          "index": 12,
+          "text": "en"
+        },
+        {
+          "index": 13,
+          "text": "stund",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 15,
+          "text": "må"
+        },
+        {
+          "index": 16,
+          "text": "reise"
+        },
+        {
+          "index": 17,
+          "text": "på"
+        },
+        {
+          "index": 18,
+          "text": "grunn"
+        },
+        {
+          "index": 19,
+          "text": "av"
+        },
+        {
+          "index": 20,
+          "text": "jobben"
+        },
+        {
+          "index": 21,
+          "text": "min",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 22,
+          "text": "sa"
+        },
+        {
+          "index": 23,
+          "text": "han",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Men",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 25,
+          "text": "jeg"
+        },
+        {
+          "index": 26,
+          "text": "vet"
+        },
+        {
+          "index": 27,
+          "text": "at"
+        },
+        {
+          "index": 28,
+          "text": "dere"
+        },
+        {
+          "index": 29,
+          "text": "kommer"
+        },
+        {
+          "index": 30,
+          "text": "til"
+        },
+        {
+          "index": 31,
+          "text": "ta"
+        },
+        {
+          "index": 32,
+          "text": "vare"
+        },
+        {
+          "index": 33,
+          "text": "på"
+        },
+        {
+          "index": 34,
+          "text": "hverandre",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 35,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 36,
+          "text": "så"
+        },
+        {
+          "index": 37,
+          "text": "trist"
+        },
+        {
+          "index": 38,
+          "text": "ut",
+          "trailingPunct": ","
+        },
+        {
+          "index": 39,
+          "text": "men"
+        },
+        {
+          "index": 40,
+          "text": "faren"
+        },
+        {
+          "index": 41,
+          "text": "la"
+        },
+        {
+          "index": 42,
+          "text": "ikke"
+        },
+        {
+          "index": 43,
+          "text": "merke"
+        },
+        {
+          "index": 44,
+          "text": "til"
+        },
+        {
+          "index": 45,
+          "text": "det",
+          "trailingPunct": "."
+        },
+        {
+          "index": 46,
+          "text": "Anita"
+        },
+        {
+          "index": 47,
+          "text": "sa"
+        },
+        {
+          "index": 48,
+          "text": "ikke"
+        },
+        {
+          "index": 49,
+          "text": "noe",
+          "trailingPunct": "."
+        },
+        {
+          "index": 50,
+          "text": "Hun"
+        },
+        {
+          "index": 51,
+          "text": "var"
+        },
+        {
+          "index": 52,
+          "text": "ikke"
+        },
+        {
+          "index": 53,
+          "text": "glad"
+        },
+        {
+          "index": 54,
+          "text": "hun"
+        },
+        {
+          "index": 55,
+          "text": "heller",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Things got worse for Simbegwire. If she didn't finish her chores, or she complained, Anita hit her. And at dinner, the woman ate most of the food, leaving Simbegwire with only a few scraps. Each night Simbegwire cried herself to sleep, hugging her mother's blanket.",
+      "targetText": "Ting ble bare verre for Simbegwire. Hvis hun ikke gjorde ferdig husarbeidet, eller klagde, slo Anita henne. Og under middagen spiste Anita det meste av maten, slik at Simbegwire bare fikk noen få rester. Hver natt gråt Simbegwire til hun falt i søvn mens hun klemte rundt teppet fra moren sin.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ting"
+        },
+        {
+          "index": 1,
+          "text": "ble"
+        },
+        {
+          "index": 2,
+          "text": "bare"
+        },
+        {
+          "index": 3,
+          "text": "verre"
+        },
+        {
+          "index": 4,
+          "text": "for"
+        },
+        {
+          "index": 5,
+          "text": "Simbegwire",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Hvis"
+        },
+        {
+          "index": 7,
+          "text": "hun"
+        },
+        {
+          "index": 8,
+          "text": "ikke"
+        },
+        {
+          "index": 9,
+          "text": "gjorde"
+        },
+        {
+          "index": 10,
+          "text": "ferdig"
+        },
+        {
+          "index": 11,
+          "text": "husarbeidet",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "eller"
+        },
+        {
+          "index": 13,
+          "text": "klagde",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "slo"
+        },
+        {
+          "index": 15,
+          "text": "Anita"
+        },
+        {
+          "index": 16,
+          "text": "henne",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Og"
+        },
+        {
+          "index": 18,
+          "text": "under"
+        },
+        {
+          "index": 19,
+          "text": "middagen"
+        },
+        {
+          "index": 20,
+          "text": "spiste"
+        },
+        {
+          "index": 21,
+          "text": "Anita"
+        },
+        {
+          "index": 22,
+          "text": "det"
+        },
+        {
+          "index": 23,
+          "text": "meste"
+        },
+        {
+          "index": 24,
+          "text": "av"
+        },
+        {
+          "index": 25,
+          "text": "maten",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "slik"
+        },
+        {
+          "index": 27,
+          "text": "at"
+        },
+        {
+          "index": 28,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 29,
+          "text": "bare"
+        },
+        {
+          "index": 30,
+          "text": "fikk"
+        },
+        {
+          "index": 31,
+          "text": "noen"
+        },
+        {
+          "index": 32,
+          "text": "få"
+        },
+        {
+          "index": 33,
+          "text": "rester",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "Hver"
+        },
+        {
+          "index": 35,
+          "text": "natt"
+        },
+        {
+          "index": 36,
+          "text": "gråt"
+        },
+        {
+          "index": 37,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 38,
+          "text": "til"
+        },
+        {
+          "index": 39,
+          "text": "hun"
+        },
+        {
+          "index": 40,
+          "text": "falt"
+        },
+        {
+          "index": 41,
+          "text": "i"
+        },
+        {
+          "index": 42,
+          "text": "søvn"
+        },
+        {
+          "index": 43,
+          "text": "mens"
+        },
+        {
+          "index": 44,
+          "text": "hun"
+        },
+        {
+          "index": 45,
+          "text": "klemte"
+        },
+        {
+          "index": 46,
+          "text": "rundt"
+        },
+        {
+          "index": 47,
+          "text": "teppet"
+        },
+        {
+          "index": 48,
+          "text": "fra"
+        },
+        {
+          "index": 49,
+          "text": "moren"
+        },
+        {
+          "index": 50,
+          "text": "sin",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "One morning, Simbegwire was late getting out of bed. \"You lazy girl!\" Anita shouted. She pulled Simbegwire out of bed. The precious blanket caught on a nail, and tore in two.",
+      "targetText": "En morgen brukte Simbegwire lang tid på å stå opp. «Din latsabb!» ropte Anita. Hun dro Simbegwire ut av sengen. Teppet hun var så glad i satt fast på en spiker og revnet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "morgen"
+        },
+        {
+          "index": 2,
+          "text": "brukte"
+        },
+        {
+          "index": 3,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 4,
+          "text": "lang"
+        },
+        {
+          "index": 5,
+          "text": "tid"
+        },
+        {
+          "index": 6,
+          "text": "på"
+        },
+        {
+          "index": 7,
+          "text": "å"
+        },
+        {
+          "index": 8,
+          "text": "stå"
+        },
+        {
+          "index": 9,
+          "text": "opp",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Din",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 11,
+          "text": "latsabb",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 12,
+          "text": "ropte"
+        },
+        {
+          "index": 13,
+          "text": "Anita",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Hun"
+        },
+        {
+          "index": 15,
+          "text": "dro"
+        },
+        {
+          "index": 16,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 17,
+          "text": "ut"
+        },
+        {
+          "index": 18,
+          "text": "av"
+        },
+        {
+          "index": 19,
+          "text": "sengen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Teppet"
+        },
+        {
+          "index": 21,
+          "text": "hun"
+        },
+        {
+          "index": 22,
+          "text": "var"
+        },
+        {
+          "index": 23,
+          "text": "så"
+        },
+        {
+          "index": 24,
+          "text": "glad"
+        },
+        {
+          "index": 25,
+          "text": "i"
+        },
+        {
+          "index": 26,
+          "text": "satt"
+        },
+        {
+          "index": 27,
+          "text": "fast"
+        },
+        {
+          "index": 28,
+          "text": "på"
+        },
+        {
+          "index": 29,
+          "text": "en"
+        },
+        {
+          "index": 30,
+          "text": "spiker"
+        },
+        {
+          "index": 31,
+          "text": "og"
+        },
+        {
+          "index": 32,
+          "text": "revnet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Simbegwire was very upset. She decided to run away from home. She took the pieces of her mother's blanket, packed some food, and left the house. She followed the road her father had taken.",
+      "targetText": "Simbegwire ble veldig opprørt. Hun bestemte seg for å rømme. Hun tok bitene fra morens teppe, pakket litt mat og dro av gårde. Hun fulgte den samme veien som faren hennes hadde tatt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 1,
+          "text": "ble"
+        },
+        {
+          "index": 2,
+          "text": "veldig"
+        },
+        {
+          "index": 3,
+          "text": "opprørt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Hun"
+        },
+        {
+          "index": 5,
+          "text": "bestemte"
+        },
+        {
+          "index": 6,
+          "text": "seg"
+        },
+        {
+          "index": 7,
+          "text": "for"
+        },
+        {
+          "index": 8,
+          "text": "å"
+        },
+        {
+          "index": 9,
+          "text": "rømme",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Hun"
+        },
+        {
+          "index": 11,
+          "text": "tok"
+        },
+        {
+          "index": 12,
+          "text": "bitene"
+        },
+        {
+          "index": 13,
+          "text": "fra"
+        },
+        {
+          "index": 14,
+          "text": "morens"
+        },
+        {
+          "index": 15,
+          "text": "teppe",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "pakket"
+        },
+        {
+          "index": 17,
+          "text": "litt"
+        },
+        {
+          "index": 18,
+          "text": "mat"
+        },
+        {
+          "index": 19,
+          "text": "og"
+        },
+        {
+          "index": 20,
+          "text": "dro"
+        },
+        {
+          "index": 21,
+          "text": "av"
+        },
+        {
+          "index": 22,
+          "text": "gårde",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "Hun"
+        },
+        {
+          "index": 24,
+          "text": "fulgte"
+        },
+        {
+          "index": 25,
+          "text": "den"
+        },
+        {
+          "index": 26,
+          "text": "samme"
+        },
+        {
+          "index": 27,
+          "text": "veien"
+        },
+        {
+          "index": 28,
+          "text": "som"
+        },
+        {
+          "index": 29,
+          "text": "faren"
+        },
+        {
+          "index": 30,
+          "text": "hennes"
+        },
+        {
+          "index": 31,
+          "text": "hadde"
+        },
+        {
+          "index": 32,
+          "text": "tatt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "When it came to evening, she climbed a tall tree near a stream and made a bed for herself in the branches. As she went to sleep, she sang: \"Maama, maama, maama, you left me. You left me and never came back. Father doesn't love me anymore. Mother, when are you coming back? You left me.\"",
+      "targetText": "Da kvelden kom, klatret hun opp i et høyt tre ved en bekk og redde seg en seng i grenene. Da hun gikk og la seg, sang hun: «Mamma, mamma, mamma, du forlot meg. Du forlot meg og kom aldri tilbake. Pappa er ikke glad i meg lenger. Mamma, når kommer du tilbake? Du forlot meg.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "kvelden"
+        },
+        {
+          "index": 2,
+          "text": "kom",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "klatret"
+        },
+        {
+          "index": 4,
+          "text": "hun"
+        },
+        {
+          "index": 5,
+          "text": "opp"
+        },
+        {
+          "index": 6,
+          "text": "i"
+        },
+        {
+          "index": 7,
+          "text": "et"
+        },
+        {
+          "index": 8,
+          "text": "høyt"
+        },
+        {
+          "index": 9,
+          "text": "tre"
+        },
+        {
+          "index": 10,
+          "text": "ved"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "bekk"
+        },
+        {
+          "index": 13,
+          "text": "og"
+        },
+        {
+          "index": 14,
+          "text": "redde"
+        },
+        {
+          "index": 15,
+          "text": "seg"
+        },
+        {
+          "index": 16,
+          "text": "en"
+        },
+        {
+          "index": 17,
+          "text": "seng"
+        },
+        {
+          "index": 18,
+          "text": "i"
+        },
+        {
+          "index": 19,
+          "text": "grenene",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Da"
+        },
+        {
+          "index": 21,
+          "text": "hun"
+        },
+        {
+          "index": 22,
+          "text": "gikk"
+        },
+        {
+          "index": 23,
+          "text": "og"
+        },
+        {
+          "index": 24,
+          "text": "la"
+        },
+        {
+          "index": 25,
+          "text": "seg",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "sang"
+        },
+        {
+          "index": 27,
+          "text": "hun",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 28,
+          "text": "Mamma",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 29,
+          "text": "mamma",
+          "trailingPunct": ","
+        },
+        {
+          "index": 30,
+          "text": "mamma",
+          "trailingPunct": ","
+        },
+        {
+          "index": 31,
+          "text": "du"
+        },
+        {
+          "index": 32,
+          "text": "forlot"
+        },
+        {
+          "index": 33,
+          "text": "meg",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "Du"
+        },
+        {
+          "index": 35,
+          "text": "forlot"
+        },
+        {
+          "index": 36,
+          "text": "meg"
+        },
+        {
+          "index": 37,
+          "text": "og"
+        },
+        {
+          "index": 38,
+          "text": "kom"
+        },
+        {
+          "index": 39,
+          "text": "aldri"
+        },
+        {
+          "index": 40,
+          "text": "tilbake",
+          "trailingPunct": "."
+        },
+        {
+          "index": 41,
+          "text": "Pappa"
+        },
+        {
+          "index": 42,
+          "text": "er"
+        },
+        {
+          "index": 43,
+          "text": "ikke"
+        },
+        {
+          "index": 44,
+          "text": "glad"
+        },
+        {
+          "index": 45,
+          "text": "i"
+        },
+        {
+          "index": 46,
+          "text": "meg"
+        },
+        {
+          "index": 47,
+          "text": "lenger",
+          "trailingPunct": "."
+        },
+        {
+          "index": 48,
+          "text": "Mamma",
+          "trailingPunct": ","
+        },
+        {
+          "index": 49,
+          "text": "når"
+        },
+        {
+          "index": 50,
+          "text": "kommer"
+        },
+        {
+          "index": 51,
+          "text": "du"
+        },
+        {
+          "index": 52,
+          "text": "tilbake",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 53,
+          "text": "Du"
+        },
+        {
+          "index": 54,
+          "text": "forlot"
+        },
+        {
+          "index": 55,
+          "text": "meg",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "The next morning, Simbegwire sang the song again. When the women came to wash their clothes at the stream, they heard the sad song coming from the tall tree. They thought it was only the wind rustling the leaves, and carried on with their work. But one of the women listened very carefully to the song.",
+      "targetText": "Neste morgen sang Simbegwire sangen igjen. Da kvinnene kom for å vaske klærne sine i bekken, hørte de den triste sangen fra høyt oppe i treet. De trodde det bare var vinden som raslet med bladene og fortsatte med arbeidet sitt. Men én av kvinnene hørte veldig nøye på sangen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Neste"
+        },
+        {
+          "index": 1,
+          "text": "morgen"
+        },
+        {
+          "index": 2,
+          "text": "sang"
+        },
+        {
+          "index": 3,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 4,
+          "text": "sangen"
+        },
+        {
+          "index": 5,
+          "text": "igjen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Da"
+        },
+        {
+          "index": 7,
+          "text": "kvinnene"
+        },
+        {
+          "index": 8,
+          "text": "kom"
+        },
+        {
+          "index": 9,
+          "text": "for"
+        },
+        {
+          "index": 10,
+          "text": "å"
+        },
+        {
+          "index": 11,
+          "text": "vaske"
+        },
+        {
+          "index": 12,
+          "text": "klærne"
+        },
+        {
+          "index": 13,
+          "text": "sine"
+        },
+        {
+          "index": 14,
+          "text": "i"
+        },
+        {
+          "index": 15,
+          "text": "bekken",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "hørte"
+        },
+        {
+          "index": 17,
+          "text": "de"
+        },
+        {
+          "index": 18,
+          "text": "den"
+        },
+        {
+          "index": 19,
+          "text": "triste"
+        },
+        {
+          "index": 20,
+          "text": "sangen"
+        },
+        {
+          "index": 21,
+          "text": "fra"
+        },
+        {
+          "index": 22,
+          "text": "høyt"
+        },
+        {
+          "index": 23,
+          "text": "oppe"
+        },
+        {
+          "index": 24,
+          "text": "i"
+        },
+        {
+          "index": 25,
+          "text": "treet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "De"
+        },
+        {
+          "index": 27,
+          "text": "trodde"
+        },
+        {
+          "index": 28,
+          "text": "det"
+        },
+        {
+          "index": 29,
+          "text": "bare"
+        },
+        {
+          "index": 30,
+          "text": "var"
+        },
+        {
+          "index": 31,
+          "text": "vinden"
+        },
+        {
+          "index": 32,
+          "text": "som"
+        },
+        {
+          "index": 33,
+          "text": "raslet"
+        },
+        {
+          "index": 34,
+          "text": "med"
+        },
+        {
+          "index": 35,
+          "text": "bladene"
+        },
+        {
+          "index": 36,
+          "text": "og"
+        },
+        {
+          "index": 37,
+          "text": "fortsatte"
+        },
+        {
+          "index": 38,
+          "text": "med"
+        },
+        {
+          "index": 39,
+          "text": "arbeidet"
+        },
+        {
+          "index": 40,
+          "text": "sitt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 41,
+          "text": "Men"
+        },
+        {
+          "index": 42,
+          "text": "én"
+        },
+        {
+          "index": 43,
+          "text": "av"
+        },
+        {
+          "index": 44,
+          "text": "kvinnene"
+        },
+        {
+          "index": 45,
+          "text": "hørte"
+        },
+        {
+          "index": 46,
+          "text": "veldig"
+        },
+        {
+          "index": 47,
+          "text": "nøye"
+        },
+        {
+          "index": 48,
+          "text": "på"
+        },
+        {
+          "index": 49,
+          "text": "sangen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, \"Simbegwire, my brother's child!\" The other women stopped washing and helped Simbegwire to climb down from the tree. Her aunt hugged the little girl and tried to comfort her.",
+      "targetText": "Denne kvinnen så opp i treet. Da hun så jenta og bitene av det fargerike teppet, ropte hun: «Simbegwire, min brors datter!» De andre kvinnene stoppet å vaske og hjalp Simbegwire med å klatre ned fra treet. Tanta hennes ga den lille jenta en klem og prøvde å trøste henne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Denne"
+        },
+        {
+          "index": 1,
+          "text": "kvinnen"
+        },
+        {
+          "index": 2,
+          "text": "så"
+        },
+        {
+          "index": 3,
+          "text": "opp"
+        },
+        {
+          "index": 4,
+          "text": "i"
+        },
+        {
+          "index": 5,
+          "text": "treet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Da"
+        },
+        {
+          "index": 7,
+          "text": "hun"
+        },
+        {
+          "index": 8,
+          "text": "så"
+        },
+        {
+          "index": 9,
+          "text": "jenta"
+        },
+        {
+          "index": 10,
+          "text": "og"
+        },
+        {
+          "index": 11,
+          "text": "bitene"
+        },
+        {
+          "index": 12,
+          "text": "av"
+        },
+        {
+          "index": 13,
+          "text": "det"
+        },
+        {
+          "index": 14,
+          "text": "fargerike"
+        },
+        {
+          "index": 15,
+          "text": "teppet",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "ropte"
+        },
+        {
+          "index": 17,
+          "text": "hun",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 18,
+          "text": "Simbegwire",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "min"
+        },
+        {
+          "index": 20,
+          "text": "brors"
+        },
+        {
+          "index": 21,
+          "text": "datter",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 22,
+          "text": "De"
+        },
+        {
+          "index": 23,
+          "text": "andre"
+        },
+        {
+          "index": 24,
+          "text": "kvinnene"
+        },
+        {
+          "index": 25,
+          "text": "stoppet"
+        },
+        {
+          "index": 26,
+          "text": "å"
+        },
+        {
+          "index": 27,
+          "text": "vaske"
+        },
+        {
+          "index": 28,
+          "text": "og"
+        },
+        {
+          "index": 29,
+          "text": "hjalp"
+        },
+        {
+          "index": 30,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 31,
+          "text": "med"
+        },
+        {
+          "index": 32,
+          "text": "å"
+        },
+        {
+          "index": 33,
+          "text": "klatre"
+        },
+        {
+          "index": 34,
+          "text": "ned"
+        },
+        {
+          "index": 35,
+          "text": "fra"
+        },
+        {
+          "index": 36,
+          "text": "treet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 37,
+          "text": "Tanta"
+        },
+        {
+          "index": 38,
+          "text": "hennes"
+        },
+        {
+          "index": 39,
+          "text": "ga"
+        },
+        {
+          "index": 40,
+          "text": "den"
+        },
+        {
+          "index": 41,
+          "text": "lille"
+        },
+        {
+          "index": 42,
+          "text": "jenta"
+        },
+        {
+          "index": 43,
+          "text": "en"
+        },
+        {
+          "index": 44,
+          "text": "klem"
+        },
+        {
+          "index": 45,
+          "text": "og"
+        },
+        {
+          "index": 46,
+          "text": "prøvde"
+        },
+        {
+          "index": 47,
+          "text": "å"
+        },
+        {
+          "index": 48,
+          "text": "trøste"
+        },
+        {
+          "index": 49,
+          "text": "henne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Simbegwire's aunt took the child to her own house. She gave Simbegwire warm food, and tucked her in bed with her mother's blanket. That night, Simbegwire cried as she went to sleep. But they were tears of relief. She knew her aunt would look after her.",
+      "targetText": "Simbegwires tante tok med seg barnet til sitt eget hus. Hun ga Simbegwire varm mat og la henne til å sove med morens teppe. Den natten gråt Simbegwire idet hun sovnet. Men det var fordi hun var så lettet. Hun visste at tanta hennes ville ta seg av henne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 1,
+          "text": "tante"
+        },
+        {
+          "index": 2,
+          "text": "tok"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "seg"
+        },
+        {
+          "index": 5,
+          "text": "barnet"
+        },
+        {
+          "index": 6,
+          "text": "til"
+        },
+        {
+          "index": 7,
+          "text": "sitt"
+        },
+        {
+          "index": 8,
+          "text": "eget"
+        },
+        {
+          "index": 9,
+          "text": "hus",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Hun"
+        },
+        {
+          "index": 11,
+          "text": "ga"
+        },
+        {
+          "index": 12,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 13,
+          "text": "varm"
+        },
+        {
+          "index": 14,
+          "text": "mat"
+        },
+        {
+          "index": 15,
+          "text": "og"
+        },
+        {
+          "index": 16,
+          "text": "la"
+        },
+        {
+          "index": 17,
+          "text": "henne"
+        },
+        {
+          "index": 18,
+          "text": "til"
+        },
+        {
+          "index": 19,
+          "text": "å"
+        },
+        {
+          "index": 20,
+          "text": "sove"
+        },
+        {
+          "index": 21,
+          "text": "med"
+        },
+        {
+          "index": 22,
+          "text": "morens"
+        },
+        {
+          "index": 23,
+          "text": "teppe",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Den"
+        },
+        {
+          "index": 25,
+          "text": "natten"
+        },
+        {
+          "index": 26,
+          "text": "gråt"
+        },
+        {
+          "index": 27,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 28,
+          "text": "idet"
+        },
+        {
+          "index": 29,
+          "text": "hun"
+        },
+        {
+          "index": 30,
+          "text": "sovnet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "Men"
+        },
+        {
+          "index": 32,
+          "text": "det"
+        },
+        {
+          "index": 33,
+          "text": "var"
+        },
+        {
+          "index": 34,
+          "text": "fordi"
+        },
+        {
+          "index": 35,
+          "text": "hun"
+        },
+        {
+          "index": 36,
+          "text": "var"
+        },
+        {
+          "index": 37,
+          "text": "så"
+        },
+        {
+          "index": 38,
+          "text": "lettet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 39,
+          "text": "Hun"
+        },
+        {
+          "index": 40,
+          "text": "visste"
+        },
+        {
+          "index": 41,
+          "text": "at"
+        },
+        {
+          "index": 42,
+          "text": "tanta"
+        },
+        {
+          "index": 43,
+          "text": "hennes"
+        },
+        {
+          "index": 44,
+          "text": "ville"
+        },
+        {
+          "index": 45,
+          "text": "ta"
+        },
+        {
+          "index": 46,
+          "text": "seg"
+        },
+        {
+          "index": 47,
+          "text": "av"
+        },
+        {
+          "index": 48,
+          "text": "henne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "When Simbegwire's father returned home, he found her room empty. \"What happened, Anita?\" he asked with a heavy heart. The woman explained that Simbegwire had run away. \"I wanted her to respect me,\" she said. \"But perhaps I was too strict.\" Simbegwire's father left the house and went in the direction of the stream. He continued to his sister's village to find out if she had seen Simbegwire.",
+      "targetText": "Da Simbegwires far kom hjem, så han at rommet hennes var tomt. «Hva har skjedd, Anita?» spurte han bekymret. Kvinnen svarte at Simbegwire hadde stukket av. «Jeg ville at hun skulle respektere meg», sa hun. «Men kanskje jeg var for streng.» Simbegwires far forlot huset og gikk i retning av bekken. Han fortsatte til landsbyen til søstera si for å finne ut om hun hadde sett Simbegwire.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 2,
+          "text": "far"
+        },
+        {
+          "index": 3,
+          "text": "kom"
+        },
+        {
+          "index": 4,
+          "text": "hjem",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "så"
+        },
+        {
+          "index": 6,
+          "text": "han"
+        },
+        {
+          "index": 7,
+          "text": "at"
+        },
+        {
+          "index": 8,
+          "text": "rommet"
+        },
+        {
+          "index": 9,
+          "text": "hennes"
+        },
+        {
+          "index": 10,
+          "text": "var"
+        },
+        {
+          "index": 11,
+          "text": "tomt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Hva",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 13,
+          "text": "har"
+        },
+        {
+          "index": 14,
+          "text": "skjedd",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "Anita",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 16,
+          "text": "spurte"
+        },
+        {
+          "index": 17,
+          "text": "han"
+        },
+        {
+          "index": 18,
+          "text": "bekymret",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Kvinnen"
+        },
+        {
+          "index": 20,
+          "text": "svarte"
+        },
+        {
+          "index": 21,
+          "text": "at"
+        },
+        {
+          "index": 22,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 23,
+          "text": "hadde"
+        },
+        {
+          "index": 24,
+          "text": "stukket"
+        },
+        {
+          "index": 25,
+          "text": "av",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 27,
+          "text": "ville"
+        },
+        {
+          "index": 28,
+          "text": "at"
+        },
+        {
+          "index": 29,
+          "text": "hun"
+        },
+        {
+          "index": 30,
+          "text": "skulle"
+        },
+        {
+          "index": 31,
+          "text": "respektere"
+        },
+        {
+          "index": 32,
+          "text": "meg",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 33,
+          "text": "sa"
+        },
+        {
+          "index": 34,
+          "text": "hun",
+          "trailingPunct": "."
+        },
+        {
+          "index": 35,
+          "text": "Men",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 36,
+          "text": "kanskje"
+        },
+        {
+          "index": 37,
+          "text": "jeg"
+        },
+        {
+          "index": 38,
+          "text": "var"
+        },
+        {
+          "index": 39,
+          "text": "for"
+        },
+        {
+          "index": 40,
+          "text": "streng",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 41,
+          "text": "Simbegwires"
+        },
+        {
+          "index": 42,
+          "text": "far"
+        },
+        {
+          "index": 43,
+          "text": "forlot"
+        },
+        {
+          "index": 44,
+          "text": "huset"
+        },
+        {
+          "index": 45,
+          "text": "og"
+        },
+        {
+          "index": 46,
+          "text": "gikk"
+        },
+        {
+          "index": 47,
+          "text": "i"
+        },
+        {
+          "index": 48,
+          "text": "retning"
+        },
+        {
+          "index": 49,
+          "text": "av"
+        },
+        {
+          "index": 50,
+          "text": "bekken",
+          "trailingPunct": "."
+        },
+        {
+          "index": 51,
+          "text": "Han"
+        },
+        {
+          "index": 52,
+          "text": "fortsatte"
+        },
+        {
+          "index": 53,
+          "text": "til"
+        },
+        {
+          "index": 54,
+          "text": "landsbyen"
+        },
+        {
+          "index": 55,
+          "text": "til"
+        },
+        {
+          "index": 56,
+          "text": "søstera"
+        },
+        {
+          "index": 57,
+          "text": "si"
+        },
+        {
+          "index": 58,
+          "text": "for"
+        },
+        {
+          "index": 59,
+          "text": "å"
+        },
+        {
+          "index": 60,
+          "text": "finne"
+        },
+        {
+          "index": 61,
+          "text": "ut"
+        },
+        {
+          "index": 62,
+          "text": "om"
+        },
+        {
+          "index": 63,
+          "text": "hun"
+        },
+        {
+          "index": 64,
+          "text": "hadde"
+        },
+        {
+          "index": 65,
+          "text": "sett"
+        },
+        {
+          "index": 66,
+          "text": "Simbegwire",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "Simbegwire was playing with her cousins when she saw her father from far away. She was scared he might be angry, so she ran inside the house to hide. But her father went to her and said, \"Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you. I am proud of you and I love you.\" They agreed that Simbegwire would stay with her aunt as long as she wanted to.",
+      "targetText": "Simbegwire lekte med fetterne og kusinene sine da hun så faren sin på lang avstand. Hun var redd han skulle bli sint, så hun løp inn i huset og gjemte seg. Men faren hennes gikk til henne og sa: «Simbegwire, du har funnet den beste moren i verden. En som er glad i deg og forstår deg. Jeg er stolt av deg og glad i deg.» De ble enige om at Simbegwire skulle bli boende hos tanta si så lenge hun ville.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 1,
+          "text": "lekte"
+        },
+        {
+          "index": 2,
+          "text": "med"
+        },
+        {
+          "index": 3,
+          "text": "fetterne"
+        },
+        {
+          "index": 4,
+          "text": "og"
+        },
+        {
+          "index": 5,
+          "text": "kusinene"
+        },
+        {
+          "index": 6,
+          "text": "sine"
+        },
+        {
+          "index": 7,
+          "text": "da"
+        },
+        {
+          "index": 8,
+          "text": "hun"
+        },
+        {
+          "index": 9,
+          "text": "så"
+        },
+        {
+          "index": 10,
+          "text": "faren"
+        },
+        {
+          "index": 11,
+          "text": "sin"
+        },
+        {
+          "index": 12,
+          "text": "på"
+        },
+        {
+          "index": 13,
+          "text": "lang"
+        },
+        {
+          "index": 14,
+          "text": "avstand",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Hun"
+        },
+        {
+          "index": 16,
+          "text": "var"
+        },
+        {
+          "index": 17,
+          "text": "redd"
+        },
+        {
+          "index": 18,
+          "text": "han"
+        },
+        {
+          "index": 19,
+          "text": "skulle"
+        },
+        {
+          "index": 20,
+          "text": "bli"
+        },
+        {
+          "index": 21,
+          "text": "sint",
+          "trailingPunct": ","
+        },
+        {
+          "index": 22,
+          "text": "så"
+        },
+        {
+          "index": 23,
+          "text": "hun"
+        },
+        {
+          "index": 24,
+          "text": "løp"
+        },
+        {
+          "index": 25,
+          "text": "inn"
+        },
+        {
+          "index": 26,
+          "text": "i"
+        },
+        {
+          "index": 27,
+          "text": "huset"
+        },
+        {
+          "index": 28,
+          "text": "og"
+        },
+        {
+          "index": 29,
+          "text": "gjemte"
+        },
+        {
+          "index": 30,
+          "text": "seg",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "Men"
+        },
+        {
+          "index": 32,
+          "text": "faren"
+        },
+        {
+          "index": 33,
+          "text": "hennes"
+        },
+        {
+          "index": 34,
+          "text": "gikk"
+        },
+        {
+          "index": 35,
+          "text": "til"
+        },
+        {
+          "index": 36,
+          "text": "henne"
+        },
+        {
+          "index": 37,
+          "text": "og"
+        },
+        {
+          "index": 38,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 39,
+          "text": "Simbegwire",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 40,
+          "text": "du"
+        },
+        {
+          "index": 41,
+          "text": "har"
+        },
+        {
+          "index": 42,
+          "text": "funnet"
+        },
+        {
+          "index": 43,
+          "text": "den"
+        },
+        {
+          "index": 44,
+          "text": "beste"
+        },
+        {
+          "index": 45,
+          "text": "moren"
+        },
+        {
+          "index": 46,
+          "text": "i"
+        },
+        {
+          "index": 47,
+          "text": "verden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 48,
+          "text": "En"
+        },
+        {
+          "index": 49,
+          "text": "som"
+        },
+        {
+          "index": 50,
+          "text": "er"
+        },
+        {
+          "index": 51,
+          "text": "glad"
+        },
+        {
+          "index": 52,
+          "text": "i"
+        },
+        {
+          "index": 53,
+          "text": "deg"
+        },
+        {
+          "index": 54,
+          "text": "og"
+        },
+        {
+          "index": 55,
+          "text": "forstår"
+        },
+        {
+          "index": 56,
+          "text": "deg",
+          "trailingPunct": "."
+        },
+        {
+          "index": 57,
+          "text": "Jeg"
+        },
+        {
+          "index": 58,
+          "text": "er"
+        },
+        {
+          "index": 59,
+          "text": "stolt"
+        },
+        {
+          "index": 60,
+          "text": "av"
+        },
+        {
+          "index": 61,
+          "text": "deg"
+        },
+        {
+          "index": 62,
+          "text": "og"
+        },
+        {
+          "index": 63,
+          "text": "glad"
+        },
+        {
+          "index": 64,
+          "text": "i"
+        },
+        {
+          "index": 65,
+          "text": "deg",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 66,
+          "text": "De"
+        },
+        {
+          "index": 67,
+          "text": "ble"
+        },
+        {
+          "index": 68,
+          "text": "enige"
+        },
+        {
+          "index": 69,
+          "text": "om"
+        },
+        {
+          "index": 70,
+          "text": "at"
+        },
+        {
+          "index": 71,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 72,
+          "text": "skulle"
+        },
+        {
+          "index": 73,
+          "text": "bli"
+        },
+        {
+          "index": 74,
+          "text": "boende"
+        },
+        {
+          "index": 75,
+          "text": "hos"
+        },
+        {
+          "index": 76,
+          "text": "tanta"
+        },
+        {
+          "index": 77,
+          "text": "si"
+        },
+        {
+          "index": 78,
+          "text": "så"
+        },
+        {
+          "index": 79,
+          "text": "lenge"
+        },
+        {
+          "index": 80,
+          "text": "hun"
+        },
+        {
+          "index": 81,
+          "text": "ville",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "Her father visited her every day. Eventually, he came with Anita. She reached out for Simbegwire's hand. \"I'm so sorry little one, I was wrong,\" she cried. \"Will you let me try again?\" Simbegwire looked at her father and his worried face. Then she stepped forward slowly and put her arms around Anita.",
+      "targetText": "Faren hennes besøkte henne hver dag. Etter hvert kom han med Anita. Hun rakte hånden til Simbegwire. «Jeg er veldig lei meg, vesla, jeg tok feil», gråt hun. «Vil du la meg prøve igjen?» Simbegwire så på faren sin og den bekymrede minen hans. Da gikk hun bort til Anita og la langsomt armene rundt henne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Faren"
+        },
+        {
+          "index": 1,
+          "text": "hennes"
+        },
+        {
+          "index": 2,
+          "text": "besøkte"
+        },
+        {
+          "index": 3,
+          "text": "henne"
+        },
+        {
+          "index": 4,
+          "text": "hver"
+        },
+        {
+          "index": 5,
+          "text": "dag",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Etter"
+        },
+        {
+          "index": 7,
+          "text": "hvert"
+        },
+        {
+          "index": 8,
+          "text": "kom"
+        },
+        {
+          "index": 9,
+          "text": "han"
+        },
+        {
+          "index": 10,
+          "text": "med"
+        },
+        {
+          "index": 11,
+          "text": "Anita",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Hun"
+        },
+        {
+          "index": 13,
+          "text": "rakte"
+        },
+        {
+          "index": 14,
+          "text": "hånden"
+        },
+        {
+          "index": 15,
+          "text": "til"
+        },
+        {
+          "index": 16,
+          "text": "Simbegwire",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 18,
+          "text": "er"
+        },
+        {
+          "index": 19,
+          "text": "veldig"
+        },
+        {
+          "index": 20,
+          "text": "lei"
+        },
+        {
+          "index": 21,
+          "text": "meg",
+          "trailingPunct": ","
+        },
+        {
+          "index": 22,
+          "text": "vesla",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "jeg"
+        },
+        {
+          "index": 24,
+          "text": "tok"
+        },
+        {
+          "index": 25,
+          "text": "feil",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 26,
+          "text": "gråt"
+        },
+        {
+          "index": 27,
+          "text": "hun",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Vil",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 29,
+          "text": "du"
+        },
+        {
+          "index": 30,
+          "text": "la"
+        },
+        {
+          "index": 31,
+          "text": "meg"
+        },
+        {
+          "index": 32,
+          "text": "prøve"
+        },
+        {
+          "index": 33,
+          "text": "igjen",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 34,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 35,
+          "text": "så"
+        },
+        {
+          "index": 36,
+          "text": "på"
+        },
+        {
+          "index": 37,
+          "text": "faren"
+        },
+        {
+          "index": 38,
+          "text": "sin"
+        },
+        {
+          "index": 39,
+          "text": "og"
+        },
+        {
+          "index": 40,
+          "text": "den"
+        },
+        {
+          "index": 41,
+          "text": "bekymrede"
+        },
+        {
+          "index": 42,
+          "text": "minen"
+        },
+        {
+          "index": 43,
+          "text": "hans",
+          "trailingPunct": "."
+        },
+        {
+          "index": 44,
+          "text": "Da"
+        },
+        {
+          "index": 45,
+          "text": "gikk"
+        },
+        {
+          "index": 46,
+          "text": "hun"
+        },
+        {
+          "index": 47,
+          "text": "bort"
+        },
+        {
+          "index": 48,
+          "text": "til"
+        },
+        {
+          "index": 49,
+          "text": "Anita"
+        },
+        {
+          "index": 50,
+          "text": "og"
+        },
+        {
+          "index": 51,
+          "text": "la"
+        },
+        {
+          "index": 52,
+          "text": "langsomt"
+        },
+        {
+          "index": 53,
+          "text": "armene"
+        },
+        {
+          "index": 54,
+          "text": "rundt"
+        },
+        {
+          "index": 55,
+          "text": "henne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "The next week, Anita invited Simbegwire, with her cousins and aunt, to the house for a meal. What a feast! Anita prepared all of Simbegwire's favourite foods, and everyone ate until they were full. Then the children played while the adults talked. Simbegwire felt happy and brave. She decided that soon, very soon, she would return home to live with her father and her stepmother.",
+      "targetText": "Neste uke ba Anita Simbegwire, sammen med fetterne, kusinene og tanta, hjem til seg på et måltid. For en fest! Anita lagde alle yndlingsrettene til Simbegwire, og alle spiste til de var gode og mette. Deretter lekte barna mens de voksne snakket. Simbegwire følte seg glad og modig. Hun bestemte seg for at snart, veldig snart, skulle hun flytte hjem og bo med faren og stemoren sin.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Neste"
+        },
+        {
+          "index": 1,
+          "text": "uke"
+        },
+        {
+          "index": 2,
+          "text": "ba"
+        },
+        {
+          "index": 3,
+          "text": "Anita"
+        },
+        {
+          "index": 4,
+          "text": "Simbegwire",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "sammen"
+        },
+        {
+          "index": 6,
+          "text": "med"
+        },
+        {
+          "index": 7,
+          "text": "fetterne",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "kusinene"
+        },
+        {
+          "index": 9,
+          "text": "og"
+        },
+        {
+          "index": 10,
+          "text": "tanta",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "hjem"
+        },
+        {
+          "index": 12,
+          "text": "til"
+        },
+        {
+          "index": 13,
+          "text": "seg"
+        },
+        {
+          "index": 14,
+          "text": "på"
+        },
+        {
+          "index": 15,
+          "text": "et"
+        },
+        {
+          "index": 16,
+          "text": "måltid",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "For"
+        },
+        {
+          "index": 18,
+          "text": "en"
+        },
+        {
+          "index": 19,
+          "text": "fest",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 20,
+          "text": "Anita"
+        },
+        {
+          "index": 21,
+          "text": "lagde"
+        },
+        {
+          "index": 22,
+          "text": "alle"
+        },
+        {
+          "index": 23,
+          "text": "yndlingsrettene"
+        },
+        {
+          "index": 24,
+          "text": "til"
+        },
+        {
+          "index": 25,
+          "text": "Simbegwire",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "og"
+        },
+        {
+          "index": 27,
+          "text": "alle"
+        },
+        {
+          "index": 28,
+          "text": "spiste"
+        },
+        {
+          "index": 29,
+          "text": "til"
+        },
+        {
+          "index": 30,
+          "text": "de"
+        },
+        {
+          "index": 31,
+          "text": "var"
+        },
+        {
+          "index": 32,
+          "text": "gode"
+        },
+        {
+          "index": 33,
+          "text": "og"
+        },
+        {
+          "index": 34,
+          "text": "mette",
+          "trailingPunct": "."
+        },
+        {
+          "index": 35,
+          "text": "Deretter"
+        },
+        {
+          "index": 36,
+          "text": "lekte"
+        },
+        {
+          "index": 37,
+          "text": "barna"
+        },
+        {
+          "index": 38,
+          "text": "mens"
+        },
+        {
+          "index": 39,
+          "text": "de"
+        },
+        {
+          "index": 40,
+          "text": "voksne"
+        },
+        {
+          "index": 41,
+          "text": "snakket",
+          "trailingPunct": "."
+        },
+        {
+          "index": 42,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 43,
+          "text": "følte"
+        },
+        {
+          "index": 44,
+          "text": "seg"
+        },
+        {
+          "index": 45,
+          "text": "glad"
+        },
+        {
+          "index": 46,
+          "text": "og"
+        },
+        {
+          "index": 47,
+          "text": "modig",
+          "trailingPunct": "."
+        },
+        {
+          "index": 48,
+          "text": "Hun"
+        },
+        {
+          "index": 49,
+          "text": "bestemte"
+        },
+        {
+          "index": 50,
+          "text": "seg"
+        },
+        {
+          "index": 51,
+          "text": "for"
+        },
+        {
+          "index": 52,
+          "text": "at"
+        },
+        {
+          "index": 53,
+          "text": "snart",
+          "trailingPunct": ","
+        },
+        {
+          "index": 54,
+          "text": "veldig"
+        },
+        {
+          "index": 55,
+          "text": "snart",
+          "trailingPunct": ","
+        },
+        {
+          "index": 56,
+          "text": "skulle"
+        },
+        {
+          "index": 57,
+          "text": "hun"
+        },
+        {
+          "index": 58,
+          "text": "flytte"
+        },
+        {
+          "index": 59,
+          "text": "hjem"
+        },
+        {
+          "index": 60,
+          "text": "og"
+        },
+        {
+          "index": 61,
+          "text": "bo"
+        },
+        {
+          "index": 62,
+          "text": "med"
+        },
+        {
+          "index": 63,
+          "text": "faren"
+        },
+        {
+          "index": 64,
+          "text": "og"
+        },
+        {
+          "index": 65,
+          "text": "stemoren"
+        },
+        {
+          "index": 66,
+          "text": "sin",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 889,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

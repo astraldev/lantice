@@ -1,0 +1,80 @@
+{
+  "id": "no-gasp-0127-different-plays",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Ulike leker",
+  "sourceTitle": "Different Plays",
+  "summary": "Skipping",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Skipping",
+      "targetText": "Hoppe tau",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hoppe"
+        },
+        {
+          "index": 1,
+          "text": "tau"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Running",
+      "targetText": "Løpe",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Løpe"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Kicking the ball",
+      "targetText": "Sparke ball",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sparke"
+        },
+        {
+          "index": 1,
+          "text": "ball"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Jumping",
+      "targetText": "Hoppe",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hoppe"
+        }
+      ]
+    }
+  ],
+  "wordCount": 6,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

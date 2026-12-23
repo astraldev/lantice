@@ -1,0 +1,1247 @@
+{
+  "id": "fr-un-dimanche-en-provence",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Un dimanche en Provence",
+  "sourceTitle": "Un dimanche en Provence",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Thomas had booked a guest room in the heart of Provence. His plan was simple: rent a bike and visit the lavender fields before the summer crowds.",
+      "targetText": "Thomas avait réservé une chambre d'hôtes au cœur de la Provence. Son plan était simple: louer un vélo et visiter les champs de lavande avant la foule estivale.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thomas"
+        },
+        {
+          "index": 1,
+          "text": "avait"
+        },
+        {
+          "index": 2,
+          "text": "réservé"
+        },
+        {
+          "index": 3,
+          "text": "une"
+        },
+        {
+          "index": 4,
+          "text": "chambre"
+        },
+        {
+          "index": 5,
+          "text": "hôtes",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 6,
+          "text": "au"
+        },
+        {
+          "index": 7,
+          "text": "cœur"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "Provence",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Son"
+        },
+        {
+          "index": 12,
+          "text": "plan"
+        },
+        {
+          "index": 13,
+          "text": "était"
+        },
+        {
+          "index": 14,
+          "text": "simple",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 15,
+          "text": "louer"
+        },
+        {
+          "index": 16,
+          "text": "un"
+        },
+        {
+          "index": 17,
+          "text": "vélo"
+        },
+        {
+          "index": 18,
+          "text": "et"
+        },
+        {
+          "index": 19,
+          "text": "visiter"
+        },
+        {
+          "index": 20,
+          "text": "les"
+        },
+        {
+          "index": 21,
+          "text": "champs",
+          "gloss": "the fields"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "lavande"
+        },
+        {
+          "index": 24,
+          "text": "avant"
+        },
+        {
+          "index": 25,
+          "text": "la"
+        },
+        {
+          "index": 26,
+          "text": "foule"
+        },
+        {
+          "index": 27,
+          "text": "estivale",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "When he arrived, the village seemed asleep. The lavender fields stretched as far as the eye could see, purple under the blue sky.",
+      "targetText": "À son arrivée, le village semblait endormi. Les champs de lavande s'étendaient à perte de vue, violets sous le ciel bleu.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "À"
+        },
+        {
+          "index": 1,
+          "text": "son"
+        },
+        {
+          "index": 2,
+          "text": "arrivée",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "le"
+        },
+        {
+          "index": 4,
+          "text": "village"
+        },
+        {
+          "index": 5,
+          "text": "semblait"
+        },
+        {
+          "index": 6,
+          "text": "endormi",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Les"
+        },
+        {
+          "index": 8,
+          "text": "champs",
+          "gloss": "the fields"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "lavande"
+        },
+        {
+          "index": 11,
+          "text": "étendaient",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 12,
+          "text": "à"
+        },
+        {
+          "index": 13,
+          "text": "perte"
+        },
+        {
+          "index": 14,
+          "text": "de"
+        },
+        {
+          "index": 15,
+          "text": "vue",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "violets"
+        },
+        {
+          "index": 17,
+          "text": "sous"
+        },
+        {
+          "index": 18,
+          "text": "le"
+        },
+        {
+          "index": 19,
+          "text": "ciel"
+        },
+        {
+          "index": 20,
+          "text": "bleu",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The innkeeper, a woman in her sixties, welcomed him with a smile. Her name was Mireille and she had run the house for thirty years.",
+      "targetText": "L'aubergiste, une femme d'une soixantaine d'années, l'accueillit avec un sourire. Elle s'appelait Mireille et tenait la maison depuis trente ans.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "aubergiste",
+          "leadingPunct": "L'",
+          "trailingPunct": ",",
+          "gloss": "the innkeeper"
+        },
+        {
+          "index": 1,
+          "text": "une"
+        },
+        {
+          "index": 2,
+          "text": "femme"
+        },
+        {
+          "index": 3,
+          "text": "une",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 4,
+          "text": "soixantaine"
+        },
+        {
+          "index": 5,
+          "text": "années",
+          "leadingPunct": "d'",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "accueillit",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 7,
+          "text": "avec"
+        },
+        {
+          "index": 8,
+          "text": "un"
+        },
+        {
+          "index": 9,
+          "text": "sourire",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Elle"
+        },
+        {
+          "index": 11,
+          "text": "appelait",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 12,
+          "text": "Mireille"
+        },
+        {
+          "index": 13,
+          "text": "et"
+        },
+        {
+          "index": 14,
+          "text": "tenait"
+        },
+        {
+          "index": 15,
+          "text": "la"
+        },
+        {
+          "index": 16,
+          "text": "maison"
+        },
+        {
+          "index": 17,
+          "text": "depuis"
+        },
+        {
+          "index": 18,
+          "text": "trente"
+        },
+        {
+          "index": 19,
+          "text": "ans",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "\"I'd advise against the tourist road today,\" she said, drying her hands on her apron. \"There's a village festival in Saint-Rémy.\"",
+      "targetText": "« Je vous déconseille la route touristique aujourd'hui, » dit-elle en essuyant ses mains sur son tablier. « Il y a une fête de village à Saint-Rémy. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "vous"
+        },
+        {
+          "index": 2,
+          "text": "déconseille"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "route"
+        },
+        {
+          "index": 5,
+          "text": "touristique"
+        },
+        {
+          "index": 6,
+          "text": "aujourd'hui",
+          "trailingPunct": ", »"
+        },
+        {
+          "index": 7,
+          "text": "dit-elle"
+        },
+        {
+          "index": 8,
+          "text": "en"
+        },
+        {
+          "index": 9,
+          "text": "essuyant"
+        },
+        {
+          "index": 10,
+          "text": "ses"
+        },
+        {
+          "index": 11,
+          "text": "mains"
+        },
+        {
+          "index": 12,
+          "text": "sur"
+        },
+        {
+          "index": 13,
+          "text": "son"
+        },
+        {
+          "index": 14,
+          "text": "tablier",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Il",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 16,
+          "text": "y"
+        },
+        {
+          "index": 17,
+          "text": "a"
+        },
+        {
+          "index": 18,
+          "text": "une"
+        },
+        {
+          "index": 19,
+          "text": "fête"
+        },
+        {
+          "index": 20,
+          "text": "de"
+        },
+        {
+          "index": 21,
+          "text": "village"
+        },
+        {
+          "index": 22,
+          "text": "à"
+        },
+        {
+          "index": 23,
+          "text": "Saint-Rémy",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Thomas hesitated. His guidebook indicated a precise route, but the heat was becoming intense. \"What do you recommend instead?\" he asked.",
+      "targetText": "Thomas hésita. Son guide indiquait un itinéraire précis, mais la chaleur devenait intense. « Que me conseillez-vous à la place ? » demanda-t-il.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thomas"
+        },
+        {
+          "index": 1,
+          "text": "hésita",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "Son"
+        },
+        {
+          "index": 3,
+          "text": "guide"
+        },
+        {
+          "index": 4,
+          "text": "indiquait"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "itinéraire"
+        },
+        {
+          "index": 7,
+          "text": "précis",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "mais"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "chaleur"
+        },
+        {
+          "index": 11,
+          "text": "devenait"
+        },
+        {
+          "index": 12,
+          "text": "intense",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Que",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 14,
+          "text": "me"
+        },
+        {
+          "index": 15,
+          "text": "conseillez-vous"
+        },
+        {
+          "index": 16,
+          "text": "à"
+        },
+        {
+          "index": 17,
+          "text": "la"
+        },
+        {
+          "index": 18,
+          "text": "place",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 19,
+          "text": "demanda-t-il",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "\"Stay here. I'll prepare lunch on the terrace, and I'll tell you the story of the village.\" She placed a platter of goat cheeses and tapenade on the table.",
+      "targetText": "« Restez ici. Je prépare un déjeuner sur la terrasse, et je vous raconte l'histoire du village. » Elle posa un plateau de fromages de chèvre et de tapenade sur la table.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Restez",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "ici",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "Je"
+        },
+        {
+          "index": 3,
+          "text": "prépare"
+        },
+        {
+          "index": 4,
+          "text": "un"
+        },
+        {
+          "index": 5,
+          "text": "déjeuner"
+        },
+        {
+          "index": 6,
+          "text": "sur"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "terrasse",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "et"
+        },
+        {
+          "index": 10,
+          "text": "je"
+        },
+        {
+          "index": 11,
+          "text": "vous"
+        },
+        {
+          "index": 12,
+          "text": "raconte"
+        },
+        {
+          "index": 13,
+          "text": "histoire",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 14,
+          "text": "du"
+        },
+        {
+          "index": 15,
+          "text": "village",
+          "trailingPunct": ". »"
+        },
+        {
+          "index": 16,
+          "text": "Elle"
+        },
+        {
+          "index": 17,
+          "text": "posa"
+        },
+        {
+          "index": 18,
+          "text": "un"
+        },
+        {
+          "index": 19,
+          "text": "plateau",
+          "gloss": "the platter; the tray"
+        },
+        {
+          "index": 20,
+          "text": "de"
+        },
+        {
+          "index": 21,
+          "text": "fromages"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "chèvre"
+        },
+        {
+          "index": 24,
+          "text": "et"
+        },
+        {
+          "index": 25,
+          "text": "de"
+        },
+        {
+          "index": 26,
+          "text": "tapenade"
+        },
+        {
+          "index": 27,
+          "text": "sur"
+        },
+        {
+          "index": 28,
+          "text": "la"
+        },
+        {
+          "index": 29,
+          "text": "table",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Thomas accepted. He settled on the shaded terrace, a glass of rosé in hand, while Mireille talked about the grape harvests of the past.",
+      "targetText": "Thomas accepta. Il s'installa sur la terrasse ombragée, un verre de rosé à la main, pendant que Mireille parlait des vendanges d'autrefois.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Thomas"
+        },
+        {
+          "index": 1,
+          "text": "accepta",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "Il"
+        },
+        {
+          "index": 3,
+          "text": "installa",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 4,
+          "text": "sur"
+        },
+        {
+          "index": 5,
+          "text": "la"
+        },
+        {
+          "index": 6,
+          "text": "terrasse"
+        },
+        {
+          "index": 7,
+          "text": "ombragée",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "un"
+        },
+        {
+          "index": 9,
+          "text": "verre"
+        },
+        {
+          "index": 10,
+          "text": "de"
+        },
+        {
+          "index": 11,
+          "text": "rosé"
+        },
+        {
+          "index": 12,
+          "text": "à"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "main",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "pendant"
+        },
+        {
+          "index": 16,
+          "text": "que"
+        },
+        {
+          "index": 17,
+          "text": "Mireille"
+        },
+        {
+          "index": 18,
+          "text": "parlait"
+        },
+        {
+          "index": 19,
+          "text": "des"
+        },
+        {
+          "index": 20,
+          "text": "vendanges"
+        },
+        {
+          "index": 21,
+          "text": "autrefois",
+          "leadingPunct": "d'",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "She told the stories of her grandfather, who had planted the first olive trees after the war. Thomas listened, fascinated.",
+      "targetText": "Elle racontait les histoires de son grand-père, qui avait planté les premiers oliviers après la guerre. Thomas écoutait, fasciné.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elle"
+        },
+        {
+          "index": 1,
+          "text": "racontait"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "histoires"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "son"
+        },
+        {
+          "index": 6,
+          "text": "grand-père",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "qui"
+        },
+        {
+          "index": 8,
+          "text": "avait"
+        },
+        {
+          "index": 9,
+          "text": "planté"
+        },
+        {
+          "index": 10,
+          "text": "les"
+        },
+        {
+          "index": 11,
+          "text": "premiers"
+        },
+        {
+          "index": 12,
+          "text": "oliviers"
+        },
+        {
+          "index": 13,
+          "text": "après"
+        },
+        {
+          "index": 14,
+          "text": "la"
+        },
+        {
+          "index": 15,
+          "text": "guerre",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Thomas"
+        },
+        {
+          "index": 17,
+          "text": "écoutait",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "fasciné",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "\"You'll see the lavender tomorrow,\" she said. \"But a real Provençal meal, with someone who knows the recipes — that you won't find in the guidebooks.\"",
+      "targetText": "« La lavande, vous la verrez demain, » dit-elle. « Mais un vrai repas provençal, avec quelqu'un qui connaît les recettes, ça ne se trouve pas dans les guides. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "lavande",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "vous"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "verrez"
+        },
+        {
+          "index": 5,
+          "text": "demain",
+          "trailingPunct": ", »"
+        },
+        {
+          "index": 6,
+          "text": "dit-elle",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Mais",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 8,
+          "text": "un"
+        },
+        {
+          "index": 9,
+          "text": "vrai"
+        },
+        {
+          "index": 10,
+          "text": "repas"
+        },
+        {
+          "index": 11,
+          "text": "provençal",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "avec"
+        },
+        {
+          "index": 13,
+          "text": "un",
+          "leadingPunct": "quelqu'"
+        },
+        {
+          "index": 14,
+          "text": "qui"
+        },
+        {
+          "index": 15,
+          "text": "connaît"
+        },
+        {
+          "index": 16,
+          "text": "les"
+        },
+        {
+          "index": 17,
+          "text": "recettes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "ça"
+        },
+        {
+          "index": 19,
+          "text": "ne"
+        },
+        {
+          "index": 20,
+          "text": "se"
+        },
+        {
+          "index": 21,
+          "text": "trouve"
+        },
+        {
+          "index": 22,
+          "text": "pas"
+        },
+        {
+          "index": 23,
+          "text": "dans"
+        },
+        {
+          "index": 24,
+          "text": "les"
+        },
+        {
+          "index": 25,
+          "text": "guides",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "After lunch, Thomas helped her clear the table. While washing the dishes, he realized that this impromptu invitation was worth more than any planned itinerary.",
+      "targetText": "Après le déjeuner, Thomas l'aida à débarrasser. En lavant les assiettes, il réalisa que cette invitation impromptue valait mieux que n'importe quel itinéraire planifié.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Après"
+        },
+        {
+          "index": 1,
+          "text": "le"
+        },
+        {
+          "index": 2,
+          "text": "déjeuner",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Thomas"
+        },
+        {
+          "index": 4,
+          "text": "aida",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 5,
+          "text": "à"
+        },
+        {
+          "index": 6,
+          "text": "débarrasser",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "En"
+        },
+        {
+          "index": 8,
+          "text": "lavant"
+        },
+        {
+          "index": 9,
+          "text": "les"
+        },
+        {
+          "index": 10,
+          "text": "assiettes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "il"
+        },
+        {
+          "index": 12,
+          "text": "réalisa"
+        },
+        {
+          "index": 13,
+          "text": "que"
+        },
+        {
+          "index": 14,
+          "text": "cette"
+        },
+        {
+          "index": 15,
+          "text": "invitation"
+        },
+        {
+          "index": 16,
+          "text": "impromptue"
+        },
+        {
+          "index": 17,
+          "text": "valait"
+        },
+        {
+          "index": 18,
+          "text": "mieux"
+        },
+        {
+          "index": 19,
+          "text": "que"
+        },
+        {
+          "index": 20,
+          "text": "importe",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 21,
+          "text": "quel"
+        },
+        {
+          "index": 22,
+          "text": "itinéraire"
+        },
+        {
+          "index": 23,
+          "text": "planifié",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "The next day, he finally cycled toward the lavender fields. But in his memory, the taste of the tapenade and Mireille's stories would stay longer than the photos.",
+      "targetText": "Le lendemain, il pédala enfin vers les champs de lavande. Mais dans sa mémoire, le goût de la tapenade et les récits de Mireille resteraient plus longtemps que les photos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "lendemain",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "il"
+        },
+        {
+          "index": 3,
+          "text": "pédala"
+        },
+        {
+          "index": 4,
+          "text": "enfin"
+        },
+        {
+          "index": 5,
+          "text": "vers"
+        },
+        {
+          "index": 6,
+          "text": "les"
+        },
+        {
+          "index": 7,
+          "text": "champs",
+          "gloss": "the fields"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "lavande",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Mais"
+        },
+        {
+          "index": 11,
+          "text": "dans"
+        },
+        {
+          "index": 12,
+          "text": "sa"
+        },
+        {
+          "index": 13,
+          "text": "mémoire",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "le"
+        },
+        {
+          "index": 15,
+          "text": "goût"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "la"
+        },
+        {
+          "index": 18,
+          "text": "tapenade"
+        },
+        {
+          "index": 19,
+          "text": "et"
+        },
+        {
+          "index": 20,
+          "text": "les"
+        },
+        {
+          "index": 21,
+          "text": "récits"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "Mireille"
+        },
+        {
+          "index": 24,
+          "text": "resteraient"
+        },
+        {
+          "index": 25,
+          "text": "plus"
+        },
+        {
+          "index": 26,
+          "text": "longtemps"
+        },
+        {
+          "index": 27,
+          "text": "que"
+        },
+        {
+          "index": 28,
+          "text": "les"
+        },
+        {
+          "index": 29,
+          "text": "photos",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 264,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/un-dimanche-en-provence"
+  },
+  "summary": "A solo traveler's plan to see lavender fields is disrupted by an unexpected invitation from a local innkeeper.",
+  "readingMinutes": 2,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

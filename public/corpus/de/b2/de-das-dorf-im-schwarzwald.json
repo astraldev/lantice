@@ -1,0 +1,2486 @@
+{
+  "id": "de-das-dorf-im-schwarzwald",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "Das Dorf im Schwarzwald",
+  "sourceTitle": "Das Dorf im Schwarzwald",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Deep in the Black Forest, where the firs stand so dense that even in high summer only half-light reaches the ground, lies a village that seemed to have forgotten time. The houses were made of dark wood, the shutters painted blue, and once a year the inhabitants celebrated the \"Festival of Silent Lights.\"",
+      "targetText": "Tief im Schwarzwald, dort wo die Tannen so dicht stehen, dass selbst im Hochsommer nur halbes Licht den Boden erreicht, liegt ein Dorf, das die Zeit vergessen zu haben schien. Die Häuser waren aus dunklem Holz, die Fensterläden blau gestrichen, und einmal im Jahr feierten die Bewohner das „Fest der stillen Lichter.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tief"
+        },
+        {
+          "index": 1,
+          "text": "im"
+        },
+        {
+          "index": 2,
+          "text": "Schwarzwald",
+          "trailingPunct": ",",
+          "gloss": "Black Forest"
+        },
+        {
+          "index": 3,
+          "text": "dort"
+        },
+        {
+          "index": 4,
+          "text": "wo"
+        },
+        {
+          "index": 5,
+          "text": "die"
+        },
+        {
+          "index": 6,
+          "text": "Tannen"
+        },
+        {
+          "index": 7,
+          "text": "so"
+        },
+        {
+          "index": 8,
+          "text": "dicht"
+        },
+        {
+          "index": 9,
+          "text": "stehen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "dass"
+        },
+        {
+          "index": 11,
+          "text": "selbst"
+        },
+        {
+          "index": 12,
+          "text": "im"
+        },
+        {
+          "index": 13,
+          "text": "Hochsommer"
+        },
+        {
+          "index": 14,
+          "text": "nur"
+        },
+        {
+          "index": 15,
+          "text": "halbes"
+        },
+        {
+          "index": 16,
+          "text": "Licht"
+        },
+        {
+          "index": 17,
+          "text": "den"
+        },
+        {
+          "index": 18,
+          "text": "Boden"
+        },
+        {
+          "index": 19,
+          "text": "erreicht",
+          "trailingPunct": ","
+        },
+        {
+          "index": 20,
+          "text": "liegt"
+        },
+        {
+          "index": 21,
+          "text": "ein"
+        },
+        {
+          "index": 22,
+          "text": "Dorf",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "das"
+        },
+        {
+          "index": 24,
+          "text": "die"
+        },
+        {
+          "index": 25,
+          "text": "Zeit"
+        },
+        {
+          "index": 26,
+          "text": "vergessen"
+        },
+        {
+          "index": 27,
+          "text": "zu"
+        },
+        {
+          "index": 28,
+          "text": "haben"
+        },
+        {
+          "index": 29,
+          "text": "schien",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Die"
+        },
+        {
+          "index": 31,
+          "text": "Häuser"
+        },
+        {
+          "index": 32,
+          "text": "waren"
+        },
+        {
+          "index": 33,
+          "text": "aus"
+        },
+        {
+          "index": 34,
+          "text": "dunklem"
+        },
+        {
+          "index": 35,
+          "text": "Holz",
+          "trailingPunct": ","
+        },
+        {
+          "index": 36,
+          "text": "die"
+        },
+        {
+          "index": 37,
+          "text": "Fensterläden"
+        },
+        {
+          "index": 38,
+          "text": "blau"
+        },
+        {
+          "index": 39,
+          "text": "gestrichen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 40,
+          "text": "und"
+        },
+        {
+          "index": 41,
+          "text": "einmal"
+        },
+        {
+          "index": 42,
+          "text": "im"
+        },
+        {
+          "index": 43,
+          "text": "Jahr"
+        },
+        {
+          "index": 44,
+          "text": "feierten"
+        },
+        {
+          "index": 45,
+          "text": "die"
+        },
+        {
+          "index": 46,
+          "text": "Bewohner"
+        },
+        {
+          "index": 47,
+          "text": "das"
+        },
+        {
+          "index": 48,
+          "text": "Fest",
+          "leadingPunct": "„",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 49,
+          "text": "der"
+        },
+        {
+          "index": 50,
+          "text": "stillen"
+        },
+        {
+          "index": 51,
+          "text": "Lichter",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Dr. Albrecht, a historian from Freiburg, had come across the festival while researching the region's church records. The date was unusual — November 17, no saint's day, no traditional holiday. So he had traveled there to get to the bottom of the mystery.",
+      "targetText": "Dr. Albrecht, ein Historiker aus Freiburg, war auf das Fest gestoßen, als er in den Kirchenbüchern der Region forschte. Das Datum war ungewöhnlich — der 17. November, kein Heiligenfest, kein traditioneller Feiertag. Also war er angereist, um dem Geheimnis auf den Grund zu gehen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dr",
+          "trailingPunct": "."
+        },
+        {
+          "index": 1,
+          "text": "Albrecht",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "ein"
+        },
+        {
+          "index": 3,
+          "text": "Historiker"
+        },
+        {
+          "index": 4,
+          "text": "aus"
+        },
+        {
+          "index": 5,
+          "text": "Freiburg",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "war"
+        },
+        {
+          "index": 7,
+          "text": "auf"
+        },
+        {
+          "index": 8,
+          "text": "das"
+        },
+        {
+          "index": 9,
+          "text": "Fest",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 10,
+          "text": "gestoßen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "als"
+        },
+        {
+          "index": 12,
+          "text": "er"
+        },
+        {
+          "index": 13,
+          "text": "in"
+        },
+        {
+          "index": 14,
+          "text": "den"
+        },
+        {
+          "index": 15,
+          "text": "Kirchenbüchern"
+        },
+        {
+          "index": 16,
+          "text": "der"
+        },
+        {
+          "index": 17,
+          "text": "Region"
+        },
+        {
+          "index": 18,
+          "text": "forschte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Das"
+        },
+        {
+          "index": 20,
+          "text": "Datum"
+        },
+        {
+          "index": 21,
+          "text": "war"
+        },
+        {
+          "index": 22,
+          "text": "ungewöhnlich",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 23,
+          "text": "der"
+        },
+        {
+          "index": 24,
+          "text": "17",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "November",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "kein"
+        },
+        {
+          "index": 27,
+          "text": "Heiligenfest",
+          "trailingPunct": ","
+        },
+        {
+          "index": 28,
+          "text": "kein"
+        },
+        {
+          "index": 29,
+          "text": "traditioneller"
+        },
+        {
+          "index": 30,
+          "text": "Feiertag",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "Also"
+        },
+        {
+          "index": 32,
+          "text": "war"
+        },
+        {
+          "index": 33,
+          "text": "er"
+        },
+        {
+          "index": 34,
+          "text": "angereist",
+          "trailingPunct": ","
+        },
+        {
+          "index": 35,
+          "text": "um"
+        },
+        {
+          "index": 36,
+          "text": "dem"
+        },
+        {
+          "index": 37,
+          "text": "Geheimnis"
+        },
+        {
+          "index": 38,
+          "text": "auf"
+        },
+        {
+          "index": 39,
+          "text": "den"
+        },
+        {
+          "index": 40,
+          "text": "Grund"
+        },
+        {
+          "index": 41,
+          "text": "zu"
+        },
+        {
+          "index": 42,
+          "text": "gehen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "In the village inn \"Zum wilden Eber\" he met the oldest inhabitant of the village: Mrs. Mösle, a woman over ninety who sat at the same table every evening and watched the young guests. Dr. Albrecht sat down with her and ordered two glasses of kirsch.",
+      "targetText": "Im Dorfgasthof „Zum wilden Eber“ traf er die älteste Bewohnerin des Ortes: Frau Mösle, eine Frau von über neunzig Jahren, die jeden Abend am selben Tisch saß und den jungen Gästen zusah. Dr. Albrecht setzte sich zu ihr und bestellte zwei Gläser Kirschwasser.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Im"
+        },
+        {
+          "index": 1,
+          "text": "Dorfgasthof"
+        },
+        {
+          "index": 2,
+          "text": "Zum",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 3,
+          "text": "wilden"
+        },
+        {
+          "index": 4,
+          "text": "Eber",
+          "trailingPunct": "“"
+        },
+        {
+          "index": 5,
+          "text": "traf"
+        },
+        {
+          "index": 6,
+          "text": "er"
+        },
+        {
+          "index": 7,
+          "text": "die"
+        },
+        {
+          "index": 8,
+          "text": "älteste"
+        },
+        {
+          "index": 9,
+          "text": "Bewohnerin"
+        },
+        {
+          "index": 10,
+          "text": "des"
+        },
+        {
+          "index": 11,
+          "text": "Ortes",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 12,
+          "text": "Frau"
+        },
+        {
+          "index": 13,
+          "text": "Mösle",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "eine"
+        },
+        {
+          "index": 15,
+          "text": "Frau"
+        },
+        {
+          "index": 16,
+          "text": "von"
+        },
+        {
+          "index": 17,
+          "text": "über"
+        },
+        {
+          "index": 18,
+          "text": "neunzig"
+        },
+        {
+          "index": 19,
+          "text": "Jahren",
+          "trailingPunct": ","
+        },
+        {
+          "index": 20,
+          "text": "die"
+        },
+        {
+          "index": 21,
+          "text": "jeden"
+        },
+        {
+          "index": 22,
+          "text": "Abend"
+        },
+        {
+          "index": 23,
+          "text": "am"
+        },
+        {
+          "index": 24,
+          "text": "selben"
+        },
+        {
+          "index": 25,
+          "text": "Tisch"
+        },
+        {
+          "index": 26,
+          "text": "saß"
+        },
+        {
+          "index": 27,
+          "text": "und"
+        },
+        {
+          "index": 28,
+          "text": "den"
+        },
+        {
+          "index": 29,
+          "text": "jungen"
+        },
+        {
+          "index": 30,
+          "text": "Gästen"
+        },
+        {
+          "index": 31,
+          "text": "zusah",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "Dr",
+          "trailingPunct": "."
+        },
+        {
+          "index": 33,
+          "text": "Albrecht"
+        },
+        {
+          "index": 34,
+          "text": "setzte"
+        },
+        {
+          "index": 35,
+          "text": "sich"
+        },
+        {
+          "index": 36,
+          "text": "zu"
+        },
+        {
+          "index": 37,
+          "text": "ihr"
+        },
+        {
+          "index": 38,
+          "text": "und"
+        },
+        {
+          "index": 39,
+          "text": "bestellte"
+        },
+        {
+          "index": 40,
+          "text": "zwei"
+        },
+        {
+          "index": 41,
+          "text": "Gläser"
+        },
+        {
+          "index": 42,
+          "text": "Kirschwasser",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "\"So you want to know why we light the candles,\" said Mrs. Mösle without looking at him. \"People tell each other it's a harvest festival. But that's only half the truth, isn't it?\" Dr. Albrecht was silent and waited.",
+      "targetText": "„Sie wollen also wissen, warum wir Lichter anzünden“, sagte Frau Mösle, ohne ihn anzusehen. „Die Leute erzählen sich, es sei ein Erntedankfest. Aber das ist nur die halbe Wahrheit, nicht wahr?“ Dr. Albrecht schwieg und wartete.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 1,
+          "text": "wollen"
+        },
+        {
+          "index": 2,
+          "text": "also"
+        },
+        {
+          "index": 3,
+          "text": "wissen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "warum"
+        },
+        {
+          "index": 5,
+          "text": "wir"
+        },
+        {
+          "index": 6,
+          "text": "Lichter"
+        },
+        {
+          "index": 7,
+          "text": "anzünden",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 8,
+          "text": "sagte"
+        },
+        {
+          "index": 9,
+          "text": "Frau"
+        },
+        {
+          "index": 10,
+          "text": "Mösle",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "ohne"
+        },
+        {
+          "index": 12,
+          "text": "ihn"
+        },
+        {
+          "index": 13,
+          "text": "anzusehen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Die",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 15,
+          "text": "Leute"
+        },
+        {
+          "index": 16,
+          "text": "erzählen"
+        },
+        {
+          "index": 17,
+          "text": "sich",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "es"
+        },
+        {
+          "index": 19,
+          "text": "sei"
+        },
+        {
+          "index": 20,
+          "text": "ein"
+        },
+        {
+          "index": 21,
+          "text": "Erntedankfest",
+          "trailingPunct": "."
+        },
+        {
+          "index": 22,
+          "text": "Aber"
+        },
+        {
+          "index": 23,
+          "text": "das"
+        },
+        {
+          "index": 24,
+          "text": "ist"
+        },
+        {
+          "index": 25,
+          "text": "nur"
+        },
+        {
+          "index": 26,
+          "text": "die"
+        },
+        {
+          "index": 27,
+          "text": "halbe"
+        },
+        {
+          "index": 28,
+          "text": "Wahrheit",
+          "trailingPunct": ",",
+          "gloss": "truth"
+        },
+        {
+          "index": 29,
+          "text": "nicht"
+        },
+        {
+          "index": 30,
+          "text": "wahr",
+          "trailingPunct": "?“"
+        },
+        {
+          "index": 31,
+          "text": "Dr",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "Albrecht"
+        },
+        {
+          "index": 33,
+          "text": "schwieg"
+        },
+        {
+          "index": 34,
+          "text": "und"
+        },
+        {
+          "index": 35,
+          "text": "wartete",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "She took a sip of kirsch and began to tell. \"Two hundred years ago, in the cold November, something happened that people don't talk about. An avalanche back then buried the old path through the valley — not by snow, but by rocks. An entire farm collapsed. Seven people died. But the mayor back then — his name was Mösle, like mine — forbade talking about it. He feared people would leave the village.\"",
+      "targetText": "Sie trank einen Schluck Kirschwasser und begann zu erzählen. „Vor zweihundert Jahren, im kalten November, geschah etwas, worüber man nicht spricht. Eine Lawine verschüttete damals den alten Weg durchs Tal — nicht durch Schnee, sondern durch Steine. Ein ganzer Hof stürzte ein. Sieben Menschen starben. Aber der Bürgermeister damals — er hieß Mösle, wie ich — verbot, darüber zu reden. Er fürchtete, die Leute würden das Dorf verlassen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "trank"
+        },
+        {
+          "index": 2,
+          "text": "einen"
+        },
+        {
+          "index": 3,
+          "text": "Schluck"
+        },
+        {
+          "index": 4,
+          "text": "Kirschwasser"
+        },
+        {
+          "index": 5,
+          "text": "und"
+        },
+        {
+          "index": 6,
+          "text": "begann"
+        },
+        {
+          "index": 7,
+          "text": "zu"
+        },
+        {
+          "index": 8,
+          "text": "erzählen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Vor",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 10,
+          "text": "zweihundert"
+        },
+        {
+          "index": 11,
+          "text": "Jahren",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "im"
+        },
+        {
+          "index": 13,
+          "text": "kalten"
+        },
+        {
+          "index": 14,
+          "text": "November",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "geschah"
+        },
+        {
+          "index": 16,
+          "text": "etwas",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "worüber"
+        },
+        {
+          "index": 18,
+          "text": "man"
+        },
+        {
+          "index": 19,
+          "text": "nicht"
+        },
+        {
+          "index": 20,
+          "text": "spricht",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Eine"
+        },
+        {
+          "index": 22,
+          "text": "Lawine"
+        },
+        {
+          "index": 23,
+          "text": "verschüttete"
+        },
+        {
+          "index": 24,
+          "text": "damals"
+        },
+        {
+          "index": 25,
+          "text": "den"
+        },
+        {
+          "index": 26,
+          "text": "alten"
+        },
+        {
+          "index": 27,
+          "text": "Weg"
+        },
+        {
+          "index": 28,
+          "text": "durchs"
+        },
+        {
+          "index": 29,
+          "text": "Tal",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 30,
+          "text": "nicht"
+        },
+        {
+          "index": 31,
+          "text": "durch"
+        },
+        {
+          "index": 32,
+          "text": "Schnee",
+          "trailingPunct": ","
+        },
+        {
+          "index": 33,
+          "text": "sondern"
+        },
+        {
+          "index": 34,
+          "text": "durch"
+        },
+        {
+          "index": 35,
+          "text": "Steine",
+          "trailingPunct": "."
+        },
+        {
+          "index": 36,
+          "text": "Ein"
+        },
+        {
+          "index": 37,
+          "text": "ganzer"
+        },
+        {
+          "index": 38,
+          "text": "Hof"
+        },
+        {
+          "index": 39,
+          "text": "stürzte"
+        },
+        {
+          "index": 40,
+          "text": "ein",
+          "trailingPunct": "."
+        },
+        {
+          "index": 41,
+          "text": "Sieben"
+        },
+        {
+          "index": 42,
+          "text": "Menschen"
+        },
+        {
+          "index": 43,
+          "text": "starben",
+          "trailingPunct": "."
+        },
+        {
+          "index": 44,
+          "text": "Aber"
+        },
+        {
+          "index": 45,
+          "text": "der"
+        },
+        {
+          "index": 46,
+          "text": "Bürgermeister"
+        },
+        {
+          "index": 47,
+          "text": "damals",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 48,
+          "text": "er"
+        },
+        {
+          "index": 49,
+          "text": "hieß"
+        },
+        {
+          "index": 50,
+          "text": "Mösle",
+          "trailingPunct": ","
+        },
+        {
+          "index": 51,
+          "text": "wie"
+        },
+        {
+          "index": 52,
+          "text": "ich",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 53,
+          "text": "verbot",
+          "trailingPunct": ","
+        },
+        {
+          "index": 54,
+          "text": "darüber"
+        },
+        {
+          "index": 55,
+          "text": "zu"
+        },
+        {
+          "index": 56,
+          "text": "reden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 57,
+          "text": "Er"
+        },
+        {
+          "index": 58,
+          "text": "fürchtete",
+          "trailingPunct": ","
+        },
+        {
+          "index": 59,
+          "text": "die"
+        },
+        {
+          "index": 60,
+          "text": "Leute"
+        },
+        {
+          "index": 61,
+          "text": "würden"
+        },
+        {
+          "index": 62,
+          "text": "das"
+        },
+        {
+          "index": 63,
+          "text": "Dorf"
+        },
+        {
+          "index": 64,
+          "text": "verlassen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Mrs. Mösle paused. \"So he invented the festival. Light candles to comfort the souls, he said. But really — the festival was introduced so that no one would ask why the path was blocked and the farm had disappeared.\"",
+      "targetText": "Frau Mösle machte eine Pause. „Also erfand er das Fest. Lichter anzünden, um die Seelen zu trösten, sagte er. Aber wirklich — das Fest wurde eingeführt, damit niemand fragt, warum der Weg gesperrt und der Hof verschwunden war.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Frau"
+        },
+        {
+          "index": 1,
+          "text": "Mösle"
+        },
+        {
+          "index": 2,
+          "text": "machte"
+        },
+        {
+          "index": 3,
+          "text": "eine"
+        },
+        {
+          "index": 4,
+          "text": "Pause",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Also",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 6,
+          "text": "erfand"
+        },
+        {
+          "index": 7,
+          "text": "er"
+        },
+        {
+          "index": 8,
+          "text": "das"
+        },
+        {
+          "index": 9,
+          "text": "Fest",
+          "trailingPunct": ".",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 10,
+          "text": "Lichter"
+        },
+        {
+          "index": 11,
+          "text": "anzünden",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "um"
+        },
+        {
+          "index": 13,
+          "text": "die"
+        },
+        {
+          "index": 14,
+          "text": "Seelen"
+        },
+        {
+          "index": 15,
+          "text": "zu"
+        },
+        {
+          "index": 16,
+          "text": "trösten",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "sagte"
+        },
+        {
+          "index": 18,
+          "text": "er",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Aber"
+        },
+        {
+          "index": 20,
+          "text": "wirklich",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 21,
+          "text": "das"
+        },
+        {
+          "index": 22,
+          "text": "Fest",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 23,
+          "text": "wurde"
+        },
+        {
+          "index": 24,
+          "text": "eingeführt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 25,
+          "text": "damit"
+        },
+        {
+          "index": 26,
+          "text": "niemand"
+        },
+        {
+          "index": 27,
+          "text": "fragt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 28,
+          "text": "warum"
+        },
+        {
+          "index": 29,
+          "text": "der"
+        },
+        {
+          "index": 30,
+          "text": "Weg"
+        },
+        {
+          "index": 31,
+          "text": "gesperrt"
+        },
+        {
+          "index": 32,
+          "text": "und"
+        },
+        {
+          "index": 33,
+          "text": "der"
+        },
+        {
+          "index": 34,
+          "text": "Hof"
+        },
+        {
+          "index": 35,
+          "text": "verschwunden"
+        },
+        {
+          "index": 36,
+          "text": "war",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Dr. Albrecht was stunned. The festival, which now attracted tourists from all over Germany, was a cover-up tactic? An invention to conceal a catastrophe? \"Does anyone else know?\" he asked quietly.",
+      "targetText": "Dr. Albrecht war fassungslos. Das Fest, das inzwischen Touristen aus ganz Deutschland anzog, war eine Verschleierungstaktik? Eine Erfindung, um eine Katastrophe zu vertuschen? „Weiß das sonst jemand?“, fragte er leise.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dr",
+          "trailingPunct": "."
+        },
+        {
+          "index": 1,
+          "text": "Albrecht"
+        },
+        {
+          "index": 2,
+          "text": "war"
+        },
+        {
+          "index": 3,
+          "text": "fassungslos",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Das"
+        },
+        {
+          "index": 5,
+          "text": "Fest",
+          "trailingPunct": ",",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 6,
+          "text": "das"
+        },
+        {
+          "index": 7,
+          "text": "inzwischen"
+        },
+        {
+          "index": 8,
+          "text": "Touristen"
+        },
+        {
+          "index": 9,
+          "text": "aus"
+        },
+        {
+          "index": 10,
+          "text": "ganz"
+        },
+        {
+          "index": 11,
+          "text": "Deutschland"
+        },
+        {
+          "index": 12,
+          "text": "anzog",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "war"
+        },
+        {
+          "index": 14,
+          "text": "eine"
+        },
+        {
+          "index": 15,
+          "text": "Verschleierungstaktik",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 16,
+          "text": "Eine"
+        },
+        {
+          "index": 17,
+          "text": "Erfindung",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "um"
+        },
+        {
+          "index": 19,
+          "text": "eine"
+        },
+        {
+          "index": 20,
+          "text": "Katastrophe"
+        },
+        {
+          "index": 21,
+          "text": "zu"
+        },
+        {
+          "index": 22,
+          "text": "vertuschen",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 23,
+          "text": "Weiß",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 24,
+          "text": "das"
+        },
+        {
+          "index": 25,
+          "text": "sonst"
+        },
+        {
+          "index": 26,
+          "text": "jemand",
+          "trailingPunct": "?“,"
+        },
+        {
+          "index": 27,
+          "text": "fragte"
+        },
+        {
+          "index": 28,
+          "text": "er"
+        },
+        {
+          "index": 29,
+          "text": "leise",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"My grandfather told me, and I haven't passed it on to anyone. But now I'm the last one. When I die, the truth dies with me. Or you tell it further. But consider: if the people learn that their beautiful festival is a lie, the village will break apart.\"",
+      "targetText": "„Mein Großvater hat es mir erzählt, und ich hab's niemandem weitergegeben. Aber jetzt bin ich die Letzte. Wenn ich sterbe, stirbt die Wahrheit mit mir. Oder Sie erzählen sie weiter. Aber bedenken Sie: Wenn die Leute erfahren, dass ihr schönes Fest eine Lüge ist, wird das Dorf zerbrechen.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mein",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 1,
+          "text": "Großvater"
+        },
+        {
+          "index": 2,
+          "text": "hat"
+        },
+        {
+          "index": 3,
+          "text": "es"
+        },
+        {
+          "index": 4,
+          "text": "mir"
+        },
+        {
+          "index": 5,
+          "text": "erzählt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "ich"
+        },
+        {
+          "index": 8,
+          "text": "hab's"
+        },
+        {
+          "index": 9,
+          "text": "niemandem"
+        },
+        {
+          "index": 10,
+          "text": "weitergegeben",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Aber"
+        },
+        {
+          "index": 12,
+          "text": "jetzt"
+        },
+        {
+          "index": 13,
+          "text": "bin"
+        },
+        {
+          "index": 14,
+          "text": "ich"
+        },
+        {
+          "index": 15,
+          "text": "die"
+        },
+        {
+          "index": 16,
+          "text": "Letzte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Wenn"
+        },
+        {
+          "index": 18,
+          "text": "ich"
+        },
+        {
+          "index": 19,
+          "text": "sterbe",
+          "trailingPunct": ","
+        },
+        {
+          "index": 20,
+          "text": "stirbt"
+        },
+        {
+          "index": 21,
+          "text": "die"
+        },
+        {
+          "index": 22,
+          "text": "Wahrheit",
+          "gloss": "truth"
+        },
+        {
+          "index": 23,
+          "text": "mit"
+        },
+        {
+          "index": 24,
+          "text": "mir",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Oder"
+        },
+        {
+          "index": 26,
+          "text": "Sie"
+        },
+        {
+          "index": 27,
+          "text": "erzählen"
+        },
+        {
+          "index": 28,
+          "text": "sie"
+        },
+        {
+          "index": 29,
+          "text": "weiter",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Aber"
+        },
+        {
+          "index": 31,
+          "text": "bedenken"
+        },
+        {
+          "index": 32,
+          "text": "Sie",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 33,
+          "text": "Wenn"
+        },
+        {
+          "index": 34,
+          "text": "die"
+        },
+        {
+          "index": 35,
+          "text": "Leute"
+        },
+        {
+          "index": 36,
+          "text": "erfahren",
+          "trailingPunct": ","
+        },
+        {
+          "index": 37,
+          "text": "dass"
+        },
+        {
+          "index": 38,
+          "text": "ihr"
+        },
+        {
+          "index": 39,
+          "text": "schönes"
+        },
+        {
+          "index": 40,
+          "text": "Fest",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 41,
+          "text": "eine"
+        },
+        {
+          "index": 42,
+          "text": "Lüge"
+        },
+        {
+          "index": 43,
+          "text": "ist",
+          "trailingPunct": ","
+        },
+        {
+          "index": 44,
+          "text": "wird"
+        },
+        {
+          "index": 45,
+          "text": "das"
+        },
+        {
+          "index": 46,
+          "text": "Dorf"
+        },
+        {
+          "index": 47,
+          "text": "zerbrechen",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Dr. Albrecht spent the night in his small guesthouse and couldn't sleep. He saw the festival photos online: happy faces, colorful lanterns, children with paper lanterns. An entire region identified with this festival. Would the truth improve anything? Or would it only destroy what was working?",
+      "targetText": "Dr. Albrecht verbrachte die Nacht in seiner kleinen Pension und konnte nicht schlafen. Er sah die Fotos des Fests im Internet: glückliche Gesichter, bunte Lampions, Kinder mit Laternen. Eine ganze Region identifizierte sich mit diesem Fest. Würde die Wahrheit etwas verbessern? Oder würde sie nur zerstören, was funktionierte?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dr",
+          "trailingPunct": "."
+        },
+        {
+          "index": 1,
+          "text": "Albrecht"
+        },
+        {
+          "index": 2,
+          "text": "verbrachte"
+        },
+        {
+          "index": 3,
+          "text": "die"
+        },
+        {
+          "index": 4,
+          "text": "Nacht"
+        },
+        {
+          "index": 5,
+          "text": "in"
+        },
+        {
+          "index": 6,
+          "text": "seiner"
+        },
+        {
+          "index": 7,
+          "text": "kleinen"
+        },
+        {
+          "index": 8,
+          "text": "Pension"
+        },
+        {
+          "index": 9,
+          "text": "und"
+        },
+        {
+          "index": 10,
+          "text": "konnte"
+        },
+        {
+          "index": 11,
+          "text": "nicht"
+        },
+        {
+          "index": 12,
+          "text": "schlafen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Er"
+        },
+        {
+          "index": 14,
+          "text": "sah"
+        },
+        {
+          "index": 15,
+          "text": "die"
+        },
+        {
+          "index": 16,
+          "text": "Fotos"
+        },
+        {
+          "index": 17,
+          "text": "des"
+        },
+        {
+          "index": 18,
+          "text": "Fests"
+        },
+        {
+          "index": 19,
+          "text": "im"
+        },
+        {
+          "index": 20,
+          "text": "Internet",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 21,
+          "text": "glückliche"
+        },
+        {
+          "index": 22,
+          "text": "Gesichter",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "bunte"
+        },
+        {
+          "index": 24,
+          "text": "Lampions",
+          "trailingPunct": ","
+        },
+        {
+          "index": 25,
+          "text": "Kinder"
+        },
+        {
+          "index": 26,
+          "text": "mit"
+        },
+        {
+          "index": 27,
+          "text": "Laternen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Eine"
+        },
+        {
+          "index": 29,
+          "text": "ganze"
+        },
+        {
+          "index": 30,
+          "text": "Region"
+        },
+        {
+          "index": 31,
+          "text": "identifizierte"
+        },
+        {
+          "index": 32,
+          "text": "sich"
+        },
+        {
+          "index": 33,
+          "text": "mit"
+        },
+        {
+          "index": 34,
+          "text": "diesem"
+        },
+        {
+          "index": 35,
+          "text": "Fest",
+          "trailingPunct": ".",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 36,
+          "text": "Würde"
+        },
+        {
+          "index": 37,
+          "text": "die"
+        },
+        {
+          "index": 38,
+          "text": "Wahrheit",
+          "gloss": "truth"
+        },
+        {
+          "index": 39,
+          "text": "etwas"
+        },
+        {
+          "index": 40,
+          "text": "verbessern",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 41,
+          "text": "Oder"
+        },
+        {
+          "index": 42,
+          "text": "würde"
+        },
+        {
+          "index": 43,
+          "text": "sie"
+        },
+        {
+          "index": 44,
+          "text": "nur"
+        },
+        {
+          "index": 45,
+          "text": "zerstören",
+          "trailingPunct": ","
+        },
+        {
+          "index": 46,
+          "text": "was"
+        },
+        {
+          "index": 47,
+          "text": "funktionierte",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "The next morning he went to the old cemetery behind the church. He found the graves of the seven deceased — almost invisible under moss and fern. They were buried at the edge, far from the other dead, as if they wanted to keep distance even in death.",
+      "targetText": "Am nächsten Morgen ging er zum alten Friedhof hinter der Kirche. Er fand die Gräber der sieben Verstorbenen — fast unsichtbar unter Moos und Farn. Sie waren am Rand begraben, weit weg von den anderen Toten, als wollte man auch im Tod noch Abstand wahren.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Am"
+        },
+        {
+          "index": 1,
+          "text": "nächsten"
+        },
+        {
+          "index": 2,
+          "text": "Morgen"
+        },
+        {
+          "index": 3,
+          "text": "ging"
+        },
+        {
+          "index": 4,
+          "text": "er"
+        },
+        {
+          "index": 5,
+          "text": "zum"
+        },
+        {
+          "index": 6,
+          "text": "alten"
+        },
+        {
+          "index": 7,
+          "text": "Friedhof"
+        },
+        {
+          "index": 8,
+          "text": "hinter"
+        },
+        {
+          "index": 9,
+          "text": "der"
+        },
+        {
+          "index": 10,
+          "text": "Kirche",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Er"
+        },
+        {
+          "index": 12,
+          "text": "fand"
+        },
+        {
+          "index": 13,
+          "text": "die"
+        },
+        {
+          "index": 14,
+          "text": "Gräber"
+        },
+        {
+          "index": 15,
+          "text": "der"
+        },
+        {
+          "index": 16,
+          "text": "sieben"
+        },
+        {
+          "index": 17,
+          "text": "Verstorbenen",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 18,
+          "text": "fast"
+        },
+        {
+          "index": 19,
+          "text": "unsichtbar"
+        },
+        {
+          "index": 20,
+          "text": "unter"
+        },
+        {
+          "index": 21,
+          "text": "Moos"
+        },
+        {
+          "index": 22,
+          "text": "und"
+        },
+        {
+          "index": 23,
+          "text": "Farn",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Sie"
+        },
+        {
+          "index": 25,
+          "text": "waren"
+        },
+        {
+          "index": 26,
+          "text": "am"
+        },
+        {
+          "index": 27,
+          "text": "Rand"
+        },
+        {
+          "index": 28,
+          "text": "begraben",
+          "trailingPunct": ","
+        },
+        {
+          "index": 29,
+          "text": "weit"
+        },
+        {
+          "index": 30,
+          "text": "weg"
+        },
+        {
+          "index": 31,
+          "text": "von"
+        },
+        {
+          "index": 32,
+          "text": "den"
+        },
+        {
+          "index": 33,
+          "text": "anderen"
+        },
+        {
+          "index": 34,
+          "text": "Toten",
+          "trailingPunct": ","
+        },
+        {
+          "index": 35,
+          "text": "als"
+        },
+        {
+          "index": 36,
+          "text": "wollte"
+        },
+        {
+          "index": 37,
+          "text": "man"
+        },
+        {
+          "index": 38,
+          "text": "auch"
+        },
+        {
+          "index": 39,
+          "text": "im"
+        },
+        {
+          "index": 40,
+          "text": "Tod"
+        },
+        {
+          "index": 41,
+          "text": "noch"
+        },
+        {
+          "index": 42,
+          "text": "Abstand"
+        },
+        {
+          "index": 43,
+          "text": "wahren",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "He sat down on a bench and wrote a long letter to himself. Then he tore it up again. When he finally left, he promised Mrs. Mösle: \"I will remain silent. Not because the truth isn't important. But because the festival belongs to the living. The dead no longer need lights. But the living need something to believe in.\"",
+      "targetText": "Er setzte sich auf eine Bank und schrieb einen langen Brief an sich selbst. Dann zerriss er ihn wieder. Als er schließlich abreiste, versprach er Frau Mösle: „Ich werde schweigen. Nicht, weil die Wahrheit nicht wichtig ist. Sondern weil das Fest den Lebenden gehört. Die Toten brauchen keine Lichter mehr. Aber die Lebenden brauchen etwas, an das sie glauben können.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Er"
+        },
+        {
+          "index": 1,
+          "text": "setzte"
+        },
+        {
+          "index": 2,
+          "text": "sich"
+        },
+        {
+          "index": 3,
+          "text": "auf"
+        },
+        {
+          "index": 4,
+          "text": "eine"
+        },
+        {
+          "index": 5,
+          "text": "Bank"
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "schrieb"
+        },
+        {
+          "index": 8,
+          "text": "einen"
+        },
+        {
+          "index": 9,
+          "text": "langen"
+        },
+        {
+          "index": 10,
+          "text": "Brief"
+        },
+        {
+          "index": 11,
+          "text": "an"
+        },
+        {
+          "index": 12,
+          "text": "sich"
+        },
+        {
+          "index": 13,
+          "text": "selbst",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Dann"
+        },
+        {
+          "index": 15,
+          "text": "zerriss"
+        },
+        {
+          "index": 16,
+          "text": "er"
+        },
+        {
+          "index": 17,
+          "text": "ihn"
+        },
+        {
+          "index": 18,
+          "text": "wieder",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Als"
+        },
+        {
+          "index": 20,
+          "text": "er"
+        },
+        {
+          "index": 21,
+          "text": "schließlich"
+        },
+        {
+          "index": 22,
+          "text": "abreiste",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "versprach"
+        },
+        {
+          "index": 24,
+          "text": "er"
+        },
+        {
+          "index": 25,
+          "text": "Frau"
+        },
+        {
+          "index": 26,
+          "text": "Mösle",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 27,
+          "text": "Ich",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 28,
+          "text": "werde"
+        },
+        {
+          "index": 29,
+          "text": "schweigen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Nicht",
+          "trailingPunct": ","
+        },
+        {
+          "index": 31,
+          "text": "weil"
+        },
+        {
+          "index": 32,
+          "text": "die"
+        },
+        {
+          "index": 33,
+          "text": "Wahrheit",
+          "gloss": "truth"
+        },
+        {
+          "index": 34,
+          "text": "nicht"
+        },
+        {
+          "index": 35,
+          "text": "wichtig"
+        },
+        {
+          "index": 36,
+          "text": "ist",
+          "trailingPunct": "."
+        },
+        {
+          "index": 37,
+          "text": "Sondern"
+        },
+        {
+          "index": 38,
+          "text": "weil"
+        },
+        {
+          "index": 39,
+          "text": "das"
+        },
+        {
+          "index": 40,
+          "text": "Fest",
+          "gloss": "festival, celebration"
+        },
+        {
+          "index": 41,
+          "text": "den"
+        },
+        {
+          "index": 42,
+          "text": "Lebenden"
+        },
+        {
+          "index": 43,
+          "text": "gehört",
+          "trailingPunct": "."
+        },
+        {
+          "index": 44,
+          "text": "Die"
+        },
+        {
+          "index": 45,
+          "text": "Toten"
+        },
+        {
+          "index": 46,
+          "text": "brauchen"
+        },
+        {
+          "index": 47,
+          "text": "keine"
+        },
+        {
+          "index": 48,
+          "text": "Lichter"
+        },
+        {
+          "index": 49,
+          "text": "mehr",
+          "trailingPunct": "."
+        },
+        {
+          "index": 50,
+          "text": "Aber"
+        },
+        {
+          "index": 51,
+          "text": "die"
+        },
+        {
+          "index": 52,
+          "text": "Lebenden"
+        },
+        {
+          "index": 53,
+          "text": "brauchen"
+        },
+        {
+          "index": 54,
+          "text": "etwas",
+          "trailingPunct": ","
+        },
+        {
+          "index": 55,
+          "text": "an"
+        },
+        {
+          "index": 56,
+          "text": "das"
+        },
+        {
+          "index": 57,
+          "text": "sie"
+        },
+        {
+          "index": 58,
+          "text": "glauben"
+        },
+        {
+          "index": 59,
+          "text": "können",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Mrs. Mösle nodded. She knew he had done the right thing — or at least the most humane thing. As Dr. Albrecht drove through the dark forests back to Freiburg, he saw in the rearview mirror the first lights of the festival beginning to flicker in the valley. It looked as if the firs themselves were glowing.",
+      "targetText": "Frau Mösle nickte. Sie wusste, dass er das Richtige getan hatte — oder zumindest das menschlichste. Als Dr. Albrecht durch die dunklen Wälder zurück nach Freiburg fuhr, sah er im Rückspiegel die ersten Lichter des Fests, die im Tal zu flackern begannen. Es sah aus, als ob die Tannen selbst leuchteten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Frau"
+        },
+        {
+          "index": 1,
+          "text": "Mösle"
+        },
+        {
+          "index": 2,
+          "text": "nickte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 3,
+          "text": "Sie"
+        },
+        {
+          "index": 4,
+          "text": "wusste",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "dass"
+        },
+        {
+          "index": 6,
+          "text": "er"
+        },
+        {
+          "index": 7,
+          "text": "das"
+        },
+        {
+          "index": 8,
+          "text": "Richtige"
+        },
+        {
+          "index": 9,
+          "text": "getan"
+        },
+        {
+          "index": 10,
+          "text": "hatte",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 11,
+          "text": "oder"
+        },
+        {
+          "index": 12,
+          "text": "zumindest"
+        },
+        {
+          "index": 13,
+          "text": "das"
+        },
+        {
+          "index": 14,
+          "text": "menschlichste",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Als"
+        },
+        {
+          "index": 16,
+          "text": "Dr",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Albrecht"
+        },
+        {
+          "index": 18,
+          "text": "durch"
+        },
+        {
+          "index": 19,
+          "text": "die"
+        },
+        {
+          "index": 20,
+          "text": "dunklen"
+        },
+        {
+          "index": 21,
+          "text": "Wälder"
+        },
+        {
+          "index": 22,
+          "text": "zurück"
+        },
+        {
+          "index": 23,
+          "text": "nach"
+        },
+        {
+          "index": 24,
+          "text": "Freiburg"
+        },
+        {
+          "index": 25,
+          "text": "fuhr",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "sah"
+        },
+        {
+          "index": 27,
+          "text": "er"
+        },
+        {
+          "index": 28,
+          "text": "im"
+        },
+        {
+          "index": 29,
+          "text": "Rückspiegel"
+        },
+        {
+          "index": 30,
+          "text": "die"
+        },
+        {
+          "index": 31,
+          "text": "ersten"
+        },
+        {
+          "index": 32,
+          "text": "Lichter"
+        },
+        {
+          "index": 33,
+          "text": "des"
+        },
+        {
+          "index": 34,
+          "text": "Fests",
+          "trailingPunct": ","
+        },
+        {
+          "index": 35,
+          "text": "die"
+        },
+        {
+          "index": 36,
+          "text": "im"
+        },
+        {
+          "index": 37,
+          "text": "Tal"
+        },
+        {
+          "index": 38,
+          "text": "zu"
+        },
+        {
+          "index": 39,
+          "text": "flackern"
+        },
+        {
+          "index": 40,
+          "text": "begannen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 41,
+          "text": "Es"
+        },
+        {
+          "index": 42,
+          "text": "sah"
+        },
+        {
+          "index": 43,
+          "text": "aus",
+          "trailingPunct": ","
+        },
+        {
+          "index": 44,
+          "text": "als"
+        },
+        {
+          "index": 45,
+          "text": "ob"
+        },
+        {
+          "index": 46,
+          "text": "die"
+        },
+        {
+          "index": 47,
+          "text": "Tannen"
+        },
+        {
+          "index": 48,
+          "text": "selbst"
+        },
+        {
+          "index": 49,
+          "text": "leuchteten",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 556,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b2-stories/das-dorf-im-schwarzwald"
+  },
+  "summary": "A historian discovers that an annual village festival commemorates an event the town would prefer to keep buried — and must decide whether to reveal the truth.",
+  "readingMinutes": 3,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

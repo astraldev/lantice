@@ -1,0 +1,1008 @@
+{
+  "id": "ar-gasp-0006-anansi-and-wisdom",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B1",
+  "title": "أنانسي و الحكمة",
+  "sourceTitle": "Anansi and Wisdom",
+  "summary": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
+  "readingMinutes": 2,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
+      "targetText": "في قديم الزمان، كان الناس لا يعرفون شيئا. كانوا لا يعرفون طريقة زراعة المحاصيل، أو نسج الأقمشة، أو صناعة الأدوات الحديدية. كان هناك الإله نيام في السماء وكان يملك كل الحكمة الموجودة في العالم. وكان محتفظا بها في وعاء من الفخار.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "قديم"
+        },
+        {
+          "index": 2,
+          "text": "الزمان",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "كان"
+        },
+        {
+          "index": 4,
+          "text": "الناس"
+        },
+        {
+          "index": 5,
+          "text": "لا"
+        },
+        {
+          "index": 6,
+          "text": "يعرفون"
+        },
+        {
+          "index": 7,
+          "text": "شيئا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "كانوا"
+        },
+        {
+          "index": 9,
+          "text": "لا"
+        },
+        {
+          "index": 10,
+          "text": "يعرفون"
+        },
+        {
+          "index": 11,
+          "text": "طريقة"
+        },
+        {
+          "index": 12,
+          "text": "زراعة"
+        },
+        {
+          "index": 13,
+          "text": "المحاصيل",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 14,
+          "text": "أو"
+        },
+        {
+          "index": 15,
+          "text": "نسج"
+        },
+        {
+          "index": 16,
+          "text": "الأقمشة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 17,
+          "text": "أو"
+        },
+        {
+          "index": 18,
+          "text": "صناعة"
+        },
+        {
+          "index": 19,
+          "text": "الأدوات"
+        },
+        {
+          "index": 20,
+          "text": "الحديدية",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "كان"
+        },
+        {
+          "index": 22,
+          "text": "هناك"
+        },
+        {
+          "index": 23,
+          "text": "الإله"
+        },
+        {
+          "index": 24,
+          "text": "نيام"
+        },
+        {
+          "index": 25,
+          "text": "في"
+        },
+        {
+          "index": 26,
+          "text": "السماء"
+        },
+        {
+          "index": 27,
+          "text": "وكان"
+        },
+        {
+          "index": 28,
+          "text": "يملك"
+        },
+        {
+          "index": 29,
+          "text": "كل"
+        },
+        {
+          "index": 30,
+          "text": "الحكمة"
+        },
+        {
+          "index": 31,
+          "text": "الموجودة"
+        },
+        {
+          "index": 32,
+          "text": "في"
+        },
+        {
+          "index": 33,
+          "text": "العالم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "وكان"
+        },
+        {
+          "index": 35,
+          "text": "محتفظا"
+        },
+        {
+          "index": 36,
+          "text": "بها"
+        },
+        {
+          "index": 37,
+          "text": "في"
+        },
+        {
+          "index": 38,
+          "text": "وعاء"
+        },
+        {
+          "index": 39,
+          "text": "من"
+        },
+        {
+          "index": 40,
+          "text": "الفخار",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new. It was so exciting!",
+      "targetText": "في يوم من الأيام، قرر نيام أن يعطي وعاء الحكمة إلى أنانسي. في كل مرة كان أنانسي ينظر في وعاء الفخار، كان يتعلم شيئا جديدا. كان أمرا مثيرا!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "قرر"
+        },
+        {
+          "index": 5,
+          "text": "نيام"
+        },
+        {
+          "index": 6,
+          "text": "أن"
+        },
+        {
+          "index": 7,
+          "text": "يعطي"
+        },
+        {
+          "index": 8,
+          "text": "وعاء"
+        },
+        {
+          "index": 9,
+          "text": "الحكمة"
+        },
+        {
+          "index": 10,
+          "text": "إلى"
+        },
+        {
+          "index": 11,
+          "text": "أنانسي",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "في"
+        },
+        {
+          "index": 13,
+          "text": "كل"
+        },
+        {
+          "index": 14,
+          "text": "مرة"
+        },
+        {
+          "index": 15,
+          "text": "كان"
+        },
+        {
+          "index": 16,
+          "text": "أنانسي"
+        },
+        {
+          "index": 17,
+          "text": "ينظر"
+        },
+        {
+          "index": 18,
+          "text": "في"
+        },
+        {
+          "index": 19,
+          "text": "وعاء"
+        },
+        {
+          "index": 20,
+          "text": "الفخار",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 21,
+          "text": "كان"
+        },
+        {
+          "index": 22,
+          "text": "يتعلم"
+        },
+        {
+          "index": 23,
+          "text": "شيئا"
+        },
+        {
+          "index": 24,
+          "text": "جديدا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "كان"
+        },
+        {
+          "index": 26,
+          "text": "أمرا"
+        },
+        {
+          "index": 27,
+          "text": "مثيرا",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Greedy Anansi thought, \"I'll keep the pot safe at the top of a tall tree. Then I can have it all to myself!\" He spun a long thread, wound it round the clay pot, and tied it to his stomach. He began to climb the tree. But it was hard climbing the tree with the pot bumping him in the knees all the time.",
+      "targetText": "فكر الجشع أنانسي: \"أنا سوف أحتفظ بالوعاء في مكان آمن في أعلى شجرة طويلة. بعد ذلك يمكن أن يكون كل شيء لنفسي!\" ونسج خيط طويل، ولفه حول وعاء الطين، وربطه إلى بطنه. بدأ تسلق الشجرة. ولكن كان من الصعب تسلق الشجرة والوعاء يخبط في ركبتيه طوال الوقت.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "فكر"
+        },
+        {
+          "index": 1,
+          "text": "الجشع"
+        },
+        {
+          "index": 2,
+          "text": "أنانسي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "أنا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 4,
+          "text": "سوف"
+        },
+        {
+          "index": 5,
+          "text": "أحتفظ"
+        },
+        {
+          "index": 6,
+          "text": "بالوعاء"
+        },
+        {
+          "index": 7,
+          "text": "في"
+        },
+        {
+          "index": 8,
+          "text": "مكان"
+        },
+        {
+          "index": 9,
+          "text": "آمن"
+        },
+        {
+          "index": 10,
+          "text": "في"
+        },
+        {
+          "index": 11,
+          "text": "أعلى"
+        },
+        {
+          "index": 12,
+          "text": "شجرة"
+        },
+        {
+          "index": 13,
+          "text": "طويلة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "بعد"
+        },
+        {
+          "index": 15,
+          "text": "ذلك"
+        },
+        {
+          "index": 16,
+          "text": "يمكن"
+        },
+        {
+          "index": 17,
+          "text": "أن"
+        },
+        {
+          "index": 18,
+          "text": "يكون"
+        },
+        {
+          "index": 19,
+          "text": "كل"
+        },
+        {
+          "index": 20,
+          "text": "شيء"
+        },
+        {
+          "index": 21,
+          "text": "لنفسي",
+          "trailingPunct": "!\""
+        },
+        {
+          "index": 22,
+          "text": "ونسج"
+        },
+        {
+          "index": 23,
+          "text": "خيط"
+        },
+        {
+          "index": 24,
+          "text": "طويل",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 25,
+          "text": "ولفه"
+        },
+        {
+          "index": 26,
+          "text": "حول"
+        },
+        {
+          "index": 27,
+          "text": "وعاء"
+        },
+        {
+          "index": 28,
+          "text": "الطين",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 29,
+          "text": "وربطه"
+        },
+        {
+          "index": 30,
+          "text": "إلى"
+        },
+        {
+          "index": 31,
+          "text": "بطنه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "بدأ"
+        },
+        {
+          "index": 33,
+          "text": "تسلق"
+        },
+        {
+          "index": 34,
+          "text": "الشجرة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 35,
+          "text": "ولكن"
+        },
+        {
+          "index": 36,
+          "text": "كان"
+        },
+        {
+          "index": 37,
+          "text": "من"
+        },
+        {
+          "index": 38,
+          "text": "الصعب"
+        },
+        {
+          "index": 39,
+          "text": "تسلق"
+        },
+        {
+          "index": 40,
+          "text": "الشجرة"
+        },
+        {
+          "index": 41,
+          "text": "والوعاء"
+        },
+        {
+          "index": 42,
+          "text": "يخبط"
+        },
+        {
+          "index": 43,
+          "text": "في"
+        },
+        {
+          "index": 44,
+          "text": "ركبتيه"
+        },
+        {
+          "index": 45,
+          "text": "طوال"
+        },
+        {
+          "index": 46,
+          "text": "الوقت",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "All the time Anansi's young son had been standing at the bottom of the tree watching. He said, \"Wouldn't it be easier to climb if you tied the pot to your back instead?\" Anansi tried tying the clay pot full of wisdom to his back, and it really was a lot easier.",
+      "targetText": "خلال كل هذا الوقت كان ابن أنانسي الصغير يشاهد من أسفل الشجرة. وقال: \"ألن يكون من الأسهل تسلق الشجرة إذا كان الوعاء مربوطا إلى ظهرك بدلا من بطنك؟\" حاول أنانسي ربط وعاء الفخار المليء بالحكمة إلى ظهره، وأصبح فعلا تسلق الشجرة أسهل.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "خلال"
+        },
+        {
+          "index": 1,
+          "text": "كل"
+        },
+        {
+          "index": 2,
+          "text": "هذا"
+        },
+        {
+          "index": 3,
+          "text": "الوقت"
+        },
+        {
+          "index": 4,
+          "text": "كان"
+        },
+        {
+          "index": 5,
+          "text": "ابن"
+        },
+        {
+          "index": 6,
+          "text": "أنانسي"
+        },
+        {
+          "index": 7,
+          "text": "الصغير"
+        },
+        {
+          "index": 8,
+          "text": "يشاهد"
+        },
+        {
+          "index": 9,
+          "text": "من"
+        },
+        {
+          "index": 10,
+          "text": "أسفل"
+        },
+        {
+          "index": 11,
+          "text": "الشجرة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "وقال",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "ألن",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 14,
+          "text": "يكون"
+        },
+        {
+          "index": 15,
+          "text": "من"
+        },
+        {
+          "index": 16,
+          "text": "الأسهل"
+        },
+        {
+          "index": 17,
+          "text": "تسلق"
+        },
+        {
+          "index": 18,
+          "text": "الشجرة"
+        },
+        {
+          "index": 19,
+          "text": "إذا"
+        },
+        {
+          "index": 20,
+          "text": "كان"
+        },
+        {
+          "index": 21,
+          "text": "الوعاء"
+        },
+        {
+          "index": 22,
+          "text": "مربوطا"
+        },
+        {
+          "index": 23,
+          "text": "إلى"
+        },
+        {
+          "index": 24,
+          "text": "ظهرك"
+        },
+        {
+          "index": 25,
+          "text": "بدلا"
+        },
+        {
+          "index": 26,
+          "text": "من"
+        },
+        {
+          "index": 27,
+          "text": "بطنك",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 28,
+          "text": "حاول"
+        },
+        {
+          "index": 29,
+          "text": "أنانسي"
+        },
+        {
+          "index": 30,
+          "text": "ربط"
+        },
+        {
+          "index": 31,
+          "text": "وعاء"
+        },
+        {
+          "index": 32,
+          "text": "الفخار"
+        },
+        {
+          "index": 33,
+          "text": "المليء"
+        },
+        {
+          "index": 34,
+          "text": "بالحكمة"
+        },
+        {
+          "index": 35,
+          "text": "إلى"
+        },
+        {
+          "index": 36,
+          "text": "ظهره",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 37,
+          "text": "وأصبح"
+        },
+        {
+          "index": 38,
+          "text": "فعلا"
+        },
+        {
+          "index": 39,
+          "text": "تسلق"
+        },
+        {
+          "index": 40,
+          "text": "الشجرة"
+        },
+        {
+          "index": 41,
+          "text": "أسهل",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "In no time he reached the top of the tree. But then he stopped and thought, \"I'm supposed to be the one with all the wisdom, and here my son was cleverer than me!\" Anansi was so angry about this that he threw the clay pot down out of the tree.",
+      "targetText": "خلال وقت قصير وصل إلى أعلى الشجرة. ولكن بعد ذلك توقف وفكر، \"أنا من المفترض أن أكون صاحب كل الحكمة، وهنا كان ابني أذكى مني!\" كان أنانسي غاضب جدا وألقى وعاء الفخار إلى أسفل الشجرة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "خلال"
+        },
+        {
+          "index": 1,
+          "text": "وقت"
+        },
+        {
+          "index": 2,
+          "text": "قصير"
+        },
+        {
+          "index": 3,
+          "text": "وصل"
+        },
+        {
+          "index": 4,
+          "text": "إلى"
+        },
+        {
+          "index": 5,
+          "text": "أعلى"
+        },
+        {
+          "index": 6,
+          "text": "الشجرة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "ولكن"
+        },
+        {
+          "index": 8,
+          "text": "بعد"
+        },
+        {
+          "index": 9,
+          "text": "ذلك"
+        },
+        {
+          "index": 10,
+          "text": "توقف"
+        },
+        {
+          "index": 11,
+          "text": "وفكر",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 12,
+          "text": "أنا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 13,
+          "text": "من"
+        },
+        {
+          "index": 14,
+          "text": "المفترض"
+        },
+        {
+          "index": 15,
+          "text": "أن"
+        },
+        {
+          "index": 16,
+          "text": "أكون"
+        },
+        {
+          "index": 17,
+          "text": "صاحب"
+        },
+        {
+          "index": 18,
+          "text": "كل"
+        },
+        {
+          "index": 19,
+          "text": "الحكمة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 20,
+          "text": "وهنا"
+        },
+        {
+          "index": 21,
+          "text": "كان"
+        },
+        {
+          "index": 22,
+          "text": "ابني"
+        },
+        {
+          "index": 23,
+          "text": "أذكى"
+        },
+        {
+          "index": 24,
+          "text": "مني",
+          "trailingPunct": "!\""
+        },
+        {
+          "index": 25,
+          "text": "كان"
+        },
+        {
+          "index": 26,
+          "text": "أنانسي"
+        },
+        {
+          "index": 27,
+          "text": "غاضب"
+        },
+        {
+          "index": 28,
+          "text": "جدا"
+        },
+        {
+          "index": 29,
+          "text": "وألقى"
+        },
+        {
+          "index": 30,
+          "text": "وعاء"
+        },
+        {
+          "index": 31,
+          "text": "الفخار"
+        },
+        {
+          "index": 32,
+          "text": "إلى"
+        },
+        {
+          "index": 33,
+          "text": "أسفل"
+        },
+        {
+          "index": 34,
+          "text": "الشجرة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "It smashed into pieces on the ground. The wisdom was free for everyone to share. And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do.",
+      "targetText": "تحطم الوعاء إلى قطع صغيرة على الأرض. وأصبحت الحكمة للجميع لكي يتشاركوها. وهكذا تعلم الناس الفلاحة، ونسج الأقمشة، وصناعة الأدوات الحديدية، وجميع الأشياء الأخرى التي يعرف الناس كيفية القيام بها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تحطم"
+        },
+        {
+          "index": 1,
+          "text": "الوعاء"
+        },
+        {
+          "index": 2,
+          "text": "إلى"
+        },
+        {
+          "index": 3,
+          "text": "قطع"
+        },
+        {
+          "index": 4,
+          "text": "صغيرة"
+        },
+        {
+          "index": 5,
+          "text": "على"
+        },
+        {
+          "index": 6,
+          "text": "الأرض",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "وأصبحت"
+        },
+        {
+          "index": 8,
+          "text": "الحكمة"
+        },
+        {
+          "index": 9,
+          "text": "للجميع"
+        },
+        {
+          "index": 10,
+          "text": "لكي"
+        },
+        {
+          "index": 11,
+          "text": "يتشاركوها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "وهكذا"
+        },
+        {
+          "index": 13,
+          "text": "تعلم"
+        },
+        {
+          "index": 14,
+          "text": "الناس"
+        },
+        {
+          "index": 15,
+          "text": "الفلاحة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 16,
+          "text": "ونسج"
+        },
+        {
+          "index": 17,
+          "text": "الأقمشة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 18,
+          "text": "وصناعة"
+        },
+        {
+          "index": 19,
+          "text": "الأدوات"
+        },
+        {
+          "index": 20,
+          "text": "الحديدية",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 21,
+          "text": "وجميع"
+        },
+        {
+          "index": 22,
+          "text": "الأشياء"
+        },
+        {
+          "index": 23,
+          "text": "الأخرى"
+        },
+        {
+          "index": 24,
+          "text": "التي"
+        },
+        {
+          "index": 25,
+          "text": "يعرف"
+        },
+        {
+          "index": 26,
+          "text": "الناس"
+        },
+        {
+          "index": 27,
+          "text": "كيفية"
+        },
+        {
+          "index": 28,
+          "text": "القيام"
+        },
+        {
+          "index": 29,
+          "text": "بها",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 223,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

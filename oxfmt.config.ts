@@ -15,5 +15,13 @@ export default defineConfig({
     stylesheet: './app/assets/css/main.css',
     functions: ['cn', 'cva'],
   },
-  ignorePatterns: ['.nuxt', '.output', '.nitro', 'dist', 'node_modules', 'pnpm-lock.yaml'],
+  ignorePatterns: [
+    '.nuxt',
+    '.output',
+    '.nitro',
+    'dist',
+    'node_modules',
+    'pnpm-lock.yaml',
+    'public/corpus',
+  ],
 })

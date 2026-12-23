@@ -1,0 +1,706 @@
+{
+  "id": "fr-un-diner-entre-amis",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Un dîner entre amis",
+  "sourceTitle": "Un dîner entre amis",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "This evening, Julie invites her friend Paul for dinner. They decide to cook together.",
+      "targetText": "Ce soir, Julie invite son ami Paul à dîner. Ils décident de cuisiner ensemble.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ce"
+        },
+        {
+          "index": 1,
+          "text": "soir",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "Julie"
+        },
+        {
+          "index": 3,
+          "text": "invite"
+        },
+        {
+          "index": 4,
+          "text": "son"
+        },
+        {
+          "index": 5,
+          "text": "ami"
+        },
+        {
+          "index": 6,
+          "text": "Paul"
+        },
+        {
+          "index": 7,
+          "text": "à"
+        },
+        {
+          "index": 8,
+          "text": "dîner",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Ils"
+        },
+        {
+          "index": 10,
+          "text": "décident"
+        },
+        {
+          "index": 11,
+          "text": "de"
+        },
+        {
+          "index": 12,
+          "text": "cuisiner",
+          "gloss": "to cook"
+        },
+        {
+          "index": 13,
+          "text": "ensemble",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "“Shall we make a quiche?” Julie suggests with a smile. “Excellent idea!” Paul replies enthusiastically.",
+      "targetText": "« On prépare une quiche ? » propose Julie avec un sourire. « Excellente idée ! » répond Paul avec enthousiasme.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "On",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "prépare"
+        },
+        {
+          "index": 2,
+          "text": "une"
+        },
+        {
+          "index": 3,
+          "text": "quiche",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 4,
+          "text": "propose"
+        },
+        {
+          "index": 5,
+          "text": "Julie"
+        },
+        {
+          "index": 6,
+          "text": "avec"
+        },
+        {
+          "index": 7,
+          "text": "un"
+        },
+        {
+          "index": 8,
+          "text": "sourire",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Excellente",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 10,
+          "text": "idée",
+          "trailingPunct": " ! »"
+        },
+        {
+          "index": 11,
+          "text": "répond"
+        },
+        {
+          "index": 12,
+          "text": "Paul"
+        },
+        {
+          "index": 13,
+          "text": "avec"
+        },
+        {
+          "index": 14,
+          "text": "enthousiasme",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Julie chops the onions and tomatoes, their aroma filling the kitchen.",
+      "targetText": "Julie coupe les oignons et les tomates, et leur parfum emplit la cuisine.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Julie"
+        },
+        {
+          "index": 1,
+          "text": "coupe"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "oignons",
+          "gloss": "the onions"
+        },
+        {
+          "index": 4,
+          "text": "et"
+        },
+        {
+          "index": 5,
+          "text": "les"
+        },
+        {
+          "index": 6,
+          "text": "tomates",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "et"
+        },
+        {
+          "index": 8,
+          "text": "leur"
+        },
+        {
+          "index": 9,
+          "text": "parfum"
+        },
+        {
+          "index": 10,
+          "text": "emplit"
+        },
+        {
+          "index": 11,
+          "text": "la"
+        },
+        {
+          "index": 12,
+          "text": "cuisine",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Paul cracks the eggs into a bowl and adds the cream, creating a smooth mixture.",
+      "targetText": "Paul casse les œufs dans un bol et ajoute la crème, créant un mélange onctueux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Paul"
+        },
+        {
+          "index": 1,
+          "text": "casse"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "œufs",
+          "gloss": "the eggs"
+        },
+        {
+          "index": 4,
+          "text": "dans"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "bol"
+        },
+        {
+          "index": 7,
+          "text": "et"
+        },
+        {
+          "index": 8,
+          "text": "ajoute"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "crème",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "créant"
+        },
+        {
+          "index": 12,
+          "text": "un"
+        },
+        {
+          "index": 13,
+          "text": "mélange"
+        },
+        {
+          "index": 14,
+          "text": "onctueux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "“We also need cheese,” Julie says. Paul quickly grates the cheese.",
+      "targetText": "« Il nous faut aussi du fromage », dit Julie. Paul râpe rapidement le fromage.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Il",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "nous"
+        },
+        {
+          "index": 2,
+          "text": "faut"
+        },
+        {
+          "index": 3,
+          "text": "aussi"
+        },
+        {
+          "index": 4,
+          "text": "du"
+        },
+        {
+          "index": 5,
+          "text": "fromage",
+          "gloss": "the cheese",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 6,
+          "text": "dit"
+        },
+        {
+          "index": 7,
+          "text": "Julie",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Paul"
+        },
+        {
+          "index": 9,
+          "text": "râpe"
+        },
+        {
+          "index": 10,
+          "text": "rapidement"
+        },
+        {
+          "index": 11,
+          "text": "le"
+        },
+        {
+          "index": 12,
+          "text": "fromage",
+          "trailingPunct": ".",
+          "gloss": "the cheese"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "They mix everything and put the quiche in the oven. It cooks slowly.",
+      "targetText": "Ils mélangent tout et mettent la quiche au four. Elle cuit doucement.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ils"
+        },
+        {
+          "index": 1,
+          "text": "mélangent"
+        },
+        {
+          "index": 2,
+          "text": "tout"
+        },
+        {
+          "index": 3,
+          "text": "et"
+        },
+        {
+          "index": 4,
+          "text": "mettent"
+        },
+        {
+          "index": 5,
+          "text": "la"
+        },
+        {
+          "index": 6,
+          "text": "quiche"
+        },
+        {
+          "index": 7,
+          "text": "au"
+        },
+        {
+          "index": 8,
+          "text": "four",
+          "trailingPunct": ".",
+          "gloss": "the oven"
+        },
+        {
+          "index": 9,
+          "text": "Elle"
+        },
+        {
+          "index": 10,
+          "text": "cuit"
+        },
+        {
+          "index": 11,
+          "text": "doucement",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "While they wait, they prepare a fresh, crisp green salad dressed with vinaigrette.",
+      "targetText": "En attendant, ils préparent une salade verte fraîche et croquante, assaisonnée d'une vinaigrette.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "attendant",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "ils"
+        },
+        {
+          "index": 3,
+          "text": "préparent"
+        },
+        {
+          "index": 4,
+          "text": "une"
+        },
+        {
+          "index": 5,
+          "text": "salade"
+        },
+        {
+          "index": 6,
+          "text": "verte"
+        },
+        {
+          "index": 7,
+          "text": "fraîche"
+        },
+        {
+          "index": 8,
+          "text": "et"
+        },
+        {
+          "index": 9,
+          "text": "croquante",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "assaisonnée"
+        },
+        {
+          "index": 11,
+          "text": "une",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 12,
+          "text": "vinaigrette",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "After thirty minutes, the quiche is ready. The whole kitchen smells wonderful.",
+      "targetText": "Après trente minutes, la quiche est prête. Toute la cuisine sent bon.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Après"
+        },
+        {
+          "index": 1,
+          "text": "trente"
+        },
+        {
+          "index": 2,
+          "text": "minutes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "quiche"
+        },
+        {
+          "index": 5,
+          "text": "est"
+        },
+        {
+          "index": 6,
+          "text": "prête",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Toute"
+        },
+        {
+          "index": 8,
+          "text": "la"
+        },
+        {
+          "index": 9,
+          "text": "cuisine"
+        },
+        {
+          "index": 10,
+          "text": "sent"
+        },
+        {
+          "index": 11,
+          "text": "bon",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "They sit at the table and eat together. “It’s delicious!” Paul exclaims.",
+      "targetText": "Ils s'assoient à table et mangent ensemble. « C'est délicieux ! » s'exclame Paul.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ils"
+        },
+        {
+          "index": 1,
+          "text": "assoient",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 2,
+          "text": "à"
+        },
+        {
+          "index": 3,
+          "text": "table"
+        },
+        {
+          "index": 4,
+          "text": "et"
+        },
+        {
+          "index": 5,
+          "text": "mangent"
+        },
+        {
+          "index": 6,
+          "text": "ensemble",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "est",
+          "leadingPunct": "« C'"
+        },
+        {
+          "index": 8,
+          "text": "délicieux",
+          "gloss": "delicious",
+          "trailingPunct": " ! »"
+        },
+        {
+          "index": 9,
+          "text": "exclame",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 10,
+          "text": "Paul",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "“We cook well together,” Julie laughs. They finish the meal with a chocolate fondant and fragrant tea.",
+      "targetText": "« On cuisine bien ensemble », rit Julie. Ils finissent le repas avec un fondant au chocolat et du thé parfumé.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "On",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "cuisine"
+        },
+        {
+          "index": 2,
+          "text": "bien"
+        },
+        {
+          "index": 3,
+          "text": "ensemble",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 4,
+          "text": "rit"
+        },
+        {
+          "index": 5,
+          "text": "Julie",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Ils"
+        },
+        {
+          "index": 7,
+          "text": "finissent"
+        },
+        {
+          "index": 8,
+          "text": "le"
+        },
+        {
+          "index": 9,
+          "text": "repas",
+          "gloss": "the meal"
+        },
+        {
+          "index": 10,
+          "text": "avec"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "fondant"
+        },
+        {
+          "index": 13,
+          "text": "au"
+        },
+        {
+          "index": 14,
+          "text": "chocolat"
+        },
+        {
+          "index": 15,
+          "text": "et"
+        },
+        {
+          "index": 16,
+          "text": "du"
+        },
+        {
+          "index": 17,
+          "text": "thé"
+        },
+        {
+          "index": 18,
+          "text": "parfumé",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 137,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/un-diner-entre-amis"
+  },
+  "summary": "Julie invites Paul for a cozy dinner. Together, they create a delicious quiche, filling the kitchen with laughter and the aroma of melted cheese.",
+  "readingMinutes": 2,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

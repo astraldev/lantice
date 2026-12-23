@@ -1,0 +1,1001 @@
+{
+  "id": "es-la-cola-en-el-banco",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "La cola en el banco",
+  "sourceTitle": "La cola en el banco",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Ana placed herself at the end of the line and sighed. It was ten in the morning and the bank was full.",
+      "targetText": "Ana se colocó al final de la cola y suspiró. Eran las diez de la mañana y el banco estaba lleno.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ana"
+        },
+        {
+          "index": 1,
+          "text": "se"
+        },
+        {
+          "index": 2,
+          "text": "colocó"
+        },
+        {
+          "index": 3,
+          "text": "al"
+        },
+        {
+          "index": 4,
+          "text": "final"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "cola",
+          "gloss": "line / queue"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "suspiró",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Eran"
+        },
+        {
+          "index": 11,
+          "text": "las"
+        },
+        {
+          "index": 12,
+          "text": "diez"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "la"
+        },
+        {
+          "index": 15,
+          "text": "mañana"
+        },
+        {
+          "index": 16,
+          "text": "y"
+        },
+        {
+          "index": 17,
+          "text": "el"
+        },
+        {
+          "index": 18,
+          "text": "banco"
+        },
+        {
+          "index": 19,
+          "text": "estaba"
+        },
+        {
+          "index": 20,
+          "text": "lleno",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "There was only one teller window open and the lady with number 34 was arguing about her pension change with the teller.",
+      "targetText": "Solo había una ventanilla abierta y la señora del número 34 discutía el cambio de su pensión con la cajera.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Solo"
+        },
+        {
+          "index": 1,
+          "text": "había"
+        },
+        {
+          "index": 2,
+          "text": "una"
+        },
+        {
+          "index": 3,
+          "text": "ventanilla",
+          "gloss": "teller window"
+        },
+        {
+          "index": 4,
+          "text": "abierta"
+        },
+        {
+          "index": 5,
+          "text": "y"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "señora"
+        },
+        {
+          "index": 8,
+          "text": "del"
+        },
+        {
+          "index": 9,
+          "text": "número"
+        },
+        {
+          "index": 10,
+          "text": "34"
+        },
+        {
+          "index": 11,
+          "text": "discutía"
+        },
+        {
+          "index": 12,
+          "text": "el"
+        },
+        {
+          "index": 13,
+          "text": "cambio"
+        },
+        {
+          "index": 14,
+          "text": "de"
+        },
+        {
+          "index": 15,
+          "text": "su"
+        },
+        {
+          "index": 16,
+          "text": "pensión",
+          "gloss": "pension"
+        },
+        {
+          "index": 17,
+          "text": "con"
+        },
+        {
+          "index": 18,
+          "text": "la"
+        },
+        {
+          "index": 19,
+          "text": "cajera",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The wait grew longer when the ticket machine jammed and the receptionist had to restart it.",
+      "targetText": "La espera se hizo más larga cuando la máquina de números se atascó y el recepcionista tuvo que reiniciarla.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "espera",
+          "gloss": "wait"
+        },
+        {
+          "index": 2,
+          "text": "se"
+        },
+        {
+          "index": 3,
+          "text": "hizo"
+        },
+        {
+          "index": 4,
+          "text": "más"
+        },
+        {
+          "index": 5,
+          "text": "larga"
+        },
+        {
+          "index": 6,
+          "text": "cuando"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "máquina"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "números"
+        },
+        {
+          "index": 11,
+          "text": "se"
+        },
+        {
+          "index": 12,
+          "text": "atascó",
+          "gloss": "jammed / got stuck"
+        },
+        {
+          "index": 13,
+          "text": "y"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "recepcionista"
+        },
+        {
+          "index": 16,
+          "text": "tuvo"
+        },
+        {
+          "index": 17,
+          "text": "que"
+        },
+        {
+          "index": 18,
+          "text": "reiniciarla",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Ana looked at her watch and calculated that she would be late for her doctor's appointment. 'What a morning,' she murmured.",
+      "targetText": "Ana miró el reloj y calculó que llegaría tarde a su cita del médico. «Qué mañana», murmuró.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ana"
+        },
+        {
+          "index": 1,
+          "text": "miró"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "reloj"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "calculó"
+        },
+        {
+          "index": 6,
+          "text": "que"
+        },
+        {
+          "index": 7,
+          "text": "llegaría"
+        },
+        {
+          "index": 8,
+          "text": "tarde"
+        },
+        {
+          "index": 9,
+          "text": "a"
+        },
+        {
+          "index": 10,
+          "text": "su"
+        },
+        {
+          "index": 11,
+          "text": "cita",
+          "gloss": "appointment"
+        },
+        {
+          "index": 12,
+          "text": "del"
+        },
+        {
+          "index": 13,
+          "text": "médico",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Qué",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 15,
+          "text": "mañana",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 16,
+          "text": "murmuró",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Behind her, an elderly man commented that before, the bank opened half an hour earlier and that there were never so many lines.",
+      "targetText": "Detrás de ella, un hombre mayor comentó que antes el banco abría media hora antes y que nunca había tantas colas.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Detrás"
+        },
+        {
+          "index": 1,
+          "text": "de"
+        },
+        {
+          "index": 2,
+          "text": "ella",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "un"
+        },
+        {
+          "index": 4,
+          "text": "hombre"
+        },
+        {
+          "index": 5,
+          "text": "mayor"
+        },
+        {
+          "index": 6,
+          "text": "comentó"
+        },
+        {
+          "index": 7,
+          "text": "que"
+        },
+        {
+          "index": 8,
+          "text": "antes"
+        },
+        {
+          "index": 9,
+          "text": "el"
+        },
+        {
+          "index": 10,
+          "text": "banco"
+        },
+        {
+          "index": 11,
+          "text": "abría"
+        },
+        {
+          "index": 12,
+          "text": "media"
+        },
+        {
+          "index": 13,
+          "text": "hora"
+        },
+        {
+          "index": 14,
+          "text": "antes"
+        },
+        {
+          "index": 15,
+          "text": "y"
+        },
+        {
+          "index": 16,
+          "text": "que"
+        },
+        {
+          "index": 17,
+          "text": "nunca"
+        },
+        {
+          "index": 18,
+          "text": "había"
+        },
+        {
+          "index": 19,
+          "text": "tantas"
+        },
+        {
+          "index": 20,
+          "text": "colas",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Ana nodded without looking at him. She thought about calling the doctor to let them know about the delay, but her phone indicated a low battery.",
+      "targetText": "Ana asintió sin mirarlo. Pensó en llamar al médico para avisar del retraso, pero el móvil le indicaba batería baja.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ana"
+        },
+        {
+          "index": 1,
+          "text": "asintió"
+        },
+        {
+          "index": 2,
+          "text": "sin"
+        },
+        {
+          "index": 3,
+          "text": "mirarlo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Pensó"
+        },
+        {
+          "index": 5,
+          "text": "en"
+        },
+        {
+          "index": 6,
+          "text": "llamar"
+        },
+        {
+          "index": 7,
+          "text": "al"
+        },
+        {
+          "index": 8,
+          "text": "médico"
+        },
+        {
+          "index": 9,
+          "text": "para"
+        },
+        {
+          "index": 10,
+          "text": "avisar"
+        },
+        {
+          "index": 11,
+          "text": "del"
+        },
+        {
+          "index": 12,
+          "text": "retraso",
+          "trailingPunct": ",",
+          "gloss": "delay"
+        },
+        {
+          "index": 13,
+          "text": "pero"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "móvil"
+        },
+        {
+          "index": 16,
+          "text": "le"
+        },
+        {
+          "index": 17,
+          "text": "indicaba"
+        },
+        {
+          "index": 18,
+          "text": "batería"
+        },
+        {
+          "index": 19,
+          "text": "baja",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "A young man with headphones complained loudly that the bank needed more staff, and several people nodded.",
+      "targetText": "Un joven con auriculares se quejó en voz alta de que el banco necesitaba más personal, y varias personas asintieron.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Un"
+        },
+        {
+          "index": 1,
+          "text": "joven"
+        },
+        {
+          "index": 2,
+          "text": "con"
+        },
+        {
+          "index": 3,
+          "text": "auriculares"
+        },
+        {
+          "index": 4,
+          "text": "se"
+        },
+        {
+          "index": 5,
+          "text": "quejó"
+        },
+        {
+          "index": 6,
+          "text": "en"
+        },
+        {
+          "index": 7,
+          "text": "voz"
+        },
+        {
+          "index": 8,
+          "text": "alta"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "que"
+        },
+        {
+          "index": 11,
+          "text": "el"
+        },
+        {
+          "index": 12,
+          "text": "banco"
+        },
+        {
+          "index": 13,
+          "text": "necesitaba"
+        },
+        {
+          "index": 14,
+          "text": "más"
+        },
+        {
+          "index": 15,
+          "text": "personal",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "y"
+        },
+        {
+          "index": 17,
+          "text": "varias"
+        },
+        {
+          "index": 18,
+          "text": "personas"
+        },
+        {
+          "index": 19,
+          "text": "asintieron",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Ana was about to leave the line when she heard the elderly lady in front dial a number on her mobile and start speaking quietly.",
+      "targetText": "Ana ya iba a salirse de la cola cuando oyó que la señora mayor, que estaba delante, marcó un número en su móvil y empezó a hablar en voz baja.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ana"
+        },
+        {
+          "index": 1,
+          "text": "ya"
+        },
+        {
+          "index": 2,
+          "text": "iba"
+        },
+        {
+          "index": 3,
+          "text": "a"
+        },
+        {
+          "index": 4,
+          "text": "salirse"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "cola",
+          "gloss": "line / queue"
+        },
+        {
+          "index": 8,
+          "text": "cuando"
+        },
+        {
+          "index": 9,
+          "text": "oyó"
+        },
+        {
+          "index": 10,
+          "text": "que"
+        },
+        {
+          "index": 11,
+          "text": "la"
+        },
+        {
+          "index": 12,
+          "text": "señora"
+        },
+        {
+          "index": 13,
+          "text": "mayor",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "que"
+        },
+        {
+          "index": 15,
+          "text": "estaba"
+        },
+        {
+          "index": 16,
+          "text": "delante",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "marcó"
+        },
+        {
+          "index": 18,
+          "text": "un"
+        },
+        {
+          "index": 19,
+          "text": "número"
+        },
+        {
+          "index": 20,
+          "text": "en"
+        },
+        {
+          "index": 21,
+          "text": "su"
+        },
+        {
+          "index": 22,
+          "text": "móvil"
+        },
+        {
+          "index": 23,
+          "text": "y"
+        },
+        {
+          "index": 24,
+          "text": "empezó"
+        },
+        {
+          "index": 25,
+          "text": "a"
+        },
+        {
+          "index": 26,
+          "text": "hablar"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "voz"
+        },
+        {
+          "index": 29,
+          "text": "baja",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "'Don't worry, dear, I got the money. You don't need to come running,' said the lady with a tired but calm voice.",
+      "targetText": "«No te preocupes, hija, ya conseguí el dinero. No hace falta que vengas corriendo», dijo la señora con una voz cansada pero tranquila.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "No",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "te"
+        },
+        {
+          "index": 2,
+          "text": "preocupes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "hija",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "ya"
+        },
+        {
+          "index": 5,
+          "text": "conseguí"
+        },
+        {
+          "index": 6,
+          "text": "el"
+        },
+        {
+          "index": 7,
+          "text": "dinero",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "No"
+        },
+        {
+          "index": 9,
+          "text": "hace"
+        },
+        {
+          "index": 10,
+          "text": "falta"
+        },
+        {
+          "index": 11,
+          "text": "que"
+        },
+        {
+          "index": 12,
+          "text": "vengas"
+        },
+        {
+          "index": 13,
+          "text": "corriendo",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 14,
+          "text": "dijo"
+        },
+        {
+          "index": 15,
+          "text": "la"
+        },
+        {
+          "index": 16,
+          "text": "señora"
+        },
+        {
+          "index": 17,
+          "text": "con"
+        },
+        {
+          "index": 18,
+          "text": "una"
+        },
+        {
+          "index": 19,
+          "text": "voz"
+        },
+        {
+          "index": 20,
+          "text": "cansada"
+        },
+        {
+          "index": 21,
+          "text": "pero"
+        },
+        {
+          "index": 22,
+          "text": "tranquila",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Ana felt a lump in her throat. The lady hung up and Ana, instead of leaving, offered her spot in line.",
+      "targetText": "Ana sintió un nudo en la garganta. La señora colgó y Ana, en lugar de salirse, le ofreció su sitio en la cola.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ana"
+        },
+        {
+          "index": 1,
+          "text": "sintió"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "nudo"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "la"
+        },
+        {
+          "index": 6,
+          "text": "garganta",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "La"
+        },
+        {
+          "index": 8,
+          "text": "señora"
+        },
+        {
+          "index": 9,
+          "text": "colgó"
+        },
+        {
+          "index": 10,
+          "text": "y"
+        },
+        {
+          "index": 11,
+          "text": "Ana",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "en"
+        },
+        {
+          "index": 13,
+          "text": "lugar"
+        },
+        {
+          "index": 14,
+          "text": "de"
+        },
+        {
+          "index": 15,
+          "text": "salirse",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "le"
+        },
+        {
+          "index": 17,
+          "text": "ofreció"
+        },
+        {
+          "index": 18,
+          "text": "su"
+        },
+        {
+          "index": 19,
+          "text": "sitio"
+        },
+        {
+          "index": 20,
+          "text": "en"
+        },
+        {
+          "index": 21,
+          "text": "la"
+        },
+        {
+          "index": 22,
+          "text": "cola",
+          "trailingPunct": ".",
+          "gloss": "line / queue"
+        }
+      ]
+    }
+  ],
+  "wordCount": 214,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-cola-en-el-banco"
+  },
+  "summary": "Ana joins a long bank queue in Madrid and overhears a conversation that changes her rushed morning into something unexpected.",
+  "readingMinutes": 2,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

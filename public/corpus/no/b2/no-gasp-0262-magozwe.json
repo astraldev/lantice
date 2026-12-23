@@ -1,0 +1,3590 @@
+{
+  "id": "no-gasp-0262-magozwe",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "Magozwe",
+  "sourceTitle": "Magozwe",
+  "summary": "In the busy city of Nairobi, far away from a caring life at home, lived a group of homeless boys. They welcomed each day just as it came. On one morning, the boys were packing their mats after sleeping on cold pavements. To chase away the cold they lit a fire with rubbish. Among the group of boys was Magozwe. He was the youngest.",
+  "readingMinutes": 6,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "In the busy city of Nairobi, far away from a caring life at home, lived a group of homeless boys. They welcomed each day just as it came. On one morning, the boys were packing their mats after sleeping on cold pavements. To chase away the cold they lit a fire with rubbish. Among the group of boys was Magozwe. He was the youngest.",
+      "targetText": "I den travle byen Nairobi, langt fra det trygge livet hjemme, bodde det en gjeng hjemløse gutter. De tok hver dag akkurat som den kom. En morgen pakket guttene sammen mattene sine etter at de hadde sovet på det kalde fortauet. For å fordrive kulden lagde de et bål av søppel. En av guttene i gjengen var Magozwe. Han var den yngste.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "I"
+        },
+        {
+          "index": 1,
+          "text": "den"
+        },
+        {
+          "index": 2,
+          "text": "travle"
+        },
+        {
+          "index": 3,
+          "text": "byen"
+        },
+        {
+          "index": 4,
+          "text": "Nairobi",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "langt"
+        },
+        {
+          "index": 6,
+          "text": "fra"
+        },
+        {
+          "index": 7,
+          "text": "det"
+        },
+        {
+          "index": 8,
+          "text": "trygge"
+        },
+        {
+          "index": 9,
+          "text": "livet"
+        },
+        {
+          "index": 10,
+          "text": "hjemme",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "bodde"
+        },
+        {
+          "index": 12,
+          "text": "det"
+        },
+        {
+          "index": 13,
+          "text": "en"
+        },
+        {
+          "index": 14,
+          "text": "gjeng"
+        },
+        {
+          "index": 15,
+          "text": "hjemløse"
+        },
+        {
+          "index": 16,
+          "text": "gutter",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "De"
+        },
+        {
+          "index": 18,
+          "text": "tok"
+        },
+        {
+          "index": 19,
+          "text": "hver"
+        },
+        {
+          "index": 20,
+          "text": "dag"
+        },
+        {
+          "index": 21,
+          "text": "akkurat"
+        },
+        {
+          "index": 22,
+          "text": "som"
+        },
+        {
+          "index": 23,
+          "text": "den"
+        },
+        {
+          "index": 24,
+          "text": "kom",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "En"
+        },
+        {
+          "index": 26,
+          "text": "morgen"
+        },
+        {
+          "index": 27,
+          "text": "pakket"
+        },
+        {
+          "index": 28,
+          "text": "guttene"
+        },
+        {
+          "index": 29,
+          "text": "sammen"
+        },
+        {
+          "index": 30,
+          "text": "mattene"
+        },
+        {
+          "index": 31,
+          "text": "sine"
+        },
+        {
+          "index": 32,
+          "text": "etter"
+        },
+        {
+          "index": 33,
+          "text": "at"
+        },
+        {
+          "index": 34,
+          "text": "de"
+        },
+        {
+          "index": 35,
+          "text": "hadde"
+        },
+        {
+          "index": 36,
+          "text": "sovet"
+        },
+        {
+          "index": 37,
+          "text": "på"
+        },
+        {
+          "index": 38,
+          "text": "det"
+        },
+        {
+          "index": 39,
+          "text": "kalde"
+        },
+        {
+          "index": 40,
+          "text": "fortauet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 41,
+          "text": "For"
+        },
+        {
+          "index": 42,
+          "text": "å"
+        },
+        {
+          "index": 43,
+          "text": "fordrive"
+        },
+        {
+          "index": 44,
+          "text": "kulden"
+        },
+        {
+          "index": 45,
+          "text": "lagde"
+        },
+        {
+          "index": 46,
+          "text": "de"
+        },
+        {
+          "index": 47,
+          "text": "et"
+        },
+        {
+          "index": 48,
+          "text": "bål"
+        },
+        {
+          "index": 49,
+          "text": "av"
+        },
+        {
+          "index": 50,
+          "text": "søppel",
+          "trailingPunct": "."
+        },
+        {
+          "index": 51,
+          "text": "En"
+        },
+        {
+          "index": 52,
+          "text": "av"
+        },
+        {
+          "index": 53,
+          "text": "guttene"
+        },
+        {
+          "index": 54,
+          "text": "i"
+        },
+        {
+          "index": 55,
+          "text": "gjengen"
+        },
+        {
+          "index": 56,
+          "text": "var"
+        },
+        {
+          "index": 57,
+          "text": "Magozwe",
+          "trailingPunct": "."
+        },
+        {
+          "index": 58,
+          "text": "Han"
+        },
+        {
+          "index": 59,
+          "text": "var"
+        },
+        {
+          "index": 60,
+          "text": "den"
+        },
+        {
+          "index": 61,
+          "text": "yngste",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "When Magozwe's parents died, he was only five years old. He went to live with his uncle. This man did not care about the child. He did not give Magozwe enough food. He made the boy do a lot of hard work.",
+      "targetText": "Da Magozwes foreldre døde, var han bare fem år. Han dro for å bo med onkelen sin. Denne mannen brydde seg ikke om barnet. Han ga ikke Magozwe nok mat. Han tvang gutten til å jobbe hardt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "Magozwes"
+        },
+        {
+          "index": 2,
+          "text": "foreldre"
+        },
+        {
+          "index": 3,
+          "text": "døde",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "var"
+        },
+        {
+          "index": 5,
+          "text": "han"
+        },
+        {
+          "index": 6,
+          "text": "bare"
+        },
+        {
+          "index": 7,
+          "text": "fem"
+        },
+        {
+          "index": 8,
+          "text": "år",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Han"
+        },
+        {
+          "index": 10,
+          "text": "dro"
+        },
+        {
+          "index": 11,
+          "text": "for"
+        },
+        {
+          "index": 12,
+          "text": "å"
+        },
+        {
+          "index": 13,
+          "text": "bo"
+        },
+        {
+          "index": 14,
+          "text": "med"
+        },
+        {
+          "index": 15,
+          "text": "onkelen"
+        },
+        {
+          "index": 16,
+          "text": "sin",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Denne"
+        },
+        {
+          "index": 18,
+          "text": "mannen"
+        },
+        {
+          "index": 19,
+          "text": "brydde"
+        },
+        {
+          "index": 20,
+          "text": "seg"
+        },
+        {
+          "index": 21,
+          "text": "ikke"
+        },
+        {
+          "index": 22,
+          "text": "om"
+        },
+        {
+          "index": 23,
+          "text": "barnet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Han"
+        },
+        {
+          "index": 25,
+          "text": "ga"
+        },
+        {
+          "index": 26,
+          "text": "ikke"
+        },
+        {
+          "index": 27,
+          "text": "Magozwe"
+        },
+        {
+          "index": 28,
+          "text": "nok"
+        },
+        {
+          "index": 29,
+          "text": "mat",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Han"
+        },
+        {
+          "index": 31,
+          "text": "tvang"
+        },
+        {
+          "index": 32,
+          "text": "gutten"
+        },
+        {
+          "index": 33,
+          "text": "til"
+        },
+        {
+          "index": 34,
+          "text": "å"
+        },
+        {
+          "index": 35,
+          "text": "jobbe"
+        },
+        {
+          "index": 36,
+          "text": "hardt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "If Magozwe complained or questioned, his uncle beat him. When Magozwe asked if he could go to school, his uncle beat him and said, \"You're too stupid to learn anything.\" After three years of this treatment Magozwe ran away from his uncle. He started living on the street.",
+      "targetText": "Hvis Magozwe klagde eller stilte spørsmål, slo onkelen hans ham. Når Magozwe spurte om han kunne gå på skolen, slo onkelen hans ham og sa: «Du er for dum til å lære noe som helst.» Etter tre år med denne behandlingen rømte Magozwe fra onkelen sin. Han begynte å bo på gata.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvis"
+        },
+        {
+          "index": 1,
+          "text": "Magozwe"
+        },
+        {
+          "index": 2,
+          "text": "klagde"
+        },
+        {
+          "index": 3,
+          "text": "eller"
+        },
+        {
+          "index": 4,
+          "text": "stilte"
+        },
+        {
+          "index": 5,
+          "text": "spørsmål",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "slo"
+        },
+        {
+          "index": 7,
+          "text": "onkelen"
+        },
+        {
+          "index": 8,
+          "text": "hans"
+        },
+        {
+          "index": 9,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Når"
+        },
+        {
+          "index": 11,
+          "text": "Magozwe"
+        },
+        {
+          "index": 12,
+          "text": "spurte"
+        },
+        {
+          "index": 13,
+          "text": "om"
+        },
+        {
+          "index": 14,
+          "text": "han"
+        },
+        {
+          "index": 15,
+          "text": "kunne"
+        },
+        {
+          "index": 16,
+          "text": "gå"
+        },
+        {
+          "index": 17,
+          "text": "på"
+        },
+        {
+          "index": 18,
+          "text": "skolen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "slo"
+        },
+        {
+          "index": 20,
+          "text": "onkelen"
+        },
+        {
+          "index": 21,
+          "text": "hans"
+        },
+        {
+          "index": 22,
+          "text": "ham"
+        },
+        {
+          "index": 23,
+          "text": "og"
+        },
+        {
+          "index": 24,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 25,
+          "text": "Du",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 26,
+          "text": "er"
+        },
+        {
+          "index": 27,
+          "text": "for"
+        },
+        {
+          "index": 28,
+          "text": "dum"
+        },
+        {
+          "index": 29,
+          "text": "til"
+        },
+        {
+          "index": 30,
+          "text": "å"
+        },
+        {
+          "index": 31,
+          "text": "lære"
+        },
+        {
+          "index": 32,
+          "text": "noe"
+        },
+        {
+          "index": 33,
+          "text": "som"
+        },
+        {
+          "index": 34,
+          "text": "helst",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 35,
+          "text": "Etter"
+        },
+        {
+          "index": 36,
+          "text": "tre"
+        },
+        {
+          "index": 37,
+          "text": "år"
+        },
+        {
+          "index": 38,
+          "text": "med"
+        },
+        {
+          "index": 39,
+          "text": "denne"
+        },
+        {
+          "index": 40,
+          "text": "behandlingen"
+        },
+        {
+          "index": 41,
+          "text": "rømte"
+        },
+        {
+          "index": 42,
+          "text": "Magozwe"
+        },
+        {
+          "index": 43,
+          "text": "fra"
+        },
+        {
+          "index": 44,
+          "text": "onkelen"
+        },
+        {
+          "index": 45,
+          "text": "sin",
+          "trailingPunct": "."
+        },
+        {
+          "index": 46,
+          "text": "Han"
+        },
+        {
+          "index": 47,
+          "text": "begynte"
+        },
+        {
+          "index": 48,
+          "text": "å"
+        },
+        {
+          "index": 49,
+          "text": "bo"
+        },
+        {
+          "index": 50,
+          "text": "på"
+        },
+        {
+          "index": 51,
+          "text": "gata",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Street life was difficult and most of the boys struggled daily just to get food. Sometimes they were arrested, sometimes they were beaten. When they were sick, there was no one to help. The group depended on the little money they got from begging, and from selling plastics and other recycling. Life was even more difficult because of fights with rival groups who wanted control of parts of the city.",
+      "targetText": "Livet på gata var vanskelig, og de fleste guttene slet hver dag bare for å finne mat. Noen ganger ble de arrestert, andre ganger ble de slått. Når de ble syke, var det ingen som kunne hjelpe dem. Gjengen var avhengig av de få pengene de fikk fra å tigge og fra å selge plast og annet til resirkulering. Livet var enda vanskeligere på grunn av slåsskamper med rivaliserende gjenger som ville ha kontroll over deler av byen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Livet"
+        },
+        {
+          "index": 1,
+          "text": "på"
+        },
+        {
+          "index": 2,
+          "text": "gata"
+        },
+        {
+          "index": 3,
+          "text": "var"
+        },
+        {
+          "index": 4,
+          "text": "vanskelig",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "fleste"
+        },
+        {
+          "index": 8,
+          "text": "guttene"
+        },
+        {
+          "index": 9,
+          "text": "slet"
+        },
+        {
+          "index": 10,
+          "text": "hver"
+        },
+        {
+          "index": 11,
+          "text": "dag"
+        },
+        {
+          "index": 12,
+          "text": "bare"
+        },
+        {
+          "index": 13,
+          "text": "for"
+        },
+        {
+          "index": 14,
+          "text": "å"
+        },
+        {
+          "index": 15,
+          "text": "finne"
+        },
+        {
+          "index": 16,
+          "text": "mat",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Noen"
+        },
+        {
+          "index": 18,
+          "text": "ganger"
+        },
+        {
+          "index": 19,
+          "text": "ble"
+        },
+        {
+          "index": 20,
+          "text": "de"
+        },
+        {
+          "index": 21,
+          "text": "arrestert",
+          "trailingPunct": ","
+        },
+        {
+          "index": 22,
+          "text": "andre"
+        },
+        {
+          "index": 23,
+          "text": "ganger"
+        },
+        {
+          "index": 24,
+          "text": "ble"
+        },
+        {
+          "index": 25,
+          "text": "de"
+        },
+        {
+          "index": 26,
+          "text": "slått",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "Når"
+        },
+        {
+          "index": 28,
+          "text": "de"
+        },
+        {
+          "index": 29,
+          "text": "ble"
+        },
+        {
+          "index": 30,
+          "text": "syke",
+          "trailingPunct": ","
+        },
+        {
+          "index": 31,
+          "text": "var"
+        },
+        {
+          "index": 32,
+          "text": "det"
+        },
+        {
+          "index": 33,
+          "text": "ingen"
+        },
+        {
+          "index": 34,
+          "text": "som"
+        },
+        {
+          "index": 35,
+          "text": "kunne"
+        },
+        {
+          "index": 36,
+          "text": "hjelpe"
+        },
+        {
+          "index": 37,
+          "text": "dem",
+          "trailingPunct": "."
+        },
+        {
+          "index": 38,
+          "text": "Gjengen"
+        },
+        {
+          "index": 39,
+          "text": "var"
+        },
+        {
+          "index": 40,
+          "text": "avhengig"
+        },
+        {
+          "index": 41,
+          "text": "av"
+        },
+        {
+          "index": 42,
+          "text": "de"
+        },
+        {
+          "index": 43,
+          "text": "få"
+        },
+        {
+          "index": 44,
+          "text": "pengene"
+        },
+        {
+          "index": 45,
+          "text": "de"
+        },
+        {
+          "index": 46,
+          "text": "fikk"
+        },
+        {
+          "index": 47,
+          "text": "fra"
+        },
+        {
+          "index": 48,
+          "text": "å"
+        },
+        {
+          "index": 49,
+          "text": "tigge"
+        },
+        {
+          "index": 50,
+          "text": "og"
+        },
+        {
+          "index": 51,
+          "text": "fra"
+        },
+        {
+          "index": 52,
+          "text": "å"
+        },
+        {
+          "index": 53,
+          "text": "selge"
+        },
+        {
+          "index": 54,
+          "text": "plast"
+        },
+        {
+          "index": 55,
+          "text": "og"
+        },
+        {
+          "index": 56,
+          "text": "annet"
+        },
+        {
+          "index": 57,
+          "text": "til"
+        },
+        {
+          "index": 58,
+          "text": "resirkulering",
+          "trailingPunct": "."
+        },
+        {
+          "index": 59,
+          "text": "Livet"
+        },
+        {
+          "index": 60,
+          "text": "var"
+        },
+        {
+          "index": 61,
+          "text": "enda"
+        },
+        {
+          "index": 62,
+          "text": "vanskeligere"
+        },
+        {
+          "index": 63,
+          "text": "på"
+        },
+        {
+          "index": 64,
+          "text": "grunn"
+        },
+        {
+          "index": 65,
+          "text": "av"
+        },
+        {
+          "index": 66,
+          "text": "slåsskamper"
+        },
+        {
+          "index": 67,
+          "text": "med"
+        },
+        {
+          "index": 68,
+          "text": "rivaliserende"
+        },
+        {
+          "index": 69,
+          "text": "gjenger"
+        },
+        {
+          "index": 70,
+          "text": "som"
+        },
+        {
+          "index": 71,
+          "text": "ville"
+        },
+        {
+          "index": 72,
+          "text": "ha"
+        },
+        {
+          "index": 73,
+          "text": "kontroll"
+        },
+        {
+          "index": 74,
+          "text": "over"
+        },
+        {
+          "index": 75,
+          "text": "deler"
+        },
+        {
+          "index": 76,
+          "text": "av"
+        },
+        {
+          "index": 77,
+          "text": "byen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "One day while Magozwe was looking through the dustbins, he found an old tattered storybook. He cleaned the dirt from it and put it in his sack. Every day after that he would take out the book and look at the pictures. He did not know how to read the words.",
+      "targetText": "En dag mens Magozwe lette i noen søppelbøtter, fant han en gammel fillete barnebok. Han fjernet møkka fra den og la den i sekken sin. Hver påfølgende dag tok han ut boka og så på bildene. Han visste ikke hvordan han skulle lese ordene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "dag"
+        },
+        {
+          "index": 2,
+          "text": "mens"
+        },
+        {
+          "index": 3,
+          "text": "Magozwe"
+        },
+        {
+          "index": 4,
+          "text": "lette"
+        },
+        {
+          "index": 5,
+          "text": "i"
+        },
+        {
+          "index": 6,
+          "text": "noen"
+        },
+        {
+          "index": 7,
+          "text": "søppelbøtter",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "fant"
+        },
+        {
+          "index": 9,
+          "text": "han"
+        },
+        {
+          "index": 10,
+          "text": "en"
+        },
+        {
+          "index": 11,
+          "text": "gammel"
+        },
+        {
+          "index": 12,
+          "text": "fillete"
+        },
+        {
+          "index": 13,
+          "text": "barnebok",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Han"
+        },
+        {
+          "index": 15,
+          "text": "fjernet"
+        },
+        {
+          "index": 16,
+          "text": "møkka"
+        },
+        {
+          "index": 17,
+          "text": "fra"
+        },
+        {
+          "index": 18,
+          "text": "den"
+        },
+        {
+          "index": 19,
+          "text": "og"
+        },
+        {
+          "index": 20,
+          "text": "la"
+        },
+        {
+          "index": 21,
+          "text": "den"
+        },
+        {
+          "index": 22,
+          "text": "i"
+        },
+        {
+          "index": 23,
+          "text": "sekken"
+        },
+        {
+          "index": 24,
+          "text": "sin",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Hver"
+        },
+        {
+          "index": 26,
+          "text": "påfølgende"
+        },
+        {
+          "index": 27,
+          "text": "dag"
+        },
+        {
+          "index": 28,
+          "text": "tok"
+        },
+        {
+          "index": 29,
+          "text": "han"
+        },
+        {
+          "index": 30,
+          "text": "ut"
+        },
+        {
+          "index": 31,
+          "text": "boka"
+        },
+        {
+          "index": 32,
+          "text": "og"
+        },
+        {
+          "index": 33,
+          "text": "så"
+        },
+        {
+          "index": 34,
+          "text": "på"
+        },
+        {
+          "index": 35,
+          "text": "bildene",
+          "trailingPunct": "."
+        },
+        {
+          "index": 36,
+          "text": "Han"
+        },
+        {
+          "index": 37,
+          "text": "visste"
+        },
+        {
+          "index": 38,
+          "text": "ikke"
+        },
+        {
+          "index": 39,
+          "text": "hvordan"
+        },
+        {
+          "index": 40,
+          "text": "han"
+        },
+        {
+          "index": 41,
+          "text": "skulle"
+        },
+        {
+          "index": 42,
+          "text": "lese"
+        },
+        {
+          "index": 43,
+          "text": "ordene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The pictures told the story of a boy who grew up to be a pilot. Magozwe would daydream of being a pilot. Sometimes, he imagined that he was the boy in the story.",
+      "targetText": "Bildene fortalte fortellingen om en gutt som vokste opp til å bli pilot. Magozwe pleide å dagdrømme om å bli pilot. Noen ganger innbilte han seg at han var gutten i fortellingen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Bildene"
+        },
+        {
+          "index": 1,
+          "text": "fortalte"
+        },
+        {
+          "index": 2,
+          "text": "fortellingen"
+        },
+        {
+          "index": 3,
+          "text": "om"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "gutt"
+        },
+        {
+          "index": 6,
+          "text": "som"
+        },
+        {
+          "index": 7,
+          "text": "vokste"
+        },
+        {
+          "index": 8,
+          "text": "opp"
+        },
+        {
+          "index": 9,
+          "text": "til"
+        },
+        {
+          "index": 10,
+          "text": "å"
+        },
+        {
+          "index": 11,
+          "text": "bli"
+        },
+        {
+          "index": 12,
+          "text": "pilot",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Magozwe"
+        },
+        {
+          "index": 14,
+          "text": "pleide"
+        },
+        {
+          "index": 15,
+          "text": "å"
+        },
+        {
+          "index": 16,
+          "text": "dagdrømme"
+        },
+        {
+          "index": 17,
+          "text": "om"
+        },
+        {
+          "index": 18,
+          "text": "å"
+        },
+        {
+          "index": 19,
+          "text": "bli"
+        },
+        {
+          "index": 20,
+          "text": "pilot",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Noen"
+        },
+        {
+          "index": 22,
+          "text": "ganger"
+        },
+        {
+          "index": 23,
+          "text": "innbilte"
+        },
+        {
+          "index": 24,
+          "text": "han"
+        },
+        {
+          "index": 25,
+          "text": "seg"
+        },
+        {
+          "index": 26,
+          "text": "at"
+        },
+        {
+          "index": 27,
+          "text": "han"
+        },
+        {
+          "index": 28,
+          "text": "var"
+        },
+        {
+          "index": 29,
+          "text": "gutten"
+        },
+        {
+          "index": 30,
+          "text": "i"
+        },
+        {
+          "index": 31,
+          "text": "fortellingen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "It was cold and Magozwe was standing on the road begging. A man walked up to him. \"Hello, I'm Thomas. I work near here, at a place where you can get something to eat,\" said the man. He pointed to a yellow house with a blue roof. \"I hope you will go there to get some food?\" he asked. Magozwe looked at the man, and then at the house. \"Maybe,\" he said, and walked away.",
+      "targetText": "Det var kaldt og Magozwe stod langs veien og tigget. En mann gikk bort til ham. «Hei, jeg heter Thomas. Jeg bor i nærheten, på et sted der du kan få deg noe å spise», sa han og pekte på et gult hus med blått tak. «Jeg håper du drar dit for å få deg litt mat?» spurte han. Magozwe så på ham, og deretter på huset. «Kanskje», sa han og gikk.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "kaldt"
+        },
+        {
+          "index": 3,
+          "text": "og"
+        },
+        {
+          "index": 4,
+          "text": "Magozwe"
+        },
+        {
+          "index": 5,
+          "text": "stod"
+        },
+        {
+          "index": 6,
+          "text": "langs"
+        },
+        {
+          "index": 7,
+          "text": "veien"
+        },
+        {
+          "index": 8,
+          "text": "og"
+        },
+        {
+          "index": 9,
+          "text": "tigget",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "En"
+        },
+        {
+          "index": 11,
+          "text": "mann"
+        },
+        {
+          "index": 12,
+          "text": "gikk"
+        },
+        {
+          "index": 13,
+          "text": "bort"
+        },
+        {
+          "index": 14,
+          "text": "til"
+        },
+        {
+          "index": 15,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Hei",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "jeg"
+        },
+        {
+          "index": 18,
+          "text": "heter"
+        },
+        {
+          "index": 19,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Jeg"
+        },
+        {
+          "index": 21,
+          "text": "bor"
+        },
+        {
+          "index": 22,
+          "text": "i"
+        },
+        {
+          "index": 23,
+          "text": "nærheten",
+          "trailingPunct": ","
+        },
+        {
+          "index": 24,
+          "text": "på"
+        },
+        {
+          "index": 25,
+          "text": "et"
+        },
+        {
+          "index": 26,
+          "text": "sted"
+        },
+        {
+          "index": 27,
+          "text": "der"
+        },
+        {
+          "index": 28,
+          "text": "du"
+        },
+        {
+          "index": 29,
+          "text": "kan"
+        },
+        {
+          "index": 30,
+          "text": "få"
+        },
+        {
+          "index": 31,
+          "text": "deg"
+        },
+        {
+          "index": 32,
+          "text": "noe"
+        },
+        {
+          "index": 33,
+          "text": "å"
+        },
+        {
+          "index": 34,
+          "text": "spise",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 35,
+          "text": "sa"
+        },
+        {
+          "index": 36,
+          "text": "han"
+        },
+        {
+          "index": 37,
+          "text": "og"
+        },
+        {
+          "index": 38,
+          "text": "pekte"
+        },
+        {
+          "index": 39,
+          "text": "på"
+        },
+        {
+          "index": 40,
+          "text": "et"
+        },
+        {
+          "index": 41,
+          "text": "gult"
+        },
+        {
+          "index": 42,
+          "text": "hus"
+        },
+        {
+          "index": 43,
+          "text": "med"
+        },
+        {
+          "index": 44,
+          "text": "blått"
+        },
+        {
+          "index": 45,
+          "text": "tak",
+          "trailingPunct": "."
+        },
+        {
+          "index": 46,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 47,
+          "text": "håper"
+        },
+        {
+          "index": 48,
+          "text": "du"
+        },
+        {
+          "index": 49,
+          "text": "drar"
+        },
+        {
+          "index": 50,
+          "text": "dit"
+        },
+        {
+          "index": 51,
+          "text": "for"
+        },
+        {
+          "index": 52,
+          "text": "å"
+        },
+        {
+          "index": 53,
+          "text": "få"
+        },
+        {
+          "index": 54,
+          "text": "deg"
+        },
+        {
+          "index": 55,
+          "text": "litt"
+        },
+        {
+          "index": 56,
+          "text": "mat",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 57,
+          "text": "spurte"
+        },
+        {
+          "index": 58,
+          "text": "han",
+          "trailingPunct": "."
+        },
+        {
+          "index": 59,
+          "text": "Magozwe"
+        },
+        {
+          "index": 60,
+          "text": "så"
+        },
+        {
+          "index": 61,
+          "text": "på"
+        },
+        {
+          "index": 62,
+          "text": "ham",
+          "trailingPunct": ","
+        },
+        {
+          "index": 63,
+          "text": "og"
+        },
+        {
+          "index": 64,
+          "text": "deretter"
+        },
+        {
+          "index": 65,
+          "text": "på"
+        },
+        {
+          "index": 66,
+          "text": "huset",
+          "trailingPunct": "."
+        },
+        {
+          "index": 67,
+          "text": "Kanskje",
+          "leadingPunct": "«",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 68,
+          "text": "sa"
+        },
+        {
+          "index": 69,
+          "text": "han"
+        },
+        {
+          "index": 70,
+          "text": "og"
+        },
+        {
+          "index": 71,
+          "text": "gikk",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Over the months that followed, the homeless boys got used to seeing Thomas around. He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people's lives. He was serious and patient, never rude or disrespectful. Some of the boys started going to the yellow and blue house to get food at midday.",
+      "targetText": "I månedene som fulgte ble de hjemløse guttene vant til å se Thomas. Han likte å snakke med folk, spesielt de som bodde på gata. Thomas hørte på fortellinger om livene til folk. Han var seriøs og tålmodig, aldri frekk eller respektløs. Noen av guttene begynte å dra til det gule og blå huset for å få mat midt på dagen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "I"
+        },
+        {
+          "index": 1,
+          "text": "månedene"
+        },
+        {
+          "index": 2,
+          "text": "som"
+        },
+        {
+          "index": 3,
+          "text": "fulgte"
+        },
+        {
+          "index": 4,
+          "text": "ble"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "hjemløse"
+        },
+        {
+          "index": 7,
+          "text": "guttene"
+        },
+        {
+          "index": 8,
+          "text": "vant"
+        },
+        {
+          "index": 9,
+          "text": "til"
+        },
+        {
+          "index": 10,
+          "text": "å"
+        },
+        {
+          "index": 11,
+          "text": "se"
+        },
+        {
+          "index": 12,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Han"
+        },
+        {
+          "index": 14,
+          "text": "likte"
+        },
+        {
+          "index": 15,
+          "text": "å"
+        },
+        {
+          "index": 16,
+          "text": "snakke"
+        },
+        {
+          "index": 17,
+          "text": "med"
+        },
+        {
+          "index": 18,
+          "text": "folk",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "spesielt"
+        },
+        {
+          "index": 20,
+          "text": "de"
+        },
+        {
+          "index": 21,
+          "text": "som"
+        },
+        {
+          "index": 22,
+          "text": "bodde"
+        },
+        {
+          "index": 23,
+          "text": "på"
+        },
+        {
+          "index": 24,
+          "text": "gata",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Thomas"
+        },
+        {
+          "index": 26,
+          "text": "hørte"
+        },
+        {
+          "index": 27,
+          "text": "på"
+        },
+        {
+          "index": 28,
+          "text": "fortellinger"
+        },
+        {
+          "index": 29,
+          "text": "om"
+        },
+        {
+          "index": 30,
+          "text": "livene"
+        },
+        {
+          "index": 31,
+          "text": "til"
+        },
+        {
+          "index": 32,
+          "text": "folk",
+          "trailingPunct": "."
+        },
+        {
+          "index": 33,
+          "text": "Han"
+        },
+        {
+          "index": 34,
+          "text": "var"
+        },
+        {
+          "index": 35,
+          "text": "seriøs"
+        },
+        {
+          "index": 36,
+          "text": "og"
+        },
+        {
+          "index": 37,
+          "text": "tålmodig",
+          "trailingPunct": ","
+        },
+        {
+          "index": 38,
+          "text": "aldri"
+        },
+        {
+          "index": 39,
+          "text": "frekk"
+        },
+        {
+          "index": 40,
+          "text": "eller"
+        },
+        {
+          "index": 41,
+          "text": "respektløs",
+          "trailingPunct": "."
+        },
+        {
+          "index": 42,
+          "text": "Noen"
+        },
+        {
+          "index": 43,
+          "text": "av"
+        },
+        {
+          "index": 44,
+          "text": "guttene"
+        },
+        {
+          "index": 45,
+          "text": "begynte"
+        },
+        {
+          "index": 46,
+          "text": "å"
+        },
+        {
+          "index": 47,
+          "text": "dra"
+        },
+        {
+          "index": 48,
+          "text": "til"
+        },
+        {
+          "index": 49,
+          "text": "det"
+        },
+        {
+          "index": 50,
+          "text": "gule"
+        },
+        {
+          "index": 51,
+          "text": "og"
+        },
+        {
+          "index": 52,
+          "text": "blå"
+        },
+        {
+          "index": 53,
+          "text": "huset"
+        },
+        {
+          "index": 54,
+          "text": "for"
+        },
+        {
+          "index": 55,
+          "text": "å"
+        },
+        {
+          "index": 56,
+          "text": "få"
+        },
+        {
+          "index": 57,
+          "text": "mat"
+        },
+        {
+          "index": 58,
+          "text": "midt"
+        },
+        {
+          "index": 59,
+          "text": "på"
+        },
+        {
+          "index": 60,
+          "text": "dagen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Magozwe was sitting on the pavement looking at his picture book when Thomas sat down next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a pilot,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"I don't know, I can't read,\" said Magozwe quietly.",
+      "targetText": "Magozwe satt på fortauet og kikket i bildeboka da Thomas kom og satte seg ved siden av ham. «Hva handler fortellingen om?» spurte Thomas. «Den handler om en gutt som blir pilot», svarte Magozwe. «Hva heter gutten?» spurte Thomas. «Jeg vet ikke, jeg kan ikke lese», svarte Magozwe lavt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Magozwe"
+        },
+        {
+          "index": 1,
+          "text": "satt"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "fortauet"
+        },
+        {
+          "index": 4,
+          "text": "og"
+        },
+        {
+          "index": 5,
+          "text": "kikket"
+        },
+        {
+          "index": 6,
+          "text": "i"
+        },
+        {
+          "index": 7,
+          "text": "bildeboka"
+        },
+        {
+          "index": 8,
+          "text": "da"
+        },
+        {
+          "index": 9,
+          "text": "Thomas"
+        },
+        {
+          "index": 10,
+          "text": "kom"
+        },
+        {
+          "index": 11,
+          "text": "og"
+        },
+        {
+          "index": 12,
+          "text": "satte"
+        },
+        {
+          "index": 13,
+          "text": "seg"
+        },
+        {
+          "index": 14,
+          "text": "ved"
+        },
+        {
+          "index": 15,
+          "text": "siden"
+        },
+        {
+          "index": 16,
+          "text": "av"
+        },
+        {
+          "index": 17,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Hva",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 19,
+          "text": "handler"
+        },
+        {
+          "index": 20,
+          "text": "fortellingen"
+        },
+        {
+          "index": 21,
+          "text": "om",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 22,
+          "text": "spurte"
+        },
+        {
+          "index": 23,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Den",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 25,
+          "text": "handler"
+        },
+        {
+          "index": 26,
+          "text": "om"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "gutt"
+        },
+        {
+          "index": 29,
+          "text": "som"
+        },
+        {
+          "index": 30,
+          "text": "blir"
+        },
+        {
+          "index": 31,
+          "text": "pilot",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 32,
+          "text": "svarte"
+        },
+        {
+          "index": 33,
+          "text": "Magozwe",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "Hva",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 35,
+          "text": "heter"
+        },
+        {
+          "index": 36,
+          "text": "gutten",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 37,
+          "text": "spurte"
+        },
+        {
+          "index": 38,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 39,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 40,
+          "text": "vet"
+        },
+        {
+          "index": 41,
+          "text": "ikke",
+          "trailingPunct": ","
+        },
+        {
+          "index": 42,
+          "text": "jeg"
+        },
+        {
+          "index": 43,
+          "text": "kan"
+        },
+        {
+          "index": 44,
+          "text": "ikke"
+        },
+        {
+          "index": 45,
+          "text": "lese",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 46,
+          "text": "svarte"
+        },
+        {
+          "index": 47,
+          "text": "Magozwe"
+        },
+        {
+          "index": 48,
+          "text": "lavt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "When they met, Magozwe began to tell his own story to Thomas. It was the story of his uncle and why he ran away. Thomas didn't talk a lot, and he didn't tell Magozwe what to do, but he always listened carefully. Sometimes they would talk while they ate at the house with the blue roof.",
+      "targetText": "Da de møttes, begynte Magozwe å fortelle sin egen historie til Thomas. Det var historien om onkelen hans og hvorfor han rømte hjemmefra. Thomas snakket ikke mye, og han sa ikke til Magozwe hva han skulle gjøre, men han lyttet alltid oppmerksomt. Noen ganger snakket de sammen mens de spiste i det gule huset med det blå taket.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "de"
+        },
+        {
+          "index": 2,
+          "text": "møttes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "begynte"
+        },
+        {
+          "index": 4,
+          "text": "Magozwe"
+        },
+        {
+          "index": 5,
+          "text": "å"
+        },
+        {
+          "index": 6,
+          "text": "fortelle"
+        },
+        {
+          "index": 7,
+          "text": "sin"
+        },
+        {
+          "index": 8,
+          "text": "egen"
+        },
+        {
+          "index": 9,
+          "text": "historie"
+        },
+        {
+          "index": 10,
+          "text": "til"
+        },
+        {
+          "index": 11,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Det"
+        },
+        {
+          "index": 13,
+          "text": "var"
+        },
+        {
+          "index": 14,
+          "text": "historien"
+        },
+        {
+          "index": 15,
+          "text": "om"
+        },
+        {
+          "index": 16,
+          "text": "onkelen"
+        },
+        {
+          "index": 17,
+          "text": "hans"
+        },
+        {
+          "index": 18,
+          "text": "og"
+        },
+        {
+          "index": 19,
+          "text": "hvorfor"
+        },
+        {
+          "index": 20,
+          "text": "han"
+        },
+        {
+          "index": 21,
+          "text": "rømte"
+        },
+        {
+          "index": 22,
+          "text": "hjemmefra",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "Thomas"
+        },
+        {
+          "index": 24,
+          "text": "snakket"
+        },
+        {
+          "index": 25,
+          "text": "ikke"
+        },
+        {
+          "index": 26,
+          "text": "mye",
+          "trailingPunct": ","
+        },
+        {
+          "index": 27,
+          "text": "og"
+        },
+        {
+          "index": 28,
+          "text": "han"
+        },
+        {
+          "index": 29,
+          "text": "sa"
+        },
+        {
+          "index": 30,
+          "text": "ikke"
+        },
+        {
+          "index": 31,
+          "text": "til"
+        },
+        {
+          "index": 32,
+          "text": "Magozwe"
+        },
+        {
+          "index": 33,
+          "text": "hva"
+        },
+        {
+          "index": 34,
+          "text": "han"
+        },
+        {
+          "index": 35,
+          "text": "skulle"
+        },
+        {
+          "index": 36,
+          "text": "gjøre",
+          "trailingPunct": ","
+        },
+        {
+          "index": 37,
+          "text": "men"
+        },
+        {
+          "index": 38,
+          "text": "han"
+        },
+        {
+          "index": 39,
+          "text": "lyttet"
+        },
+        {
+          "index": 40,
+          "text": "alltid"
+        },
+        {
+          "index": 41,
+          "text": "oppmerksomt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 42,
+          "text": "Noen"
+        },
+        {
+          "index": 43,
+          "text": "ganger"
+        },
+        {
+          "index": 44,
+          "text": "snakket"
+        },
+        {
+          "index": 45,
+          "text": "de"
+        },
+        {
+          "index": 46,
+          "text": "sammen"
+        },
+        {
+          "index": 47,
+          "text": "mens"
+        },
+        {
+          "index": 48,
+          "text": "de"
+        },
+        {
+          "index": 49,
+          "text": "spiste"
+        },
+        {
+          "index": 50,
+          "text": "i"
+        },
+        {
+          "index": 51,
+          "text": "det"
+        },
+        {
+          "index": 52,
+          "text": "gule"
+        },
+        {
+          "index": 53,
+          "text": "huset"
+        },
+        {
+          "index": 54,
+          "text": "med"
+        },
+        {
+          "index": 55,
+          "text": "det"
+        },
+        {
+          "index": 56,
+          "text": "blå"
+        },
+        {
+          "index": 57,
+          "text": "taket",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Around Magozwe's tenth birthday, Thomas gave him a new storybook. It was a story about a village boy who grew up to be a famous soccer player. Thomas read that story to Magozwe many times, until one day he said, \"I think it's time you went to school and learned to read. What do you think?\" Thomas explained that he knew of a place where children could stay, and go to school.",
+      "targetText": "Omkring Magozwes tiende fødselsdag ga Thomas ham en ny barnebok. Det var fortellingen om en landsbygutt som vokste opp til å bli en berømt fotballspiller. Thomas leste den fortellingen for Magozwe mange ganger, helt til han en dag sa: «Jeg synes det er på tide at du går på skolen og lærer å lese. Hva synes du?» Thomas forklarte at han visste om et sted hvor barn kunne bo og gå på skole.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Omkring"
+        },
+        {
+          "index": 1,
+          "text": "Magozwes"
+        },
+        {
+          "index": 2,
+          "text": "tiende"
+        },
+        {
+          "index": 3,
+          "text": "fødselsdag"
+        },
+        {
+          "index": 4,
+          "text": "ga"
+        },
+        {
+          "index": 5,
+          "text": "Thomas"
+        },
+        {
+          "index": 6,
+          "text": "ham"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "ny"
+        },
+        {
+          "index": 9,
+          "text": "barnebok",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Det"
+        },
+        {
+          "index": 11,
+          "text": "var"
+        },
+        {
+          "index": 12,
+          "text": "fortellingen"
+        },
+        {
+          "index": 13,
+          "text": "om"
+        },
+        {
+          "index": 14,
+          "text": "en"
+        },
+        {
+          "index": 15,
+          "text": "landsbygutt"
+        },
+        {
+          "index": 16,
+          "text": "som"
+        },
+        {
+          "index": 17,
+          "text": "vokste"
+        },
+        {
+          "index": 18,
+          "text": "opp"
+        },
+        {
+          "index": 19,
+          "text": "til"
+        },
+        {
+          "index": 20,
+          "text": "å"
+        },
+        {
+          "index": 21,
+          "text": "bli"
+        },
+        {
+          "index": 22,
+          "text": "en"
+        },
+        {
+          "index": 23,
+          "text": "berømt"
+        },
+        {
+          "index": 24,
+          "text": "fotballspiller",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Thomas"
+        },
+        {
+          "index": 26,
+          "text": "leste"
+        },
+        {
+          "index": 27,
+          "text": "den"
+        },
+        {
+          "index": 28,
+          "text": "fortellingen"
+        },
+        {
+          "index": 29,
+          "text": "for"
+        },
+        {
+          "index": 30,
+          "text": "Magozwe"
+        },
+        {
+          "index": 31,
+          "text": "mange"
+        },
+        {
+          "index": 32,
+          "text": "ganger",
+          "trailingPunct": ","
+        },
+        {
+          "index": 33,
+          "text": "helt"
+        },
+        {
+          "index": 34,
+          "text": "til"
+        },
+        {
+          "index": 35,
+          "text": "han"
+        },
+        {
+          "index": 36,
+          "text": "en"
+        },
+        {
+          "index": 37,
+          "text": "dag"
+        },
+        {
+          "index": 38,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 39,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 40,
+          "text": "synes"
+        },
+        {
+          "index": 41,
+          "text": "det"
+        },
+        {
+          "index": 42,
+          "text": "er"
+        },
+        {
+          "index": 43,
+          "text": "på"
+        },
+        {
+          "index": 44,
+          "text": "tide"
+        },
+        {
+          "index": 45,
+          "text": "at"
+        },
+        {
+          "index": 46,
+          "text": "du"
+        },
+        {
+          "index": 47,
+          "text": "går"
+        },
+        {
+          "index": 48,
+          "text": "på"
+        },
+        {
+          "index": 49,
+          "text": "skolen"
+        },
+        {
+          "index": 50,
+          "text": "og"
+        },
+        {
+          "index": 51,
+          "text": "lærer"
+        },
+        {
+          "index": 52,
+          "text": "å"
+        },
+        {
+          "index": 53,
+          "text": "lese",
+          "trailingPunct": "."
+        },
+        {
+          "index": 54,
+          "text": "Hva"
+        },
+        {
+          "index": 55,
+          "text": "synes"
+        },
+        {
+          "index": 56,
+          "text": "du",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 57,
+          "text": "Thomas"
+        },
+        {
+          "index": 58,
+          "text": "forklarte"
+        },
+        {
+          "index": 59,
+          "text": "at"
+        },
+        {
+          "index": 60,
+          "text": "han"
+        },
+        {
+          "index": 61,
+          "text": "visste"
+        },
+        {
+          "index": 62,
+          "text": "om"
+        },
+        {
+          "index": 63,
+          "text": "et"
+        },
+        {
+          "index": 64,
+          "text": "sted"
+        },
+        {
+          "index": 65,
+          "text": "hvor"
+        },
+        {
+          "index": 66,
+          "text": "barn"
+        },
+        {
+          "index": 67,
+          "text": "kunne"
+        },
+        {
+          "index": 68,
+          "text": "bo"
+        },
+        {
+          "index": 69,
+          "text": "og"
+        },
+        {
+          "index": 70,
+          "text": "gå"
+        },
+        {
+          "index": 71,
+          "text": "på"
+        },
+        {
+          "index": 72,
+          "text": "skole",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Magozwe thought about this new place, and about going to school. What if his uncle was right and he was too stupid to learn anything? What if they beat him at this new place? He was afraid. \"Maybe it is better to stay living on the street,\" he thought.",
+      "targetText": "Magozwe tenkte på dette nye stedet og på å gå på skolen. Hva om onkelen hans hadde rett, og han var for dum til å lære noe? Hva om de slo ham på dette nye stedet? Han var redd. «Kanskje det er bedre å bo på gata», tenkte han.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Magozwe"
+        },
+        {
+          "index": 1,
+          "text": "tenkte"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "dette"
+        },
+        {
+          "index": 4,
+          "text": "nye"
+        },
+        {
+          "index": 5,
+          "text": "stedet"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "på"
+        },
+        {
+          "index": 8,
+          "text": "å"
+        },
+        {
+          "index": 9,
+          "text": "gå"
+        },
+        {
+          "index": 10,
+          "text": "på"
+        },
+        {
+          "index": 11,
+          "text": "skolen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Hva"
+        },
+        {
+          "index": 13,
+          "text": "om"
+        },
+        {
+          "index": 14,
+          "text": "onkelen"
+        },
+        {
+          "index": 15,
+          "text": "hans"
+        },
+        {
+          "index": 16,
+          "text": "hadde"
+        },
+        {
+          "index": 17,
+          "text": "rett",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "og"
+        },
+        {
+          "index": 19,
+          "text": "han"
+        },
+        {
+          "index": 20,
+          "text": "var"
+        },
+        {
+          "index": 21,
+          "text": "for"
+        },
+        {
+          "index": 22,
+          "text": "dum"
+        },
+        {
+          "index": 23,
+          "text": "til"
+        },
+        {
+          "index": 24,
+          "text": "å"
+        },
+        {
+          "index": 25,
+          "text": "lære"
+        },
+        {
+          "index": 26,
+          "text": "noe",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 27,
+          "text": "Hva"
+        },
+        {
+          "index": 28,
+          "text": "om"
+        },
+        {
+          "index": 29,
+          "text": "de"
+        },
+        {
+          "index": 30,
+          "text": "slo"
+        },
+        {
+          "index": 31,
+          "text": "ham"
+        },
+        {
+          "index": 32,
+          "text": "på"
+        },
+        {
+          "index": 33,
+          "text": "dette"
+        },
+        {
+          "index": 34,
+          "text": "nye"
+        },
+        {
+          "index": 35,
+          "text": "stedet",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 36,
+          "text": "Han"
+        },
+        {
+          "index": 37,
+          "text": "var"
+        },
+        {
+          "index": 38,
+          "text": "redd",
+          "trailingPunct": "."
+        },
+        {
+          "index": 39,
+          "text": "Kanskje",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 40,
+          "text": "det"
+        },
+        {
+          "index": 41,
+          "text": "er"
+        },
+        {
+          "index": 42,
+          "text": "bedre"
+        },
+        {
+          "index": 43,
+          "text": "å"
+        },
+        {
+          "index": 44,
+          "text": "bo"
+        },
+        {
+          "index": 45,
+          "text": "på"
+        },
+        {
+          "index": 46,
+          "text": "gata",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 47,
+          "text": "tenkte"
+        },
+        {
+          "index": 48,
+          "text": "han",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "He shared his fears with Thomas. Over time the man reassured the boy that life could be better at the new place.",
+      "targetText": "Han snakket om det han var redd for med Thomas. Med tiden forsikret mannen gutten om at livet kunne bli bedre på det nye stedet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "snakket"
+        },
+        {
+          "index": 2,
+          "text": "om"
+        },
+        {
+          "index": 3,
+          "text": "det"
+        },
+        {
+          "index": 4,
+          "text": "han"
+        },
+        {
+          "index": 5,
+          "text": "var"
+        },
+        {
+          "index": 6,
+          "text": "redd"
+        },
+        {
+          "index": 7,
+          "text": "for"
+        },
+        {
+          "index": 8,
+          "text": "med"
+        },
+        {
+          "index": 9,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Med"
+        },
+        {
+          "index": 11,
+          "text": "tiden"
+        },
+        {
+          "index": 12,
+          "text": "forsikret"
+        },
+        {
+          "index": 13,
+          "text": "mannen"
+        },
+        {
+          "index": 14,
+          "text": "gutten"
+        },
+        {
+          "index": 15,
+          "text": "om"
+        },
+        {
+          "index": 16,
+          "text": "at"
+        },
+        {
+          "index": 17,
+          "text": "livet"
+        },
+        {
+          "index": 18,
+          "text": "kunne"
+        },
+        {
+          "index": 19,
+          "text": "bli"
+        },
+        {
+          "index": 20,
+          "text": "bedre"
+        },
+        {
+          "index": 21,
+          "text": "på"
+        },
+        {
+          "index": 22,
+          "text": "det"
+        },
+        {
+          "index": 23,
+          "text": "nye"
+        },
+        {
+          "index": 24,
+          "text": "stedet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "And so Magozwe moved into a room in a house with a green roof. He shared the room with two other boys. Altogether there were ten children living at that house. Along with Auntie Cissy and her husband, three dogs, a cat, and an old goat.",
+      "targetText": "Dermed flyttet Magozwe inn i et rom i et hus med grønt tak. Han delte rommet med to andre gutter. Til sammen var det ti barn som bodde i det huset. Sammen med tante Cissy og mannen hennes, tre hunder, en katt og en gammel geit.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dermed"
+        },
+        {
+          "index": 1,
+          "text": "flyttet"
+        },
+        {
+          "index": 2,
+          "text": "Magozwe"
+        },
+        {
+          "index": 3,
+          "text": "inn"
+        },
+        {
+          "index": 4,
+          "text": "i"
+        },
+        {
+          "index": 5,
+          "text": "et"
+        },
+        {
+          "index": 6,
+          "text": "rom"
+        },
+        {
+          "index": 7,
+          "text": "i"
+        },
+        {
+          "index": 8,
+          "text": "et"
+        },
+        {
+          "index": 9,
+          "text": "hus"
+        },
+        {
+          "index": 10,
+          "text": "med"
+        },
+        {
+          "index": 11,
+          "text": "grønt"
+        },
+        {
+          "index": 12,
+          "text": "tak",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Han"
+        },
+        {
+          "index": 14,
+          "text": "delte"
+        },
+        {
+          "index": 15,
+          "text": "rommet"
+        },
+        {
+          "index": 16,
+          "text": "med"
+        },
+        {
+          "index": 17,
+          "text": "to"
+        },
+        {
+          "index": 18,
+          "text": "andre"
+        },
+        {
+          "index": 19,
+          "text": "gutter",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Til"
+        },
+        {
+          "index": 21,
+          "text": "sammen"
+        },
+        {
+          "index": 22,
+          "text": "var"
+        },
+        {
+          "index": 23,
+          "text": "det"
+        },
+        {
+          "index": 24,
+          "text": "ti"
+        },
+        {
+          "index": 25,
+          "text": "barn"
+        },
+        {
+          "index": 26,
+          "text": "som"
+        },
+        {
+          "index": 27,
+          "text": "bodde"
+        },
+        {
+          "index": 28,
+          "text": "i"
+        },
+        {
+          "index": 29,
+          "text": "det"
+        },
+        {
+          "index": 30,
+          "text": "huset",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "Sammen"
+        },
+        {
+          "index": 32,
+          "text": "med"
+        },
+        {
+          "index": 33,
+          "text": "tante"
+        },
+        {
+          "index": 34,
+          "text": "Cissy"
+        },
+        {
+          "index": 35,
+          "text": "og"
+        },
+        {
+          "index": 36,
+          "text": "mannen"
+        },
+        {
+          "index": 37,
+          "text": "hennes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 38,
+          "text": "tre"
+        },
+        {
+          "index": 39,
+          "text": "hunder",
+          "trailingPunct": ","
+        },
+        {
+          "index": 40,
+          "text": "en"
+        },
+        {
+          "index": 41,
+          "text": "katt"
+        },
+        {
+          "index": 42,
+          "text": "og"
+        },
+        {
+          "index": 43,
+          "text": "en"
+        },
+        {
+          "index": 44,
+          "text": "gammel"
+        },
+        {
+          "index": 45,
+          "text": "geit",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "Magozwe started school and it was difficult. He had a lot to catch up. Sometimes he wanted to give up. But he thought about the pilot and the soccer player in the storybooks. Like them, he did not give up.",
+      "targetText": "Magozwe begynte på skolen, og det var vanskelig. Han hadde mye å ta igjen. Av og til ville han gi opp. Men han tenkte på piloten og fotballspilleren i barnebøkene. Som dem ga han ikke opp.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Magozwe"
+        },
+        {
+          "index": 1,
+          "text": "begynte"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "skolen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "og"
+        },
+        {
+          "index": 5,
+          "text": "det"
+        },
+        {
+          "index": 6,
+          "text": "var"
+        },
+        {
+          "index": 7,
+          "text": "vanskelig",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Han"
+        },
+        {
+          "index": 9,
+          "text": "hadde"
+        },
+        {
+          "index": 10,
+          "text": "mye"
+        },
+        {
+          "index": 11,
+          "text": "å"
+        },
+        {
+          "index": 12,
+          "text": "ta"
+        },
+        {
+          "index": 13,
+          "text": "igjen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Av"
+        },
+        {
+          "index": 15,
+          "text": "og"
+        },
+        {
+          "index": 16,
+          "text": "til"
+        },
+        {
+          "index": 17,
+          "text": "ville"
+        },
+        {
+          "index": 18,
+          "text": "han"
+        },
+        {
+          "index": 19,
+          "text": "gi"
+        },
+        {
+          "index": 20,
+          "text": "opp",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Men"
+        },
+        {
+          "index": 22,
+          "text": "han"
+        },
+        {
+          "index": 23,
+          "text": "tenkte"
+        },
+        {
+          "index": 24,
+          "text": "på"
+        },
+        {
+          "index": 25,
+          "text": "piloten"
+        },
+        {
+          "index": 26,
+          "text": "og"
+        },
+        {
+          "index": 27,
+          "text": "fotballspilleren"
+        },
+        {
+          "index": 28,
+          "text": "i"
+        },
+        {
+          "index": 29,
+          "text": "barnebøkene",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Som"
+        },
+        {
+          "index": 31,
+          "text": "dem"
+        },
+        {
+          "index": 32,
+          "text": "ga"
+        },
+        {
+          "index": 33,
+          "text": "han"
+        },
+        {
+          "index": 34,
+          "text": "ikke"
+        },
+        {
+          "index": 35,
+          "text": "opp",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "Magozwe was sitting in the yard at the house with the green roof, reading a storybook from school. Thomas came up and sat next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a teacher,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"His name is Magozwe,\" said Magozwe with a smile.",
+      "targetText": "Magozwe satt på tunet ved huset med det grønne taket og leste en barnebok fra skolen. Thomas kom og satte seg ved siden av ham. «Hva handler fortellingen om?» spurte Thomas. «Den handler om en gutt som blir lærer», svarte Magozwe. «Hva heter gutten?» spurte Thomas. «Han heter Magozwe», svarte Magozwe med et smil.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Magozwe"
+        },
+        {
+          "index": 1,
+          "text": "satt"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "tunet"
+        },
+        {
+          "index": 4,
+          "text": "ved"
+        },
+        {
+          "index": 5,
+          "text": "huset"
+        },
+        {
+          "index": 6,
+          "text": "med"
+        },
+        {
+          "index": 7,
+          "text": "det"
+        },
+        {
+          "index": 8,
+          "text": "grønne"
+        },
+        {
+          "index": 9,
+          "text": "taket"
+        },
+        {
+          "index": 10,
+          "text": "og"
+        },
+        {
+          "index": 11,
+          "text": "leste"
+        },
+        {
+          "index": 12,
+          "text": "en"
+        },
+        {
+          "index": 13,
+          "text": "barnebok"
+        },
+        {
+          "index": 14,
+          "text": "fra"
+        },
+        {
+          "index": 15,
+          "text": "skolen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Thomas"
+        },
+        {
+          "index": 17,
+          "text": "kom"
+        },
+        {
+          "index": 18,
+          "text": "og"
+        },
+        {
+          "index": 19,
+          "text": "satte"
+        },
+        {
+          "index": 20,
+          "text": "seg"
+        },
+        {
+          "index": 21,
+          "text": "ved"
+        },
+        {
+          "index": 22,
+          "text": "siden"
+        },
+        {
+          "index": 23,
+          "text": "av"
+        },
+        {
+          "index": 24,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Hva",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 26,
+          "text": "handler"
+        },
+        {
+          "index": 27,
+          "text": "fortellingen"
+        },
+        {
+          "index": 28,
+          "text": "om",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 29,
+          "text": "spurte"
+        },
+        {
+          "index": 30,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "Den",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 32,
+          "text": "handler"
+        },
+        {
+          "index": 33,
+          "text": "om"
+        },
+        {
+          "index": 34,
+          "text": "en"
+        },
+        {
+          "index": 35,
+          "text": "gutt"
+        },
+        {
+          "index": 36,
+          "text": "som"
+        },
+        {
+          "index": 37,
+          "text": "blir"
+        },
+        {
+          "index": 38,
+          "text": "lærer",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 39,
+          "text": "svarte"
+        },
+        {
+          "index": 40,
+          "text": "Magozwe",
+          "trailingPunct": "."
+        },
+        {
+          "index": 41,
+          "text": "Hva",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 42,
+          "text": "heter"
+        },
+        {
+          "index": 43,
+          "text": "gutten",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 44,
+          "text": "spurte"
+        },
+        {
+          "index": 45,
+          "text": "Thomas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 46,
+          "text": "Han",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 47,
+          "text": "heter"
+        },
+        {
+          "index": 48,
+          "text": "Magozwe",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 49,
+          "text": "svarte"
+        },
+        {
+          "index": 50,
+          "text": "Magozwe"
+        },
+        {
+          "index": 51,
+          "text": "med"
+        },
+        {
+          "index": 52,
+          "text": "et"
+        },
+        {
+          "index": 53,
+          "text": "smil",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 828,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

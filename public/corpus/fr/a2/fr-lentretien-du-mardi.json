@@ -1,0 +1,558 @@
+{
+  "id": "fr-lentretien-du-mardi",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "L'entretien du mardi",
+  "sourceTitle": "L'entretien du mardi",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Yanis arrives ten minutes early, as the email emphasized the importance of punctuality. He exchanges firm handshakes, then sits down with his folder neatly closed.",
+      "targetText": "Yanis arrive dix minutes avant l'heure, car le courriel insistait sur l'importance de la ponctualité. Il serre deux mains fermes, puis s'assoit avec son dossier soigneusement fermé.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Yanis"
+        },
+        {
+          "index": 1,
+          "text": "arrive"
+        },
+        {
+          "index": 2,
+          "text": "dix"
+        },
+        {
+          "index": 3,
+          "text": "minutes"
+        },
+        {
+          "index": 4,
+          "text": "avant"
+        },
+        {
+          "index": 5,
+          "text": "heure",
+          "leadingPunct": "l'",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "car"
+        },
+        {
+          "index": 7,
+          "text": "le"
+        },
+        {
+          "index": 8,
+          "text": "courriel"
+        },
+        {
+          "index": 9,
+          "text": "insistait"
+        },
+        {
+          "index": 10,
+          "text": "sur"
+        },
+        {
+          "index": 11,
+          "text": "importance",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 12,
+          "text": "de"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "ponctualité",
+          "trailingPunct": ".",
+          "gloss": "punctuality"
+        },
+        {
+          "index": 15,
+          "text": "Il"
+        },
+        {
+          "index": 16,
+          "text": "serre"
+        },
+        {
+          "index": 17,
+          "text": "deux"
+        },
+        {
+          "index": 18,
+          "text": "mains"
+        },
+        {
+          "index": 19,
+          "text": "fermes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 20,
+          "text": "puis"
+        },
+        {
+          "index": 21,
+          "text": "assoit",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 22,
+          "text": "avec"
+        },
+        {
+          "index": 23,
+          "text": "son"
+        },
+        {
+          "index": 24,
+          "text": "dossier"
+        },
+        {
+          "index": 25,
+          "text": "soigneusement"
+        },
+        {
+          "index": 26,
+          "text": "fermé",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The manager welcomes Yanis and the project team, then displays a shared calendar on a large screen.",
+      "targetText": "La responsable accueille Yanis et l'équipe projet, puis affiche un calendrier partagé sur un grand écran.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "responsable"
+        },
+        {
+          "index": 2,
+          "text": "accueille"
+        },
+        {
+          "index": 3,
+          "text": "Yanis"
+        },
+        {
+          "index": 4,
+          "text": "et"
+        },
+        {
+          "index": 5,
+          "text": "équipe",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 6,
+          "text": "projet",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "puis"
+        },
+        {
+          "index": 8,
+          "text": "affiche"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "calendrier"
+        },
+        {
+          "index": 11,
+          "text": "partagé"
+        },
+        {
+          "index": 12,
+          "text": "sur"
+        },
+        {
+          "index": 13,
+          "text": "un"
+        },
+        {
+          "index": 14,
+          "text": "grand"
+        },
+        {
+          "index": 15,
+          "text": "écran",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "She asks how Yanis manages his work when multiple deadlines fall in the same week.",
+      "targetText": "Elle demande comment Yanis gère son travail lorsque plusieurs délais tombent la même semaine.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elle"
+        },
+        {
+          "index": 1,
+          "text": "demande"
+        },
+        {
+          "index": 2,
+          "text": "comment"
+        },
+        {
+          "index": 3,
+          "text": "Yanis"
+        },
+        {
+          "index": 4,
+          "text": "gère"
+        },
+        {
+          "index": 5,
+          "text": "son"
+        },
+        {
+          "index": 6,
+          "text": "travail"
+        },
+        {
+          "index": 7,
+          "text": "lorsque"
+        },
+        {
+          "index": 8,
+          "text": "plusieurs"
+        },
+        {
+          "index": 9,
+          "text": "délais",
+          "gloss": "deadlines"
+        },
+        {
+          "index": 10,
+          "text": "tombent"
+        },
+        {
+          "index": 11,
+          "text": "la"
+        },
+        {
+          "index": 12,
+          "text": "même"
+        },
+        {
+          "index": 13,
+          "text": "semaine",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "He calmly explains that he writes down three priorities each morning and updates the shared board at noon.",
+      "targetText": "Il explique calmement qu'il écrit trois priorités chaque matin et met à jour le tableau partagé à midi.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Il"
+        },
+        {
+          "index": 1,
+          "text": "explique"
+        },
+        {
+          "index": 2,
+          "text": "calmement"
+        },
+        {
+          "index": 3,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 4,
+          "text": "écrit"
+        },
+        {
+          "index": 5,
+          "text": "trois"
+        },
+        {
+          "index": 6,
+          "text": "priorités",
+          "gloss": "priorities"
+        },
+        {
+          "index": 7,
+          "text": "chaque"
+        },
+        {
+          "index": 8,
+          "text": "matin"
+        },
+        {
+          "index": 9,
+          "text": "et"
+        },
+        {
+          "index": 10,
+          "text": "met"
+        },
+        {
+          "index": 11,
+          "text": "à"
+        },
+        {
+          "index": 12,
+          "text": "jour"
+        },
+        {
+          "index": 13,
+          "text": "le"
+        },
+        {
+          "index": 14,
+          "text": "tableau"
+        },
+        {
+          "index": 15,
+          "text": "partagé"
+        },
+        {
+          "index": 16,
+          "text": "à"
+        },
+        {
+          "index": 17,
+          "text": "midi",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "After twenty minutes, they continue discussing possible training, then stand to say goodbye.",
+      "targetText": "Après vingt minutes, ils discutent encore des formations possibles, puis se lèvent pour se dire au revoir.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Après"
+        },
+        {
+          "index": 1,
+          "text": "vingt"
+        },
+        {
+          "index": 2,
+          "text": "minutes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "ils"
+        },
+        {
+          "index": 4,
+          "text": "discutent"
+        },
+        {
+          "index": 5,
+          "text": "encore"
+        },
+        {
+          "index": 6,
+          "text": "des"
+        },
+        {
+          "index": 7,
+          "text": "formations"
+        },
+        {
+          "index": 8,
+          "text": "possibles",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "puis"
+        },
+        {
+          "index": 10,
+          "text": "se"
+        },
+        {
+          "index": 11,
+          "text": "lèvent"
+        },
+        {
+          "index": 12,
+          "text": "pour"
+        },
+        {
+          "index": 13,
+          "text": "se"
+        },
+        {
+          "index": 14,
+          "text": "dire"
+        },
+        {
+          "index": 15,
+          "text": "au"
+        },
+        {
+          "index": 16,
+          "text": "revoir",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Yanis descends the stairs, thinking about the thank-you email he will send that evening, highlighting his availability for a second interview.",
+      "targetText": "Yanis descend les escaliers, pensant au mail de remerciement qu'il enverra le soir même, soulignant sa disponibilité pour un second entretien.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Yanis"
+        },
+        {
+          "index": 1,
+          "text": "descend"
+        },
+        {
+          "index": 2,
+          "text": "les"
+        },
+        {
+          "index": 3,
+          "text": "escaliers",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "pensant"
+        },
+        {
+          "index": 5,
+          "text": "au"
+        },
+        {
+          "index": 6,
+          "text": "mail"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "remerciement"
+        },
+        {
+          "index": 9,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 10,
+          "text": "enverra"
+        },
+        {
+          "index": 11,
+          "text": "le"
+        },
+        {
+          "index": 12,
+          "text": "soir"
+        },
+        {
+          "index": 13,
+          "text": "même",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "soulignant"
+        },
+        {
+          "index": 15,
+          "text": "sa"
+        },
+        {
+          "index": 16,
+          "text": "disponibilité",
+          "gloss": "availability"
+        },
+        {
+          "index": 17,
+          "text": "pour"
+        },
+        {
+          "index": 18,
+          "text": "un"
+        },
+        {
+          "index": 19,
+          "text": "second"
+        },
+        {
+          "index": 20,
+          "text": "entretien",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 113,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/lentretien-du-mardi"
+  },
+  "summary": "Yanis, with a crisp tie and calm demeanor, navigates a pivotal interview, leaving a lasting impression with his poised follow-up.",
+  "readingMinutes": 1,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

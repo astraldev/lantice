@@ -1,0 +1,1732 @@
+{
+  "id": "fr-le-stage-qui-change-tout",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "Le stage qui change tout",
+  "sourceTitle": "Le stage qui change tout",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "At twenty-two, Elias was beginning his last month of internship at a Parisian startup specializing in data analysis. The atmosphere was young, but the pressure only grew.",
+      "targetText": "À vingt-deux ans, Elias entamait son dernier mois de stage dans une start-up parisienne spécialisée dans l'analyse de données. L'ambiance y était jeune, mais la pression, elle, ne faisait que croître.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "À"
+        },
+        {
+          "index": 1,
+          "text": "vingt-deux"
+        },
+        {
+          "index": 2,
+          "text": "ans",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Elias"
+        },
+        {
+          "index": 4,
+          "text": "entamait"
+        },
+        {
+          "index": 5,
+          "text": "son"
+        },
+        {
+          "index": 6,
+          "text": "dernier"
+        },
+        {
+          "index": 7,
+          "text": "mois"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "stage",
+          "gloss": "the internship"
+        },
+        {
+          "index": 10,
+          "text": "dans"
+        },
+        {
+          "index": 11,
+          "text": "une"
+        },
+        {
+          "index": 12,
+          "text": "start-up"
+        },
+        {
+          "index": 13,
+          "text": "parisienne"
+        },
+        {
+          "index": 14,
+          "text": "spécialisée"
+        },
+        {
+          "index": 15,
+          "text": "dans"
+        },
+        {
+          "index": 16,
+          "text": "analyse",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 17,
+          "text": "de"
+        },
+        {
+          "index": 18,
+          "text": "données",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "ambiance",
+          "leadingPunct": "L'"
+        },
+        {
+          "index": 20,
+          "text": "y"
+        },
+        {
+          "index": 21,
+          "text": "était"
+        },
+        {
+          "index": 22,
+          "text": "jeune",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "mais"
+        },
+        {
+          "index": 24,
+          "text": "la"
+        },
+        {
+          "index": 25,
+          "text": "pression",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "elle",
+          "trailingPunct": ","
+        },
+        {
+          "index": 27,
+          "text": "ne"
+        },
+        {
+          "index": 28,
+          "text": "faisait"
+        },
+        {
+          "index": 29,
+          "text": "que"
+        },
+        {
+          "index": 30,
+          "text": "croître",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The end-of-internship evaluation was supposed to be a simple formality. But when the HR director invited him to her office, the tone of her email suggested otherwise.",
+      "targetText": "L'évaluation de fin de stage devait être une simple formalité. Mais lorsque la directrice des ressources humaines l'invita dans son bureau, le ton de son courriel laissait présager autre chose.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "évaluation",
+          "leadingPunct": "L'",
+          "gloss": "the evaluation"
+        },
+        {
+          "index": 1,
+          "text": "de"
+        },
+        {
+          "index": 2,
+          "text": "fin"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "stage",
+          "gloss": "the internship"
+        },
+        {
+          "index": 5,
+          "text": "devait"
+        },
+        {
+          "index": 6,
+          "text": "être"
+        },
+        {
+          "index": 7,
+          "text": "une"
+        },
+        {
+          "index": 8,
+          "text": "simple"
+        },
+        {
+          "index": 9,
+          "text": "formalité",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Mais"
+        },
+        {
+          "index": 11,
+          "text": "lorsque"
+        },
+        {
+          "index": 12,
+          "text": "la"
+        },
+        {
+          "index": 13,
+          "text": "directrice"
+        },
+        {
+          "index": 14,
+          "text": "des"
+        },
+        {
+          "index": 15,
+          "text": "ressources"
+        },
+        {
+          "index": 16,
+          "text": "humaines"
+        },
+        {
+          "index": 17,
+          "text": "invita",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 18,
+          "text": "dans"
+        },
+        {
+          "index": 19,
+          "text": "son"
+        },
+        {
+          "index": 20,
+          "text": "bureau",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "le"
+        },
+        {
+          "index": 22,
+          "text": "ton"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "son"
+        },
+        {
+          "index": 25,
+          "text": "courriel"
+        },
+        {
+          "index": 26,
+          "text": "laissait"
+        },
+        {
+          "index": 27,
+          "text": "présager"
+        },
+        {
+          "index": 28,
+          "text": "autre"
+        },
+        {
+          "index": 29,
+          "text": "chose",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "His mentor, Mehdi, had always advised him not to overdo it. \"Stay discreet, don't take initiatives that go beyond your assignment.\" Elias had followed this advice to the letter.",
+      "targetText": "Son parrain, Mehdi, lui avait toujours conseillé de ne pas trop en faire. « Reste discret, ne prends pas d'initiatives qui dépassent ta mission. » Elias avait suivi ce conseil à la lettre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Son"
+        },
+        {
+          "index": 1,
+          "text": "parrain",
+          "trailingPunct": ",",
+          "gloss": "the mentor"
+        },
+        {
+          "index": 2,
+          "text": "Mehdi",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "lui"
+        },
+        {
+          "index": 4,
+          "text": "avait"
+        },
+        {
+          "index": 5,
+          "text": "toujours"
+        },
+        {
+          "index": 6,
+          "text": "conseillé"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "ne"
+        },
+        {
+          "index": 9,
+          "text": "pas"
+        },
+        {
+          "index": 10,
+          "text": "trop"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "faire",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Reste",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 14,
+          "text": "discret",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "ne"
+        },
+        {
+          "index": 16,
+          "text": "prends"
+        },
+        {
+          "index": 17,
+          "text": "pas"
+        },
+        {
+          "index": 18,
+          "text": "initiatives",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 19,
+          "text": "qui"
+        },
+        {
+          "index": 20,
+          "text": "dépassent"
+        },
+        {
+          "index": 21,
+          "text": "ta"
+        },
+        {
+          "index": 22,
+          "text": "mission",
+          "trailingPunct": ". »"
+        },
+        {
+          "index": 23,
+          "text": "Elias"
+        },
+        {
+          "index": 24,
+          "text": "avait"
+        },
+        {
+          "index": 25,
+          "text": "suivi"
+        },
+        {
+          "index": 26,
+          "text": "ce"
+        },
+        {
+          "index": 27,
+          "text": "conseil"
+        },
+        {
+          "index": 28,
+          "text": "à"
+        },
+        {
+          "index": 29,
+          "text": "la"
+        },
+        {
+          "index": 30,
+          "text": "lettre",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "In the office, the HR director did not waste time. \"Elias, your supervisor has written a very... measured report. Management is questioning your ability to take on responsibilities.\"",
+      "targetText": "Dans le bureau, la DRH ne perdit pas de temps. « Elias, votre tuteur a rédigé un rapport très... mesuré. La direction s'interroge sur votre capacité à prendre des responsabilités. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dans"
+        },
+        {
+          "index": 1,
+          "text": "le"
+        },
+        {
+          "index": 2,
+          "text": "bureau",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "DRH"
+        },
+        {
+          "index": 5,
+          "text": "ne"
+        },
+        {
+          "index": 6,
+          "text": "perdit"
+        },
+        {
+          "index": 7,
+          "text": "pas"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "temps",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Elias",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "votre"
+        },
+        {
+          "index": 12,
+          "text": "tuteur"
+        },
+        {
+          "index": 13,
+          "text": "a"
+        },
+        {
+          "index": 14,
+          "text": "rédigé"
+        },
+        {
+          "index": 15,
+          "text": "un"
+        },
+        {
+          "index": 16,
+          "text": "rapport",
+          "gloss": "the report"
+        },
+        {
+          "index": 17,
+          "text": "très",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 18,
+          "text": "mesuré",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "La"
+        },
+        {
+          "index": 20,
+          "text": "direction"
+        },
+        {
+          "index": 21,
+          "text": "interroge",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 22,
+          "text": "sur"
+        },
+        {
+          "index": 23,
+          "text": "votre"
+        },
+        {
+          "index": 24,
+          "text": "capacité"
+        },
+        {
+          "index": 25,
+          "text": "à"
+        },
+        {
+          "index": 26,
+          "text": "prendre"
+        },
+        {
+          "index": 27,
+          "text": "des"
+        },
+        {
+          "index": 28,
+          "text": "responsabilités",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Elias felt a knot form in his stomach. He had done exactly what Mehdi had told him. And now, they were blaming him for not doing enough.",
+      "targetText": "Elias sentit un nœud se former dans son estomac. Il avait fait exactement ce que Mehdi lui avait dit. Et maintenant, on lui reprochait de ne pas en avoir fait assez.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elias"
+        },
+        {
+          "index": 1,
+          "text": "sentit"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "nœud"
+        },
+        {
+          "index": 4,
+          "text": "se"
+        },
+        {
+          "index": 5,
+          "text": "former"
+        },
+        {
+          "index": 6,
+          "text": "dans"
+        },
+        {
+          "index": 7,
+          "text": "son"
+        },
+        {
+          "index": 8,
+          "text": "estomac",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Il"
+        },
+        {
+          "index": 10,
+          "text": "avait"
+        },
+        {
+          "index": 11,
+          "text": "fait"
+        },
+        {
+          "index": 12,
+          "text": "exactement"
+        },
+        {
+          "index": 13,
+          "text": "ce"
+        },
+        {
+          "index": 14,
+          "text": "que"
+        },
+        {
+          "index": 15,
+          "text": "Mehdi"
+        },
+        {
+          "index": 16,
+          "text": "lui"
+        },
+        {
+          "index": 17,
+          "text": "avait"
+        },
+        {
+          "index": 18,
+          "text": "dit",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Et"
+        },
+        {
+          "index": 20,
+          "text": "maintenant",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "on"
+        },
+        {
+          "index": 22,
+          "text": "lui"
+        },
+        {
+          "index": 23,
+          "text": "reprochait"
+        },
+        {
+          "index": 24,
+          "text": "de"
+        },
+        {
+          "index": 25,
+          "text": "ne"
+        },
+        {
+          "index": 26,
+          "text": "pas"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "avoir"
+        },
+        {
+          "index": 29,
+          "text": "fait"
+        },
+        {
+          "index": 30,
+          "text": "assez",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "\"May I see the report?\" he asked, forcing himself to keep a calm voice. The HR director hesitated, then handed him a printed page.",
+      "targetText": "« Puis-je voir le rapport ? » demanda-t-il en s'efforçant de garder une voix calme. La DRH hésita, puis lui tendit une feuille imprimée.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Puis-je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "voir"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "rapport",
+          "gloss": "the report",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 4,
+          "text": "demanda-t-il"
+        },
+        {
+          "index": 5,
+          "text": "en"
+        },
+        {
+          "index": 6,
+          "text": "efforçant",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "garder"
+        },
+        {
+          "index": 9,
+          "text": "une"
+        },
+        {
+          "index": 10,
+          "text": "voix"
+        },
+        {
+          "index": 11,
+          "text": "calme",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "La"
+        },
+        {
+          "index": 13,
+          "text": "DRH"
+        },
+        {
+          "index": 14,
+          "text": "hésita",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "puis"
+        },
+        {
+          "index": 16,
+          "text": "lui"
+        },
+        {
+          "index": 17,
+          "text": "tendit"
+        },
+        {
+          "index": 18,
+          "text": "une"
+        },
+        {
+          "index": 19,
+          "text": "feuille"
+        },
+        {
+          "index": 20,
+          "text": "imprimée",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "\"Elias has presented solid figures, but his autonomy remains to be proven,\" read the first sentence. Further down: \"He executes without proposing.\"",
+      "targetText": "« Elias a présenté des chiffres solides, mais son autonomie reste à prouver », lisait la première phrase. Plus bas: « Il exécute sans proposer. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elias",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "a"
+        },
+        {
+          "index": 2,
+          "text": "présenté"
+        },
+        {
+          "index": 3,
+          "text": "des"
+        },
+        {
+          "index": 4,
+          "text": "chiffres"
+        },
+        {
+          "index": 5,
+          "text": "solides",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "mais"
+        },
+        {
+          "index": 7,
+          "text": "son"
+        },
+        {
+          "index": 8,
+          "text": "autonomie"
+        },
+        {
+          "index": 9,
+          "text": "reste"
+        },
+        {
+          "index": 10,
+          "text": "à"
+        },
+        {
+          "index": 11,
+          "text": "prouver",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 12,
+          "text": "lisait"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "première"
+        },
+        {
+          "index": 15,
+          "text": "phrase",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Plus"
+        },
+        {
+          "index": 17,
+          "text": "bas",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 18,
+          "text": "Il",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 19,
+          "text": "exécute"
+        },
+        {
+          "index": 20,
+          "text": "sans"
+        },
+        {
+          "index": 21,
+          "text": "proposer",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Leaving the office, Elias ran into the CEO in the hallway. \"Elias, I saw your work on the client dashboard. Why didn't you present it in the meeting?\"",
+      "targetText": "En sortant du bureau, Elias croisa le PDG dans le couloir. « Elias, j'ai vu votre travail sur le tableau de bord client. Pourquoi ne l'avez-vous pas présenté en réunion ? »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "sortant"
+        },
+        {
+          "index": 2,
+          "text": "du"
+        },
+        {
+          "index": 3,
+          "text": "bureau",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "Elias"
+        },
+        {
+          "index": 5,
+          "text": "croisa"
+        },
+        {
+          "index": 6,
+          "text": "le"
+        },
+        {
+          "index": 7,
+          "text": "PDG"
+        },
+        {
+          "index": 8,
+          "text": "dans"
+        },
+        {
+          "index": 9,
+          "text": "le"
+        },
+        {
+          "index": 10,
+          "text": "couloir",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Elias",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "ai",
+          "leadingPunct": "j'"
+        },
+        {
+          "index": 13,
+          "text": "vu"
+        },
+        {
+          "index": 14,
+          "text": "votre"
+        },
+        {
+          "index": 15,
+          "text": "travail"
+        },
+        {
+          "index": 16,
+          "text": "sur"
+        },
+        {
+          "index": 17,
+          "text": "le"
+        },
+        {
+          "index": 18,
+          "text": "tableau"
+        },
+        {
+          "index": 19,
+          "text": "de"
+        },
+        {
+          "index": 20,
+          "text": "bord"
+        },
+        {
+          "index": 21,
+          "text": "client",
+          "trailingPunct": "."
+        },
+        {
+          "index": 22,
+          "text": "Pourquoi"
+        },
+        {
+          "index": 23,
+          "text": "ne"
+        },
+        {
+          "index": 24,
+          "text": "avez-vous",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 25,
+          "text": "pas"
+        },
+        {
+          "index": 26,
+          "text": "présenté"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "réunion",
+          "trailingPunct": " ? »"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Elias then understood the gap: Mehdi had taught him caution, but the company expected boldness. The two strategies opposed each other without anyone having told him clearly.",
+      "targetText": "Elias comprit alors le décalage: Mehdi lui avait appris la prudence, mais l'entreprise attendait de l'audace. Les deux stratégies s'opposaient sans que personne ne le lui ait dit clairement.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elias"
+        },
+        {
+          "index": 1,
+          "text": "comprit"
+        },
+        {
+          "index": 2,
+          "text": "alors"
+        },
+        {
+          "index": 3,
+          "text": "le"
+        },
+        {
+          "index": 4,
+          "text": "décalage",
+          "trailingPunct": ":",
+          "gloss": "the gap; the discrepancy"
+        },
+        {
+          "index": 5,
+          "text": "Mehdi"
+        },
+        {
+          "index": 6,
+          "text": "lui"
+        },
+        {
+          "index": 7,
+          "text": "avait"
+        },
+        {
+          "index": 8,
+          "text": "appris"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "prudence",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "mais"
+        },
+        {
+          "index": 12,
+          "text": "entreprise",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 13,
+          "text": "attendait"
+        },
+        {
+          "index": 14,
+          "text": "de"
+        },
+        {
+          "index": 15,
+          "text": "audace",
+          "leadingPunct": "l'",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Les"
+        },
+        {
+          "index": 17,
+          "text": "deux"
+        },
+        {
+          "index": 18,
+          "text": "stratégies"
+        },
+        {
+          "index": 19,
+          "text": "opposaient",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 20,
+          "text": "sans"
+        },
+        {
+          "index": 21,
+          "text": "que"
+        },
+        {
+          "index": 22,
+          "text": "personne"
+        },
+        {
+          "index": 23,
+          "text": "ne"
+        },
+        {
+          "index": 24,
+          "text": "le"
+        },
+        {
+          "index": 25,
+          "text": "lui"
+        },
+        {
+          "index": 26,
+          "text": "ait"
+        },
+        {
+          "index": 27,
+          "text": "dit"
+        },
+        {
+          "index": 28,
+          "text": "clairement",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "He asked for a meeting with Mehdi. The conversation was difficult. \"I wanted to protect you,\" the latter explained. \"But you're right: I should have encouraged you to show what you're capable of.\"",
+      "targetText": "Il demanda un entretien avec Mehdi. La conversation fut difficile. « Je voulais te protéger, » expliqua ce dernier. « Mais tu as raison: j'aurais dû t'encourager à montrer ce dont tu es capable. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Il"
+        },
+        {
+          "index": 1,
+          "text": "demanda"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "entretien"
+        },
+        {
+          "index": 4,
+          "text": "avec"
+        },
+        {
+          "index": 5,
+          "text": "Mehdi",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "La"
+        },
+        {
+          "index": 7,
+          "text": "conversation"
+        },
+        {
+          "index": 8,
+          "text": "fut"
+        },
+        {
+          "index": 9,
+          "text": "difficile",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 11,
+          "text": "voulais"
+        },
+        {
+          "index": 12,
+          "text": "te"
+        },
+        {
+          "index": 13,
+          "text": "protéger",
+          "trailingPunct": ", »"
+        },
+        {
+          "index": 14,
+          "text": "expliqua"
+        },
+        {
+          "index": 15,
+          "text": "ce"
+        },
+        {
+          "index": 16,
+          "text": "dernier",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Mais",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 18,
+          "text": "tu"
+        },
+        {
+          "index": 19,
+          "text": "as"
+        },
+        {
+          "index": 20,
+          "text": "raison",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 21,
+          "text": "aurais",
+          "leadingPunct": "j'"
+        },
+        {
+          "index": 22,
+          "text": "dû"
+        },
+        {
+          "index": 23,
+          "text": "encourager",
+          "leadingPunct": "t'"
+        },
+        {
+          "index": 24,
+          "text": "à"
+        },
+        {
+          "index": 25,
+          "text": "montrer"
+        },
+        {
+          "index": 26,
+          "text": "ce"
+        },
+        {
+          "index": 27,
+          "text": "dont"
+        },
+        {
+          "index": 28,
+          "text": "tu"
+        },
+        {
+          "index": 29,
+          "text": "es"
+        },
+        {
+          "index": 30,
+          "text": "capable",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "The following week, Elias prepared a presentation for the management team. He included his own analyses and proposed three concrete optimizations. The reception was far more positive than he had imagined.",
+      "targetText": "La semaine suivante, Elias prépara une présentation pour l'équipe dirigeante. Il y intégra ses propres analyses et proposa trois optimisations concrètes. L'accueil fut bien plus positif qu'il ne l'avait imaginé.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "semaine"
+        },
+        {
+          "index": 2,
+          "text": "suivante",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Elias"
+        },
+        {
+          "index": 4,
+          "text": "prépara"
+        },
+        {
+          "index": 5,
+          "text": "une"
+        },
+        {
+          "index": 6,
+          "text": "présentation"
+        },
+        {
+          "index": 7,
+          "text": "pour"
+        },
+        {
+          "index": 8,
+          "text": "équipe",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 9,
+          "text": "dirigeante",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Il"
+        },
+        {
+          "index": 11,
+          "text": "y"
+        },
+        {
+          "index": 12,
+          "text": "intégra"
+        },
+        {
+          "index": 13,
+          "text": "ses"
+        },
+        {
+          "index": 14,
+          "text": "propres"
+        },
+        {
+          "index": 15,
+          "text": "analyses"
+        },
+        {
+          "index": 16,
+          "text": "et"
+        },
+        {
+          "index": 17,
+          "text": "proposa"
+        },
+        {
+          "index": 18,
+          "text": "trois"
+        },
+        {
+          "index": 19,
+          "text": "optimisations"
+        },
+        {
+          "index": 20,
+          "text": "concrètes",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "accueil",
+          "leadingPunct": "L'"
+        },
+        {
+          "index": 22,
+          "text": "fut"
+        },
+        {
+          "index": 23,
+          "text": "bien"
+        },
+        {
+          "index": 24,
+          "text": "plus"
+        },
+        {
+          "index": 25,
+          "text": "positif"
+        },
+        {
+          "index": 26,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 27,
+          "text": "ne"
+        },
+        {
+          "index": 28,
+          "text": "avait",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 29,
+          "text": "imaginé",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "On the last day, the HR director handed him a letter of recommendation. \"We would be delighted to see you again after your studies, Elias. With a bit more initiative, you'll go far.\"",
+      "targetText": "Le dernier jour, la DRH lui tendit une lettre de recommandation. « Nous serions ravis de vous revoir après vos études, Elias. Avec un peu plus d'initiative, vous irez loin. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "dernier"
+        },
+        {
+          "index": 2,
+          "text": "jour",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "DRH"
+        },
+        {
+          "index": 5,
+          "text": "lui"
+        },
+        {
+          "index": 6,
+          "text": "tendit"
+        },
+        {
+          "index": 7,
+          "text": "une"
+        },
+        {
+          "index": 8,
+          "text": "lettre"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "recommandation",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Nous",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 12,
+          "text": "serions"
+        },
+        {
+          "index": 13,
+          "text": "ravis"
+        },
+        {
+          "index": 14,
+          "text": "de"
+        },
+        {
+          "index": 15,
+          "text": "vous"
+        },
+        {
+          "index": 16,
+          "text": "revoir"
+        },
+        {
+          "index": 17,
+          "text": "après"
+        },
+        {
+          "index": 18,
+          "text": "vos"
+        },
+        {
+          "index": 19,
+          "text": "études",
+          "trailingPunct": ","
+        },
+        {
+          "index": 20,
+          "text": "Elias",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Avec"
+        },
+        {
+          "index": 22,
+          "text": "un"
+        },
+        {
+          "index": 23,
+          "text": "peu"
+        },
+        {
+          "index": 24,
+          "text": "plus"
+        },
+        {
+          "index": 25,
+          "text": "initiative",
+          "leadingPunct": "d'",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "vous"
+        },
+        {
+          "index": 27,
+          "text": "irez"
+        },
+        {
+          "index": 28,
+          "text": "loin",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "While clearing his desk, Elias thought back to Mehdi's advice. He understood that loyalty and ambition don't always oppose each other — provided you know when to apply one or the other.",
+      "targetText": "En rangeant son bureau, Elias repensa au conseil de Mehdi. Il comprit que la loyauté et l'ambition ne s'opposent pas toujours — à condition de savoir quand appliquer l'une ou l'autre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "rangeant"
+        },
+        {
+          "index": 2,
+          "text": "son"
+        },
+        {
+          "index": 3,
+          "text": "bureau",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "Elias"
+        },
+        {
+          "index": 5,
+          "text": "repensa"
+        },
+        {
+          "index": 6,
+          "text": "au"
+        },
+        {
+          "index": 7,
+          "text": "conseil"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "Mehdi",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Il"
+        },
+        {
+          "index": 11,
+          "text": "comprit"
+        },
+        {
+          "index": 12,
+          "text": "que"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "loyauté"
+        },
+        {
+          "index": 15,
+          "text": "et"
+        },
+        {
+          "index": 16,
+          "text": "ambition",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 17,
+          "text": "ne"
+        },
+        {
+          "index": 18,
+          "text": "opposent",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 19,
+          "text": "pas"
+        },
+        {
+          "index": 20,
+          "text": "toujours",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 21,
+          "text": "à"
+        },
+        {
+          "index": 22,
+          "text": "condition"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "savoir"
+        },
+        {
+          "index": 25,
+          "text": "quand"
+        },
+        {
+          "index": 26,
+          "text": "appliquer"
+        },
+        {
+          "index": 27,
+          "text": "une",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 28,
+          "text": "ou"
+        },
+        {
+          "index": 29,
+          "text": "autre",
+          "leadingPunct": "l'",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 373,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/le-stage-qui-change-tout"
+  },
+  "summary": "A routine internship evaluation reveals a hidden tension between a mentor's advice and the CEO's expectations at a Paris startup.",
+  "readingMinutes": 3,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

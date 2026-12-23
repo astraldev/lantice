@@ -1,0 +1,93 @@
+{
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A1",
+  "storyCount": 6,
+  "stories": [
+    {
+      "id": "de-auf-dem-weihnachtsmarkt",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "A1",
+      "title": "Auf dem Weihnachtsmarkt",
+      "sourceTitle": "Auf dem Weihnachtsmarkt",
+      "summary": "In December, Lukas visits a magical Christmas market filled with lights, music, and the scent of mulled wine and roasted almonds.",
+      "sentenceCount": 8,
+      "wordCount": 86,
+      "readingMinutes": 1,
+      "storyPath": "/corpus/de/a1/de-auf-dem-weihnachtsmarkt.json"
+    },
+    {
+      "id": "de-das-fruehstueck",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "A1",
+      "title": "Das Frühstück",
+      "sourceTitle": "Das Frühstück",
+      "summary": "Every morning, Anna wakes up at seven o'clock. She goes to the kitchen and makes coffee. The coffee is hot and strong. Anna sits down at the table and looks out the window.",
+      "sentenceCount": 8,
+      "wordCount": 83,
+      "readingMinutes": 1,
+      "storyPath": "/corpus/de/a1/de-das-fruehstueck.json"
+    },
+    {
+      "id": "de-der-regentag-in-berlin",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "A1",
+      "title": "Der Regentag in Berlin",
+      "sourceTitle": "Der Regentag in Berlin",
+      "summary": "A rainy day in Berlin forces a tourist to explore a small museum that turns out to be the unexpected highlight of her trip.",
+      "sentenceCount": 9,
+      "wordCount": 174,
+      "readingMinutes": 1,
+      "storyPath": "/corpus/de/a1/de-der-regentag-in-berlin.json"
+    },
+    {
+      "id": "de-der-supermarkt-am-samstag",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "A1",
+      "title": "Der Supermarkt am Samstag",
+      "sourceTitle": "Der Supermarkt am Samstag",
+      "summary": "Lina navigates Saturday crowds, hunts down milk and apples, and escapes the checkout with a full canvas bag.",
+      "sentenceCount": 4,
+      "wordCount": 80,
+      "readingMinutes": 1,
+      "storyPath": "/corpus/de/a1/de-der-supermarkt-am-samstag.json"
+    },
+    {
+      "id": "de-ein-besuch-beim-bauern",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "A1",
+      "title": "Ein Besuch beim Bauern",
+      "sourceTitle": "Ein Besuch beim Bauern",
+      "summary": "A city child visits a Bavarian farm stand for the first time and must overcome her fear of a friendly cow to buy fresh milk.",
+      "sentenceCount": 10,
+      "wordCount": 192,
+      "readingMinutes": 1,
+      "storyPath": "/corpus/de/a1/de-ein-besuch-beim-bauern.json"
+    },
+    {
+      "id": "de-ein-tag-im-schwarzwald",
+      "language": "de",
+      "languageLabel": "German",
+      "dir": "ltr",
+      "level": "A1",
+      "title": "Ein Tag im Schwarzwald",
+      "sourceTitle": "Ein Tag im Schwarzwald",
+      "summary": "On Saturday, Maria and Jan drive to the Black Forest. They want to go hiking. The air is fresh and the forest is green. They walk on a narrow path between tall trees.",
+      "sentenceCount": 8,
+      "wordCount": 100,
+      "readingMinutes": 1,
+      "storyPath": "/corpus/de/a1/de-ein-tag-im-schwarzwald.json"
+    }
+  ]
+}

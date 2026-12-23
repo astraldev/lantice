@@ -1,0 +1,365 @@
+{
+  "id": "ja-gasp-0030-feelings",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "いろんな気持ち",
+  "sourceTitle": "Feelings",
+  "summary": "My heart feels a lot of things.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "My heart feels a lot of things.",
+      "targetText": "私の心はいろんなことを感じるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "私"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "心"
+        },
+        {
+          "index": 3,
+          "text": "は"
+        },
+        {
+          "index": 4,
+          "text": "いろんな"
+        },
+        {
+          "index": 5,
+          "text": "こと"
+        },
+        {
+          "index": 6,
+          "text": "を"
+        },
+        {
+          "index": 7,
+          "text": "感じる"
+        },
+        {
+          "index": 8,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I feel happy when my granny tells us stories in the evening.",
+      "targetText": "夕暮れ時、おばあちゃんがみんなにお話をしてくれるときは、嬉しい気持ちになる。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "夕暮れ"
+        },
+        {
+          "index": 1,
+          "text": "時",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "お"
+        },
+        {
+          "index": 3,
+          "text": "ばあちゃん"
+        },
+        {
+          "index": 4,
+          "text": "が"
+        },
+        {
+          "index": 5,
+          "text": "みんな"
+        },
+        {
+          "index": 6,
+          "text": "に"
+        },
+        {
+          "index": 7,
+          "text": "お話"
+        },
+        {
+          "index": 8,
+          "text": "を"
+        },
+        {
+          "index": 9,
+          "text": "し"
+        },
+        {
+          "index": 10,
+          "text": "て"
+        },
+        {
+          "index": 11,
+          "text": "くれる"
+        },
+        {
+          "index": 12,
+          "text": "とき"
+        },
+        {
+          "index": 13,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "嬉しい"
+        },
+        {
+          "index": 15,
+          "text": "気持ち"
+        },
+        {
+          "index": 16,
+          "text": "に"
+        },
+        {
+          "index": 17,
+          "text": "なる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I feel silly when I play with my friend.",
+      "targetText": "お友達と遊んでるときは、おおはしゃぎ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お"
+        },
+        {
+          "index": 1,
+          "text": "友達"
+        },
+        {
+          "index": 2,
+          "text": "と"
+        },
+        {
+          "index": 3,
+          "text": "遊"
+        },
+        {
+          "index": 4,
+          "text": "んで"
+        },
+        {
+          "index": 5,
+          "text": "る"
+        },
+        {
+          "index": 6,
+          "text": "とき"
+        },
+        {
+          "index": 7,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 8,
+          "text": "おお"
+        },
+        {
+          "index": 9,
+          "text": "は"
+        },
+        {
+          "index": 10,
+          "text": "し"
+        },
+        {
+          "index": 11,
+          "text": "ゃ"
+        },
+        {
+          "index": 12,
+          "text": "ぎ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I feel bad when my dad says he does not have money.",
+      "targetText": "お金がないんだよってお父さんが言ったときは、辛くなる。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お金"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "ない"
+        },
+        {
+          "index": 3,
+          "text": "ん"
+        },
+        {
+          "index": 4,
+          "text": "だ"
+        },
+        {
+          "index": 5,
+          "text": "よって"
+        },
+        {
+          "index": 6,
+          "text": "お父さん"
+        },
+        {
+          "index": 7,
+          "text": "が"
+        },
+        {
+          "index": 8,
+          "text": "言った"
+        },
+        {
+          "index": 9,
+          "text": "とき"
+        },
+        {
+          "index": 10,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 11,
+          "text": "辛"
+        },
+        {
+          "index": 12,
+          "text": "く"
+        },
+        {
+          "index": 13,
+          "text": "なる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I feel loved when my mom gives me a hug.",
+      "targetText": "お母さんが抱きしめてくれるとき、大切に思ってくれてるんだなってわかるの。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お母さん"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "抱"
+        },
+        {
+          "index": 3,
+          "text": "き"
+        },
+        {
+          "index": 4,
+          "text": "しめて"
+        },
+        {
+          "index": 5,
+          "text": "くれる"
+        },
+        {
+          "index": 6,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 7,
+          "text": "大切"
+        },
+        {
+          "index": 8,
+          "text": "に"
+        },
+        {
+          "index": 9,
+          "text": "思"
+        },
+        {
+          "index": 10,
+          "text": "って"
+        },
+        {
+          "index": 11,
+          "text": "く"
+        },
+        {
+          "index": 12,
+          "text": "れ"
+        },
+        {
+          "index": 13,
+          "text": "てる"
+        },
+        {
+          "index": 14,
+          "text": "ん"
+        },
+        {
+          "index": 15,
+          "text": "だ"
+        },
+        {
+          "index": 16,
+          "text": "な"
+        },
+        {
+          "index": 17,
+          "text": "って"
+        },
+        {
+          "index": 18,
+          "text": "わかる"
+        },
+        {
+          "index": 19,
+          "text": "の",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 74,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

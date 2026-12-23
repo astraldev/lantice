@@ -1,0 +1,93 @@
+{
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "B1",
+  "storyCount": 6,
+  "stories": [
+    {
+      "id": "fr-au-marche",
+      "language": "fr",
+      "languageLabel": "French",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Au marché",
+      "sourceTitle": "Au marché",
+      "summary": "Claire navigates a vibrant market, her senses alive with colors and sounds, as she fills her bag with fresh produce and flowers.",
+      "sentenceCount": 9,
+      "wordCount": 136,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/fr/b1/fr-au-marche.json"
+    },
+    {
+      "id": "fr-la-rencontre-au-marche",
+      "language": "fr",
+      "languageLabel": "French",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "La rencontre au marché",
+      "sourceTitle": "La rencontre au marché",
+      "summary": "Two strangers meet at a cheese stall in a Lyon market and discover they both want the last portion of Comté.",
+      "sentenceCount": 10,
+      "wordCount": 194,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/fr/b1/fr-la-rencontre-au-marche.json"
+    },
+    {
+      "id": "fr-la-reunion-des-anciens",
+      "language": "fr",
+      "languageLabel": "French",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "La réunion des anciens",
+      "sourceTitle": "La réunion des anciens",
+      "summary": "At a class reunion in Brittany, an old photograph forces former classmates to confront a silence they have carried for twenty years.",
+      "sentenceCount": 11,
+      "wordCount": 271,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/fr/b1/fr-la-reunion-des-anciens.json"
+    },
+    {
+      "id": "fr-le-musee-rodin-en-octobre",
+      "language": "fr",
+      "languageLabel": "French",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Le musée Rodin en octobre",
+      "sourceTitle": "Le musée Rodin en octobre",
+      "summary": "Sara visits on a grey Tuesday, copies one line from a cartel beside Le Penseur, and leaves believing marble can still argue gently.",
+      "sentenceCount": 8,
+      "wordCount": 183,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/fr/b1/fr-le-musee-rodin-en-octobre.json"
+    },
+    {
+      "id": "fr-les-voisins-du-dessous",
+      "language": "fr",
+      "languageLabel": "French",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Les voisins du dessous",
+      "sourceTitle": "Les voisins du dessous",
+      "summary": "A noise complaint note stuck to the door in a Lyon apartment building leads two neighbors from tension to an unlikely friendship.",
+      "sentenceCount": 10,
+      "wordCount": 264,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/fr/b1/fr-les-voisins-du-dessous.json"
+    },
+    {
+      "id": "fr-un-dimanche-en-provence",
+      "language": "fr",
+      "languageLabel": "French",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "Un dimanche en Provence",
+      "sourceTitle": "Un dimanche en Provence",
+      "summary": "A solo traveler's plan to see lavender fields is disrupted by an unexpected invitation from a local innkeeper.",
+      "sentenceCount": 11,
+      "wordCount": 264,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/fr/b1/fr-un-dimanche-en-provence.json"
+    }
+  ]
+}

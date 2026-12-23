@@ -1,0 +1,216 @@
+{
+  "id": "no-gasp-0129-lazy-little-brother",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Late lillebror",
+  "sourceTitle": "Lazy little brother",
+  "summary": "I wake up and make fire.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I wake up and make fire.",
+      "targetText": "Jeg står opp og tenner ilden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "står"
+        },
+        {
+          "index": 2,
+          "text": "opp"
+        },
+        {
+          "index": 3,
+          "text": "og"
+        },
+        {
+          "index": 4,
+          "text": "tenner"
+        },
+        {
+          "index": 5,
+          "text": "ilden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I boil some water.",
+      "targetText": "Jeg koker vann.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "koker"
+        },
+        {
+          "index": 2,
+          "text": "vann",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I chop the firewood.",
+      "targetText": "Jeg hogger ved.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "hogger"
+        },
+        {
+          "index": 2,
+          "text": "ved",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I stir the pot.",
+      "targetText": "Jeg rører i gryta.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "rører"
+        },
+        {
+          "index": 2,
+          "text": "i"
+        },
+        {
+          "index": 3,
+          "text": "gryta",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I sweep the floor.",
+      "targetText": "Jeg feier gulvet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "feier"
+        },
+        {
+          "index": 2,
+          "text": "gulvet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "I wash the dishes.",
+      "targetText": "Jeg vasker opp.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "vasker"
+        },
+        {
+          "index": 2,
+          "text": "opp",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Why do I work so hard... ... when my brother is busy playing?",
+      "targetText": "Hvorfor jobber jeg så hardt ... ... når broren min bare leker?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvorfor"
+        },
+        {
+          "index": 1,
+          "text": "jobber"
+        },
+        {
+          "index": 2,
+          "text": "jeg"
+        },
+        {
+          "index": 3,
+          "text": "så"
+        },
+        {
+          "index": 4,
+          "text": "hardt",
+          "trailingPunct": "......"
+        },
+        {
+          "index": 5,
+          "text": "når"
+        },
+        {
+          "index": 6,
+          "text": "broren"
+        },
+        {
+          "index": 7,
+          "text": "min"
+        },
+        {
+          "index": 8,
+          "text": "bare"
+        },
+        {
+          "index": 9,
+          "text": "leker",
+          "trailingPunct": "?"
+        }
+      ]
+    }
+  ],
+  "wordCount": 32,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

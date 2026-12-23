@@ -1,0 +1,440 @@
+{
+  "id": "no-gasp-0360-counting-cats",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Å telle katter",
+  "sourceTitle": "Counting cats",
+  "summary": "How many cats? 0 Zero cats.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "How many cats? 0 Zero cats.",
+      "targetText": "Hvor mange katter? Null katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Null"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "How many cats? 1 One cat.",
+      "targetText": "Hvor mange katter? Én katt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Én"
+        },
+        {
+          "index": 4,
+          "text": "katt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "How many cats? 2 Two cats.",
+      "targetText": "Hvor mange katter? To katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "To"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "How many cats? 3 Three cats.",
+      "targetText": "Hvor mange katter? Tre katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Tre"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "How many cats? 4 Four cats.",
+      "targetText": "Hvor mange katter? Fire katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Fire"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "How many cats? 5 Five cats.",
+      "targetText": "Hvor mange katter? Fem katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Fem"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "How many cats? 6 Six cats.",
+      "targetText": "Hvor mange katter? Seks katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Seks"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "How many cats? 7 Seven cats.",
+      "targetText": "Hvor mange katter? Sju katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Sju"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "How many cats? 8 Eight cats.",
+      "targetText": "Hvor mange katter? Åtte katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvor"
+        },
+        {
+          "index": 1,
+          "text": "mange"
+        },
+        {
+          "index": 2,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 3,
+          "text": "Åtte"
+        },
+        {
+          "index": 4,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "What's this we see? A kitten is stuck in a tree! \"I will rescue you!",
+      "targetText": "Hva er det vi ser? En kattunge som sitter fast i et tre. «Jeg skal redde deg!»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hva"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "det"
+        },
+        {
+          "index": 3,
+          "text": "vi"
+        },
+        {
+          "index": 4,
+          "text": "ser",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 5,
+          "text": "En"
+        },
+        {
+          "index": 6,
+          "text": "kattunge"
+        },
+        {
+          "index": 7,
+          "text": "som"
+        },
+        {
+          "index": 8,
+          "text": "sitter"
+        },
+        {
+          "index": 9,
+          "text": "fast"
+        },
+        {
+          "index": 10,
+          "text": "i"
+        },
+        {
+          "index": 11,
+          "text": "et"
+        },
+        {
+          "index": 12,
+          "text": "tre",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 14,
+          "text": "skal"
+        },
+        {
+          "index": 15,
+          "text": "redde"
+        },
+        {
+          "index": 16,
+          "text": "deg",
+          "trailingPunct": "!»"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "\"Mama, can we keep him? Just one more.\" How many cats? 9 Nine cats.",
+      "targetText": "«Mamma, kan vi beholde ham?» Bare én til. Hvor mange katter? Ni katter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mamma",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "vi"
+        },
+        {
+          "index": 3,
+          "text": "beholde"
+        },
+        {
+          "index": 4,
+          "text": "ham",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 5,
+          "text": "Bare"
+        },
+        {
+          "index": 6,
+          "text": "én"
+        },
+        {
+          "index": 7,
+          "text": "til",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Hvor"
+        },
+        {
+          "index": 9,
+          "text": "mange"
+        },
+        {
+          "index": 10,
+          "text": "katter",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 11,
+          "text": "Ni"
+        },
+        {
+          "index": 12,
+          "text": "katter",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 75,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "id": "es-una-tarde-en-la-biblioteca",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Una Tarde en la Biblioteca",
+  "sourceTitle": "Una Tarde en la Biblioteca",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Clara needed to study for an important exam, but there was too much noise at home.",
+      "targetText": "Clara necesitaba estudiar para un examen importante, pero en su casa había demasiado ruido.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Clara"
+        },
+        {
+          "index": 1,
+          "text": "necesitaba"
+        },
+        {
+          "index": 2,
+          "text": "estudiar"
+        },
+        {
+          "index": 3,
+          "text": "para"
+        },
+        {
+          "index": 4,
+          "text": "un"
+        },
+        {
+          "index": 5,
+          "text": "examen",
+          "gloss": "exam"
+        },
+        {
+          "index": 6,
+          "text": "importante",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "pero"
+        },
+        {
+          "index": 8,
+          "text": "en"
+        },
+        {
+          "index": 9,
+          "text": "su"
+        },
+        {
+          "index": 10,
+          "text": "casa"
+        },
+        {
+          "index": 11,
+          "text": "había"
+        },
+        {
+          "index": 12,
+          "text": "demasiado"
+        },
+        {
+          "index": 13,
+          "text": "ruido",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Her brother was blasting music and her mother was endlessly chatting on the phone. So she decided to go to the neighborhood library, a haven of silence.",
+      "targetText": "Su hermano escuchaba música a todo volumen y su madre hablaba por teléfono sin parar. Por eso, decidió ir a la biblioteca del barrio, un refugio de silencio.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Su"
+        },
+        {
+          "index": 1,
+          "text": "hermano"
+        },
+        {
+          "index": 2,
+          "text": "escuchaba"
+        },
+        {
+          "index": 3,
+          "text": "música"
+        },
+        {
+          "index": 4,
+          "text": "a"
+        },
+        {
+          "index": 5,
+          "text": "todo"
+        },
+        {
+          "index": 6,
+          "text": "volumen"
+        },
+        {
+          "index": 7,
+          "text": "y"
+        },
+        {
+          "index": 8,
+          "text": "su"
+        },
+        {
+          "index": 9,
+          "text": "madre"
+        },
+        {
+          "index": 10,
+          "text": "hablaba"
+        },
+        {
+          "index": 11,
+          "text": "por"
+        },
+        {
+          "index": 12,
+          "text": "teléfono"
+        },
+        {
+          "index": 13,
+          "text": "sin"
+        },
+        {
+          "index": 14,
+          "text": "parar",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Por"
+        },
+        {
+          "index": 16,
+          "text": "eso",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "decidió"
+        },
+        {
+          "index": 18,
+          "text": "ir"
+        },
+        {
+          "index": 19,
+          "text": "a"
+        },
+        {
+          "index": 20,
+          "text": "la"
+        },
+        {
+          "index": 21,
+          "text": "biblioteca"
+        },
+        {
+          "index": 22,
+          "text": "del"
+        },
+        {
+          "index": 23,
+          "text": "barrio",
+          "trailingPunct": ",",
+          "gloss": "neighborhood"
+        },
+        {
+          "index": 24,
+          "text": "un"
+        },
+        {
+          "index": 25,
+          "text": "refugio"
+        },
+        {
+          "index": 26,
+          "text": "de"
+        },
+        {
+          "index": 27,
+          "text": "silencio",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "When she arrived, she found a table by the window and carefully took out her books. For an hour, she read quietly and took notes.",
+      "targetText": "Al llegar, encontró una mesa junto a la ventana y sacó sus libros con cuidado. Durante una hora, leyó en silencio y tomó notas.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Al"
+        },
+        {
+          "index": 1,
+          "text": "llegar",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "encontró"
+        },
+        {
+          "index": 3,
+          "text": "una"
+        },
+        {
+          "index": 4,
+          "text": "mesa"
+        },
+        {
+          "index": 5,
+          "text": "junto"
+        },
+        {
+          "index": 6,
+          "text": "a"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "ventana",
+          "gloss": "window"
+        },
+        {
+          "index": 9,
+          "text": "y"
+        },
+        {
+          "index": 10,
+          "text": "sacó",
+          "gloss": "took out"
+        },
+        {
+          "index": 11,
+          "text": "sus"
+        },
+        {
+          "index": 12,
+          "text": "libros"
+        },
+        {
+          "index": 13,
+          "text": "con"
+        },
+        {
+          "index": 14,
+          "text": "cuidado",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Durante"
+        },
+        {
+          "index": 16,
+          "text": "una"
+        },
+        {
+          "index": 17,
+          "text": "hora",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "leyó"
+        },
+        {
+          "index": 19,
+          "text": "en"
+        },
+        {
+          "index": 20,
+          "text": "silencio"
+        },
+        {
+          "index": 21,
+          "text": "y"
+        },
+        {
+          "index": 22,
+          "text": "tomó"
+        },
+        {
+          "index": 23,
+          "text": "notas",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Then an older man sat near her and dropped some papers on the floor. Clara helped him pick them up, smiling kindly.",
+      "targetText": "Luego, un señor mayor se sentó cerca de ella y dejó caer unos papeles al suelo. Clara lo ayudó a recogerlos, sonriendo con amabilidad.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Luego",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "señor"
+        },
+        {
+          "index": 3,
+          "text": "mayor"
+        },
+        {
+          "index": 4,
+          "text": "se"
+        },
+        {
+          "index": 5,
+          "text": "sentó"
+        },
+        {
+          "index": 6,
+          "text": "cerca"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "ella"
+        },
+        {
+          "index": 9,
+          "text": "y"
+        },
+        {
+          "index": 10,
+          "text": "dejó"
+        },
+        {
+          "index": 11,
+          "text": "caer"
+        },
+        {
+          "index": 12,
+          "text": "unos"
+        },
+        {
+          "index": 13,
+          "text": "papeles"
+        },
+        {
+          "index": 14,
+          "text": "al"
+        },
+        {
+          "index": 15,
+          "text": "suelo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Clara"
+        },
+        {
+          "index": 17,
+          "text": "lo"
+        },
+        {
+          "index": 18,
+          "text": "ayudó"
+        },
+        {
+          "index": 19,
+          "text": "a"
+        },
+        {
+          "index": 20,
+          "text": "recogerlos",
+          "trailingPunct": ",",
+          "gloss": "to pick them up"
+        },
+        {
+          "index": 21,
+          "text": "sonriendo"
+        },
+        {
+          "index": 22,
+          "text": "con"
+        },
+        {
+          "index": 23,
+          "text": "amabilidad",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The man smiled and told her he had been a history teacher for thirty years.",
+      "targetText": "El hombre sonrió y le dijo que había sido profesor de historia durante treinta años.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "hombre"
+        },
+        {
+          "index": 2,
+          "text": "sonrió"
+        },
+        {
+          "index": 3,
+          "text": "y"
+        },
+        {
+          "index": 4,
+          "text": "le"
+        },
+        {
+          "index": 5,
+          "text": "dijo"
+        },
+        {
+          "index": 6,
+          "text": "que"
+        },
+        {
+          "index": 7,
+          "text": "había"
+        },
+        {
+          "index": 8,
+          "text": "sido"
+        },
+        {
+          "index": 9,
+          "text": "profesor",
+          "gloss": "teacher"
+        },
+        {
+          "index": 10,
+          "text": "de"
+        },
+        {
+          "index": 11,
+          "text": "historia"
+        },
+        {
+          "index": 12,
+          "text": "durante"
+        },
+        {
+          "index": 13,
+          "text": "treinta"
+        },
+        {
+          "index": 14,
+          "text": "años",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Before leaving, he recommended a fascinating book about ancient travels.",
+      "targetText": "Antes de irse, le recomendó un libro fascinante sobre viajes antiguos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Antes"
+        },
+        {
+          "index": 1,
+          "text": "de"
+        },
+        {
+          "index": 2,
+          "text": "irse",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "le"
+        },
+        {
+          "index": 4,
+          "text": "recomendó",
+          "gloss": "recommended"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "libro"
+        },
+        {
+          "index": 7,
+          "text": "fascinante"
+        },
+        {
+          "index": 8,
+          "text": "sobre"
+        },
+        {
+          "index": 9,
+          "text": "viajes"
+        },
+        {
+          "index": 10,
+          "text": "antiguos",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Clara went home with her notes finished and an intriguing new book for the weekend.",
+      "targetText": "Clara volvió a casa con sus apuntes terminados y una nueva lectura intrigante para el fin de semana.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Clara"
+        },
+        {
+          "index": 1,
+          "text": "volvió"
+        },
+        {
+          "index": 2,
+          "text": "a"
+        },
+        {
+          "index": 3,
+          "text": "casa"
+        },
+        {
+          "index": 4,
+          "text": "con"
+        },
+        {
+          "index": 5,
+          "text": "sus"
+        },
+        {
+          "index": 6,
+          "text": "apuntes"
+        },
+        {
+          "index": 7,
+          "text": "terminados"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "una"
+        },
+        {
+          "index": 10,
+          "text": "nueva"
+        },
+        {
+          "index": 11,
+          "text": "lectura"
+        },
+        {
+          "index": 12,
+          "text": "intrigante"
+        },
+        {
+          "index": 13,
+          "text": "para"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "fin"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "semana",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 134,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/una-tarde-en-la-biblioteca"
+  },
+  "summary": "Clara busca un rincón tranquilo para estudiar y se encuentra con una conversación inesperada en la biblioteca.",
+  "readingMinutes": 1,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

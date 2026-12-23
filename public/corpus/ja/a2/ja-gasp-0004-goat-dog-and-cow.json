@@ -1,0 +1,900 @@
+{
+  "id": "ja-gasp-0004-goat-dog-and-cow",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "ヤギと犬と牛",
+  "sourceTitle": "Goat, Dog, and Cow",
+  "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
+      "targetText": "ヤギと犬と牛はとても仲良しです。ある日、みんなでタクシーに乗って旅行に出かけました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ヤギ"
+        },
+        {
+          "index": 1,
+          "text": "と"
+        },
+        {
+          "index": 2,
+          "text": "犬"
+        },
+        {
+          "index": 3,
+          "text": "と"
+        },
+        {
+          "index": 4,
+          "text": "牛"
+        },
+        {
+          "index": 5,
+          "text": "は"
+        },
+        {
+          "index": 6,
+          "text": "とても"
+        },
+        {
+          "index": 7,
+          "text": "仲良し"
+        },
+        {
+          "index": 8,
+          "text": "です",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 9,
+          "text": "ある"
+        },
+        {
+          "index": 10,
+          "text": "日",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 11,
+          "text": "みんな"
+        },
+        {
+          "index": 12,
+          "text": "で"
+        },
+        {
+          "index": 13,
+          "text": "タクシー"
+        },
+        {
+          "index": 14,
+          "text": "に"
+        },
+        {
+          "index": 15,
+          "text": "乗"
+        },
+        {
+          "index": 16,
+          "text": "って"
+        },
+        {
+          "index": 17,
+          "text": "旅行"
+        },
+        {
+          "index": 18,
+          "text": "に"
+        },
+        {
+          "index": 19,
+          "text": "出"
+        },
+        {
+          "index": 20,
+          "text": "かけ"
+        },
+        {
+          "index": 21,
+          "text": "ま"
+        },
+        {
+          "index": 22,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "When they reached the end of their journey, the driver asked them to pay their fares. Cow paid her fare.",
+      "targetText": "旅行が終わり、運転手さんはタクシー代を払うように言いました。牛は自分の分を払いました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "旅行"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "終"
+        },
+        {
+          "index": 3,
+          "text": "わり",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 4,
+          "text": "運転手"
+        },
+        {
+          "index": 5,
+          "text": "さん"
+        },
+        {
+          "index": 6,
+          "text": "は"
+        },
+        {
+          "index": 7,
+          "text": "タクシー"
+        },
+        {
+          "index": 8,
+          "text": "代"
+        },
+        {
+          "index": 9,
+          "text": "を"
+        },
+        {
+          "index": 10,
+          "text": "払う"
+        },
+        {
+          "index": 11,
+          "text": "よう"
+        },
+        {
+          "index": 12,
+          "text": "に"
+        },
+        {
+          "index": 13,
+          "text": "言"
+        },
+        {
+          "index": 14,
+          "text": "いま"
+        },
+        {
+          "index": 15,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 16,
+          "text": "牛"
+        },
+        {
+          "index": 17,
+          "text": "は"
+        },
+        {
+          "index": 18,
+          "text": "自分"
+        },
+        {
+          "index": 19,
+          "text": "の"
+        },
+        {
+          "index": 20,
+          "text": "分"
+        },
+        {
+          "index": 21,
+          "text": "を"
+        },
+        {
+          "index": 22,
+          "text": "払い"
+        },
+        {
+          "index": 23,
+          "text": "ま"
+        },
+        {
+          "index": 24,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Dog paid a bit extra, because he did not have the correct money.",
+      "targetText": "犬はピッタリのお金を持っていなかったので、少し多めに払いました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "犬"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "ピッタリ"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "お金"
+        },
+        {
+          "index": 5,
+          "text": "を"
+        },
+        {
+          "index": 6,
+          "text": "持"
+        },
+        {
+          "index": 7,
+          "text": "って"
+        },
+        {
+          "index": 8,
+          "text": "いなかった"
+        },
+        {
+          "index": 9,
+          "text": "ので",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 10,
+          "text": "少し"
+        },
+        {
+          "index": 11,
+          "text": "多め"
+        },
+        {
+          "index": 12,
+          "text": "に"
+        },
+        {
+          "index": 13,
+          "text": "払い"
+        },
+        {
+          "index": 14,
+          "text": "ま"
+        },
+        {
+          "index": 15,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The driver was about to give Dog his change when Goat ran away without paying anything.",
+      "targetText": "運転手さんが犬におつりを渡そうとしたとき、ヤギがお金を払わず逃げ出しました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "運転手"
+        },
+        {
+          "index": 1,
+          "text": "さん"
+        },
+        {
+          "index": 2,
+          "text": "が"
+        },
+        {
+          "index": 3,
+          "text": "犬"
+        },
+        {
+          "index": 4,
+          "text": "に"
+        },
+        {
+          "index": 5,
+          "text": "お"
+        },
+        {
+          "index": 6,
+          "text": "つり"
+        },
+        {
+          "index": 7,
+          "text": "を"
+        },
+        {
+          "index": 8,
+          "text": "渡"
+        },
+        {
+          "index": 9,
+          "text": "そう"
+        },
+        {
+          "index": 10,
+          "text": "と"
+        },
+        {
+          "index": 11,
+          "text": "した"
+        },
+        {
+          "index": 12,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 13,
+          "text": "ヤギ"
+        },
+        {
+          "index": 14,
+          "text": "が"
+        },
+        {
+          "index": 15,
+          "text": "お金"
+        },
+        {
+          "index": 16,
+          "text": "を"
+        },
+        {
+          "index": 17,
+          "text": "払"
+        },
+        {
+          "index": 18,
+          "text": "わ"
+        },
+        {
+          "index": 19,
+          "text": "ず"
+        },
+        {
+          "index": 20,
+          "text": "逃げ"
+        },
+        {
+          "index": 21,
+          "text": "出"
+        },
+        {
+          "index": 22,
+          "text": "しま"
+        },
+        {
+          "index": 23,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The driver was very annoyed. He drove away without giving Dog his change.",
+      "targetText": "運転手さんはとても怒って、犬におつりをあげないまま、立ち去ってしまいました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "運転手"
+        },
+        {
+          "index": 1,
+          "text": "さん"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "とても"
+        },
+        {
+          "index": 4,
+          "text": "怒"
+        },
+        {
+          "index": 5,
+          "text": "って",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 6,
+          "text": "犬"
+        },
+        {
+          "index": 7,
+          "text": "に"
+        },
+        {
+          "index": 8,
+          "text": "お"
+        },
+        {
+          "index": 9,
+          "text": "つり"
+        },
+        {
+          "index": 10,
+          "text": "を"
+        },
+        {
+          "index": 11,
+          "text": "あ"
+        },
+        {
+          "index": 12,
+          "text": "げ"
+        },
+        {
+          "index": 13,
+          "text": "ない"
+        },
+        {
+          "index": 14,
+          "text": "まま",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 15,
+          "text": "立ち"
+        },
+        {
+          "index": 16,
+          "text": "去"
+        },
+        {
+          "index": 17,
+          "text": "って"
+        },
+        {
+          "index": 18,
+          "text": "しま"
+        },
+        {
+          "index": 19,
+          "text": "いま"
+        },
+        {
+          "index": 20,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "That is why, even today, Dog runs towards a car to peep inside and find the driver who owes him his change.",
+      "targetText": "だから今でも犬は車を見ると走ってそばに行き、中をのぞいておつりが未払いの運転手さんを探します。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "だから"
+        },
+        {
+          "index": 1,
+          "text": "今"
+        },
+        {
+          "index": 2,
+          "text": "でも"
+        },
+        {
+          "index": 3,
+          "text": "犬"
+        },
+        {
+          "index": 4,
+          "text": "は"
+        },
+        {
+          "index": 5,
+          "text": "車"
+        },
+        {
+          "index": 6,
+          "text": "を"
+        },
+        {
+          "index": 7,
+          "text": "見る"
+        },
+        {
+          "index": 8,
+          "text": "と"
+        },
+        {
+          "index": 9,
+          "text": "走"
+        },
+        {
+          "index": 10,
+          "text": "って"
+        },
+        {
+          "index": 11,
+          "text": "そば"
+        },
+        {
+          "index": 12,
+          "text": "に"
+        },
+        {
+          "index": 13,
+          "text": "行き",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "中"
+        },
+        {
+          "index": 15,
+          "text": "を"
+        },
+        {
+          "index": 16,
+          "text": "の"
+        },
+        {
+          "index": 17,
+          "text": "ぞい"
+        },
+        {
+          "index": 18,
+          "text": "て"
+        },
+        {
+          "index": 19,
+          "text": "お"
+        },
+        {
+          "index": 20,
+          "text": "つり"
+        },
+        {
+          "index": 21,
+          "text": "が"
+        },
+        {
+          "index": 22,
+          "text": "未払い"
+        },
+        {
+          "index": 23,
+          "text": "の"
+        },
+        {
+          "index": 24,
+          "text": "運転手"
+        },
+        {
+          "index": 25,
+          "text": "さん"
+        },
+        {
+          "index": 26,
+          "text": "を"
+        },
+        {
+          "index": 27,
+          "text": "探"
+        },
+        {
+          "index": 28,
+          "text": "し"
+        },
+        {
+          "index": 29,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Goat runs away from the sound of a car. She is afraid she will be arrested for not paying her fare.",
+      "targetText": "ヤギは車の音を聞くと逃げ出します。タクシー代を払わなかったので、捕まってしまうのではないかと心配しているのです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ヤギ"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "車"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "音"
+        },
+        {
+          "index": 5,
+          "text": "を"
+        },
+        {
+          "index": 6,
+          "text": "聞く"
+        },
+        {
+          "index": 7,
+          "text": "と"
+        },
+        {
+          "index": 8,
+          "text": "逃げ"
+        },
+        {
+          "index": 9,
+          "text": "出し"
+        },
+        {
+          "index": 10,
+          "text": "ます",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 11,
+          "text": "タクシー"
+        },
+        {
+          "index": 12,
+          "text": "代"
+        },
+        {
+          "index": 13,
+          "text": "を"
+        },
+        {
+          "index": 14,
+          "text": "払"
+        },
+        {
+          "index": 15,
+          "text": "わ"
+        },
+        {
+          "index": 16,
+          "text": "なかった"
+        },
+        {
+          "index": 17,
+          "text": "ので",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 18,
+          "text": "捕"
+        },
+        {
+          "index": 19,
+          "text": "ま"
+        },
+        {
+          "index": 20,
+          "text": "って"
+        },
+        {
+          "index": 21,
+          "text": "しまう"
+        },
+        {
+          "index": 22,
+          "text": "の"
+        },
+        {
+          "index": 23,
+          "text": "では"
+        },
+        {
+          "index": 24,
+          "text": "ない"
+        },
+        {
+          "index": 25,
+          "text": "か"
+        },
+        {
+          "index": 26,
+          "text": "と"
+        },
+        {
+          "index": 27,
+          "text": "心配"
+        },
+        {
+          "index": 28,
+          "text": "し"
+        },
+        {
+          "index": 29,
+          "text": "て"
+        },
+        {
+          "index": 30,
+          "text": "いる"
+        },
+        {
+          "index": 31,
+          "text": "の"
+        },
+        {
+          "index": 32,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "And Cow is not bothered when a car is coming. Cow takes her time crossing the road because she knows she paid her fare in full.",
+      "targetText": "牛は車が来ても平気です。自分の分のタクシー代ちゃんとを払ったので、のんびりと道路を渡っていきます。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "牛"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "車"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "来"
+        },
+        {
+          "index": 5,
+          "text": "て"
+        },
+        {
+          "index": 6,
+          "text": "も"
+        },
+        {
+          "index": 7,
+          "text": "平気"
+        },
+        {
+          "index": 8,
+          "text": "です",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 9,
+          "text": "自分"
+        },
+        {
+          "index": 10,
+          "text": "の"
+        },
+        {
+          "index": 11,
+          "text": "分"
+        },
+        {
+          "index": 12,
+          "text": "の"
+        },
+        {
+          "index": 13,
+          "text": "タクシー"
+        },
+        {
+          "index": 14,
+          "text": "代"
+        },
+        {
+          "index": 15,
+          "text": "ちゃんと"
+        },
+        {
+          "index": 16,
+          "text": "を"
+        },
+        {
+          "index": 17,
+          "text": "払った"
+        },
+        {
+          "index": 18,
+          "text": "ので",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 19,
+          "text": "のんびり"
+        },
+        {
+          "index": 20,
+          "text": "と"
+        },
+        {
+          "index": 21,
+          "text": "道路"
+        },
+        {
+          "index": 22,
+          "text": "を"
+        },
+        {
+          "index": 23,
+          "text": "渡"
+        },
+        {
+          "index": 24,
+          "text": "って"
+        },
+        {
+          "index": 25,
+          "text": "いき"
+        },
+        {
+          "index": 26,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 199,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

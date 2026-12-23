@@ -1,0 +1,216 @@
+{
+  "id": "ja-gasp-0003-school-clothes",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "学校の制服",
+  "sourceTitle": "School clothes",
+  "summary": "This dress is long.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "This dress is long.",
+      "targetText": "この服は長い。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "この"
+        },
+        {
+          "index": 1,
+          "text": "服"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "長い",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "This jersey is big.",
+      "targetText": "このジャージは大きい。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "この"
+        },
+        {
+          "index": 1,
+          "text": "ジャ"
+        },
+        {
+          "index": 2,
+          "text": "ージ"
+        },
+        {
+          "index": 3,
+          "text": "は"
+        },
+        {
+          "index": 4,
+          "text": "大きい",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "This bag is big.",
+      "targetText": "このバックは大きい。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "この"
+        },
+        {
+          "index": 1,
+          "text": "バック"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "大きい",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "This belt is...",
+      "targetText": "このベルトは……",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "この"
+        },
+        {
+          "index": 1,
+          "text": "ベルト"
+        },
+        {
+          "index": 2,
+          "text": "は",
+          "trailingPunct": "……"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "This hat is small.",
+      "targetText": "この帽子は小さい。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "この"
+        },
+        {
+          "index": 1,
+          "text": "帽子"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "小さい",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The socks are short.",
+      "targetText": "この靴下は短い。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "この"
+        },
+        {
+          "index": 1,
+          "text": "靴下"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "短い",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "But these shoes are new.",
+      "targetText": "でもこの靴は新しい。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "でも"
+        },
+        {
+          "index": 1,
+          "text": "この"
+        },
+        {
+          "index": 2,
+          "text": "靴"
+        },
+        {
+          "index": 3,
+          "text": "は"
+        },
+        {
+          "index": 4,
+          "text": "新しい",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "... they fit well.",
+      "targetText": "……ぴったりだ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ぴったり",
+          "leadingPunct": "……"
+        },
+        {
+          "index": 1,
+          "text": "だ",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 31,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

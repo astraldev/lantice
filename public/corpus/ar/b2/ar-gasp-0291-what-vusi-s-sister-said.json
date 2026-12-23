@@ -1,0 +1,1794 @@
+{
+  "id": "ar-gasp-0291-what-vusi-s-sister-said",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B2",
+  "title": "ما قالته أخت فوسي",
+  "sourceTitle": "What Vusi's sister said",
+  "summary": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents. They want to make a large cake for your sister's wedding.\"",
+  "readingMinutes": 4,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents. They want to make a large cake for your sister's wedding.\"",
+      "targetText": "في صباح باكر من أحد الأيام، نادت الجدة حفيدها فوسي قائلة: \"فوسي، أرجو أن تأخذ هذه البيضة لوالديك. يريدان تحضير كعكة كبيرة بمناسبة حفل زفاف أختك\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "صباح"
+        },
+        {
+          "index": 2,
+          "text": "باكر"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "أحد"
+        },
+        {
+          "index": 5,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "نادت"
+        },
+        {
+          "index": 7,
+          "text": "الجدة"
+        },
+        {
+          "index": 8,
+          "text": "حفيدها"
+        },
+        {
+          "index": 9,
+          "text": "فوسي"
+        },
+        {
+          "index": 10,
+          "text": "قائلة",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 11,
+          "text": "فوسي",
+          "leadingPunct": "\"",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 12,
+          "text": "أرجو"
+        },
+        {
+          "index": 13,
+          "text": "أن"
+        },
+        {
+          "index": 14,
+          "text": "تأخذ"
+        },
+        {
+          "index": 15,
+          "text": "هذه"
+        },
+        {
+          "index": 16,
+          "text": "البيضة"
+        },
+        {
+          "index": 17,
+          "text": "لوالديك",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "يريدان"
+        },
+        {
+          "index": 19,
+          "text": "تحضير"
+        },
+        {
+          "index": 20,
+          "text": "كعكة"
+        },
+        {
+          "index": 21,
+          "text": "كبيرة"
+        },
+        {
+          "index": 22,
+          "text": "بمناسبة"
+        },
+        {
+          "index": 23,
+          "text": "حفل"
+        },
+        {
+          "index": 24,
+          "text": "زفاف"
+        },
+        {
+          "index": 25,
+          "text": "أختك",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "On his way to his parents, Vusi met two boys picking fruit. One boy grabbed the egg from Vusi and shot it at a tree. The egg broke.",
+      "targetText": "وفي طريقه إلى منزل والديه، اعترض فوسي ولدين يقطفان الفواكه. خطف أحد الولدين البيضة من يد فوسي وألقى بها على شجرة فتهشمت البيضة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وفي"
+        },
+        {
+          "index": 1,
+          "text": "طريقه"
+        },
+        {
+          "index": 2,
+          "text": "إلى"
+        },
+        {
+          "index": 3,
+          "text": "منزل"
+        },
+        {
+          "index": 4,
+          "text": "والديه",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 5,
+          "text": "اعترض"
+        },
+        {
+          "index": 6,
+          "text": "فوسي"
+        },
+        {
+          "index": 7,
+          "text": "ولدين"
+        },
+        {
+          "index": 8,
+          "text": "يقطفان"
+        },
+        {
+          "index": 9,
+          "text": "الفواكه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "خطف"
+        },
+        {
+          "index": 11,
+          "text": "أحد"
+        },
+        {
+          "index": 12,
+          "text": "الولدين"
+        },
+        {
+          "index": 13,
+          "text": "البيضة"
+        },
+        {
+          "index": 14,
+          "text": "من"
+        },
+        {
+          "index": 15,
+          "text": "يد"
+        },
+        {
+          "index": 16,
+          "text": "فوسي"
+        },
+        {
+          "index": 17,
+          "text": "وألقى"
+        },
+        {
+          "index": 18,
+          "text": "بها"
+        },
+        {
+          "index": 19,
+          "text": "على"
+        },
+        {
+          "index": 20,
+          "text": "شجرة"
+        },
+        {
+          "index": 21,
+          "text": "فتهشمت"
+        },
+        {
+          "index": 22,
+          "text": "البيضة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That egg was for a cake. The cake was for my sister's wedding. What will my sister say if there is no wedding cake?\"",
+      "targetText": "صاح فوسي: \"ماذا فعلت؟ البيضة كانت لصنع كعكة، والكعكة كانت لحفل زفاف أختي. ماذا ستقول أختي إذا لم يكن في العرس كعكة؟\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صاح"
+        },
+        {
+          "index": 1,
+          "text": "فوسي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 2,
+          "text": "ماذا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 3,
+          "text": "فعلت",
+          "trailingPunct": "؟"
+        },
+        {
+          "index": 4,
+          "text": "البيضة"
+        },
+        {
+          "index": 5,
+          "text": "كانت"
+        },
+        {
+          "index": 6,
+          "text": "لصنع"
+        },
+        {
+          "index": 7,
+          "text": "كعكة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 8,
+          "text": "والكعكة"
+        },
+        {
+          "index": 9,
+          "text": "كانت"
+        },
+        {
+          "index": 10,
+          "text": "لحفل"
+        },
+        {
+          "index": 11,
+          "text": "زفاف"
+        },
+        {
+          "index": 12,
+          "text": "أختي",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "ماذا"
+        },
+        {
+          "index": 14,
+          "text": "ستقول"
+        },
+        {
+          "index": 15,
+          "text": "أختي"
+        },
+        {
+          "index": 16,
+          "text": "إذا"
+        },
+        {
+          "index": 17,
+          "text": "لم"
+        },
+        {
+          "index": 18,
+          "text": "يكن"
+        },
+        {
+          "index": 19,
+          "text": "في"
+        },
+        {
+          "index": 20,
+          "text": "العرس"
+        },
+        {
+          "index": 21,
+          "text": "كعكة",
+          "trailingPunct": "؟\"."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The boys were sorry for teasing Vusi. \"We can't help with the cake, but here is a walking stick for your sister,\" said one. Vusi continued on his journey.",
+      "targetText": "أسف الولدان لإزعاجهما لفوسي وقال أحدهما: \"لن نستطيع المساعدة في صنع الكعكة، لكن ها هي عصا للمشي، خذها لأختك\". أخذ فوسي العصا وواصل طريقه إلى المنزل.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أسف"
+        },
+        {
+          "index": 1,
+          "text": "الولدان"
+        },
+        {
+          "index": 2,
+          "text": "لإزعاجهما"
+        },
+        {
+          "index": 3,
+          "text": "لفوسي"
+        },
+        {
+          "index": 4,
+          "text": "وقال"
+        },
+        {
+          "index": 5,
+          "text": "أحدهما",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 6,
+          "text": "لن",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 7,
+          "text": "نستطيع"
+        },
+        {
+          "index": 8,
+          "text": "المساعدة"
+        },
+        {
+          "index": 9,
+          "text": "في"
+        },
+        {
+          "index": 10,
+          "text": "صنع"
+        },
+        {
+          "index": 11,
+          "text": "الكعكة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 12,
+          "text": "لكن"
+        },
+        {
+          "index": 13,
+          "text": "ها"
+        },
+        {
+          "index": 14,
+          "text": "هي"
+        },
+        {
+          "index": 15,
+          "text": "عصا"
+        },
+        {
+          "index": 16,
+          "text": "للمشي",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 17,
+          "text": "خذها"
+        },
+        {
+          "index": 18,
+          "text": "لأختك",
+          "trailingPunct": "\"."
+        },
+        {
+          "index": 19,
+          "text": "أخذ"
+        },
+        {
+          "index": 20,
+          "text": "فوسي"
+        },
+        {
+          "index": 21,
+          "text": "العصا"
+        },
+        {
+          "index": 22,
+          "text": "وواصل"
+        },
+        {
+          "index": 23,
+          "text": "طريقه"
+        },
+        {
+          "index": 24,
+          "text": "إلى"
+        },
+        {
+          "index": 25,
+          "text": "المنزل",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Along the way he met two men building a house. \"Can we use that strong stick?\" asked one. But the stick was not strong enough for building, and it broke.",
+      "targetText": "وفي الأثناء، التقى فوسي رجلين يبنيان منزلاً. سأله أحدهما: \"هل يمكننا أن نستخدم تلك العصا الغليظة التي بيدك؟\". لكن العصا كسرت لدى استعمالها، لأنها لم تكن قوية بالقدر الكافي لتستخدم في البناء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وفي"
+        },
+        {
+          "index": 1,
+          "text": "الأثناء",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 2,
+          "text": "التقى"
+        },
+        {
+          "index": 3,
+          "text": "فوسي"
+        },
+        {
+          "index": 4,
+          "text": "رجلين"
+        },
+        {
+          "index": 5,
+          "text": "يبنيان"
+        },
+        {
+          "index": 6,
+          "text": "منزلا",
+          "trailingPunct": "ً."
+        },
+        {
+          "index": 7,
+          "text": "سأله"
+        },
+        {
+          "index": 8,
+          "text": "أحدهما",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 9,
+          "text": "هل",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 10,
+          "text": "يمكننا"
+        },
+        {
+          "index": 11,
+          "text": "أن"
+        },
+        {
+          "index": 12,
+          "text": "نستخدم"
+        },
+        {
+          "index": 13,
+          "text": "تلك"
+        },
+        {
+          "index": 14,
+          "text": "العصا"
+        },
+        {
+          "index": 15,
+          "text": "الغليظة"
+        },
+        {
+          "index": 16,
+          "text": "التي"
+        },
+        {
+          "index": 17,
+          "text": "بيدك",
+          "trailingPunct": "؟\"."
+        },
+        {
+          "index": 18,
+          "text": "لكن"
+        },
+        {
+          "index": 19,
+          "text": "العصا"
+        },
+        {
+          "index": 20,
+          "text": "كسرت"
+        },
+        {
+          "index": 21,
+          "text": "لدى"
+        },
+        {
+          "index": 22,
+          "text": "استعمالها",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 23,
+          "text": "لأنها"
+        },
+        {
+          "index": 24,
+          "text": "لم"
+        },
+        {
+          "index": 25,
+          "text": "تكن"
+        },
+        {
+          "index": 26,
+          "text": "قوية"
+        },
+        {
+          "index": 27,
+          "text": "بالقدر"
+        },
+        {
+          "index": 28,
+          "text": "الكافي"
+        },
+        {
+          "index": 29,
+          "text": "لتستخدم"
+        },
+        {
+          "index": 30,
+          "text": "في"
+        },
+        {
+          "index": 31,
+          "text": "البناء",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That stick was a gift for my sister. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
+      "targetText": "صاح فوسي: \"ماذا فعلتما؟ تلك العصا كانت هدية لأختي. لقد أعطاني إياها جامعا الفواكه اللذان كسرا البيضة التي كنا سوف نستخدمها لعمل كعكة لأختي بمناسبة زواجها. أما الآن، فلا بيضة ولا كعكة ولا هدية. ماذا ستقول أختي؟\"",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صاح"
+        },
+        {
+          "index": 1,
+          "text": "فوسي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 2,
+          "text": "ماذا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 3,
+          "text": "فعلتما",
+          "trailingPunct": "؟"
+        },
+        {
+          "index": 4,
+          "text": "تلك"
+        },
+        {
+          "index": 5,
+          "text": "العصا"
+        },
+        {
+          "index": 6,
+          "text": "كانت"
+        },
+        {
+          "index": 7,
+          "text": "هدية"
+        },
+        {
+          "index": 8,
+          "text": "لأختي",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "لقد"
+        },
+        {
+          "index": 10,
+          "text": "أعطاني"
+        },
+        {
+          "index": 11,
+          "text": "إياها"
+        },
+        {
+          "index": 12,
+          "text": "جامعا"
+        },
+        {
+          "index": 13,
+          "text": "الفواكه"
+        },
+        {
+          "index": 14,
+          "text": "اللذان"
+        },
+        {
+          "index": 15,
+          "text": "كسرا"
+        },
+        {
+          "index": 16,
+          "text": "البيضة"
+        },
+        {
+          "index": 17,
+          "text": "التي"
+        },
+        {
+          "index": 18,
+          "text": "كنا"
+        },
+        {
+          "index": 19,
+          "text": "سوف"
+        },
+        {
+          "index": 20,
+          "text": "نستخدمها"
+        },
+        {
+          "index": 21,
+          "text": "لعمل"
+        },
+        {
+          "index": 22,
+          "text": "كعكة"
+        },
+        {
+          "index": 23,
+          "text": "لأختي"
+        },
+        {
+          "index": 24,
+          "text": "بمناسبة"
+        },
+        {
+          "index": 25,
+          "text": "زواجها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "أما"
+        },
+        {
+          "index": 27,
+          "text": "الآن",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 28,
+          "text": "فلا"
+        },
+        {
+          "index": 29,
+          "text": "بيضة"
+        },
+        {
+          "index": 30,
+          "text": "ولا"
+        },
+        {
+          "index": 31,
+          "text": "كعكة"
+        },
+        {
+          "index": 32,
+          "text": "ولا"
+        },
+        {
+          "index": 33,
+          "text": "هدية",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "ماذا"
+        },
+        {
+          "index": 35,
+          "text": "ستقول"
+        },
+        {
+          "index": 36,
+          "text": "أختي",
+          "trailingPunct": "؟\""
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The builders were sorry for breaking the stick. \"We can't help with the cake, but here is some thatch for your sister,\" said one. And so Vusi continued on his journey.",
+      "targetText": "أسف البناءان على كسر العصا. فقال أحدهما: \"لن نستطيع فعل شيء بخصوص الكعكة، لكن هذا بعض القش، خذه لأختك\". أخذ فوسي القش وواصل طريقه.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أسف"
+        },
+        {
+          "index": 1,
+          "text": "البناءان"
+        },
+        {
+          "index": 2,
+          "text": "على"
+        },
+        {
+          "index": 3,
+          "text": "كسر"
+        },
+        {
+          "index": 4,
+          "text": "العصا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "فقال"
+        },
+        {
+          "index": 6,
+          "text": "أحدهما",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "لن",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 8,
+          "text": "نستطيع"
+        },
+        {
+          "index": 9,
+          "text": "فعل"
+        },
+        {
+          "index": 10,
+          "text": "شيء"
+        },
+        {
+          "index": 11,
+          "text": "بخصوص"
+        },
+        {
+          "index": 12,
+          "text": "الكعكة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 13,
+          "text": "لكن"
+        },
+        {
+          "index": 14,
+          "text": "هذا"
+        },
+        {
+          "index": 15,
+          "text": "بعض"
+        },
+        {
+          "index": 16,
+          "text": "القش",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 17,
+          "text": "خذه"
+        },
+        {
+          "index": 18,
+          "text": "لأختك",
+          "trailingPunct": "\"."
+        },
+        {
+          "index": 19,
+          "text": "أخذ"
+        },
+        {
+          "index": 20,
+          "text": "فوسي"
+        },
+        {
+          "index": 21,
+          "text": "القش"
+        },
+        {
+          "index": 22,
+          "text": "وواصل"
+        },
+        {
+          "index": 23,
+          "text": "طريقه",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Along the way, Vusi met a farmer and a cow. \"What delicious thatch, can I have a nibble?\" asked the cow. But the thatch was so tasty that the cow ate it all!",
+      "targetText": "وبينما هو في طريقه إلى البيت، اعترضه مزارع ومعه بقرة. قالت البقرة: \"هذا القش لذيذ، هل لي بقضمه منه؟\" لكن القش كان حلو المذاق لدرجة أن البقرة التهمته كله.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وبينما"
+        },
+        {
+          "index": 1,
+          "text": "هو"
+        },
+        {
+          "index": 2,
+          "text": "في"
+        },
+        {
+          "index": 3,
+          "text": "طريقه"
+        },
+        {
+          "index": 4,
+          "text": "إلى"
+        },
+        {
+          "index": 5,
+          "text": "البيت",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "اعترضه"
+        },
+        {
+          "index": 7,
+          "text": "مزارع"
+        },
+        {
+          "index": 8,
+          "text": "ومعه"
+        },
+        {
+          "index": 9,
+          "text": "بقرة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "قالت"
+        },
+        {
+          "index": 11,
+          "text": "البقرة",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 12,
+          "text": "هذا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 13,
+          "text": "القش"
+        },
+        {
+          "index": 14,
+          "text": "لذيذ",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 15,
+          "text": "هل"
+        },
+        {
+          "index": 16,
+          "text": "لي"
+        },
+        {
+          "index": 17,
+          "text": "بقضمه"
+        },
+        {
+          "index": 18,
+          "text": "منه",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 19,
+          "text": "لكن"
+        },
+        {
+          "index": 20,
+          "text": "القش"
+        },
+        {
+          "index": 21,
+          "text": "كان"
+        },
+        {
+          "index": 22,
+          "text": "حلو"
+        },
+        {
+          "index": 23,
+          "text": "المذاق"
+        },
+        {
+          "index": 24,
+          "text": "لدرجة"
+        },
+        {
+          "index": 25,
+          "text": "أن"
+        },
+        {
+          "index": 26,
+          "text": "البقرة"
+        },
+        {
+          "index": 27,
+          "text": "التهمته"
+        },
+        {
+          "index": 28,
+          "text": "كله",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That thatch was a gift for my sister. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for my sister's cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
+      "targetText": "صاح فوسي: \"ماذا فعلت أيتها البقرة؟ ذاك القش كان هدية لأختي. أعطاني إياه البناءان بعد أن كسرا العصا التي تسلمتها من جامعيْ الفواكه الذيْنِ هشَّما البيضة التي كنا سنصنع بها كعكة لعرس أختي. لم يعد لي الآن لا بيضة ولا كعكة ولا هدية... ترى ماذا ستقول أختي؟\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صاح"
+        },
+        {
+          "index": 1,
+          "text": "فوسي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 2,
+          "text": "ماذا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 3,
+          "text": "فعلت"
+        },
+        {
+          "index": 4,
+          "text": "أيتها"
+        },
+        {
+          "index": 5,
+          "text": "البقرة",
+          "trailingPunct": "؟"
+        },
+        {
+          "index": 6,
+          "text": "ذاك"
+        },
+        {
+          "index": 7,
+          "text": "القش"
+        },
+        {
+          "index": 8,
+          "text": "كان"
+        },
+        {
+          "index": 9,
+          "text": "هدية"
+        },
+        {
+          "index": 10,
+          "text": "لأختي",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "أعطاني"
+        },
+        {
+          "index": 12,
+          "text": "إياه"
+        },
+        {
+          "index": 13,
+          "text": "البناءان"
+        },
+        {
+          "index": 14,
+          "text": "بعد"
+        },
+        {
+          "index": 15,
+          "text": "أن"
+        },
+        {
+          "index": 16,
+          "text": "كسرا"
+        },
+        {
+          "index": 17,
+          "text": "العصا"
+        },
+        {
+          "index": 18,
+          "text": "التي"
+        },
+        {
+          "index": 19,
+          "text": "تسلمتها"
+        },
+        {
+          "index": 20,
+          "text": "من"
+        },
+        {
+          "index": 21,
+          "text": "جامعي",
+          "trailingPunct": "ْ"
+        },
+        {
+          "index": 22,
+          "text": "الفواكه"
+        },
+        {
+          "index": 23,
+          "text": "الذين",
+          "trailingPunct": "ِ"
+        },
+        {
+          "index": 24,
+          "text": "هشما"
+        },
+        {
+          "index": 25,
+          "text": "البيضة"
+        },
+        {
+          "index": 26,
+          "text": "التي"
+        },
+        {
+          "index": 27,
+          "text": "كنا"
+        },
+        {
+          "index": 28,
+          "text": "سنصنع"
+        },
+        {
+          "index": 29,
+          "text": "بها"
+        },
+        {
+          "index": 30,
+          "text": "كعكة"
+        },
+        {
+          "index": 31,
+          "text": "لعرس"
+        },
+        {
+          "index": 32,
+          "text": "أختي",
+          "trailingPunct": "."
+        },
+        {
+          "index": 33,
+          "text": "لم"
+        },
+        {
+          "index": 34,
+          "text": "يعد"
+        },
+        {
+          "index": 35,
+          "text": "لي"
+        },
+        {
+          "index": 36,
+          "text": "الآن"
+        },
+        {
+          "index": 37,
+          "text": "لا"
+        },
+        {
+          "index": 38,
+          "text": "بيضة"
+        },
+        {
+          "index": 39,
+          "text": "ولا"
+        },
+        {
+          "index": 40,
+          "text": "كعكة"
+        },
+        {
+          "index": 41,
+          "text": "ولا"
+        },
+        {
+          "index": 42,
+          "text": "هدية",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 43,
+          "text": "ترى"
+        },
+        {
+          "index": 44,
+          "text": "ماذا"
+        },
+        {
+          "index": 45,
+          "text": "ستقول"
+        },
+        {
+          "index": 46,
+          "text": "أختي",
+          "trailingPunct": "؟\"."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "The cow was sorry she was greedy. The farmer agreed that the cow could go with Vusi as a gift for his sister. And so Vusi carried on.",
+      "targetText": "اعتذرت البقرة لجشعها، أما المزارع فقد قرر أن يسلم البقرة لفوسي كهدية لأخته. أخذ فوسي البقرة وواصل طريقه.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "اعتذرت"
+        },
+        {
+          "index": 1,
+          "text": "البقرة"
+        },
+        {
+          "index": 2,
+          "text": "لجشعها",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "أما"
+        },
+        {
+          "index": 4,
+          "text": "المزارع"
+        },
+        {
+          "index": 5,
+          "text": "فقد"
+        },
+        {
+          "index": 6,
+          "text": "قرر"
+        },
+        {
+          "index": 7,
+          "text": "أن"
+        },
+        {
+          "index": 8,
+          "text": "يسلم"
+        },
+        {
+          "index": 9,
+          "text": "البقرة"
+        },
+        {
+          "index": 10,
+          "text": "لفوسي"
+        },
+        {
+          "index": 11,
+          "text": "كهدية"
+        },
+        {
+          "index": 12,
+          "text": "لأخته",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "أخذ"
+        },
+        {
+          "index": 14,
+          "text": "فوسي"
+        },
+        {
+          "index": 15,
+          "text": "البقرة"
+        },
+        {
+          "index": 16,
+          "text": "وواصل"
+        },
+        {
+          "index": 17,
+          "text": "طريقه",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "But the cow ran back to the farmer at supper time. And Vusi got lost on his journey. He arrived very late for his sister's wedding. The guests were already eating.",
+      "targetText": "لكن، وبحلول وقت العشاء فرت البقرة هاربة ورجعت إلى المزارع الذي سلمها لفوسي. أضاع فوسي طريقه ووصل متأخراً جداً لحفل زفاف أخته، فقد وجد المدعوين بصدد تناول الطعام.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لكن",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 1,
+          "text": "وبحلول"
+        },
+        {
+          "index": 2,
+          "text": "وقت"
+        },
+        {
+          "index": 3,
+          "text": "العشاء"
+        },
+        {
+          "index": 4,
+          "text": "فرت"
+        },
+        {
+          "index": 5,
+          "text": "البقرة"
+        },
+        {
+          "index": 6,
+          "text": "هاربة"
+        },
+        {
+          "index": 7,
+          "text": "ورجعت"
+        },
+        {
+          "index": 8,
+          "text": "إلى"
+        },
+        {
+          "index": 9,
+          "text": "المزارع"
+        },
+        {
+          "index": 10,
+          "text": "الذي"
+        },
+        {
+          "index": 11,
+          "text": "سلمها"
+        },
+        {
+          "index": 12,
+          "text": "لفوسي",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "أضاع"
+        },
+        {
+          "index": 14,
+          "text": "فوسي"
+        },
+        {
+          "index": 15,
+          "text": "طريقه"
+        },
+        {
+          "index": 16,
+          "text": "ووصل"
+        },
+        {
+          "index": 17,
+          "text": "متأخرا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 18,
+          "text": "جدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 19,
+          "text": "لحفل"
+        },
+        {
+          "index": 20,
+          "text": "زفاف"
+        },
+        {
+          "index": 21,
+          "text": "أخته",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 22,
+          "text": "فقد"
+        },
+        {
+          "index": 23,
+          "text": "وجد"
+        },
+        {
+          "index": 24,
+          "text": "المدعوين"
+        },
+        {
+          "index": 25,
+          "text": "بصدد"
+        },
+        {
+          "index": 26,
+          "text": "تناول"
+        },
+        {
+          "index": 27,
+          "text": "الطعام",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "\"What shall I do?\" cried Vusi. \"The cow that ran away was a gift, in return for the thatch the builders gave me. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding. Now there is no egg, no cake, and no gift.\"",
+      "targetText": "صاح فوسي: \"ماذا عساي أن أفعل الآن؟ ... لقد هربت البقرة، هدية العرس التي منحني إياه المزارع مقابل القش الذي سلمني إياه البناءان عندما كسرا العصا التي أعطاني إياها جامعا الفواكه بعد أن هشما البيضة التي كنا سنصنع بها كعكة زفاف أختي. أما الآن فلا بيضة ولا كعكة ولا هدية\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صاح"
+        },
+        {
+          "index": 1,
+          "text": "فوسي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 2,
+          "text": "ماذا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 3,
+          "text": "عساي"
+        },
+        {
+          "index": 4,
+          "text": "أن"
+        },
+        {
+          "index": 5,
+          "text": "أفعل"
+        },
+        {
+          "index": 6,
+          "text": "الآن",
+          "trailingPunct": "؟..."
+        },
+        {
+          "index": 7,
+          "text": "لقد"
+        },
+        {
+          "index": 8,
+          "text": "هربت"
+        },
+        {
+          "index": 9,
+          "text": "البقرة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 10,
+          "text": "هدية"
+        },
+        {
+          "index": 11,
+          "text": "العرس"
+        },
+        {
+          "index": 12,
+          "text": "التي"
+        },
+        {
+          "index": 13,
+          "text": "منحني"
+        },
+        {
+          "index": 14,
+          "text": "إياه"
+        },
+        {
+          "index": 15,
+          "text": "المزارع"
+        },
+        {
+          "index": 16,
+          "text": "مقابل"
+        },
+        {
+          "index": 17,
+          "text": "القش"
+        },
+        {
+          "index": 18,
+          "text": "الذي"
+        },
+        {
+          "index": 19,
+          "text": "سلمني"
+        },
+        {
+          "index": 20,
+          "text": "إياه"
+        },
+        {
+          "index": 21,
+          "text": "البناءان"
+        },
+        {
+          "index": 22,
+          "text": "عندما"
+        },
+        {
+          "index": 23,
+          "text": "كسرا"
+        },
+        {
+          "index": 24,
+          "text": "العصا"
+        },
+        {
+          "index": 25,
+          "text": "التي"
+        },
+        {
+          "index": 26,
+          "text": "أعطاني"
+        },
+        {
+          "index": 27,
+          "text": "إياها"
+        },
+        {
+          "index": 28,
+          "text": "جامعا"
+        },
+        {
+          "index": 29,
+          "text": "الفواكه"
+        },
+        {
+          "index": 30,
+          "text": "بعد"
+        },
+        {
+          "index": 31,
+          "text": "أن"
+        },
+        {
+          "index": 32,
+          "text": "هشما"
+        },
+        {
+          "index": 33,
+          "text": "البيضة"
+        },
+        {
+          "index": 34,
+          "text": "التي"
+        },
+        {
+          "index": 35,
+          "text": "كنا"
+        },
+        {
+          "index": 36,
+          "text": "سنصنع"
+        },
+        {
+          "index": 37,
+          "text": "بها"
+        },
+        {
+          "index": 38,
+          "text": "كعكة"
+        },
+        {
+          "index": 39,
+          "text": "زفاف"
+        },
+        {
+          "index": 40,
+          "text": "أختي",
+          "trailingPunct": "."
+        },
+        {
+          "index": 41,
+          "text": "أما"
+        },
+        {
+          "index": 42,
+          "text": "الآن"
+        },
+        {
+          "index": 43,
+          "text": "فلا"
+        },
+        {
+          "index": 44,
+          "text": "بيضة"
+        },
+        {
+          "index": 45,
+          "text": "ولا"
+        },
+        {
+          "index": 46,
+          "text": "كعكة"
+        },
+        {
+          "index": 47,
+          "text": "ولا"
+        },
+        {
+          "index": 48,
+          "text": "هدية",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "Vusi's sister thought for a while, then she said, \"Vusi my brother, I don't really care about gifts. I don't even care about the cake! We are all here together, I am happy. Now put on your smart clothes and let's celebrate this day!\" And so that's what Vusi did.",
+      "targetText": "فكرت أخت فوسي قليلاً ثم قالت: \"أخي، لا تهمني الهدايا، ولا الكعكة. نحن هنا معا، وأنا سعيدة. اذهب الآن والبس ثيابك الجميلة وتعال، نحتفل بهذا اليوم السعيد معاً\". وكان ذاك ما فعله فوسي.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "فكرت"
+        },
+        {
+          "index": 1,
+          "text": "أخت"
+        },
+        {
+          "index": 2,
+          "text": "فوسي"
+        },
+        {
+          "index": 3,
+          "text": "قليلا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 4,
+          "text": "ثم"
+        },
+        {
+          "index": 5,
+          "text": "قالت",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 6,
+          "text": "أخي",
+          "leadingPunct": "\"",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 7,
+          "text": "لا"
+        },
+        {
+          "index": 8,
+          "text": "تهمني"
+        },
+        {
+          "index": 9,
+          "text": "الهدايا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 10,
+          "text": "ولا"
+        },
+        {
+          "index": 11,
+          "text": "الكعكة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "نحن"
+        },
+        {
+          "index": 13,
+          "text": "هنا"
+        },
+        {
+          "index": 14,
+          "text": "معا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 15,
+          "text": "وأنا"
+        },
+        {
+          "index": 16,
+          "text": "سعيدة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "اذهب"
+        },
+        {
+          "index": 18,
+          "text": "الآن"
+        },
+        {
+          "index": 19,
+          "text": "والبس"
+        },
+        {
+          "index": 20,
+          "text": "ثيابك"
+        },
+        {
+          "index": 21,
+          "text": "الجميلة"
+        },
+        {
+          "index": 22,
+          "text": "وتعال",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 23,
+          "text": "نحتفل"
+        },
+        {
+          "index": 24,
+          "text": "بهذا"
+        },
+        {
+          "index": 25,
+          "text": "اليوم"
+        },
+        {
+          "index": 26,
+          "text": "السعيد"
+        },
+        {
+          "index": 27,
+          "text": "معا",
+          "trailingPunct": "ً\"."
+        },
+        {
+          "index": 28,
+          "text": "وكان"
+        },
+        {
+          "index": 29,
+          "text": "ذاك"
+        },
+        {
+          "index": 30,
+          "text": "ما"
+        },
+        {
+          "index": 31,
+          "text": "فعله"
+        },
+        {
+          "index": 32,
+          "text": "فوسي",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 394,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

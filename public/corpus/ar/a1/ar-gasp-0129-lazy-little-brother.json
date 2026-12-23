@@ -1,0 +1,210 @@
+{
+  "id": "ar-gasp-0129-lazy-little-brother",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A1",
+  "title": "الأخ الصغير الكسول",
+  "sourceTitle": "Lazy little brother",
+  "summary": "I wake up and make fire.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I wake up and make fire.",
+      "targetText": "أنا استيقظ و أشعل النار",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "استيقظ"
+        },
+        {
+          "index": 2,
+          "text": "و"
+        },
+        {
+          "index": 3,
+          "text": "أشعل"
+        },
+        {
+          "index": 4,
+          "text": "النار"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I boil some water.",
+      "targetText": "أنا أغلي القليل من الماء",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أغلي"
+        },
+        {
+          "index": 2,
+          "text": "القليل"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "الماء"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I chop the firewood.",
+      "targetText": "أنا أقطع حطب الأشجار",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أقطع"
+        },
+        {
+          "index": 2,
+          "text": "حطب"
+        },
+        {
+          "index": 3,
+          "text": "الأشجار"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I stir the pot.",
+      "targetText": "أنا أحرك الوعاء",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أحرك"
+        },
+        {
+          "index": 2,
+          "text": "الوعاء"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I sweep the floor.",
+      "targetText": "أنا أنظف الأرض",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أنظف"
+        },
+        {
+          "index": 2,
+          "text": "الأرض"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "I wash the dishes.",
+      "targetText": "أنا أغسل الصحون",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أنا"
+        },
+        {
+          "index": 1,
+          "text": "أغسل"
+        },
+        {
+          "index": 2,
+          "text": "الصحون"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Why do I work so hard... ... when my brother is busy playing?",
+      "targetText": "لماذا أنا أعمل بجد... بينما أخي مشغول باللعب",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لماذا"
+        },
+        {
+          "index": 1,
+          "text": "أنا"
+        },
+        {
+          "index": 2,
+          "text": "أعمل"
+        },
+        {
+          "index": 3,
+          "text": "بجد",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 4,
+          "text": "بينما"
+        },
+        {
+          "index": 5,
+          "text": "أخي"
+        },
+        {
+          "index": 6,
+          "text": "مشغول"
+        },
+        {
+          "index": 7,
+          "text": "باللعب"
+        }
+      ]
+    }
+  ],
+  "wordCount": 31,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

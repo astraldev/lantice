@@ -1,0 +1,184 @@
+{
+  "id": "no-gasp-0231-weather-book",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Værboka",
+  "sourceTitle": "Weather book",
+  "summary": "It is dry.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "It is dry.",
+      "targetText": "Det er tørt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "tørt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The sun is hot.",
+      "targetText": "Sola er varm.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sola"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "varm",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "It is windy.",
+      "targetText": "Det blåser.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "blåser",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "It is cloudy.",
+      "targetText": "Det er overskyet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "overskyet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "It is cold.",
+      "targetText": "Det er kaldt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "kaldt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "It is raining.",
+      "targetText": "Det regner.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "regner",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "There is thunder.",
+      "targetText": "Det tordner.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "tordner",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "I see a rainbow.",
+      "targetText": "Jeg ser en regnbue.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "ser"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "regnbue",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 22,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

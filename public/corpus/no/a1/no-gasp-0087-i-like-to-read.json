@@ -1,0 +1,277 @@
+{
+  "id": "no-gasp-0087-i-like-to-read",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Jeg liker å lese",
+  "sourceTitle": "I like to read!",
+  "summary": "I like to read.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I like to read.",
+      "targetText": "Jeg liker å lese.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "liker"
+        },
+        {
+          "index": 2,
+          "text": "å"
+        },
+        {
+          "index": 3,
+          "text": "lese",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Who can I read to?",
+      "targetText": "Hvem kan jeg lese for?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvem"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "jeg"
+        },
+        {
+          "index": 3,
+          "text": "lese"
+        },
+        {
+          "index": 4,
+          "text": "for",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "My sister is asleep.",
+      "targetText": "Søstera mi sover.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Søstera"
+        },
+        {
+          "index": 1,
+          "text": "mi"
+        },
+        {
+          "index": 2,
+          "text": "sover",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "Hvem kan jeg lese for?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvem"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "jeg"
+        },
+        {
+          "index": 3,
+          "text": "lese"
+        },
+        {
+          "index": 4,
+          "text": "for",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "My mother and grandmother are busy.",
+      "targetText": "Mamma og bestemor har ikke tid.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mamma"
+        },
+        {
+          "index": 1,
+          "text": "og"
+        },
+        {
+          "index": 2,
+          "text": "bestemor"
+        },
+        {
+          "index": 3,
+          "text": "har"
+        },
+        {
+          "index": 4,
+          "text": "ikke"
+        },
+        {
+          "index": 5,
+          "text": "tid",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "Hvem kan jeg lese for?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvem"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "jeg"
+        },
+        {
+          "index": 3,
+          "text": "lese"
+        },
+        {
+          "index": 4,
+          "text": "for",
+          "trailingPunct": "?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "My father and grandfather are busy.",
+      "targetText": "Pappa og bestefar har ikke tid.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pappa"
+        },
+        {
+          "index": 1,
+          "text": "og"
+        },
+        {
+          "index": 2,
+          "text": "bestefar"
+        },
+        {
+          "index": 3,
+          "text": "har"
+        },
+        {
+          "index": 4,
+          "text": "ikke"
+        },
+        {
+          "index": 5,
+          "text": "tid",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Who can I read to? I can read to myself!",
+      "targetText": "Hvem kan jeg lese for? Jeg kan lese for meg selv!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvem"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "jeg"
+        },
+        {
+          "index": 3,
+          "text": "lese"
+        },
+        {
+          "index": 4,
+          "text": "for",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 5,
+          "text": "Jeg"
+        },
+        {
+          "index": 6,
+          "text": "kan"
+        },
+        {
+          "index": 7,
+          "text": "lese"
+        },
+        {
+          "index": 8,
+          "text": "for"
+        },
+        {
+          "index": 9,
+          "text": "meg"
+        },
+        {
+          "index": 10,
+          "text": "selv",
+          "trailingPunct": "!"
+        }
+      ]
+    }
+  ],
+  "wordCount": 45,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

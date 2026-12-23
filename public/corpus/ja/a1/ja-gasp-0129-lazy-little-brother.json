@@ -1,0 +1,255 @@
+{
+  "id": "ja-gasp-0129-lazy-little-brother",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "働かない弟",
+  "sourceTitle": "Lazy little brother",
+  "summary": "I wake up and make fire.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I wake up and make fire.",
+      "targetText": "僕は目を覚まして火をおこす。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "僕"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "目"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "覚"
+        },
+        {
+          "index": 5,
+          "text": "まして"
+        },
+        {
+          "index": 6,
+          "text": "火"
+        },
+        {
+          "index": 7,
+          "text": "を"
+        },
+        {
+          "index": 8,
+          "text": "おこす",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I boil some water.",
+      "targetText": "お湯を沸かす。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お湯"
+        },
+        {
+          "index": 1,
+          "text": "を"
+        },
+        {
+          "index": 2,
+          "text": "沸かす",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I chop the firewood.",
+      "targetText": "薪を割る。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "薪"
+        },
+        {
+          "index": 1,
+          "text": "を"
+        },
+        {
+          "index": 2,
+          "text": "割る",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I stir the pot.",
+      "targetText": "鍋をかき混ぜる。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "鍋"
+        },
+        {
+          "index": 1,
+          "text": "を"
+        },
+        {
+          "index": 2,
+          "text": "かき混ぜる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I sweep the floor.",
+      "targetText": "床を掃除する。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "床"
+        },
+        {
+          "index": 1,
+          "text": "を"
+        },
+        {
+          "index": 2,
+          "text": "掃除"
+        },
+        {
+          "index": 3,
+          "text": "する",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "I wash the dishes.",
+      "targetText": "お皿を洗う。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お"
+        },
+        {
+          "index": 1,
+          "text": "皿"
+        },
+        {
+          "index": 2,
+          "text": "を"
+        },
+        {
+          "index": 3,
+          "text": "洗う",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Why do I work so hard... ... when my brother is busy playing?",
+      "targetText": "何で僕は一生懸命働くんだろう。弟は遊びに夢中だというのに。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "何で"
+        },
+        {
+          "index": 1,
+          "text": "僕"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "一生懸命"
+        },
+        {
+          "index": 4,
+          "text": "働く"
+        },
+        {
+          "index": 5,
+          "text": "ん"
+        },
+        {
+          "index": 6,
+          "text": "だ"
+        },
+        {
+          "index": 7,
+          "text": "ろう",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 8,
+          "text": "弟"
+        },
+        {
+          "index": 9,
+          "text": "は"
+        },
+        {
+          "index": 10,
+          "text": "遊び"
+        },
+        {
+          "index": 11,
+          "text": "に"
+        },
+        {
+          "index": 12,
+          "text": "夢中"
+        },
+        {
+          "index": 13,
+          "text": "だ"
+        },
+        {
+          "index": 14,
+          "text": "という"
+        },
+        {
+          "index": 15,
+          "text": "の"
+        },
+        {
+          "index": 16,
+          "text": "に",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 43,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

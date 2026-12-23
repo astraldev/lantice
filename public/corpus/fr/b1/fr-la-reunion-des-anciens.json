@@ -1,0 +1,1276 @@
+{
+  "id": "fr-la-reunion-des-anciens",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "La réunion des anciens",
+  "sourceTitle": "La réunion des anciens",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "In a small café in Brittany, the former students' reunion was in full swing. They had hung garlands and brought out the local cider.",
+      "targetText": "Dans un petit café de Bretagne, la réunion des anciens élèves battait son plein. On avait installé des guirlandes et sorti le cidre local.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dans"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "petit"
+        },
+        {
+          "index": 3,
+          "text": "café"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "Bretagne",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "réunion",
+          "gloss": "the reunion"
+        },
+        {
+          "index": 8,
+          "text": "des"
+        },
+        {
+          "index": 9,
+          "text": "anciens"
+        },
+        {
+          "index": 10,
+          "text": "élèves"
+        },
+        {
+          "index": 11,
+          "text": "battait"
+        },
+        {
+          "index": 12,
+          "text": "son"
+        },
+        {
+          "index": 13,
+          "text": "plein",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "On"
+        },
+        {
+          "index": 15,
+          "text": "avait"
+        },
+        {
+          "index": 16,
+          "text": "installé"
+        },
+        {
+          "index": 17,
+          "text": "des"
+        },
+        {
+          "index": 18,
+          "text": "guirlandes"
+        },
+        {
+          "index": 19,
+          "text": "et"
+        },
+        {
+          "index": 20,
+          "text": "sorti"
+        },
+        {
+          "index": 21,
+          "text": "le"
+        },
+        {
+          "index": 22,
+          "text": "cidre"
+        },
+        {
+          "index": 23,
+          "text": "local",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "About thirty former classmates had reunited after twenty years. Some hadn't seen each other since graduation day.",
+      "targetText": "Une trentaine d'anciens camarades s'étaient retrouvés après vingt ans. Certains ne s'étaient pas vus depuis la remise des diplômes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Une"
+        },
+        {
+          "index": 1,
+          "text": "trentaine"
+        },
+        {
+          "index": 2,
+          "text": "anciens",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 3,
+          "text": "camarades"
+        },
+        {
+          "index": 4,
+          "text": "étaient",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 5,
+          "text": "retrouvés"
+        },
+        {
+          "index": 6,
+          "text": "après"
+        },
+        {
+          "index": 7,
+          "text": "vingt"
+        },
+        {
+          "index": 8,
+          "text": "ans",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Certains"
+        },
+        {
+          "index": 10,
+          "text": "ne"
+        },
+        {
+          "index": 11,
+          "text": "étaient",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 12,
+          "text": "pas"
+        },
+        {
+          "index": 13,
+          "text": "vus"
+        },
+        {
+          "index": 14,
+          "text": "depuis"
+        },
+        {
+          "index": 15,
+          "text": "la"
+        },
+        {
+          "index": 16,
+          "text": "remise"
+        },
+        {
+          "index": 17,
+          "text": "des"
+        },
+        {
+          "index": 18,
+          "text": "diplômes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "It was while rummaging through a box of memories that Pierre pulled out an old yellowed photograph. He showed it to everyone. \"Do you remember that day?\"",
+      "targetText": "C'est en fouillant dans une boîte de souvenirs que Pierre sortit un vieux cliché jauni. Il le montra à la cantonade. « Vous vous souvenez de ce jour-là ? »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "est",
+          "leadingPunct": "C'"
+        },
+        {
+          "index": 1,
+          "text": "en"
+        },
+        {
+          "index": 2,
+          "text": "fouillant"
+        },
+        {
+          "index": 3,
+          "text": "dans"
+        },
+        {
+          "index": 4,
+          "text": "une"
+        },
+        {
+          "index": 5,
+          "text": "boîte"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "souvenirs"
+        },
+        {
+          "index": 8,
+          "text": "que"
+        },
+        {
+          "index": 9,
+          "text": "Pierre"
+        },
+        {
+          "index": 10,
+          "text": "sortit"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "vieux"
+        },
+        {
+          "index": 13,
+          "text": "cliché",
+          "gloss": "the photograph; the snapshot"
+        },
+        {
+          "index": 14,
+          "text": "jauni",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Il"
+        },
+        {
+          "index": 16,
+          "text": "le"
+        },
+        {
+          "index": 17,
+          "text": "montra"
+        },
+        {
+          "index": 18,
+          "text": "à"
+        },
+        {
+          "index": 19,
+          "text": "la"
+        },
+        {
+          "index": 20,
+          "text": "cantonade",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Vous",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 22,
+          "text": "vous"
+        },
+        {
+          "index": 23,
+          "text": "souvenez"
+        },
+        {
+          "index": 24,
+          "text": "de"
+        },
+        {
+          "index": 25,
+          "text": "ce"
+        },
+        {
+          "index": 26,
+          "text": "jour-là",
+          "trailingPunct": " ? »"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Faces lit up. The photo showed the class in front of the school, on a day of a general strike. But in the background, a figure smiled mysteriously.",
+      "targetText": "Les visages s'illuminèrent. La photo montrait la classe devant le lycée, un jour de grève générale. Mais au second plan, une silhouette souriait d'un air mystérieux.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Les"
+        },
+        {
+          "index": 1,
+          "text": "visages"
+        },
+        {
+          "index": 2,
+          "text": "illuminèrent",
+          "leadingPunct": "s'",
+          "trailingPunct": "."
+        },
+        {
+          "index": 3,
+          "text": "La"
+        },
+        {
+          "index": 4,
+          "text": "photo"
+        },
+        {
+          "index": 5,
+          "text": "montrait"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "classe"
+        },
+        {
+          "index": 8,
+          "text": "devant"
+        },
+        {
+          "index": 9,
+          "text": "le"
+        },
+        {
+          "index": 10,
+          "text": "lycée",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "jour"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "grève"
+        },
+        {
+          "index": 15,
+          "text": "générale",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Mais"
+        },
+        {
+          "index": 17,
+          "text": "au"
+        },
+        {
+          "index": 18,
+          "text": "second"
+        },
+        {
+          "index": 19,
+          "text": "plan",
+          "trailingPunct": ","
+        },
+        {
+          "index": 20,
+          "text": "une"
+        },
+        {
+          "index": 21,
+          "text": "silhouette"
+        },
+        {
+          "index": 22,
+          "text": "souriait"
+        },
+        {
+          "index": 23,
+          "text": "un",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 24,
+          "text": "air"
+        },
+        {
+          "index": 25,
+          "text": "mystérieux",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "\"Who is this person?\" asked Sophie, squinting. \"I've never seen her.\" An awkward silence settled around the table.",
+      "targetText": "« Qui est cette personne ? » demanda Sophie en plissant les yeux. « Je ne l'ai jamais vue. » Un silence gêné s'installa autour de la table.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Qui",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "est"
+        },
+        {
+          "index": 2,
+          "text": "cette"
+        },
+        {
+          "index": 3,
+          "text": "personne",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 4,
+          "text": "demanda"
+        },
+        {
+          "index": 5,
+          "text": "Sophie"
+        },
+        {
+          "index": 6,
+          "text": "en"
+        },
+        {
+          "index": 7,
+          "text": "plissant"
+        },
+        {
+          "index": 8,
+          "text": "les"
+        },
+        {
+          "index": 9,
+          "text": "yeux",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 11,
+          "text": "ne"
+        },
+        {
+          "index": 12,
+          "text": "ai",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 13,
+          "text": "jamais"
+        },
+        {
+          "index": 14,
+          "text": "vue",
+          "trailingPunct": ". »"
+        },
+        {
+          "index": 15,
+          "text": "Un"
+        },
+        {
+          "index": 16,
+          "text": "silence"
+        },
+        {
+          "index": 17,
+          "text": "gêné"
+        },
+        {
+          "index": 18,
+          "text": "installa",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 19,
+          "text": "autour"
+        },
+        {
+          "index": 20,
+          "text": "de"
+        },
+        {
+          "index": 21,
+          "text": "la"
+        },
+        {
+          "index": 22,
+          "text": "table",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "\"This photo hides a secret,\" Pierre murmured, his gaze fixed on the image. Looks froze. Everyone stared at the photo in silence.",
+      "targetText": "« Ce cliché cache un secret, » murmura Pierre, le regard fixé sur l'image. Les regards se figèrent. Chacun regardait la photo en silence.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ce",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "cliché",
+          "gloss": "the photograph; the snapshot"
+        },
+        {
+          "index": 2,
+          "text": "cache"
+        },
+        {
+          "index": 3,
+          "text": "un"
+        },
+        {
+          "index": 4,
+          "text": "secret",
+          "trailingPunct": ", »",
+          "gloss": "the secret"
+        },
+        {
+          "index": 5,
+          "text": "murmura"
+        },
+        {
+          "index": 6,
+          "text": "Pierre",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "le"
+        },
+        {
+          "index": 8,
+          "text": "regard"
+        },
+        {
+          "index": 9,
+          "text": "fixé"
+        },
+        {
+          "index": 10,
+          "text": "sur"
+        },
+        {
+          "index": 11,
+          "text": "image",
+          "leadingPunct": "l'",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Les"
+        },
+        {
+          "index": 13,
+          "text": "regards"
+        },
+        {
+          "index": 14,
+          "text": "se"
+        },
+        {
+          "index": 15,
+          "text": "figèrent",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Chacun"
+        },
+        {
+          "index": 17,
+          "text": "regardait"
+        },
+        {
+          "index": 18,
+          "text": "la"
+        },
+        {
+          "index": 19,
+          "text": "photo"
+        },
+        {
+          "index": 20,
+          "text": "en"
+        },
+        {
+          "index": 21,
+          "text": "silence",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The café around them kept buzzing, but their table had become an island. No one wanted to be the first to say what they knew or guessed.",
+      "targetText": "Le café autour d'eux continuait à bourdonner, mais leur table était devenue une île. Personne ne voulait être le premier à dire ce qu'il savait ou devinait.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "café"
+        },
+        {
+          "index": 2,
+          "text": "autour"
+        },
+        {
+          "index": 3,
+          "text": "eux",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 4,
+          "text": "continuait"
+        },
+        {
+          "index": 5,
+          "text": "à"
+        },
+        {
+          "index": 6,
+          "text": "bourdonner",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "mais"
+        },
+        {
+          "index": 8,
+          "text": "leur"
+        },
+        {
+          "index": 9,
+          "text": "table"
+        },
+        {
+          "index": 10,
+          "text": "était"
+        },
+        {
+          "index": 11,
+          "text": "devenue"
+        },
+        {
+          "index": 12,
+          "text": "une"
+        },
+        {
+          "index": 13,
+          "text": "île",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Personne"
+        },
+        {
+          "index": 15,
+          "text": "ne"
+        },
+        {
+          "index": 16,
+          "text": "voulait"
+        },
+        {
+          "index": 17,
+          "text": "être"
+        },
+        {
+          "index": 18,
+          "text": "le"
+        },
+        {
+          "index": 19,
+          "text": "premier"
+        },
+        {
+          "index": 20,
+          "text": "à"
+        },
+        {
+          "index": 21,
+          "text": "dire"
+        },
+        {
+          "index": 22,
+          "text": "ce"
+        },
+        {
+          "index": 23,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 24,
+          "text": "savait"
+        },
+        {
+          "index": 25,
+          "text": "ou"
+        },
+        {
+          "index": 26,
+          "text": "devinait",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "“It was Ms. Le Goff, our substitute teacher,” Marcel finally said. “She joined us outside the school to support the strike. The administration dismissed her the next day.”",
+      "targetText": "« C'était Mme Le Goff, notre remplaçante », dit enfin Marcel. « Elle nous avait rejoints devant le lycée pour soutenir la grève. La direction l'a renvoyée le lendemain. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "était",
+          "leadingPunct": "« C'"
+        },
+        {
+          "index": 1,
+          "text": "Mme"
+        },
+        {
+          "index": 2,
+          "text": "Le"
+        },
+        {
+          "index": 3,
+          "text": "Goff",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "notre"
+        },
+        {
+          "index": 5,
+          "text": "remplaçante",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 6,
+          "text": "dit"
+        },
+        {
+          "index": 7,
+          "text": "enfin"
+        },
+        {
+          "index": 8,
+          "text": "Marcel",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Elle",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 10,
+          "text": "nous"
+        },
+        {
+          "index": 11,
+          "text": "avait"
+        },
+        {
+          "index": 12,
+          "text": "rejoints"
+        },
+        {
+          "index": 13,
+          "text": "devant"
+        },
+        {
+          "index": 14,
+          "text": "le"
+        },
+        {
+          "index": 15,
+          "text": "lycée"
+        },
+        {
+          "index": 16,
+          "text": "pour"
+        },
+        {
+          "index": 17,
+          "text": "soutenir"
+        },
+        {
+          "index": 18,
+          "text": "la"
+        },
+        {
+          "index": 19,
+          "text": "grève",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "La"
+        },
+        {
+          "index": 21,
+          "text": "direction"
+        },
+        {
+          "index": 22,
+          "text": "a",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 23,
+          "text": "renvoyée"
+        },
+        {
+          "index": 24,
+          "text": "le"
+        },
+        {
+          "index": 25,
+          "text": "lendemain",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Sophie put the photo back on the table. “And we said nothing to defend her,” she murmured. No one contradicted her.",
+      "targetText": "Sophie reposa la photo sur la table. « Et nous n'avons rien dit pour la défendre », murmura-t-elle. Personne ne la contredit.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sophie"
+        },
+        {
+          "index": 1,
+          "text": "reposa"
+        },
+        {
+          "index": 2,
+          "text": "la"
+        },
+        {
+          "index": 3,
+          "text": "photo"
+        },
+        {
+          "index": 4,
+          "text": "sur"
+        },
+        {
+          "index": 5,
+          "text": "la"
+        },
+        {
+          "index": 6,
+          "text": "table",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Et",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 8,
+          "text": "nous"
+        },
+        {
+          "index": 9,
+          "text": "avons",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 10,
+          "text": "rien"
+        },
+        {
+          "index": 11,
+          "text": "dit"
+        },
+        {
+          "index": 12,
+          "text": "pour"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "défendre",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 15,
+          "text": "murmura-t-elle",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Personne"
+        },
+        {
+          "index": 17,
+          "text": "ne"
+        },
+        {
+          "index": 18,
+          "text": "la"
+        },
+        {
+          "index": 19,
+          "text": "contredit",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "The café owner brought a round of kouign-amann. The conversation resumed, but lower, as if the weight of unspoken years pressed on their shoulders.",
+      "targetText": "Le patron du café apporta une tournée de kouign-amann. La conversation reprit, mais plus basse, comme si le poids des années non dites pesait sur leurs épaules.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "patron"
+        },
+        {
+          "index": 2,
+          "text": "du"
+        },
+        {
+          "index": 3,
+          "text": "café"
+        },
+        {
+          "index": 4,
+          "text": "apporta"
+        },
+        {
+          "index": 5,
+          "text": "une"
+        },
+        {
+          "index": 6,
+          "text": "tournée"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "kouign-amann",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "La"
+        },
+        {
+          "index": 10,
+          "text": "conversation"
+        },
+        {
+          "index": 11,
+          "text": "reprit",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "mais"
+        },
+        {
+          "index": 13,
+          "text": "plus"
+        },
+        {
+          "index": 14,
+          "text": "basse",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "comme"
+        },
+        {
+          "index": 16,
+          "text": "si"
+        },
+        {
+          "index": 17,
+          "text": "le"
+        },
+        {
+          "index": 18,
+          "text": "poids"
+        },
+        {
+          "index": 19,
+          "text": "des"
+        },
+        {
+          "index": 20,
+          "text": "années"
+        },
+        {
+          "index": 21,
+          "text": "non"
+        },
+        {
+          "index": 22,
+          "text": "dites"
+        },
+        {
+          "index": 23,
+          "text": "pesait"
+        },
+        {
+          "index": 24,
+          "text": "sur"
+        },
+        {
+          "index": 25,
+          "text": "leurs"
+        },
+        {
+          "index": 26,
+          "text": "épaules",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "As he left, Pierre slipped the photo into his pocket. The next day, he would look for Ms. Le Goff. Some memories, he understood, should not stay buried but finally be told.",
+      "targetText": "En partant, Pierre glissa la photo dans sa poche. Le lendemain, il chercherait Mme Le Goff. Certains souvenirs, comprit-il, ne demandent pas à rester enfouis, mais à être enfin racontés.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "partant",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "Pierre"
+        },
+        {
+          "index": 3,
+          "text": "glissa"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "photo"
+        },
+        {
+          "index": 6,
+          "text": "dans"
+        },
+        {
+          "index": 7,
+          "text": "sa"
+        },
+        {
+          "index": 8,
+          "text": "poche",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Le"
+        },
+        {
+          "index": 10,
+          "text": "lendemain",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "il"
+        },
+        {
+          "index": 12,
+          "text": "chercherait"
+        },
+        {
+          "index": 13,
+          "text": "Mme"
+        },
+        {
+          "index": 14,
+          "text": "Le"
+        },
+        {
+          "index": 15,
+          "text": "Goff",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Certains"
+        },
+        {
+          "index": 17,
+          "text": "souvenirs",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "comprit-il",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "ne"
+        },
+        {
+          "index": 20,
+          "text": "demandent"
+        },
+        {
+          "index": 21,
+          "text": "pas"
+        },
+        {
+          "index": 22,
+          "text": "à"
+        },
+        {
+          "index": 23,
+          "text": "rester"
+        },
+        {
+          "index": 24,
+          "text": "enfouis",
+          "trailingPunct": ","
+        },
+        {
+          "index": 25,
+          "text": "mais"
+        },
+        {
+          "index": 26,
+          "text": "à"
+        },
+        {
+          "index": 27,
+          "text": "être"
+        },
+        {
+          "index": 28,
+          "text": "enfin"
+        },
+        {
+          "index": 29,
+          "text": "racontés",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 271,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/la-reunion-des-anciens"
+  },
+  "summary": "At a class reunion in Brittany, an old photograph forces former classmates to confront a silence they have carried for twenty years.",
+  "readingMinutes": 2,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

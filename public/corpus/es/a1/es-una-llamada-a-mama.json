@@ -1,0 +1,519 @@
+{
+  "id": "es-una-llamada-a-mama",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Una llamada a mamá",
+  "sourceTitle": "Una llamada a mamá",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Marcos steps out of the subway, exhausted, and the fresh air gives him a bit of energy.",
+      "targetText": "Marcos sale del metro, agotado, y el aire fresco le da un poco de energía.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marcos"
+        },
+        {
+          "index": 1,
+          "text": "sale"
+        },
+        {
+          "index": 2,
+          "text": "del"
+        },
+        {
+          "index": 3,
+          "text": "metro",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "agotado",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "y"
+        },
+        {
+          "index": 6,
+          "text": "el"
+        },
+        {
+          "index": 7,
+          "text": "aire"
+        },
+        {
+          "index": 8,
+          "text": "fresco"
+        },
+        {
+          "index": 9,
+          "text": "le"
+        },
+        {
+          "index": 10,
+          "text": "da"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "poco"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "energía",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Before dinner, he dials his mom’s number.",
+      "targetText": "Antes de cenar, marca el número de su mamá.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Antes"
+        },
+        {
+          "index": 1,
+          "text": "de"
+        },
+        {
+          "index": 2,
+          "text": "cenar",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "marca"
+        },
+        {
+          "index": 4,
+          "text": "el"
+        },
+        {
+          "index": 5,
+          "text": "número"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "su"
+        },
+        {
+          "index": 8,
+          "text": "mamá",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "She answers quickly because a pot of water is boiling in the kitchen.",
+      "targetText": "Ella contesta rápido porque en la cocina hay una olla con agua hirviendo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ella"
+        },
+        {
+          "index": 1,
+          "text": "contesta"
+        },
+        {
+          "index": 2,
+          "text": "rápido"
+        },
+        {
+          "index": 3,
+          "text": "porque"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "la"
+        },
+        {
+          "index": 6,
+          "text": "cocina"
+        },
+        {
+          "index": 7,
+          "text": "hay"
+        },
+        {
+          "index": 8,
+          "text": "una"
+        },
+        {
+          "index": 9,
+          "text": "olla"
+        },
+        {
+          "index": 10,
+          "text": "con"
+        },
+        {
+          "index": 11,
+          "text": "agua"
+        },
+        {
+          "index": 12,
+          "text": "hirviendo",
+          "trailingPunct": ".",
+          "gloss": "boiling"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "“Have you eaten dinner yet, son?” she asks warmly.",
+      "targetText": "«¿Ya cenaste, hijo?», pregunta con cariño.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ya",
+          "leadingPunct": "«¿"
+        },
+        {
+          "index": 1,
+          "text": "cenaste",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "hijo",
+          "trailingPunct": "?»,"
+        },
+        {
+          "index": 3,
+          "text": "pregunta"
+        },
+        {
+          "index": 4,
+          "text": "con"
+        },
+        {
+          "index": 5,
+          "text": "cariño",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Marcos says he has not and needs to rest for a few minutes before cooking.",
+      "targetText": "Marcos responde que no y que necesita descansar unos minutos antes de cocinar.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marcos"
+        },
+        {
+          "index": 1,
+          "text": "responde"
+        },
+        {
+          "index": 2,
+          "text": "que"
+        },
+        {
+          "index": 3,
+          "text": "no"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "que"
+        },
+        {
+          "index": 6,
+          "text": "necesita"
+        },
+        {
+          "index": 7,
+          "text": "descansar"
+        },
+        {
+          "index": 8,
+          "text": "unos"
+        },
+        {
+          "index": 9,
+          "text": "minutos"
+        },
+        {
+          "index": 10,
+          "text": "antes"
+        },
+        {
+          "index": 11,
+          "text": "de"
+        },
+        {
+          "index": 12,
+          "text": "cocinar",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "His mother reminds him to hang his coat near the balcony and close the refrigerator door properly.",
+      "targetText": "Su madre le recuerda colgar el abrigo cerca del balcón y cerrar bien la puerta del frigorífico.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Su"
+        },
+        {
+          "index": 1,
+          "text": "madre"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "recuerda"
+        },
+        {
+          "index": 4,
+          "text": "colgar"
+        },
+        {
+          "index": 5,
+          "text": "el"
+        },
+        {
+          "index": 6,
+          "text": "abrigo"
+        },
+        {
+          "index": 7,
+          "text": "cerca"
+        },
+        {
+          "index": 8,
+          "text": "del"
+        },
+        {
+          "index": 9,
+          "text": "balcón"
+        },
+        {
+          "index": 10,
+          "text": "y"
+        },
+        {
+          "index": 11,
+          "text": "cerrar"
+        },
+        {
+          "index": 12,
+          "text": "bien"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "puerta"
+        },
+        {
+          "index": 15,
+          "text": "del"
+        },
+        {
+          "index": 16,
+          "text": "frigorífico",
+          "trailingPunct": ".",
+          "gloss": "refrigerator"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "“And don't forget to call me tomorrow,” she adds, pretending to sound serious.",
+      "targetText": "«Y no olvides llamarme mañana», añade ella, jugando a ponerse seria.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Y",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "no"
+        },
+        {
+          "index": 2,
+          "text": "olvides"
+        },
+        {
+          "index": 3,
+          "text": "llamarme"
+        },
+        {
+          "index": 4,
+          "text": "mañana",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 5,
+          "text": "añade"
+        },
+        {
+          "index": 6,
+          "text": "ella",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "jugando",
+          "gloss": "joking / playing along"
+        },
+        {
+          "index": 8,
+          "text": "a"
+        },
+        {
+          "index": 9,
+          "text": "ponerse"
+        },
+        {
+          "index": 10,
+          "text": "seria",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Marcos smiles: the conversation is short, but his mother's affection makes an ordinary day better.",
+      "targetText": "Marcos sonríe: la conversación es corta, pero el cariño de su madre hace mejor un día cotidiano.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marcos"
+        },
+        {
+          "index": 1,
+          "text": "sonríe",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 2,
+          "text": "la"
+        },
+        {
+          "index": 3,
+          "text": "conversación"
+        },
+        {
+          "index": 4,
+          "text": "es"
+        },
+        {
+          "index": 5,
+          "text": "corta",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "pero"
+        },
+        {
+          "index": 7,
+          "text": "el"
+        },
+        {
+          "index": 8,
+          "text": "cariño"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "su"
+        },
+        {
+          "index": 11,
+          "text": "madre"
+        },
+        {
+          "index": 12,
+          "text": "hace"
+        },
+        {
+          "index": 13,
+          "text": "mejor"
+        },
+        {
+          "index": 14,
+          "text": "un"
+        },
+        {
+          "index": 15,
+          "text": "día"
+        },
+        {
+          "index": 16,
+          "text": "cotidiano",
+          "trailingPunct": ".",
+          "gloss": "everyday; daily"
+        }
+      ]
+    }
+  ],
+  "wordCount": 101,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a1-stories/una-llamada-a-mama"
+  },
+  "summary": "After a tiring day, a short call from his mother gives Marcos the energy to make dinner.",
+  "readingMinutes": 2,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

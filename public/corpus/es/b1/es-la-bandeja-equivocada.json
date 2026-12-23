@@ -1,0 +1,890 @@
+{
+  "id": "es-la-bandeja-equivocada",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "La bandeja equivocada",
+  "sourceTitle": "La bandeja equivocada",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "At eight thirty, Lucía walked into the corner bakery-café, where the window display gleamed with chocolate pastries and warm loaves.",
+      "targetText": "A las ocho y media, Lucía entró en la cafetería-panadería de la esquina, donde el escaparate brillaba con napolitanas de chocolate y barras calientes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "A"
+        },
+        {
+          "index": 1,
+          "text": "las"
+        },
+        {
+          "index": 2,
+          "text": "ocho"
+        },
+        {
+          "index": 3,
+          "text": "y"
+        },
+        {
+          "index": 4,
+          "text": "media",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "Lucía"
+        },
+        {
+          "index": 6,
+          "text": "entró"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "la"
+        },
+        {
+          "index": 9,
+          "text": "cafetería-panadería",
+          "gloss": "bakery-café"
+        },
+        {
+          "index": 10,
+          "text": "de"
+        },
+        {
+          "index": 11,
+          "text": "la"
+        },
+        {
+          "index": 12,
+          "text": "esquina",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "donde"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "escaparate",
+          "gloss": "window display"
+        },
+        {
+          "index": 16,
+          "text": "brillaba"
+        },
+        {
+          "index": 17,
+          "text": "con"
+        },
+        {
+          "index": 18,
+          "text": "napolitanas"
+        },
+        {
+          "index": 19,
+          "text": "de"
+        },
+        {
+          "index": 20,
+          "text": "chocolate"
+        },
+        {
+          "index": 21,
+          "text": "y"
+        },
+        {
+          "index": 22,
+          "text": "barras"
+        },
+        {
+          "index": 23,
+          "text": "calientes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "She ordered two coffees with milk and a tray of mini croissants for the studio meeting; she paid for it by card and waited by the counter.",
+      "targetText": "Pidió dos cafés con leche y una bandeja de mini cruasanes para la reunión del estudio; la pagó con tarjeta y se quedó esperando junto a la barra.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pidió"
+        },
+        {
+          "index": 1,
+          "text": "dos"
+        },
+        {
+          "index": 2,
+          "text": "cafés"
+        },
+        {
+          "index": 3,
+          "text": "con"
+        },
+        {
+          "index": 4,
+          "text": "leche"
+        },
+        {
+          "index": 5,
+          "text": "y"
+        },
+        {
+          "index": 6,
+          "text": "una"
+        },
+        {
+          "index": 7,
+          "text": "bandeja",
+          "gloss": "tray"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "mini"
+        },
+        {
+          "index": 10,
+          "text": "cruasanes"
+        },
+        {
+          "index": 11,
+          "text": "para"
+        },
+        {
+          "index": 12,
+          "text": "la"
+        },
+        {
+          "index": 13,
+          "text": "reunión"
+        },
+        {
+          "index": 14,
+          "text": "del"
+        },
+        {
+          "index": 15,
+          "text": "estudio",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 16,
+          "text": "la"
+        },
+        {
+          "index": 17,
+          "text": "pagó",
+          "gloss": "she paid for it"
+        },
+        {
+          "index": 18,
+          "text": "con"
+        },
+        {
+          "index": 19,
+          "text": "tarjeta"
+        },
+        {
+          "index": 20,
+          "text": "y"
+        },
+        {
+          "index": 21,
+          "text": "se"
+        },
+        {
+          "index": 22,
+          "text": "quedó"
+        },
+        {
+          "index": 23,
+          "text": "esperando"
+        },
+        {
+          "index": 24,
+          "text": "junto"
+        },
+        {
+          "index": 25,
+          "text": "a"
+        },
+        {
+          "index": 26,
+          "text": "la"
+        },
+        {
+          "index": 27,
+          "text": "barra",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "When Clara, the new waitress, came out with the tray, a man in a hurry took it, thinking it was his.",
+      "targetText": "Cuando salió Clara, la camarera nueva, con la bandeja, un hombre con prisa la tomó pensando que era suya.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cuando"
+        },
+        {
+          "index": 1,
+          "text": "salió"
+        },
+        {
+          "index": 2,
+          "text": "Clara",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "camarera"
+        },
+        {
+          "index": 5,
+          "text": "nueva",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "con"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "bandeja",
+          "trailingPunct": ",",
+          "gloss": "tray"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "hombre"
+        },
+        {
+          "index": 11,
+          "text": "con"
+        },
+        {
+          "index": 12,
+          "text": "prisa"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "tomó"
+        },
+        {
+          "index": 15,
+          "text": "pensando"
+        },
+        {
+          "index": 16,
+          "text": "que"
+        },
+        {
+          "index": 17,
+          "text": "era"
+        },
+        {
+          "index": 18,
+          "text": "suya",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Lucía looked at the receipt among the napkins and asked gently, “Sorry, Clara, did you put it aside for me behind the coffee machine?”",
+      "targetText": "Lucía miró el recibo entre las servilletas y preguntó con cuidado: “Perdona, Clara, ¿me lo guardaste detrás de la cafetera?”",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lucía"
+        },
+        {
+          "index": 1,
+          "text": "miró"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "recibo",
+          "gloss": "receipt"
+        },
+        {
+          "index": 4,
+          "text": "entre"
+        },
+        {
+          "index": 5,
+          "text": "las"
+        },
+        {
+          "index": 6,
+          "text": "servilletas"
+        },
+        {
+          "index": 7,
+          "text": "y"
+        },
+        {
+          "index": 8,
+          "text": "preguntó"
+        },
+        {
+          "index": 9,
+          "text": "con"
+        },
+        {
+          "index": 10,
+          "text": "cuidado",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 11,
+          "text": "Perdona",
+          "leadingPunct": "“",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "Clara",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "me",
+          "leadingPunct": "¿"
+        },
+        {
+          "index": 14,
+          "text": "lo"
+        },
+        {
+          "index": 15,
+          "text": "guardaste"
+        },
+        {
+          "index": 16,
+          "text": "detrás"
+        },
+        {
+          "index": 17,
+          "text": "de"
+        },
+        {
+          "index": 18,
+          "text": "la"
+        },
+        {
+          "index": 19,
+          "text": "cafetera",
+          "trailingPunct": "?”"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Clara went pale when she saw the empty table. “No, I’m sorry, I gave it to the man in the blue coat.”",
+      "targetText": "Clara se quedó pálida al ver la mesa vacía: “No, lo siento, se la di al señor del abrigo azul”.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Clara"
+        },
+        {
+          "index": 1,
+          "text": "se"
+        },
+        {
+          "index": 2,
+          "text": "quedó"
+        },
+        {
+          "index": 3,
+          "text": "pálida"
+        },
+        {
+          "index": 4,
+          "text": "al"
+        },
+        {
+          "index": 5,
+          "text": "ver"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "mesa"
+        },
+        {
+          "index": 8,
+          "text": "vacía",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 9,
+          "text": "No",
+          "leadingPunct": "“",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "lo"
+        },
+        {
+          "index": 11,
+          "text": "siento",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "se"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "di"
+        },
+        {
+          "index": 15,
+          "text": "al"
+        },
+        {
+          "index": 16,
+          "text": "señor"
+        },
+        {
+          "index": 17,
+          "text": "del"
+        },
+        {
+          "index": 18,
+          "text": "abrigo"
+        },
+        {
+          "index": 19,
+          "text": "azul",
+          "trailingPunct": "”."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Lucía hesitated between demanding another free tray or waiting fifteen minutes for more to be baked, because they were already waiting for her at the studio.",
+      "targetText": "Lucía dudó entre exigir otra bandeja gratis o esperar quince minutos a que hornearan más, porque en el estudio ya la esperaban.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lucía"
+        },
+        {
+          "index": 1,
+          "text": "dudó"
+        },
+        {
+          "index": 2,
+          "text": "entre"
+        },
+        {
+          "index": 3,
+          "text": "exigir"
+        },
+        {
+          "index": 4,
+          "text": "otra"
+        },
+        {
+          "index": 5,
+          "text": "bandeja",
+          "gloss": "tray"
+        },
+        {
+          "index": 6,
+          "text": "gratis"
+        },
+        {
+          "index": 7,
+          "text": "o"
+        },
+        {
+          "index": 8,
+          "text": "esperar"
+        },
+        {
+          "index": 9,
+          "text": "quince"
+        },
+        {
+          "index": 10,
+          "text": "minutos"
+        },
+        {
+          "index": 11,
+          "text": "a"
+        },
+        {
+          "index": 12,
+          "text": "que"
+        },
+        {
+          "index": 13,
+          "text": "hornearan"
+        },
+        {
+          "index": 14,
+          "text": "más",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "porque"
+        },
+        {
+          "index": 16,
+          "text": "en"
+        },
+        {
+          "index": 17,
+          "text": "el"
+        },
+        {
+          "index": 18,
+          "text": "estudio"
+        },
+        {
+          "index": 19,
+          "text": "ya"
+        },
+        {
+          "index": 20,
+          "text": "la"
+        },
+        {
+          "index": 21,
+          "text": "esperaban",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The owner, who had heard everything, said, “The mistake was ours; we’ll make them now, and the coffees are on us.”",
+      "targetText": "El dueño, que había oído todo, dijo: “La equivocación fue nuestra; los hacemos ahora y te invitamos a los cafés”.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "dueño",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "que"
+        },
+        {
+          "index": 3,
+          "text": "había"
+        },
+        {
+          "index": 4,
+          "text": "oído"
+        },
+        {
+          "index": 5,
+          "text": "todo",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "La",
+          "leadingPunct": "“"
+        },
+        {
+          "index": 8,
+          "text": "equivocación",
+          "gloss": "mistake"
+        },
+        {
+          "index": 9,
+          "text": "fue"
+        },
+        {
+          "index": 10,
+          "text": "nuestra",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 11,
+          "text": "los"
+        },
+        {
+          "index": 12,
+          "text": "hacemos",
+          "gloss": "we’ll make them"
+        },
+        {
+          "index": 13,
+          "text": "ahora"
+        },
+        {
+          "index": 14,
+          "text": "y"
+        },
+        {
+          "index": 15,
+          "text": "te"
+        },
+        {
+          "index": 16,
+          "text": "invitamos"
+        },
+        {
+          "index": 17,
+          "text": "a"
+        },
+        {
+          "index": 18,
+          "text": "los"
+        },
+        {
+          "index": 19,
+          "text": "cafés",
+          "trailingPunct": "”."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Lucía accepted on one condition: if the confused customer came back, they wouldn’t embarrass him in front of everyone. Ten minutes later, the man came back with the box almost full and said, “I grabbed them without looking; I’m really sorry.”",
+      "targetText": "Lucía aceptó con una condición: si volvía el cliente confundido, no lo avergonzarían delante de todos. Diez minutos después, el hombre volvió con la caja casi llena y dijo: “Los cogí sin mirar; mil disculpas”.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lucía"
+        },
+        {
+          "index": 1,
+          "text": "aceptó"
+        },
+        {
+          "index": 2,
+          "text": "con"
+        },
+        {
+          "index": 3,
+          "text": "una"
+        },
+        {
+          "index": 4,
+          "text": "condición",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 5,
+          "text": "si"
+        },
+        {
+          "index": 6,
+          "text": "volvía"
+        },
+        {
+          "index": 7,
+          "text": "el"
+        },
+        {
+          "index": 8,
+          "text": "cliente"
+        },
+        {
+          "index": 9,
+          "text": "confundido",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "no"
+        },
+        {
+          "index": 11,
+          "text": "lo"
+        },
+        {
+          "index": 12,
+          "text": "avergonzarían"
+        },
+        {
+          "index": 13,
+          "text": "delante"
+        },
+        {
+          "index": 14,
+          "text": "de"
+        },
+        {
+          "index": 15,
+          "text": "todos",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Diez"
+        },
+        {
+          "index": 17,
+          "text": "minutos"
+        },
+        {
+          "index": 18,
+          "text": "después",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "el"
+        },
+        {
+          "index": 20,
+          "text": "hombre"
+        },
+        {
+          "index": 21,
+          "text": "volvió"
+        },
+        {
+          "index": 22,
+          "text": "con"
+        },
+        {
+          "index": 23,
+          "text": "la"
+        },
+        {
+          "index": 24,
+          "text": "caja"
+        },
+        {
+          "index": 25,
+          "text": "casi"
+        },
+        {
+          "index": 26,
+          "text": "llena"
+        },
+        {
+          "index": 27,
+          "text": "y"
+        },
+        {
+          "index": 28,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 29,
+          "text": "Los",
+          "leadingPunct": "“"
+        },
+        {
+          "index": 30,
+          "text": "cogí",
+          "gloss": "I took them"
+        },
+        {
+          "index": 31,
+          "text": "sin"
+        },
+        {
+          "index": 32,
+          "text": "mirar",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 33,
+          "text": "mil"
+        },
+        {
+          "index": 34,
+          "text": "disculpas",
+          "trailingPunct": "”."
+        }
+      ]
+    }
+  ],
+  "wordCount": 188,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-bandeja-equivocada"
+  },
+  "summary": "At a Granada bakery-café, Lucía’s pastry order disappears just before an important studio meeting.",
+  "readingMinutes": 2,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

@@ -1,0 +1,3278 @@
+{
+  "id": "ar-gasp-0262-magozwe",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B2",
+  "title": "ماقزوي",
+  "sourceTitle": "Magozwe",
+  "summary": "In the busy city of Nairobi, far away from a caring life at home, lived a group of homeless boys. They welcomed each day just as it came. On one morning, the boys were packing their mats after sleeping on cold pavements. To chase away the cold they lit a fire with rubbish. Among the group of boys was Magozwe. He was the youngest.",
+  "readingMinutes": 6,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "In the busy city of Nairobi, far away from a caring life at home, lived a group of homeless boys. They welcomed each day just as it came. On one morning, the boys were packing their mats after sleeping on cold pavements. To chase away the cold they lit a fire with rubbish. Among the group of boys was Magozwe. He was the youngest.",
+      "targetText": "في مدينة نيروبي الصاخبة، بعيداً عن الحياة العائلية ودفئها، يعيش مجموعة من الصبيان بدون مأوى. كانوا يستقبلون كل يوم كما يأتي، لا أمل لهم فيه. وفي صباح أحد الأيام، أخذ الأطفال يحزمون حصائرهم بعد النوم على الأرصفة الباردة، ثم أشعلوا ناراً مما وجدوه من قمامة لمقاومة البرد. كان ماقزوي أحد هؤلاء الصبيان وكان أصغرهم سناً.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "مدينة"
+        },
+        {
+          "index": 2,
+          "text": "نيروبي"
+        },
+        {
+          "index": 3,
+          "text": "الصاخبة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "بعيدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 5,
+          "text": "عن"
+        },
+        {
+          "index": 6,
+          "text": "الحياة"
+        },
+        {
+          "index": 7,
+          "text": "العائلية"
+        },
+        {
+          "index": 8,
+          "text": "ودفئها",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 9,
+          "text": "يعيش"
+        },
+        {
+          "index": 10,
+          "text": "مجموعة"
+        },
+        {
+          "index": 11,
+          "text": "من"
+        },
+        {
+          "index": 12,
+          "text": "الصبيان"
+        },
+        {
+          "index": 13,
+          "text": "بدون"
+        },
+        {
+          "index": 14,
+          "text": "مأوى",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "كانوا"
+        },
+        {
+          "index": 16,
+          "text": "يستقبلون"
+        },
+        {
+          "index": 17,
+          "text": "كل"
+        },
+        {
+          "index": 18,
+          "text": "يوم"
+        },
+        {
+          "index": 19,
+          "text": "كما"
+        },
+        {
+          "index": 20,
+          "text": "يأتي",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 21,
+          "text": "لا"
+        },
+        {
+          "index": 22,
+          "text": "أمل"
+        },
+        {
+          "index": 23,
+          "text": "لهم"
+        },
+        {
+          "index": 24,
+          "text": "فيه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "وفي"
+        },
+        {
+          "index": 26,
+          "text": "صباح"
+        },
+        {
+          "index": 27,
+          "text": "أحد"
+        },
+        {
+          "index": 28,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 29,
+          "text": "أخذ"
+        },
+        {
+          "index": 30,
+          "text": "الأطفال"
+        },
+        {
+          "index": 31,
+          "text": "يحزمون"
+        },
+        {
+          "index": 32,
+          "text": "حصائرهم"
+        },
+        {
+          "index": 33,
+          "text": "بعد"
+        },
+        {
+          "index": 34,
+          "text": "النوم"
+        },
+        {
+          "index": 35,
+          "text": "على"
+        },
+        {
+          "index": 36,
+          "text": "الأرصفة"
+        },
+        {
+          "index": 37,
+          "text": "الباردة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 38,
+          "text": "ثم"
+        },
+        {
+          "index": 39,
+          "text": "أشعلوا"
+        },
+        {
+          "index": 40,
+          "text": "نارا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 41,
+          "text": "مما"
+        },
+        {
+          "index": 42,
+          "text": "وجدوه"
+        },
+        {
+          "index": 43,
+          "text": "من"
+        },
+        {
+          "index": 44,
+          "text": "قمامة"
+        },
+        {
+          "index": 45,
+          "text": "لمقاومة"
+        },
+        {
+          "index": 46,
+          "text": "البرد",
+          "trailingPunct": "."
+        },
+        {
+          "index": 47,
+          "text": "كان"
+        },
+        {
+          "index": 48,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 49,
+          "text": "أحد"
+        },
+        {
+          "index": 50,
+          "text": "هؤلاء"
+        },
+        {
+          "index": 51,
+          "text": "الصبيان"
+        },
+        {
+          "index": 52,
+          "text": "وكان"
+        },
+        {
+          "index": 53,
+          "text": "أصغرهم"
+        },
+        {
+          "index": 54,
+          "text": "سنا",
+          "trailingPunct": "ً."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "When Magozwe's parents died, he was only five years old. He went to live with his uncle. This man did not care about the child. He did not give Magozwe enough food. He made the boy do a lot of hard work.",
+      "targetText": "كان ماقزوي يبلغ من العمر خمس سنوات عندما توفي والداه، فانتقل للعيش مع خاله. لكن هذا الرجل لم يكترث بالطفل ولم يوفر له القدر الكافي من الطعام كما كان يجبره على القيام بأعمال شاقة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 2,
+          "text": "يبلغ"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "العمر"
+        },
+        {
+          "index": 5,
+          "text": "خمس"
+        },
+        {
+          "index": 6,
+          "text": "سنوات"
+        },
+        {
+          "index": 7,
+          "text": "عندما"
+        },
+        {
+          "index": 8,
+          "text": "توفي"
+        },
+        {
+          "index": 9,
+          "text": "والداه",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 10,
+          "text": "فانتقل"
+        },
+        {
+          "index": 11,
+          "text": "للعيش"
+        },
+        {
+          "index": 12,
+          "text": "مع"
+        },
+        {
+          "index": 13,
+          "text": "خاله",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "لكن"
+        },
+        {
+          "index": 15,
+          "text": "هذا"
+        },
+        {
+          "index": 16,
+          "text": "الرجل"
+        },
+        {
+          "index": 17,
+          "text": "لم"
+        },
+        {
+          "index": 18,
+          "text": "يكترث"
+        },
+        {
+          "index": 19,
+          "text": "بالطفل"
+        },
+        {
+          "index": 20,
+          "text": "ولم"
+        },
+        {
+          "index": 21,
+          "text": "يوفر"
+        },
+        {
+          "index": 22,
+          "text": "له"
+        },
+        {
+          "index": 23,
+          "text": "القدر"
+        },
+        {
+          "index": 24,
+          "text": "الكافي"
+        },
+        {
+          "index": 25,
+          "text": "من"
+        },
+        {
+          "index": 26,
+          "text": "الطعام"
+        },
+        {
+          "index": 27,
+          "text": "كما"
+        },
+        {
+          "index": 28,
+          "text": "كان"
+        },
+        {
+          "index": 29,
+          "text": "يجبره"
+        },
+        {
+          "index": 30,
+          "text": "على"
+        },
+        {
+          "index": 31,
+          "text": "القيام"
+        },
+        {
+          "index": 32,
+          "text": "بأعمال"
+        },
+        {
+          "index": 33,
+          "text": "شاقة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "If Magozwe complained or questioned, his uncle beat him. When Magozwe asked if he could go to school, his uncle beat him and said, \"You're too stupid to learn anything.\" After three years of this treatment Magozwe ran away from his uncle. He started living on the street.",
+      "targetText": "وكان أيضاً يضربه كلما استفسر ماقزوي عن أمر أو تذمر من كثرة العمل. وعندما طلب ماقزوي من خاله أن يسمح له بالذهاب إلى المدرسة ضربه من جديد قائلا: \"أنت غبي جدا ولن تتعلم أي شيء\". وبعد ثلاث سنوات من هذه المعاملة القاسية، هرب ماقزوي من خاله وبدأ يعيش في الشارع.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وكان"
+        },
+        {
+          "index": 1,
+          "text": "أيضا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 2,
+          "text": "يضربه"
+        },
+        {
+          "index": 3,
+          "text": "كلما"
+        },
+        {
+          "index": 4,
+          "text": "استفسر"
+        },
+        {
+          "index": 5,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 6,
+          "text": "عن"
+        },
+        {
+          "index": 7,
+          "text": "أمر"
+        },
+        {
+          "index": 8,
+          "text": "أو"
+        },
+        {
+          "index": 9,
+          "text": "تذمر"
+        },
+        {
+          "index": 10,
+          "text": "من"
+        },
+        {
+          "index": 11,
+          "text": "كثرة"
+        },
+        {
+          "index": 12,
+          "text": "العمل",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "وعندما"
+        },
+        {
+          "index": 14,
+          "text": "طلب"
+        },
+        {
+          "index": 15,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 16,
+          "text": "من"
+        },
+        {
+          "index": 17,
+          "text": "خاله"
+        },
+        {
+          "index": 18,
+          "text": "أن"
+        },
+        {
+          "index": 19,
+          "text": "يسمح"
+        },
+        {
+          "index": 20,
+          "text": "له"
+        },
+        {
+          "index": 21,
+          "text": "بالذهاب"
+        },
+        {
+          "index": 22,
+          "text": "إلى"
+        },
+        {
+          "index": 23,
+          "text": "المدرسة"
+        },
+        {
+          "index": 24,
+          "text": "ضربه"
+        },
+        {
+          "index": 25,
+          "text": "من"
+        },
+        {
+          "index": 26,
+          "text": "جديد"
+        },
+        {
+          "index": 27,
+          "text": "قائلا",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 28,
+          "text": "أنت",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 29,
+          "text": "غبي"
+        },
+        {
+          "index": 30,
+          "text": "جدا"
+        },
+        {
+          "index": 31,
+          "text": "ولن"
+        },
+        {
+          "index": 32,
+          "text": "تتعلم"
+        },
+        {
+          "index": 33,
+          "text": "أي"
+        },
+        {
+          "index": 34,
+          "text": "شيء",
+          "trailingPunct": "\"."
+        },
+        {
+          "index": 35,
+          "text": "وبعد"
+        },
+        {
+          "index": 36,
+          "text": "ثلاث"
+        },
+        {
+          "index": 37,
+          "text": "سنوات"
+        },
+        {
+          "index": 38,
+          "text": "من"
+        },
+        {
+          "index": 39,
+          "text": "هذه"
+        },
+        {
+          "index": 40,
+          "text": "المعاملة"
+        },
+        {
+          "index": 41,
+          "text": "القاسية",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 42,
+          "text": "هرب"
+        },
+        {
+          "index": 43,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 44,
+          "text": "من"
+        },
+        {
+          "index": 45,
+          "text": "خاله"
+        },
+        {
+          "index": 46,
+          "text": "وبدأ"
+        },
+        {
+          "index": 47,
+          "text": "يعيش"
+        },
+        {
+          "index": 48,
+          "text": "في"
+        },
+        {
+          "index": 49,
+          "text": "الشارع",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Street life was difficult and most of the boys struggled daily just to get food. Sometimes they were arrested, sometimes they were beaten. When they were sick, there was no one to help. The group depended on the little money they got from begging, and from selling plastics and other recycling. Life was even more difficult because of fights with rival groups who wanted control of parts of the city.",
+      "targetText": "كانت الحياة في الشارع صعبة وكان أغلب الأطفال يعانون يومياً من أجل لقمة العيش. فكانت الشرطة تلقي عليهم القبض أحياناً، وأحياناً أخرى كانوا يتعرضون للضرب. وكانوا إذا ما مرضوا لا يجدون من يقدم لهم يد المساعدة. كانت مجموعة الأطفال تعتمد على النزر القليل من المال الذي كانوا يحصلون عليه من التسول ومن بيع البلاستيك ومواد أخرى مما تقع إعادة تدويره. كانت الحياة تزداد صعوبة خاصة بسبب المعارك التي تحدث بين جماعات الأطفال المتنافسة من أجل السيطرة على أحياء المدينة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كانت"
+        },
+        {
+          "index": 1,
+          "text": "الحياة"
+        },
+        {
+          "index": 2,
+          "text": "في"
+        },
+        {
+          "index": 3,
+          "text": "الشارع"
+        },
+        {
+          "index": 4,
+          "text": "صعبة"
+        },
+        {
+          "index": 5,
+          "text": "وكان"
+        },
+        {
+          "index": 6,
+          "text": "أغلب"
+        },
+        {
+          "index": 7,
+          "text": "الأطفال"
+        },
+        {
+          "index": 8,
+          "text": "يعانون"
+        },
+        {
+          "index": 9,
+          "text": "يوميا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 10,
+          "text": "من"
+        },
+        {
+          "index": 11,
+          "text": "أجل"
+        },
+        {
+          "index": 12,
+          "text": "لقمة"
+        },
+        {
+          "index": 13,
+          "text": "العيش",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "فكانت"
+        },
+        {
+          "index": 15,
+          "text": "الشرطة"
+        },
+        {
+          "index": 16,
+          "text": "تلقي"
+        },
+        {
+          "index": 17,
+          "text": "عليهم"
+        },
+        {
+          "index": 18,
+          "text": "القبض"
+        },
+        {
+          "index": 19,
+          "text": "أحيانا",
+          "trailingPunct": "ً،"
+        },
+        {
+          "index": 20,
+          "text": "وأحيانا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 21,
+          "text": "أخرى"
+        },
+        {
+          "index": 22,
+          "text": "كانوا"
+        },
+        {
+          "index": 23,
+          "text": "يتعرضون"
+        },
+        {
+          "index": 24,
+          "text": "للضرب",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "وكانوا"
+        },
+        {
+          "index": 26,
+          "text": "إذا"
+        },
+        {
+          "index": 27,
+          "text": "ما"
+        },
+        {
+          "index": 28,
+          "text": "مرضوا"
+        },
+        {
+          "index": 29,
+          "text": "لا"
+        },
+        {
+          "index": 30,
+          "text": "يجدون"
+        },
+        {
+          "index": 31,
+          "text": "من"
+        },
+        {
+          "index": 32,
+          "text": "يقدم"
+        },
+        {
+          "index": 33,
+          "text": "لهم"
+        },
+        {
+          "index": 34,
+          "text": "يد"
+        },
+        {
+          "index": 35,
+          "text": "المساعدة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 36,
+          "text": "كانت"
+        },
+        {
+          "index": 37,
+          "text": "مجموعة"
+        },
+        {
+          "index": 38,
+          "text": "الأطفال"
+        },
+        {
+          "index": 39,
+          "text": "تعتمد"
+        },
+        {
+          "index": 40,
+          "text": "على"
+        },
+        {
+          "index": 41,
+          "text": "النزر"
+        },
+        {
+          "index": 42,
+          "text": "القليل"
+        },
+        {
+          "index": 43,
+          "text": "من"
+        },
+        {
+          "index": 44,
+          "text": "المال"
+        },
+        {
+          "index": 45,
+          "text": "الذي"
+        },
+        {
+          "index": 46,
+          "text": "كانوا"
+        },
+        {
+          "index": 47,
+          "text": "يحصلون"
+        },
+        {
+          "index": 48,
+          "text": "عليه"
+        },
+        {
+          "index": 49,
+          "text": "من"
+        },
+        {
+          "index": 50,
+          "text": "التسول"
+        },
+        {
+          "index": 51,
+          "text": "ومن"
+        },
+        {
+          "index": 52,
+          "text": "بيع"
+        },
+        {
+          "index": 53,
+          "text": "البلاستيك"
+        },
+        {
+          "index": 54,
+          "text": "ومواد"
+        },
+        {
+          "index": 55,
+          "text": "أخرى"
+        },
+        {
+          "index": 56,
+          "text": "مما"
+        },
+        {
+          "index": 57,
+          "text": "تقع"
+        },
+        {
+          "index": 58,
+          "text": "إعادة"
+        },
+        {
+          "index": 59,
+          "text": "تدويره",
+          "trailingPunct": "."
+        },
+        {
+          "index": 60,
+          "text": "كانت"
+        },
+        {
+          "index": 61,
+          "text": "الحياة"
+        },
+        {
+          "index": 62,
+          "text": "تزداد"
+        },
+        {
+          "index": 63,
+          "text": "صعوبة"
+        },
+        {
+          "index": 64,
+          "text": "خاصة"
+        },
+        {
+          "index": 65,
+          "text": "بسبب"
+        },
+        {
+          "index": 66,
+          "text": "المعارك"
+        },
+        {
+          "index": 67,
+          "text": "التي"
+        },
+        {
+          "index": 68,
+          "text": "تحدث"
+        },
+        {
+          "index": 69,
+          "text": "بين"
+        },
+        {
+          "index": 70,
+          "text": "جماعات"
+        },
+        {
+          "index": 71,
+          "text": "الأطفال"
+        },
+        {
+          "index": 72,
+          "text": "المتنافسة"
+        },
+        {
+          "index": 73,
+          "text": "من"
+        },
+        {
+          "index": 74,
+          "text": "أجل"
+        },
+        {
+          "index": 75,
+          "text": "السيطرة"
+        },
+        {
+          "index": 76,
+          "text": "على"
+        },
+        {
+          "index": 77,
+          "text": "أحياء"
+        },
+        {
+          "index": 78,
+          "text": "المدينة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "One day while Magozwe was looking through the dustbins, he found an old tattered storybook. He cleaned the dirt from it and put it in his sack. Every day after that he would take out the book and look at the pictures. He did not know how to read the words.",
+      "targetText": "وفي يوم من الأيام، بينما كان ماقزوي يبحث في صناديق القمامة عن شيء يأكله، إذ به يجد مجموعة قصص رثة ممزقة. قام ماقزوي بتنظيف القصص من الأوساخ ووضعها في جرابه. وكان كل يوم يخرج الكتاب من كيسه وينظر إلى الصور، إذ لم يكن ماقزوي يعرف قراءة الكلمات.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وفي"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "بينما"
+        },
+        {
+          "index": 5,
+          "text": "كان"
+        },
+        {
+          "index": 6,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 7,
+          "text": "يبحث"
+        },
+        {
+          "index": 8,
+          "text": "في"
+        },
+        {
+          "index": 9,
+          "text": "صناديق"
+        },
+        {
+          "index": 10,
+          "text": "القمامة"
+        },
+        {
+          "index": 11,
+          "text": "عن"
+        },
+        {
+          "index": 12,
+          "text": "شيء"
+        },
+        {
+          "index": 13,
+          "text": "يأكله",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 14,
+          "text": "إذ"
+        },
+        {
+          "index": 15,
+          "text": "به"
+        },
+        {
+          "index": 16,
+          "text": "يجد"
+        },
+        {
+          "index": 17,
+          "text": "مجموعة"
+        },
+        {
+          "index": 18,
+          "text": "قصص"
+        },
+        {
+          "index": 19,
+          "text": "رثة"
+        },
+        {
+          "index": 20,
+          "text": "ممزقة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "قام"
+        },
+        {
+          "index": 22,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 23,
+          "text": "بتنظيف"
+        },
+        {
+          "index": 24,
+          "text": "القصص"
+        },
+        {
+          "index": 25,
+          "text": "من"
+        },
+        {
+          "index": 26,
+          "text": "الأوساخ"
+        },
+        {
+          "index": 27,
+          "text": "ووضعها"
+        },
+        {
+          "index": 28,
+          "text": "في"
+        },
+        {
+          "index": 29,
+          "text": "جرابه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "وكان"
+        },
+        {
+          "index": 31,
+          "text": "كل"
+        },
+        {
+          "index": 32,
+          "text": "يوم"
+        },
+        {
+          "index": 33,
+          "text": "يخرج"
+        },
+        {
+          "index": 34,
+          "text": "الكتاب"
+        },
+        {
+          "index": 35,
+          "text": "من"
+        },
+        {
+          "index": 36,
+          "text": "كيسه"
+        },
+        {
+          "index": 37,
+          "text": "وينظر"
+        },
+        {
+          "index": 38,
+          "text": "إلى"
+        },
+        {
+          "index": 39,
+          "text": "الصور",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 40,
+          "text": "إذ"
+        },
+        {
+          "index": 41,
+          "text": "لم"
+        },
+        {
+          "index": 42,
+          "text": "يكن"
+        },
+        {
+          "index": 43,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 44,
+          "text": "يعرف"
+        },
+        {
+          "index": 45,
+          "text": "قراءة"
+        },
+        {
+          "index": 46,
+          "text": "الكلمات",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The pictures told the story of a boy who grew up to be a pilot. Magozwe would daydream of being a pilot. Sometimes, he imagined that he was the boy in the story.",
+      "targetText": "كانت الصور تحكي قصة طفل نشأ ليكون طياراً. أصبح ماقزوي يمضي يومه حالماً بأن يكون طياراً، وكان من حين لآخر يرى نفسه مكان ذاك الولد الذي تصفه الصور.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كانت"
+        },
+        {
+          "index": 1,
+          "text": "الصور"
+        },
+        {
+          "index": 2,
+          "text": "تحكي"
+        },
+        {
+          "index": 3,
+          "text": "قصة"
+        },
+        {
+          "index": 4,
+          "text": "طفل"
+        },
+        {
+          "index": 5,
+          "text": "نشأ"
+        },
+        {
+          "index": 6,
+          "text": "ليكون"
+        },
+        {
+          "index": 7,
+          "text": "طيارا",
+          "trailingPunct": "ً."
+        },
+        {
+          "index": 8,
+          "text": "أصبح"
+        },
+        {
+          "index": 9,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 10,
+          "text": "يمضي"
+        },
+        {
+          "index": 11,
+          "text": "يومه"
+        },
+        {
+          "index": 12,
+          "text": "حالما",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 13,
+          "text": "بأن"
+        },
+        {
+          "index": 14,
+          "text": "يكون"
+        },
+        {
+          "index": 15,
+          "text": "طيارا",
+          "trailingPunct": "ً،"
+        },
+        {
+          "index": 16,
+          "text": "وكان"
+        },
+        {
+          "index": 17,
+          "text": "من"
+        },
+        {
+          "index": 18,
+          "text": "حين"
+        },
+        {
+          "index": 19,
+          "text": "لآخر"
+        },
+        {
+          "index": 20,
+          "text": "يرى"
+        },
+        {
+          "index": 21,
+          "text": "نفسه"
+        },
+        {
+          "index": 22,
+          "text": "مكان"
+        },
+        {
+          "index": 23,
+          "text": "ذاك"
+        },
+        {
+          "index": 24,
+          "text": "الولد"
+        },
+        {
+          "index": 25,
+          "text": "الذي"
+        },
+        {
+          "index": 26,
+          "text": "تصفه"
+        },
+        {
+          "index": 27,
+          "text": "الصور",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "It was cold and Magozwe was standing on the road begging. A man walked up to him. \"Hello, I'm Thomas. I work near here, at a place where you can get something to eat,\" said the man. He pointed to a yellow house with a blue roof. \"I hope you will go there to get some food?\" he asked. Magozwe looked at the man, and then at the house. \"Maybe,\" he said, and walked away.",
+      "targetText": "كان الجو بارداً وكان ماقزوي يقف متسولاً في الطريق عندما تقدم إليه رجل قائلا: \"أهلاً... أنا توماس. أعمل قريباً من هنا، في مكان يمكن أن تجد فيه شيئاً تأكله\". وأشار بإصبعه إلى منزل أصفر ذي سقف أزرق، وسأل ماقزوي: \"ألا ترغب في الذهاب إلى هناك لتناول بعض الطعام؟\". نظر ماقزوي إلى الرجل ثم إلى المنزل وقال: \"ربما\" وانصرف بعيداً.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "الجو"
+        },
+        {
+          "index": 2,
+          "text": "باردا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 3,
+          "text": "وكان"
+        },
+        {
+          "index": 4,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 5,
+          "text": "يقف"
+        },
+        {
+          "index": 6,
+          "text": "متسولا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 7,
+          "text": "في"
+        },
+        {
+          "index": 8,
+          "text": "الطريق"
+        },
+        {
+          "index": 9,
+          "text": "عندما"
+        },
+        {
+          "index": 10,
+          "text": "تقدم"
+        },
+        {
+          "index": 11,
+          "text": "إليه"
+        },
+        {
+          "index": 12,
+          "text": "رجل"
+        },
+        {
+          "index": 13,
+          "text": "قائلا",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 14,
+          "text": "أهلا",
+          "leadingPunct": "\"",
+          "trailingPunct": "ً..."
+        },
+        {
+          "index": 15,
+          "text": "أنا"
+        },
+        {
+          "index": 16,
+          "text": "توماس",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "أعمل"
+        },
+        {
+          "index": 18,
+          "text": "قريبا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 19,
+          "text": "من"
+        },
+        {
+          "index": 20,
+          "text": "هنا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 21,
+          "text": "في"
+        },
+        {
+          "index": 22,
+          "text": "مكان"
+        },
+        {
+          "index": 23,
+          "text": "يمكن"
+        },
+        {
+          "index": 24,
+          "text": "أن"
+        },
+        {
+          "index": 25,
+          "text": "تجد"
+        },
+        {
+          "index": 26,
+          "text": "فيه"
+        },
+        {
+          "index": 27,
+          "text": "شيئا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 28,
+          "text": "تأكله",
+          "trailingPunct": "\"."
+        },
+        {
+          "index": 29,
+          "text": "وأشار"
+        },
+        {
+          "index": 30,
+          "text": "بإصبعه"
+        },
+        {
+          "index": 31,
+          "text": "إلى"
+        },
+        {
+          "index": 32,
+          "text": "منزل"
+        },
+        {
+          "index": 33,
+          "text": "أصفر"
+        },
+        {
+          "index": 34,
+          "text": "ذي"
+        },
+        {
+          "index": 35,
+          "text": "سقف"
+        },
+        {
+          "index": 36,
+          "text": "أزرق",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 37,
+          "text": "وسأل"
+        },
+        {
+          "index": 38,
+          "text": "ماقزوي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 39,
+          "text": "ألا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 40,
+          "text": "ترغب"
+        },
+        {
+          "index": 41,
+          "text": "في"
+        },
+        {
+          "index": 42,
+          "text": "الذهاب"
+        },
+        {
+          "index": 43,
+          "text": "إلى"
+        },
+        {
+          "index": 44,
+          "text": "هناك"
+        },
+        {
+          "index": 45,
+          "text": "لتناول"
+        },
+        {
+          "index": 46,
+          "text": "بعض"
+        },
+        {
+          "index": 47,
+          "text": "الطعام",
+          "trailingPunct": "؟\"."
+        },
+        {
+          "index": 48,
+          "text": "نظر"
+        },
+        {
+          "index": 49,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 50,
+          "text": "إلى"
+        },
+        {
+          "index": 51,
+          "text": "الرجل"
+        },
+        {
+          "index": 52,
+          "text": "ثم"
+        },
+        {
+          "index": 53,
+          "text": "إلى"
+        },
+        {
+          "index": 54,
+          "text": "المنزل"
+        },
+        {
+          "index": 55,
+          "text": "وقال",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 56,
+          "text": "ربما",
+          "leadingPunct": "\"",
+          "trailingPunct": "\""
+        },
+        {
+          "index": 57,
+          "text": "وانصرف"
+        },
+        {
+          "index": 58,
+          "text": "بعيدا",
+          "trailingPunct": "ً."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Over the months that followed, the homeless boys got used to seeing Thomas around. He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people's lives. He was serious and patient, never rude or disrespectful. Some of the boys started going to the yellow and blue house to get food at midday.",
+      "targetText": "توالت الأشهر بعد ذلك، وتعود الأولاد المشردون على رؤية توماس يرتاد المكان الذي يتواجدون فيه. كان يحب الحديث إلى الناس، وخاصة من كانوا يعيشون في الشوارع. كان يستمع إلى قصص حياتهم. وكان جدياً، صبوراً، ولم يكن قاسياً أبداً ولا قليل الاحترام لهم. بدأ بعض الصبيان يترددون على المنزل ذي اللونين الأصفر والأزرق للحصول على ما يسد رمقهم عند منتصف النهار.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "توالت"
+        },
+        {
+          "index": 1,
+          "text": "الأشهر"
+        },
+        {
+          "index": 2,
+          "text": "بعد"
+        },
+        {
+          "index": 3,
+          "text": "ذلك",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "وتعود"
+        },
+        {
+          "index": 5,
+          "text": "الأولاد"
+        },
+        {
+          "index": 6,
+          "text": "المشردون"
+        },
+        {
+          "index": 7,
+          "text": "على"
+        },
+        {
+          "index": 8,
+          "text": "رؤية"
+        },
+        {
+          "index": 9,
+          "text": "توماس"
+        },
+        {
+          "index": 10,
+          "text": "يرتاد"
+        },
+        {
+          "index": 11,
+          "text": "المكان"
+        },
+        {
+          "index": 12,
+          "text": "الذي"
+        },
+        {
+          "index": 13,
+          "text": "يتواجدون"
+        },
+        {
+          "index": 14,
+          "text": "فيه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "كان"
+        },
+        {
+          "index": 16,
+          "text": "يحب"
+        },
+        {
+          "index": 17,
+          "text": "الحديث"
+        },
+        {
+          "index": 18,
+          "text": "إلى"
+        },
+        {
+          "index": 19,
+          "text": "الناس",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 20,
+          "text": "وخاصة"
+        },
+        {
+          "index": 21,
+          "text": "من"
+        },
+        {
+          "index": 22,
+          "text": "كانوا"
+        },
+        {
+          "index": 23,
+          "text": "يعيشون"
+        },
+        {
+          "index": 24,
+          "text": "في"
+        },
+        {
+          "index": 25,
+          "text": "الشوارع",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "كان"
+        },
+        {
+          "index": 27,
+          "text": "يستمع"
+        },
+        {
+          "index": 28,
+          "text": "إلى"
+        },
+        {
+          "index": 29,
+          "text": "قصص"
+        },
+        {
+          "index": 30,
+          "text": "حياتهم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "وكان"
+        },
+        {
+          "index": 32,
+          "text": "جديا",
+          "trailingPunct": "ً،"
+        },
+        {
+          "index": 33,
+          "text": "صبورا",
+          "trailingPunct": "ً،"
+        },
+        {
+          "index": 34,
+          "text": "ولم"
+        },
+        {
+          "index": 35,
+          "text": "يكن"
+        },
+        {
+          "index": 36,
+          "text": "قاسيا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 37,
+          "text": "أبدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 38,
+          "text": "ولا"
+        },
+        {
+          "index": 39,
+          "text": "قليل"
+        },
+        {
+          "index": 40,
+          "text": "الاحترام"
+        },
+        {
+          "index": 41,
+          "text": "لهم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 42,
+          "text": "بدأ"
+        },
+        {
+          "index": 43,
+          "text": "بعض"
+        },
+        {
+          "index": 44,
+          "text": "الصبيان"
+        },
+        {
+          "index": 45,
+          "text": "يترددون"
+        },
+        {
+          "index": 46,
+          "text": "على"
+        },
+        {
+          "index": 47,
+          "text": "المنزل"
+        },
+        {
+          "index": 48,
+          "text": "ذي"
+        },
+        {
+          "index": 49,
+          "text": "اللونين"
+        },
+        {
+          "index": 50,
+          "text": "الأصفر"
+        },
+        {
+          "index": 51,
+          "text": "والأزرق"
+        },
+        {
+          "index": 52,
+          "text": "للحصول"
+        },
+        {
+          "index": 53,
+          "text": "على"
+        },
+        {
+          "index": 54,
+          "text": "ما"
+        },
+        {
+          "index": 55,
+          "text": "يسد"
+        },
+        {
+          "index": 56,
+          "text": "رمقهم"
+        },
+        {
+          "index": 57,
+          "text": "عند"
+        },
+        {
+          "index": 58,
+          "text": "منتصف"
+        },
+        {
+          "index": 59,
+          "text": "النهار",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Magozwe was sitting on the pavement looking at his picture book when Thomas sat down next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a pilot,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"I don't know, I can't read,\" said Magozwe quietly.",
+      "targetText": "كان ماقزوي يوما ما جالساً على الرصيف يتأمل كتاب الصور عندما جلس توماس لجانبه وسأله: \"عما تحكي هذه القصة؟\". أجاب ماقزوي: \"عن ولد أصبح طياراً\". قال توماس: \"ما اسم هذا الولد؟\" أجاب ماقزوي بهدوء: \"لا أعرف. لا أستطيع القراءة\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 2,
+          "text": "يوما"
+        },
+        {
+          "index": 3,
+          "text": "ما"
+        },
+        {
+          "index": 4,
+          "text": "جالسا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 5,
+          "text": "على"
+        },
+        {
+          "index": 6,
+          "text": "الرصيف"
+        },
+        {
+          "index": 7,
+          "text": "يتأمل"
+        },
+        {
+          "index": 8,
+          "text": "كتاب"
+        },
+        {
+          "index": 9,
+          "text": "الصور"
+        },
+        {
+          "index": 10,
+          "text": "عندما"
+        },
+        {
+          "index": 11,
+          "text": "جلس"
+        },
+        {
+          "index": 12,
+          "text": "توماس"
+        },
+        {
+          "index": 13,
+          "text": "لجانبه"
+        },
+        {
+          "index": 14,
+          "text": "وسأله",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 15,
+          "text": "عما",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 16,
+          "text": "تحكي"
+        },
+        {
+          "index": 17,
+          "text": "هذه"
+        },
+        {
+          "index": 18,
+          "text": "القصة",
+          "trailingPunct": "؟\"."
+        },
+        {
+          "index": 19,
+          "text": "أجاب"
+        },
+        {
+          "index": 20,
+          "text": "ماقزوي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 21,
+          "text": "عن",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 22,
+          "text": "ولد"
+        },
+        {
+          "index": 23,
+          "text": "أصبح"
+        },
+        {
+          "index": 24,
+          "text": "طيارا",
+          "trailingPunct": "ً\"."
+        },
+        {
+          "index": 25,
+          "text": "قال"
+        },
+        {
+          "index": 26,
+          "text": "توماس",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 27,
+          "text": "ما",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 28,
+          "text": "اسم"
+        },
+        {
+          "index": 29,
+          "text": "هذا"
+        },
+        {
+          "index": 30,
+          "text": "الولد",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 31,
+          "text": "أجاب"
+        },
+        {
+          "index": 32,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 33,
+          "text": "بهدوء",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 34,
+          "text": "لا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 35,
+          "text": "أعرف",
+          "trailingPunct": "."
+        },
+        {
+          "index": 36,
+          "text": "لا"
+        },
+        {
+          "index": 37,
+          "text": "أستطيع"
+        },
+        {
+          "index": 38,
+          "text": "القراءة",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "When they met, Magozwe began to tell his own story to Thomas. It was the story of his uncle and why he ran away. Thomas didn't talk a lot, and he didn't tell Magozwe what to do, but he always listened carefully. Sometimes they would talk while they ate at the house with the blue roof.",
+      "targetText": "عندما تقابلا، بدأ ماقزوي يسرد قصته على توماس، قصته مع خاله وكيف هرب منه. لم يتكلم توماس كثيرا، ولم يُمْلِ على ماقزوي ما يجب عليه فعله، لكنه كان يصغي إليه بانتباه طوال الوقت. وكانا أحياناً يواصلان حديثهما بينما يتناولان الطعام في المنزل ذي السقف الأزرق.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "تقابلا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 2,
+          "text": "بدأ"
+        },
+        {
+          "index": 3,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 4,
+          "text": "يسرد"
+        },
+        {
+          "index": 5,
+          "text": "قصته"
+        },
+        {
+          "index": 6,
+          "text": "على"
+        },
+        {
+          "index": 7,
+          "text": "توماس",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 8,
+          "text": "قصته"
+        },
+        {
+          "index": 9,
+          "text": "مع"
+        },
+        {
+          "index": 10,
+          "text": "خاله"
+        },
+        {
+          "index": 11,
+          "text": "وكيف"
+        },
+        {
+          "index": 12,
+          "text": "هرب"
+        },
+        {
+          "index": 13,
+          "text": "منه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "لم"
+        },
+        {
+          "index": 15,
+          "text": "يتكلم"
+        },
+        {
+          "index": 16,
+          "text": "توماس"
+        },
+        {
+          "index": 17,
+          "text": "كثيرا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 18,
+          "text": "ولم"
+        },
+        {
+          "index": 19,
+          "text": "يمل",
+          "trailingPunct": "ِ"
+        },
+        {
+          "index": 20,
+          "text": "على"
+        },
+        {
+          "index": 21,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 22,
+          "text": "ما"
+        },
+        {
+          "index": 23,
+          "text": "يجب"
+        },
+        {
+          "index": 24,
+          "text": "عليه"
+        },
+        {
+          "index": 25,
+          "text": "فعله",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 26,
+          "text": "لكنه"
+        },
+        {
+          "index": 27,
+          "text": "كان"
+        },
+        {
+          "index": 28,
+          "text": "يصغي"
+        },
+        {
+          "index": 29,
+          "text": "إليه"
+        },
+        {
+          "index": 30,
+          "text": "بانتباه"
+        },
+        {
+          "index": 31,
+          "text": "طوال"
+        },
+        {
+          "index": 32,
+          "text": "الوقت",
+          "trailingPunct": "."
+        },
+        {
+          "index": 33,
+          "text": "وكانا"
+        },
+        {
+          "index": 34,
+          "text": "أحيانا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 35,
+          "text": "يواصلان"
+        },
+        {
+          "index": 36,
+          "text": "حديثهما"
+        },
+        {
+          "index": 37,
+          "text": "بينما"
+        },
+        {
+          "index": 38,
+          "text": "يتناولان"
+        },
+        {
+          "index": 39,
+          "text": "الطعام"
+        },
+        {
+          "index": 40,
+          "text": "في"
+        },
+        {
+          "index": 41,
+          "text": "المنزل"
+        },
+        {
+          "index": 42,
+          "text": "ذي"
+        },
+        {
+          "index": 43,
+          "text": "السقف"
+        },
+        {
+          "index": 44,
+          "text": "الأزرق",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Around Magozwe's tenth birthday, Thomas gave him a new storybook. It was a story about a village boy who grew up to be a famous soccer player. Thomas read that story to Magozwe many times, until one day he said, \"I think it's time you went to school and learned to read. What do you think?\" Thomas explained that he knew of a place where children could stay, and go to school.",
+      "targetText": "وبحلول عيد ميلاد ماقزوي العاشر، أهداه توماس قصةً جديدةً. كانت القصة تحكي عن ولد نشأ في قرية ليصبح بعد ذلك لاعب كرة قدم مشهور. قرأ توماس القصة مرات عديدة لماقزوي، ثم قال له في أحد الأيام: \"أظن أن الوقت قد حان لتذهب إلى المدرسة وتتعلم القراءة، ما رأيك؟\" وأوضح له بأنه يعرف مكانا يمكن لأطفال الشوارع أن يقيموا فيه ويرتادوا المدرسة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وبحلول"
+        },
+        {
+          "index": 1,
+          "text": "عيد"
+        },
+        {
+          "index": 2,
+          "text": "ميلاد"
+        },
+        {
+          "index": 3,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 4,
+          "text": "العاشر",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 5,
+          "text": "أهداه"
+        },
+        {
+          "index": 6,
+          "text": "توماس"
+        },
+        {
+          "index": 7,
+          "text": "قصة",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 8,
+          "text": "جديدة",
+          "trailingPunct": "ً."
+        },
+        {
+          "index": 9,
+          "text": "كانت"
+        },
+        {
+          "index": 10,
+          "text": "القصة"
+        },
+        {
+          "index": 11,
+          "text": "تحكي"
+        },
+        {
+          "index": 12,
+          "text": "عن"
+        },
+        {
+          "index": 13,
+          "text": "ولد"
+        },
+        {
+          "index": 14,
+          "text": "نشأ"
+        },
+        {
+          "index": 15,
+          "text": "في"
+        },
+        {
+          "index": 16,
+          "text": "قرية"
+        },
+        {
+          "index": 17,
+          "text": "ليصبح"
+        },
+        {
+          "index": 18,
+          "text": "بعد"
+        },
+        {
+          "index": 19,
+          "text": "ذلك"
+        },
+        {
+          "index": 20,
+          "text": "لاعب"
+        },
+        {
+          "index": 21,
+          "text": "كرة"
+        },
+        {
+          "index": 22,
+          "text": "قدم"
+        },
+        {
+          "index": 23,
+          "text": "مشهور",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "قرأ"
+        },
+        {
+          "index": 25,
+          "text": "توماس"
+        },
+        {
+          "index": 26,
+          "text": "القصة"
+        },
+        {
+          "index": 27,
+          "text": "مرات"
+        },
+        {
+          "index": 28,
+          "text": "عديدة"
+        },
+        {
+          "index": 29,
+          "text": "لماقزوي",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 30,
+          "text": "ثم"
+        },
+        {
+          "index": 31,
+          "text": "قال"
+        },
+        {
+          "index": 32,
+          "text": "له"
+        },
+        {
+          "index": 33,
+          "text": "في"
+        },
+        {
+          "index": 34,
+          "text": "أحد"
+        },
+        {
+          "index": 35,
+          "text": "الأيام",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 36,
+          "text": "أظن",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 37,
+          "text": "أن"
+        },
+        {
+          "index": 38,
+          "text": "الوقت"
+        },
+        {
+          "index": 39,
+          "text": "قد"
+        },
+        {
+          "index": 40,
+          "text": "حان"
+        },
+        {
+          "index": 41,
+          "text": "لتذهب"
+        },
+        {
+          "index": 42,
+          "text": "إلى"
+        },
+        {
+          "index": 43,
+          "text": "المدرسة"
+        },
+        {
+          "index": 44,
+          "text": "وتتعلم"
+        },
+        {
+          "index": 45,
+          "text": "القراءة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 46,
+          "text": "ما"
+        },
+        {
+          "index": 47,
+          "text": "رأيك",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 48,
+          "text": "وأوضح"
+        },
+        {
+          "index": 49,
+          "text": "له"
+        },
+        {
+          "index": 50,
+          "text": "بأنه"
+        },
+        {
+          "index": 51,
+          "text": "يعرف"
+        },
+        {
+          "index": 52,
+          "text": "مكانا"
+        },
+        {
+          "index": 53,
+          "text": "يمكن"
+        },
+        {
+          "index": 54,
+          "text": "لأطفال"
+        },
+        {
+          "index": 55,
+          "text": "الشوارع"
+        },
+        {
+          "index": 56,
+          "text": "أن"
+        },
+        {
+          "index": 57,
+          "text": "يقيموا"
+        },
+        {
+          "index": 58,
+          "text": "فيه"
+        },
+        {
+          "index": 59,
+          "text": "ويرتادوا"
+        },
+        {
+          "index": 60,
+          "text": "المدرسة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Magozwe thought about this new place, and about going to school. What if his uncle was right and he was too stupid to learn anything? What if they beat him at this new place? He was afraid. \"Maybe it is better to stay living on the street,\" he thought.",
+      "targetText": "فكر ماقزوي في هذا المكان الجديد وفي الذهاب إلى المدرسة وتساءل: \"ماذا لو كان خاله على حق حينما نعته بالغبي؟ لن يستطيع تعلم أي شيء عند ذلك. ماذا لو قاموا بضربه في ذاك المكان الجديد؟\" شعر ماقزوي بالخوف وقال محدثا نفسه: \"قد يكون من الأفضل لي مواصلة العيش في الشارع\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "فكر"
+        },
+        {
+          "index": 1,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 2,
+          "text": "في"
+        },
+        {
+          "index": 3,
+          "text": "هذا"
+        },
+        {
+          "index": 4,
+          "text": "المكان"
+        },
+        {
+          "index": 5,
+          "text": "الجديد"
+        },
+        {
+          "index": 6,
+          "text": "وفي"
+        },
+        {
+          "index": 7,
+          "text": "الذهاب"
+        },
+        {
+          "index": 8,
+          "text": "إلى"
+        },
+        {
+          "index": 9,
+          "text": "المدرسة"
+        },
+        {
+          "index": 10,
+          "text": "وتساءل",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 11,
+          "text": "ماذا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 12,
+          "text": "لو"
+        },
+        {
+          "index": 13,
+          "text": "كان"
+        },
+        {
+          "index": 14,
+          "text": "خاله"
+        },
+        {
+          "index": 15,
+          "text": "على"
+        },
+        {
+          "index": 16,
+          "text": "حق"
+        },
+        {
+          "index": 17,
+          "text": "حينما"
+        },
+        {
+          "index": 18,
+          "text": "نعته"
+        },
+        {
+          "index": 19,
+          "text": "بالغبي",
+          "trailingPunct": "؟"
+        },
+        {
+          "index": 20,
+          "text": "لن"
+        },
+        {
+          "index": 21,
+          "text": "يستطيع"
+        },
+        {
+          "index": 22,
+          "text": "تعلم"
+        },
+        {
+          "index": 23,
+          "text": "أي"
+        },
+        {
+          "index": 24,
+          "text": "شيء"
+        },
+        {
+          "index": 25,
+          "text": "عند"
+        },
+        {
+          "index": 26,
+          "text": "ذلك",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "ماذا"
+        },
+        {
+          "index": 28,
+          "text": "لو"
+        },
+        {
+          "index": 29,
+          "text": "قاموا"
+        },
+        {
+          "index": 30,
+          "text": "بضربه"
+        },
+        {
+          "index": 31,
+          "text": "في"
+        },
+        {
+          "index": 32,
+          "text": "ذاك"
+        },
+        {
+          "index": 33,
+          "text": "المكان"
+        },
+        {
+          "index": 34,
+          "text": "الجديد",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 35,
+          "text": "شعر"
+        },
+        {
+          "index": 36,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 37,
+          "text": "بالخوف"
+        },
+        {
+          "index": 38,
+          "text": "وقال"
+        },
+        {
+          "index": 39,
+          "text": "محدثا"
+        },
+        {
+          "index": 40,
+          "text": "نفسه",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 41,
+          "text": "قد",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 42,
+          "text": "يكون"
+        },
+        {
+          "index": 43,
+          "text": "من"
+        },
+        {
+          "index": 44,
+          "text": "الأفضل"
+        },
+        {
+          "index": 45,
+          "text": "لي"
+        },
+        {
+          "index": 46,
+          "text": "مواصلة"
+        },
+        {
+          "index": 47,
+          "text": "العيش"
+        },
+        {
+          "index": 48,
+          "text": "في"
+        },
+        {
+          "index": 49,
+          "text": "الشارع",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "He shared his fears with Thomas. Over time the man reassured the boy that life could be better at the new place.",
+      "targetText": "أعلم ماقزوي توماس بمخاوفه. وبمرور الوقت طمأن توماس الصبي بأن الحياة قد تكون أفضل في المكان الجديد.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أعلم"
+        },
+        {
+          "index": 1,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 2,
+          "text": "توماس"
+        },
+        {
+          "index": 3,
+          "text": "بمخاوفه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "وبمرور"
+        },
+        {
+          "index": 5,
+          "text": "الوقت"
+        },
+        {
+          "index": 6,
+          "text": "طمأن"
+        },
+        {
+          "index": 7,
+          "text": "توماس"
+        },
+        {
+          "index": 8,
+          "text": "الصبي"
+        },
+        {
+          "index": 9,
+          "text": "بأن"
+        },
+        {
+          "index": 10,
+          "text": "الحياة"
+        },
+        {
+          "index": 11,
+          "text": "قد"
+        },
+        {
+          "index": 12,
+          "text": "تكون"
+        },
+        {
+          "index": 13,
+          "text": "أفضل"
+        },
+        {
+          "index": 14,
+          "text": "في"
+        },
+        {
+          "index": 15,
+          "text": "المكان"
+        },
+        {
+          "index": 16,
+          "text": "الجديد",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "And so Magozwe moved into a room in a house with a green roof. He shared the room with two other boys. Altogether there were ten children living at that house. Along with Auntie Cissy and her husband, three dogs, a cat, and an old goat.",
+      "targetText": "لذا انتقل ماقزوي للعيش بغرفة في منزل ذي سقف أخضر. تقاسم الغرفة مع صبيين آخرين. كان المنزل يضم عشرة أولاد إلى جانب العمة سيسي وزوجها وثلاثة كلاب وقطة وعنزة عجوز.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لذا"
+        },
+        {
+          "index": 1,
+          "text": "انتقل"
+        },
+        {
+          "index": 2,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 3,
+          "text": "للعيش"
+        },
+        {
+          "index": 4,
+          "text": "بغرفة"
+        },
+        {
+          "index": 5,
+          "text": "في"
+        },
+        {
+          "index": 6,
+          "text": "منزل"
+        },
+        {
+          "index": 7,
+          "text": "ذي"
+        },
+        {
+          "index": 8,
+          "text": "سقف"
+        },
+        {
+          "index": 9,
+          "text": "أخضر",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "تقاسم"
+        },
+        {
+          "index": 11,
+          "text": "الغرفة"
+        },
+        {
+          "index": 12,
+          "text": "مع"
+        },
+        {
+          "index": 13,
+          "text": "صبيين"
+        },
+        {
+          "index": 14,
+          "text": "آخرين",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "كان"
+        },
+        {
+          "index": 16,
+          "text": "المنزل"
+        },
+        {
+          "index": 17,
+          "text": "يضم"
+        },
+        {
+          "index": 18,
+          "text": "عشرة"
+        },
+        {
+          "index": 19,
+          "text": "أولاد"
+        },
+        {
+          "index": 20,
+          "text": "إلى"
+        },
+        {
+          "index": 21,
+          "text": "جانب"
+        },
+        {
+          "index": 22,
+          "text": "العمة"
+        },
+        {
+          "index": 23,
+          "text": "سيسي"
+        },
+        {
+          "index": 24,
+          "text": "وزوجها"
+        },
+        {
+          "index": 25,
+          "text": "وثلاثة"
+        },
+        {
+          "index": 26,
+          "text": "كلاب"
+        },
+        {
+          "index": 27,
+          "text": "وقطة"
+        },
+        {
+          "index": 28,
+          "text": "وعنزة"
+        },
+        {
+          "index": 29,
+          "text": "عجوز",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "Magozwe started school and it was difficult. He had a lot to catch up. Sometimes he wanted to give up. But he thought about the pilot and the soccer player in the storybooks. Like them, he did not give up.",
+      "targetText": "بدأ ماقزوي الدراسة. كانت صعبة في البدء، وكان عليه أن يعمل جاهداً لتدارك ضعفه. مرت عليه لحظات يأس أراد فيها أن يغادر المكان لكنه كان في كل مرة يتذكر قائد الطائرة ولاعب كرة القدم اللذين تحكي عنهما القصص، وعقد العزم على ألا يغادر المدرسة وأن يواصل تعليمه.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بدأ"
+        },
+        {
+          "index": 1,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 2,
+          "text": "الدراسة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 3,
+          "text": "كانت"
+        },
+        {
+          "index": 4,
+          "text": "صعبة"
+        },
+        {
+          "index": 5,
+          "text": "في"
+        },
+        {
+          "index": 6,
+          "text": "البدء",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 7,
+          "text": "وكان"
+        },
+        {
+          "index": 8,
+          "text": "عليه"
+        },
+        {
+          "index": 9,
+          "text": "أن"
+        },
+        {
+          "index": 10,
+          "text": "يعمل"
+        },
+        {
+          "index": 11,
+          "text": "جاهدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 12,
+          "text": "لتدارك"
+        },
+        {
+          "index": 13,
+          "text": "ضعفه",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "مرت"
+        },
+        {
+          "index": 15,
+          "text": "عليه"
+        },
+        {
+          "index": 16,
+          "text": "لحظات"
+        },
+        {
+          "index": 17,
+          "text": "يأس"
+        },
+        {
+          "index": 18,
+          "text": "أراد"
+        },
+        {
+          "index": 19,
+          "text": "فيها"
+        },
+        {
+          "index": 20,
+          "text": "أن"
+        },
+        {
+          "index": 21,
+          "text": "يغادر"
+        },
+        {
+          "index": 22,
+          "text": "المكان"
+        },
+        {
+          "index": 23,
+          "text": "لكنه"
+        },
+        {
+          "index": 24,
+          "text": "كان"
+        },
+        {
+          "index": 25,
+          "text": "في"
+        },
+        {
+          "index": 26,
+          "text": "كل"
+        },
+        {
+          "index": 27,
+          "text": "مرة"
+        },
+        {
+          "index": 28,
+          "text": "يتذكر"
+        },
+        {
+          "index": 29,
+          "text": "قائد"
+        },
+        {
+          "index": 30,
+          "text": "الطائرة"
+        },
+        {
+          "index": 31,
+          "text": "ولاعب"
+        },
+        {
+          "index": 32,
+          "text": "كرة"
+        },
+        {
+          "index": 33,
+          "text": "القدم"
+        },
+        {
+          "index": 34,
+          "text": "اللذين"
+        },
+        {
+          "index": 35,
+          "text": "تحكي"
+        },
+        {
+          "index": 36,
+          "text": "عنهما"
+        },
+        {
+          "index": 37,
+          "text": "القصص",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 38,
+          "text": "وعقد"
+        },
+        {
+          "index": 39,
+          "text": "العزم"
+        },
+        {
+          "index": 40,
+          "text": "على"
+        },
+        {
+          "index": 41,
+          "text": "ألا"
+        },
+        {
+          "index": 42,
+          "text": "يغادر"
+        },
+        {
+          "index": 43,
+          "text": "المدرسة"
+        },
+        {
+          "index": 44,
+          "text": "وأن"
+        },
+        {
+          "index": 45,
+          "text": "يواصل"
+        },
+        {
+          "index": 46,
+          "text": "تعليمه",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "Magozwe was sitting in the yard at the house with the green roof, reading a storybook from school. Thomas came up and sat next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a teacher,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"His name is Magozwe,\" said Magozwe with a smile.",
+      "targetText": "وفي يوم من الأيام، كان ماقزوي جالسا في فناء المنزل ذي السقف الأخضر يقرأ قصة من المدرسة عندما أقبل توماس وجلس لجانبه سائلا: \"عما تتحدث القصة؟\" رد ماقزوي قائلا: \"إنها تحكي عن صبي أصبح مدرسا\" سأل توماس: \"ما اسم هذا الصبي؟\" أجاب ماقروي مبتسما: \"اسمه ماقزوي\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وفي"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "كان"
+        },
+        {
+          "index": 5,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 6,
+          "text": "جالسا"
+        },
+        {
+          "index": 7,
+          "text": "في"
+        },
+        {
+          "index": 8,
+          "text": "فناء"
+        },
+        {
+          "index": 9,
+          "text": "المنزل"
+        },
+        {
+          "index": 10,
+          "text": "ذي"
+        },
+        {
+          "index": 11,
+          "text": "السقف"
+        },
+        {
+          "index": 12,
+          "text": "الأخضر"
+        },
+        {
+          "index": 13,
+          "text": "يقرأ"
+        },
+        {
+          "index": 14,
+          "text": "قصة"
+        },
+        {
+          "index": 15,
+          "text": "من"
+        },
+        {
+          "index": 16,
+          "text": "المدرسة"
+        },
+        {
+          "index": 17,
+          "text": "عندما"
+        },
+        {
+          "index": 18,
+          "text": "أقبل"
+        },
+        {
+          "index": 19,
+          "text": "توماس"
+        },
+        {
+          "index": 20,
+          "text": "وجلس"
+        },
+        {
+          "index": 21,
+          "text": "لجانبه"
+        },
+        {
+          "index": 22,
+          "text": "سائلا",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 23,
+          "text": "عما",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 24,
+          "text": "تتحدث"
+        },
+        {
+          "index": 25,
+          "text": "القصة",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 26,
+          "text": "رد"
+        },
+        {
+          "index": 27,
+          "text": "ماقزوي"
+        },
+        {
+          "index": 28,
+          "text": "قائلا",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 29,
+          "text": "إنها",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 30,
+          "text": "تحكي"
+        },
+        {
+          "index": 31,
+          "text": "عن"
+        },
+        {
+          "index": 32,
+          "text": "صبي"
+        },
+        {
+          "index": 33,
+          "text": "أصبح"
+        },
+        {
+          "index": 34,
+          "text": "مدرسا",
+          "trailingPunct": "\""
+        },
+        {
+          "index": 35,
+          "text": "سأل"
+        },
+        {
+          "index": 36,
+          "text": "توماس",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 37,
+          "text": "ما",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 38,
+          "text": "اسم"
+        },
+        {
+          "index": 39,
+          "text": "هذا"
+        },
+        {
+          "index": 40,
+          "text": "الصبي",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 41,
+          "text": "أجاب"
+        },
+        {
+          "index": 42,
+          "text": "ماقروي"
+        },
+        {
+          "index": 43,
+          "text": "مبتسما",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 44,
+          "text": "اسمه",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 45,
+          "text": "ماقزوي",
+          "trailingPunct": "\"."
+        }
+      ]
+    }
+  ],
+  "wordCount": 747,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "id": "es-el-viaje-en-tren",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "El Viaje en Tren",
+  "sourceTitle": "El Viaje en Tren",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Mateo bought a train ticket to visit his cousin in Valencia. He arrived at the station early because he didn't want to miss the train.",
+      "targetText": "Mateo compró un billete de tren para visitar a su prima en Valencia. Llegó a la estación temprano porque no quería perder el tren.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mateo"
+        },
+        {
+          "index": 1,
+          "text": "compró"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "billete",
+          "gloss": "ticket"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "tren"
+        },
+        {
+          "index": 6,
+          "text": "para"
+        },
+        {
+          "index": 7,
+          "text": "visitar"
+        },
+        {
+          "index": 8,
+          "text": "a"
+        },
+        {
+          "index": 9,
+          "text": "su"
+        },
+        {
+          "index": 10,
+          "text": "prima"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "Valencia",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Llegó"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "la"
+        },
+        {
+          "index": 16,
+          "text": "estación",
+          "gloss": "station"
+        },
+        {
+          "index": 17,
+          "text": "temprano"
+        },
+        {
+          "index": 18,
+          "text": "porque"
+        },
+        {
+          "index": 19,
+          "text": "no"
+        },
+        {
+          "index": 20,
+          "text": "quería"
+        },
+        {
+          "index": 21,
+          "text": "perder"
+        },
+        {
+          "index": 22,
+          "text": "el"
+        },
+        {
+          "index": 23,
+          "text": "tren",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "On the screen, he saw that his train was twenty minutes late.",
+      "targetText": "En la pantalla vio que su tren tenía veinte minutos de retraso.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "la"
+        },
+        {
+          "index": 2,
+          "text": "pantalla"
+        },
+        {
+          "index": 3,
+          "text": "vio"
+        },
+        {
+          "index": 4,
+          "text": "que"
+        },
+        {
+          "index": 5,
+          "text": "su"
+        },
+        {
+          "index": 6,
+          "text": "tren"
+        },
+        {
+          "index": 7,
+          "text": "tenía"
+        },
+        {
+          "index": 8,
+          "text": "veinte"
+        },
+        {
+          "index": 9,
+          "text": "minutos"
+        },
+        {
+          "index": 10,
+          "text": "de"
+        },
+        {
+          "index": 11,
+          "text": "retraso",
+          "trailingPunct": ".",
+          "gloss": "delay"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "At first, he worried, but then he bought a coffee and waited, seated with his backpack. A woman asked him if the seat was free, and they began to chat.",
+      "targetText": "Al principio se preocupó, pero después compró un café y esperó sentado con su mochila. Una mujer le preguntó si el asiento estaba libre, y empezaron a hablar.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Al"
+        },
+        {
+          "index": 1,
+          "text": "principio"
+        },
+        {
+          "index": 2,
+          "text": "se"
+        },
+        {
+          "index": 3,
+          "text": "preocupó",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "pero"
+        },
+        {
+          "index": 5,
+          "text": "después"
+        },
+        {
+          "index": 6,
+          "text": "compró"
+        },
+        {
+          "index": 7,
+          "text": "un"
+        },
+        {
+          "index": 8,
+          "text": "café"
+        },
+        {
+          "index": 9,
+          "text": "y"
+        },
+        {
+          "index": 10,
+          "text": "esperó"
+        },
+        {
+          "index": 11,
+          "text": "sentado"
+        },
+        {
+          "index": 12,
+          "text": "con"
+        },
+        {
+          "index": 13,
+          "text": "su"
+        },
+        {
+          "index": 14,
+          "text": "mochila",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Una"
+        },
+        {
+          "index": 16,
+          "text": "mujer"
+        },
+        {
+          "index": 17,
+          "text": "le"
+        },
+        {
+          "index": 18,
+          "text": "preguntó"
+        },
+        {
+          "index": 19,
+          "text": "si"
+        },
+        {
+          "index": 20,
+          "text": "el"
+        },
+        {
+          "index": 21,
+          "text": "asiento",
+          "gloss": "seat"
+        },
+        {
+          "index": 22,
+          "text": "estaba"
+        },
+        {
+          "index": 23,
+          "text": "libre",
+          "trailingPunct": ","
+        },
+        {
+          "index": 24,
+          "text": "y"
+        },
+        {
+          "index": 25,
+          "text": "empezaron"
+        },
+        {
+          "index": 26,
+          "text": "a"
+        },
+        {
+          "index": 27,
+          "text": "hablar",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "She was also traveling to Valencia to see her family. When the train arrived, Mateo sat by the window.",
+      "targetText": "Ella también viajaba a Valencia para ver a su familia. Cuando el tren llegó, Mateo se sentó junto a la ventana.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ella"
+        },
+        {
+          "index": 1,
+          "text": "también"
+        },
+        {
+          "index": 2,
+          "text": "viajaba"
+        },
+        {
+          "index": 3,
+          "text": "a"
+        },
+        {
+          "index": 4,
+          "text": "Valencia"
+        },
+        {
+          "index": 5,
+          "text": "para"
+        },
+        {
+          "index": 6,
+          "text": "ver"
+        },
+        {
+          "index": 7,
+          "text": "a"
+        },
+        {
+          "index": 8,
+          "text": "su"
+        },
+        {
+          "index": 9,
+          "text": "familia",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Cuando"
+        },
+        {
+          "index": 11,
+          "text": "el"
+        },
+        {
+          "index": 12,
+          "text": "tren"
+        },
+        {
+          "index": 13,
+          "text": "llegó",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "Mateo"
+        },
+        {
+          "index": 15,
+          "text": "se"
+        },
+        {
+          "index": 16,
+          "text": "sentó"
+        },
+        {
+          "index": 17,
+          "text": "junto"
+        },
+        {
+          "index": 18,
+          "text": "a"
+        },
+        {
+          "index": 19,
+          "text": "la"
+        },
+        {
+          "index": 20,
+          "text": "ventana",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "During the journey, he gazed at the fields, listened to music, and thought that sometimes a delay can lead to a delightful conversation.",
+      "targetText": "Durante el viaje, miró los campos, escuchó música y pensó que a veces un retraso puede traer una conversación agradable.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Durante"
+        },
+        {
+          "index": 1,
+          "text": "el"
+        },
+        {
+          "index": 2,
+          "text": "viaje",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "miró"
+        },
+        {
+          "index": 4,
+          "text": "los"
+        },
+        {
+          "index": 5,
+          "text": "campos",
+          "trailingPunct": ",",
+          "gloss": "fields"
+        },
+        {
+          "index": 6,
+          "text": "escuchó"
+        },
+        {
+          "index": 7,
+          "text": "música"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "pensó"
+        },
+        {
+          "index": 10,
+          "text": "que"
+        },
+        {
+          "index": 11,
+          "text": "a"
+        },
+        {
+          "index": 12,
+          "text": "veces"
+        },
+        {
+          "index": 13,
+          "text": "un"
+        },
+        {
+          "index": 14,
+          "text": "retraso",
+          "gloss": "delay"
+        },
+        {
+          "index": 15,
+          "text": "puede"
+        },
+        {
+          "index": 16,
+          "text": "traer"
+        },
+        {
+          "index": 17,
+          "text": "una"
+        },
+        {
+          "index": 18,
+          "text": "conversación"
+        },
+        {
+          "index": 19,
+          "text": "agradable",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 105,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/el-viaje-en-tren"
+  },
+  "summary": "Mateo embarks on a train journey to Valencia, discovering unexpected connections and the art of patience along the way.",
+  "readingMinutes": 1,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "id": "es-la-feria-del-libro-en-madrid",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "La Feria del Libro en Madrid",
+  "sourceTitle": "La Feria del Libro en Madrid",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Isa crossed Retiro Park to reach the fair, where the scent of new paper and roasted peppers mingled with the visitors' voices.",
+      "targetText": "Isa cruzó el Retiro hasta llegar a la feria, donde el aroma a papel nuevo y pimientos asados se mezclaba con las voces de los visitantes.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Isa"
+        },
+        {
+          "index": 1,
+          "text": "cruzó"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "Retiro"
+        },
+        {
+          "index": 4,
+          "text": "hasta"
+        },
+        {
+          "index": 5,
+          "text": "llegar"
+        },
+        {
+          "index": 6,
+          "text": "a"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "feria",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "donde"
+        },
+        {
+          "index": 10,
+          "text": "el"
+        },
+        {
+          "index": 11,
+          "text": "aroma"
+        },
+        {
+          "index": 12,
+          "text": "a"
+        },
+        {
+          "index": 13,
+          "text": "papel"
+        },
+        {
+          "index": 14,
+          "text": "nuevo"
+        },
+        {
+          "index": 15,
+          "text": "y"
+        },
+        {
+          "index": 16,
+          "text": "pimientos"
+        },
+        {
+          "index": 17,
+          "text": "asados"
+        },
+        {
+          "index": 18,
+          "text": "se"
+        },
+        {
+          "index": 19,
+          "text": "mezclaba"
+        },
+        {
+          "index": 20,
+          "text": "con"
+        },
+        {
+          "index": 21,
+          "text": "las"
+        },
+        {
+          "index": 22,
+          "text": "voces"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "los"
+        },
+        {
+          "index": 25,
+          "text": "visitantes",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "She was looking for a thoughtful essay, and a bookseller accompanied her to a nearby tent to recommend several titles.",
+      "targetText": "Buscaba un ensayo profundo, y un librero la acompañó hasta una carpa cercana para recomendarle varios títulos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Buscaba"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "ensayo",
+          "gloss": "essay (nonfiction)"
+        },
+        {
+          "index": 3,
+          "text": "profundo",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "librero",
+          "gloss": "bookseller"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "acompañó"
+        },
+        {
+          "index": 9,
+          "text": "hasta"
+        },
+        {
+          "index": 10,
+          "text": "una"
+        },
+        {
+          "index": 11,
+          "text": "carpa",
+          "gloss": "tent pavilion"
+        },
+        {
+          "index": 12,
+          "text": "cercana"
+        },
+        {
+          "index": 13,
+          "text": "para"
+        },
+        {
+          "index": 14,
+          "text": "recomendarle"
+        },
+        {
+          "index": 15,
+          "text": "varios"
+        },
+        {
+          "index": 16,
+          "text": "títulos",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The line seemed to take forever under the sun, but the wait was worthwhile: Isa bought an unusual novel about a protagonist who collects lost posters.",
+      "targetText": "La cola tardaba medio siglo bajo el sol, pero la espera valió la pena: Isa compró una novela peculiar sobre una protagonista que colecciona carteles perdidos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "cola"
+        },
+        {
+          "index": 2,
+          "text": "tardaba"
+        },
+        {
+          "index": 3,
+          "text": "medio"
+        },
+        {
+          "index": 4,
+          "text": "siglo"
+        },
+        {
+          "index": 5,
+          "text": "bajo"
+        },
+        {
+          "index": 6,
+          "text": "el"
+        },
+        {
+          "index": 7,
+          "text": "sol",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "pero"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "espera"
+        },
+        {
+          "index": 11,
+          "text": "valió"
+        },
+        {
+          "index": 12,
+          "text": "la"
+        },
+        {
+          "index": 13,
+          "text": "pena",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 14,
+          "text": "Isa"
+        },
+        {
+          "index": 15,
+          "text": "compró"
+        },
+        {
+          "index": 16,
+          "text": "una"
+        },
+        {
+          "index": 17,
+          "text": "novela"
+        },
+        {
+          "index": 18,
+          "text": "peculiar"
+        },
+        {
+          "index": 19,
+          "text": "sobre"
+        },
+        {
+          "index": 20,
+          "text": "una"
+        },
+        {
+          "index": 21,
+          "text": "protagonista"
+        },
+        {
+          "index": 22,
+          "text": "que"
+        },
+        {
+          "index": 23,
+          "text": "colecciona"
+        },
+        {
+          "index": 24,
+          "text": "carteles"
+        },
+        {
+          "index": 25,
+          "text": "perdidos",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "In the next tent, an author was writing dedications. Isa confessed that if the pacing falls apart too late, she leaves the book unfinished.",
+      "targetText": "En la siguiente carpa, una autora escribía dedicatorias. Isa le confesó que, si el ritmo se rompe demasiado tarde, deja el libro sin terminar.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "la"
+        },
+        {
+          "index": 2,
+          "text": "siguiente"
+        },
+        {
+          "index": 3,
+          "text": "carpa",
+          "trailingPunct": ",",
+          "gloss": "tent pavilion"
+        },
+        {
+          "index": 4,
+          "text": "una"
+        },
+        {
+          "index": 5,
+          "text": "autora"
+        },
+        {
+          "index": 6,
+          "text": "escribía"
+        },
+        {
+          "index": 7,
+          "text": "dedicatorias",
+          "trailingPunct": ".",
+          "gloss": "dedications"
+        },
+        {
+          "index": 8,
+          "text": "Isa"
+        },
+        {
+          "index": 9,
+          "text": "le"
+        },
+        {
+          "index": 10,
+          "text": "confesó"
+        },
+        {
+          "index": 11,
+          "text": "que",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "si"
+        },
+        {
+          "index": 13,
+          "text": "el"
+        },
+        {
+          "index": 14,
+          "text": "ritmo",
+          "gloss": "narrative pacing"
+        },
+        {
+          "index": 15,
+          "text": "se"
+        },
+        {
+          "index": 16,
+          "text": "rompe"
+        },
+        {
+          "index": 17,
+          "text": "demasiado"
+        },
+        {
+          "index": 18,
+          "text": "tarde",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "deja"
+        },
+        {
+          "index": 20,
+          "text": "el"
+        },
+        {
+          "index": 21,
+          "text": "libro"
+        },
+        {
+          "index": 22,
+          "text": "sin"
+        },
+        {
+          "index": 23,
+          "text": "terminar",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The author smiled, wrote a dedication for Isa, and read it aloud before handing the novel back to her.",
+      "targetText": "La autora sonrió, escribió una dedicatoria para Isa y la leyó en voz alta antes de devolverle la novela.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "autora"
+        },
+        {
+          "index": 2,
+          "text": "sonrió",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "escribió"
+        },
+        {
+          "index": 4,
+          "text": "una"
+        },
+        {
+          "index": 5,
+          "text": "dedicatoria"
+        },
+        {
+          "index": 6,
+          "text": "para"
+        },
+        {
+          "index": 7,
+          "text": "Isa"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "leyó"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "voz"
+        },
+        {
+          "index": 13,
+          "text": "alta"
+        },
+        {
+          "index": 14,
+          "text": "antes"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "devolverle"
+        },
+        {
+          "index": 17,
+          "text": "la"
+        },
+        {
+          "index": 18,
+          "text": "novela",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Isa put the novel and the essay in a reusable bag and decided to call her sister before dinner to tell her about the encounter.",
+      "targetText": "Isa guardó la novela y el ensayo en una bolsa reutilizable y decidió llamar a su hermana antes de cenar para contarle el encuentro.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Isa"
+        },
+        {
+          "index": 1,
+          "text": "guardó"
+        },
+        {
+          "index": 2,
+          "text": "la"
+        },
+        {
+          "index": 3,
+          "text": "novela"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "el"
+        },
+        {
+          "index": 6,
+          "text": "ensayo",
+          "gloss": "essay (nonfiction)"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "una"
+        },
+        {
+          "index": 9,
+          "text": "bolsa"
+        },
+        {
+          "index": 10,
+          "text": "reutilizable"
+        },
+        {
+          "index": 11,
+          "text": "y"
+        },
+        {
+          "index": 12,
+          "text": "decidió"
+        },
+        {
+          "index": 13,
+          "text": "llamar"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "su"
+        },
+        {
+          "index": 16,
+          "text": "hermana"
+        },
+        {
+          "index": 17,
+          "text": "antes"
+        },
+        {
+          "index": 18,
+          "text": "de"
+        },
+        {
+          "index": 19,
+          "text": "cenar"
+        },
+        {
+          "index": 20,
+          "text": "para"
+        },
+        {
+          "index": 21,
+          "text": "contarle"
+        },
+        {
+          "index": 22,
+          "text": "el"
+        },
+        {
+          "index": 23,
+          "text": "encuentro",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "That night, she opened the signed novel and read the first chapter without checking the time.",
+      "targetText": "Esa noche abrió la novela firmada y leyó el primer capítulo sin mirar la hora.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Esa"
+        },
+        {
+          "index": 1,
+          "text": "noche"
+        },
+        {
+          "index": 2,
+          "text": "abrió"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "novela"
+        },
+        {
+          "index": 5,
+          "text": "firmada"
+        },
+        {
+          "index": 6,
+          "text": "y"
+        },
+        {
+          "index": 7,
+          "text": "leyó"
+        },
+        {
+          "index": 8,
+          "text": "el"
+        },
+        {
+          "index": 9,
+          "text": "primer"
+        },
+        {
+          "index": 10,
+          "text": "capítulo"
+        },
+        {
+          "index": 11,
+          "text": "sin"
+        },
+        {
+          "index": 12,
+          "text": "mirar"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "hora",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 151,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-feria-del-libro-en-madrid"
+  },
+  "summary": "At Madrid's Book Fair, Isa finds a novel, meets its author, and leaves with a dedication worth sharing.",
+  "readingMinutes": 2,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

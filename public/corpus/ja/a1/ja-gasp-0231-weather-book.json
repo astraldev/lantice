@@ -1,0 +1,239 @@
+{
+  "id": "ja-gasp-0231-weather-book",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "お天気の本",
+  "sourceTitle": "Weather book",
+  "summary": "It is dry.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "It is dry.",
+      "targetText": "乾燥しているよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "乾燥"
+        },
+        {
+          "index": 1,
+          "text": "し"
+        },
+        {
+          "index": 2,
+          "text": "て"
+        },
+        {
+          "index": 3,
+          "text": "いる"
+        },
+        {
+          "index": 4,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The sun is hot.",
+      "targetText": "お日さまが暖かい。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お"
+        },
+        {
+          "index": 1,
+          "text": "日"
+        },
+        {
+          "index": 2,
+          "text": "さま"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "暖かい",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "It is windy.",
+      "targetText": "風が吹いてるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "風"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "吹"
+        },
+        {
+          "index": 3,
+          "text": "い"
+        },
+        {
+          "index": 4,
+          "text": "てるよ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "It is cloudy.",
+      "targetText": "雲っているよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "雲"
+        },
+        {
+          "index": 1,
+          "text": "って"
+        },
+        {
+          "index": 2,
+          "text": "いる"
+        },
+        {
+          "index": 3,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "It is cold.",
+      "targetText": "寒いよう。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "寒い"
+        },
+        {
+          "index": 1,
+          "text": "よう",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "It is raining.",
+      "targetText": "雨が降っているよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "雨"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "降"
+        },
+        {
+          "index": 3,
+          "text": "って"
+        },
+        {
+          "index": 4,
+          "text": "いる"
+        },
+        {
+          "index": 5,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "There is thunder.",
+      "targetText": "雷が鳴ってるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "雷"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "鳴"
+        },
+        {
+          "index": 3,
+          "text": "って"
+        },
+        {
+          "index": 4,
+          "text": "る"
+        },
+        {
+          "index": 5,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "I see a rainbow.",
+      "targetText": "虹が見えるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "虹"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "見える"
+        },
+        {
+          "index": 3,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 37,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

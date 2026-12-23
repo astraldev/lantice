@@ -1,0 +1,1434 @@
+{
+  "id": "ar-gasp-0158-hen-and-eagle",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B1",
+  "title": "الدجاجة والنسر",
+  "sourceTitle": "Hen and Eagle",
+  "summary": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly.",
+  "readingMinutes": 3,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly.",
+      "targetText": "في قديم الزمان، كانت الدجاجة والنسر أصدقاء. كانوا يعيشون في سلام مع جميع الطيور الأخرى. كان لا يستطيع أياً منهما الطيران.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "قديم"
+        },
+        {
+          "index": 2,
+          "text": "الزمان",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "كانت"
+        },
+        {
+          "index": 4,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 5,
+          "text": "والنسر"
+        },
+        {
+          "index": 6,
+          "text": "أصدقاء",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "كانوا"
+        },
+        {
+          "index": 8,
+          "text": "يعيشون"
+        },
+        {
+          "index": 9,
+          "text": "في"
+        },
+        {
+          "index": 10,
+          "text": "سلام"
+        },
+        {
+          "index": 11,
+          "text": "مع"
+        },
+        {
+          "index": 12,
+          "text": "جميع"
+        },
+        {
+          "index": 13,
+          "text": "الطيور"
+        },
+        {
+          "index": 14,
+          "text": "الأخرى",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "كان"
+        },
+        {
+          "index": 16,
+          "text": "لا"
+        },
+        {
+          "index": 17,
+          "text": "يستطيع"
+        },
+        {
+          "index": 18,
+          "text": "أيا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 19,
+          "text": "منهما"
+        },
+        {
+          "index": 20,
+          "text": "الطيران",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One day, there was famine in the land. Eagle had to walk very far to find food. She came back very tired. \"There must be an easier way to travel!\" said Eagle.",
+      "targetText": "في يوم من الأيام، كان هناك مجاعة في الأرض. كان على النسر السير بعيداً جداً للعثور على طعام. وكان يعود متعباً جداً. فقال النسر \"يجب أن يكون هناك وسيلة أسهل للسفر!\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "كان"
+        },
+        {
+          "index": 5,
+          "text": "هناك"
+        },
+        {
+          "index": 6,
+          "text": "مجاعة"
+        },
+        {
+          "index": 7,
+          "text": "في"
+        },
+        {
+          "index": 8,
+          "text": "الأرض",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "كان"
+        },
+        {
+          "index": 10,
+          "text": "على"
+        },
+        {
+          "index": 11,
+          "text": "النسر"
+        },
+        {
+          "index": 12,
+          "text": "السير"
+        },
+        {
+          "index": 13,
+          "text": "بعيدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 14,
+          "text": "جدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 15,
+          "text": "للعثور"
+        },
+        {
+          "index": 16,
+          "text": "على"
+        },
+        {
+          "index": 17,
+          "text": "طعام",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "وكان"
+        },
+        {
+          "index": 19,
+          "text": "يعود"
+        },
+        {
+          "index": 20,
+          "text": "متعبا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 21,
+          "text": "جدا",
+          "trailingPunct": "ً."
+        },
+        {
+          "index": 22,
+          "text": "فقال"
+        },
+        {
+          "index": 23,
+          "text": "النسر"
+        },
+        {
+          "index": 24,
+          "text": "يجب",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 25,
+          "text": "أن"
+        },
+        {
+          "index": 26,
+          "text": "يكون"
+        },
+        {
+          "index": 27,
+          "text": "هناك"
+        },
+        {
+          "index": 28,
+          "text": "وسيلة"
+        },
+        {
+          "index": 29,
+          "text": "أسهل"
+        },
+        {
+          "index": 30,
+          "text": "للسفر",
+          "trailingPunct": "!\"."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "After a good night's sleep, Hen had a brilliant idea. She began collecting the fallen feathers from all their bird friends. \"Let's sew them together on top of our own feathers,\" she said. \"Perhaps that will make it easier to travel.\"",
+      "targetText": "بعد ليلة من النوم الجيد، فكرت الدجاجة بفكرة رائعة. بدأت بجمع الريش الذي تساقط من جميع أصدقائهم الطيور. و قالت \"لنقم بخياطة هذا الريش فوق الريش الخاص بنا، لعل هذا سيجعل السفر أسهل\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بعد"
+        },
+        {
+          "index": 1,
+          "text": "ليلة"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "النوم"
+        },
+        {
+          "index": 4,
+          "text": "الجيد",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 5,
+          "text": "فكرت"
+        },
+        {
+          "index": 6,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 7,
+          "text": "بفكرة"
+        },
+        {
+          "index": 8,
+          "text": "رائعة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "بدأت"
+        },
+        {
+          "index": 10,
+          "text": "بجمع"
+        },
+        {
+          "index": 11,
+          "text": "الريش"
+        },
+        {
+          "index": 12,
+          "text": "الذي"
+        },
+        {
+          "index": 13,
+          "text": "تساقط"
+        },
+        {
+          "index": 14,
+          "text": "من"
+        },
+        {
+          "index": 15,
+          "text": "جميع"
+        },
+        {
+          "index": 16,
+          "text": "أصدقائهم"
+        },
+        {
+          "index": 17,
+          "text": "الطيور",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "و"
+        },
+        {
+          "index": 19,
+          "text": "قالت"
+        },
+        {
+          "index": 20,
+          "text": "لنقم",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 21,
+          "text": "بخياطة"
+        },
+        {
+          "index": 22,
+          "text": "هذا"
+        },
+        {
+          "index": 23,
+          "text": "الريش"
+        },
+        {
+          "index": 24,
+          "text": "فوق"
+        },
+        {
+          "index": 25,
+          "text": "الريش"
+        },
+        {
+          "index": 26,
+          "text": "الخاص"
+        },
+        {
+          "index": 27,
+          "text": "بنا",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 28,
+          "text": "لعل"
+        },
+        {
+          "index": 29,
+          "text": "هذا"
+        },
+        {
+          "index": 30,
+          "text": "سيجعل"
+        },
+        {
+          "index": 31,
+          "text": "السفر"
+        },
+        {
+          "index": 32,
+          "text": "أسهل",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Eagle was the only one in the village with a needle, so she started sewing first. She made herself a pair of beautiful wings and flew high above Hen. Hen borrowed the needle but she soon got tired of sewing. She left the needle on the cupboard and went into the kitchen to prepare food for her children.",
+      "targetText": "كان النسر هو الوحيد في القرية الذي يملك إبرة، فبدأت بالخياطة أولا. و صنع لنفسه زوجا جميلا من الأجنحة وطار عاليا فوق الدجاجة. اقترضت الدجاجة الإبرة لكنها سرعان ما تعبت من الخياطة. تركت الإبرة على الدولاب وذهبت إلى المطبخ لإعداد الطعام لأطفالها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "النسر"
+        },
+        {
+          "index": 2,
+          "text": "هو"
+        },
+        {
+          "index": 3,
+          "text": "الوحيد"
+        },
+        {
+          "index": 4,
+          "text": "في"
+        },
+        {
+          "index": 5,
+          "text": "القرية"
+        },
+        {
+          "index": 6,
+          "text": "الذي"
+        },
+        {
+          "index": 7,
+          "text": "يملك"
+        },
+        {
+          "index": 8,
+          "text": "إبرة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 9,
+          "text": "فبدأت"
+        },
+        {
+          "index": 10,
+          "text": "بالخياطة"
+        },
+        {
+          "index": 11,
+          "text": "أولا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "و"
+        },
+        {
+          "index": 13,
+          "text": "صنع"
+        },
+        {
+          "index": 14,
+          "text": "لنفسه"
+        },
+        {
+          "index": 15,
+          "text": "زوجا"
+        },
+        {
+          "index": 16,
+          "text": "جميلا"
+        },
+        {
+          "index": 17,
+          "text": "من"
+        },
+        {
+          "index": 18,
+          "text": "الأجنحة"
+        },
+        {
+          "index": 19,
+          "text": "وطار"
+        },
+        {
+          "index": 20,
+          "text": "عاليا"
+        },
+        {
+          "index": 21,
+          "text": "فوق"
+        },
+        {
+          "index": 22,
+          "text": "الدجاجة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "اقترضت"
+        },
+        {
+          "index": 24,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 25,
+          "text": "الإبرة"
+        },
+        {
+          "index": 26,
+          "text": "لكنها"
+        },
+        {
+          "index": 27,
+          "text": "سرعان"
+        },
+        {
+          "index": 28,
+          "text": "ما"
+        },
+        {
+          "index": 29,
+          "text": "تعبت"
+        },
+        {
+          "index": 30,
+          "text": "من"
+        },
+        {
+          "index": 31,
+          "text": "الخياطة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "تركت"
+        },
+        {
+          "index": 33,
+          "text": "الإبرة"
+        },
+        {
+          "index": 34,
+          "text": "على"
+        },
+        {
+          "index": 35,
+          "text": "الدولاب"
+        },
+        {
+          "index": 36,
+          "text": "وذهبت"
+        },
+        {
+          "index": 37,
+          "text": "إلى"
+        },
+        {
+          "index": 38,
+          "text": "المطبخ"
+        },
+        {
+          "index": 39,
+          "text": "لإعداد"
+        },
+        {
+          "index": 40,
+          "text": "الطعام"
+        },
+        {
+          "index": 41,
+          "text": "لأطفالها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "But the other birds had seen Eagle flying away. They asked Hen to lend them the needle to make wings for themselves too. Soon there were birds flying all over the sky.",
+      "targetText": "عندما رأت الطيور الأخرى النسر يطير بعيدا. طلبوا من الدجاجة أن تعيرهم الإبرة لصناعة أجنحة لأنفسهم أيضا. بعد ذلك أصبحت هناك طيور تحلق في السماء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "رأت"
+        },
+        {
+          "index": 2,
+          "text": "الطيور"
+        },
+        {
+          "index": 3,
+          "text": "الأخرى"
+        },
+        {
+          "index": 4,
+          "text": "النسر"
+        },
+        {
+          "index": 5,
+          "text": "يطير"
+        },
+        {
+          "index": 6,
+          "text": "بعيدا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "طلبوا"
+        },
+        {
+          "index": 8,
+          "text": "من"
+        },
+        {
+          "index": 9,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 10,
+          "text": "أن"
+        },
+        {
+          "index": 11,
+          "text": "تعيرهم"
+        },
+        {
+          "index": 12,
+          "text": "الإبرة"
+        },
+        {
+          "index": 13,
+          "text": "لصناعة"
+        },
+        {
+          "index": 14,
+          "text": "أجنحة"
+        },
+        {
+          "index": 15,
+          "text": "لأنفسهم"
+        },
+        {
+          "index": 16,
+          "text": "أيضا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "بعد"
+        },
+        {
+          "index": 18,
+          "text": "ذلك"
+        },
+        {
+          "index": 19,
+          "text": "أصبحت"
+        },
+        {
+          "index": 20,
+          "text": "هناك"
+        },
+        {
+          "index": 21,
+          "text": "طيور"
+        },
+        {
+          "index": 22,
+          "text": "تحلق"
+        },
+        {
+          "index": 23,
+          "text": "في"
+        },
+        {
+          "index": 24,
+          "text": "السماء",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "When the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it. When they got tired of the game, they left the needle in the sand.",
+      "targetText": "عندما أعاد آخر طائر الإبرة المقترضة، لم تكن هناك الدجاجة. فأخذ أطفال الدجاجة الإبرة وبدأوا في اللعب بها. عندما سئموا من اللعبة، تركوا الإبرة في الرمال.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "أعاد"
+        },
+        {
+          "index": 2,
+          "text": "آخر"
+        },
+        {
+          "index": 3,
+          "text": "طائر"
+        },
+        {
+          "index": 4,
+          "text": "الإبرة"
+        },
+        {
+          "index": 5,
+          "text": "المقترضة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "لم"
+        },
+        {
+          "index": 7,
+          "text": "تكن"
+        },
+        {
+          "index": 8,
+          "text": "هناك"
+        },
+        {
+          "index": 9,
+          "text": "الدجاجة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "فأخذ"
+        },
+        {
+          "index": 11,
+          "text": "أطفال"
+        },
+        {
+          "index": 12,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 13,
+          "text": "الإبرة"
+        },
+        {
+          "index": 14,
+          "text": "وبدأوا"
+        },
+        {
+          "index": 15,
+          "text": "في"
+        },
+        {
+          "index": 16,
+          "text": "اللعب"
+        },
+        {
+          "index": 17,
+          "text": "بها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "عندما"
+        },
+        {
+          "index": 19,
+          "text": "سئموا"
+        },
+        {
+          "index": 20,
+          "text": "من"
+        },
+        {
+          "index": 21,
+          "text": "اللعبة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 22,
+          "text": "تركوا"
+        },
+        {
+          "index": 23,
+          "text": "الإبرة"
+        },
+        {
+          "index": 24,
+          "text": "في"
+        },
+        {
+          "index": 25,
+          "text": "الرمال",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Later that afternoon, Eagle returned. She asked for the needle to fix some feathers that had loosened on her journey. Hen looked on the cupboard. She looked in the kitchen. She looked in the yard. But the needle was nowhere to be found.",
+      "targetText": "في وقت لاحق بعد ظهر ذلك اليوم، عاد النسر. وسأل عن الإبرة لإصلاح بعض الريش الذي تفكك خلال رحلته. بحثت الدجاجة عن الإبرة على الدولاب. وبحثت في المطبخ. وبحثت في الفناء. ولكنها لم تعثر على أي أثر للإبرة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "وقت"
+        },
+        {
+          "index": 2,
+          "text": "لاحق"
+        },
+        {
+          "index": 3,
+          "text": "بعد"
+        },
+        {
+          "index": 4,
+          "text": "ظهر"
+        },
+        {
+          "index": 5,
+          "text": "ذلك"
+        },
+        {
+          "index": 6,
+          "text": "اليوم",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 7,
+          "text": "عاد"
+        },
+        {
+          "index": 8,
+          "text": "النسر",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "وسأل"
+        },
+        {
+          "index": 10,
+          "text": "عن"
+        },
+        {
+          "index": 11,
+          "text": "الإبرة"
+        },
+        {
+          "index": 12,
+          "text": "لإصلاح"
+        },
+        {
+          "index": 13,
+          "text": "بعض"
+        },
+        {
+          "index": 14,
+          "text": "الريش"
+        },
+        {
+          "index": 15,
+          "text": "الذي"
+        },
+        {
+          "index": 16,
+          "text": "تفكك"
+        },
+        {
+          "index": 17,
+          "text": "خلال"
+        },
+        {
+          "index": 18,
+          "text": "رحلته",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "بحثت"
+        },
+        {
+          "index": 20,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 21,
+          "text": "عن"
+        },
+        {
+          "index": 22,
+          "text": "الإبرة"
+        },
+        {
+          "index": 23,
+          "text": "على"
+        },
+        {
+          "index": 24,
+          "text": "الدولاب",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "وبحثت"
+        },
+        {
+          "index": 26,
+          "text": "في"
+        },
+        {
+          "index": 27,
+          "text": "المطبخ",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "وبحثت"
+        },
+        {
+          "index": 29,
+          "text": "في"
+        },
+        {
+          "index": 30,
+          "text": "الفناء",
+          "trailingPunct": "."
+        },
+        {
+          "index": 31,
+          "text": "ولكنها"
+        },
+        {
+          "index": 32,
+          "text": "لم"
+        },
+        {
+          "index": 33,
+          "text": "تعثر"
+        },
+        {
+          "index": 34,
+          "text": "على"
+        },
+        {
+          "index": 35,
+          "text": "أي"
+        },
+        {
+          "index": 36,
+          "text": "أثر"
+        },
+        {
+          "index": 37,
+          "text": "للإبرة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"Just give me a day,\" Hen begged Eagle. \"Then you can fix your wing and fly away to get food again.\" \"Just one more day,\" said Eagle. \"If you can't find the needle, you'll have to give me one of your chicks as payment.\"",
+      "targetText": "توسلت الدجاجة للنسر: \"فقط أمهلني يوماً واحداً، ثم سيمكنك إصلاح جناحك و الطيران بعيداً للحصول على الطعام مرة أخرى\". قال النسر \"إذا لم تتمكني من العثور على الإبرة، ستعطيني أحد أطفالك كثمن للإبرة\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "توسلت"
+        },
+        {
+          "index": 1,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 2,
+          "text": "للنسر",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 3,
+          "text": "فقط",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 4,
+          "text": "أمهلني"
+        },
+        {
+          "index": 5,
+          "text": "يوما",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 6,
+          "text": "واحدا",
+          "trailingPunct": "ً،"
+        },
+        {
+          "index": 7,
+          "text": "ثم"
+        },
+        {
+          "index": 8,
+          "text": "سيمكنك"
+        },
+        {
+          "index": 9,
+          "text": "إصلاح"
+        },
+        {
+          "index": 10,
+          "text": "جناحك"
+        },
+        {
+          "index": 11,
+          "text": "و"
+        },
+        {
+          "index": 12,
+          "text": "الطيران"
+        },
+        {
+          "index": 13,
+          "text": "بعيدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 14,
+          "text": "للحصول"
+        },
+        {
+          "index": 15,
+          "text": "على"
+        },
+        {
+          "index": 16,
+          "text": "الطعام"
+        },
+        {
+          "index": 17,
+          "text": "مرة"
+        },
+        {
+          "index": 18,
+          "text": "أخرى",
+          "trailingPunct": "\"."
+        },
+        {
+          "index": 19,
+          "text": "قال"
+        },
+        {
+          "index": 20,
+          "text": "النسر"
+        },
+        {
+          "index": 21,
+          "text": "إذا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 22,
+          "text": "لم"
+        },
+        {
+          "index": 23,
+          "text": "تتمكني"
+        },
+        {
+          "index": 24,
+          "text": "من"
+        },
+        {
+          "index": 25,
+          "text": "العثور"
+        },
+        {
+          "index": 26,
+          "text": "على"
+        },
+        {
+          "index": 27,
+          "text": "الإبرة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 28,
+          "text": "ستعطيني"
+        },
+        {
+          "index": 29,
+          "text": "أحد"
+        },
+        {
+          "index": 30,
+          "text": "أطفالك"
+        },
+        {
+          "index": 31,
+          "text": "كثمن"
+        },
+        {
+          "index": 32,
+          "text": "للإبرة",
+          "trailingPunct": "\"."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "When Eagle came the next day, she found Hen scratching in the sand, but no needle. So Eagle flew down very fast and caught one of the chicks. She carried it away. Forever after that, whenever Eagle appears, she finds Hen scratching in the sand for the needle.",
+      "targetText": "عندما جاء النسر في اليوم التالي، وجد الدجاجة تبحث في الرمال، ولكن لا أثر للإبرة. فطار النسر إلى أسفل سريعا واختطف أحد أطفال الدجاجة وحمله بعيدا. بعد ذلك، كان كلما يظهر النسر، يجد الدجاجة تبحث في الرمال عن الإبرة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "جاء"
+        },
+        {
+          "index": 2,
+          "text": "النسر"
+        },
+        {
+          "index": 3,
+          "text": "في"
+        },
+        {
+          "index": 4,
+          "text": "اليوم"
+        },
+        {
+          "index": 5,
+          "text": "التالي",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "وجد"
+        },
+        {
+          "index": 7,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 8,
+          "text": "تبحث"
+        },
+        {
+          "index": 9,
+          "text": "في"
+        },
+        {
+          "index": 10,
+          "text": "الرمال",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 11,
+          "text": "ولكن"
+        },
+        {
+          "index": 12,
+          "text": "لا"
+        },
+        {
+          "index": 13,
+          "text": "أثر"
+        },
+        {
+          "index": 14,
+          "text": "للإبرة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "فطار"
+        },
+        {
+          "index": 16,
+          "text": "النسر"
+        },
+        {
+          "index": 17,
+          "text": "إلى"
+        },
+        {
+          "index": 18,
+          "text": "أسفل"
+        },
+        {
+          "index": 19,
+          "text": "سريعا"
+        },
+        {
+          "index": 20,
+          "text": "واختطف"
+        },
+        {
+          "index": 21,
+          "text": "أحد"
+        },
+        {
+          "index": 22,
+          "text": "أطفال"
+        },
+        {
+          "index": 23,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 24,
+          "text": "وحمله"
+        },
+        {
+          "index": 25,
+          "text": "بعيدا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "بعد"
+        },
+        {
+          "index": 27,
+          "text": "ذلك",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 28,
+          "text": "كان"
+        },
+        {
+          "index": 29,
+          "text": "كلما"
+        },
+        {
+          "index": 30,
+          "text": "يظهر"
+        },
+        {
+          "index": 31,
+          "text": "النسر",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 32,
+          "text": "يجد"
+        },
+        {
+          "index": 33,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 34,
+          "text": "تبحث"
+        },
+        {
+          "index": 35,
+          "text": "في"
+        },
+        {
+          "index": 36,
+          "text": "الرمال"
+        },
+        {
+          "index": 37,
+          "text": "عن"
+        },
+        {
+          "index": 38,
+          "text": "الإبرة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "As the shadow of Eagle's wing falls on the ground, Hen warns her chicks. \"Get out of the bare and dry land.\" And they respond: \"We are not fools. We will run.\"",
+      "targetText": "كان كلما يظهر ظل جناح النسر على الأرض، تحذر الدجاجة فراخها. \"اخرجوا من الأرض الجرداء فليس فيها مخبأ.\" وكانت الفراخ تجيبها: \"طبعاً سوف نقوم بالهرب، لسنا أغبياء\".",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "كلما"
+        },
+        {
+          "index": 2,
+          "text": "يظهر"
+        },
+        {
+          "index": 3,
+          "text": "ظل"
+        },
+        {
+          "index": 4,
+          "text": "جناح"
+        },
+        {
+          "index": 5,
+          "text": "النسر"
+        },
+        {
+          "index": 6,
+          "text": "على"
+        },
+        {
+          "index": 7,
+          "text": "الأرض",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 8,
+          "text": "تحذر"
+        },
+        {
+          "index": 9,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 10,
+          "text": "فراخها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "اخرجوا",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 12,
+          "text": "من"
+        },
+        {
+          "index": 13,
+          "text": "الأرض"
+        },
+        {
+          "index": 14,
+          "text": "الجرداء"
+        },
+        {
+          "index": 15,
+          "text": "فليس"
+        },
+        {
+          "index": 16,
+          "text": "فيها"
+        },
+        {
+          "index": 17,
+          "text": "مخبأ",
+          "trailingPunct": ".\""
+        },
+        {
+          "index": 18,
+          "text": "وكانت"
+        },
+        {
+          "index": 19,
+          "text": "الفراخ"
+        },
+        {
+          "index": 20,
+          "text": "تجيبها",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 21,
+          "text": "طبعا",
+          "leadingPunct": "\"",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 22,
+          "text": "سوف"
+        },
+        {
+          "index": 23,
+          "text": "نقوم"
+        },
+        {
+          "index": 24,
+          "text": "بالهرب",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 25,
+          "text": "لسنا"
+        },
+        {
+          "index": 26,
+          "text": "أغبياء",
+          "trailingPunct": "\"."
+        }
+      ]
+    }
+  ],
+  "wordCount": 315,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

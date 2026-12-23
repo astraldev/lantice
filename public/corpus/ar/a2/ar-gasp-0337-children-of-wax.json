@@ -1,0 +1,578 @@
+{
+  "id": "ar-gasp-0337-children-of-wax",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "أطفال الشمع",
+  "sourceTitle": "Children of wax",
+  "summary": "Once upon a time, there lived a happy family.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Once upon a time, there lived a happy family.",
+      "targetText": "في يوم من الأيام، كانت هناك عائلة سعيدة",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "كانت"
+        },
+        {
+          "index": 5,
+          "text": "هناك"
+        },
+        {
+          "index": 6,
+          "text": "عائلة"
+        },
+        {
+          "index": 7,
+          "text": "سعيدة"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "They never fought with each other. They helped their parents at home and in the fields.",
+      "targetText": "لم يحدث بينهم أي خلاف قط. كانوا دائما يعاونون والديهم في الحقل وفي المنزل.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لم"
+        },
+        {
+          "index": 1,
+          "text": "يحدث"
+        },
+        {
+          "index": 2,
+          "text": "بينهم"
+        },
+        {
+          "index": 3,
+          "text": "أي"
+        },
+        {
+          "index": 4,
+          "text": "خلاف"
+        },
+        {
+          "index": 5,
+          "text": "قط",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "كانوا"
+        },
+        {
+          "index": 7,
+          "text": "دائما"
+        },
+        {
+          "index": 8,
+          "text": "يعاونون"
+        },
+        {
+          "index": 9,
+          "text": "والديهم"
+        },
+        {
+          "index": 10,
+          "text": "في"
+        },
+        {
+          "index": 11,
+          "text": "الحقل"
+        },
+        {
+          "index": 12,
+          "text": "وفي"
+        },
+        {
+          "index": 13,
+          "text": "المنزل",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "But they were not allowed to go near a fire.",
+      "targetText": "لكن لم يسمح لهم بالاقتراب من النار أبدا.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لكن"
+        },
+        {
+          "index": 1,
+          "text": "لم"
+        },
+        {
+          "index": 2,
+          "text": "يسمح"
+        },
+        {
+          "index": 3,
+          "text": "لهم"
+        },
+        {
+          "index": 4,
+          "text": "بالاقتراب"
+        },
+        {
+          "index": 5,
+          "text": "من"
+        },
+        {
+          "index": 6,
+          "text": "النار"
+        },
+        {
+          "index": 7,
+          "text": "أبدا",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "They had to do all their work during the night. Because they were made of wax!",
+      "targetText": "كان عليهم القيام بكل ما لديهم من أعمال خلال الليل، لأنهم مصنعون من الشمع.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "عليهم"
+        },
+        {
+          "index": 2,
+          "text": "القيام"
+        },
+        {
+          "index": 3,
+          "text": "بكل"
+        },
+        {
+          "index": 4,
+          "text": "ما"
+        },
+        {
+          "index": 5,
+          "text": "لديهم"
+        },
+        {
+          "index": 6,
+          "text": "من"
+        },
+        {
+          "index": 7,
+          "text": "أعمال"
+        },
+        {
+          "index": 8,
+          "text": "خلال"
+        },
+        {
+          "index": 9,
+          "text": "الليل",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 10,
+          "text": "لأنهم"
+        },
+        {
+          "index": 11,
+          "text": "مصنعون"
+        },
+        {
+          "index": 12,
+          "text": "من"
+        },
+        {
+          "index": 13,
+          "text": "الشمع",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "But one of the boys longed to go out in the sunlight.",
+      "targetText": "ولكن أحد الأولاد كان يتوق إلى الخروج في ضوء الشمس.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ولكن"
+        },
+        {
+          "index": 1,
+          "text": "أحد"
+        },
+        {
+          "index": 2,
+          "text": "الأولاد"
+        },
+        {
+          "index": 3,
+          "text": "كان"
+        },
+        {
+          "index": 4,
+          "text": "يتوق"
+        },
+        {
+          "index": 5,
+          "text": "إلى"
+        },
+        {
+          "index": 6,
+          "text": "الخروج"
+        },
+        {
+          "index": 7,
+          "text": "في"
+        },
+        {
+          "index": 8,
+          "text": "ضوء"
+        },
+        {
+          "index": 9,
+          "text": "الشمس",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "One day the longing was too strong. His brothers warned him...",
+      "targetText": "وذات يوم اشتدت رغبته في الخروج في النهار، فحذروه إخوته ...",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وذات"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "اشتدت"
+        },
+        {
+          "index": 3,
+          "text": "رغبته"
+        },
+        {
+          "index": 4,
+          "text": "في"
+        },
+        {
+          "index": 5,
+          "text": "الخروج"
+        },
+        {
+          "index": 6,
+          "text": "في"
+        },
+        {
+          "index": 7,
+          "text": "النهار",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 8,
+          "text": "فحذروه"
+        },
+        {
+          "index": 9,
+          "text": "إخوته",
+          "trailingPunct": "..."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "But it was too late! He melted in the hot sun.",
+      "targetText": "ولكن بعد فوات الأوان! فقد ذاب في الشمس الحارقة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ولكن"
+        },
+        {
+          "index": 1,
+          "text": "بعد"
+        },
+        {
+          "index": 2,
+          "text": "فوات"
+        },
+        {
+          "index": 3,
+          "text": "الأوان",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 4,
+          "text": "فقد"
+        },
+        {
+          "index": 5,
+          "text": "ذاب"
+        },
+        {
+          "index": 6,
+          "text": "في"
+        },
+        {
+          "index": 7,
+          "text": "الشمس"
+        },
+        {
+          "index": 8,
+          "text": "الحارقة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The wax children were so sad to see their brother melting away.",
+      "targetText": "كان أطفال الشمع حزينين للغاية لرؤية أخيهم يذوب.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "أطفال"
+        },
+        {
+          "index": 2,
+          "text": "الشمع"
+        },
+        {
+          "index": 3,
+          "text": "حزينين"
+        },
+        {
+          "index": 4,
+          "text": "للغاية"
+        },
+        {
+          "index": 5,
+          "text": "لرؤية"
+        },
+        {
+          "index": 6,
+          "text": "أخيهم"
+        },
+        {
+          "index": 7,
+          "text": "يذوب",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "But they made a plan. They shaped the lump of melted wax into a bird.",
+      "targetText": "إلا أنهم قاموا بتشكيل قطعة الشمع المنصهر إلى طير.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "إلا"
+        },
+        {
+          "index": 1,
+          "text": "أنهم"
+        },
+        {
+          "index": 2,
+          "text": "قاموا"
+        },
+        {
+          "index": 3,
+          "text": "بتشكيل"
+        },
+        {
+          "index": 4,
+          "text": "قطعة"
+        },
+        {
+          "index": 5,
+          "text": "الشمع"
+        },
+        {
+          "index": 6,
+          "text": "المنصهر"
+        },
+        {
+          "index": 7,
+          "text": "إلى"
+        },
+        {
+          "index": 8,
+          "text": "طير",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "They took their bird brother up to a high mountain.",
+      "targetText": "بعد ذلك، أخذوا أخاهم المتشكل على هيئة طير إلى جبل عال.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بعد"
+        },
+        {
+          "index": 1,
+          "text": "ذلك",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 2,
+          "text": "أخذوا"
+        },
+        {
+          "index": 3,
+          "text": "أخاهم"
+        },
+        {
+          "index": 4,
+          "text": "المتشكل"
+        },
+        {
+          "index": 5,
+          "text": "على"
+        },
+        {
+          "index": 6,
+          "text": "هيئة"
+        },
+        {
+          "index": 7,
+          "text": "طير"
+        },
+        {
+          "index": 8,
+          "text": "إلى"
+        },
+        {
+          "index": 9,
+          "text": "جبل"
+        },
+        {
+          "index": 10,
+          "text": "عال",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "And as the sun rose, he flew away singing into the morning light.",
+      "targetText": "ومع بزوغ الشمس، طار بعيدا وهو يغني في ضوء الصباح.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ومع"
+        },
+        {
+          "index": 1,
+          "text": "بزوغ"
+        },
+        {
+          "index": 2,
+          "text": "الشمس",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "طار"
+        },
+        {
+          "index": 4,
+          "text": "بعيدا"
+        },
+        {
+          "index": 5,
+          "text": "وهو"
+        },
+        {
+          "index": 6,
+          "text": "يغني"
+        },
+        {
+          "index": 7,
+          "text": "في"
+        },
+        {
+          "index": 8,
+          "text": "ضوء"
+        },
+        {
+          "index": 9,
+          "text": "الصباح",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 111,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

@@ -1,0 +1,820 @@
+{
+  "id": "de-der-neue-mitbewohner",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Der neue Mitbewohner",
+  "sourceTitle": "Der neue Mitbewohner",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Today a new roommate is moving into the apartment. His name is Tom and he hails from lively Munich.",
+      "targetText": "Heute zieht ein neuer Mitbewohner in die Wohnung ein. Er heißt Tom und kommt aus dem lebhaften München.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Heute"
+        },
+        {
+          "index": 1,
+          "text": "zieht"
+        },
+        {
+          "index": 2,
+          "text": "ein"
+        },
+        {
+          "index": 3,
+          "text": "neuer"
+        },
+        {
+          "index": 4,
+          "text": "Mitbewohner",
+          "gloss": "roommate"
+        },
+        {
+          "index": 5,
+          "text": "in"
+        },
+        {
+          "index": 6,
+          "text": "die"
+        },
+        {
+          "index": 7,
+          "text": "Wohnung",
+          "gloss": "apartment"
+        },
+        {
+          "index": 8,
+          "text": "ein",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Er"
+        },
+        {
+          "index": 10,
+          "text": "heißt"
+        },
+        {
+          "index": 11,
+          "text": "Tom"
+        },
+        {
+          "index": 12,
+          "text": "und"
+        },
+        {
+          "index": 13,
+          "text": "kommt"
+        },
+        {
+          "index": 14,
+          "text": "aus"
+        },
+        {
+          "index": 15,
+          "text": "dem"
+        },
+        {
+          "index": 16,
+          "text": "lebhaften"
+        },
+        {
+          "index": 17,
+          "text": "München",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Tom has two large suitcases and an old guitar with him.",
+      "targetText": "Tom hat zwei große Koffer und eine alte Gitarre dabei.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tom"
+        },
+        {
+          "index": 1,
+          "text": "hat"
+        },
+        {
+          "index": 2,
+          "text": "zwei"
+        },
+        {
+          "index": 3,
+          "text": "große"
+        },
+        {
+          "index": 4,
+          "text": "Koffer",
+          "gloss": "suitcase"
+        },
+        {
+          "index": 5,
+          "text": "und"
+        },
+        {
+          "index": 6,
+          "text": "eine"
+        },
+        {
+          "index": 7,
+          "text": "alte"
+        },
+        {
+          "index": 8,
+          "text": "Gitarre"
+        },
+        {
+          "index": 9,
+          "text": "dabei",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"Hello, I'm Tom. Nice to meet you all!\" he says with a broad smile.",
+      "targetText": "„Hallo, ich bin Tom. Freut mich, euch kennenzulernen!“, sagt er mit einem breiten Lächeln.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hallo",
+          "leadingPunct": "„",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "ich"
+        },
+        {
+          "index": 2,
+          "text": "bin"
+        },
+        {
+          "index": 3,
+          "text": "Tom",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Freut"
+        },
+        {
+          "index": 5,
+          "text": "mich",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "euch"
+        },
+        {
+          "index": 7,
+          "text": "kennenzulernen",
+          "trailingPunct": "!“,"
+        },
+        {
+          "index": 8,
+          "text": "sagt"
+        },
+        {
+          "index": 9,
+          "text": "er"
+        },
+        {
+          "index": 10,
+          "text": "mit"
+        },
+        {
+          "index": 11,
+          "text": "einem"
+        },
+        {
+          "index": 12,
+          "text": "breiten"
+        },
+        {
+          "index": 13,
+          "text": "Lächeln",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "\"Hello, Tom. I'm Sophie. Welcome to our home!\" she replies warmly.",
+      "targetText": "„Hallo Tom, ich bin Sophie. Willkommen in unserem Zuhause!“, antwortet sie herzlich.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hallo",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 1,
+          "text": "Tom",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "ich"
+        },
+        {
+          "index": 3,
+          "text": "bin"
+        },
+        {
+          "index": 4,
+          "text": "Sophie",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Willkommen"
+        },
+        {
+          "index": 6,
+          "text": "in"
+        },
+        {
+          "index": 7,
+          "text": "unserem"
+        },
+        {
+          "index": 8,
+          "text": "Zuhause",
+          "trailingPunct": "!“,"
+        },
+        {
+          "index": 9,
+          "text": "antwortet"
+        },
+        {
+          "index": 10,
+          "text": "sie"
+        },
+        {
+          "index": 11,
+          "text": "herzlich",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Sophie shows Tom around the bright apartment. \"Here is the kitchen, that's the bathroom, and here is your room.\"",
+      "targetText": "Sophie führt Tom durch die helle Wohnung. „Hier ist die Küche, das ist das Bad, und hier ist dein Zimmer.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sophie"
+        },
+        {
+          "index": 1,
+          "text": "führt"
+        },
+        {
+          "index": 2,
+          "text": "Tom"
+        },
+        {
+          "index": 3,
+          "text": "durch"
+        },
+        {
+          "index": 4,
+          "text": "die"
+        },
+        {
+          "index": 5,
+          "text": "helle"
+        },
+        {
+          "index": 6,
+          "text": "Wohnung",
+          "trailingPunct": ".",
+          "gloss": "apartment"
+        },
+        {
+          "index": 7,
+          "text": "Hier",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 8,
+          "text": "ist"
+        },
+        {
+          "index": 9,
+          "text": "die"
+        },
+        {
+          "index": 10,
+          "text": "Küche",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "das"
+        },
+        {
+          "index": 12,
+          "text": "ist"
+        },
+        {
+          "index": 13,
+          "text": "das"
+        },
+        {
+          "index": 14,
+          "text": "Bad",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "und"
+        },
+        {
+          "index": 16,
+          "text": "hier"
+        },
+        {
+          "index": 17,
+          "text": "ist"
+        },
+        {
+          "index": 18,
+          "text": "dein"
+        },
+        {
+          "index": 19,
+          "text": "Zimmer",
+          "trailingPunct": ".“",
+          "gloss": "room"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Tom finds his room cozy. It has a large window overlooking the city and plenty of light.",
+      "targetText": "Tom findet sein Zimmer gemütlich. Es hat ein großes Fenster mit Blick auf die Stadt und viel Licht.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tom"
+        },
+        {
+          "index": 1,
+          "text": "findet"
+        },
+        {
+          "index": 2,
+          "text": "sein"
+        },
+        {
+          "index": 3,
+          "text": "Zimmer",
+          "gloss": "room"
+        },
+        {
+          "index": 4,
+          "text": "gemütlich",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Es"
+        },
+        {
+          "index": 6,
+          "text": "hat"
+        },
+        {
+          "index": 7,
+          "text": "ein"
+        },
+        {
+          "index": 8,
+          "text": "großes"
+        },
+        {
+          "index": 9,
+          "text": "Fenster"
+        },
+        {
+          "index": 10,
+          "text": "mit"
+        },
+        {
+          "index": 11,
+          "text": "Blick"
+        },
+        {
+          "index": 12,
+          "text": "auf"
+        },
+        {
+          "index": 13,
+          "text": "die"
+        },
+        {
+          "index": 14,
+          "text": "Stadt"
+        },
+        {
+          "index": 15,
+          "text": "und"
+        },
+        {
+          "index": 16,
+          "text": "viel"
+        },
+        {
+          "index": 17,
+          "text": "Licht",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "While unpacking in his room, Tom shows Sophie a photo of his band in Munich.",
+      "targetText": "Beim Auspacken in seinem Zimmer zeigt Tom Sophie ein Foto von seiner Band in München.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Beim"
+        },
+        {
+          "index": 1,
+          "text": "Auspacken"
+        },
+        {
+          "index": 2,
+          "text": "in"
+        },
+        {
+          "index": 3,
+          "text": "seinem"
+        },
+        {
+          "index": 4,
+          "text": "Zimmer",
+          "gloss": "room"
+        },
+        {
+          "index": 5,
+          "text": "zeigt"
+        },
+        {
+          "index": 6,
+          "text": "Tom"
+        },
+        {
+          "index": 7,
+          "text": "Sophie"
+        },
+        {
+          "index": 8,
+          "text": "ein"
+        },
+        {
+          "index": 9,
+          "text": "Foto"
+        },
+        {
+          "index": 10,
+          "text": "von"
+        },
+        {
+          "index": 11,
+          "text": "seiner"
+        },
+        {
+          "index": 12,
+          "text": "Band"
+        },
+        {
+          "index": 13,
+          "text": "in"
+        },
+        {
+          "index": 14,
+          "text": "München",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"I like playing guitar, but of course not late in the evening,\" he explains.",
+      "targetText": "„Ich spiele gern Gitarre, aber natürlich nicht spät am Abend“, erklärt er.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ich",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 1,
+          "text": "spiele"
+        },
+        {
+          "index": 2,
+          "text": "gern"
+        },
+        {
+          "index": 3,
+          "text": "Gitarre",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "aber"
+        },
+        {
+          "index": 5,
+          "text": "natürlich"
+        },
+        {
+          "index": 6,
+          "text": "nicht"
+        },
+        {
+          "index": 7,
+          "text": "spät"
+        },
+        {
+          "index": 8,
+          "text": "am"
+        },
+        {
+          "index": 9,
+          "text": "Abend",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 10,
+          "text": "erklärt"
+        },
+        {
+          "index": 11,
+          "text": "er",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Sophie laughs. \"No problem. Our neighbors often make music together too.\"",
+      "targetText": "Sophie lacht. „Kein Problem. Unsere Nachbarn machen auch oft zusammen Musik.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sophie"
+        },
+        {
+          "index": 1,
+          "text": "lacht",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "Kein",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 3,
+          "text": "Problem",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Unsere"
+        },
+        {
+          "index": 5,
+          "text": "Nachbarn"
+        },
+        {
+          "index": 6,
+          "text": "machen"
+        },
+        {
+          "index": 7,
+          "text": "auch"
+        },
+        {
+          "index": 8,
+          "text": "oft"
+        },
+        {
+          "index": 9,
+          "text": "zusammen",
+          "gloss": "together"
+        },
+        {
+          "index": 10,
+          "text": "Musik",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "In the evening, they cook delicious pasta together.",
+      "targetText": "Am Abend kochen sie zusammen eine leckere Pasta.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Am"
+        },
+        {
+          "index": 1,
+          "text": "Abend"
+        },
+        {
+          "index": 2,
+          "text": "kochen"
+        },
+        {
+          "index": 3,
+          "text": "sie"
+        },
+        {
+          "index": 4,
+          "text": "zusammen",
+          "gloss": "together"
+        },
+        {
+          "index": 5,
+          "text": "eine"
+        },
+        {
+          "index": 6,
+          "text": "leckere"
+        },
+        {
+          "index": 7,
+          "text": "Pasta",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Tom cuts the tomatoes while Sophie prepares the sauce.",
+      "targetText": "Tom schneidet die Tomaten, während Sophie die Soße zubereitet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tom"
+        },
+        {
+          "index": 1,
+          "text": "schneidet"
+        },
+        {
+          "index": 2,
+          "text": "die"
+        },
+        {
+          "index": 3,
+          "text": "Tomaten",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "während"
+        },
+        {
+          "index": 5,
+          "text": "Sophie"
+        },
+        {
+          "index": 6,
+          "text": "die"
+        },
+        {
+          "index": 7,
+          "text": "Soße"
+        },
+        {
+          "index": 8,
+          "text": "zubereitet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "They talk and laugh a lot. Sophie thinks Tom is really nice. The shared apartment will surely be wonderful.",
+      "targetText": "Sie reden und lachen viel. Sophie denkt: Tom ist wirklich nett. Die Wohngemeinschaft wird bestimmt wunderbar.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "reden"
+        },
+        {
+          "index": 2,
+          "text": "und"
+        },
+        {
+          "index": 3,
+          "text": "lachen"
+        },
+        {
+          "index": 4,
+          "text": "viel",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Sophie"
+        },
+        {
+          "index": 6,
+          "text": "denkt",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "Tom"
+        },
+        {
+          "index": 8,
+          "text": "ist"
+        },
+        {
+          "index": 9,
+          "text": "wirklich"
+        },
+        {
+          "index": 10,
+          "text": "nett",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Die"
+        },
+        {
+          "index": 12,
+          "text": "Wohngemeinschaft",
+          "gloss": "shared apartment"
+        },
+        {
+          "index": 13,
+          "text": "wird"
+        },
+        {
+          "index": 14,
+          "text": "bestimmt"
+        },
+        {
+          "index": 15,
+          "text": "wunderbar",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 163,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/b1-stories/der-neue-mitbewohner"
+  },
+  "summary": "Today a new roommate moves into the apartment. His name is Tom and he comes from Munich. Tom has two large suitcases and a guitar. \"Hello, I'm Tom. Nice to meet you!\" he says.",
+  "readingMinutes": 2,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

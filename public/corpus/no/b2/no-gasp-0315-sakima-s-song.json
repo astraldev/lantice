@@ -1,0 +1,2099 @@
+{
+  "id": "no-gasp-0315-sakima-s-song",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "Sakimas sang",
+  "sourceTitle": "Sakima's song",
+  "summary": "Sakima lived with his parents and his four year old sister. They lived on a rich man's land. Their grass-thatched hut was at the end of a row of trees.",
+  "readingMinutes": 4,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Sakima lived with his parents and his four year old sister. They lived on a rich man's land. Their grass-thatched hut was at the end of a row of trees.",
+      "targetText": "Sakima bodde sammen med foreldrene sine og sin fire år gamle søster. De bodde på eiendommen til en rik mann. Hytta deres hadde stråtak og lå ved enden av en rad med trær.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sakima"
+        },
+        {
+          "index": 1,
+          "text": "bodde"
+        },
+        {
+          "index": 2,
+          "text": "sammen"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "foreldrene"
+        },
+        {
+          "index": 5,
+          "text": "sine"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "sin"
+        },
+        {
+          "index": 8,
+          "text": "fire"
+        },
+        {
+          "index": 9,
+          "text": "år"
+        },
+        {
+          "index": 10,
+          "text": "gamle"
+        },
+        {
+          "index": 11,
+          "text": "søster",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "De"
+        },
+        {
+          "index": 13,
+          "text": "bodde"
+        },
+        {
+          "index": 14,
+          "text": "på"
+        },
+        {
+          "index": 15,
+          "text": "eiendommen"
+        },
+        {
+          "index": 16,
+          "text": "til"
+        },
+        {
+          "index": 17,
+          "text": "en"
+        },
+        {
+          "index": 18,
+          "text": "rik"
+        },
+        {
+          "index": 19,
+          "text": "mann",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Hytta"
+        },
+        {
+          "index": 21,
+          "text": "deres"
+        },
+        {
+          "index": 22,
+          "text": "hadde"
+        },
+        {
+          "index": 23,
+          "text": "stråtak"
+        },
+        {
+          "index": 24,
+          "text": "og"
+        },
+        {
+          "index": 25,
+          "text": "lå"
+        },
+        {
+          "index": 26,
+          "text": "ved"
+        },
+        {
+          "index": 27,
+          "text": "enden"
+        },
+        {
+          "index": 28,
+          "text": "av"
+        },
+        {
+          "index": 29,
+          "text": "en"
+        },
+        {
+          "index": 30,
+          "text": "rad"
+        },
+        {
+          "index": 31,
+          "text": "med"
+        },
+        {
+          "index": 32,
+          "text": "trær",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "When Sakima was three years old, he fell sick and lost his sight. Sakima was a talented boy.",
+      "targetText": "Da Sakima var tre år gammel, ble han syk og mistet synet. Sakima var en gutt med talenter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "Sakima"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "tre"
+        },
+        {
+          "index": 4,
+          "text": "år"
+        },
+        {
+          "index": 5,
+          "text": "gammel",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "ble"
+        },
+        {
+          "index": 7,
+          "text": "han"
+        },
+        {
+          "index": 8,
+          "text": "syk"
+        },
+        {
+          "index": 9,
+          "text": "og"
+        },
+        {
+          "index": 10,
+          "text": "mistet"
+        },
+        {
+          "index": 11,
+          "text": "synet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Sakima"
+        },
+        {
+          "index": 13,
+          "text": "var"
+        },
+        {
+          "index": 14,
+          "text": "en"
+        },
+        {
+          "index": 15,
+          "text": "gutt"
+        },
+        {
+          "index": 16,
+          "text": "med"
+        },
+        {
+          "index": 17,
+          "text": "talenter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Sakima did many things that other six year old boys did not do. For example, he could sit with older members of the village and discuss important matters.",
+      "targetText": "Sakima kunne mange ting som andre seksåringer ikke kunne. For eksempel kunne han sitte med eldre landsbymedlemmer og diskutere viktige saker.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sakima"
+        },
+        {
+          "index": 1,
+          "text": "kunne"
+        },
+        {
+          "index": 2,
+          "text": "mange"
+        },
+        {
+          "index": 3,
+          "text": "ting"
+        },
+        {
+          "index": 4,
+          "text": "som"
+        },
+        {
+          "index": 5,
+          "text": "andre"
+        },
+        {
+          "index": 6,
+          "text": "seksåringer"
+        },
+        {
+          "index": 7,
+          "text": "ikke"
+        },
+        {
+          "index": 8,
+          "text": "kunne",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "For"
+        },
+        {
+          "index": 10,
+          "text": "eksempel"
+        },
+        {
+          "index": 11,
+          "text": "kunne"
+        },
+        {
+          "index": 12,
+          "text": "han"
+        },
+        {
+          "index": 13,
+          "text": "sitte"
+        },
+        {
+          "index": 14,
+          "text": "med"
+        },
+        {
+          "index": 15,
+          "text": "eldre"
+        },
+        {
+          "index": 16,
+          "text": "landsbymedlemmer"
+        },
+        {
+          "index": 17,
+          "text": "og"
+        },
+        {
+          "index": 18,
+          "text": "diskutere"
+        },
+        {
+          "index": 19,
+          "text": "viktige"
+        },
+        {
+          "index": 20,
+          "text": "saker",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The parents of Sakima worked at the rich man's house. They left home early in the morning and returned late in the evening. Sakima was left with his little sister.",
+      "targetText": "Sakimas foreldre jobbet i huset til den rike mannen. De dro tidlig om morgenen og kom tilbake sent på kvelden. Sakima ble igjen sammen med lillesøstera si.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sakimas"
+        },
+        {
+          "index": 1,
+          "text": "foreldre"
+        },
+        {
+          "index": 2,
+          "text": "jobbet"
+        },
+        {
+          "index": 3,
+          "text": "i"
+        },
+        {
+          "index": 4,
+          "text": "huset"
+        },
+        {
+          "index": 5,
+          "text": "til"
+        },
+        {
+          "index": 6,
+          "text": "den"
+        },
+        {
+          "index": 7,
+          "text": "rike"
+        },
+        {
+          "index": 8,
+          "text": "mannen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "De"
+        },
+        {
+          "index": 10,
+          "text": "dro"
+        },
+        {
+          "index": 11,
+          "text": "tidlig"
+        },
+        {
+          "index": 12,
+          "text": "om"
+        },
+        {
+          "index": 13,
+          "text": "morgenen"
+        },
+        {
+          "index": 14,
+          "text": "og"
+        },
+        {
+          "index": 15,
+          "text": "kom"
+        },
+        {
+          "index": 16,
+          "text": "tilbake"
+        },
+        {
+          "index": 17,
+          "text": "sent"
+        },
+        {
+          "index": 18,
+          "text": "på"
+        },
+        {
+          "index": 19,
+          "text": "kvelden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Sakima"
+        },
+        {
+          "index": 21,
+          "text": "ble"
+        },
+        {
+          "index": 22,
+          "text": "igjen"
+        },
+        {
+          "index": 23,
+          "text": "sammen"
+        },
+        {
+          "index": 24,
+          "text": "med"
+        },
+        {
+          "index": 25,
+          "text": "lillesøstera"
+        },
+        {
+          "index": 26,
+          "text": "si",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Sakima loved to sing songs. One day his mother asked him, \"Where do you learn these songs from, Sakima?\"",
+      "targetText": "Sakima elsket å synge sanger. En dag spurte moren hans ham: «Hvor har du lært disse sangene, Sakima?»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sakima"
+        },
+        {
+          "index": 1,
+          "text": "elsket"
+        },
+        {
+          "index": 2,
+          "text": "å"
+        },
+        {
+          "index": 3,
+          "text": "synge"
+        },
+        {
+          "index": 4,
+          "text": "sanger",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "En"
+        },
+        {
+          "index": 6,
+          "text": "dag"
+        },
+        {
+          "index": 7,
+          "text": "spurte"
+        },
+        {
+          "index": 8,
+          "text": "moren"
+        },
+        {
+          "index": 9,
+          "text": "hans"
+        },
+        {
+          "index": 10,
+          "text": "ham",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 11,
+          "text": "Hvor",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 12,
+          "text": "har"
+        },
+        {
+          "index": 13,
+          "text": "du"
+        },
+        {
+          "index": 14,
+          "text": "lært"
+        },
+        {
+          "index": 15,
+          "text": "disse"
+        },
+        {
+          "index": 16,
+          "text": "sangene",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "Sakima",
+          "trailingPunct": "?»"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Sakima answered, \"They just come, mother. I hear them in my head and then I sing.\"",
+      "targetText": "Sakima svarte: «De kommer bare, mamma. Jeg hører dem i hodet mitt, og så synger jeg.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sakima"
+        },
+        {
+          "index": 1,
+          "text": "svarte",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 2,
+          "text": "De",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 3,
+          "text": "kommer"
+        },
+        {
+          "index": 4,
+          "text": "bare",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "mamma",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Jeg"
+        },
+        {
+          "index": 7,
+          "text": "hører"
+        },
+        {
+          "index": 8,
+          "text": "dem"
+        },
+        {
+          "index": 9,
+          "text": "i"
+        },
+        {
+          "index": 10,
+          "text": "hodet"
+        },
+        {
+          "index": 11,
+          "text": "mitt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "og"
+        },
+        {
+          "index": 13,
+          "text": "så"
+        },
+        {
+          "index": 14,
+          "text": "synger"
+        },
+        {
+          "index": 15,
+          "text": "jeg",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Sakima liked to sing for his little sister, especially, if she felt hungry. His sister would listen to him singing his favourite song. She would sway to the soothing tune.",
+      "targetText": "Sakima likte å synge for lillesøstera si, særlig hvis hun var sulten. Søstera hans pleide å høre på at han sang yndlingssangen sin. Hun beveget seg til den lindrende låten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sakima"
+        },
+        {
+          "index": 1,
+          "text": "likte"
+        },
+        {
+          "index": 2,
+          "text": "å"
+        },
+        {
+          "index": 3,
+          "text": "synge"
+        },
+        {
+          "index": 4,
+          "text": "for"
+        },
+        {
+          "index": 5,
+          "text": "lillesøstera"
+        },
+        {
+          "index": 6,
+          "text": "si",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "særlig"
+        },
+        {
+          "index": 8,
+          "text": "hvis"
+        },
+        {
+          "index": 9,
+          "text": "hun"
+        },
+        {
+          "index": 10,
+          "text": "var"
+        },
+        {
+          "index": 11,
+          "text": "sulten",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Søstera"
+        },
+        {
+          "index": 13,
+          "text": "hans"
+        },
+        {
+          "index": 14,
+          "text": "pleide"
+        },
+        {
+          "index": 15,
+          "text": "å"
+        },
+        {
+          "index": 16,
+          "text": "høre"
+        },
+        {
+          "index": 17,
+          "text": "på"
+        },
+        {
+          "index": 18,
+          "text": "at"
+        },
+        {
+          "index": 19,
+          "text": "han"
+        },
+        {
+          "index": 20,
+          "text": "sang"
+        },
+        {
+          "index": 21,
+          "text": "yndlingssangen"
+        },
+        {
+          "index": 22,
+          "text": "sin",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "Hun"
+        },
+        {
+          "index": 24,
+          "text": "beveget"
+        },
+        {
+          "index": 25,
+          "text": "seg"
+        },
+        {
+          "index": 26,
+          "text": "til"
+        },
+        {
+          "index": 27,
+          "text": "den"
+        },
+        {
+          "index": 28,
+          "text": "lindrende"
+        },
+        {
+          "index": 29,
+          "text": "låten",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"Can you sing it again and again, Sakima,\" his sister would beg him. Sakima would accept and sing it over and over again.",
+      "targetText": "«Kan du synge den igjen og igjen, Sakima?» pleide søstera hans å be ham. Sakima gjorde som hun sa og sang den igjen og igjen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Kan",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "du"
+        },
+        {
+          "index": 2,
+          "text": "synge"
+        },
+        {
+          "index": 3,
+          "text": "den"
+        },
+        {
+          "index": 4,
+          "text": "igjen"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "igjen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "Sakima",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 8,
+          "text": "pleide"
+        },
+        {
+          "index": 9,
+          "text": "søstera"
+        },
+        {
+          "index": 10,
+          "text": "hans"
+        },
+        {
+          "index": 11,
+          "text": "å"
+        },
+        {
+          "index": 12,
+          "text": "be"
+        },
+        {
+          "index": 13,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Sakima"
+        },
+        {
+          "index": 15,
+          "text": "gjorde"
+        },
+        {
+          "index": 16,
+          "text": "som"
+        },
+        {
+          "index": 17,
+          "text": "hun"
+        },
+        {
+          "index": 18,
+          "text": "sa"
+        },
+        {
+          "index": 19,
+          "text": "og"
+        },
+        {
+          "index": 20,
+          "text": "sang"
+        },
+        {
+          "index": 21,
+          "text": "den"
+        },
+        {
+          "index": 22,
+          "text": "igjen"
+        },
+        {
+          "index": 23,
+          "text": "og"
+        },
+        {
+          "index": 24,
+          "text": "igjen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "One evening when his parents returned home, they were very quiet. Sakima knew that there was something wrong.",
+      "targetText": "En kveld da foreldrene hans kom hjem, var de veldig stille. Sakima visste at noe var galt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "kveld"
+        },
+        {
+          "index": 2,
+          "text": "da"
+        },
+        {
+          "index": 3,
+          "text": "foreldrene"
+        },
+        {
+          "index": 4,
+          "text": "hans"
+        },
+        {
+          "index": 5,
+          "text": "kom"
+        },
+        {
+          "index": 6,
+          "text": "hjem",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "var"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "veldig"
+        },
+        {
+          "index": 10,
+          "text": "stille",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Sakima"
+        },
+        {
+          "index": 12,
+          "text": "visste"
+        },
+        {
+          "index": 13,
+          "text": "at"
+        },
+        {
+          "index": 14,
+          "text": "noe"
+        },
+        {
+          "index": 15,
+          "text": "var"
+        },
+        {
+          "index": 16,
+          "text": "galt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "\"What is wrong, mother, father?\" Sakima asked. Sakima learned that the rich man's son was missing. The man was very sad and lonely.",
+      "targetText": "«Hva er i veien, mamma, pappa?» spurte Sakima. Sakima fikk vite at den rike mannens sønn var borte. Mannen var veldig lei seg og ensom.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hva",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "i"
+        },
+        {
+          "index": 3,
+          "text": "veien",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "mamma",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "pappa",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 6,
+          "text": "spurte"
+        },
+        {
+          "index": 7,
+          "text": "Sakima",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Sakima"
+        },
+        {
+          "index": 9,
+          "text": "fikk"
+        },
+        {
+          "index": 10,
+          "text": "vite"
+        },
+        {
+          "index": 11,
+          "text": "at"
+        },
+        {
+          "index": 12,
+          "text": "den"
+        },
+        {
+          "index": 13,
+          "text": "rike"
+        },
+        {
+          "index": 14,
+          "text": "mannens"
+        },
+        {
+          "index": 15,
+          "text": "sønn"
+        },
+        {
+          "index": 16,
+          "text": "var"
+        },
+        {
+          "index": 17,
+          "text": "borte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Mannen"
+        },
+        {
+          "index": 19,
+          "text": "var"
+        },
+        {
+          "index": 20,
+          "text": "veldig"
+        },
+        {
+          "index": 21,
+          "text": "lei"
+        },
+        {
+          "index": 22,
+          "text": "seg"
+        },
+        {
+          "index": 23,
+          "text": "og"
+        },
+        {
+          "index": 24,
+          "text": "ensom",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "\"I can sing for him. He might be happy again,\" Sakima told his parents. But his parents dismissed him. \"He is very rich. You are only a blind boy. Do you think your song will help him?\"",
+      "targetText": "«Jeg kan synge for ham. Kanskje han blir glad igjen», sa Sakima til foreldrene sine. Men foreldrene hans avfeide ham. «Han er veldig rik. Du er bare en blind gutt. Tror du sangen din kommer til å hjelpe ham?»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "synge"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Kanskje"
+        },
+        {
+          "index": 6,
+          "text": "han"
+        },
+        {
+          "index": 7,
+          "text": "blir"
+        },
+        {
+          "index": 8,
+          "text": "glad"
+        },
+        {
+          "index": 9,
+          "text": "igjen",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 10,
+          "text": "sa"
+        },
+        {
+          "index": 11,
+          "text": "Sakima"
+        },
+        {
+          "index": 12,
+          "text": "til"
+        },
+        {
+          "index": 13,
+          "text": "foreldrene"
+        },
+        {
+          "index": 14,
+          "text": "sine",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Men"
+        },
+        {
+          "index": 16,
+          "text": "foreldrene"
+        },
+        {
+          "index": 17,
+          "text": "hans"
+        },
+        {
+          "index": 18,
+          "text": "avfeide"
+        },
+        {
+          "index": 19,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Han",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 21,
+          "text": "er"
+        },
+        {
+          "index": 22,
+          "text": "veldig"
+        },
+        {
+          "index": 23,
+          "text": "rik",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Du"
+        },
+        {
+          "index": 25,
+          "text": "er"
+        },
+        {
+          "index": 26,
+          "text": "bare"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "blind"
+        },
+        {
+          "index": 29,
+          "text": "gutt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Tror"
+        },
+        {
+          "index": 31,
+          "text": "du"
+        },
+        {
+          "index": 32,
+          "text": "sangen"
+        },
+        {
+          "index": 33,
+          "text": "din"
+        },
+        {
+          "index": 34,
+          "text": "kommer"
+        },
+        {
+          "index": 35,
+          "text": "til"
+        },
+        {
+          "index": 36,
+          "text": "å"
+        },
+        {
+          "index": 37,
+          "text": "hjelpe"
+        },
+        {
+          "index": 38,
+          "text": "ham",
+          "trailingPunct": "?»"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "However, Sakima did not give up. His little sister supported him. She said, \"Sakima's songs soothe me when I am hungry. They will soothe the rich man too.\"",
+      "targetText": "Likevel ga ikke Sakima opp. Lillesøstera hans støttet ham. Hun sa: «Sakimas sanger er lindrende når jeg er sulten. De kommer til å virke lindrende på den rike mannen også.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Likevel"
+        },
+        {
+          "index": 1,
+          "text": "ga"
+        },
+        {
+          "index": 2,
+          "text": "ikke"
+        },
+        {
+          "index": 3,
+          "text": "Sakima"
+        },
+        {
+          "index": 4,
+          "text": "opp",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Lillesøstera"
+        },
+        {
+          "index": 6,
+          "text": "hans"
+        },
+        {
+          "index": 7,
+          "text": "støttet"
+        },
+        {
+          "index": 8,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Hun"
+        },
+        {
+          "index": 10,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 11,
+          "text": "Sakimas",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 12,
+          "text": "sanger"
+        },
+        {
+          "index": 13,
+          "text": "er"
+        },
+        {
+          "index": 14,
+          "text": "lindrende"
+        },
+        {
+          "index": 15,
+          "text": "når"
+        },
+        {
+          "index": 16,
+          "text": "jeg"
+        },
+        {
+          "index": 17,
+          "text": "er"
+        },
+        {
+          "index": 18,
+          "text": "sulten",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "De"
+        },
+        {
+          "index": 20,
+          "text": "kommer"
+        },
+        {
+          "index": 21,
+          "text": "til"
+        },
+        {
+          "index": 22,
+          "text": "å"
+        },
+        {
+          "index": 23,
+          "text": "virke"
+        },
+        {
+          "index": 24,
+          "text": "lindrende"
+        },
+        {
+          "index": 25,
+          "text": "på"
+        },
+        {
+          "index": 26,
+          "text": "den"
+        },
+        {
+          "index": 27,
+          "text": "rike"
+        },
+        {
+          "index": 28,
+          "text": "mannen"
+        },
+        {
+          "index": 29,
+          "text": "også",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "The following day, Sakima asked his little sister to lead him to the rich man's house.",
+      "targetText": "Neste dag ba Sakima lillesøstera si om å føre ham til huset til den rike mannen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Neste"
+        },
+        {
+          "index": 1,
+          "text": "dag"
+        },
+        {
+          "index": 2,
+          "text": "ba"
+        },
+        {
+          "index": 3,
+          "text": "Sakima"
+        },
+        {
+          "index": 4,
+          "text": "lillesøstera"
+        },
+        {
+          "index": 5,
+          "text": "si"
+        },
+        {
+          "index": 6,
+          "text": "om"
+        },
+        {
+          "index": 7,
+          "text": "å"
+        },
+        {
+          "index": 8,
+          "text": "føre"
+        },
+        {
+          "index": 9,
+          "text": "ham"
+        },
+        {
+          "index": 10,
+          "text": "til"
+        },
+        {
+          "index": 11,
+          "text": "huset"
+        },
+        {
+          "index": 12,
+          "text": "til"
+        },
+        {
+          "index": 13,
+          "text": "den"
+        },
+        {
+          "index": 14,
+          "text": "rike"
+        },
+        {
+          "index": 15,
+          "text": "mannen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "He stood below one big window and began to sing his favourite song. Slowly, the head of the rich man began to show through the big window.",
+      "targetText": "Han stod nedenfor et stort vindu og begynte å synge favorittsangen sin. Sakte begynte hodet til den rike mannen å vise seg gjennom det store vinduet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "stod"
+        },
+        {
+          "index": 2,
+          "text": "nedenfor"
+        },
+        {
+          "index": 3,
+          "text": "et"
+        },
+        {
+          "index": 4,
+          "text": "stort"
+        },
+        {
+          "index": 5,
+          "text": "vindu"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "begynte"
+        },
+        {
+          "index": 8,
+          "text": "å"
+        },
+        {
+          "index": 9,
+          "text": "synge"
+        },
+        {
+          "index": 10,
+          "text": "favorittsangen"
+        },
+        {
+          "index": 11,
+          "text": "sin",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Sakte"
+        },
+        {
+          "index": 13,
+          "text": "begynte"
+        },
+        {
+          "index": 14,
+          "text": "hodet"
+        },
+        {
+          "index": 15,
+          "text": "til"
+        },
+        {
+          "index": 16,
+          "text": "den"
+        },
+        {
+          "index": 17,
+          "text": "rike"
+        },
+        {
+          "index": 18,
+          "text": "mannen"
+        },
+        {
+          "index": 19,
+          "text": "å"
+        },
+        {
+          "index": 20,
+          "text": "vise"
+        },
+        {
+          "index": 21,
+          "text": "seg"
+        },
+        {
+          "index": 22,
+          "text": "gjennom"
+        },
+        {
+          "index": 23,
+          "text": "det"
+        },
+        {
+          "index": 24,
+          "text": "store"
+        },
+        {
+          "index": 25,
+          "text": "vinduet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "The workers stopped what they were doing. They listened to Sakima's beautiful song. But one man said, \"Nobody has been able to console the boss. Does this blind boy think he will console him?\"",
+      "targetText": "Arbeiderne stoppet det de holdt på med. De hørte på Sakimas vakre sang. Men én mann sa: «Ingen har vært i stand til å trøste sjefen. Tror denne blinde gutten at han kan trøste ham?»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Arbeiderne"
+        },
+        {
+          "index": 1,
+          "text": "stoppet"
+        },
+        {
+          "index": 2,
+          "text": "det"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "holdt"
+        },
+        {
+          "index": 5,
+          "text": "på"
+        },
+        {
+          "index": 6,
+          "text": "med",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "De"
+        },
+        {
+          "index": 8,
+          "text": "hørte"
+        },
+        {
+          "index": 9,
+          "text": "på"
+        },
+        {
+          "index": 10,
+          "text": "Sakimas"
+        },
+        {
+          "index": 11,
+          "text": "vakre"
+        },
+        {
+          "index": 12,
+          "text": "sang",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Men"
+        },
+        {
+          "index": 14,
+          "text": "én"
+        },
+        {
+          "index": 15,
+          "text": "mann"
+        },
+        {
+          "index": 16,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 17,
+          "text": "Ingen",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 18,
+          "text": "har"
+        },
+        {
+          "index": 19,
+          "text": "vært"
+        },
+        {
+          "index": 20,
+          "text": "i"
+        },
+        {
+          "index": 21,
+          "text": "stand"
+        },
+        {
+          "index": 22,
+          "text": "til"
+        },
+        {
+          "index": 23,
+          "text": "å"
+        },
+        {
+          "index": 24,
+          "text": "trøste"
+        },
+        {
+          "index": 25,
+          "text": "sjefen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 26,
+          "text": "Tror"
+        },
+        {
+          "index": 27,
+          "text": "denne"
+        },
+        {
+          "index": 28,
+          "text": "blinde"
+        },
+        {
+          "index": 29,
+          "text": "gutten"
+        },
+        {
+          "index": 30,
+          "text": "at"
+        },
+        {
+          "index": 31,
+          "text": "han"
+        },
+        {
+          "index": 32,
+          "text": "kan"
+        },
+        {
+          "index": 33,
+          "text": "trøste"
+        },
+        {
+          "index": 34,
+          "text": "ham",
+          "trailingPunct": "?»"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "Sakima finished singing his song and turned to leave. But the rich man rushed out and said, \"Please sing again.\"",
+      "targetText": "Sakima var ferdig med å synge sangen og snudde seg for å dra. Men den rike mannen skyndte seg ut og sa: «Vær så snill og syng igjen.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sakima"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "ferdig"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "å"
+        },
+        {
+          "index": 5,
+          "text": "synge"
+        },
+        {
+          "index": 6,
+          "text": "sangen"
+        },
+        {
+          "index": 7,
+          "text": "og"
+        },
+        {
+          "index": 8,
+          "text": "snudde"
+        },
+        {
+          "index": 9,
+          "text": "seg"
+        },
+        {
+          "index": 10,
+          "text": "for"
+        },
+        {
+          "index": 11,
+          "text": "å"
+        },
+        {
+          "index": 12,
+          "text": "dra",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Men"
+        },
+        {
+          "index": 14,
+          "text": "den"
+        },
+        {
+          "index": 15,
+          "text": "rike"
+        },
+        {
+          "index": 16,
+          "text": "mannen"
+        },
+        {
+          "index": 17,
+          "text": "skyndte"
+        },
+        {
+          "index": 18,
+          "text": "seg"
+        },
+        {
+          "index": 19,
+          "text": "ut"
+        },
+        {
+          "index": 20,
+          "text": "og"
+        },
+        {
+          "index": 21,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 22,
+          "text": "Vær",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 23,
+          "text": "så"
+        },
+        {
+          "index": 24,
+          "text": "snill"
+        },
+        {
+          "index": 25,
+          "text": "og"
+        },
+        {
+          "index": 26,
+          "text": "syng"
+        },
+        {
+          "index": 27,
+          "text": "igjen",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraphIndex": 5,
+      "sourceText": "At that very moment, two men came carrying someone on a stretcher. They had found the rich man's son beaten up and left on the side of the road.",
+      "targetText": "I samme øyeblikk kom det to menn bærende på en båre. De hadde funnet den rike mannens sønn banket opp og forlatt i veikanten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "I"
+        },
+        {
+          "index": 1,
+          "text": "samme"
+        },
+        {
+          "index": 2,
+          "text": "øyeblikk"
+        },
+        {
+          "index": 3,
+          "text": "kom"
+        },
+        {
+          "index": 4,
+          "text": "det"
+        },
+        {
+          "index": 5,
+          "text": "to"
+        },
+        {
+          "index": 6,
+          "text": "menn"
+        },
+        {
+          "index": 7,
+          "text": "bærende"
+        },
+        {
+          "index": 8,
+          "text": "på"
+        },
+        {
+          "index": 9,
+          "text": "en"
+        },
+        {
+          "index": 10,
+          "text": "båre",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "De"
+        },
+        {
+          "index": 12,
+          "text": "hadde"
+        },
+        {
+          "index": 13,
+          "text": "funnet"
+        },
+        {
+          "index": 14,
+          "text": "den"
+        },
+        {
+          "index": 15,
+          "text": "rike"
+        },
+        {
+          "index": 16,
+          "text": "mannens"
+        },
+        {
+          "index": 17,
+          "text": "sønn"
+        },
+        {
+          "index": 18,
+          "text": "banket"
+        },
+        {
+          "index": 19,
+          "text": "opp"
+        },
+        {
+          "index": 20,
+          "text": "og"
+        },
+        {
+          "index": 21,
+          "text": "forlatt"
+        },
+        {
+          "index": 22,
+          "text": "i"
+        },
+        {
+          "index": 23,
+          "text": "veikanten",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraphIndex": 5,
+      "sourceText": "The rich man was so happy to see his son again. He rewarded Sakima for consoling him. He took his son and Sakima to hospital so Sakima could regain his sight.",
+      "targetText": "Den rike mannen var veldig glad for å se sønnen sin igjen. Han belønnet Sakima for at han trøstet ham. Han tok sønnen sin og Sakima med til sykehuset, slik at Sakima kunne få synet tilbake.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Den"
+        },
+        {
+          "index": 1,
+          "text": "rike"
+        },
+        {
+          "index": 2,
+          "text": "mannen"
+        },
+        {
+          "index": 3,
+          "text": "var"
+        },
+        {
+          "index": 4,
+          "text": "veldig"
+        },
+        {
+          "index": 5,
+          "text": "glad"
+        },
+        {
+          "index": 6,
+          "text": "for"
+        },
+        {
+          "index": 7,
+          "text": "å"
+        },
+        {
+          "index": 8,
+          "text": "se"
+        },
+        {
+          "index": 9,
+          "text": "sønnen"
+        },
+        {
+          "index": 10,
+          "text": "sin"
+        },
+        {
+          "index": 11,
+          "text": "igjen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Han"
+        },
+        {
+          "index": 13,
+          "text": "belønnet"
+        },
+        {
+          "index": 14,
+          "text": "Sakima"
+        },
+        {
+          "index": 15,
+          "text": "for"
+        },
+        {
+          "index": 16,
+          "text": "at"
+        },
+        {
+          "index": 17,
+          "text": "han"
+        },
+        {
+          "index": 18,
+          "text": "trøstet"
+        },
+        {
+          "index": 19,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Han"
+        },
+        {
+          "index": 21,
+          "text": "tok"
+        },
+        {
+          "index": 22,
+          "text": "sønnen"
+        },
+        {
+          "index": 23,
+          "text": "sin"
+        },
+        {
+          "index": 24,
+          "text": "og"
+        },
+        {
+          "index": 25,
+          "text": "Sakima"
+        },
+        {
+          "index": 26,
+          "text": "med"
+        },
+        {
+          "index": 27,
+          "text": "til"
+        },
+        {
+          "index": 28,
+          "text": "sykehuset",
+          "trailingPunct": ","
+        },
+        {
+          "index": 29,
+          "text": "slik"
+        },
+        {
+          "index": 30,
+          "text": "at"
+        },
+        {
+          "index": 31,
+          "text": "Sakima"
+        },
+        {
+          "index": 32,
+          "text": "kunne"
+        },
+        {
+          "index": 33,
+          "text": "få"
+        },
+        {
+          "index": 34,
+          "text": "synet"
+        },
+        {
+          "index": 35,
+          "text": "tilbake",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 464,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

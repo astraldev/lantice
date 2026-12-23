@@ -1,0 +1,1086 @@
+{
+  "id": "es-la-carta-de-reclamacion",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "La carta de reclamación",
+  "sourceTitle": "La carta de reclamación",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Sofia arrived at the Valencia office at eight thirty with a coffee in her hand and a doubt in her head: how to draft a complaint letter without sounding aggressive.",
+      "targetText": "Sofia llegó a la oficina de Valencia a las ocho y media con un café en la mano y una duda en la cabeza: cómo redactar una carta de reclamación sin sonar agresiva.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sofia"
+        },
+        {
+          "index": 1,
+          "text": "llegó"
+        },
+        {
+          "index": 2,
+          "text": "a"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "oficina"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "Valencia"
+        },
+        {
+          "index": 7,
+          "text": "a"
+        },
+        {
+          "index": 8,
+          "text": "las"
+        },
+        {
+          "index": 9,
+          "text": "ocho"
+        },
+        {
+          "index": 10,
+          "text": "y"
+        },
+        {
+          "index": 11,
+          "text": "media"
+        },
+        {
+          "index": 12,
+          "text": "con"
+        },
+        {
+          "index": 13,
+          "text": "un"
+        },
+        {
+          "index": 14,
+          "text": "café"
+        },
+        {
+          "index": 15,
+          "text": "en"
+        },
+        {
+          "index": 16,
+          "text": "la"
+        },
+        {
+          "index": 17,
+          "text": "mano"
+        },
+        {
+          "index": 18,
+          "text": "y"
+        },
+        {
+          "index": 19,
+          "text": "una"
+        },
+        {
+          "index": 20,
+          "text": "duda"
+        },
+        {
+          "index": 21,
+          "text": "en"
+        },
+        {
+          "index": 22,
+          "text": "la"
+        },
+        {
+          "index": 23,
+          "text": "cabeza",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 24,
+          "text": "cómo"
+        },
+        {
+          "index": 25,
+          "text": "redactar",
+          "gloss": "to draft / to write"
+        },
+        {
+          "index": 26,
+          "text": "una"
+        },
+        {
+          "index": 27,
+          "text": "carta"
+        },
+        {
+          "index": 28,
+          "text": "de"
+        },
+        {
+          "index": 29,
+          "text": "reclamación",
+          "gloss": "complaint / claim"
+        },
+        {
+          "index": 30,
+          "text": "sin"
+        },
+        {
+          "index": 31,
+          "text": "sonar"
+        },
+        {
+          "index": 32,
+          "text": "agresiva",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Her boss, Mr. Gallardo, had passed the case to her the night before: an important client had been waiting three weeks for an order that never arrived complete.",
+      "targetText": "Su jefe, el señor Gallardo, le había pasado el caso la noche anterior: un cliente importante llevaba tres semanas esperando un pedido que nunca llegó completo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Su"
+        },
+        {
+          "index": 1,
+          "text": "jefe",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "señor"
+        },
+        {
+          "index": 4,
+          "text": "Gallardo",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "le"
+        },
+        {
+          "index": 6,
+          "text": "había"
+        },
+        {
+          "index": 7,
+          "text": "pasado"
+        },
+        {
+          "index": 8,
+          "text": "el"
+        },
+        {
+          "index": 9,
+          "text": "caso"
+        },
+        {
+          "index": 10,
+          "text": "la"
+        },
+        {
+          "index": 11,
+          "text": "noche"
+        },
+        {
+          "index": 12,
+          "text": "anterior",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "un"
+        },
+        {
+          "index": 14,
+          "text": "cliente"
+        },
+        {
+          "index": 15,
+          "text": "importante"
+        },
+        {
+          "index": 16,
+          "text": "llevaba"
+        },
+        {
+          "index": 17,
+          "text": "tres"
+        },
+        {
+          "index": 18,
+          "text": "semanas"
+        },
+        {
+          "index": 19,
+          "text": "esperando"
+        },
+        {
+          "index": 20,
+          "text": "un"
+        },
+        {
+          "index": 21,
+          "text": "pedido",
+          "gloss": "order"
+        },
+        {
+          "index": 22,
+          "text": "que"
+        },
+        {
+          "index": 23,
+          "text": "nunca"
+        },
+        {
+          "index": 24,
+          "text": "llegó"
+        },
+        {
+          "index": 25,
+          "text": "completo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The client was right: he had paid in advance and the material not only arrived late but three boxes were missing.",
+      "targetText": "El cliente tenía razón: había pagado por adelantado y el material no solo llegó tarde, sino que faltaban tres cajas.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "cliente"
+        },
+        {
+          "index": 2,
+          "text": "tenía"
+        },
+        {
+          "index": 3,
+          "text": "razón",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 4,
+          "text": "había"
+        },
+        {
+          "index": 5,
+          "text": "pagado"
+        },
+        {
+          "index": 6,
+          "text": "por"
+        },
+        {
+          "index": 7,
+          "text": "adelantado"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "el"
+        },
+        {
+          "index": 10,
+          "text": "material"
+        },
+        {
+          "index": 11,
+          "text": "no"
+        },
+        {
+          "index": 12,
+          "text": "solo"
+        },
+        {
+          "index": 13,
+          "text": "llegó"
+        },
+        {
+          "index": 14,
+          "text": "tarde",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "sino"
+        },
+        {
+          "index": 16,
+          "text": "que"
+        },
+        {
+          "index": 17,
+          "text": "faltaban"
+        },
+        {
+          "index": 18,
+          "text": "tres"
+        },
+        {
+          "index": 19,
+          "text": "cajas",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Sofia opened the word processor and wrote: 'Dear client, we regret to inform you...' She deleted everything and started again.",
+      "targetText": "Sofia abrió el procesador de textos y escribió: «Estimado cliente, lamentamos informarle...». Borró todo y empezó de nuevo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sofia"
+        },
+        {
+          "index": 1,
+          "text": "abrió"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "procesador"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "textos"
+        },
+        {
+          "index": 6,
+          "text": "y"
+        },
+        {
+          "index": 7,
+          "text": "escribió",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 8,
+          "text": "Estimado",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 9,
+          "text": "cliente",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "lamentamos"
+        },
+        {
+          "index": 11,
+          "text": "informarle",
+          "trailingPunct": "...»."
+        },
+        {
+          "index": 12,
+          "text": "Borró"
+        },
+        {
+          "index": 13,
+          "text": "todo"
+        },
+        {
+          "index": 14,
+          "text": "y"
+        },
+        {
+          "index": 15,
+          "text": "empezó"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "nuevo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "'The problem,' her colleague Marta told her, 'isn't acknowledging the mistake, but proposing a solution without seeming weak.'",
+      "targetText": "—El problema —le dijo su compañera Marta— no es reconocer el error, sino proponer una solución sin parecer débil.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El",
+          "leadingPunct": "— "
+        },
+        {
+          "index": 1,
+          "text": "problema",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "dijo"
+        },
+        {
+          "index": 4,
+          "text": "su"
+        },
+        {
+          "index": 5,
+          "text": "compañera"
+        },
+        {
+          "index": 6,
+          "text": "Marta",
+          "trailingPunct": "—"
+        },
+        {
+          "index": 7,
+          "text": "no"
+        },
+        {
+          "index": 8,
+          "text": "es"
+        },
+        {
+          "index": 9,
+          "text": "reconocer"
+        },
+        {
+          "index": 10,
+          "text": "el"
+        },
+        {
+          "index": 11,
+          "text": "error",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "sino"
+        },
+        {
+          "index": 13,
+          "text": "proponer"
+        },
+        {
+          "index": 14,
+          "text": "una"
+        },
+        {
+          "index": 15,
+          "text": "solución",
+          "gloss": "solution"
+        },
+        {
+          "index": 16,
+          "text": "sin"
+        },
+        {
+          "index": 17,
+          "text": "parecer"
+        },
+        {
+          "index": 18,
+          "text": "débil",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Sofia thought about using the conditional: 'We would appreciate it if you would accept a fifteen percent discount on your next order.' It sounded respectful, not submissive.",
+      "targetText": "Sofia pensó en usar el condicional: «Le agradeceríamos que aceptara un descuento del quince por ciento en su próximo pedido». Sonaba respetuoso, no sumiso.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sofia"
+        },
+        {
+          "index": 1,
+          "text": "pensó"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "usar"
+        },
+        {
+          "index": 4,
+          "text": "el"
+        },
+        {
+          "index": 5,
+          "text": "condicional",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 6,
+          "text": "Le",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 7,
+          "text": "agradeceríamos"
+        },
+        {
+          "index": 8,
+          "text": "que"
+        },
+        {
+          "index": 9,
+          "text": "aceptara"
+        },
+        {
+          "index": 10,
+          "text": "un"
+        },
+        {
+          "index": 11,
+          "text": "descuento",
+          "gloss": "discount"
+        },
+        {
+          "index": 12,
+          "text": "del"
+        },
+        {
+          "index": 13,
+          "text": "quince"
+        },
+        {
+          "index": 14,
+          "text": "por"
+        },
+        {
+          "index": 15,
+          "text": "ciento"
+        },
+        {
+          "index": 16,
+          "text": "en"
+        },
+        {
+          "index": 17,
+          "text": "su"
+        },
+        {
+          "index": 18,
+          "text": "próximo"
+        },
+        {
+          "index": 19,
+          "text": "pedido",
+          "trailingPunct": "».",
+          "gloss": "order"
+        },
+        {
+          "index": 20,
+          "text": "Sonaba"
+        },
+        {
+          "index": 21,
+          "text": "respetuoso",
+          "trailingPunct": ","
+        },
+        {
+          "index": 22,
+          "text": "no"
+        },
+        {
+          "index": 23,
+          "text": "sumiso",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "But the boss wanted something firmer. 'We can't give away discounts every time the warehouse makes a mistake,' he said.",
+      "targetText": "Pero el jefe quería algo más firme. «No podemos regalar descuentos cada vez que el almacén se equivoca», dijo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pero"
+        },
+        {
+          "index": 1,
+          "text": "el"
+        },
+        {
+          "index": 2,
+          "text": "jefe"
+        },
+        {
+          "index": 3,
+          "text": "quería"
+        },
+        {
+          "index": 4,
+          "text": "algo"
+        },
+        {
+          "index": 5,
+          "text": "más"
+        },
+        {
+          "index": 6,
+          "text": "firme",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "No",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 8,
+          "text": "podemos"
+        },
+        {
+          "index": 9,
+          "text": "regalar"
+        },
+        {
+          "index": 10,
+          "text": "descuentos"
+        },
+        {
+          "index": 11,
+          "text": "cada"
+        },
+        {
+          "index": 12,
+          "text": "vez"
+        },
+        {
+          "index": 13,
+          "text": "que"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "almacén"
+        },
+        {
+          "index": 16,
+          "text": "se"
+        },
+        {
+          "index": 17,
+          "text": "equivoca",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 18,
+          "text": "dijo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Sofia adjusted the tone. She explained the facts objectively, offered apologies without overdoing it, and proposed a meeting to review the internal process.",
+      "targetText": "Sofia ajustó el tono. Explicó los hechos de forma objetiva, ofreció disculpas sin exagerar y propuso una reunión para revisar el proceso interno.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sofia"
+        },
+        {
+          "index": 1,
+          "text": "ajustó"
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "tono",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Explicó"
+        },
+        {
+          "index": 5,
+          "text": "los"
+        },
+        {
+          "index": 6,
+          "text": "hechos"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "forma"
+        },
+        {
+          "index": 9,
+          "text": "objetiva",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "ofreció"
+        },
+        {
+          "index": 11,
+          "text": "disculpas",
+          "gloss": "apologies"
+        },
+        {
+          "index": 12,
+          "text": "sin"
+        },
+        {
+          "index": 13,
+          "text": "exagerar"
+        },
+        {
+          "index": 14,
+          "text": "y"
+        },
+        {
+          "index": 15,
+          "text": "propuso"
+        },
+        {
+          "index": 16,
+          "text": "una"
+        },
+        {
+          "index": 17,
+          "text": "reunión"
+        },
+        {
+          "index": 18,
+          "text": "para"
+        },
+        {
+          "index": 19,
+          "text": "revisar"
+        },
+        {
+          "index": 20,
+          "text": "el"
+        },
+        {
+          "index": 21,
+          "text": "proceso"
+        },
+        {
+          "index": 22,
+          "text": "interno",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Mr. Gallardo read the letter, nodded, and said: 'Now that's it. Firm, but polite. The client knows we take the problem seriously.'",
+      "targetText": "El señor Gallardo leyó la carta, asintió y dijo: «Esto sí. Firmes, pero con educación. El cliente sabe que nos tomamos en serio el problema».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "señor"
+        },
+        {
+          "index": 2,
+          "text": "Gallardo"
+        },
+        {
+          "index": 3,
+          "text": "leyó"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "carta",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "asintió"
+        },
+        {
+          "index": 7,
+          "text": "y"
+        },
+        {
+          "index": 8,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 9,
+          "text": "Esto",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 10,
+          "text": "sí",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Firmes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "pero"
+        },
+        {
+          "index": 13,
+          "text": "con"
+        },
+        {
+          "index": 14,
+          "text": "educación",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "El"
+        },
+        {
+          "index": 16,
+          "text": "cliente"
+        },
+        {
+          "index": 17,
+          "text": "sabe"
+        },
+        {
+          "index": 18,
+          "text": "que"
+        },
+        {
+          "index": 19,
+          "text": "nos"
+        },
+        {
+          "index": 20,
+          "text": "tomamos"
+        },
+        {
+          "index": 21,
+          "text": "en"
+        },
+        {
+          "index": 22,
+          "text": "serio"
+        },
+        {
+          "index": 23,
+          "text": "el"
+        },
+        {
+          "index": 24,
+          "text": "problema",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Sofia smiled. She hadn't won or lost; she had simply found the right words. Sometimes well-used courtesy is more powerful than pressure.",
+      "targetText": "Sofia sonrió. No había ganado ni perdido; simplemente había encontrado las palabras justas. A veces la cortesía bien usada es más poderosa que la presión.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sofia"
+        },
+        {
+          "index": 1,
+          "text": "sonrió",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "No"
+        },
+        {
+          "index": 3,
+          "text": "había"
+        },
+        {
+          "index": 4,
+          "text": "ganado"
+        },
+        {
+          "index": 5,
+          "text": "ni"
+        },
+        {
+          "index": 6,
+          "text": "perdido",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 7,
+          "text": "simplemente"
+        },
+        {
+          "index": 8,
+          "text": "había"
+        },
+        {
+          "index": 9,
+          "text": "encontrado"
+        },
+        {
+          "index": 10,
+          "text": "las"
+        },
+        {
+          "index": 11,
+          "text": "palabras"
+        },
+        {
+          "index": 12,
+          "text": "justas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "A"
+        },
+        {
+          "index": 14,
+          "text": "veces"
+        },
+        {
+          "index": 15,
+          "text": "la"
+        },
+        {
+          "index": 16,
+          "text": "cortesía",
+          "gloss": "courtesy / politeness"
+        },
+        {
+          "index": 17,
+          "text": "bien"
+        },
+        {
+          "index": 18,
+          "text": "usada"
+        },
+        {
+          "index": 19,
+          "text": "es"
+        },
+        {
+          "index": 20,
+          "text": "más"
+        },
+        {
+          "index": 21,
+          "text": "poderosa"
+        },
+        {
+          "index": 22,
+          "text": "que"
+        },
+        {
+          "index": 23,
+          "text": "la"
+        },
+        {
+          "index": 24,
+          "text": "presión",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 232,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-carta-de-reclamacion"
+  },
+  "summary": "Sofia must draft a formal complaint letter for a dissatisfied client but struggles to balance firmness and politeness in a Valencia office.",
+  "readingMinutes": 2,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

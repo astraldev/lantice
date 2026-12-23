@@ -1,0 +1,638 @@
+{
+  "id": "fr-le-pique-nique-au-parc",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Le pique-nique au parc",
+  "sourceTitle": "Le pique-nique au parc",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Léa and Camille prepare a picnic for their Sunday at the park. They take bread, cheese, and fruit.",
+      "targetText": "Léa et Camille préparent un pique-nique pour leur dimanche au parc. Elles prennent du pain, du fromage et des fruits.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Léa"
+        },
+        {
+          "index": 1,
+          "text": "et"
+        },
+        {
+          "index": 2,
+          "text": "Camille"
+        },
+        {
+          "index": 3,
+          "text": "préparent"
+        },
+        {
+          "index": 4,
+          "text": "un"
+        },
+        {
+          "index": 5,
+          "text": "pique-nique",
+          "gloss": "the picnic"
+        },
+        {
+          "index": 6,
+          "text": "pour"
+        },
+        {
+          "index": 7,
+          "text": "leur"
+        },
+        {
+          "index": 8,
+          "text": "dimanche"
+        },
+        {
+          "index": 9,
+          "text": "au"
+        },
+        {
+          "index": 10,
+          "text": "parc",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Elles"
+        },
+        {
+          "index": 12,
+          "text": "prennent"
+        },
+        {
+          "index": 13,
+          "text": "du"
+        },
+        {
+          "index": 14,
+          "text": "pain",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "du"
+        },
+        {
+          "index": 16,
+          "text": "fromage"
+        },
+        {
+          "index": 17,
+          "text": "et"
+        },
+        {
+          "index": 18,
+          "text": "des"
+        },
+        {
+          "index": 19,
+          "text": "fruits",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "At the park, the sun shines and the birds sing. They put a red-checkered tablecloth on the green grass.",
+      "targetText": "Au parc, le soleil brille et les oiseaux chantent. Elles mettent une nappe à carreaux rouges sur l'herbe verte.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Au"
+        },
+        {
+          "index": 1,
+          "text": "parc",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "soleil"
+        },
+        {
+          "index": 4,
+          "text": "brille"
+        },
+        {
+          "index": 5,
+          "text": "et"
+        },
+        {
+          "index": 6,
+          "text": "les"
+        },
+        {
+          "index": 7,
+          "text": "oiseaux"
+        },
+        {
+          "index": 8,
+          "text": "chantent",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Elles"
+        },
+        {
+          "index": 10,
+          "text": "mettent"
+        },
+        {
+          "index": 11,
+          "text": "une"
+        },
+        {
+          "index": 12,
+          "text": "nappe",
+          "gloss": "the tablecloth"
+        },
+        {
+          "index": 13,
+          "text": "à"
+        },
+        {
+          "index": 14,
+          "text": "carreaux"
+        },
+        {
+          "index": 15,
+          "text": "rouges"
+        },
+        {
+          "index": 16,
+          "text": "sur"
+        },
+        {
+          "index": 17,
+          "text": "herbe",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 18,
+          "text": "verte",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Léa takes out the cheese and bread. \"Do you want some cheese?\" she asks Camille.",
+      "targetText": "Léa sort le fromage et le pain. « Tu veux du fromage ? » demande-t-elle à Camille.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Léa"
+        },
+        {
+          "index": 1,
+          "text": "sort"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "fromage"
+        },
+        {
+          "index": 4,
+          "text": "et"
+        },
+        {
+          "index": 5,
+          "text": "le"
+        },
+        {
+          "index": 6,
+          "text": "pain",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Tu",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 8,
+          "text": "veux"
+        },
+        {
+          "index": 9,
+          "text": "du"
+        },
+        {
+          "index": 10,
+          "text": "fromage",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 11,
+          "text": "demande-t-elle"
+        },
+        {
+          "index": 12,
+          "text": "à"
+        },
+        {
+          "index": 13,
+          "text": "Camille",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "\"Yes, thank you!\" replies Camille. She takes a small slice. \"It's delicious!\"",
+      "targetText": "« Oui, merci ! » répond Camille. Elle prend une petite tranche. « C'est délicieux ! »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Oui",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "merci",
+          "trailingPunct": " ! »"
+        },
+        {
+          "index": 2,
+          "text": "répond"
+        },
+        {
+          "index": 3,
+          "text": "Camille",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Elle"
+        },
+        {
+          "index": 5,
+          "text": "prend"
+        },
+        {
+          "index": 6,
+          "text": "une"
+        },
+        {
+          "index": 7,
+          "text": "petite"
+        },
+        {
+          "index": 8,
+          "text": "tranche",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "est",
+          "leadingPunct": "« C'"
+        },
+        {
+          "index": 10,
+          "text": "délicieux",
+          "trailingPunct": " ! »"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Léa cuts a slice of cake and gives it to Camille. \"This is for you.\"",
+      "targetText": "Léa coupe une part de gâteau et la donne à Camille. « C'est pour toi. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Léa"
+        },
+        {
+          "index": 1,
+          "text": "coupe"
+        },
+        {
+          "index": 2,
+          "text": "une"
+        },
+        {
+          "index": 3,
+          "text": "part",
+          "gloss": "the slice; the portion"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "gâteau"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "donne"
+        },
+        {
+          "index": 9,
+          "text": "à"
+        },
+        {
+          "index": 10,
+          "text": "Camille",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "est",
+          "leadingPunct": "« C'"
+        },
+        {
+          "index": 12,
+          "text": "pour"
+        },
+        {
+          "index": 13,
+          "text": "toi",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Camille says: \"Pass me the bottle, please.\" Léa gives her the cold water.",
+      "targetText": "Camille dit : « Passe-moi la bouteille, s'il te plaît. » Léa lui donne l'eau fraîche.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Camille"
+        },
+        {
+          "index": 1,
+          "text": "dit",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 2,
+          "text": "Passe-moi",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "bouteille",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "il",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 6,
+          "text": "te"
+        },
+        {
+          "index": 7,
+          "text": "plaît",
+          "trailingPunct": ". »"
+        },
+        {
+          "index": 8,
+          "text": "Léa"
+        },
+        {
+          "index": 9,
+          "text": "lui"
+        },
+        {
+          "index": 10,
+          "text": "donne"
+        },
+        {
+          "index": 11,
+          "text": "eau",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 12,
+          "text": "fraîche",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "After the meal, they pick everything up and throw the trash in a bin. \"We must be clean,\" says Léa.",
+      "targetText": "Après le repas, elles ramassent tout et jettent les déchets dans une poubelle. « Il faut être propre », dit Léa.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Après"
+        },
+        {
+          "index": 1,
+          "text": "le"
+        },
+        {
+          "index": 2,
+          "text": "repas",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "elles"
+        },
+        {
+          "index": 4,
+          "text": "ramassent"
+        },
+        {
+          "index": 5,
+          "text": "tout"
+        },
+        {
+          "index": 6,
+          "text": "et"
+        },
+        {
+          "index": 7,
+          "text": "jettent"
+        },
+        {
+          "index": 8,
+          "text": "les"
+        },
+        {
+          "index": 9,
+          "text": "déchets"
+        },
+        {
+          "index": 10,
+          "text": "dans"
+        },
+        {
+          "index": 11,
+          "text": "une"
+        },
+        {
+          "index": 12,
+          "text": "poubelle",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Il",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 14,
+          "text": "faut"
+        },
+        {
+          "index": 15,
+          "text": "être"
+        },
+        {
+          "index": 16,
+          "text": "propre",
+          "trailingPunct": " »,"
+        },
+        {
+          "index": 17,
+          "text": "dit"
+        },
+        {
+          "index": 18,
+          "text": "Léa",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "They walk together toward the park exit. Camille smiles. \"It was a very good Sunday.\"",
+      "targetText": "Elles marchent ensemble vers la sortie du parc. Camille sourit. « C'était un très bon dimanche. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elles"
+        },
+        {
+          "index": 1,
+          "text": "marchent"
+        },
+        {
+          "index": 2,
+          "text": "ensemble"
+        },
+        {
+          "index": 3,
+          "text": "vers"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "sortie"
+        },
+        {
+          "index": 6,
+          "text": "du"
+        },
+        {
+          "index": 7,
+          "text": "parc",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Camille"
+        },
+        {
+          "index": 9,
+          "text": "sourit",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "était",
+          "leadingPunct": "« C'"
+        },
+        {
+          "index": 11,
+          "text": "un"
+        },
+        {
+          "index": 12,
+          "text": "très"
+        },
+        {
+          "index": 13,
+          "text": "bon"
+        },
+        {
+          "index": 14,
+          "text": "dimanche",
+          "trailingPunct": ". »"
+        }
+      ]
+    }
+  ],
+  "wordCount": 125,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a1-stories/le-pique-nique-au-parc"
+  },
+  "summary": "Two friends share a simple Sunday picnic in a Paris park and learn that politeness shapes how food is offered and received in French.",
+  "readingMinutes": 3,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

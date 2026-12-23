@@ -1,0 +1,1284 @@
+{
+  "id": "no-gasp-0204-akatope",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Akatope",
+  "sourceTitle": "Akatope",
+  "summary": "Once upon a time there lived an elderly woman who always wanted a child.",
+  "readingMinutes": 2,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Once upon a time there lived an elderly woman who always wanted a child.",
+      "targetText": "Det var en gang en gammel dame som alltid hadde ønsket seg et barn.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "gang"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "gammel"
+        },
+        {
+          "index": 6,
+          "text": "dame"
+        },
+        {
+          "index": 7,
+          "text": "som"
+        },
+        {
+          "index": 8,
+          "text": "alltid"
+        },
+        {
+          "index": 9,
+          "text": "hadde"
+        },
+        {
+          "index": 10,
+          "text": "ønsket"
+        },
+        {
+          "index": 11,
+          "text": "seg"
+        },
+        {
+          "index": 12,
+          "text": "et"
+        },
+        {
+          "index": 13,
+          "text": "barn",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The woman took the best clay soil she could find and started to make a girl.",
+      "targetText": "Hun tok den beste leirjorda hun kunne finne og begynte å lage en jente.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hun"
+        },
+        {
+          "index": 1,
+          "text": "tok"
+        },
+        {
+          "index": 2,
+          "text": "den"
+        },
+        {
+          "index": 3,
+          "text": "beste"
+        },
+        {
+          "index": 4,
+          "text": "leirjorda"
+        },
+        {
+          "index": 5,
+          "text": "hun"
+        },
+        {
+          "index": 6,
+          "text": "kunne"
+        },
+        {
+          "index": 7,
+          "text": "finne"
+        },
+        {
+          "index": 8,
+          "text": "og"
+        },
+        {
+          "index": 9,
+          "text": "begynte"
+        },
+        {
+          "index": 10,
+          "text": "å"
+        },
+        {
+          "index": 11,
+          "text": "lage"
+        },
+        {
+          "index": 12,
+          "text": "en"
+        },
+        {
+          "index": 13,
+          "text": "jente",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The girl who was made of mud then turned into a real human girl.",
+      "targetText": "Jenta som var laget av leire, ble til en ekte menneskejente.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jenta"
+        },
+        {
+          "index": 1,
+          "text": "som"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "laget"
+        },
+        {
+          "index": 4,
+          "text": "av"
+        },
+        {
+          "index": 5,
+          "text": "leire",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "ble"
+        },
+        {
+          "index": 7,
+          "text": "til"
+        },
+        {
+          "index": 8,
+          "text": "en"
+        },
+        {
+          "index": 9,
+          "text": "ekte"
+        },
+        {
+          "index": 10,
+          "text": "menneskejente",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The elderly woman was very happy. She named the girl Akatope. She loved Akatope very much.",
+      "targetText": "Den gamle damen var veldig glad. Hun kalte jenta Akatope. Hun var veldig glad i Akatope.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Den"
+        },
+        {
+          "index": 1,
+          "text": "gamle"
+        },
+        {
+          "index": 2,
+          "text": "damen"
+        },
+        {
+          "index": 3,
+          "text": "var"
+        },
+        {
+          "index": 4,
+          "text": "veldig"
+        },
+        {
+          "index": 5,
+          "text": "glad",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Hun"
+        },
+        {
+          "index": 7,
+          "text": "kalte"
+        },
+        {
+          "index": 8,
+          "text": "jenta"
+        },
+        {
+          "index": 9,
+          "text": "Akatope",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Hun"
+        },
+        {
+          "index": 11,
+          "text": "var"
+        },
+        {
+          "index": 12,
+          "text": "veldig"
+        },
+        {
+          "index": 13,
+          "text": "glad"
+        },
+        {
+          "index": 14,
+          "text": "i"
+        },
+        {
+          "index": 15,
+          "text": "Akatope",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Akatope was warned by her elderly mother not to come out of the hut but she would not listen. Whenever her mother was not aware, Akatope would sneak out to play with the other children.",
+      "targetText": "Akatope ble advart av sin gamle mor om at hun ikke måtte gå ut av hytta, men hun hørte ikke etter. Hver gang moren ikke var klar over det, snek Akatope seg ut for å leke med de andre barna.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Akatope"
+        },
+        {
+          "index": 1,
+          "text": "ble"
+        },
+        {
+          "index": 2,
+          "text": "advart"
+        },
+        {
+          "index": 3,
+          "text": "av"
+        },
+        {
+          "index": 4,
+          "text": "sin"
+        },
+        {
+          "index": 5,
+          "text": "gamle"
+        },
+        {
+          "index": 6,
+          "text": "mor"
+        },
+        {
+          "index": 7,
+          "text": "om"
+        },
+        {
+          "index": 8,
+          "text": "at"
+        },
+        {
+          "index": 9,
+          "text": "hun"
+        },
+        {
+          "index": 10,
+          "text": "ikke"
+        },
+        {
+          "index": 11,
+          "text": "måtte"
+        },
+        {
+          "index": 12,
+          "text": "gå"
+        },
+        {
+          "index": 13,
+          "text": "ut"
+        },
+        {
+          "index": 14,
+          "text": "av"
+        },
+        {
+          "index": 15,
+          "text": "hytta",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "men"
+        },
+        {
+          "index": 17,
+          "text": "hun"
+        },
+        {
+          "index": 18,
+          "text": "hørte"
+        },
+        {
+          "index": 19,
+          "text": "ikke"
+        },
+        {
+          "index": 20,
+          "text": "etter",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Hver"
+        },
+        {
+          "index": 22,
+          "text": "gang"
+        },
+        {
+          "index": 23,
+          "text": "moren"
+        },
+        {
+          "index": 24,
+          "text": "ikke"
+        },
+        {
+          "index": 25,
+          "text": "var"
+        },
+        {
+          "index": 26,
+          "text": "klar"
+        },
+        {
+          "index": 27,
+          "text": "over"
+        },
+        {
+          "index": 28,
+          "text": "det",
+          "trailingPunct": ","
+        },
+        {
+          "index": 29,
+          "text": "snek"
+        },
+        {
+          "index": 30,
+          "text": "Akatope"
+        },
+        {
+          "index": 31,
+          "text": "seg"
+        },
+        {
+          "index": 32,
+          "text": "ut"
+        },
+        {
+          "index": 33,
+          "text": "for"
+        },
+        {
+          "index": 34,
+          "text": "å"
+        },
+        {
+          "index": 35,
+          "text": "leke"
+        },
+        {
+          "index": 36,
+          "text": "med"
+        },
+        {
+          "index": 37,
+          "text": "de"
+        },
+        {
+          "index": 38,
+          "text": "andre"
+        },
+        {
+          "index": 39,
+          "text": "barna",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "One day as Akatope was out playing with the other children, it began to rain hard.",
+      "targetText": "En dag da Akatope var ute og lekte med de andre barna, begynte det å regne kraftig.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "dag"
+        },
+        {
+          "index": 2,
+          "text": "da"
+        },
+        {
+          "index": 3,
+          "text": "Akatope"
+        },
+        {
+          "index": 4,
+          "text": "var"
+        },
+        {
+          "index": 5,
+          "text": "ute"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "lekte"
+        },
+        {
+          "index": 8,
+          "text": "med"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "andre"
+        },
+        {
+          "index": 11,
+          "text": "barna",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "begynte"
+        },
+        {
+          "index": 13,
+          "text": "det"
+        },
+        {
+          "index": 14,
+          "text": "å"
+        },
+        {
+          "index": 15,
+          "text": "regne"
+        },
+        {
+          "index": 16,
+          "text": "kraftig",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The other children ran to their huts but as Akatope ran to hers, her legs started to dissolve. She hunched over and sat down between bushes.",
+      "targetText": "De andre barna løp til hyttene sine, men da Akatope løp til sin, begynte beina hennes å gå i oppløsning. Hun krøkte seg sammen mellom buskene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "De"
+        },
+        {
+          "index": 1,
+          "text": "andre"
+        },
+        {
+          "index": 2,
+          "text": "barna"
+        },
+        {
+          "index": 3,
+          "text": "løp"
+        },
+        {
+          "index": 4,
+          "text": "til"
+        },
+        {
+          "index": 5,
+          "text": "hyttene"
+        },
+        {
+          "index": 6,
+          "text": "sine",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "men"
+        },
+        {
+          "index": 8,
+          "text": "da"
+        },
+        {
+          "index": 9,
+          "text": "Akatope"
+        },
+        {
+          "index": 10,
+          "text": "løp"
+        },
+        {
+          "index": 11,
+          "text": "til"
+        },
+        {
+          "index": 12,
+          "text": "sin",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "begynte"
+        },
+        {
+          "index": 14,
+          "text": "beina"
+        },
+        {
+          "index": 15,
+          "text": "hennes"
+        },
+        {
+          "index": 16,
+          "text": "å"
+        },
+        {
+          "index": 17,
+          "text": "gå"
+        },
+        {
+          "index": 18,
+          "text": "i"
+        },
+        {
+          "index": 19,
+          "text": "oppløsning",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Hun"
+        },
+        {
+          "index": 21,
+          "text": "krøkte"
+        },
+        {
+          "index": 22,
+          "text": "seg"
+        },
+        {
+          "index": 23,
+          "text": "sammen"
+        },
+        {
+          "index": 24,
+          "text": "mellom"
+        },
+        {
+          "index": 25,
+          "text": "buskene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The other children told their parents what had happened to Akatope. They were very sad and shocked.",
+      "targetText": "De andre barna fortalte foreldrene sine hva som hadde hendt med Akatope. De var lei seg og sjokkerte.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "De"
+        },
+        {
+          "index": 1,
+          "text": "andre"
+        },
+        {
+          "index": 2,
+          "text": "barna"
+        },
+        {
+          "index": 3,
+          "text": "fortalte"
+        },
+        {
+          "index": 4,
+          "text": "foreldrene"
+        },
+        {
+          "index": 5,
+          "text": "sine"
+        },
+        {
+          "index": 6,
+          "text": "hva"
+        },
+        {
+          "index": 7,
+          "text": "som"
+        },
+        {
+          "index": 8,
+          "text": "hadde"
+        },
+        {
+          "index": 9,
+          "text": "hendt"
+        },
+        {
+          "index": 10,
+          "text": "med"
+        },
+        {
+          "index": 11,
+          "text": "Akatope",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "De"
+        },
+        {
+          "index": 13,
+          "text": "var"
+        },
+        {
+          "index": 14,
+          "text": "lei"
+        },
+        {
+          "index": 15,
+          "text": "seg"
+        },
+        {
+          "index": 16,
+          "text": "og"
+        },
+        {
+          "index": 17,
+          "text": "sjokkerte",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "When the elderly woman heard what had happened to her only child, she cried for many days. The villagers who visited her, decided to bring another little girl who had been orphaned to take the place of Akatope.",
+      "targetText": "Da den gamle damen hørte hva som hadde hendt barnet hennes, gråt hun i flere dager. Landsbyboerne bestemte seg for å ta med seg en annen liten jente som hadde blitt foreldreløs, til å ta Akatopes plass.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "den"
+        },
+        {
+          "index": 2,
+          "text": "gamle"
+        },
+        {
+          "index": 3,
+          "text": "damen"
+        },
+        {
+          "index": 4,
+          "text": "hørte"
+        },
+        {
+          "index": 5,
+          "text": "hva"
+        },
+        {
+          "index": 6,
+          "text": "som"
+        },
+        {
+          "index": 7,
+          "text": "hadde"
+        },
+        {
+          "index": 8,
+          "text": "hendt"
+        },
+        {
+          "index": 9,
+          "text": "barnet"
+        },
+        {
+          "index": 10,
+          "text": "hennes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "gråt"
+        },
+        {
+          "index": 12,
+          "text": "hun"
+        },
+        {
+          "index": 13,
+          "text": "i"
+        },
+        {
+          "index": 14,
+          "text": "flere"
+        },
+        {
+          "index": 15,
+          "text": "dager",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Landsbyboerne"
+        },
+        {
+          "index": 17,
+          "text": "bestemte"
+        },
+        {
+          "index": 18,
+          "text": "seg"
+        },
+        {
+          "index": 19,
+          "text": "for"
+        },
+        {
+          "index": 20,
+          "text": "å"
+        },
+        {
+          "index": 21,
+          "text": "ta"
+        },
+        {
+          "index": 22,
+          "text": "med"
+        },
+        {
+          "index": 23,
+          "text": "seg"
+        },
+        {
+          "index": 24,
+          "text": "en"
+        },
+        {
+          "index": 25,
+          "text": "annen"
+        },
+        {
+          "index": 26,
+          "text": "liten"
+        },
+        {
+          "index": 27,
+          "text": "jente"
+        },
+        {
+          "index": 28,
+          "text": "som"
+        },
+        {
+          "index": 29,
+          "text": "hadde"
+        },
+        {
+          "index": 30,
+          "text": "blitt"
+        },
+        {
+          "index": 31,
+          "text": "foreldreløs",
+          "trailingPunct": ","
+        },
+        {
+          "index": 32,
+          "text": "til"
+        },
+        {
+          "index": 33,
+          "text": "å"
+        },
+        {
+          "index": 34,
+          "text": "ta"
+        },
+        {
+          "index": 35,
+          "text": "Akatopes"
+        },
+        {
+          "index": 36,
+          "text": "plass",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "But that was not necessary. A big surprise awaited the elderly woman!",
+      "targetText": "Men det var ikke nødvendig. En stor overraskelse ventet den gamle damen!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Men"
+        },
+        {
+          "index": 1,
+          "text": "det"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "ikke"
+        },
+        {
+          "index": 4,
+          "text": "nødvendig",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "En"
+        },
+        {
+          "index": 6,
+          "text": "stor"
+        },
+        {
+          "index": 7,
+          "text": "overraskelse"
+        },
+        {
+          "index": 8,
+          "text": "ventet"
+        },
+        {
+          "index": 9,
+          "text": "den"
+        },
+        {
+          "index": 10,
+          "text": "gamle"
+        },
+        {
+          "index": 11,
+          "text": "damen",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Few days after the orphan girl had been welcomed to the elderly woman's home, there was a gentle knock on the door.",
+      "targetText": "Få dager etter at den foreldreløse jenta hadde blitt ønsket velkommen i den gamle damens hjem, banket det på døra.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Få"
+        },
+        {
+          "index": 1,
+          "text": "dager"
+        },
+        {
+          "index": 2,
+          "text": "etter"
+        },
+        {
+          "index": 3,
+          "text": "at"
+        },
+        {
+          "index": 4,
+          "text": "den"
+        },
+        {
+          "index": 5,
+          "text": "foreldreløse"
+        },
+        {
+          "index": 6,
+          "text": "jenta"
+        },
+        {
+          "index": 7,
+          "text": "hadde"
+        },
+        {
+          "index": 8,
+          "text": "blitt"
+        },
+        {
+          "index": 9,
+          "text": "ønsket"
+        },
+        {
+          "index": 10,
+          "text": "velkommen"
+        },
+        {
+          "index": 11,
+          "text": "i"
+        },
+        {
+          "index": 12,
+          "text": "den"
+        },
+        {
+          "index": 13,
+          "text": "gamle"
+        },
+        {
+          "index": 14,
+          "text": "damens"
+        },
+        {
+          "index": 15,
+          "text": "hjem",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "banket"
+        },
+        {
+          "index": 17,
+          "text": "det"
+        },
+        {
+          "index": 18,
+          "text": "på"
+        },
+        {
+          "index": 19,
+          "text": "døra",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "\"Who could that be,\" the elderly woman wondered. When she opened the door, she could not contain her joy.",
+      "targetText": "«Hvem kan det være», undret den gamle damen. Da hun åpnet døra var hun fra seg av begeistring.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvem",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "det"
+        },
+        {
+          "index": 3,
+          "text": "være",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 4,
+          "text": "undret"
+        },
+        {
+          "index": 5,
+          "text": "den"
+        },
+        {
+          "index": 6,
+          "text": "gamle"
+        },
+        {
+          "index": 7,
+          "text": "damen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Da"
+        },
+        {
+          "index": 9,
+          "text": "hun"
+        },
+        {
+          "index": 10,
+          "text": "åpnet"
+        },
+        {
+          "index": 11,
+          "text": "døra"
+        },
+        {
+          "index": 12,
+          "text": "var"
+        },
+        {
+          "index": 13,
+          "text": "hun"
+        },
+        {
+          "index": 14,
+          "text": "fra"
+        },
+        {
+          "index": 15,
+          "text": "seg"
+        },
+        {
+          "index": 16,
+          "text": "av"
+        },
+        {
+          "index": 17,
+          "text": "begeistring",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "Akatope had come home. But she was tired and sick.",
+      "targetText": "Akatope hadde kommet hjem. Men hun var trøtt og syk.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Akatope"
+        },
+        {
+          "index": 1,
+          "text": "hadde"
+        },
+        {
+          "index": 2,
+          "text": "kommet"
+        },
+        {
+          "index": 3,
+          "text": "hjem",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Men"
+        },
+        {
+          "index": 5,
+          "text": "hun"
+        },
+        {
+          "index": 6,
+          "text": "var"
+        },
+        {
+          "index": 7,
+          "text": "trøtt"
+        },
+        {
+          "index": 8,
+          "text": "og"
+        },
+        {
+          "index": 9,
+          "text": "syk",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "Akatope's elderly mother sold everything she owned. She used the money to treat Akatope. Akatope grew up to be the most beautiful girl in the village.",
+      "targetText": "Akatopes gamle mor solgte alt hun eide. Hun brukte pengene til å behandle Akatope. Akatope vokste opp til å bli den vakreste jenta i landsbyen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Akatopes"
+        },
+        {
+          "index": 1,
+          "text": "gamle"
+        },
+        {
+          "index": 2,
+          "text": "mor"
+        },
+        {
+          "index": 3,
+          "text": "solgte"
+        },
+        {
+          "index": 4,
+          "text": "alt"
+        },
+        {
+          "index": 5,
+          "text": "hun"
+        },
+        {
+          "index": 6,
+          "text": "eide",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Hun"
+        },
+        {
+          "index": 8,
+          "text": "brukte"
+        },
+        {
+          "index": 9,
+          "text": "pengene"
+        },
+        {
+          "index": 10,
+          "text": "til"
+        },
+        {
+          "index": 11,
+          "text": "å"
+        },
+        {
+          "index": 12,
+          "text": "behandle"
+        },
+        {
+          "index": 13,
+          "text": "Akatope",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Akatope"
+        },
+        {
+          "index": 15,
+          "text": "vokste"
+        },
+        {
+          "index": 16,
+          "text": "opp"
+        },
+        {
+          "index": 17,
+          "text": "til"
+        },
+        {
+          "index": 18,
+          "text": "å"
+        },
+        {
+          "index": 19,
+          "text": "bli"
+        },
+        {
+          "index": 20,
+          "text": "den"
+        },
+        {
+          "index": 21,
+          "text": "vakreste"
+        },
+        {
+          "index": 22,
+          "text": "jenta"
+        },
+        {
+          "index": 23,
+          "text": "i"
+        },
+        {
+          "index": 24,
+          "text": "landsbyen",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 278,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

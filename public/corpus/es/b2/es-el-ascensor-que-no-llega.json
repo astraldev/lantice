@@ -1,0 +1,1801 @@
+{
+  "id": "es-el-ascensor-que-no-llega",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "El ascensor que no llega",
+  "sourceTitle": "El ascensor que no llega",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "The building's elevator had been broken for three days and the sign stuck on the lobby door said 'Soon to be repaired' in handwriting that someone had crossed out twice.",
+      "targetText": "El ascensor del edificio llevaba tres días averiado y el cartel pegado en la puerta del lobby decía «Próximamente reparado» con una letra que alguien había tachado dos veces.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "ascensor",
+          "gloss": "elevator / lift"
+        },
+        {
+          "index": 2,
+          "text": "del"
+        },
+        {
+          "index": 3,
+          "text": "edificio"
+        },
+        {
+          "index": 4,
+          "text": "llevaba"
+        },
+        {
+          "index": 5,
+          "text": "tres"
+        },
+        {
+          "index": 6,
+          "text": "días"
+        },
+        {
+          "index": 7,
+          "text": "averiado",
+          "gloss": "broken / out of order"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "el"
+        },
+        {
+          "index": 10,
+          "text": "cartel"
+        },
+        {
+          "index": 11,
+          "text": "pegado"
+        },
+        {
+          "index": 12,
+          "text": "en"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "puerta"
+        },
+        {
+          "index": 15,
+          "text": "del"
+        },
+        {
+          "index": 16,
+          "text": "lobby"
+        },
+        {
+          "index": 17,
+          "text": "decía"
+        },
+        {
+          "index": 18,
+          "text": "Próximamente",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 19,
+          "text": "reparado",
+          "trailingPunct": "»"
+        },
+        {
+          "index": 20,
+          "text": "con"
+        },
+        {
+          "index": 21,
+          "text": "una"
+        },
+        {
+          "index": 22,
+          "text": "letra"
+        },
+        {
+          "index": 23,
+          "text": "que"
+        },
+        {
+          "index": 24,
+          "text": "alguien"
+        },
+        {
+          "index": 25,
+          "text": "había"
+        },
+        {
+          "index": 26,
+          "text": "tachado"
+        },
+        {
+          "index": 27,
+          "text": "dos"
+        },
+        {
+          "index": 28,
+          "text": "veces",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "It was eight o'clock on a humid Thursday evening in November. Paula, who lived on the sixth floor, was climbing the stairs with a backpack and a gym bag when she ran into Don Ricardo on the third-floor landing.",
+      "targetText": "Eran las ocho de la tarde de un jueves húmedo de noviembre. Paula, que vivía en el sexto, subía las escaleras cargada con una mochila y una bolsa de deporte cuando se encontró a don Ricardo en el descansillo del tercero.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Eran"
+        },
+        {
+          "index": 1,
+          "text": "las"
+        },
+        {
+          "index": 2,
+          "text": "ocho"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "tarde"
+        },
+        {
+          "index": 6,
+          "text": "de"
+        },
+        {
+          "index": 7,
+          "text": "un"
+        },
+        {
+          "index": 8,
+          "text": "jueves"
+        },
+        {
+          "index": 9,
+          "text": "húmedo"
+        },
+        {
+          "index": 10,
+          "text": "de"
+        },
+        {
+          "index": 11,
+          "text": "noviembre",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Paula",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "que"
+        },
+        {
+          "index": 14,
+          "text": "vivía"
+        },
+        {
+          "index": 15,
+          "text": "en"
+        },
+        {
+          "index": 16,
+          "text": "el"
+        },
+        {
+          "index": 17,
+          "text": "sexto",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "subía"
+        },
+        {
+          "index": 19,
+          "text": "las"
+        },
+        {
+          "index": 20,
+          "text": "escaleras"
+        },
+        {
+          "index": 21,
+          "text": "cargada"
+        },
+        {
+          "index": 22,
+          "text": "con"
+        },
+        {
+          "index": 23,
+          "text": "una"
+        },
+        {
+          "index": 24,
+          "text": "mochila"
+        },
+        {
+          "index": 25,
+          "text": "y"
+        },
+        {
+          "index": 26,
+          "text": "una"
+        },
+        {
+          "index": 27,
+          "text": "bolsa"
+        },
+        {
+          "index": 28,
+          "text": "de"
+        },
+        {
+          "index": 29,
+          "text": "deporte"
+        },
+        {
+          "index": 30,
+          "text": "cuando"
+        },
+        {
+          "index": 31,
+          "text": "se"
+        },
+        {
+          "index": 32,
+          "text": "encontró"
+        },
+        {
+          "index": 33,
+          "text": "a"
+        },
+        {
+          "index": 34,
+          "text": "don"
+        },
+        {
+          "index": 35,
+          "text": "Ricardo"
+        },
+        {
+          "index": 36,
+          "text": "en"
+        },
+        {
+          "index": 37,
+          "text": "el"
+        },
+        {
+          "index": 38,
+          "text": "descansillo"
+        },
+        {
+          "index": 39,
+          "text": "del"
+        },
+        {
+          "index": 40,
+          "text": "tercero",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Don Ricardo was eighty-two, lived on the fourth floor, and rarely went out. He too was returning home, with a bag of bread and an envelope in his hand. They looked at each other: neither had much energy left to keep climbing.",
+      "targetText": "Don Ricardo tenía ochenta y dos años, vivía en el cuarto y rara vez salía. También regresaba a casa, con una bolsa de pan y un sobre en la mano. Se miraron: a ninguno le quedaba mucha energía para seguir subiendo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Don"
+        },
+        {
+          "index": 1,
+          "text": "Ricardo"
+        },
+        {
+          "index": 2,
+          "text": "tenía"
+        },
+        {
+          "index": 3,
+          "text": "ochenta"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "dos"
+        },
+        {
+          "index": 6,
+          "text": "años",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "vivía"
+        },
+        {
+          "index": 8,
+          "text": "en"
+        },
+        {
+          "index": 9,
+          "text": "el"
+        },
+        {
+          "index": 10,
+          "text": "cuarto"
+        },
+        {
+          "index": 11,
+          "text": "y"
+        },
+        {
+          "index": 12,
+          "text": "rara"
+        },
+        {
+          "index": 13,
+          "text": "vez"
+        },
+        {
+          "index": 14,
+          "text": "salía",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "También"
+        },
+        {
+          "index": 16,
+          "text": "regresaba"
+        },
+        {
+          "index": 17,
+          "text": "a"
+        },
+        {
+          "index": 18,
+          "text": "casa",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "con"
+        },
+        {
+          "index": 20,
+          "text": "una"
+        },
+        {
+          "index": 21,
+          "text": "bolsa"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "pan"
+        },
+        {
+          "index": 24,
+          "text": "y"
+        },
+        {
+          "index": 25,
+          "text": "un"
+        },
+        {
+          "index": 26,
+          "text": "sobre"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "la"
+        },
+        {
+          "index": 29,
+          "text": "mano",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Se"
+        },
+        {
+          "index": 31,
+          "text": "miraron",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 32,
+          "text": "a"
+        },
+        {
+          "index": 33,
+          "text": "ninguno"
+        },
+        {
+          "index": 34,
+          "text": "le"
+        },
+        {
+          "index": 35,
+          "text": "quedaba"
+        },
+        {
+          "index": 36,
+          "text": "mucha"
+        },
+        {
+          "index": 37,
+          "text": "energía"
+        },
+        {
+          "index": 38,
+          "text": "para"
+        },
+        {
+          "index": 39,
+          "text": "seguir"
+        },
+        {
+          "index": 40,
+          "text": "subiendo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "'Would you like me to help you?' Paula said, pointing at the bag. Don Ricardo hesitated. 'Well, if it's not too much trouble...'",
+      "targetText": "—¿Quiere que le ayude? —dijo Paula señalando la bolsa. Don Ricardo dudó. «Bueno, si no es mucha molestia...»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Quiere",
+          "leadingPunct": "—¿"
+        },
+        {
+          "index": 1,
+          "text": "que"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "ayude",
+          "trailingPunct": "? —"
+        },
+        {
+          "index": 4,
+          "text": "dijo"
+        },
+        {
+          "index": 5,
+          "text": "Paula"
+        },
+        {
+          "index": 6,
+          "text": "señalando"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "bolsa",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Don"
+        },
+        {
+          "index": 10,
+          "text": "Ricardo"
+        },
+        {
+          "index": 11,
+          "text": "dudó",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Bueno",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "si"
+        },
+        {
+          "index": 14,
+          "text": "no"
+        },
+        {
+          "index": 15,
+          "text": "es"
+        },
+        {
+          "index": 16,
+          "text": "mucha"
+        },
+        {
+          "index": 17,
+          "text": "molestia",
+          "trailingPunct": "...»",
+          "gloss": "trouble / bother"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "They continued climbing together. Paula walked slowly so Don Ricardo could keep pace. On the next flight, he stopped and said, 'Before I retired, I worked at a printing press. I've lived in this building for forty years.'",
+      "targetText": "Siguieron subiendo juntos. Paula caminaba despacio para que don Ricardo pudiera seguirle el ritmo. En el siguiente tramo, él se detuvo y dijo: «Antes de jubilarme, trabajaba en una imprenta. Llevo cuarenta años en este edificio».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Siguieron"
+        },
+        {
+          "index": 1,
+          "text": "subiendo"
+        },
+        {
+          "index": 2,
+          "text": "juntos",
+          "trailingPunct": "."
+        },
+        {
+          "index": 3,
+          "text": "Paula"
+        },
+        {
+          "index": 4,
+          "text": "caminaba"
+        },
+        {
+          "index": 5,
+          "text": "despacio"
+        },
+        {
+          "index": 6,
+          "text": "para"
+        },
+        {
+          "index": 7,
+          "text": "que"
+        },
+        {
+          "index": 8,
+          "text": "don"
+        },
+        {
+          "index": 9,
+          "text": "Ricardo"
+        },
+        {
+          "index": 10,
+          "text": "pudiera"
+        },
+        {
+          "index": 11,
+          "text": "seguirle"
+        },
+        {
+          "index": 12,
+          "text": "el"
+        },
+        {
+          "index": 13,
+          "text": "ritmo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "En"
+        },
+        {
+          "index": 15,
+          "text": "el"
+        },
+        {
+          "index": 16,
+          "text": "siguiente"
+        },
+        {
+          "index": 17,
+          "text": "tramo",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "él"
+        },
+        {
+          "index": 19,
+          "text": "se"
+        },
+        {
+          "index": 20,
+          "text": "detuvo"
+        },
+        {
+          "index": 21,
+          "text": "y"
+        },
+        {
+          "index": 22,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 23,
+          "text": "Antes",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 24,
+          "text": "de"
+        },
+        {
+          "index": 25,
+          "text": "jubilarme",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "trabajaba"
+        },
+        {
+          "index": 27,
+          "text": "en"
+        },
+        {
+          "index": 28,
+          "text": "una"
+        },
+        {
+          "index": 29,
+          "text": "imprenta",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Llevo"
+        },
+        {
+          "index": 31,
+          "text": "cuarenta"
+        },
+        {
+          "index": 32,
+          "text": "años"
+        },
+        {
+          "index": 33,
+          "text": "en"
+        },
+        {
+          "index": 34,
+          "text": "este"
+        },
+        {
+          "index": 35,
+          "text": "edificio",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Paula had never exchanged more than a 'good morning' with him. Now, in the silence of the stairwell, she listened as Don Ricardo described the Buenos Aires of the seventies with a precision that surprised her.",
+      "targetText": "Paula nunca había cruzado más de un «buenos días» con él. Ahora, en el silencio de la escalera, escuchaba cómo don Ricardo describía el Buenos Aires de los años setenta con una precisión que la sorprendió.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Paula"
+        },
+        {
+          "index": 1,
+          "text": "nunca"
+        },
+        {
+          "index": 2,
+          "text": "había"
+        },
+        {
+          "index": 3,
+          "text": "cruzado"
+        },
+        {
+          "index": 4,
+          "text": "más"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "un"
+        },
+        {
+          "index": 7,
+          "text": "buenos",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 8,
+          "text": "días",
+          "trailingPunct": "»"
+        },
+        {
+          "index": 9,
+          "text": "con"
+        },
+        {
+          "index": 10,
+          "text": "él",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Ahora",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "en"
+        },
+        {
+          "index": 13,
+          "text": "el"
+        },
+        {
+          "index": 14,
+          "text": "silencio"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "la"
+        },
+        {
+          "index": 17,
+          "text": "escalera",
+          "trailingPunct": ",",
+          "gloss": "staircase"
+        },
+        {
+          "index": 18,
+          "text": "escuchaba"
+        },
+        {
+          "index": 19,
+          "text": "cómo"
+        },
+        {
+          "index": 20,
+          "text": "don"
+        },
+        {
+          "index": 21,
+          "text": "Ricardo"
+        },
+        {
+          "index": 22,
+          "text": "describía"
+        },
+        {
+          "index": 23,
+          "text": "el"
+        },
+        {
+          "index": 24,
+          "text": "Buenos"
+        },
+        {
+          "index": 25,
+          "text": "Aires"
+        },
+        {
+          "index": 26,
+          "text": "de"
+        },
+        {
+          "index": 27,
+          "text": "los"
+        },
+        {
+          "index": 28,
+          "text": "años"
+        },
+        {
+          "index": 29,
+          "text": "setenta"
+        },
+        {
+          "index": 30,
+          "text": "con"
+        },
+        {
+          "index": 31,
+          "text": "una"
+        },
+        {
+          "index": 32,
+          "text": "precisión"
+        },
+        {
+          "index": 33,
+          "text": "que"
+        },
+        {
+          "index": 34,
+          "text": "la"
+        },
+        {
+          "index": 35,
+          "text": "sorprendió",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "'You know how the city was before they put those grey containers everywhere,' he said, pointing at the street through the landing window. 'Everything was more human.'",
+      "targetText": "—Usted sabe cómo era la ciudad antes de que pusieran esos contenedores grises por todas partes —dijo él señalando la calle a través de la ventana del rellano—. Todo era más humano.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Usted",
+          "leadingPunct": "— "
+        },
+        {
+          "index": 1,
+          "text": "sabe"
+        },
+        {
+          "index": 2,
+          "text": "cómo"
+        },
+        {
+          "index": 3,
+          "text": "era"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "ciudad"
+        },
+        {
+          "index": 6,
+          "text": "antes"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "que"
+        },
+        {
+          "index": 9,
+          "text": "pusieran"
+        },
+        {
+          "index": 10,
+          "text": "esos"
+        },
+        {
+          "index": 11,
+          "text": "contenedores"
+        },
+        {
+          "index": 12,
+          "text": "grises"
+        },
+        {
+          "index": 13,
+          "text": "por"
+        },
+        {
+          "index": 14,
+          "text": "todas"
+        },
+        {
+          "index": 15,
+          "text": "partes",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 16,
+          "text": "dijo"
+        },
+        {
+          "index": 17,
+          "text": "él"
+        },
+        {
+          "index": 18,
+          "text": "señalando"
+        },
+        {
+          "index": 19,
+          "text": "la"
+        },
+        {
+          "index": 20,
+          "text": "calle"
+        },
+        {
+          "index": 21,
+          "text": "a"
+        },
+        {
+          "index": 22,
+          "text": "través"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "la"
+        },
+        {
+          "index": 25,
+          "text": "ventana"
+        },
+        {
+          "index": 26,
+          "text": "del"
+        },
+        {
+          "index": 27,
+          "text": "rellano",
+          "trailingPunct": "—."
+        },
+        {
+          "index": 28,
+          "text": "Todo"
+        },
+        {
+          "index": 29,
+          "text": "era"
+        },
+        {
+          "index": 30,
+          "text": "más"
+        },
+        {
+          "index": 31,
+          "text": "humano",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "'Sometimes I think I wish the city hadn't changed so much,' Paula said almost without thinking. Don Ricardo looked at her as if he had just discovered that the girl from the sixth floor had opinions.",
+      "targetText": "—A veces pienso que ojalá la ciudad no hubiera cambiado tanto —dijo Paula casi sin pensarlo. Don Ricardo la miró como si acabara de descubrir que la chica del sexto tenía opiniones.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "A",
+          "leadingPunct": "— "
+        },
+        {
+          "index": 1,
+          "text": "veces"
+        },
+        {
+          "index": 2,
+          "text": "pienso"
+        },
+        {
+          "index": 3,
+          "text": "que"
+        },
+        {
+          "index": 4,
+          "text": "ojalá",
+          "gloss": "I wish / if only"
+        },
+        {
+          "index": 5,
+          "text": "la"
+        },
+        {
+          "index": 6,
+          "text": "ciudad"
+        },
+        {
+          "index": 7,
+          "text": "no"
+        },
+        {
+          "index": 8,
+          "text": "hubiera"
+        },
+        {
+          "index": 9,
+          "text": "cambiado"
+        },
+        {
+          "index": 10,
+          "text": "tanto",
+          "trailingPunct": " —"
+        },
+        {
+          "index": 11,
+          "text": "dijo"
+        },
+        {
+          "index": 12,
+          "text": "Paula"
+        },
+        {
+          "index": 13,
+          "text": "casi"
+        },
+        {
+          "index": 14,
+          "text": "sin"
+        },
+        {
+          "index": 15,
+          "text": "pensarlo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Don"
+        },
+        {
+          "index": 17,
+          "text": "Ricardo"
+        },
+        {
+          "index": 18,
+          "text": "la"
+        },
+        {
+          "index": 19,
+          "text": "miró"
+        },
+        {
+          "index": 20,
+          "text": "como"
+        },
+        {
+          "index": 21,
+          "text": "si"
+        },
+        {
+          "index": 22,
+          "text": "acabara"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "descubrir"
+        },
+        {
+          "index": 25,
+          "text": "que"
+        },
+        {
+          "index": 26,
+          "text": "la"
+        },
+        {
+          "index": 27,
+          "text": "chica"
+        },
+        {
+          "index": 28,
+          "text": "del"
+        },
+        {
+          "index": 29,
+          "text": "sexto"
+        },
+        {
+          "index": 30,
+          "text": "tenía"
+        },
+        {
+          "index": 31,
+          "text": "opiniones",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "They reached the fourth floor. Don Ricardo opened his apartment door and, instead of saying goodbye, said, 'If the elevator isn't fixed soon, I'll wait for you downstairs tomorrow at six. That way you won't climb alone.'",
+      "targetText": "Llegaron al cuarto piso. Don Ricardo abrió la puerta de su departamento y, en lugar de despedirse, dijo: «Si el ascensor no se arregla pronto, mañana a las seis la espero abajo. Así no sube sola».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Llegaron"
+        },
+        {
+          "index": 1,
+          "text": "al"
+        },
+        {
+          "index": 2,
+          "text": "cuarto"
+        },
+        {
+          "index": 3,
+          "text": "piso",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Don"
+        },
+        {
+          "index": 5,
+          "text": "Ricardo"
+        },
+        {
+          "index": 6,
+          "text": "abrió"
+        },
+        {
+          "index": 7,
+          "text": "la"
+        },
+        {
+          "index": 8,
+          "text": "puerta"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "su"
+        },
+        {
+          "index": 11,
+          "text": "departamento"
+        },
+        {
+          "index": 12,
+          "text": "y",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "en"
+        },
+        {
+          "index": 14,
+          "text": "lugar"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "despedirse",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 18,
+          "text": "Si",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 19,
+          "text": "el"
+        },
+        {
+          "index": 20,
+          "text": "ascensor",
+          "gloss": "elevator / lift"
+        },
+        {
+          "index": 21,
+          "text": "no"
+        },
+        {
+          "index": 22,
+          "text": "se"
+        },
+        {
+          "index": 23,
+          "text": "arregla"
+        },
+        {
+          "index": 24,
+          "text": "pronto",
+          "trailingPunct": ","
+        },
+        {
+          "index": 25,
+          "text": "mañana"
+        },
+        {
+          "index": 26,
+          "text": "a"
+        },
+        {
+          "index": 27,
+          "text": "las"
+        },
+        {
+          "index": 28,
+          "text": "seis"
+        },
+        {
+          "index": 29,
+          "text": "la"
+        },
+        {
+          "index": 30,
+          "text": "espero"
+        },
+        {
+          "index": 31,
+          "text": "abajo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 32,
+          "text": "Así"
+        },
+        {
+          "index": 33,
+          "text": "no"
+        },
+        {
+          "index": 34,
+          "text": "sube"
+        },
+        {
+          "index": 35,
+          "text": "sola",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Paula smiled. 'I hope the elevator takes a little longer to get fixed,' she thought as she climbed the last flights. She couldn't remember the last time someone had waited for her at the bottom of the stairs.",
+      "targetText": "Paula sonrió. «Ojalá el ascensor tarde un poco más en arreglarse», pensó mientras subía los últimos tramos. No recordaba la última vez que alguien la había esperado al pie de las escaleras.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Paula"
+        },
+        {
+          "index": 1,
+          "text": "sonrió",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "Ojalá",
+          "leadingPunct": "«",
+          "gloss": "I wish / if only"
+        },
+        {
+          "index": 3,
+          "text": "el"
+        },
+        {
+          "index": 4,
+          "text": "ascensor",
+          "gloss": "elevator / lift"
+        },
+        {
+          "index": 5,
+          "text": "tarde"
+        },
+        {
+          "index": 6,
+          "text": "un"
+        },
+        {
+          "index": 7,
+          "text": "poco"
+        },
+        {
+          "index": 8,
+          "text": "más"
+        },
+        {
+          "index": 9,
+          "text": "en"
+        },
+        {
+          "index": 10,
+          "text": "arreglarse",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 11,
+          "text": "pensó"
+        },
+        {
+          "index": 12,
+          "text": "mientras"
+        },
+        {
+          "index": 13,
+          "text": "subía"
+        },
+        {
+          "index": 14,
+          "text": "los"
+        },
+        {
+          "index": 15,
+          "text": "últimos"
+        },
+        {
+          "index": 16,
+          "text": "tramos",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "No"
+        },
+        {
+          "index": 18,
+          "text": "recordaba"
+        },
+        {
+          "index": 19,
+          "text": "la"
+        },
+        {
+          "index": 20,
+          "text": "última"
+        },
+        {
+          "index": 21,
+          "text": "vez"
+        },
+        {
+          "index": 22,
+          "text": "que"
+        },
+        {
+          "index": 23,
+          "text": "alguien"
+        },
+        {
+          "index": 24,
+          "text": "la"
+        },
+        {
+          "index": 25,
+          "text": "había"
+        },
+        {
+          "index": 26,
+          "text": "esperado"
+        },
+        {
+          "index": 27,
+          "text": "al"
+        },
+        {
+          "index": 28,
+          "text": "pie"
+        },
+        {
+          "index": 29,
+          "text": "de"
+        },
+        {
+          "index": 30,
+          "text": "las"
+        },
+        {
+          "index": 31,
+          "text": "escaleras",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "The next day, as Paula returned from work, she saw Don Ricardo sitting on the lobby bench with a book in his hand. When he saw her, he smiled and said, 'They still haven't fixed it. I was waiting for you.'",
+      "targetText": "Al día siguiente, cuando Paula volvía del trabajo, vio a don Ricardo sentado en el banco del lobby con un libro en la mano. Al verla, sonrió y dijo: «Todavía no lo arreglaron. La estaba esperando».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Al"
+        },
+        {
+          "index": 1,
+          "text": "día"
+        },
+        {
+          "index": 2,
+          "text": "siguiente",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "cuando"
+        },
+        {
+          "index": 4,
+          "text": "Paula"
+        },
+        {
+          "index": 5,
+          "text": "volvía"
+        },
+        {
+          "index": 6,
+          "text": "del"
+        },
+        {
+          "index": 7,
+          "text": "trabajo",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "vio"
+        },
+        {
+          "index": 9,
+          "text": "a"
+        },
+        {
+          "index": 10,
+          "text": "don"
+        },
+        {
+          "index": 11,
+          "text": "Ricardo"
+        },
+        {
+          "index": 12,
+          "text": "sentado"
+        },
+        {
+          "index": 13,
+          "text": "en"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "banco"
+        },
+        {
+          "index": 16,
+          "text": "del"
+        },
+        {
+          "index": 17,
+          "text": "lobby"
+        },
+        {
+          "index": 18,
+          "text": "con"
+        },
+        {
+          "index": 19,
+          "text": "un"
+        },
+        {
+          "index": 20,
+          "text": "libro"
+        },
+        {
+          "index": 21,
+          "text": "en"
+        },
+        {
+          "index": 22,
+          "text": "la"
+        },
+        {
+          "index": 23,
+          "text": "mano",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Al"
+        },
+        {
+          "index": 25,
+          "text": "verla",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "sonrió"
+        },
+        {
+          "index": 27,
+          "text": "y"
+        },
+        {
+          "index": 28,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 29,
+          "text": "Todavía",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 30,
+          "text": "no"
+        },
+        {
+          "index": 31,
+          "text": "lo"
+        },
+        {
+          "index": 32,
+          "text": "arreglaron",
+          "trailingPunct": "."
+        },
+        {
+          "index": 33,
+          "text": "La"
+        },
+        {
+          "index": 34,
+          "text": "estaba"
+        },
+        {
+          "index": 35,
+          "text": "esperando",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "They climbed together, and Don Ricardo told her that his granddaughter studied graphic design, almost the same field Paula worked in. When they reached the fourth floor, Paula said, 'Tomorrow I'll wait for you.'",
+      "targetText": "Subieron juntos y don Ricardo le contó que su nieta estudiaba diseño gráfico, casi lo mismo que hacía Paula. Al llegar al cuarto, Paula dijo: «Mañana lo espero yo a usted».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Subieron"
+        },
+        {
+          "index": 1,
+          "text": "juntos"
+        },
+        {
+          "index": 2,
+          "text": "y"
+        },
+        {
+          "index": 3,
+          "text": "don"
+        },
+        {
+          "index": 4,
+          "text": "Ricardo"
+        },
+        {
+          "index": 5,
+          "text": "le"
+        },
+        {
+          "index": 6,
+          "text": "contó"
+        },
+        {
+          "index": 7,
+          "text": "que"
+        },
+        {
+          "index": 8,
+          "text": "su"
+        },
+        {
+          "index": 9,
+          "text": "nieta"
+        },
+        {
+          "index": 10,
+          "text": "estudiaba"
+        },
+        {
+          "index": 11,
+          "text": "diseño"
+        },
+        {
+          "index": 12,
+          "text": "gráfico",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "casi"
+        },
+        {
+          "index": 14,
+          "text": "lo"
+        },
+        {
+          "index": 15,
+          "text": "mismo"
+        },
+        {
+          "index": 16,
+          "text": "que"
+        },
+        {
+          "index": 17,
+          "text": "hacía"
+        },
+        {
+          "index": 18,
+          "text": "Paula",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Al"
+        },
+        {
+          "index": 20,
+          "text": "llegar"
+        },
+        {
+          "index": 21,
+          "text": "al"
+        },
+        {
+          "index": 22,
+          "text": "cuarto",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "Paula"
+        },
+        {
+          "index": 24,
+          "text": "dijo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 25,
+          "text": "Mañana",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 26,
+          "text": "lo"
+        },
+        {
+          "index": 27,
+          "text": "espero"
+        },
+        {
+          "index": 28,
+          "text": "yo"
+        },
+        {
+          "index": 29,
+          "text": "a"
+        },
+        {
+          "index": 30,
+          "text": "usted",
+          "trailingPunct": "»."
+        }
+      ]
+    }
+  ],
+  "wordCount": 400,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/el-ascensor-que-no-llega"
+  },
+  "summary": "A broken elevator in a Buenos Aires apartment building forces two neighbors from different generations into an unexpected conversation that changes their view of each other.",
+  "readingMinutes": 4,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

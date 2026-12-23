@@ -1,0 +1,550 @@
+{
+  "id": "es-primer-dia-en-la-oficina",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Primer día en la oficina",
+  "sourceTitle": "Primer día en la oficina",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Javier arrived fifteen minutes early because he heard that punctuality is important when everything is new.",
+      "targetText": "Javier llegó quince minutos antes porque escuchó que ser puntual es importante cuando todo es nuevo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Javier"
+        },
+        {
+          "index": 1,
+          "text": "llegó"
+        },
+        {
+          "index": 2,
+          "text": "quince"
+        },
+        {
+          "index": 3,
+          "text": "minutos"
+        },
+        {
+          "index": 4,
+          "text": "antes"
+        },
+        {
+          "index": 5,
+          "text": "porque"
+        },
+        {
+          "index": 6,
+          "text": "escuchó"
+        },
+        {
+          "index": 7,
+          "text": "que"
+        },
+        {
+          "index": 8,
+          "text": "ser"
+        },
+        {
+          "index": 9,
+          "text": "puntual",
+          "gloss": "punctual"
+        },
+        {
+          "index": 10,
+          "text": "es"
+        },
+        {
+          "index": 11,
+          "text": "importante"
+        },
+        {
+          "index": 12,
+          "text": "cuando"
+        },
+        {
+          "index": 13,
+          "text": "todo"
+        },
+        {
+          "index": 14,
+          "text": "es"
+        },
+        {
+          "index": 15,
+          "text": "nuevo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "First, he tried to log in three times and ended up changing a complicated password while Ana, his new coworker, waited patiently by the elevator with a large empty mug.",
+      "targetText": "Primero, intentó iniciar sesión tres veces y terminó cambiando una contraseña complicada mientras Ana, su compañera nueva, esperaba pacientemente junto al ascensor con una taza grande vacía.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Primero",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "intentó"
+        },
+        {
+          "index": 2,
+          "text": "iniciar"
+        },
+        {
+          "index": 3,
+          "text": "sesión"
+        },
+        {
+          "index": 4,
+          "text": "tres"
+        },
+        {
+          "index": 5,
+          "text": "veces"
+        },
+        {
+          "index": 6,
+          "text": "y"
+        },
+        {
+          "index": 7,
+          "text": "terminó"
+        },
+        {
+          "index": 8,
+          "text": "cambiando"
+        },
+        {
+          "index": 9,
+          "text": "una"
+        },
+        {
+          "index": 10,
+          "text": "contraseña",
+          "gloss": "password"
+        },
+        {
+          "index": 11,
+          "text": "complicada"
+        },
+        {
+          "index": 12,
+          "text": "mientras"
+        },
+        {
+          "index": 13,
+          "text": "Ana",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "su"
+        },
+        {
+          "index": 15,
+          "text": "compañera",
+          "gloss": "coworker (female)"
+        },
+        {
+          "index": 16,
+          "text": "nueva",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "esperaba"
+        },
+        {
+          "index": 18,
+          "text": "pacientemente"
+        },
+        {
+          "index": 19,
+          "text": "junto"
+        },
+        {
+          "index": 20,
+          "text": "al"
+        },
+        {
+          "index": 21,
+          "text": "ascensor",
+          "gloss": "elevator"
+        },
+        {
+          "index": 22,
+          "text": "con"
+        },
+        {
+          "index": 23,
+          "text": "una"
+        },
+        {
+          "index": 24,
+          "text": "taza"
+        },
+        {
+          "index": 25,
+          "text": "grande"
+        },
+        {
+          "index": 26,
+          "text": "vacía",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "She showed him that sometimes it is better to use the card before pressing the button and to ask for help in the shared kitchen, because the microwave mixes absurd instructions in English and Spanish.",
+      "targetText": "Ella le mostró que a veces es mejor usar la tarjeta antes de pulsar el botón y pedir ayuda en la cocina compartida, porque el microondas mezcla instrucciones absurdas en inglés y español.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ella"
+        },
+        {
+          "index": 1,
+          "text": "le"
+        },
+        {
+          "index": 2,
+          "text": "mostró"
+        },
+        {
+          "index": 3,
+          "text": "que"
+        },
+        {
+          "index": 4,
+          "text": "a"
+        },
+        {
+          "index": 5,
+          "text": "veces"
+        },
+        {
+          "index": 6,
+          "text": "es"
+        },
+        {
+          "index": 7,
+          "text": "mejor"
+        },
+        {
+          "index": 8,
+          "text": "usar"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "tarjeta"
+        },
+        {
+          "index": 11,
+          "text": "antes"
+        },
+        {
+          "index": 12,
+          "text": "de"
+        },
+        {
+          "index": 13,
+          "text": "pulsar"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "botón"
+        },
+        {
+          "index": 16,
+          "text": "y"
+        },
+        {
+          "index": 17,
+          "text": "pedir"
+        },
+        {
+          "index": 18,
+          "text": "ayuda"
+        },
+        {
+          "index": 19,
+          "text": "en"
+        },
+        {
+          "index": 20,
+          "text": "la"
+        },
+        {
+          "index": 21,
+          "text": "cocina"
+        },
+        {
+          "index": 22,
+          "text": "compartida",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "porque"
+        },
+        {
+          "index": 24,
+          "text": "el"
+        },
+        {
+          "index": 25,
+          "text": "microondas",
+          "gloss": "microwave"
+        },
+        {
+          "index": 26,
+          "text": "mezcla"
+        },
+        {
+          "index": 27,
+          "text": "instrucciones"
+        },
+        {
+          "index": 28,
+          "text": "absurdas"
+        },
+        {
+          "index": 29,
+          "text": "en"
+        },
+        {
+          "index": 30,
+          "text": "inglés"
+        },
+        {
+          "index": 31,
+          "text": "y"
+        },
+        {
+          "index": 32,
+          "text": "español",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Javier listened, took notes, and by midday had already thanked the team for the welcome.",
+      "targetText": "Javier escuchó, tomó notas y, cerca del mediodía, ya había agradecido al equipo la bienvenida.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Javier"
+        },
+        {
+          "index": 1,
+          "text": "escuchó",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "tomó"
+        },
+        {
+          "index": 3,
+          "text": "notas"
+        },
+        {
+          "index": 4,
+          "text": "y",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "cerca"
+        },
+        {
+          "index": 6,
+          "text": "del"
+        },
+        {
+          "index": 7,
+          "text": "mediodía",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "ya"
+        },
+        {
+          "index": 9,
+          "text": "había"
+        },
+        {
+          "index": 10,
+          "text": "agradecido"
+        },
+        {
+          "index": 11,
+          "text": "al"
+        },
+        {
+          "index": 12,
+          "text": "equipo"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "bienvenida",
+          "trailingPunct": ".",
+          "gloss": "welcome"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "He sent a brief email with modest monthly goals and promised to reply before closing because he still didn't recognize all the professional mailing lists well.",
+      "targetText": "Envió un correo breve con metas mensuales modestas y prometió responder antes de cerrar porque todavía no reconocía bien todas las listas profesionales de correo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Envió"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "correo"
+        },
+        {
+          "index": 3,
+          "text": "breve"
+        },
+        {
+          "index": 4,
+          "text": "con"
+        },
+        {
+          "index": 5,
+          "text": "metas"
+        },
+        {
+          "index": 6,
+          "text": "mensuales"
+        },
+        {
+          "index": 7,
+          "text": "modestas"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "prometió"
+        },
+        {
+          "index": 10,
+          "text": "responder"
+        },
+        {
+          "index": 11,
+          "text": "antes"
+        },
+        {
+          "index": 12,
+          "text": "de"
+        },
+        {
+          "index": 13,
+          "text": "cerrar"
+        },
+        {
+          "index": 14,
+          "text": "porque"
+        },
+        {
+          "index": 15,
+          "text": "todavía"
+        },
+        {
+          "index": 16,
+          "text": "no"
+        },
+        {
+          "index": 17,
+          "text": "reconocía"
+        },
+        {
+          "index": 18,
+          "text": "bien"
+        },
+        {
+          "index": 19,
+          "text": "todas"
+        },
+        {
+          "index": 20,
+          "text": "las"
+        },
+        {
+          "index": 21,
+          "text": "listas"
+        },
+        {
+          "index": 22,
+          "text": "profesionales"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "correo",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 116,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/a2-stories/primer-dia-en-la-oficina"
+  },
+  "summary": "Javier navigates the chaos of a new office, from logins to a bilingual microwave, before sending a team update.",
+  "readingMinutes": 1,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

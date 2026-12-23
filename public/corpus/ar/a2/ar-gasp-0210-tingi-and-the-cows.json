@@ -1,0 +1,347 @@
+{
+  "id": "ar-gasp-0210-tingi-and-the-cows",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "تينغي و البقر",
+  "sourceTitle": "Tingi and the cows",
+  "summary": "Tingi lived with his grandmother.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Tingi lived with his grandmother.",
+      "targetText": "تينغي يعيش مع جدته",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تينغي"
+        },
+        {
+          "index": 1,
+          "text": "يعيش"
+        },
+        {
+          "index": 2,
+          "text": "مع"
+        },
+        {
+          "index": 3,
+          "text": "جدته"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "He used to look after the cows with her.",
+      "targetText": "هو اعتاد أن يهتم بالبقر معها",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "هو"
+        },
+        {
+          "index": 1,
+          "text": "اعتاد"
+        },
+        {
+          "index": 2,
+          "text": "أن"
+        },
+        {
+          "index": 3,
+          "text": "يهتم"
+        },
+        {
+          "index": 4,
+          "text": "بالبقر"
+        },
+        {
+          "index": 5,
+          "text": "معها"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "One day the soldiers came.",
+      "targetText": "في أحد الأيام جاء الجنود",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "أحد"
+        },
+        {
+          "index": 2,
+          "text": "الأيام"
+        },
+        {
+          "index": 3,
+          "text": "جاء"
+        },
+        {
+          "index": 4,
+          "text": "الجنود"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "They took the cows away.",
+      "targetText": "وأخذوا البقر بعيدا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وأخذوا"
+        },
+        {
+          "index": 1,
+          "text": "البقر"
+        },
+        {
+          "index": 2,
+          "text": "بعيدا"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Tingi and his grandmother ran away and hid.",
+      "targetText": "هرب تينغي وجدته بعيدا واختبؤا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "هرب"
+        },
+        {
+          "index": 1,
+          "text": "تينغي"
+        },
+        {
+          "index": 2,
+          "text": "وجدته"
+        },
+        {
+          "index": 3,
+          "text": "بعيدا"
+        },
+        {
+          "index": 4,
+          "text": "واختبؤا"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "They hid in the bush until night.",
+      "targetText": "واختبؤا بين الشجيرات حتى الليل",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "واختبؤا"
+        },
+        {
+          "index": 1,
+          "text": "بين"
+        },
+        {
+          "index": 2,
+          "text": "الشجيرات"
+        },
+        {
+          "index": 3,
+          "text": "حتى"
+        },
+        {
+          "index": 4,
+          "text": "الليل"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Then the soldiers came back.",
+      "targetText": "ثم عاد الجنود",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ثم"
+        },
+        {
+          "index": 1,
+          "text": "عاد"
+        },
+        {
+          "index": 2,
+          "text": "الجنود"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Grandmother hid Tingi under the leaves.",
+      "targetText": "اخبئت الجدة تينغي تحت الأوراق",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "اخبئت"
+        },
+        {
+          "index": 1,
+          "text": "الجدة"
+        },
+        {
+          "index": 2,
+          "text": "تينغي"
+        },
+        {
+          "index": 3,
+          "text": "تحت"
+        },
+        {
+          "index": 4,
+          "text": "الأوراق"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "One of the soldiers put his foot right on him, but he kept quiet.",
+      "targetText": "وضع أحد الجنود قدمه على يمينه ، لكنه بقي هادئا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وضع"
+        },
+        {
+          "index": 1,
+          "text": "أحد"
+        },
+        {
+          "index": 2,
+          "text": "الجنود"
+        },
+        {
+          "index": 3,
+          "text": "قدمه"
+        },
+        {
+          "index": 4,
+          "text": "على"
+        },
+        {
+          "index": 5,
+          "text": "يمينه",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 6,
+          "text": "لكنه"
+        },
+        {
+          "index": 7,
+          "text": "بقي"
+        },
+        {
+          "index": 8,
+          "text": "هادئا"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "When it was safe, Tingi and his grandmother came out.",
+      "targetText": "عندما صار المكان آمنا ، خرج تينغي و جدته",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "صار"
+        },
+        {
+          "index": 2,
+          "text": "المكان"
+        },
+        {
+          "index": 3,
+          "text": "آمنا",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 4,
+          "text": "خرج"
+        },
+        {
+          "index": 5,
+          "text": "تينغي"
+        },
+        {
+          "index": 6,
+          "text": "و"
+        },
+        {
+          "index": 7,
+          "text": "جدته"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "They crept home very quietly.",
+      "targetText": "وتسللوا إلى بيتهم ببطئ",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وتسللوا"
+        },
+        {
+          "index": 1,
+          "text": "إلى"
+        },
+        {
+          "index": 2,
+          "text": "بيتهم"
+        },
+        {
+          "index": 3,
+          "text": "ببطئ"
+        }
+      ]
+    }
+  ],
+  "wordCount": 57,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

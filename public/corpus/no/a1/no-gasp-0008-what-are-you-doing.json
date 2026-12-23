@@ -1,0 +1,168 @@
+{
+  "id": "no-gasp-0008-what-are-you-doing",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Hva gjør du?",
+  "sourceTitle": "What are you doing?",
+  "summary": "I am singing.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I am singing.",
+      "targetText": "Jeg synger.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "synger",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "She is waving.",
+      "targetText": "Hun vinker.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hun"
+        },
+        {
+          "index": 1,
+          "text": "vinker",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I am clapping.",
+      "targetText": "Jeg klapper.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "klapper",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "She is stretching.",
+      "targetText": "Hun strekker seg.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hun"
+        },
+        {
+          "index": 1,
+          "text": "strekker"
+        },
+        {
+          "index": 2,
+          "text": "seg",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "He is calling.",
+      "targetText": "Han roper.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "roper",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "I am answering.",
+      "targetText": "Jeg svarer.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "svarer",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "She is listening.",
+      "targetText": "Hun lytter.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hun"
+        },
+        {
+          "index": 1,
+          "text": "lytter",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "What are you doing?",
+      "targetText": "Hva gjør du?",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hva"
+        },
+        {
+          "index": 1,
+          "text": "gjør"
+        },
+        {
+          "index": 2,
+          "text": "du",
+          "trailingPunct": "?"
+        }
+      ]
+    }
+  ],
+  "wordCount": 18,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

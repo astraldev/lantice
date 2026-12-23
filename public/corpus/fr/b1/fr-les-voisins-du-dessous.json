@@ -1,0 +1,1251 @@
+{
+  "id": "fr-les-voisins-du-dessous",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Les voisins du dessous",
+  "sourceTitle": "Les voisins du dessous",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "For a few weeks, a regular sound of footsteps had been disturbing the building's peace. Marc, on the first floor, could no longer read in the evening without hearing comings and goings.",
+      "targetText": "Depuis quelques semaines, un bruit de pas régulier perturbait le calme de l'immeuble. Marc, au premier étage, n'arrivait plus à lire le soir sans entendre des allées et venues.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Depuis"
+        },
+        {
+          "index": 1,
+          "text": "quelques"
+        },
+        {
+          "index": 2,
+          "text": "semaines",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "un"
+        },
+        {
+          "index": 4,
+          "text": "bruit",
+          "gloss": "the noise"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "pas"
+        },
+        {
+          "index": 7,
+          "text": "régulier"
+        },
+        {
+          "index": 8,
+          "text": "perturbait"
+        },
+        {
+          "index": 9,
+          "text": "le"
+        },
+        {
+          "index": 10,
+          "text": "calme"
+        },
+        {
+          "index": 11,
+          "text": "de"
+        },
+        {
+          "index": 12,
+          "text": "immeuble",
+          "leadingPunct": "l'",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Marc",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "au"
+        },
+        {
+          "index": 15,
+          "text": "premier"
+        },
+        {
+          "index": 16,
+          "text": "étage",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "arrivait",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 18,
+          "text": "plus"
+        },
+        {
+          "index": 19,
+          "text": "à"
+        },
+        {
+          "index": 20,
+          "text": "lire"
+        },
+        {
+          "index": 21,
+          "text": "le"
+        },
+        {
+          "index": 22,
+          "text": "soir"
+        },
+        {
+          "index": 23,
+          "text": "sans"
+        },
+        {
+          "index": 24,
+          "text": "entendre"
+        },
+        {
+          "index": 25,
+          "text": "des"
+        },
+        {
+          "index": 26,
+          "text": "allées"
+        },
+        {
+          "index": 27,
+          "text": "et"
+        },
+        {
+          "index": 28,
+          "text": "venues",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One morning, leaving her apartment, Chloé found a folded note under her door. \"Your footsteps are very loud after ten p.m. Please be mindful.\"",
+      "targetText": "Un matin, en sortant de chez elle, Chloé trouva un mot plié sous sa porte. « Vos pas sont très bruyants après vingt-deux heures. Merci de faire attention. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Un"
+        },
+        {
+          "index": 1,
+          "text": "matin",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "sortant"
+        },
+        {
+          "index": 4,
+          "text": "de"
+        },
+        {
+          "index": 5,
+          "text": "chez"
+        },
+        {
+          "index": 6,
+          "text": "elle",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "Chloé"
+        },
+        {
+          "index": 8,
+          "text": "trouva"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "mot",
+          "gloss": "the note"
+        },
+        {
+          "index": 11,
+          "text": "plié"
+        },
+        {
+          "index": 12,
+          "text": "sous"
+        },
+        {
+          "index": 13,
+          "text": "sa"
+        },
+        {
+          "index": 14,
+          "text": "porte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Vos",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 16,
+          "text": "pas"
+        },
+        {
+          "index": 17,
+          "text": "sont"
+        },
+        {
+          "index": 18,
+          "text": "très"
+        },
+        {
+          "index": 19,
+          "text": "bruyants"
+        },
+        {
+          "index": 20,
+          "text": "après"
+        },
+        {
+          "index": 21,
+          "text": "vingt-deux"
+        },
+        {
+          "index": 22,
+          "text": "heures",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "Merci"
+        },
+        {
+          "index": 24,
+          "text": "de"
+        },
+        {
+          "index": 25,
+          "text": "faire"
+        },
+        {
+          "index": 26,
+          "text": "attention",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Chloé read the note twice. At first, she felt offended. Then she sighed. He was right: she often danced in her living room late at night.",
+      "targetText": "Chloé lut le mot deux fois. D'abord, elle se sentit vexée. Ensuite, elle soupira. Il avait raison: elle dansait souvent dans son salon tard le soir.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Chloé"
+        },
+        {
+          "index": 1,
+          "text": "lut"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "mot",
+          "gloss": "the note"
+        },
+        {
+          "index": 4,
+          "text": "deux"
+        },
+        {
+          "index": 5,
+          "text": "fois",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "abord",
+          "leadingPunct": "D'",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "elle"
+        },
+        {
+          "index": 8,
+          "text": "se"
+        },
+        {
+          "index": 9,
+          "text": "sentit"
+        },
+        {
+          "index": 10,
+          "text": "vexée",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Ensuite",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "elle"
+        },
+        {
+          "index": 13,
+          "text": "soupira",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Il"
+        },
+        {
+          "index": 15,
+          "text": "avait"
+        },
+        {
+          "index": 16,
+          "text": "raison",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 17,
+          "text": "elle"
+        },
+        {
+          "index": 18,
+          "text": "dansait"
+        },
+        {
+          "index": 19,
+          "text": "souvent"
+        },
+        {
+          "index": 20,
+          "text": "dans"
+        },
+        {
+          "index": 21,
+          "text": "son"
+        },
+        {
+          "index": 22,
+          "text": "salon"
+        },
+        {
+          "index": 23,
+          "text": "tard"
+        },
+        {
+          "index": 24,
+          "text": "le"
+        },
+        {
+          "index": 25,
+          "text": "soir",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "She gathered her courage and went upstairs to apologize. “Sorry about the noise. In my new shared flat, I often rehearse my dance routines in the evening, but I'll be careful.”",
+      "targetText": "Elle prit son courage à deux mains et monta s'excuser. « Désolée pour le bruit. Dans ma nouvelle colocation, je répète souvent mes chorégraphies le soir, mais je ferai attention. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elle"
+        },
+        {
+          "index": 1,
+          "text": "prit"
+        },
+        {
+          "index": 2,
+          "text": "son"
+        },
+        {
+          "index": 3,
+          "text": "courage"
+        },
+        {
+          "index": 4,
+          "text": "à"
+        },
+        {
+          "index": 5,
+          "text": "deux"
+        },
+        {
+          "index": 6,
+          "text": "mains"
+        },
+        {
+          "index": 7,
+          "text": "et"
+        },
+        {
+          "index": 8,
+          "text": "monta"
+        },
+        {
+          "index": 9,
+          "text": "excuser",
+          "leadingPunct": "s'",
+          "trailingPunct": ".",
+          "gloss": "to apologize"
+        },
+        {
+          "index": 10,
+          "text": "Désolée",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 11,
+          "text": "pour"
+        },
+        {
+          "index": 12,
+          "text": "le"
+        },
+        {
+          "index": 13,
+          "text": "bruit",
+          "trailingPunct": ".",
+          "gloss": "the noise"
+        },
+        {
+          "index": 14,
+          "text": "Dans"
+        },
+        {
+          "index": 15,
+          "text": "ma"
+        },
+        {
+          "index": 16,
+          "text": "nouvelle"
+        },
+        {
+          "index": 17,
+          "text": "colocation",
+          "trailingPunct": ",",
+          "gloss": "the shared flat"
+        },
+        {
+          "index": 18,
+          "text": "je"
+        },
+        {
+          "index": 19,
+          "text": "répète"
+        },
+        {
+          "index": 20,
+          "text": "souvent"
+        },
+        {
+          "index": 21,
+          "text": "mes"
+        },
+        {
+          "index": 22,
+          "text": "chorégraphies"
+        },
+        {
+          "index": 23,
+          "text": "le"
+        },
+        {
+          "index": 24,
+          "text": "soir",
+          "trailingPunct": ","
+        },
+        {
+          "index": 25,
+          "text": "mais"
+        },
+        {
+          "index": 26,
+          "text": "je"
+        },
+        {
+          "index": 27,
+          "text": "ferai"
+        },
+        {
+          "index": 28,
+          "text": "attention",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Marc opened the door, surprised. He had expected an aggressive response or silence. \"Oh, uh... thank you. I didn't want to be unpleasant either.\"",
+      "targetText": "Marc ouvrit la porte, surpris. Il s'attendait à une réponse agressive ou à du silence. « Ah, euh... merci. Moi non plus, je ne voulais pas être désagréable. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marc"
+        },
+        {
+          "index": 1,
+          "text": "ouvrit"
+        },
+        {
+          "index": 2,
+          "text": "la"
+        },
+        {
+          "index": 3,
+          "text": "porte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "surpris",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Il"
+        },
+        {
+          "index": 6,
+          "text": "attendait",
+          "leadingPunct": "s'"
+        },
+        {
+          "index": 7,
+          "text": "à"
+        },
+        {
+          "index": 8,
+          "text": "une"
+        },
+        {
+          "index": 9,
+          "text": "réponse"
+        },
+        {
+          "index": 10,
+          "text": "agressive"
+        },
+        {
+          "index": 11,
+          "text": "ou"
+        },
+        {
+          "index": 12,
+          "text": "à"
+        },
+        {
+          "index": 13,
+          "text": "du"
+        },
+        {
+          "index": 14,
+          "text": "silence",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Ah",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "euh",
+          "trailingPunct": "..."
+        },
+        {
+          "index": 17,
+          "text": "merci",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Moi"
+        },
+        {
+          "index": 19,
+          "text": "non"
+        },
+        {
+          "index": 20,
+          "text": "plus",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "je"
+        },
+        {
+          "index": 22,
+          "text": "ne"
+        },
+        {
+          "index": 23,
+          "text": "voulais"
+        },
+        {
+          "index": 24,
+          "text": "pas"
+        },
+        {
+          "index": 25,
+          "text": "être"
+        },
+        {
+          "index": 26,
+          "text": "désagréable",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "They stood on the landing for a moment, a little awkward. Then Chloé noticed the books stacked near his door. \"Do you read a lot?\" she asked.",
+      "targetText": "Ils restèrent un moment sur le palier, un peu gênés. Puis Chloé remarqua les livres empilés près de sa porte. « Vous lisez beaucoup ? » demanda-t-elle.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ils"
+        },
+        {
+          "index": 1,
+          "text": "restèrent"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "moment"
+        },
+        {
+          "index": 4,
+          "text": "sur"
+        },
+        {
+          "index": 5,
+          "text": "le"
+        },
+        {
+          "index": 6,
+          "text": "palier",
+          "trailingPunct": ",",
+          "gloss": "the landing (of stairs)"
+        },
+        {
+          "index": 7,
+          "text": "un"
+        },
+        {
+          "index": 8,
+          "text": "peu"
+        },
+        {
+          "index": 9,
+          "text": "gênés",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Puis"
+        },
+        {
+          "index": 11,
+          "text": "Chloé"
+        },
+        {
+          "index": 12,
+          "text": "remarqua"
+        },
+        {
+          "index": 13,
+          "text": "les"
+        },
+        {
+          "index": 14,
+          "text": "livres"
+        },
+        {
+          "index": 15,
+          "text": "empilés"
+        },
+        {
+          "index": 16,
+          "text": "près"
+        },
+        {
+          "index": 17,
+          "text": "de"
+        },
+        {
+          "index": 18,
+          "text": "sa"
+        },
+        {
+          "index": 19,
+          "text": "porte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Vous",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 21,
+          "text": "lisez"
+        },
+        {
+          "index": 22,
+          "text": "beaucoup",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 23,
+          "text": "demanda-t-elle",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Marc showed her the novel he was finishing. Chloé recognized the cover. \"I read it last month! Do you want me to lend you the next one?\"",
+      "targetText": "Marc lui montra le roman qu'il était en train de finir. Chloé reconnut la couverture. « Je l'ai lu le mois dernier ! Vous voulez que je vous prête le suivant ? »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marc"
+        },
+        {
+          "index": 1,
+          "text": "lui"
+        },
+        {
+          "index": 2,
+          "text": "montra"
+        },
+        {
+          "index": 3,
+          "text": "le"
+        },
+        {
+          "index": 4,
+          "text": "roman"
+        },
+        {
+          "index": 5,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 6,
+          "text": "était"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "train"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "finir",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Chloé"
+        },
+        {
+          "index": 12,
+          "text": "reconnut"
+        },
+        {
+          "index": 13,
+          "text": "la"
+        },
+        {
+          "index": 14,
+          "text": "couverture",
+          "trailingPunct": "."
+        },
+        {
+          "index": 15,
+          "text": "Je",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 16,
+          "text": "ai",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 17,
+          "text": "lu"
+        },
+        {
+          "index": 18,
+          "text": "le"
+        },
+        {
+          "index": 19,
+          "text": "mois"
+        },
+        {
+          "index": 20,
+          "text": "dernier",
+          "trailingPunct": " !"
+        },
+        {
+          "index": 21,
+          "text": "Vous"
+        },
+        {
+          "index": 22,
+          "text": "voulez"
+        },
+        {
+          "index": 23,
+          "text": "que"
+        },
+        {
+          "index": 24,
+          "text": "je"
+        },
+        {
+          "index": 25,
+          "text": "vous"
+        },
+        {
+          "index": 26,
+          "text": "prête"
+        },
+        {
+          "index": 27,
+          "text": "le"
+        },
+        {
+          "index": 28,
+          "text": "suivant",
+          "trailingPunct": " ? »"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "A few days later, Chloé left the book at his door with a little note: \"This one is even better. Happy reading!\"",
+      "targetText": "Quelques jours plus tard, Chloé déposa le livre devant sa porte avec un petit mot: « Celui-ci est encore mieux. Bonne lecture ! »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Quelques"
+        },
+        {
+          "index": 1,
+          "text": "jours"
+        },
+        {
+          "index": 2,
+          "text": "plus"
+        },
+        {
+          "index": 3,
+          "text": "tard",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "Chloé"
+        },
+        {
+          "index": 5,
+          "text": "déposa"
+        },
+        {
+          "index": 6,
+          "text": "le"
+        },
+        {
+          "index": 7,
+          "text": "livre"
+        },
+        {
+          "index": 8,
+          "text": "devant"
+        },
+        {
+          "index": 9,
+          "text": "sa"
+        },
+        {
+          "index": 10,
+          "text": "porte"
+        },
+        {
+          "index": 11,
+          "text": "avec"
+        },
+        {
+          "index": 12,
+          "text": "un"
+        },
+        {
+          "index": 13,
+          "text": "petit"
+        },
+        {
+          "index": 14,
+          "text": "mot",
+          "trailingPunct": ":",
+          "gloss": "the note"
+        },
+        {
+          "index": 15,
+          "text": "Celui-ci",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 16,
+          "text": "est"
+        },
+        {
+          "index": 17,
+          "text": "encore"
+        },
+        {
+          "index": 18,
+          "text": "mieux",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Bonne"
+        },
+        {
+          "index": 20,
+          "text": "lecture",
+          "trailingPunct": " ! »"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Marc returned the loan with a bottle of wine and an invitation: \"If you want, we can discuss it over a glass.\"",
+      "targetText": "Marc lui rendit le prêt avec une bouteille de vin et une invitation: « Si vous voulez, on peut en discuter autour d'un verre. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Marc"
+        },
+        {
+          "index": 1,
+          "text": "lui"
+        },
+        {
+          "index": 2,
+          "text": "rendit"
+        },
+        {
+          "index": 3,
+          "text": "le"
+        },
+        {
+          "index": 4,
+          "text": "prêt"
+        },
+        {
+          "index": 5,
+          "text": "avec"
+        },
+        {
+          "index": 6,
+          "text": "une"
+        },
+        {
+          "index": 7,
+          "text": "bouteille"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "vin"
+        },
+        {
+          "index": 10,
+          "text": "et"
+        },
+        {
+          "index": 11,
+          "text": "une"
+        },
+        {
+          "index": 12,
+          "text": "invitation",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 13,
+          "text": "Si",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 14,
+          "text": "vous"
+        },
+        {
+          "index": 15,
+          "text": "voulez",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "on"
+        },
+        {
+          "index": 17,
+          "text": "peut"
+        },
+        {
+          "index": 18,
+          "text": "en"
+        },
+        {
+          "index": 19,
+          "text": "discuter"
+        },
+        {
+          "index": 20,
+          "text": "autour"
+        },
+        {
+          "index": 21,
+          "text": "un",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 22,
+          "text": "verre",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "The sound of footsteps hadn't completely disappeared. But now, instead of a cold note, a friendly text accompanied the dance nights: \"Sorry, I'm being careful!\"",
+      "targetText": "Le bruit de pas n'avait pas complètement disparu. Mais désormais, au lieu d'un mot froid, c'était un SMS amical qui accompagnait les soirs de danse: « Désolée, je fais attention ! »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "bruit",
+          "gloss": "the noise"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "pas"
+        },
+        {
+          "index": 4,
+          "text": "avait",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 5,
+          "text": "pas"
+        },
+        {
+          "index": 6,
+          "text": "complètement"
+        },
+        {
+          "index": 7,
+          "text": "disparu",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Mais"
+        },
+        {
+          "index": 9,
+          "text": "désormais",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "au"
+        },
+        {
+          "index": 11,
+          "text": "lieu"
+        },
+        {
+          "index": 12,
+          "text": "un",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 13,
+          "text": "mot",
+          "gloss": "the note"
+        },
+        {
+          "index": 14,
+          "text": "froid",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "était",
+          "leadingPunct": "c'"
+        },
+        {
+          "index": 16,
+          "text": "un"
+        },
+        {
+          "index": 17,
+          "text": "SMS"
+        },
+        {
+          "index": 18,
+          "text": "amical"
+        },
+        {
+          "index": 19,
+          "text": "qui"
+        },
+        {
+          "index": 20,
+          "text": "accompagnait"
+        },
+        {
+          "index": 21,
+          "text": "les"
+        },
+        {
+          "index": 22,
+          "text": "soirs"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "danse",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 25,
+          "text": "Désolée",
+          "leadingPunct": "« ",
+          "trailingPunct": ","
+        },
+        {
+          "index": 26,
+          "text": "je"
+        },
+        {
+          "index": 27,
+          "text": "fais"
+        },
+        {
+          "index": 28,
+          "text": "attention",
+          "trailingPunct": " ! »"
+        }
+      ]
+    }
+  ],
+  "wordCount": 264,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b1-stories/les-voisins-du-dessous"
+  },
+  "summary": "A noise complaint note stuck to the door in a Lyon apartment building leads two neighbors from tension to an unlikely friendship.",
+  "readingMinutes": 2,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

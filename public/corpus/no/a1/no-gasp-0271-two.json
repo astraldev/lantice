@@ -1,0 +1,193 @@
+{
+  "id": "no-gasp-0271-two",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "To",
+  "sourceTitle": "Two",
+  "summary": "Two little hands to hold.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Two little hands to hold.",
+      "targetText": "To små hender for å holde.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "To"
+        },
+        {
+          "index": 1,
+          "text": "små"
+        },
+        {
+          "index": 2,
+          "text": "hender"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "å"
+        },
+        {
+          "index": 5,
+          "text": "holde",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Two little feet to kick.",
+      "targetText": "To små føtter for å sparke.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "To"
+        },
+        {
+          "index": 1,
+          "text": "små"
+        },
+        {
+          "index": 2,
+          "text": "føtter"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "å"
+        },
+        {
+          "index": 5,
+          "text": "sparke",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Two little eyes to see.",
+      "targetText": "To små øyne for å se.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "To"
+        },
+        {
+          "index": 1,
+          "text": "små"
+        },
+        {
+          "index": 2,
+          "text": "øyne"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "å"
+        },
+        {
+          "index": 5,
+          "text": "se",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Two little ears to hear.",
+      "targetText": "To små ører for å høre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "To"
+        },
+        {
+          "index": 1,
+          "text": "små"
+        },
+        {
+          "index": 2,
+          "text": "ører"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "å"
+        },
+        {
+          "index": 5,
+          "text": "høre",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "And two loving arms to HUG!",
+      "targetText": "Og to kjærlige armer for å klemme!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Og"
+        },
+        {
+          "index": 1,
+          "text": "to"
+        },
+        {
+          "index": 2,
+          "text": "kjærlige"
+        },
+        {
+          "index": 3,
+          "text": "armer"
+        },
+        {
+          "index": 4,
+          "text": "for"
+        },
+        {
+          "index": 5,
+          "text": "å"
+        },
+        {
+          "index": 6,
+          "text": "klemme",
+          "trailingPunct": "!"
+        }
+      ]
+    }
+  ],
+  "wordCount": 31,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

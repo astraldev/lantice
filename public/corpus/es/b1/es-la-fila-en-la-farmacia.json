@@ -1,0 +1,856 @@
+{
+  "id": "es-la-fila-en-la-farmacia",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "La fila en la farmacia",
+  "sourceTitle": "La fila en la farmacia",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "At nine, Elena walks into the pharmacy on Plaza del Salvador; the air conditioning fights the heat that slips in whenever the door opens.",
+      "targetText": "A las nueve, Elena entra en la farmacia de la Plaza del Salvador; el aire acondicionado pelea con el calor que entra cada vez que alguien abre la puerta de cristal.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "A"
+        },
+        {
+          "index": 1,
+          "text": "las"
+        },
+        {
+          "index": 2,
+          "text": "nueve",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Elena"
+        },
+        {
+          "index": 4,
+          "text": "entra"
+        },
+        {
+          "index": 5,
+          "text": "en"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "farmacia",
+          "gloss": "pharmacy"
+        },
+        {
+          "index": 8,
+          "text": "de"
+        },
+        {
+          "index": 9,
+          "text": "la"
+        },
+        {
+          "index": 10,
+          "text": "Plaza"
+        },
+        {
+          "index": 11,
+          "text": "del"
+        },
+        {
+          "index": 12,
+          "text": "Salvador",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 13,
+          "text": "el"
+        },
+        {
+          "index": 14,
+          "text": "aire"
+        },
+        {
+          "index": 15,
+          "text": "acondicionado"
+        },
+        {
+          "index": 16,
+          "text": "pelea"
+        },
+        {
+          "index": 17,
+          "text": "con"
+        },
+        {
+          "index": 18,
+          "text": "el"
+        },
+        {
+          "index": 19,
+          "text": "calor"
+        },
+        {
+          "index": 20,
+          "text": "que"
+        },
+        {
+          "index": 21,
+          "text": "entra"
+        },
+        {
+          "index": 22,
+          "text": "cada"
+        },
+        {
+          "index": 23,
+          "text": "vez"
+        },
+        {
+          "index": 24,
+          "text": "que"
+        },
+        {
+          "index": 25,
+          "text": "alguien"
+        },
+        {
+          "index": 26,
+          "text": "abre"
+        },
+        {
+          "index": 27,
+          "text": "la"
+        },
+        {
+          "index": 28,
+          "text": "puerta"
+        },
+        {
+          "index": 29,
+          "text": "de"
+        },
+        {
+          "index": 30,
+          "text": "cristal",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "She takes number 27 and watches the screen: six people still ahead of her, plus a woman comparing prices with endless calm.",
+      "targetText": "Coge el número 27 y mira la pantalla: delante de ella todavía hay seis turnos, una señora que consulta precios con calma infinita y un olor a mentol que llena el pasillo.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Coge"
+        },
+        {
+          "index": 1,
+          "text": "el"
+        },
+        {
+          "index": 2,
+          "text": "número"
+        },
+        {
+          "index": 3,
+          "text": "27"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "mira"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "pantalla",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 8,
+          "text": "delante"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "ella"
+        },
+        {
+          "index": 11,
+          "text": "todavía"
+        },
+        {
+          "index": 12,
+          "text": "hay"
+        },
+        {
+          "index": 13,
+          "text": "seis"
+        },
+        {
+          "index": 14,
+          "text": "turnos",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "una"
+        },
+        {
+          "index": 16,
+          "text": "señora"
+        },
+        {
+          "index": 17,
+          "text": "que"
+        },
+        {
+          "index": 18,
+          "text": "consulta"
+        },
+        {
+          "index": 19,
+          "text": "precios"
+        },
+        {
+          "index": 20,
+          "text": "con"
+        },
+        {
+          "index": 21,
+          "text": "calma"
+        },
+        {
+          "index": 22,
+          "text": "infinita"
+        },
+        {
+          "index": 23,
+          "text": "y"
+        },
+        {
+          "index": 24,
+          "text": "un"
+        },
+        {
+          "index": 25,
+          "text": "olor"
+        },
+        {
+          "index": 26,
+          "text": "a"
+        },
+        {
+          "index": 27,
+          "text": "mentol"
+        },
+        {
+          "index": 28,
+          "text": "que"
+        },
+        {
+          "index": 29,
+          "text": "llena"
+        },
+        {
+          "index": 30,
+          "text": "el"
+        },
+        {
+          "index": 31,
+          "text": "pasillo",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "She needs a nasal spray because city dust dries her throat before the trip to Córdoba.",
+      "targetText": "Necesita un spray nasal porque el polvo de la ciudad le seca la garganta antes del viaje a Córdoba.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Necesita"
+        },
+        {
+          "index": 1,
+          "text": "un"
+        },
+        {
+          "index": 2,
+          "text": "spray"
+        },
+        {
+          "index": 3,
+          "text": "nasal"
+        },
+        {
+          "index": 4,
+          "text": "porque"
+        },
+        {
+          "index": 5,
+          "text": "el"
+        },
+        {
+          "index": 6,
+          "text": "polvo"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "la"
+        },
+        {
+          "index": 9,
+          "text": "ciudad"
+        },
+        {
+          "index": 10,
+          "text": "le"
+        },
+        {
+          "index": 11,
+          "text": "seca"
+        },
+        {
+          "index": 12,
+          "text": "la"
+        },
+        {
+          "index": 13,
+          "text": "garganta"
+        },
+        {
+          "index": 14,
+          "text": "antes"
+        },
+        {
+          "index": 15,
+          "text": "del"
+        },
+        {
+          "index": 16,
+          "text": "viaje"
+        },
+        {
+          "index": 17,
+          "text": "a"
+        },
+        {
+          "index": 18,
+          "text": "Córdoba",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Her mother, on speakerphone, talks about Sunday in the village: “Bring fruit, love—your father never buys anything.”",
+      "targetText": "Su madre, al altavoz, habla del domingo en el pueblo: «Trae fruta, hija, que tu padre no compra nada».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Su"
+        },
+        {
+          "index": 1,
+          "text": "madre",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "al"
+        },
+        {
+          "index": 3,
+          "text": "altavoz",
+          "trailingPunct": ",",
+          "gloss": "speakerphone"
+        },
+        {
+          "index": 4,
+          "text": "habla"
+        },
+        {
+          "index": 5,
+          "text": "del"
+        },
+        {
+          "index": 6,
+          "text": "domingo"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "el"
+        },
+        {
+          "index": 9,
+          "text": "pueblo",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 10,
+          "text": "Trae",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 11,
+          "text": "fruta",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "hija",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "que"
+        },
+        {
+          "index": 14,
+          "text": "tu"
+        },
+        {
+          "index": 15,
+          "text": "padre"
+        },
+        {
+          "index": 16,
+          "text": "no"
+        },
+        {
+          "index": 17,
+          "text": "compra"
+        },
+        {
+          "index": 18,
+          "text": "nada",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The woman ahead smiles and says, “My granddaughter does the same—she always promises and never calls.”",
+      "targetText": "La mujer de delante sonríe y comenta: «Mi nieta hace lo mismo; siempre promete y nunca llama».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "mujer"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "delante"
+        },
+        {
+          "index": 4,
+          "text": "sonríe"
+        },
+        {
+          "index": 5,
+          "text": "y"
+        },
+        {
+          "index": 6,
+          "text": "comenta",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "Mi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 8,
+          "text": "nieta"
+        },
+        {
+          "index": 9,
+          "text": "hace"
+        },
+        {
+          "index": 10,
+          "text": "lo"
+        },
+        {
+          "index": 11,
+          "text": "mismo",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 12,
+          "text": "siempre"
+        },
+        {
+          "index": 13,
+          "text": "promete"
+        },
+        {
+          "index": 14,
+          "text": "y"
+        },
+        {
+          "index": 15,
+          "text": "nunca"
+        },
+        {
+          "index": 16,
+          "text": "llama",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Elena lowers the volume a little, laughs in embarrassment, and explains that the heat gives her ear strain.",
+      "targetText": "Elena baja un poco el volumen, ríe con vergüenza y explica que el calor le da sobrecarga en los oídos.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Elena"
+        },
+        {
+          "index": 1,
+          "text": "baja"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "poco"
+        },
+        {
+          "index": 4,
+          "text": "el"
+        },
+        {
+          "index": 5,
+          "text": "volumen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "ríe"
+        },
+        {
+          "index": 7,
+          "text": "con"
+        },
+        {
+          "index": 8,
+          "text": "vergüenza"
+        },
+        {
+          "index": 9,
+          "text": "y"
+        },
+        {
+          "index": 10,
+          "text": "explica"
+        },
+        {
+          "index": 11,
+          "text": "que"
+        },
+        {
+          "index": 12,
+          "text": "el"
+        },
+        {
+          "index": 13,
+          "text": "calor"
+        },
+        {
+          "index": 14,
+          "text": "le"
+        },
+        {
+          "index": 15,
+          "text": "da"
+        },
+        {
+          "index": 16,
+          "text": "sobrecarga",
+          "gloss": "overload / strain"
+        },
+        {
+          "index": 17,
+          "text": "en"
+        },
+        {
+          "index": 18,
+          "text": "los"
+        },
+        {
+          "index": 19,
+          "text": "oídos",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "“Drink more water and stay out of the midday sun,” the stranger advises, as the queue moves one step forward.",
+      "targetText": "«Beba más agua y no salga al sol del mediodía», recomienda la desconocida, mientras la cola avanza un paso.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Beba",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "más"
+        },
+        {
+          "index": 2,
+          "text": "agua"
+        },
+        {
+          "index": 3,
+          "text": "y"
+        },
+        {
+          "index": 4,
+          "text": "no"
+        },
+        {
+          "index": 5,
+          "text": "salga"
+        },
+        {
+          "index": 6,
+          "text": "al"
+        },
+        {
+          "index": 7,
+          "text": "sol"
+        },
+        {
+          "index": 8,
+          "text": "del"
+        },
+        {
+          "index": 9,
+          "text": "mediodía",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 10,
+          "text": "recomienda"
+        },
+        {
+          "index": 11,
+          "text": "la"
+        },
+        {
+          "index": 12,
+          "text": "desconocida",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "mientras"
+        },
+        {
+          "index": 14,
+          "text": "la"
+        },
+        {
+          "index": 15,
+          "text": "cola",
+          "gloss": "queue / line"
+        },
+        {
+          "index": 16,
+          "text": "avanza"
+        },
+        {
+          "index": 17,
+          "text": "un"
+        },
+        {
+          "index": 18,
+          "text": "paso",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "When her turn comes, she asks for the spray, pays by phone, and tells her mother, “I’m on my way, Mum—save some shade for me.”",
+      "targetText": "Cuando llega su turno, pide el spray, paga con el móvil y le dice a su madre: «Ya voy, mamá; guarda la sombra para mí».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Cuando"
+        },
+        {
+          "index": 1,
+          "text": "llega"
+        },
+        {
+          "index": 2,
+          "text": "su"
+        },
+        {
+          "index": 3,
+          "text": "turno",
+          "trailingPunct": ",",
+          "gloss": "turn / place in line"
+        },
+        {
+          "index": 4,
+          "text": "pide"
+        },
+        {
+          "index": 5,
+          "text": "el"
+        },
+        {
+          "index": 6,
+          "text": "spray",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "paga"
+        },
+        {
+          "index": 8,
+          "text": "con"
+        },
+        {
+          "index": 9,
+          "text": "el"
+        },
+        {
+          "index": 10,
+          "text": "móvil"
+        },
+        {
+          "index": 11,
+          "text": "y"
+        },
+        {
+          "index": 12,
+          "text": "le"
+        },
+        {
+          "index": 13,
+          "text": "dice"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "su"
+        },
+        {
+          "index": 16,
+          "text": "madre",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 17,
+          "text": "Ya",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 18,
+          "text": "voy",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "mamá",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 20,
+          "text": "guarda"
+        },
+        {
+          "index": 21,
+          "text": "la"
+        },
+        {
+          "index": 22,
+          "text": "sombra"
+        },
+        {
+          "index": 23,
+          "text": "para"
+        },
+        {
+          "index": 24,
+          "text": "mí",
+          "trailingPunct": "»."
+        }
+      ]
+    }
+  ],
+  "wordCount": 182,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b1-stories/la-fila-en-la-farmacia"
+  },
+  "summary": "In Seville's pharmacy queue, Elena buys nasal spray while her mother on speaker and a stranger warn about the midday sun.",
+  "readingMinutes": 2,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

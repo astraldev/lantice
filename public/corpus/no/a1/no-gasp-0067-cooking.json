@@ -1,0 +1,224 @@
+{
+  "id": "no-gasp-0067-cooking",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Å lage mat",
+  "sourceTitle": "Cooking",
+  "summary": "I peel the potatoes.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I peel the potatoes.",
+      "targetText": "Jeg skreller potetene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "skreller"
+        },
+        {
+          "index": 2,
+          "text": "potetene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I chop a cabbage.",
+      "targetText": "Jeg hakker opp et kålhode.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "hakker"
+        },
+        {
+          "index": 2,
+          "text": "opp"
+        },
+        {
+          "index": 3,
+          "text": "et"
+        },
+        {
+          "index": 4,
+          "text": "kålhode",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I grate the carrots.",
+      "targetText": "Jeg river gulrøttene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "river"
+        },
+        {
+          "index": 2,
+          "text": "gulrøttene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I wash the beans.",
+      "targetText": "Jeg vasker bønnene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "vasker"
+        },
+        {
+          "index": 2,
+          "text": "bønnene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I cut the butternut.",
+      "targetText": "Jeg kutter opp gresskaret.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kutter"
+        },
+        {
+          "index": 2,
+          "text": "opp"
+        },
+        {
+          "index": 3,
+          "text": "gresskaret",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "I chop the spinach.",
+      "targetText": "Jeg hakker spinaten.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "hakker"
+        },
+        {
+          "index": 2,
+          "text": "spinaten",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "My mom chops the onions.",
+      "targetText": "Moren min hakker løken.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Moren"
+        },
+        {
+          "index": 1,
+          "text": "min"
+        },
+        {
+          "index": 2,
+          "text": "hakker"
+        },
+        {
+          "index": 3,
+          "text": "løken",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Onions make me cry when they are chopped.",
+      "targetText": "Hakket løk får meg til å gråte.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hakket"
+        },
+        {
+          "index": 1,
+          "text": "løk"
+        },
+        {
+          "index": 2,
+          "text": "får"
+        },
+        {
+          "index": 3,
+          "text": "meg"
+        },
+        {
+          "index": 4,
+          "text": "til"
+        },
+        {
+          "index": 5,
+          "text": "å"
+        },
+        {
+          "index": 6,
+          "text": "gråte",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 32,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "id": "no-gasp-0234-andiswa-soccer-star",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B1",
+  "title": "Fotballhelten Andiswa",
+  "sourceTitle": "Andiswa Soccer Star",
+  "summary": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+      "targetText": "Andiswa så på at guttene spilte fotball. Hun ville så gjerne være med! Hun spurte treneren om hun kunne få trene sammen med dem.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Andiswa"
+        },
+        {
+          "index": 1,
+          "text": "så"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "at"
+        },
+        {
+          "index": 4,
+          "text": "guttene"
+        },
+        {
+          "index": 5,
+          "text": "spilte"
+        },
+        {
+          "index": 6,
+          "text": "fotball",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Hun"
+        },
+        {
+          "index": 8,
+          "text": "ville"
+        },
+        {
+          "index": 9,
+          "text": "så"
+        },
+        {
+          "index": 10,
+          "text": "gjerne"
+        },
+        {
+          "index": 11,
+          "text": "være"
+        },
+        {
+          "index": 12,
+          "text": "med",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 13,
+          "text": "Hun"
+        },
+        {
+          "index": 14,
+          "text": "spurte"
+        },
+        {
+          "index": 15,
+          "text": "treneren"
+        },
+        {
+          "index": 16,
+          "text": "om"
+        },
+        {
+          "index": 17,
+          "text": "hun"
+        },
+        {
+          "index": 18,
+          "text": "kunne"
+        },
+        {
+          "index": 19,
+          "text": "få"
+        },
+        {
+          "index": 20,
+          "text": "trene"
+        },
+        {
+          "index": 21,
+          "text": "sammen"
+        },
+        {
+          "index": 22,
+          "text": "med"
+        },
+        {
+          "index": 23,
+          "text": "dem",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The coach put his hands on his hips. \"At this school, only boys are allowed to play soccer,\" he said.",
+      "targetText": "Treneren satte hendene i siden. «På skolen her får bare gutter spille fotball», sa han.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Treneren"
+        },
+        {
+          "index": 1,
+          "text": "satte"
+        },
+        {
+          "index": 2,
+          "text": "hendene"
+        },
+        {
+          "index": 3,
+          "text": "i"
+        },
+        {
+          "index": 4,
+          "text": "siden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "På",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 6,
+          "text": "skolen"
+        },
+        {
+          "index": 7,
+          "text": "her"
+        },
+        {
+          "index": 8,
+          "text": "får"
+        },
+        {
+          "index": 9,
+          "text": "bare"
+        },
+        {
+          "index": 10,
+          "text": "gutter"
+        },
+        {
+          "index": 11,
+          "text": "spille"
+        },
+        {
+          "index": 12,
+          "text": "fotball",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 13,
+          "text": "sa"
+        },
+        {
+          "index": 14,
+          "text": "han",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The boys told her to go play netball. They said that netball is for girls and soccer is for boys. Andiswa was upset.",
+      "targetText": "Guttene sa at hun skulle gå og spille nettball. De sa at nettball er for jenter og fotball er for gutter. Andiswa ble sint.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Guttene"
+        },
+        {
+          "index": 1,
+          "text": "sa"
+        },
+        {
+          "index": 2,
+          "text": "at"
+        },
+        {
+          "index": 3,
+          "text": "hun"
+        },
+        {
+          "index": 4,
+          "text": "skulle"
+        },
+        {
+          "index": 5,
+          "text": "gå"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "spille"
+        },
+        {
+          "index": 8,
+          "text": "nettball",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "De"
+        },
+        {
+          "index": 10,
+          "text": "sa"
+        },
+        {
+          "index": 11,
+          "text": "at"
+        },
+        {
+          "index": 12,
+          "text": "nettball"
+        },
+        {
+          "index": 13,
+          "text": "er"
+        },
+        {
+          "index": 14,
+          "text": "for"
+        },
+        {
+          "index": 15,
+          "text": "jenter"
+        },
+        {
+          "index": 16,
+          "text": "og"
+        },
+        {
+          "index": 17,
+          "text": "fotball"
+        },
+        {
+          "index": 18,
+          "text": "er"
+        },
+        {
+          "index": 19,
+          "text": "for"
+        },
+        {
+          "index": 20,
+          "text": "gutter",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Andiswa"
+        },
+        {
+          "index": 22,
+          "text": "ble"
+        },
+        {
+          "index": 23,
+          "text": "sint",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The next day, the school had a big soccer match. The coach was worried because his best player was sick and could not play.",
+      "targetText": "Dagen etter var det en stor fotballkamp på skolen. Treneren var bekymret fordi den beste spilleren på laget var syk og kunne ikke spille.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Dagen"
+        },
+        {
+          "index": 1,
+          "text": "etter"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "det"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "stor"
+        },
+        {
+          "index": 6,
+          "text": "fotballkamp"
+        },
+        {
+          "index": 7,
+          "text": "på"
+        },
+        {
+          "index": 8,
+          "text": "skolen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Treneren"
+        },
+        {
+          "index": 10,
+          "text": "var"
+        },
+        {
+          "index": 11,
+          "text": "bekymret"
+        },
+        {
+          "index": 12,
+          "text": "fordi"
+        },
+        {
+          "index": 13,
+          "text": "den"
+        },
+        {
+          "index": 14,
+          "text": "beste"
+        },
+        {
+          "index": 15,
+          "text": "spilleren"
+        },
+        {
+          "index": 16,
+          "text": "på"
+        },
+        {
+          "index": 17,
+          "text": "laget"
+        },
+        {
+          "index": 18,
+          "text": "var"
+        },
+        {
+          "index": 19,
+          "text": "syk"
+        },
+        {
+          "index": 20,
+          "text": "og"
+        },
+        {
+          "index": 21,
+          "text": "kunne"
+        },
+        {
+          "index": 22,
+          "text": "ikke"
+        },
+        {
+          "index": 23,
+          "text": "spille",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do. Then he decided that Andiswa could join the team.",
+      "targetText": "Andiswa løp bort til treneren og tryglet om å få lov til å spille. Hva skulle han svare? Han bestemte seg for å la Andiswa få være med på laget.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Andiswa"
+        },
+        {
+          "index": 1,
+          "text": "løp"
+        },
+        {
+          "index": 2,
+          "text": "bort"
+        },
+        {
+          "index": 3,
+          "text": "til"
+        },
+        {
+          "index": 4,
+          "text": "treneren"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "tryglet"
+        },
+        {
+          "index": 7,
+          "text": "om"
+        },
+        {
+          "index": 8,
+          "text": "å"
+        },
+        {
+          "index": 9,
+          "text": "få"
+        },
+        {
+          "index": 10,
+          "text": "lov"
+        },
+        {
+          "index": 11,
+          "text": "til"
+        },
+        {
+          "index": 12,
+          "text": "å"
+        },
+        {
+          "index": 13,
+          "text": "spille",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "Hva"
+        },
+        {
+          "index": 15,
+          "text": "skulle"
+        },
+        {
+          "index": 16,
+          "text": "han"
+        },
+        {
+          "index": 17,
+          "text": "svare",
+          "trailingPunct": "?"
+        },
+        {
+          "index": 18,
+          "text": "Han"
+        },
+        {
+          "index": 19,
+          "text": "bestemte"
+        },
+        {
+          "index": 20,
+          "text": "seg"
+        },
+        {
+          "index": 21,
+          "text": "for"
+        },
+        {
+          "index": 22,
+          "text": "å"
+        },
+        {
+          "index": 23,
+          "text": "la"
+        },
+        {
+          "index": 24,
+          "text": "Andiswa"
+        },
+        {
+          "index": 25,
+          "text": "få"
+        },
+        {
+          "index": 26,
+          "text": "være"
+        },
+        {
+          "index": 27,
+          "text": "med"
+        },
+        {
+          "index": 28,
+          "text": "på"
+        },
+        {
+          "index": 29,
+          "text": "laget",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The game was tough. Nobody had scored a goal by half time.",
+      "targetText": "Det ble en hard kamp. Ingen hadde skåret mål etter første omgang.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "ble"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "hard"
+        },
+        {
+          "index": 4,
+          "text": "kamp",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Ingen"
+        },
+        {
+          "index": 6,
+          "text": "hadde"
+        },
+        {
+          "index": 7,
+          "text": "skåret"
+        },
+        {
+          "index": 8,
+          "text": "mål"
+        },
+        {
+          "index": 9,
+          "text": "etter"
+        },
+        {
+          "index": 10,
+          "text": "første"
+        },
+        {
+          "index": 11,
+          "text": "omgang",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "During the second half of the match one of the boys passed the ball to Andiswa. She moved very fast towards the goal post. She kicked the ball hard and scored a goal.",
+      "targetText": "I andre omgang sentret en gutt ballen til Andiswa. Hun løp mot målet, klinte til ballen og skåret.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "I"
+        },
+        {
+          "index": 1,
+          "text": "andre"
+        },
+        {
+          "index": 2,
+          "text": "omgang"
+        },
+        {
+          "index": 3,
+          "text": "sentret"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "gutt"
+        },
+        {
+          "index": 6,
+          "text": "ballen"
+        },
+        {
+          "index": 7,
+          "text": "til"
+        },
+        {
+          "index": 8,
+          "text": "Andiswa",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Hun"
+        },
+        {
+          "index": 10,
+          "text": "løp"
+        },
+        {
+          "index": 11,
+          "text": "mot"
+        },
+        {
+          "index": 12,
+          "text": "målet",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "klinte"
+        },
+        {
+          "index": 14,
+          "text": "til"
+        },
+        {
+          "index": 15,
+          "text": "ballen"
+        },
+        {
+          "index": 16,
+          "text": "og"
+        },
+        {
+          "index": 17,
+          "text": "skåret",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The crowd went wild with joy. Since that day, girls were also allowed to play soccer at the school.",
+      "targetText": "Publikum var fra seg av glede. Siden den dagen fikk jenter også spille fotball på skolen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Publikum"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "fra"
+        },
+        {
+          "index": 3,
+          "text": "seg"
+        },
+        {
+          "index": 4,
+          "text": "av"
+        },
+        {
+          "index": 5,
+          "text": "glede",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Siden"
+        },
+        {
+          "index": 7,
+          "text": "den"
+        },
+        {
+          "index": 8,
+          "text": "dagen"
+        },
+        {
+          "index": 9,
+          "text": "fikk"
+        },
+        {
+          "index": 10,
+          "text": "jenter"
+        },
+        {
+          "index": 11,
+          "text": "også"
+        },
+        {
+          "index": 12,
+          "text": "spille"
+        },
+        {
+          "index": 13,
+          "text": "fotball"
+        },
+        {
+          "index": 14,
+          "text": "på"
+        },
+        {
+          "index": 15,
+          "text": "skolen",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 163,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

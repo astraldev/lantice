@@ -1,0 +1,279 @@
+{
+  "id": "ja-gasp-0112-my-body",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "僕の体",
+  "sourceTitle": "My body",
+  "summary": "I can run with it.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I can run with it.",
+      "targetText": "僕は走れるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "僕"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "走れる"
+        },
+        {
+          "index": 3,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I can jump with it.",
+      "targetText": "私はジャンプができるわ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "私"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "ジャンプ"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "できる"
+        },
+        {
+          "index": 5,
+          "text": "わ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "I can dance with it.",
+      "targetText": "僕はダンスができるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "僕"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "ダンス"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "できる"
+        },
+        {
+          "index": 5,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I can swim with it.",
+      "targetText": "僕は泳げるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "僕"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "泳げる"
+        },
+        {
+          "index": 3,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I can skip with it.",
+      "targetText": "私は縄跳びができるわ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "私"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "縄跳び"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "できる"
+        },
+        {
+          "index": 5,
+          "text": "わ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "I can kick with it.",
+      "targetText": "僕は蹴ることができるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "僕"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "蹴る"
+        },
+        {
+          "index": 3,
+          "text": "こと"
+        },
+        {
+          "index": 4,
+          "text": "が"
+        },
+        {
+          "index": 5,
+          "text": "できる"
+        },
+        {
+          "index": 6,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "I can escape with it.",
+      "targetText": "危ないときには逃げられるよ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "危ない"
+        },
+        {
+          "index": 1,
+          "text": "ときには"
+        },
+        {
+          "index": 2,
+          "text": "逃げ"
+        },
+        {
+          "index": 3,
+          "text": "られる"
+        },
+        {
+          "index": 4,
+          "text": "よ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "But I can never fly with it.",
+      "targetText": "だけどどうしても空は飛べないんだ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "だけど"
+        },
+        {
+          "index": 1,
+          "text": "どうしても"
+        },
+        {
+          "index": 2,
+          "text": "空"
+        },
+        {
+          "index": 3,
+          "text": "は"
+        },
+        {
+          "index": 4,
+          "text": "飛"
+        },
+        {
+          "index": 5,
+          "text": "べ"
+        },
+        {
+          "index": 6,
+          "text": "ない"
+        },
+        {
+          "index": 7,
+          "text": "ん"
+        },
+        {
+          "index": 8,
+          "text": "だ",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 47,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

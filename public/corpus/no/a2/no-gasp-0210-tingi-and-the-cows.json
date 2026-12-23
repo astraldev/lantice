@@ -1,0 +1,425 @@
+{
+  "id": "no-gasp-0210-tingi-and-the-cows",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Tingi og kuene",
+  "sourceTitle": "Tingi and the cows",
+  "summary": "Tingi lived with his grandmother.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Tingi lived with his grandmother.",
+      "targetText": "Tingi bodde sammen med bestemoren sin.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tingi"
+        },
+        {
+          "index": 1,
+          "text": "bodde"
+        },
+        {
+          "index": 2,
+          "text": "sammen"
+        },
+        {
+          "index": 3,
+          "text": "med"
+        },
+        {
+          "index": 4,
+          "text": "bestemoren"
+        },
+        {
+          "index": 5,
+          "text": "sin",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "He used to look after the cows with her.",
+      "targetText": "Han pleide å passe på kuene med henne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "pleide"
+        },
+        {
+          "index": 2,
+          "text": "å"
+        },
+        {
+          "index": 3,
+          "text": "passe"
+        },
+        {
+          "index": 4,
+          "text": "på"
+        },
+        {
+          "index": 5,
+          "text": "kuene"
+        },
+        {
+          "index": 6,
+          "text": "med"
+        },
+        {
+          "index": 7,
+          "text": "henne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "One day the soldiers came.",
+      "targetText": "En dag kom soldatene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "dag"
+        },
+        {
+          "index": 2,
+          "text": "kom"
+        },
+        {
+          "index": 3,
+          "text": "soldatene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "They took the cows away.",
+      "targetText": "De tok kuene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "De"
+        },
+        {
+          "index": 1,
+          "text": "tok"
+        },
+        {
+          "index": 2,
+          "text": "kuene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Tingi and his grandmother ran away and hid.",
+      "targetText": "Tingi og bestemoren hans løp og gjemte seg.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tingi"
+        },
+        {
+          "index": 1,
+          "text": "og"
+        },
+        {
+          "index": 2,
+          "text": "bestemoren"
+        },
+        {
+          "index": 3,
+          "text": "hans"
+        },
+        {
+          "index": 4,
+          "text": "løp"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "gjemte"
+        },
+        {
+          "index": 7,
+          "text": "seg",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "They hid in the bush until night.",
+      "targetText": "De gjemte seg i skogen til natten kom.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "De"
+        },
+        {
+          "index": 1,
+          "text": "gjemte"
+        },
+        {
+          "index": 2,
+          "text": "seg"
+        },
+        {
+          "index": 3,
+          "text": "i"
+        },
+        {
+          "index": 4,
+          "text": "skogen"
+        },
+        {
+          "index": 5,
+          "text": "til"
+        },
+        {
+          "index": 6,
+          "text": "natten"
+        },
+        {
+          "index": 7,
+          "text": "kom",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Then the soldiers came back.",
+      "targetText": "Da kom soldatene tilbake.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "kom"
+        },
+        {
+          "index": 2,
+          "text": "soldatene"
+        },
+        {
+          "index": 3,
+          "text": "tilbake",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Grandmother hid Tingi under the leaves.",
+      "targetText": "Bestemor gjemte Tingi under bladene.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Bestemor"
+        },
+        {
+          "index": 1,
+          "text": "gjemte"
+        },
+        {
+          "index": 2,
+          "text": "Tingi"
+        },
+        {
+          "index": 3,
+          "text": "under"
+        },
+        {
+          "index": 4,
+          "text": "bladene",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "One of the soldiers put his foot right on him, but he kept quiet.",
+      "targetText": "En av soldatene satte foten rett på ham, men han sa ikke et ord.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "av"
+        },
+        {
+          "index": 2,
+          "text": "soldatene"
+        },
+        {
+          "index": 3,
+          "text": "satte"
+        },
+        {
+          "index": 4,
+          "text": "foten"
+        },
+        {
+          "index": 5,
+          "text": "rett"
+        },
+        {
+          "index": 6,
+          "text": "på"
+        },
+        {
+          "index": 7,
+          "text": "ham",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "men"
+        },
+        {
+          "index": 9,
+          "text": "han"
+        },
+        {
+          "index": 10,
+          "text": "sa"
+        },
+        {
+          "index": 11,
+          "text": "ikke"
+        },
+        {
+          "index": 12,
+          "text": "et"
+        },
+        {
+          "index": 13,
+          "text": "ord",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "When it was safe, Tingi and his grandmother came out.",
+      "targetText": "Da det var trygt, kom Tingi og bestemoren hans ut.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Da"
+        },
+        {
+          "index": 1,
+          "text": "det"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "trygt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "kom"
+        },
+        {
+          "index": 5,
+          "text": "Tingi"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "bestemoren"
+        },
+        {
+          "index": 8,
+          "text": "hans"
+        },
+        {
+          "index": 9,
+          "text": "ut",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "They crept home very quietly.",
+      "targetText": "De snek seg stille hjem.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "De"
+        },
+        {
+          "index": 1,
+          "text": "snek"
+        },
+        {
+          "index": 2,
+          "text": "seg"
+        },
+        {
+          "index": 3,
+          "text": "stille"
+        },
+        {
+          "index": 4,
+          "text": "hjem",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 75,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

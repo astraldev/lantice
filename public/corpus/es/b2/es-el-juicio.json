@@ -1,0 +1,1873 @@
+{
+  "id": "es-el-juicio",
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "El juicio",
+  "sourceTitle": "El juicio",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "The courtroom smelled of old wood and papers accumulated over decades. The wall clock read ten thirty and the thermostat was malfunctioning, as always.",
+      "targetText": "La sala del juzgado olía a madera vieja y a papeles acumulados durante décadas. El reloj de pared marcaba las diez y media y el termostato funcionaba mal, como siempre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "sala"
+        },
+        {
+          "index": 2,
+          "text": "del"
+        },
+        {
+          "index": 3,
+          "text": "juzgado"
+        },
+        {
+          "index": 4,
+          "text": "olía"
+        },
+        {
+          "index": 5,
+          "text": "a"
+        },
+        {
+          "index": 6,
+          "text": "madera"
+        },
+        {
+          "index": 7,
+          "text": "vieja"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "a"
+        },
+        {
+          "index": 10,
+          "text": "papeles"
+        },
+        {
+          "index": 11,
+          "text": "acumulados"
+        },
+        {
+          "index": 12,
+          "text": "durante"
+        },
+        {
+          "index": 13,
+          "text": "décadas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "El"
+        },
+        {
+          "index": 15,
+          "text": "reloj"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "pared"
+        },
+        {
+          "index": 18,
+          "text": "marcaba"
+        },
+        {
+          "index": 19,
+          "text": "las"
+        },
+        {
+          "index": 20,
+          "text": "diez"
+        },
+        {
+          "index": 21,
+          "text": "y"
+        },
+        {
+          "index": 22,
+          "text": "media"
+        },
+        {
+          "index": 23,
+          "text": "y"
+        },
+        {
+          "index": 24,
+          "text": "el"
+        },
+        {
+          "index": 25,
+          "text": "termostato"
+        },
+        {
+          "index": 26,
+          "text": "funcionaba"
+        },
+        {
+          "index": 27,
+          "text": "mal",
+          "trailingPunct": ","
+        },
+        {
+          "index": 28,
+          "text": "como"
+        },
+        {
+          "index": 29,
+          "text": "siempre",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The young lawyer, Andrea, placed her papers on the table and took a deep breath. Her client, an elderly man named Don Emilio, looked at her with confidence. The lawsuit seemed simple: a poorly measured property boundary.",
+      "targetText": "La abogada joven, Andrea, colocó sus papeles sobre la mesa y respiró hondo. Su cliente, un señor mayor llamado don Emilio, la miraba con confianza. La demanda parecía sencilla: un límite de finca mal medido.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "abogada"
+        },
+        {
+          "index": 2,
+          "text": "joven",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "Andrea",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "colocó"
+        },
+        {
+          "index": 5,
+          "text": "sus"
+        },
+        {
+          "index": 6,
+          "text": "papeles"
+        },
+        {
+          "index": 7,
+          "text": "sobre"
+        },
+        {
+          "index": 8,
+          "text": "la"
+        },
+        {
+          "index": 9,
+          "text": "mesa"
+        },
+        {
+          "index": 10,
+          "text": "y"
+        },
+        {
+          "index": 11,
+          "text": "respiró"
+        },
+        {
+          "index": 12,
+          "text": "hondo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Su"
+        },
+        {
+          "index": 14,
+          "text": "cliente",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "un"
+        },
+        {
+          "index": 16,
+          "text": "señor"
+        },
+        {
+          "index": 17,
+          "text": "mayor"
+        },
+        {
+          "index": 18,
+          "text": "llamado"
+        },
+        {
+          "index": 19,
+          "text": "don"
+        },
+        {
+          "index": 20,
+          "text": "Emilio",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "la"
+        },
+        {
+          "index": 22,
+          "text": "miraba"
+        },
+        {
+          "index": 23,
+          "text": "con"
+        },
+        {
+          "index": 24,
+          "text": "confianza",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "La"
+        },
+        {
+          "index": 26,
+          "text": "demanda",
+          "gloss": "lawsuit / claim"
+        },
+        {
+          "index": 27,
+          "text": "parecía"
+        },
+        {
+          "index": 28,
+          "text": "sencilla",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 29,
+          "text": "un"
+        },
+        {
+          "index": 30,
+          "text": "límite"
+        },
+        {
+          "index": 31,
+          "text": "de"
+        },
+        {
+          "index": 32,
+          "text": "finca"
+        },
+        {
+          "index": 33,
+          "text": "mal"
+        },
+        {
+          "index": 34,
+          "text": "medido",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The judge, a grey-haired man with a serious expression, began the trial with a sharp bang of the gavel. 'Your Honor, if you'll allow me,' Andrea began, 'I would like to present the facts chronologically.'",
+      "targetText": "El juez, un hombre canoso de gesto serio, dio inicio al juicio con un golpe seco de martillo. «Señoría, si me permite», comenzó Andrea, «me gustaría exponer los hechos de forma cronológica».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "juez",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "hombre"
+        },
+        {
+          "index": 4,
+          "text": "canoso"
+        },
+        {
+          "index": 5,
+          "text": "de"
+        },
+        {
+          "index": 6,
+          "text": "gesto"
+        },
+        {
+          "index": 7,
+          "text": "serio",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "dio"
+        },
+        {
+          "index": 9,
+          "text": "inicio"
+        },
+        {
+          "index": 10,
+          "text": "al"
+        },
+        {
+          "index": 11,
+          "text": "juicio",
+          "gloss": "trial / court proceeding"
+        },
+        {
+          "index": 12,
+          "text": "con"
+        },
+        {
+          "index": 13,
+          "text": "un"
+        },
+        {
+          "index": 14,
+          "text": "golpe"
+        },
+        {
+          "index": 15,
+          "text": "seco"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "martillo",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Señoría",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "si"
+        },
+        {
+          "index": 20,
+          "text": "me"
+        },
+        {
+          "index": 21,
+          "text": "permite",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 22,
+          "text": "comenzó"
+        },
+        {
+          "index": 23,
+          "text": "Andrea",
+          "trailingPunct": ","
+        },
+        {
+          "index": 24,
+          "text": "me",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 25,
+          "text": "gustaría"
+        },
+        {
+          "index": 26,
+          "text": "exponer"
+        },
+        {
+          "index": 27,
+          "text": "los"
+        },
+        {
+          "index": 28,
+          "text": "hechos"
+        },
+        {
+          "index": 29,
+          "text": "de"
+        },
+        {
+          "index": 30,
+          "text": "forma"
+        },
+        {
+          "index": 31,
+          "text": "cronológica",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The opposing party, represented by a city lawyer, insisted that Don Emilio had built a wall that encroached on the plaintiff's property.",
+      "targetText": "La parte contraria, representada por un abogado de la ciudad, insistía en que don Emilio había construido un muro que invadía la propiedad del demandante.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "parte"
+        },
+        {
+          "index": 2,
+          "text": "contraria",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "representada"
+        },
+        {
+          "index": 4,
+          "text": "por"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "abogado"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "la"
+        },
+        {
+          "index": 9,
+          "text": "ciudad",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "insistía"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "que"
+        },
+        {
+          "index": 13,
+          "text": "don"
+        },
+        {
+          "index": 14,
+          "text": "Emilio"
+        },
+        {
+          "index": 15,
+          "text": "había"
+        },
+        {
+          "index": 16,
+          "text": "construido"
+        },
+        {
+          "index": 17,
+          "text": "un"
+        },
+        {
+          "index": 18,
+          "text": "muro"
+        },
+        {
+          "index": 19,
+          "text": "que"
+        },
+        {
+          "index": 20,
+          "text": "invadía"
+        },
+        {
+          "index": 21,
+          "text": "la"
+        },
+        {
+          "index": 22,
+          "text": "propiedad"
+        },
+        {
+          "index": 23,
+          "text": "del"
+        },
+        {
+          "index": 24,
+          "text": "demandante",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "'With all due respect,' Andrea replied, 'I insist that my client acted in good faith. The wall was built where, according to the 1952 deed, the boundary always was.'",
+      "targetText": "«Con todo respeto», respondió Andrea, «insisto en que mi cliente actuó de buena fe. El muro se levantó donde, según la escritura de 1952, siempre estuvo el límite».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Con",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "todo"
+        },
+        {
+          "index": 2,
+          "text": "respeto",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 3,
+          "text": "respondió"
+        },
+        {
+          "index": 4,
+          "text": "Andrea",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "insisto",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 6,
+          "text": "en"
+        },
+        {
+          "index": 7,
+          "text": "que"
+        },
+        {
+          "index": 8,
+          "text": "mi"
+        },
+        {
+          "index": 9,
+          "text": "cliente"
+        },
+        {
+          "index": 10,
+          "text": "actuó"
+        },
+        {
+          "index": 11,
+          "text": "de"
+        },
+        {
+          "index": 12,
+          "text": "buena"
+        },
+        {
+          "index": 13,
+          "text": "fe",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "El"
+        },
+        {
+          "index": 15,
+          "text": "muro"
+        },
+        {
+          "index": 16,
+          "text": "se"
+        },
+        {
+          "index": 17,
+          "text": "levantó"
+        },
+        {
+          "index": 18,
+          "text": "donde",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "según"
+        },
+        {
+          "index": 20,
+          "text": "la"
+        },
+        {
+          "index": 21,
+          "text": "escritura"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "1952",
+          "trailingPunct": ","
+        },
+        {
+          "index": 24,
+          "text": "siempre"
+        },
+        {
+          "index": 25,
+          "text": "estuvo"
+        },
+        {
+          "index": 26,
+          "text": "el"
+        },
+        {
+          "index": 27,
+          "text": "límite",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The opposing lawyer called the first witness: a neighbor from the neighborhood who had lived at number 12 for over forty years.",
+      "targetText": "El abogado contrario llamó al primer testigo: una vecina del barrio que vivía en el número 12 desde hacía más de cuarenta años.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "abogado"
+        },
+        {
+          "index": 2,
+          "text": "contrario"
+        },
+        {
+          "index": 3,
+          "text": "llamó"
+        },
+        {
+          "index": 4,
+          "text": "al"
+        },
+        {
+          "index": 5,
+          "text": "primer"
+        },
+        {
+          "index": 6,
+          "text": "testigo",
+          "trailingPunct": ":",
+          "gloss": "witness"
+        },
+        {
+          "index": 7,
+          "text": "una"
+        },
+        {
+          "index": 8,
+          "text": "vecina"
+        },
+        {
+          "index": 9,
+          "text": "del"
+        },
+        {
+          "index": 10,
+          "text": "barrio"
+        },
+        {
+          "index": 11,
+          "text": "que"
+        },
+        {
+          "index": 12,
+          "text": "vivía"
+        },
+        {
+          "index": 13,
+          "text": "en"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "número"
+        },
+        {
+          "index": 16,
+          "text": "12"
+        },
+        {
+          "index": 17,
+          "text": "desde"
+        },
+        {
+          "index": 18,
+          "text": "hacía"
+        },
+        {
+          "index": 19,
+          "text": "más"
+        },
+        {
+          "index": 20,
+          "text": "de"
+        },
+        {
+          "index": 21,
+          "text": "cuarenta"
+        },
+        {
+          "index": 22,
+          "text": "años",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The woman testified that she clearly remembered the original boundary because, as a child, she played on that land. But when the lawyer asked if she was sure, she hesitated.",
+      "targetText": "La mujer declaró que recordaba perfectamente el límite original porque, de niña, jugaba en ese terreno. Pero cuando el abogado le preguntó si estaba segura, ella dudó.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "mujer"
+        },
+        {
+          "index": 2,
+          "text": "declaró"
+        },
+        {
+          "index": 3,
+          "text": "que"
+        },
+        {
+          "index": 4,
+          "text": "recordaba"
+        },
+        {
+          "index": 5,
+          "text": "perfectamente"
+        },
+        {
+          "index": 6,
+          "text": "el"
+        },
+        {
+          "index": 7,
+          "text": "límite"
+        },
+        {
+          "index": 8,
+          "text": "original"
+        },
+        {
+          "index": 9,
+          "text": "porque",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "de"
+        },
+        {
+          "index": 11,
+          "text": "niña",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "jugaba"
+        },
+        {
+          "index": 13,
+          "text": "en"
+        },
+        {
+          "index": 14,
+          "text": "ese"
+        },
+        {
+          "index": 15,
+          "text": "terreno",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Pero"
+        },
+        {
+          "index": 17,
+          "text": "cuando"
+        },
+        {
+          "index": 18,
+          "text": "el"
+        },
+        {
+          "index": 19,
+          "text": "abogado"
+        },
+        {
+          "index": 20,
+          "text": "le"
+        },
+        {
+          "index": 21,
+          "text": "preguntó"
+        },
+        {
+          "index": 22,
+          "text": "si"
+        },
+        {
+          "index": 23,
+          "text": "estaba"
+        },
+        {
+          "index": 24,
+          "text": "segura",
+          "trailingPunct": ","
+        },
+        {
+          "index": 25,
+          "text": "ella"
+        },
+        {
+          "index": 26,
+          "text": "dudó",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "It was then, during cross-examination, that the witness mentioned something that wasn't in the file: 'Don Emilio isn't the original owner. The estate belonged to his brother, but there was a verbal agreement that was never written down.'",
+      "targetText": "Fue entonces, durante el interrogatorio, cuando la testigo mencionó algo que no estaba en el expediente: «Don Emilio no es el dueño original. La finca era de su hermano, pero hubo un acuerdo verbal que nunca se escribió».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Fue"
+        },
+        {
+          "index": 1,
+          "text": "entonces",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "durante"
+        },
+        {
+          "index": 3,
+          "text": "el"
+        },
+        {
+          "index": 4,
+          "text": "interrogatorio",
+          "trailingPunct": ",",
+          "gloss": "cross-examination"
+        },
+        {
+          "index": 5,
+          "text": "cuando"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "testigo",
+          "gloss": "witness"
+        },
+        {
+          "index": 8,
+          "text": "mencionó"
+        },
+        {
+          "index": 9,
+          "text": "algo"
+        },
+        {
+          "index": 10,
+          "text": "que"
+        },
+        {
+          "index": 11,
+          "text": "no"
+        },
+        {
+          "index": 12,
+          "text": "estaba"
+        },
+        {
+          "index": 13,
+          "text": "en"
+        },
+        {
+          "index": 14,
+          "text": "el"
+        },
+        {
+          "index": 15,
+          "text": "expediente",
+          "trailingPunct": ":",
+          "gloss": "file / case record"
+        },
+        {
+          "index": 16,
+          "text": "Don",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 17,
+          "text": "Emilio"
+        },
+        {
+          "index": 18,
+          "text": "no"
+        },
+        {
+          "index": 19,
+          "text": "es"
+        },
+        {
+          "index": 20,
+          "text": "el"
+        },
+        {
+          "index": 21,
+          "text": "dueño"
+        },
+        {
+          "index": 22,
+          "text": "original",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "La"
+        },
+        {
+          "index": 24,
+          "text": "finca"
+        },
+        {
+          "index": 25,
+          "text": "era"
+        },
+        {
+          "index": 26,
+          "text": "de"
+        },
+        {
+          "index": 27,
+          "text": "su"
+        },
+        {
+          "index": 28,
+          "text": "hermano",
+          "trailingPunct": ","
+        },
+        {
+          "index": 29,
+          "text": "pero"
+        },
+        {
+          "index": 30,
+          "text": "hubo"
+        },
+        {
+          "index": 31,
+          "text": "un"
+        },
+        {
+          "index": 32,
+          "text": "acuerdo"
+        },
+        {
+          "index": 33,
+          "text": "verbal"
+        },
+        {
+          "index": 34,
+          "text": "que"
+        },
+        {
+          "index": 35,
+          "text": "nunca"
+        },
+        {
+          "index": 36,
+          "text": "se"
+        },
+        {
+          "index": 37,
+          "text": "escribió",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Andrea felt the ground move beneath her feet. No one had told her about a brother. She looked at Don Emilio, who was staring fixedly at the table with trembling hands.",
+      "targetText": "Andrea sintió que el suelo se movía bajo sus pies. Nadie le había hablado de un hermano. Miró a don Emilio, que tenía la mirada fija en la mesa y las manos temblorosas.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Andrea"
+        },
+        {
+          "index": 1,
+          "text": "sintió"
+        },
+        {
+          "index": 2,
+          "text": "que"
+        },
+        {
+          "index": 3,
+          "text": "el"
+        },
+        {
+          "index": 4,
+          "text": "suelo"
+        },
+        {
+          "index": 5,
+          "text": "se"
+        },
+        {
+          "index": 6,
+          "text": "movía"
+        },
+        {
+          "index": 7,
+          "text": "bajo"
+        },
+        {
+          "index": 8,
+          "text": "sus"
+        },
+        {
+          "index": 9,
+          "text": "pies",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Nadie"
+        },
+        {
+          "index": 11,
+          "text": "le"
+        },
+        {
+          "index": 12,
+          "text": "había"
+        },
+        {
+          "index": 13,
+          "text": "hablado"
+        },
+        {
+          "index": 14,
+          "text": "de"
+        },
+        {
+          "index": 15,
+          "text": "un"
+        },
+        {
+          "index": 16,
+          "text": "hermano",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Miró"
+        },
+        {
+          "index": 18,
+          "text": "a"
+        },
+        {
+          "index": 19,
+          "text": "don"
+        },
+        {
+          "index": 20,
+          "text": "Emilio",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "que"
+        },
+        {
+          "index": 22,
+          "text": "tenía"
+        },
+        {
+          "index": 23,
+          "text": "la"
+        },
+        {
+          "index": 24,
+          "text": "mirada"
+        },
+        {
+          "index": 25,
+          "text": "fija"
+        },
+        {
+          "index": 26,
+          "text": "en"
+        },
+        {
+          "index": 27,
+          "text": "la"
+        },
+        {
+          "index": 28,
+          "text": "mesa"
+        },
+        {
+          "index": 29,
+          "text": "y"
+        },
+        {
+          "index": 30,
+          "text": "las"
+        },
+        {
+          "index": 31,
+          "text": "manos"
+        },
+        {
+          "index": 32,
+          "text": "temblorosas",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Andrea requested a recess. In the hallway, Don Emilio confessed: 'My brother went to America in the sixties and left me the house. We never did the paperwork. We were family.'",
+      "targetText": "Andrea pidió un receso. En el pasillo, don Emilio confesó: «Mi hermano se fue a América en los años sesenta y me dejó la casa. Nunca hicimos papeles. Éramos familia».",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Andrea"
+        },
+        {
+          "index": 1,
+          "text": "pidió"
+        },
+        {
+          "index": 2,
+          "text": "un"
+        },
+        {
+          "index": 3,
+          "text": "receso",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "En"
+        },
+        {
+          "index": 5,
+          "text": "el"
+        },
+        {
+          "index": 6,
+          "text": "pasillo",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "don"
+        },
+        {
+          "index": 8,
+          "text": "Emilio"
+        },
+        {
+          "index": 9,
+          "text": "confesó",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 10,
+          "text": "Mi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 11,
+          "text": "hermano"
+        },
+        {
+          "index": 12,
+          "text": "se"
+        },
+        {
+          "index": 13,
+          "text": "fue"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "América"
+        },
+        {
+          "index": 16,
+          "text": "en"
+        },
+        {
+          "index": 17,
+          "text": "los"
+        },
+        {
+          "index": 18,
+          "text": "años"
+        },
+        {
+          "index": 19,
+          "text": "sesenta"
+        },
+        {
+          "index": 20,
+          "text": "y"
+        },
+        {
+          "index": 21,
+          "text": "me"
+        },
+        {
+          "index": 22,
+          "text": "dejó"
+        },
+        {
+          "index": 23,
+          "text": "la"
+        },
+        {
+          "index": 24,
+          "text": "casa",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "Nunca"
+        },
+        {
+          "index": 26,
+          "text": "hicimos"
+        },
+        {
+          "index": 27,
+          "text": "papeles",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Éramos"
+        },
+        {
+          "index": 29,
+          "text": "familia",
+          "trailingPunct": "»."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Andrea took a deep breath and returned to the courtroom. She knew the case was no longer about a wall, but about something more delicate: a promise between brothers that the law didn't recognize.",
+      "targetText": "Andrea respiró hondo y volvió a la sala. Sabía que el caso ya no trataba de un muro, sino de algo más delicado: una promesa entre hermanos que el derecho no reconocía.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Andrea"
+        },
+        {
+          "index": 1,
+          "text": "respiró"
+        },
+        {
+          "index": 2,
+          "text": "hondo"
+        },
+        {
+          "index": 3,
+          "text": "y"
+        },
+        {
+          "index": 4,
+          "text": "volvió"
+        },
+        {
+          "index": 5,
+          "text": "a"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "sala",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Sabía"
+        },
+        {
+          "index": 9,
+          "text": "que"
+        },
+        {
+          "index": 10,
+          "text": "el"
+        },
+        {
+          "index": 11,
+          "text": "caso"
+        },
+        {
+          "index": 12,
+          "text": "ya"
+        },
+        {
+          "index": 13,
+          "text": "no"
+        },
+        {
+          "index": 14,
+          "text": "trataba"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "un"
+        },
+        {
+          "index": 17,
+          "text": "muro",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "sino"
+        },
+        {
+          "index": 19,
+          "text": "de"
+        },
+        {
+          "index": 20,
+          "text": "algo"
+        },
+        {
+          "index": 21,
+          "text": "más"
+        },
+        {
+          "index": 22,
+          "text": "delicado",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 23,
+          "text": "una"
+        },
+        {
+          "index": 24,
+          "text": "promesa"
+        },
+        {
+          "index": 25,
+          "text": "entre"
+        },
+        {
+          "index": 26,
+          "text": "hermanos"
+        },
+        {
+          "index": 27,
+          "text": "que"
+        },
+        {
+          "index": 28,
+          "text": "el"
+        },
+        {
+          "index": 29,
+          "text": "derecho"
+        },
+        {
+          "index": 30,
+          "text": "no"
+        },
+        {
+          "index": 31,
+          "text": "reconocía",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Andrea decided to change strategy. She would no longer argue the boundary; she would ask the judge to consider continuous possession for over fifty years as sufficient title.",
+      "targetText": "Andrea decidió cambiar de estrategia. Ya no discutiría el límite del terreno; pediría al juez que considerara la posesión continuada durante más de cincuenta años como título suficiente.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Andrea"
+        },
+        {
+          "index": 1,
+          "text": "decidió"
+        },
+        {
+          "index": 2,
+          "text": "cambiar"
+        },
+        {
+          "index": 3,
+          "text": "de"
+        },
+        {
+          "index": 4,
+          "text": "estrategia",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Ya"
+        },
+        {
+          "index": 6,
+          "text": "no"
+        },
+        {
+          "index": 7,
+          "text": "discutiría"
+        },
+        {
+          "index": 8,
+          "text": "el"
+        },
+        {
+          "index": 9,
+          "text": "límite"
+        },
+        {
+          "index": 10,
+          "text": "del"
+        },
+        {
+          "index": 11,
+          "text": "terreno",
+          "trailingPunct": ";"
+        },
+        {
+          "index": 12,
+          "text": "pediría"
+        },
+        {
+          "index": 13,
+          "text": "al"
+        },
+        {
+          "index": 14,
+          "text": "juez"
+        },
+        {
+          "index": 15,
+          "text": "que"
+        },
+        {
+          "index": 16,
+          "text": "considerara"
+        },
+        {
+          "index": 17,
+          "text": "la"
+        },
+        {
+          "index": 18,
+          "text": "posesión"
+        },
+        {
+          "index": 19,
+          "text": "continuada"
+        },
+        {
+          "index": 20,
+          "text": "durante"
+        },
+        {
+          "index": 21,
+          "text": "más"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "cincuenta"
+        },
+        {
+          "index": 24,
+          "text": "años"
+        },
+        {
+          "index": 25,
+          "text": "como"
+        },
+        {
+          "index": 26,
+          "text": "título"
+        },
+        {
+          "index": 27,
+          "text": "suficiente",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "The judge listened to the arguments, adjusted his glasses, and remained silent for a minute that felt like an hour to Andrea.",
+      "targetText": "El juez escuchó los argumentos, ajustó las gafas y guardó silencio durante un minuto que a Andrea le pareció una hora.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "El"
+        },
+        {
+          "index": 1,
+          "text": "juez"
+        },
+        {
+          "index": 2,
+          "text": "escuchó"
+        },
+        {
+          "index": 3,
+          "text": "los"
+        },
+        {
+          "index": 4,
+          "text": "argumentos",
+          "trailingPunct": ","
+        },
+        {
+          "index": 5,
+          "text": "ajustó"
+        },
+        {
+          "index": 6,
+          "text": "las"
+        },
+        {
+          "index": 7,
+          "text": "gafas"
+        },
+        {
+          "index": 8,
+          "text": "y"
+        },
+        {
+          "index": 9,
+          "text": "guardó"
+        },
+        {
+          "index": 10,
+          "text": "silencio"
+        },
+        {
+          "index": 11,
+          "text": "durante"
+        },
+        {
+          "index": 12,
+          "text": "un"
+        },
+        {
+          "index": 13,
+          "text": "minuto"
+        },
+        {
+          "index": 14,
+          "text": "que"
+        },
+        {
+          "index": 15,
+          "text": "a"
+        },
+        {
+          "index": 16,
+          "text": "Andrea"
+        },
+        {
+          "index": 17,
+          "text": "le"
+        },
+        {
+          "index": 18,
+          "text": "pareció"
+        },
+        {
+          "index": 19,
+          "text": "una"
+        },
+        {
+          "index": 20,
+          "text": "hora",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "In the end, the judge issued a ruling that surprised both sides: he recognized Don Emilio's right but ordered him to pay a symbolic compensation to the plaintiff for the lack of documentation.",
+      "targetText": "Al final, el juez dictó un fallo que sorprendió a ambos lados: reconoció el derecho de don Emilio, pero le ordenó pagar una indemnización simbólica al demandante por la falta de documentación.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Al"
+        },
+        {
+          "index": 1,
+          "text": "final",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "el"
+        },
+        {
+          "index": 3,
+          "text": "juez"
+        },
+        {
+          "index": 4,
+          "text": "dictó"
+        },
+        {
+          "index": 5,
+          "text": "un"
+        },
+        {
+          "index": 6,
+          "text": "fallo",
+          "gloss": "ruling / verdict"
+        },
+        {
+          "index": 7,
+          "text": "que"
+        },
+        {
+          "index": 8,
+          "text": "sorprendió"
+        },
+        {
+          "index": 9,
+          "text": "a"
+        },
+        {
+          "index": 10,
+          "text": "ambos"
+        },
+        {
+          "index": 11,
+          "text": "lados",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 12,
+          "text": "reconoció"
+        },
+        {
+          "index": 13,
+          "text": "el"
+        },
+        {
+          "index": 14,
+          "text": "derecho"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "don"
+        },
+        {
+          "index": 17,
+          "text": "Emilio",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "pero"
+        },
+        {
+          "index": 19,
+          "text": "le"
+        },
+        {
+          "index": 20,
+          "text": "ordenó"
+        },
+        {
+          "index": 21,
+          "text": "pagar"
+        },
+        {
+          "index": 22,
+          "text": "una"
+        },
+        {
+          "index": 23,
+          "text": "indemnización",
+          "gloss": "compensation"
+        },
+        {
+          "index": 24,
+          "text": "simbólica"
+        },
+        {
+          "index": 25,
+          "text": "al"
+        },
+        {
+          "index": 26,
+          "text": "demandante"
+        },
+        {
+          "index": 27,
+          "text": "por"
+        },
+        {
+          "index": 28,
+          "text": "la"
+        },
+        {
+          "index": 29,
+          "text": "falta"
+        },
+        {
+          "index": 30,
+          "text": "de"
+        },
+        {
+          "index": 31,
+          "text": "documentación",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 414,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-spanish/b2-stories/el-juicio"
+  },
+  "summary": "A minor property dispute in a small-town courtroom reveals a decades-old neighborhood secret during cross-examination that no one expected.",
+  "readingMinutes": 3,
+  "accents": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ü",
+    "ñ"
+  ]
+}

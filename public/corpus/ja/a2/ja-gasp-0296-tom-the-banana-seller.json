@@ -1,0 +1,1263 @@
+{
+  "id": "ja-gasp-0296-tom-the-banana-seller",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "バナナ売りのトム",
+  "sourceTitle": "Tom the banana seller",
+  "summary": "Tom carries a tray of ripe bananas.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Tom carries a tray of ripe bananas.",
+      "targetText": "トムが食べごろのバナナをのせた箱を運んできました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "トム"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "食べごろ"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "バナナ"
+        },
+        {
+          "index": 5,
+          "text": "を"
+        },
+        {
+          "index": 6,
+          "text": "の"
+        },
+        {
+          "index": 7,
+          "text": "せ"
+        },
+        {
+          "index": 8,
+          "text": "た"
+        },
+        {
+          "index": 9,
+          "text": "箱"
+        },
+        {
+          "index": 10,
+          "text": "を"
+        },
+        {
+          "index": 11,
+          "text": "運"
+        },
+        {
+          "index": 12,
+          "text": "ん"
+        },
+        {
+          "index": 13,
+          "text": "でき"
+        },
+        {
+          "index": 14,
+          "text": "ま"
+        },
+        {
+          "index": 15,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Tom goes to the market to sell bananas.",
+      "targetText": "トムはバナナを売りに市場へやってきたのです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "トム"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "バナナ"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "売り"
+        },
+        {
+          "index": 5,
+          "text": "に"
+        },
+        {
+          "index": 6,
+          "text": "市場"
+        },
+        {
+          "index": 7,
+          "text": "へ"
+        },
+        {
+          "index": 8,
+          "text": "や"
+        },
+        {
+          "index": 9,
+          "text": "って"
+        },
+        {
+          "index": 10,
+          "text": "きた"
+        },
+        {
+          "index": 11,
+          "text": "の"
+        },
+        {
+          "index": 12,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "People at the market are buying fruit.",
+      "targetText": "その市場にいる人びとは、果物を買っています。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "その"
+        },
+        {
+          "index": 1,
+          "text": "市場"
+        },
+        {
+          "index": 2,
+          "text": "に"
+        },
+        {
+          "index": 3,
+          "text": "いる"
+        },
+        {
+          "index": 4,
+          "text": "人びと"
+        },
+        {
+          "index": 5,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 6,
+          "text": "果物"
+        },
+        {
+          "index": 7,
+          "text": "を"
+        },
+        {
+          "index": 8,
+          "text": "買"
+        },
+        {
+          "index": 9,
+          "text": "って"
+        },
+        {
+          "index": 10,
+          "text": "い"
+        },
+        {
+          "index": 11,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "But no one is buying Tom's bananas. They prefer to buy fruit from women.",
+      "targetText": "しかし、だれもトムのバナナを買ってくれません。みんな、女の人から果物を買いたいようです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "しかし",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 1,
+          "text": "だれ"
+        },
+        {
+          "index": 2,
+          "text": "も"
+        },
+        {
+          "index": 3,
+          "text": "トム"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "バナナ"
+        },
+        {
+          "index": 6,
+          "text": "を"
+        },
+        {
+          "index": 7,
+          "text": "買"
+        },
+        {
+          "index": 8,
+          "text": "って"
+        },
+        {
+          "index": 9,
+          "text": "く"
+        },
+        {
+          "index": 10,
+          "text": "れ"
+        },
+        {
+          "index": 11,
+          "text": "ま"
+        },
+        {
+          "index": 12,
+          "text": "せん",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 13,
+          "text": "みんな",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "女"
+        },
+        {
+          "index": 15,
+          "text": "の"
+        },
+        {
+          "index": 16,
+          "text": "人"
+        },
+        {
+          "index": 17,
+          "text": "から"
+        },
+        {
+          "index": 18,
+          "text": "果物"
+        },
+        {
+          "index": 19,
+          "text": "を"
+        },
+        {
+          "index": 20,
+          "text": "買い"
+        },
+        {
+          "index": 21,
+          "text": "たいよう"
+        },
+        {
+          "index": 22,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "\"In our community, only women sell fruit,\" people say. \"What kind of a man is this?\" people ask.",
+      "targetText": "人びとは言いました。「わたしたちの町では、女の人だけが果物を売っているのさ。」そして「この男は何をしにきたのだ？」と尋ねました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "人びと"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "言"
+        },
+        {
+          "index": 3,
+          "text": "いま"
+        },
+        {
+          "index": 4,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 5,
+          "text": "わたし",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 6,
+          "text": "たち"
+        },
+        {
+          "index": 7,
+          "text": "の"
+        },
+        {
+          "index": 8,
+          "text": "町"
+        },
+        {
+          "index": 9,
+          "text": "では",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 10,
+          "text": "女"
+        },
+        {
+          "index": 11,
+          "text": "の"
+        },
+        {
+          "index": 12,
+          "text": "人"
+        },
+        {
+          "index": 13,
+          "text": "だけ"
+        },
+        {
+          "index": 14,
+          "text": "が"
+        },
+        {
+          "index": 15,
+          "text": "果物"
+        },
+        {
+          "index": 16,
+          "text": "を"
+        },
+        {
+          "index": 17,
+          "text": "売"
+        },
+        {
+          "index": 18,
+          "text": "って"
+        },
+        {
+          "index": 19,
+          "text": "いる"
+        },
+        {
+          "index": 20,
+          "text": "の"
+        },
+        {
+          "index": 21,
+          "text": "さ",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 22,
+          "text": "そして"
+        },
+        {
+          "index": 23,
+          "text": "この",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 24,
+          "text": "男"
+        },
+        {
+          "index": 25,
+          "text": "は"
+        },
+        {
+          "index": 26,
+          "text": "何"
+        },
+        {
+          "index": 27,
+          "text": "を"
+        },
+        {
+          "index": 28,
+          "text": "し"
+        },
+        {
+          "index": 29,
+          "text": "に"
+        },
+        {
+          "index": 30,
+          "text": "きた"
+        },
+        {
+          "index": 31,
+          "text": "の"
+        },
+        {
+          "index": 32,
+          "text": "だ",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 33,
+          "text": "と"
+        },
+        {
+          "index": 34,
+          "text": "尋"
+        },
+        {
+          "index": 35,
+          "text": "ね"
+        },
+        {
+          "index": 36,
+          "text": "ま"
+        },
+        {
+          "index": 37,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "But Tom does not give up. He calls, \"Buy my bananas! Buy my sweet ripe bananas!\"",
+      "targetText": "しかし、トムはあきらめません。「バナナはいりませんか！ぜひ、甘くて美味しいうちのバナナを買ってください！」と呼び込みをします。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "しかし",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 1,
+          "text": "トム"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "あきらめ"
+        },
+        {
+          "index": 4,
+          "text": "ま"
+        },
+        {
+          "index": 5,
+          "text": "せん",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 6,
+          "text": "バナナ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 7,
+          "text": "はい"
+        },
+        {
+          "index": 8,
+          "text": "り"
+        },
+        {
+          "index": 9,
+          "text": "ま"
+        },
+        {
+          "index": 10,
+          "text": "せん"
+        },
+        {
+          "index": 11,
+          "text": "か",
+          "trailingPunct": "！"
+        },
+        {
+          "index": 12,
+          "text": "ぜひ",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 13,
+          "text": "甘"
+        },
+        {
+          "index": 14,
+          "text": "く"
+        },
+        {
+          "index": 15,
+          "text": "て"
+        },
+        {
+          "index": 16,
+          "text": "美味しい"
+        },
+        {
+          "index": 17,
+          "text": "うち"
+        },
+        {
+          "index": 18,
+          "text": "の"
+        },
+        {
+          "index": 19,
+          "text": "バナナ"
+        },
+        {
+          "index": 20,
+          "text": "を"
+        },
+        {
+          "index": 21,
+          "text": "買"
+        },
+        {
+          "index": 22,
+          "text": "って"
+        },
+        {
+          "index": 23,
+          "text": "くだ"
+        },
+        {
+          "index": 24,
+          "text": "さい",
+          "trailingPunct": "！」"
+        },
+        {
+          "index": 25,
+          "text": "と"
+        },
+        {
+          "index": 26,
+          "text": "呼"
+        },
+        {
+          "index": 27,
+          "text": "び"
+        },
+        {
+          "index": 28,
+          "text": "込み"
+        },
+        {
+          "index": 29,
+          "text": "を"
+        },
+        {
+          "index": 30,
+          "text": "し"
+        },
+        {
+          "index": 31,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "One woman picks up a bunch of bananas from the tray. She looks at the bananas carefully.",
+      "targetText": "一人の女性がトムのお皿から一房のバナナを手にとりました。彼女はじっとバナナを見ています。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "一人"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "女性"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "トム"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "お"
+        },
+        {
+          "index": 7,
+          "text": "皿"
+        },
+        {
+          "index": 8,
+          "text": "から"
+        },
+        {
+          "index": 9,
+          "text": "一"
+        },
+        {
+          "index": 10,
+          "text": "房"
+        },
+        {
+          "index": 11,
+          "text": "の"
+        },
+        {
+          "index": 12,
+          "text": "バナナ"
+        },
+        {
+          "index": 13,
+          "text": "を"
+        },
+        {
+          "index": 14,
+          "text": "手"
+        },
+        {
+          "index": 15,
+          "text": "にとり"
+        },
+        {
+          "index": 16,
+          "text": "ま"
+        },
+        {
+          "index": 17,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 18,
+          "text": "彼女"
+        },
+        {
+          "index": 19,
+          "text": "は"
+        },
+        {
+          "index": 20,
+          "text": "じっと"
+        },
+        {
+          "index": 21,
+          "text": "バナナ"
+        },
+        {
+          "index": 22,
+          "text": "を"
+        },
+        {
+          "index": 23,
+          "text": "見"
+        },
+        {
+          "index": 24,
+          "text": "てい"
+        },
+        {
+          "index": 25,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The woman buys the bananas.",
+      "targetText": "その女性はトムのバナナを買ってくれました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "その"
+        },
+        {
+          "index": 1,
+          "text": "女性"
+        },
+        {
+          "index": 2,
+          "text": "は"
+        },
+        {
+          "index": 3,
+          "text": "トム"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "バナナ"
+        },
+        {
+          "index": 6,
+          "text": "を"
+        },
+        {
+          "index": 7,
+          "text": "買"
+        },
+        {
+          "index": 8,
+          "text": "って"
+        },
+        {
+          "index": 9,
+          "text": "く"
+        },
+        {
+          "index": 10,
+          "text": "れ"
+        },
+        {
+          "index": 11,
+          "text": "ま"
+        },
+        {
+          "index": 12,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "More people come to the stall. They buy Tom's bananas and eat them.",
+      "targetText": "たくさんの人々がトムのお店に集まってきました。彼らは、トムのバナナを買って食べました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "たくさん"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "人々"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "トム"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "お"
+        },
+        {
+          "index": 7,
+          "text": "店"
+        },
+        {
+          "index": 8,
+          "text": "に"
+        },
+        {
+          "index": 9,
+          "text": "集"
+        },
+        {
+          "index": 10,
+          "text": "ま"
+        },
+        {
+          "index": 11,
+          "text": "って"
+        },
+        {
+          "index": 12,
+          "text": "き"
+        },
+        {
+          "index": 13,
+          "text": "ま"
+        },
+        {
+          "index": 14,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 15,
+          "text": "彼ら"
+        },
+        {
+          "index": 16,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 17,
+          "text": "トム"
+        },
+        {
+          "index": 18,
+          "text": "の"
+        },
+        {
+          "index": 19,
+          "text": "バナナ"
+        },
+        {
+          "index": 20,
+          "text": "を"
+        },
+        {
+          "index": 21,
+          "text": "買"
+        },
+        {
+          "index": 22,
+          "text": "って"
+        },
+        {
+          "index": 23,
+          "text": "食"
+        },
+        {
+          "index": 24,
+          "text": "べ"
+        },
+        {
+          "index": 25,
+          "text": "ま"
+        },
+        {
+          "index": 26,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Soon, the tray is empty. Tom counts the money he earned.",
+      "targetText": "すぐにトムのお皿は空っぽになりました。トムはバナナを売って得たお金を数えました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "すぐ"
+        },
+        {
+          "index": 1,
+          "text": "に"
+        },
+        {
+          "index": 2,
+          "text": "トム"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "お"
+        },
+        {
+          "index": 5,
+          "text": "皿"
+        },
+        {
+          "index": 6,
+          "text": "は"
+        },
+        {
+          "index": 7,
+          "text": "空っぽ"
+        },
+        {
+          "index": 8,
+          "text": "に"
+        },
+        {
+          "index": 9,
+          "text": "なり"
+        },
+        {
+          "index": 10,
+          "text": "ま"
+        },
+        {
+          "index": 11,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 12,
+          "text": "トム"
+        },
+        {
+          "index": 13,
+          "text": "は"
+        },
+        {
+          "index": 14,
+          "text": "バナナ"
+        },
+        {
+          "index": 15,
+          "text": "を"
+        },
+        {
+          "index": 16,
+          "text": "売"
+        },
+        {
+          "index": 17,
+          "text": "って"
+        },
+        {
+          "index": 18,
+          "text": "得"
+        },
+        {
+          "index": 19,
+          "text": "た"
+        },
+        {
+          "index": 20,
+          "text": "お金"
+        },
+        {
+          "index": 21,
+          "text": "を"
+        },
+        {
+          "index": 22,
+          "text": "数"
+        },
+        {
+          "index": 23,
+          "text": "え"
+        },
+        {
+          "index": 24,
+          "text": "ま"
+        },
+        {
+          "index": 25,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Then Tom buys soap, sugar, and bread. He puts the things in his tray.",
+      "targetText": "それからトムは、石鹸と、砂糖と、パンを買いました。彼は、買ったものをお皿に入れました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "それから"
+        },
+        {
+          "index": 1,
+          "text": "トム"
+        },
+        {
+          "index": 2,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 3,
+          "text": "石鹸"
+        },
+        {
+          "index": 4,
+          "text": "と",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 5,
+          "text": "砂糖"
+        },
+        {
+          "index": 6,
+          "text": "と",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 7,
+          "text": "パン"
+        },
+        {
+          "index": 8,
+          "text": "を"
+        },
+        {
+          "index": 9,
+          "text": "買い"
+        },
+        {
+          "index": 10,
+          "text": "ま"
+        },
+        {
+          "index": 11,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 12,
+          "text": "彼"
+        },
+        {
+          "index": 13,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "買った"
+        },
+        {
+          "index": 15,
+          "text": "もの"
+        },
+        {
+          "index": 16,
+          "text": "を"
+        },
+        {
+          "index": 17,
+          "text": "お"
+        },
+        {
+          "index": 18,
+          "text": "皿"
+        },
+        {
+          "index": 19,
+          "text": "に"
+        },
+        {
+          "index": 20,
+          "text": "入れ"
+        },
+        {
+          "index": 21,
+          "text": "ま"
+        },
+        {
+          "index": 22,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Tom balances the tray on his head and goes home.",
+      "targetText": "トムは、そのお皿を頭にのせて、落とさないようにバランスを取りながら、家に帰っていきました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "トム"
+        },
+        {
+          "index": 1,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "その"
+        },
+        {
+          "index": 3,
+          "text": "お"
+        },
+        {
+          "index": 4,
+          "text": "皿"
+        },
+        {
+          "index": 5,
+          "text": "を"
+        },
+        {
+          "index": 6,
+          "text": "頭"
+        },
+        {
+          "index": 7,
+          "text": "に"
+        },
+        {
+          "index": 8,
+          "text": "の"
+        },
+        {
+          "index": 9,
+          "text": "せ"
+        },
+        {
+          "index": 10,
+          "text": "て",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 11,
+          "text": "落"
+        },
+        {
+          "index": 12,
+          "text": "と"
+        },
+        {
+          "index": 13,
+          "text": "さ"
+        },
+        {
+          "index": 14,
+          "text": "ない"
+        },
+        {
+          "index": 15,
+          "text": "よう"
+        },
+        {
+          "index": 16,
+          "text": "に"
+        },
+        {
+          "index": 17,
+          "text": "バランス"
+        },
+        {
+          "index": 18,
+          "text": "を"
+        },
+        {
+          "index": 19,
+          "text": "取り"
+        },
+        {
+          "index": 20,
+          "text": "ながら",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 21,
+          "text": "家"
+        },
+        {
+          "index": 22,
+          "text": "に"
+        },
+        {
+          "index": 23,
+          "text": "帰"
+        },
+        {
+          "index": 24,
+          "text": "って"
+        },
+        {
+          "index": 25,
+          "text": "いき"
+        },
+        {
+          "index": 26,
+          "text": "ま"
+        },
+        {
+          "index": 27,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 277,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

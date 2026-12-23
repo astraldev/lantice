@@ -1,0 +1,571 @@
+{
+  "id": "de-der-baecker-an-der-ecke",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Der Bäcker an der Ecke",
+  "sourceTitle": "Der Bäcker an der Ecke",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "After work, Tim stands outside the quaint corner bakery. Inside, it smells of warm bread and sweet cinnamon, a scent that awakens the senses.",
+      "targetText": "Tim steht nach der Arbeit vor der kleinen Bäckerei an der Ecke. Drinnen riecht es nach warmem Brot und süßem Zimt, ein Duft, der die Sinne weckt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tim"
+        },
+        {
+          "index": 1,
+          "text": "steht"
+        },
+        {
+          "index": 2,
+          "text": "nach"
+        },
+        {
+          "index": 3,
+          "text": "der"
+        },
+        {
+          "index": 4,
+          "text": "Arbeit"
+        },
+        {
+          "index": 5,
+          "text": "vor"
+        },
+        {
+          "index": 6,
+          "text": "der"
+        },
+        {
+          "index": 7,
+          "text": "kleinen"
+        },
+        {
+          "index": 8,
+          "text": "Bäckerei",
+          "gloss": "bakery"
+        },
+        {
+          "index": 9,
+          "text": "an"
+        },
+        {
+          "index": 10,
+          "text": "der"
+        },
+        {
+          "index": 11,
+          "text": "Ecke",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Drinnen"
+        },
+        {
+          "index": 13,
+          "text": "riecht"
+        },
+        {
+          "index": 14,
+          "text": "es"
+        },
+        {
+          "index": 15,
+          "text": "nach"
+        },
+        {
+          "index": 16,
+          "text": "warmem"
+        },
+        {
+          "index": 17,
+          "text": "Brot"
+        },
+        {
+          "index": 18,
+          "text": "und"
+        },
+        {
+          "index": 19,
+          "text": "süßem"
+        },
+        {
+          "index": 20,
+          "text": "Zimt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 21,
+          "text": "ein"
+        },
+        {
+          "index": 22,
+          "text": "Duft",
+          "trailingPunct": ","
+        },
+        {
+          "index": 23,
+          "text": "der"
+        },
+        {
+          "index": 24,
+          "text": "die"
+        },
+        {
+          "index": 25,
+          "text": "Sinne"
+        },
+        {
+          "index": 26,
+          "text": "weckt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The assistant smiles and asks with a friendly \"Guten Tag\" if he wants his usual two rolls.",
+      "targetText": "Die Verkäuferin lächelt und fragt mit einem freundlichen „Guten Tag“, ob er wie immer zwei Brötchen möchte.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Verkäuferin",
+          "gloss": "sales assistant (female)"
+        },
+        {
+          "index": 2,
+          "text": "lächelt"
+        },
+        {
+          "index": 3,
+          "text": "und"
+        },
+        {
+          "index": 4,
+          "text": "fragt"
+        },
+        {
+          "index": 5,
+          "text": "mit"
+        },
+        {
+          "index": 6,
+          "text": "einem"
+        },
+        {
+          "index": 7,
+          "text": "freundlichen"
+        },
+        {
+          "index": 8,
+          "text": "Guten",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 9,
+          "text": "Tag",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 10,
+          "text": "ob"
+        },
+        {
+          "index": 11,
+          "text": "er"
+        },
+        {
+          "index": 12,
+          "text": "wie"
+        },
+        {
+          "index": 13,
+          "text": "immer"
+        },
+        {
+          "index": 14,
+          "text": "zwei"
+        },
+        {
+          "index": 15,
+          "text": "Brötchen",
+          "gloss": "bread rolls; buns"
+        },
+        {
+          "index": 16,
+          "text": "möchte",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Tim nods, points at a dark rye loaf, and slowly says, \"Another half loaf, please.\"",
+      "targetText": "Tim nickt, zeigt auf ein dunkles Roggenbrot und sagt langsam: „Noch ein halbes, bitte.“",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tim"
+        },
+        {
+          "index": 1,
+          "text": "nickt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "zeigt"
+        },
+        {
+          "index": 3,
+          "text": "auf"
+        },
+        {
+          "index": 4,
+          "text": "ein"
+        },
+        {
+          "index": 5,
+          "text": "dunkles"
+        },
+        {
+          "index": 6,
+          "text": "Roggenbrot",
+          "gloss": "rye bread"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "sagt"
+        },
+        {
+          "index": 9,
+          "text": "langsam",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 10,
+          "text": "Noch",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 11,
+          "text": "ein"
+        },
+        {
+          "index": 12,
+          "text": "halbes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "bitte",
+          "trailingPunct": ".“"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "He pays by card and puts the bag in his backpack.",
+      "targetText": "Er zahlt mit Karte und steckt die Tüte in seinen Rucksack.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Er"
+        },
+        {
+          "index": 1,
+          "text": "zahlt"
+        },
+        {
+          "index": 2,
+          "text": "mit"
+        },
+        {
+          "index": 3,
+          "text": "Karte"
+        },
+        {
+          "index": 4,
+          "text": "und"
+        },
+        {
+          "index": 5,
+          "text": "steckt"
+        },
+        {
+          "index": 6,
+          "text": "die"
+        },
+        {
+          "index": 7,
+          "text": "Tüte",
+          "gloss": "(paper) bag"
+        },
+        {
+          "index": 8,
+          "text": "in"
+        },
+        {
+          "index": 9,
+          "text": "seinen"
+        },
+        {
+          "index": 10,
+          "text": "Rucksack",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Outside the door, Tim deliberately smells the warm crust once more.",
+      "targetText": "Vor der Tür riecht Tim noch einmal bewusst an der warmen Kruste.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Vor"
+        },
+        {
+          "index": 1,
+          "text": "der"
+        },
+        {
+          "index": 2,
+          "text": "Tür"
+        },
+        {
+          "index": 3,
+          "text": "riecht"
+        },
+        {
+          "index": 4,
+          "text": "Tim"
+        },
+        {
+          "index": 5,
+          "text": "noch"
+        },
+        {
+          "index": 6,
+          "text": "einmal"
+        },
+        {
+          "index": 7,
+          "text": "bewusst",
+          "gloss": "deliberately; on purpose"
+        },
+        {
+          "index": 8,
+          "text": "an"
+        },
+        {
+          "index": 9,
+          "text": "der"
+        },
+        {
+          "index": 10,
+          "text": "warmen"
+        },
+        {
+          "index": 11,
+          "text": "Kruste",
+          "trailingPunct": ".",
+          "gloss": "crust"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The saleswoman waves to him and wishes him a pleasant evening.",
+      "targetText": "Die Verkäuferin winkt ihm zu und wünscht ihm einen schönen Abend.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Die"
+        },
+        {
+          "index": 1,
+          "text": "Verkäuferin",
+          "gloss": "sales assistant (female)"
+        },
+        {
+          "index": 2,
+          "text": "winkt"
+        },
+        {
+          "index": 3,
+          "text": "ihm"
+        },
+        {
+          "index": 4,
+          "text": "zu"
+        },
+        {
+          "index": 5,
+          "text": "und"
+        },
+        {
+          "index": 6,
+          "text": "wünscht"
+        },
+        {
+          "index": 7,
+          "text": "ihm"
+        },
+        {
+          "index": 8,
+          "text": "einen"
+        },
+        {
+          "index": 9,
+          "text": "schönen"
+        },
+        {
+          "index": 10,
+          "text": "Abend",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Outside, a pigeon nearly flutters against his shoe, but he chuckles softly and heads home, where the kitchen soon smells of fresh bread.",
+      "targetText": "Draußen flattert eine Taube fast gegen seinen Schuh, aber er lacht leise und geht nach Hause, wo die Küche bald nach frischem Brot duftet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Draußen"
+        },
+        {
+          "index": 1,
+          "text": "flattert"
+        },
+        {
+          "index": 2,
+          "text": "eine"
+        },
+        {
+          "index": 3,
+          "text": "Taube"
+        },
+        {
+          "index": 4,
+          "text": "fast"
+        },
+        {
+          "index": 5,
+          "text": "gegen"
+        },
+        {
+          "index": 6,
+          "text": "seinen"
+        },
+        {
+          "index": 7,
+          "text": "Schuh",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "aber"
+        },
+        {
+          "index": 9,
+          "text": "er"
+        },
+        {
+          "index": 10,
+          "text": "lacht"
+        },
+        {
+          "index": 11,
+          "text": "leise"
+        },
+        {
+          "index": 12,
+          "text": "und"
+        },
+        {
+          "index": 13,
+          "text": "geht"
+        },
+        {
+          "index": 14,
+          "text": "nach"
+        },
+        {
+          "index": 15,
+          "text": "Hause",
+          "trailingPunct": ","
+        },
+        {
+          "index": 16,
+          "text": "wo"
+        },
+        {
+          "index": 17,
+          "text": "die"
+        },
+        {
+          "index": 18,
+          "text": "Küche"
+        },
+        {
+          "index": 19,
+          "text": "bald"
+        },
+        {
+          "index": 20,
+          "text": "nach"
+        },
+        {
+          "index": 21,
+          "text": "frischem"
+        },
+        {
+          "index": 22,
+          "text": "Brot"
+        },
+        {
+          "index": 23,
+          "text": "duftet",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 116,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a2-stories/der-baecker-an-der-ecke"
+  },
+  "summary": "Tim steht in der Schlange für warme Brötchen, erkennt ein Roggenbrot am Geruch und verlässt die Bäckerei mit Krümeln auf dem Schal und besserem Deutsch.",
+  "readingMinutes": 1,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

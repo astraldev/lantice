@@ -1,0 +1,1152 @@
+{
+  "id": "ar-gasp-0141-chicken-and-millipede",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B1",
+  "title": "الدجاجة والدودة",
+  "sourceTitle": "Chicken and Millipede",
+  "summary": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
+  "readingMinutes": 2,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
+      "targetText": "كانت الدجاجة والدودة أصدقاء، لكنهم كانوا يتنافسون دائماً مع بعضهما البعض. في يوم من الأيام، قرروا لعب كرة القدم لمعرفة من هو أفضل لاعب.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كانت"
+        },
+        {
+          "index": 1,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 2,
+          "text": "والدودة"
+        },
+        {
+          "index": 3,
+          "text": "أصدقاء",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "لكنهم"
+        },
+        {
+          "index": 5,
+          "text": "كانوا"
+        },
+        {
+          "index": 6,
+          "text": "يتنافسون"
+        },
+        {
+          "index": 7,
+          "text": "دائما",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 8,
+          "text": "مع"
+        },
+        {
+          "index": 9,
+          "text": "بعضهما"
+        },
+        {
+          "index": 10,
+          "text": "البعض",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "في"
+        },
+        {
+          "index": 12,
+          "text": "يوم"
+        },
+        {
+          "index": 13,
+          "text": "من"
+        },
+        {
+          "index": 14,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 15,
+          "text": "قرروا"
+        },
+        {
+          "index": 16,
+          "text": "لعب"
+        },
+        {
+          "index": 17,
+          "text": "كرة"
+        },
+        {
+          "index": 18,
+          "text": "القدم"
+        },
+        {
+          "index": 19,
+          "text": "لمعرفة"
+        },
+        {
+          "index": 20,
+          "text": "من"
+        },
+        {
+          "index": 21,
+          "text": "هو"
+        },
+        {
+          "index": 22,
+          "text": "أفضل"
+        },
+        {
+          "index": 23,
+          "text": "لاعب",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
+      "targetText": "ذهبوا إلى ملعب كرة القدم وبدأوا لعبتهم. كانت الدجاجة سريعة، ولكن كانت الدودة أسرع. كانت الدجاجة تركل بعيداً، ولكن الدودة كانت تركل أبعد من ذلك. فبدأت الدجاجة تشعر بالغضب.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ذهبوا"
+        },
+        {
+          "index": 1,
+          "text": "إلى"
+        },
+        {
+          "index": 2,
+          "text": "ملعب"
+        },
+        {
+          "index": 3,
+          "text": "كرة"
+        },
+        {
+          "index": 4,
+          "text": "القدم"
+        },
+        {
+          "index": 5,
+          "text": "وبدأوا"
+        },
+        {
+          "index": 6,
+          "text": "لعبتهم",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "كانت"
+        },
+        {
+          "index": 8,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 9,
+          "text": "سريعة",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 10,
+          "text": "ولكن"
+        },
+        {
+          "index": 11,
+          "text": "كانت"
+        },
+        {
+          "index": 12,
+          "text": "الدودة"
+        },
+        {
+          "index": 13,
+          "text": "أسرع",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "كانت"
+        },
+        {
+          "index": 15,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 16,
+          "text": "تركل"
+        },
+        {
+          "index": 17,
+          "text": "بعيدا",
+          "trailingPunct": "ً،"
+        },
+        {
+          "index": 18,
+          "text": "ولكن"
+        },
+        {
+          "index": 19,
+          "text": "الدودة"
+        },
+        {
+          "index": 20,
+          "text": "كانت"
+        },
+        {
+          "index": 21,
+          "text": "تركل"
+        },
+        {
+          "index": 22,
+          "text": "أبعد"
+        },
+        {
+          "index": 23,
+          "text": "من"
+        },
+        {
+          "index": 24,
+          "text": "ذلك",
+          "trailingPunct": "."
+        },
+        {
+          "index": 25,
+          "text": "فبدأت"
+        },
+        {
+          "index": 26,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 27,
+          "text": "تشعر"
+        },
+        {
+          "index": 28,
+          "text": "بالغضب",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken's turn to defend the goal.",
+      "targetText": "بعد ذلك قرروا لعب ركلات الترجيح. في المرة الأولى كانت الدودة هي حارس المرمى. فسجلت الدجاجة هدفاً واحداً فقط. ثم جاء دور الدجاجة لتكون هي حارس المرمى.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بعد"
+        },
+        {
+          "index": 1,
+          "text": "ذلك"
+        },
+        {
+          "index": 2,
+          "text": "قرروا"
+        },
+        {
+          "index": 3,
+          "text": "لعب"
+        },
+        {
+          "index": 4,
+          "text": "ركلات"
+        },
+        {
+          "index": 5,
+          "text": "الترجيح",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "في"
+        },
+        {
+          "index": 7,
+          "text": "المرة"
+        },
+        {
+          "index": 8,
+          "text": "الأولى"
+        },
+        {
+          "index": 9,
+          "text": "كانت"
+        },
+        {
+          "index": 10,
+          "text": "الدودة"
+        },
+        {
+          "index": 11,
+          "text": "هي"
+        },
+        {
+          "index": 12,
+          "text": "حارس"
+        },
+        {
+          "index": 13,
+          "text": "المرمى",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "فسجلت"
+        },
+        {
+          "index": 15,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 16,
+          "text": "هدفا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 17,
+          "text": "واحدا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 18,
+          "text": "فقط",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "ثم"
+        },
+        {
+          "index": 20,
+          "text": "جاء"
+        },
+        {
+          "index": 21,
+          "text": "دور"
+        },
+        {
+          "index": 22,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 23,
+          "text": "لتكون"
+        },
+        {
+          "index": 24,
+          "text": "هي"
+        },
+        {
+          "index": 25,
+          "text": "حارس"
+        },
+        {
+          "index": 26,
+          "text": "المرمى",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals.",
+      "targetText": "ركلت الدودة الكرة فسجلت هدفاً. ناورت الدودة بالكرة وسجلت هدفاً. سددت الدودة الكرة برأسها في المرمى وسجلت هدفاً. سجلت الدودة خمسة أهداف.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ركلت"
+        },
+        {
+          "index": 1,
+          "text": "الدودة"
+        },
+        {
+          "index": 2,
+          "text": "الكرة"
+        },
+        {
+          "index": 3,
+          "text": "فسجلت"
+        },
+        {
+          "index": 4,
+          "text": "هدفا",
+          "trailingPunct": "ً."
+        },
+        {
+          "index": 5,
+          "text": "ناورت"
+        },
+        {
+          "index": 6,
+          "text": "الدودة"
+        },
+        {
+          "index": 7,
+          "text": "بالكرة"
+        },
+        {
+          "index": 8,
+          "text": "وسجلت"
+        },
+        {
+          "index": 9,
+          "text": "هدفا",
+          "trailingPunct": "ً."
+        },
+        {
+          "index": 10,
+          "text": "سددت"
+        },
+        {
+          "index": 11,
+          "text": "الدودة"
+        },
+        {
+          "index": 12,
+          "text": "الكرة"
+        },
+        {
+          "index": 13,
+          "text": "برأسها"
+        },
+        {
+          "index": 14,
+          "text": "في"
+        },
+        {
+          "index": 15,
+          "text": "المرمى"
+        },
+        {
+          "index": 16,
+          "text": "وسجلت"
+        },
+        {
+          "index": 17,
+          "text": "هدفا",
+          "trailingPunct": "ً."
+        },
+        {
+          "index": 18,
+          "text": "سجلت"
+        },
+        {
+          "index": 19,
+          "text": "الدودة"
+        },
+        {
+          "index": 20,
+          "text": "خمسة"
+        },
+        {
+          "index": 21,
+          "text": "أهداف",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss.",
+      "targetText": "كانت الدجاجة غاضبة لأنها خسرت، حيث أنها لم تكن تتمتع بالروح الرياضية. ضحكت الدودة لأن صديقتها الدجاجة أثارت ضجة لخسارتها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كانت"
+        },
+        {
+          "index": 1,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 2,
+          "text": "غاضبة"
+        },
+        {
+          "index": 3,
+          "text": "لأنها"
+        },
+        {
+          "index": 4,
+          "text": "خسرت",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 5,
+          "text": "حيث"
+        },
+        {
+          "index": 6,
+          "text": "أنها"
+        },
+        {
+          "index": 7,
+          "text": "لم"
+        },
+        {
+          "index": 8,
+          "text": "تكن"
+        },
+        {
+          "index": 9,
+          "text": "تتمتع"
+        },
+        {
+          "index": 10,
+          "text": "بالروح"
+        },
+        {
+          "index": 11,
+          "text": "الرياضية",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "ضحكت"
+        },
+        {
+          "index": 13,
+          "text": "الدودة"
+        },
+        {
+          "index": 14,
+          "text": "لأن"
+        },
+        {
+          "index": 15,
+          "text": "صديقتها"
+        },
+        {
+          "index": 16,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 17,
+          "text": "أثارت"
+        },
+        {
+          "index": 18,
+          "text": "ضجة"
+        },
+        {
+          "index": 19,
+          "text": "لخسارتها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Chicken was so angry that she opened her beak wide and swallowed the millipede.",
+      "targetText": "كانت الدجاجة غاضبة لدرجة أنها فتحت منقارها واسعاً وابتلعت الدودة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كانت"
+        },
+        {
+          "index": 1,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 2,
+          "text": "غاضبة"
+        },
+        {
+          "index": 3,
+          "text": "لدرجة"
+        },
+        {
+          "index": 4,
+          "text": "أنها"
+        },
+        {
+          "index": 5,
+          "text": "فتحت"
+        },
+        {
+          "index": 6,
+          "text": "منقارها"
+        },
+        {
+          "index": 7,
+          "text": "واسعا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 8,
+          "text": "وابتلعت"
+        },
+        {
+          "index": 9,
+          "text": "الدودة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything. Mother Millipede was worried.",
+      "targetText": "بينما كانت الدجاجة تمشي في طريقها إلى المنزل، التقت بوالدة الدودة. سألت والدة الدودة الدجاجة: \"هل رأيت ابنتي؟\" لكن الدجاجة لم تقل أي شيء. كانت والدة الدودة قلقة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بينما"
+        },
+        {
+          "index": 1,
+          "text": "كانت"
+        },
+        {
+          "index": 2,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 3,
+          "text": "تمشي"
+        },
+        {
+          "index": 4,
+          "text": "في"
+        },
+        {
+          "index": 5,
+          "text": "طريقها"
+        },
+        {
+          "index": 6,
+          "text": "إلى"
+        },
+        {
+          "index": 7,
+          "text": "المنزل",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 8,
+          "text": "التقت"
+        },
+        {
+          "index": 9,
+          "text": "بوالدة"
+        },
+        {
+          "index": 10,
+          "text": "الدودة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "سألت"
+        },
+        {
+          "index": 12,
+          "text": "والدة"
+        },
+        {
+          "index": 13,
+          "text": "الدودة"
+        },
+        {
+          "index": 14,
+          "text": "الدجاجة",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 15,
+          "text": "هل",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 16,
+          "text": "رأيت"
+        },
+        {
+          "index": 17,
+          "text": "ابنتي",
+          "trailingPunct": "؟\""
+        },
+        {
+          "index": 18,
+          "text": "لكن"
+        },
+        {
+          "index": 19,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 20,
+          "text": "لم"
+        },
+        {
+          "index": 21,
+          "text": "تقل"
+        },
+        {
+          "index": 22,
+          "text": "أي"
+        },
+        {
+          "index": 23,
+          "text": "شيء",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "كانت"
+        },
+        {
+          "index": 25,
+          "text": "والدة"
+        },
+        {
+          "index": 26,
+          "text": "الدودة"
+        },
+        {
+          "index": 27,
+          "text": "قلقة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Then Mother Millipede heard a tiny voice. \"Help me mom!\" cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken.",
+      "targetText": "ثم سمعت والدة الدودة صوتا صغيراً يبكي: \"ساعديني يا أمي!\". نظرت والدة الدودة في جميع الأنحاء واستمعت بعناية، فوجدت الصوت يأتي من داخل الدجاجة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ثم"
+        },
+        {
+          "index": 1,
+          "text": "سمعت"
+        },
+        {
+          "index": 2,
+          "text": "والدة"
+        },
+        {
+          "index": 3,
+          "text": "الدودة"
+        },
+        {
+          "index": 4,
+          "text": "صوتا"
+        },
+        {
+          "index": 5,
+          "text": "صغيرا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 6,
+          "text": "يبكي",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 7,
+          "text": "ساعديني",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 8,
+          "text": "يا"
+        },
+        {
+          "index": 9,
+          "text": "أمي",
+          "trailingPunct": "!\"."
+        },
+        {
+          "index": 10,
+          "text": "نظرت"
+        },
+        {
+          "index": 11,
+          "text": "والدة"
+        },
+        {
+          "index": 12,
+          "text": "الدودة"
+        },
+        {
+          "index": 13,
+          "text": "في"
+        },
+        {
+          "index": 14,
+          "text": "جميع"
+        },
+        {
+          "index": 15,
+          "text": "الأنحاء"
+        },
+        {
+          "index": 16,
+          "text": "واستمعت"
+        },
+        {
+          "index": 17,
+          "text": "بعناية",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 18,
+          "text": "فوجدت"
+        },
+        {
+          "index": 19,
+          "text": "الصوت"
+        },
+        {
+          "index": 20,
+          "text": "يأتي"
+        },
+        {
+          "index": 21,
+          "text": "من"
+        },
+        {
+          "index": 22,
+          "text": "داخل"
+        },
+        {
+          "index": 23,
+          "text": "الدجاجة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.",
+      "targetText": "صاحت والدة الدودة \"استخدمي القوة الخاصة بك يا ابنتي!\". حيث يستطيع الديدان إخراج رائحة كريهة وطعم سيئ. بدأت الدجاجة تشعر بالمرض.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صاحت"
+        },
+        {
+          "index": 1,
+          "text": "والدة"
+        },
+        {
+          "index": 2,
+          "text": "الدودة"
+        },
+        {
+          "index": 3,
+          "text": "استخدمي",
+          "leadingPunct": "\""
+        },
+        {
+          "index": 4,
+          "text": "القوة"
+        },
+        {
+          "index": 5,
+          "text": "الخاصة"
+        },
+        {
+          "index": 6,
+          "text": "بك"
+        },
+        {
+          "index": 7,
+          "text": "يا"
+        },
+        {
+          "index": 8,
+          "text": "ابنتي",
+          "trailingPunct": "!\"."
+        },
+        {
+          "index": 9,
+          "text": "حيث"
+        },
+        {
+          "index": 10,
+          "text": "يستطيع"
+        },
+        {
+          "index": 11,
+          "text": "الديدان"
+        },
+        {
+          "index": 12,
+          "text": "إخراج"
+        },
+        {
+          "index": 13,
+          "text": "رائحة"
+        },
+        {
+          "index": 14,
+          "text": "كريهة"
+        },
+        {
+          "index": 15,
+          "text": "وطعم"
+        },
+        {
+          "index": 16,
+          "text": "سيئ",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "بدأت"
+        },
+        {
+          "index": 18,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 19,
+          "text": "تشعر"
+        },
+        {
+          "index": 20,
+          "text": "بالمرض",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!",
+      "targetText": "تجشأت الدجاجة. ثم ابتلعت وبصقت. ثم عطست وسعلت. ثم سعلت. كان طعم الدودة مثيراً للاشمئزاز!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "تجشأت"
+        },
+        {
+          "index": 1,
+          "text": "الدجاجة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 2,
+          "text": "ثم"
+        },
+        {
+          "index": 3,
+          "text": "ابتلعت"
+        },
+        {
+          "index": 4,
+          "text": "وبصقت",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "ثم"
+        },
+        {
+          "index": 6,
+          "text": "عطست"
+        },
+        {
+          "index": 7,
+          "text": "وسعلت",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "ثم"
+        },
+        {
+          "index": 9,
+          "text": "سعلت",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "كان"
+        },
+        {
+          "index": 11,
+          "text": "طعم"
+        },
+        {
+          "index": 12,
+          "text": "الدودة"
+        },
+        {
+          "index": 13,
+          "text": "مثيرا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 14,
+          "text": "للاشمئزاز",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.",
+      "targetText": "استمرت الدجاجة تسعل حتى سعلت الدودة خارجاً من بطنها. زحفت الدودة ووالدتها سريعاً فوق شجرة للاختفاء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "استمرت"
+        },
+        {
+          "index": 1,
+          "text": "الدجاجة"
+        },
+        {
+          "index": 2,
+          "text": "تسعل"
+        },
+        {
+          "index": 3,
+          "text": "حتى"
+        },
+        {
+          "index": 4,
+          "text": "سعلت"
+        },
+        {
+          "index": 5,
+          "text": "الدودة"
+        },
+        {
+          "index": 6,
+          "text": "خارجا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 7,
+          "text": "من"
+        },
+        {
+          "index": 8,
+          "text": "بطنها",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "زحفت"
+        },
+        {
+          "index": 10,
+          "text": "الدودة"
+        },
+        {
+          "index": 11,
+          "text": "ووالدتها"
+        },
+        {
+          "index": 12,
+          "text": "سريعا",
+          "trailingPunct": "ً"
+        },
+        {
+          "index": 13,
+          "text": "فوق"
+        },
+        {
+          "index": 14,
+          "text": "شجرة"
+        },
+        {
+          "index": 15,
+          "text": "للاختفاء",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "From that time, chickens and millipedes were enemies.",
+      "targetText": "ومنذ ذلك الوقت، أصبح الدجاج والديدان الأعداء.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ومنذ"
+        },
+        {
+          "index": 1,
+          "text": "ذلك"
+        },
+        {
+          "index": 2,
+          "text": "الوقت",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 3,
+          "text": "أصبح"
+        },
+        {
+          "index": 4,
+          "text": "الدجاج"
+        },
+        {
+          "index": 5,
+          "text": "والديدان"
+        },
+        {
+          "index": 6,
+          "text": "الأعداء",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 243,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

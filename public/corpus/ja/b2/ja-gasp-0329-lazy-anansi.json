@@ -1,0 +1,2774 @@
+{
+  "id": "ja-gasp-0329-lazy-anansi",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "怠け者のアナンシ",
+  "sourceTitle": "Lazy Anansi",
+  "summary": "Once upon a time, there was a spider called Anansi. He was too lazy to cook his own food. Instead, he used to visit his friends and eat the delicious food they had cooked.",
+  "readingMinutes": 3,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Once upon a time, there was a spider called Anansi. He was too lazy to cook his own food. Instead, he used to visit his friends and eat the delicious food they had cooked.",
+      "targetText": "アナンシというクモがいました。アナンシはとても怠け者で、自分のご飯を自分で作りません。そのかわりに、アナンシは友達が作ったおいしいご飯を食べに友達のところに行きます。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "アナン"
+        },
+        {
+          "index": 1,
+          "text": "シ"
+        },
+        {
+          "index": 2,
+          "text": "という"
+        },
+        {
+          "index": 3,
+          "text": "クモ"
+        },
+        {
+          "index": 4,
+          "text": "が"
+        },
+        {
+          "index": 5,
+          "text": "いま"
+        },
+        {
+          "index": 6,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 7,
+          "text": "アナン"
+        },
+        {
+          "index": 8,
+          "text": "シ"
+        },
+        {
+          "index": 9,
+          "text": "は"
+        },
+        {
+          "index": 10,
+          "text": "とても"
+        },
+        {
+          "index": 11,
+          "text": "怠け者"
+        },
+        {
+          "index": 12,
+          "text": "で",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 13,
+          "text": "自分"
+        },
+        {
+          "index": 14,
+          "text": "の"
+        },
+        {
+          "index": 15,
+          "text": "ご飯"
+        },
+        {
+          "index": 16,
+          "text": "を"
+        },
+        {
+          "index": 17,
+          "text": "自分"
+        },
+        {
+          "index": 18,
+          "text": "で"
+        },
+        {
+          "index": 19,
+          "text": "作り"
+        },
+        {
+          "index": 20,
+          "text": "ま"
+        },
+        {
+          "index": 21,
+          "text": "せん",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 22,
+          "text": "その"
+        },
+        {
+          "index": 23,
+          "text": "かわり"
+        },
+        {
+          "index": 24,
+          "text": "に",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 25,
+          "text": "アナン"
+        },
+        {
+          "index": 26,
+          "text": "シ"
+        },
+        {
+          "index": 27,
+          "text": "は"
+        },
+        {
+          "index": 28,
+          "text": "友達"
+        },
+        {
+          "index": 29,
+          "text": "が"
+        },
+        {
+          "index": 30,
+          "text": "作った"
+        },
+        {
+          "index": 31,
+          "text": "おいしい"
+        },
+        {
+          "index": 32,
+          "text": "ご飯"
+        },
+        {
+          "index": 33,
+          "text": "を"
+        },
+        {
+          "index": 34,
+          "text": "食"
+        },
+        {
+          "index": 35,
+          "text": "べ"
+        },
+        {
+          "index": 36,
+          "text": "に"
+        },
+        {
+          "index": 37,
+          "text": "友達"
+        },
+        {
+          "index": 38,
+          "text": "の"
+        },
+        {
+          "index": 39,
+          "text": "ところ"
+        },
+        {
+          "index": 40,
+          "text": "に"
+        },
+        {
+          "index": 41,
+          "text": "行き"
+        },
+        {
+          "index": 42,
+          "text": "ます",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "One day, he was walking past Rabbit's house when he smelled something cooking. \"Greens!\" he said excitedly. \"They're not quite ready yet,\" said Rabbit. \"You can help me with the washing up in the mean time.\" \"Sorry, I have things to do. I'll come back later,\" said Anansi.",
+      "targetText": "ある日、うさぎさんの家の前をアナンシがとおったとき、野菜を作るにおいがしてきました。アナンシはとてもワクワクしていました。うさぎさんはアナンシに言いました。「まだ野菜の準備ができてないんだ。待っているあいだに、洗いものを手伝ってくれない？」アナンシは「ごめんね、やることがあるんだ。またくるよ。」と答えました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ある"
+        },
+        {
+          "index": 1,
+          "text": "日",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "うさぎ"
+        },
+        {
+          "index": 3,
+          "text": "さん"
+        },
+        {
+          "index": 4,
+          "text": "の"
+        },
+        {
+          "index": 5,
+          "text": "家"
+        },
+        {
+          "index": 6,
+          "text": "の"
+        },
+        {
+          "index": 7,
+          "text": "前"
+        },
+        {
+          "index": 8,
+          "text": "を"
+        },
+        {
+          "index": 9,
+          "text": "アナン"
+        },
+        {
+          "index": 10,
+          "text": "シ"
+        },
+        {
+          "index": 11,
+          "text": "が"
+        },
+        {
+          "index": 12,
+          "text": "と"
+        },
+        {
+          "index": 13,
+          "text": "おっ"
+        },
+        {
+          "index": 14,
+          "text": "た"
+        },
+        {
+          "index": 15,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 16,
+          "text": "野菜"
+        },
+        {
+          "index": 17,
+          "text": "を"
+        },
+        {
+          "index": 18,
+          "text": "作る"
+        },
+        {
+          "index": 19,
+          "text": "におい"
+        },
+        {
+          "index": 20,
+          "text": "が"
+        },
+        {
+          "index": 21,
+          "text": "してき"
+        },
+        {
+          "index": 22,
+          "text": "ま"
+        },
+        {
+          "index": 23,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 24,
+          "text": "アナン"
+        },
+        {
+          "index": 25,
+          "text": "シ"
+        },
+        {
+          "index": 26,
+          "text": "は"
+        },
+        {
+          "index": 27,
+          "text": "とても"
+        },
+        {
+          "index": 28,
+          "text": "ワクワク"
+        },
+        {
+          "index": 29,
+          "text": "し"
+        },
+        {
+          "index": 30,
+          "text": "てい"
+        },
+        {
+          "index": 31,
+          "text": "ま"
+        },
+        {
+          "index": 32,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 33,
+          "text": "うさぎ"
+        },
+        {
+          "index": 34,
+          "text": "さん"
+        },
+        {
+          "index": 35,
+          "text": "は"
+        },
+        {
+          "index": 36,
+          "text": "アナン"
+        },
+        {
+          "index": 37,
+          "text": "シ"
+        },
+        {
+          "index": 38,
+          "text": "に"
+        },
+        {
+          "index": 39,
+          "text": "言"
+        },
+        {
+          "index": 40,
+          "text": "いま"
+        },
+        {
+          "index": 41,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 42,
+          "text": "まだ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 43,
+          "text": "野菜"
+        },
+        {
+          "index": 44,
+          "text": "の"
+        },
+        {
+          "index": 45,
+          "text": "準備"
+        },
+        {
+          "index": 46,
+          "text": "が"
+        },
+        {
+          "index": 47,
+          "text": "でき"
+        },
+        {
+          "index": 48,
+          "text": "て"
+        },
+        {
+          "index": 49,
+          "text": "ない"
+        },
+        {
+          "index": 50,
+          "text": "ん"
+        },
+        {
+          "index": 51,
+          "text": "だ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 52,
+          "text": "待"
+        },
+        {
+          "index": 53,
+          "text": "って"
+        },
+        {
+          "index": 54,
+          "text": "いる"
+        },
+        {
+          "index": 55,
+          "text": "あいだ"
+        },
+        {
+          "index": 56,
+          "text": "に",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 57,
+          "text": "洗いもの"
+        },
+        {
+          "index": 58,
+          "text": "を"
+        },
+        {
+          "index": 59,
+          "text": "手"
+        },
+        {
+          "index": 60,
+          "text": "伝"
+        },
+        {
+          "index": 61,
+          "text": "って"
+        },
+        {
+          "index": 62,
+          "text": "く"
+        },
+        {
+          "index": 63,
+          "text": "れ"
+        },
+        {
+          "index": 64,
+          "text": "ない",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 65,
+          "text": "アナン"
+        },
+        {
+          "index": 66,
+          "text": "シ"
+        },
+        {
+          "index": 67,
+          "text": "は"
+        },
+        {
+          "index": 68,
+          "text": "ごめん",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 69,
+          "text": "ね",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 70,
+          "text": "やる"
+        },
+        {
+          "index": 71,
+          "text": "こと"
+        },
+        {
+          "index": 72,
+          "text": "が"
+        },
+        {
+          "index": 73,
+          "text": "ある"
+        },
+        {
+          "index": 74,
+          "text": "ん"
+        },
+        {
+          "index": 75,
+          "text": "だ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 76,
+          "text": "また"
+        },
+        {
+          "index": 77,
+          "text": "くる"
+        },
+        {
+          "index": 78,
+          "text": "よ",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 79,
+          "text": "と"
+        },
+        {
+          "index": 80,
+          "text": "答え"
+        },
+        {
+          "index": 81,
+          "text": "ま"
+        },
+        {
+          "index": 82,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"How will I call you when they're ready?\" asked Rabbit. Anansi thought for a minute. \"I'll spin a web,\" he said, \"and tie one end around my leg and one end to your pot. When the greens are ready, pull on the web string and I'll come right away.\" So Anansi tied the web to the pot, and walked on.",
+      "targetText": "すると、うさぎさんが「野菜ができたら呼ぼうか？」とアナンシに聞きました。そこでアナンシは少し考え、こういいました。「クモの糸を使うよ。クモの糸の片方を僕の足にむすんで、もう片方をきみのおなべにむすぶんだ。野菜ができたら、糸をひっぱって僕に知らせて。そうしたらすぐにくるからさ」。そしてアナンシはクモの糸をおなべにくくりつけ、歩いていきました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "すると",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 1,
+          "text": "うさぎ"
+        },
+        {
+          "index": 2,
+          "text": "さん"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "野菜",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 5,
+          "text": "が"
+        },
+        {
+          "index": 6,
+          "text": "でき"
+        },
+        {
+          "index": 7,
+          "text": "たら"
+        },
+        {
+          "index": 8,
+          "text": "呼"
+        },
+        {
+          "index": 9,
+          "text": "ぼう"
+        },
+        {
+          "index": 10,
+          "text": "か",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 11,
+          "text": "と"
+        },
+        {
+          "index": 12,
+          "text": "アナン"
+        },
+        {
+          "index": 13,
+          "text": "シ"
+        },
+        {
+          "index": 14,
+          "text": "に"
+        },
+        {
+          "index": 15,
+          "text": "聞"
+        },
+        {
+          "index": 16,
+          "text": "き"
+        },
+        {
+          "index": 17,
+          "text": "ま"
+        },
+        {
+          "index": 18,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 19,
+          "text": "そこで"
+        },
+        {
+          "index": 20,
+          "text": "アナン"
+        },
+        {
+          "index": 21,
+          "text": "シ"
+        },
+        {
+          "index": 22,
+          "text": "は"
+        },
+        {
+          "index": 23,
+          "text": "少し"
+        },
+        {
+          "index": 24,
+          "text": "考え",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 25,
+          "text": "こう"
+        },
+        {
+          "index": 26,
+          "text": "い"
+        },
+        {
+          "index": 27,
+          "text": "いま"
+        },
+        {
+          "index": 28,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 29,
+          "text": "クモ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 30,
+          "text": "の"
+        },
+        {
+          "index": 31,
+          "text": "糸"
+        },
+        {
+          "index": 32,
+          "text": "を"
+        },
+        {
+          "index": 33,
+          "text": "使う"
+        },
+        {
+          "index": 34,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 35,
+          "text": "クモ"
+        },
+        {
+          "index": 36,
+          "text": "の"
+        },
+        {
+          "index": 37,
+          "text": "糸"
+        },
+        {
+          "index": 38,
+          "text": "の"
+        },
+        {
+          "index": 39,
+          "text": "片方"
+        },
+        {
+          "index": 40,
+          "text": "を"
+        },
+        {
+          "index": 41,
+          "text": "僕"
+        },
+        {
+          "index": 42,
+          "text": "の"
+        },
+        {
+          "index": 43,
+          "text": "足"
+        },
+        {
+          "index": 44,
+          "text": "に"
+        },
+        {
+          "index": 45,
+          "text": "むす"
+        },
+        {
+          "index": 46,
+          "text": "んで",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 47,
+          "text": "もう"
+        },
+        {
+          "index": 48,
+          "text": "片方"
+        },
+        {
+          "index": 49,
+          "text": "を"
+        },
+        {
+          "index": 50,
+          "text": "きみの"
+        },
+        {
+          "index": 51,
+          "text": "おなべ"
+        },
+        {
+          "index": 52,
+          "text": "に"
+        },
+        {
+          "index": 53,
+          "text": "むすぶ"
+        },
+        {
+          "index": 54,
+          "text": "ん"
+        },
+        {
+          "index": 55,
+          "text": "だ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 56,
+          "text": "野菜"
+        },
+        {
+          "index": 57,
+          "text": "が"
+        },
+        {
+          "index": 58,
+          "text": "でき"
+        },
+        {
+          "index": 59,
+          "text": "たら",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 60,
+          "text": "糸"
+        },
+        {
+          "index": 61,
+          "text": "を"
+        },
+        {
+          "index": 62,
+          "text": "ひっぱ"
+        },
+        {
+          "index": 63,
+          "text": "って"
+        },
+        {
+          "index": 64,
+          "text": "僕"
+        },
+        {
+          "index": 65,
+          "text": "に"
+        },
+        {
+          "index": 66,
+          "text": "知らせ"
+        },
+        {
+          "index": 67,
+          "text": "て",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 68,
+          "text": "そうしたら"
+        },
+        {
+          "index": 69,
+          "text": "すぐ"
+        },
+        {
+          "index": 70,
+          "text": "に"
+        },
+        {
+          "index": 71,
+          "text": "くる"
+        },
+        {
+          "index": 72,
+          "text": "から"
+        },
+        {
+          "index": 73,
+          "text": "さ",
+          "trailingPunct": "」。"
+        },
+        {
+          "index": 74,
+          "text": "そして"
+        },
+        {
+          "index": 75,
+          "text": "アナン"
+        },
+        {
+          "index": 76,
+          "text": "シ"
+        },
+        {
+          "index": 77,
+          "text": "は"
+        },
+        {
+          "index": 78,
+          "text": "クモ"
+        },
+        {
+          "index": 79,
+          "text": "の"
+        },
+        {
+          "index": 80,
+          "text": "糸"
+        },
+        {
+          "index": 81,
+          "text": "を"
+        },
+        {
+          "index": 82,
+          "text": "おなべ"
+        },
+        {
+          "index": 83,
+          "text": "に"
+        },
+        {
+          "index": 84,
+          "text": "く"
+        },
+        {
+          "index": 85,
+          "text": "くり"
+        },
+        {
+          "index": 86,
+          "text": "つけ",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 87,
+          "text": "歩"
+        },
+        {
+          "index": 88,
+          "text": "い"
+        },
+        {
+          "index": 89,
+          "text": "てい"
+        },
+        {
+          "index": 90,
+          "text": "き"
+        },
+        {
+          "index": 91,
+          "text": "ま"
+        },
+        {
+          "index": 92,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "A short while later he saw Monkey and his wife, cooking some beans in a large pot. \"Come and join us!\" they said. \"The beans are nearly ready.\" \"Sorry, I have things to do,\" said Anansi before they could ask him to help. \"But let me tie one end of this web around my leg and one end to your pot. When the beans are ready, pull on the web string, and I'll come.\"",
+      "targetText": "つぎに、アナンシは豆を煮ていたおさるさんたちに会いました。「もうすぐ豆ができるんだ。一緒に食べようよ！」とおさるさんは言いました。アナンシは「ごめんね、やることがあるんだ。クモの糸の片方を僕の足に、もう片方をきみたちのおなべにむすんでもいいかい？豆ができたら、糸をひっぱって僕に知らせてよ。そうしたらくるからさ」。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "つぎ"
+        },
+        {
+          "index": 1,
+          "text": "に",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "アナン"
+        },
+        {
+          "index": 3,
+          "text": "シ"
+        },
+        {
+          "index": 4,
+          "text": "は"
+        },
+        {
+          "index": 5,
+          "text": "豆"
+        },
+        {
+          "index": 6,
+          "text": "を"
+        },
+        {
+          "index": 7,
+          "text": "煮"
+        },
+        {
+          "index": 8,
+          "text": "てい"
+        },
+        {
+          "index": 9,
+          "text": "た"
+        },
+        {
+          "index": 10,
+          "text": "お"
+        },
+        {
+          "index": 11,
+          "text": "さる"
+        },
+        {
+          "index": 12,
+          "text": "さん"
+        },
+        {
+          "index": 13,
+          "text": "たち"
+        },
+        {
+          "index": 14,
+          "text": "に"
+        },
+        {
+          "index": 15,
+          "text": "会"
+        },
+        {
+          "index": 16,
+          "text": "いま"
+        },
+        {
+          "index": 17,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 18,
+          "text": "もうすぐ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 19,
+          "text": "豆"
+        },
+        {
+          "index": 20,
+          "text": "が"
+        },
+        {
+          "index": 21,
+          "text": "できる"
+        },
+        {
+          "index": 22,
+          "text": "ん"
+        },
+        {
+          "index": 23,
+          "text": "だ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 24,
+          "text": "一緒"
+        },
+        {
+          "index": 25,
+          "text": "に"
+        },
+        {
+          "index": 26,
+          "text": "食"
+        },
+        {
+          "index": 27,
+          "text": "べ"
+        },
+        {
+          "index": 28,
+          "text": "よう"
+        },
+        {
+          "index": 29,
+          "text": "よ",
+          "trailingPunct": "！」"
+        },
+        {
+          "index": 30,
+          "text": "と"
+        },
+        {
+          "index": 31,
+          "text": "お"
+        },
+        {
+          "index": 32,
+          "text": "さる"
+        },
+        {
+          "index": 33,
+          "text": "さん"
+        },
+        {
+          "index": 34,
+          "text": "は"
+        },
+        {
+          "index": 35,
+          "text": "言"
+        },
+        {
+          "index": 36,
+          "text": "いま"
+        },
+        {
+          "index": 37,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 38,
+          "text": "アナン"
+        },
+        {
+          "index": 39,
+          "text": "シ"
+        },
+        {
+          "index": 40,
+          "text": "は"
+        },
+        {
+          "index": 41,
+          "text": "ごめん",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 42,
+          "text": "ね",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 43,
+          "text": "やる"
+        },
+        {
+          "index": 44,
+          "text": "こと"
+        },
+        {
+          "index": 45,
+          "text": "が"
+        },
+        {
+          "index": 46,
+          "text": "ある"
+        },
+        {
+          "index": 47,
+          "text": "ん"
+        },
+        {
+          "index": 48,
+          "text": "だ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 49,
+          "text": "クモ"
+        },
+        {
+          "index": 50,
+          "text": "の"
+        },
+        {
+          "index": 51,
+          "text": "糸"
+        },
+        {
+          "index": 52,
+          "text": "の"
+        },
+        {
+          "index": 53,
+          "text": "片方"
+        },
+        {
+          "index": 54,
+          "text": "を"
+        },
+        {
+          "index": 55,
+          "text": "僕"
+        },
+        {
+          "index": 56,
+          "text": "の"
+        },
+        {
+          "index": 57,
+          "text": "足"
+        },
+        {
+          "index": 58,
+          "text": "に",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 59,
+          "text": "もう"
+        },
+        {
+          "index": 60,
+          "text": "片方"
+        },
+        {
+          "index": 61,
+          "text": "を"
+        },
+        {
+          "index": 62,
+          "text": "きみ"
+        },
+        {
+          "index": 63,
+          "text": "たち"
+        },
+        {
+          "index": 64,
+          "text": "の"
+        },
+        {
+          "index": 65,
+          "text": "おなべ"
+        },
+        {
+          "index": 66,
+          "text": "に"
+        },
+        {
+          "index": 67,
+          "text": "むす"
+        },
+        {
+          "index": 68,
+          "text": "んで"
+        },
+        {
+          "index": 69,
+          "text": "も"
+        },
+        {
+          "index": 70,
+          "text": "いい"
+        },
+        {
+          "index": 71,
+          "text": "かい",
+          "trailingPunct": "？"
+        },
+        {
+          "index": 72,
+          "text": "豆"
+        },
+        {
+          "index": 73,
+          "text": "が"
+        },
+        {
+          "index": 74,
+          "text": "でき"
+        },
+        {
+          "index": 75,
+          "text": "たら",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 76,
+          "text": "糸"
+        },
+        {
+          "index": 77,
+          "text": "を"
+        },
+        {
+          "index": 78,
+          "text": "ひっぱ"
+        },
+        {
+          "index": 79,
+          "text": "って"
+        },
+        {
+          "index": 80,
+          "text": "僕"
+        },
+        {
+          "index": 81,
+          "text": "に"
+        },
+        {
+          "index": 82,
+          "text": "知らせ"
+        },
+        {
+          "index": 83,
+          "text": "て"
+        },
+        {
+          "index": 84,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 85,
+          "text": "そうしたら"
+        },
+        {
+          "index": 86,
+          "text": "くる"
+        },
+        {
+          "index": 87,
+          "text": "から"
+        },
+        {
+          "index": 88,
+          "text": "さ",
+          "trailingPunct": "」。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "He walked on until he smelled sweet potatoes. \"Anansi,\" called his friend Warthog. \"My pot is full of sweet potatoes and honey! Come and share my food with me. Here's a fork for you to help me stir.\" \"I'll come back later,\" said Anansi quickly. \"But let me tie one end of this web around my leg and one end to your pot. When the sweet potatoes are ready, pull on the web string, and I'll come.\"",
+      "targetText": "アナンシがイボイノシシさんの家のそばを通りかかったとき、サツマイモのいいにおいがしてきました。イボイノシシさんはアナンシに言いました。「たくさんのサツマイモと蜂蜜を作ったから、一緒に食べようよ。このフォークでかきまぜるのを手伝ってくれない？」。アナンシは答えました。「あとでもどってくるよ。クモの糸の片方を僕の足に、もう片方をきみのおなべにむすんでもいいかい？サツマイモができたら、糸をひっぱって僕に知らせてよ。そうしたらくるからさ」。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "アナン"
+        },
+        {
+          "index": 1,
+          "text": "シ"
+        },
+        {
+          "index": 2,
+          "text": "が"
+        },
+        {
+          "index": 3,
+          "text": "イボイノシシ"
+        },
+        {
+          "index": 4,
+          "text": "さん"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "家"
+        },
+        {
+          "index": 7,
+          "text": "の"
+        },
+        {
+          "index": 8,
+          "text": "そば"
+        },
+        {
+          "index": 9,
+          "text": "を"
+        },
+        {
+          "index": 10,
+          "text": "通り"
+        },
+        {
+          "index": 11,
+          "text": "か"
+        },
+        {
+          "index": 12,
+          "text": "かった"
+        },
+        {
+          "index": 13,
+          "text": "とき",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "サツマイモ"
+        },
+        {
+          "index": 15,
+          "text": "の"
+        },
+        {
+          "index": 16,
+          "text": "いい"
+        },
+        {
+          "index": 17,
+          "text": "におい"
+        },
+        {
+          "index": 18,
+          "text": "が"
+        },
+        {
+          "index": 19,
+          "text": "してき"
+        },
+        {
+          "index": 20,
+          "text": "ま"
+        },
+        {
+          "index": 21,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 22,
+          "text": "イボイノシシ"
+        },
+        {
+          "index": 23,
+          "text": "さん"
+        },
+        {
+          "index": 24,
+          "text": "は"
+        },
+        {
+          "index": 25,
+          "text": "アナン"
+        },
+        {
+          "index": 26,
+          "text": "シ"
+        },
+        {
+          "index": 27,
+          "text": "に"
+        },
+        {
+          "index": 28,
+          "text": "言"
+        },
+        {
+          "index": 29,
+          "text": "いま"
+        },
+        {
+          "index": 30,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 31,
+          "text": "たくさん",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 32,
+          "text": "の"
+        },
+        {
+          "index": 33,
+          "text": "サツマイモ"
+        },
+        {
+          "index": 34,
+          "text": "と"
+        },
+        {
+          "index": 35,
+          "text": "蜂蜜"
+        },
+        {
+          "index": 36,
+          "text": "を"
+        },
+        {
+          "index": 37,
+          "text": "作った"
+        },
+        {
+          "index": 38,
+          "text": "から",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 39,
+          "text": "一緒"
+        },
+        {
+          "index": 40,
+          "text": "に"
+        },
+        {
+          "index": 41,
+          "text": "食"
+        },
+        {
+          "index": 42,
+          "text": "べ"
+        },
+        {
+          "index": 43,
+          "text": "よう"
+        },
+        {
+          "index": 44,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 45,
+          "text": "この"
+        },
+        {
+          "index": 46,
+          "text": "フォーク"
+        },
+        {
+          "index": 47,
+          "text": "で"
+        },
+        {
+          "index": 48,
+          "text": "かきまぜる"
+        },
+        {
+          "index": 49,
+          "text": "の"
+        },
+        {
+          "index": 50,
+          "text": "を"
+        },
+        {
+          "index": 51,
+          "text": "手"
+        },
+        {
+          "index": 52,
+          "text": "伝"
+        },
+        {
+          "index": 53,
+          "text": "って"
+        },
+        {
+          "index": 54,
+          "text": "く"
+        },
+        {
+          "index": 55,
+          "text": "れ"
+        },
+        {
+          "index": 56,
+          "text": "ない",
+          "trailingPunct": "？」。"
+        },
+        {
+          "index": 57,
+          "text": "アナン"
+        },
+        {
+          "index": 58,
+          "text": "シ"
+        },
+        {
+          "index": 59,
+          "text": "は"
+        },
+        {
+          "index": 60,
+          "text": "答え"
+        },
+        {
+          "index": 61,
+          "text": "ま"
+        },
+        {
+          "index": 62,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 63,
+          "text": "あと",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 64,
+          "text": "でも"
+        },
+        {
+          "index": 65,
+          "text": "ど"
+        },
+        {
+          "index": 66,
+          "text": "って"
+        },
+        {
+          "index": 67,
+          "text": "くる"
+        },
+        {
+          "index": 68,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 69,
+          "text": "クモ"
+        },
+        {
+          "index": 70,
+          "text": "の"
+        },
+        {
+          "index": 71,
+          "text": "糸"
+        },
+        {
+          "index": 72,
+          "text": "の"
+        },
+        {
+          "index": 73,
+          "text": "片方"
+        },
+        {
+          "index": 74,
+          "text": "を"
+        },
+        {
+          "index": 75,
+          "text": "僕"
+        },
+        {
+          "index": 76,
+          "text": "の"
+        },
+        {
+          "index": 77,
+          "text": "足"
+        },
+        {
+          "index": 78,
+          "text": "に",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 79,
+          "text": "もう"
+        },
+        {
+          "index": 80,
+          "text": "片方"
+        },
+        {
+          "index": 81,
+          "text": "を"
+        },
+        {
+          "index": 82,
+          "text": "きみの"
+        },
+        {
+          "index": 83,
+          "text": "おなべ"
+        },
+        {
+          "index": 84,
+          "text": "に"
+        },
+        {
+          "index": 85,
+          "text": "むす"
+        },
+        {
+          "index": 86,
+          "text": "んで"
+        },
+        {
+          "index": 87,
+          "text": "も"
+        },
+        {
+          "index": 88,
+          "text": "いい"
+        },
+        {
+          "index": 89,
+          "text": "かい",
+          "trailingPunct": "？"
+        },
+        {
+          "index": 90,
+          "text": "サツマイモ"
+        },
+        {
+          "index": 91,
+          "text": "が"
+        },
+        {
+          "index": 92,
+          "text": "でき"
+        },
+        {
+          "index": 93,
+          "text": "たら",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 94,
+          "text": "糸"
+        },
+        {
+          "index": 95,
+          "text": "を"
+        },
+        {
+          "index": 96,
+          "text": "ひっぱ"
+        },
+        {
+          "index": 97,
+          "text": "って"
+        },
+        {
+          "index": 98,
+          "text": "僕"
+        },
+        {
+          "index": 99,
+          "text": "に"
+        },
+        {
+          "index": 100,
+          "text": "知らせ"
+        },
+        {
+          "index": 101,
+          "text": "て"
+        },
+        {
+          "index": 102,
+          "text": "よ",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 103,
+          "text": "そうしたら"
+        },
+        {
+          "index": 104,
+          "text": "くる"
+        },
+        {
+          "index": 105,
+          "text": "から"
+        },
+        {
+          "index": 106,
+          "text": "さ",
+          "trailingPunct": "」。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "By the time Anansi arrived at the river, each of his eight legs was tied to a different pot of delicious food. Just then, Anansi felt a tug on one of his legs. \"Rabbit's food is ready!\" he said, licking his lips.",
+      "targetText": "アナンシが川につくころには、８本ある足にはそれぞれおいしい食べものがくくりつけられていました。そして、アナンシは１本の足がひっぱられるのを感じました。「うさぎさんのご飯ができたんだ！」と思い、よだれがでてきそうです。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "アナン"
+        },
+        {
+          "index": 1,
+          "text": "シ"
+        },
+        {
+          "index": 2,
+          "text": "が"
+        },
+        {
+          "index": 3,
+          "text": "川"
+        },
+        {
+          "index": 4,
+          "text": "につく"
+        },
+        {
+          "index": 5,
+          "text": "ころ"
+        },
+        {
+          "index": 6,
+          "text": "に"
+        },
+        {
+          "index": 7,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 8,
+          "text": "８"
+        },
+        {
+          "index": 9,
+          "text": "本"
+        },
+        {
+          "index": 10,
+          "text": "ある"
+        },
+        {
+          "index": 11,
+          "text": "足"
+        },
+        {
+          "index": 12,
+          "text": "に"
+        },
+        {
+          "index": 13,
+          "text": "は"
+        },
+        {
+          "index": 14,
+          "text": "それぞれ"
+        },
+        {
+          "index": 15,
+          "text": "おいしい"
+        },
+        {
+          "index": 16,
+          "text": "食べもの"
+        },
+        {
+          "index": 17,
+          "text": "が"
+        },
+        {
+          "index": 18,
+          "text": "く"
+        },
+        {
+          "index": 19,
+          "text": "くり"
+        },
+        {
+          "index": 20,
+          "text": "つけ"
+        },
+        {
+          "index": 21,
+          "text": "ら"
+        },
+        {
+          "index": 22,
+          "text": "れ"
+        },
+        {
+          "index": 23,
+          "text": "てい"
+        },
+        {
+          "index": 24,
+          "text": "ま"
+        },
+        {
+          "index": 25,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 26,
+          "text": "そして",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 27,
+          "text": "アナン"
+        },
+        {
+          "index": 28,
+          "text": "シ"
+        },
+        {
+          "index": 29,
+          "text": "は"
+        },
+        {
+          "index": 30,
+          "text": "１"
+        },
+        {
+          "index": 31,
+          "text": "本"
+        },
+        {
+          "index": 32,
+          "text": "の"
+        },
+        {
+          "index": 33,
+          "text": "足"
+        },
+        {
+          "index": 34,
+          "text": "が"
+        },
+        {
+          "index": 35,
+          "text": "ひっぱ"
+        },
+        {
+          "index": 36,
+          "text": "られる"
+        },
+        {
+          "index": 37,
+          "text": "の"
+        },
+        {
+          "index": 38,
+          "text": "を"
+        },
+        {
+          "index": 39,
+          "text": "感じ"
+        },
+        {
+          "index": 40,
+          "text": "ま"
+        },
+        {
+          "index": 41,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 42,
+          "text": "うさぎ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 43,
+          "text": "さん"
+        },
+        {
+          "index": 44,
+          "text": "の"
+        },
+        {
+          "index": 45,
+          "text": "ご飯"
+        },
+        {
+          "index": 46,
+          "text": "が"
+        },
+        {
+          "index": 47,
+          "text": "でき"
+        },
+        {
+          "index": 48,
+          "text": "たん"
+        },
+        {
+          "index": 49,
+          "text": "だ",
+          "trailingPunct": "！」"
+        },
+        {
+          "index": 50,
+          "text": "と"
+        },
+        {
+          "index": 51,
+          "text": "思い",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 52,
+          "text": "よ"
+        },
+        {
+          "index": 53,
+          "text": "だれ"
+        },
+        {
+          "index": 54,
+          "text": "が"
+        },
+        {
+          "index": 55,
+          "text": "で"
+        },
+        {
+          "index": 56,
+          "text": "て"
+        },
+        {
+          "index": 57,
+          "text": "きそう"
+        },
+        {
+          "index": 58,
+          "text": "です",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "He felt a second tug. And a third. And a fourth, fifth, sixth, seventh, eighth... Everyone was pulling on the web strings at the same time! \"Stop! Stop!\" he cried in pain, as his legs were stretched thinner and thinner. But no one could hear him.",
+      "targetText": "アナンシの２本目の足も引っぱられました。すると、３本目、４本目、５本目、６本目、７本目、８本目とひっぱられます。みんなが同時にクモの糸をひっぱっているのです！アナンシの足がのびて細く細くなっていくので、かれは「やめて！やめて！」といたくて泣いてしまいました。でも、アナンシの声はだれにも聞こえません。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "アナン"
+        },
+        {
+          "index": 1,
+          "text": "シ"
+        },
+        {
+          "index": 2,
+          "text": "の"
+        },
+        {
+          "index": 3,
+          "text": "２"
+        },
+        {
+          "index": 4,
+          "text": "本目"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "足"
+        },
+        {
+          "index": 7,
+          "text": "も"
+        },
+        {
+          "index": 8,
+          "text": "引っ"
+        },
+        {
+          "index": 9,
+          "text": "ぱ"
+        },
+        {
+          "index": 10,
+          "text": "ら"
+        },
+        {
+          "index": 11,
+          "text": "れ"
+        },
+        {
+          "index": 12,
+          "text": "ま"
+        },
+        {
+          "index": 13,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 14,
+          "text": "すると",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 15,
+          "text": "３"
+        },
+        {
+          "index": 16,
+          "text": "本目",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 17,
+          "text": "４"
+        },
+        {
+          "index": 18,
+          "text": "本目",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 19,
+          "text": "５"
+        },
+        {
+          "index": 20,
+          "text": "本目",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 21,
+          "text": "６"
+        },
+        {
+          "index": 22,
+          "text": "本目",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 23,
+          "text": "７"
+        },
+        {
+          "index": 24,
+          "text": "本目",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 25,
+          "text": "８"
+        },
+        {
+          "index": 26,
+          "text": "本目"
+        },
+        {
+          "index": 27,
+          "text": "と"
+        },
+        {
+          "index": 28,
+          "text": "ひっぱ"
+        },
+        {
+          "index": 29,
+          "text": "ら"
+        },
+        {
+          "index": 30,
+          "text": "れ"
+        },
+        {
+          "index": 31,
+          "text": "ます",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 32,
+          "text": "みんな"
+        },
+        {
+          "index": 33,
+          "text": "が"
+        },
+        {
+          "index": 34,
+          "text": "同時に"
+        },
+        {
+          "index": 35,
+          "text": "クモ"
+        },
+        {
+          "index": 36,
+          "text": "の"
+        },
+        {
+          "index": 37,
+          "text": "糸"
+        },
+        {
+          "index": 38,
+          "text": "を"
+        },
+        {
+          "index": 39,
+          "text": "ひっぱ"
+        },
+        {
+          "index": 40,
+          "text": "って"
+        },
+        {
+          "index": 41,
+          "text": "いる"
+        },
+        {
+          "index": 42,
+          "text": "の"
+        },
+        {
+          "index": 43,
+          "text": "です",
+          "trailingPunct": "！"
+        },
+        {
+          "index": 44,
+          "text": "アナン"
+        },
+        {
+          "index": 45,
+          "text": "シ"
+        },
+        {
+          "index": 46,
+          "text": "の"
+        },
+        {
+          "index": 47,
+          "text": "足"
+        },
+        {
+          "index": 48,
+          "text": "が"
+        },
+        {
+          "index": 49,
+          "text": "の"
+        },
+        {
+          "index": 50,
+          "text": "び"
+        },
+        {
+          "index": 51,
+          "text": "て"
+        },
+        {
+          "index": 52,
+          "text": "細"
+        },
+        {
+          "index": 53,
+          "text": "く"
+        },
+        {
+          "index": 54,
+          "text": "細"
+        },
+        {
+          "index": 55,
+          "text": "く"
+        },
+        {
+          "index": 56,
+          "text": "な"
+        },
+        {
+          "index": 57,
+          "text": "って"
+        },
+        {
+          "index": 58,
+          "text": "いく"
+        },
+        {
+          "index": 59,
+          "text": "ので",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 60,
+          "text": "か"
+        },
+        {
+          "index": 61,
+          "text": "れ"
+        },
+        {
+          "index": 62,
+          "text": "は"
+        },
+        {
+          "index": 63,
+          "text": "やめ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 64,
+          "text": "て",
+          "trailingPunct": "！"
+        },
+        {
+          "index": 65,
+          "text": "やめ"
+        },
+        {
+          "index": 66,
+          "text": "て",
+          "trailingPunct": "！」"
+        },
+        {
+          "index": 67,
+          "text": "と"
+        },
+        {
+          "index": 68,
+          "text": "いたく"
+        },
+        {
+          "index": 69,
+          "text": "て"
+        },
+        {
+          "index": 70,
+          "text": "泣"
+        },
+        {
+          "index": 71,
+          "text": "い"
+        },
+        {
+          "index": 72,
+          "text": "て"
+        },
+        {
+          "index": 73,
+          "text": "しま"
+        },
+        {
+          "index": 74,
+          "text": "いま"
+        },
+        {
+          "index": 75,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 76,
+          "text": "でも",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 77,
+          "text": "アナン"
+        },
+        {
+          "index": 78,
+          "text": "シ"
+        },
+        {
+          "index": 79,
+          "text": "の"
+        },
+        {
+          "index": 80,
+          "text": "声"
+        },
+        {
+          "index": 81,
+          "text": "はだれ"
+        },
+        {
+          "index": 82,
+          "text": "に"
+        },
+        {
+          "index": 83,
+          "text": "も"
+        },
+        {
+          "index": 84,
+          "text": "聞"
+        },
+        {
+          "index": 85,
+          "text": "こ"
+        },
+        {
+          "index": 86,
+          "text": "え"
+        },
+        {
+          "index": 87,
+          "text": "ま"
+        },
+        {
+          "index": 88,
+          "text": "せん",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Finally, the web strings could hold no longer. They snapped one by one. Anansi rolled into the river to soothe his painful legs. But his legs would not return to their normal shape. And he was too embarrassed to go to any of his friends and share their food that day.",
+      "targetText": "ついには、それぞれのクモの糸はきれてしまいました。アナンシはいたみをなくすために、足を川の中にいれましたが、かれの足の形はかわってしまい、もとの足にはもどりませんでした。アナンシはとてもはずかしくなって、その日はどの友達にも会いにいくことができなくなってしまいました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ついに"
+        },
+        {
+          "index": 1,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 2,
+          "text": "それぞれ"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "クモ"
+        },
+        {
+          "index": 5,
+          "text": "の"
+        },
+        {
+          "index": 6,
+          "text": "糸"
+        },
+        {
+          "index": 7,
+          "text": "は"
+        },
+        {
+          "index": 8,
+          "text": "き"
+        },
+        {
+          "index": 9,
+          "text": "れ"
+        },
+        {
+          "index": 10,
+          "text": "て"
+        },
+        {
+          "index": 11,
+          "text": "しま"
+        },
+        {
+          "index": 12,
+          "text": "いま"
+        },
+        {
+          "index": 13,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 14,
+          "text": "アナン"
+        },
+        {
+          "index": 15,
+          "text": "シ"
+        },
+        {
+          "index": 16,
+          "text": "はい"
+        },
+        {
+          "index": 17,
+          "text": "た"
+        },
+        {
+          "index": 18,
+          "text": "み"
+        },
+        {
+          "index": 19,
+          "text": "を"
+        },
+        {
+          "index": 20,
+          "text": "なくす"
+        },
+        {
+          "index": 21,
+          "text": "ため"
+        },
+        {
+          "index": 22,
+          "text": "に",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 23,
+          "text": "足"
+        },
+        {
+          "index": 24,
+          "text": "を"
+        },
+        {
+          "index": 25,
+          "text": "川"
+        },
+        {
+          "index": 26,
+          "text": "の"
+        },
+        {
+          "index": 27,
+          "text": "中"
+        },
+        {
+          "index": 28,
+          "text": "に"
+        },
+        {
+          "index": 29,
+          "text": "い"
+        },
+        {
+          "index": 30,
+          "text": "れ"
+        },
+        {
+          "index": 31,
+          "text": "ま"
+        },
+        {
+          "index": 32,
+          "text": "した"
+        },
+        {
+          "index": 33,
+          "text": "が",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 34,
+          "text": "か"
+        },
+        {
+          "index": 35,
+          "text": "れ"
+        },
+        {
+          "index": 36,
+          "text": "の"
+        },
+        {
+          "index": 37,
+          "text": "足"
+        },
+        {
+          "index": 38,
+          "text": "の"
+        },
+        {
+          "index": 39,
+          "text": "形"
+        },
+        {
+          "index": 40,
+          "text": "は"
+        },
+        {
+          "index": 41,
+          "text": "か"
+        },
+        {
+          "index": 42,
+          "text": "わ"
+        },
+        {
+          "index": 43,
+          "text": "って"
+        },
+        {
+          "index": 44,
+          "text": "しま"
+        },
+        {
+          "index": 45,
+          "text": "い",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 46,
+          "text": "も"
+        },
+        {
+          "index": 47,
+          "text": "と"
+        },
+        {
+          "index": 48,
+          "text": "の"
+        },
+        {
+          "index": 49,
+          "text": "足"
+        },
+        {
+          "index": 50,
+          "text": "に"
+        },
+        {
+          "index": 51,
+          "text": "は"
+        },
+        {
+          "index": 52,
+          "text": "も"
+        },
+        {
+          "index": 53,
+          "text": "ど"
+        },
+        {
+          "index": 54,
+          "text": "り"
+        },
+        {
+          "index": 55,
+          "text": "ま"
+        },
+        {
+          "index": 56,
+          "text": "せん"
+        },
+        {
+          "index": 57,
+          "text": "で"
+        },
+        {
+          "index": 58,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 59,
+          "text": "アナン"
+        },
+        {
+          "index": 60,
+          "text": "シ"
+        },
+        {
+          "index": 61,
+          "text": "は"
+        },
+        {
+          "index": 62,
+          "text": "とても"
+        },
+        {
+          "index": 63,
+          "text": "はず"
+        },
+        {
+          "index": 64,
+          "text": "かしく"
+        },
+        {
+          "index": 65,
+          "text": "な"
+        },
+        {
+          "index": 66,
+          "text": "って",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 67,
+          "text": "その日"
+        },
+        {
+          "index": 68,
+          "text": "は"
+        },
+        {
+          "index": 69,
+          "text": "どの"
+        },
+        {
+          "index": 70,
+          "text": "友達"
+        },
+        {
+          "index": 71,
+          "text": "に"
+        },
+        {
+          "index": 72,
+          "text": "も"
+        },
+        {
+          "index": 73,
+          "text": "会"
+        },
+        {
+          "index": 74,
+          "text": "い"
+        },
+        {
+          "index": 75,
+          "text": "に"
+        },
+        {
+          "index": 76,
+          "text": "いく"
+        },
+        {
+          "index": 77,
+          "text": "こと"
+        },
+        {
+          "index": 78,
+          "text": "が"
+        },
+        {
+          "index": 79,
+          "text": "でき"
+        },
+        {
+          "index": 80,
+          "text": "なく"
+        },
+        {
+          "index": 81,
+          "text": "な"
+        },
+        {
+          "index": 82,
+          "text": "って"
+        },
+        {
+          "index": 83,
+          "text": "しま"
+        },
+        {
+          "index": 84,
+          "text": "いま"
+        },
+        {
+          "index": 85,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 649,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

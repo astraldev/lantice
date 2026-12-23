@@ -1,0 +1,557 @@
+{
+  "id": "fr-une-surprise-au-bureau",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Une surprise au bureau",
+  "sourceTitle": "Une surprise au bureau",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Nadia thought the day would be ordinary. She arrived at the office at nine, turned on her computer, and began answering her emails.",
+      "targetText": "Nadia pensait que la journée serait ordinaire. Elle est arrivée au bureau à neuf heures, a allumé son ordinateur et a commencé à répondre à ses e-mails.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Nadia"
+        },
+        {
+          "index": 1,
+          "text": "pensait"
+        },
+        {
+          "index": 2,
+          "text": "que"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "journée",
+          "gloss": "day"
+        },
+        {
+          "index": 5,
+          "text": "serait"
+        },
+        {
+          "index": 6,
+          "text": "ordinaire",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Elle"
+        },
+        {
+          "index": 8,
+          "text": "est"
+        },
+        {
+          "index": 9,
+          "text": "arrivée"
+        },
+        {
+          "index": 10,
+          "text": "au"
+        },
+        {
+          "index": 11,
+          "text": "bureau"
+        },
+        {
+          "index": 12,
+          "text": "à"
+        },
+        {
+          "index": 13,
+          "text": "neuf"
+        },
+        {
+          "index": 14,
+          "text": "heures",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "a"
+        },
+        {
+          "index": 16,
+          "text": "allumé"
+        },
+        {
+          "index": 17,
+          "text": "son"
+        },
+        {
+          "index": 18,
+          "text": "ordinateur"
+        },
+        {
+          "index": 19,
+          "text": "et"
+        },
+        {
+          "index": 20,
+          "text": "a"
+        },
+        {
+          "index": 21,
+          "text": "commencé"
+        },
+        {
+          "index": 22,
+          "text": "à"
+        },
+        {
+          "index": 23,
+          "text": "répondre",
+          "gloss": "to answer"
+        },
+        {
+          "index": 24,
+          "text": "à"
+        },
+        {
+          "index": 25,
+          "text": "ses"
+        },
+        {
+          "index": 26,
+          "text": "e-mails",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "However, her colleagues seemed quieter than usual. At ten, her manager asked her to come to the meeting room.",
+      "targetText": "Pourtant, ses collègues semblaient plus silencieux que d'habitude. À dix heures, son manager lui a demandé de venir dans la salle de réunion.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pourtant",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "ses"
+        },
+        {
+          "index": 2,
+          "text": "collègues",
+          "gloss": "colleagues"
+        },
+        {
+          "index": 3,
+          "text": "semblaient"
+        },
+        {
+          "index": 4,
+          "text": "plus"
+        },
+        {
+          "index": 5,
+          "text": "silencieux",
+          "gloss": "quiet"
+        },
+        {
+          "index": 6,
+          "text": "que"
+        },
+        {
+          "index": 7,
+          "text": "habitude",
+          "leadingPunct": "d'",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "À"
+        },
+        {
+          "index": 9,
+          "text": "dix"
+        },
+        {
+          "index": 10,
+          "text": "heures",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "son"
+        },
+        {
+          "index": 12,
+          "text": "manager"
+        },
+        {
+          "index": 13,
+          "text": "lui"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "demandé"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "venir"
+        },
+        {
+          "index": 18,
+          "text": "dans"
+        },
+        {
+          "index": 19,
+          "text": "la"
+        },
+        {
+          "index": 20,
+          "text": "salle"
+        },
+        {
+          "index": 21,
+          "text": "de"
+        },
+        {
+          "index": 22,
+          "text": "réunion",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "When Nadia opened the door, everyone shouted, \"Surprise!\"",
+      "targetText": "Quand Nadia a ouvert la porte, tout le monde a crié : « Surprise ! »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Quand"
+        },
+        {
+          "index": 1,
+          "text": "Nadia"
+        },
+        {
+          "index": 2,
+          "text": "a"
+        },
+        {
+          "index": 3,
+          "text": "ouvert"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "porte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "tout"
+        },
+        {
+          "index": 7,
+          "text": "le"
+        },
+        {
+          "index": 8,
+          "text": "monde"
+        },
+        {
+          "index": 9,
+          "text": "a"
+        },
+        {
+          "index": 10,
+          "text": "crié",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 11,
+          "text": "Surprise",
+          "leadingPunct": "« ",
+          "trailingPunct": " ! »"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "On the table, there was a chocolate cake and a large card signed by the team.",
+      "targetText": "Sur la table, il y avait un gâteau au chocolat et une grande carte signée par l'équipe.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sur"
+        },
+        {
+          "index": 1,
+          "text": "la"
+        },
+        {
+          "index": 2,
+          "text": "table",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "il"
+        },
+        {
+          "index": 4,
+          "text": "y"
+        },
+        {
+          "index": 5,
+          "text": "avait"
+        },
+        {
+          "index": 6,
+          "text": "un"
+        },
+        {
+          "index": 7,
+          "text": "gâteau"
+        },
+        {
+          "index": 8,
+          "text": "au"
+        },
+        {
+          "index": 9,
+          "text": "chocolat"
+        },
+        {
+          "index": 10,
+          "text": "et"
+        },
+        {
+          "index": 11,
+          "text": "une"
+        },
+        {
+          "index": 12,
+          "text": "grande"
+        },
+        {
+          "index": 13,
+          "text": "carte"
+        },
+        {
+          "index": 14,
+          "text": "signée"
+        },
+        {
+          "index": 15,
+          "text": "par"
+        },
+        {
+          "index": 16,
+          "text": "équipe",
+          "leadingPunct": "l'",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Nadia had forgotten it was her work anniversary. She laughed and thanked everyone.",
+      "targetText": "Nadia avait oublié que c'était son anniversaire de travail. Elle a ri, puis elle a remercié tout le monde.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Nadia"
+        },
+        {
+          "index": 1,
+          "text": "avait"
+        },
+        {
+          "index": 2,
+          "text": "oublié"
+        },
+        {
+          "index": 3,
+          "text": "que"
+        },
+        {
+          "index": 4,
+          "text": "était",
+          "leadingPunct": "c'"
+        },
+        {
+          "index": 5,
+          "text": "son"
+        },
+        {
+          "index": 6,
+          "text": "anniversaire",
+          "gloss": "anniversary"
+        },
+        {
+          "index": 7,
+          "text": "de"
+        },
+        {
+          "index": 8,
+          "text": "travail",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Elle"
+        },
+        {
+          "index": 10,
+          "text": "a"
+        },
+        {
+          "index": 11,
+          "text": "ri",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "puis"
+        },
+        {
+          "index": 13,
+          "text": "elle"
+        },
+        {
+          "index": 14,
+          "text": "a"
+        },
+        {
+          "index": 15,
+          "text": "remercié"
+        },
+        {
+          "index": 16,
+          "text": "tout"
+        },
+        {
+          "index": 17,
+          "text": "le"
+        },
+        {
+          "index": 18,
+          "text": "monde",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The meeting lasted only fifteen minutes, but it changed her entire day.",
+      "targetText": "La réunion a duré seulement quinze minutes, mais elle a changé toute sa journée.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "La"
+        },
+        {
+          "index": 1,
+          "text": "réunion"
+        },
+        {
+          "index": 2,
+          "text": "a"
+        },
+        {
+          "index": 3,
+          "text": "duré"
+        },
+        {
+          "index": 4,
+          "text": "seulement"
+        },
+        {
+          "index": 5,
+          "text": "quinze"
+        },
+        {
+          "index": 6,
+          "text": "minutes",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "mais"
+        },
+        {
+          "index": 8,
+          "text": "elle"
+        },
+        {
+          "index": 9,
+          "text": "a"
+        },
+        {
+          "index": 10,
+          "text": "changé"
+        },
+        {
+          "index": 11,
+          "text": "toute"
+        },
+        {
+          "index": 12,
+          "text": "sa"
+        },
+        {
+          "index": 13,
+          "text": "journée",
+          "trailingPunct": ".",
+          "gloss": "day"
+        }
+      ]
+    }
+  ],
+  "wordCount": 112,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/a2-stories/une-surprise-au-bureau"
+  },
+  "summary": "Nadia expects an ordinary workday, but her colleagues have prepared a warm surprise for her work anniversary.",
+  "readingMinutes": 1,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

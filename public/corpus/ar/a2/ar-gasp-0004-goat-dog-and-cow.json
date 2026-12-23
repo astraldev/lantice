@@ -1,0 +1,588 @@
+{
+  "id": "ar-gasp-0004-goat-dog-and-cow",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A2",
+  "title": "الماعز و الكلب و البقرة",
+  "sourceTitle": "Goat, Dog, and Cow",
+  "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
+      "targetText": "الماعز و الكلب و البقرة كانوا أصدقاء جدا. في أحد الأيام ذهبوا رحلة بسيارة أجرة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "الماعز"
+        },
+        {
+          "index": 1,
+          "text": "و"
+        },
+        {
+          "index": 2,
+          "text": "الكلب"
+        },
+        {
+          "index": 3,
+          "text": "و"
+        },
+        {
+          "index": 4,
+          "text": "البقرة"
+        },
+        {
+          "index": 5,
+          "text": "كانوا"
+        },
+        {
+          "index": 6,
+          "text": "أصدقاء"
+        },
+        {
+          "index": 7,
+          "text": "جدا",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "في"
+        },
+        {
+          "index": 9,
+          "text": "أحد"
+        },
+        {
+          "index": 10,
+          "text": "الأيام"
+        },
+        {
+          "index": 11,
+          "text": "ذهبوا"
+        },
+        {
+          "index": 12,
+          "text": "رحلة"
+        },
+        {
+          "index": 13,
+          "text": "بسيارة"
+        },
+        {
+          "index": 14,
+          "text": "أجرة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "When they reached the end of their journey, the driver asked them to pay their fares. Cow paid her fare.",
+      "targetText": "عندما وصلوا إلى نهاية الرحلة ،طلب منهم السائق أجرة رحلتهما. دفعت البقرة ماعليها.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "وصلوا"
+        },
+        {
+          "index": 2,
+          "text": "إلى"
+        },
+        {
+          "index": 3,
+          "text": "نهاية"
+        },
+        {
+          "index": 4,
+          "text": "الرحلة"
+        },
+        {
+          "index": 5,
+          "text": "طلب",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "منهم"
+        },
+        {
+          "index": 7,
+          "text": "السائق"
+        },
+        {
+          "index": 8,
+          "text": "أجرة"
+        },
+        {
+          "index": 9,
+          "text": "رحلتهما",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "دفعت"
+        },
+        {
+          "index": 11,
+          "text": "البقرة"
+        },
+        {
+          "index": 12,
+          "text": "ماعليها",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Dog paid a bit extra, because he did not have the correct money.",
+      "targetText": "دفع الكلب زيادة ،لأنه لم يكن يعرف المبلغ المطلوب.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "دفع"
+        },
+        {
+          "index": 1,
+          "text": "الكلب"
+        },
+        {
+          "index": 2,
+          "text": "زيادة"
+        },
+        {
+          "index": 3,
+          "text": "لأنه",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "لم"
+        },
+        {
+          "index": 5,
+          "text": "يكن"
+        },
+        {
+          "index": 6,
+          "text": "يعرف"
+        },
+        {
+          "index": 7,
+          "text": "المبلغ"
+        },
+        {
+          "index": 8,
+          "text": "المطلوب",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The driver was about to give Dog his change when Goat ran away without paying anything.",
+      "targetText": "بينما كان السائق يعطي الكلب باقي النقود ،هربت الماعز بعيدا.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "بينما"
+        },
+        {
+          "index": 1,
+          "text": "كان"
+        },
+        {
+          "index": 2,
+          "text": "السائق"
+        },
+        {
+          "index": 3,
+          "text": "يعطي"
+        },
+        {
+          "index": 4,
+          "text": "الكلب"
+        },
+        {
+          "index": 5,
+          "text": "باقي"
+        },
+        {
+          "index": 6,
+          "text": "النقود"
+        },
+        {
+          "index": 7,
+          "text": "هربت",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 8,
+          "text": "الماعز"
+        },
+        {
+          "index": 9,
+          "text": "بعيدا",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The driver was very annoyed. He drove away without giving Dog his change.",
+      "targetText": "غضب السائق جدا فتركهم ورحل بسيارته دون أن يعطي الكلب باقي نقوده.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "غضب"
+        },
+        {
+          "index": 1,
+          "text": "السائق"
+        },
+        {
+          "index": 2,
+          "text": "جدا"
+        },
+        {
+          "index": 3,
+          "text": "فتركهم"
+        },
+        {
+          "index": 4,
+          "text": "ورحل"
+        },
+        {
+          "index": 5,
+          "text": "بسيارته"
+        },
+        {
+          "index": 6,
+          "text": "دون"
+        },
+        {
+          "index": 7,
+          "text": "أن"
+        },
+        {
+          "index": 8,
+          "text": "يعطي"
+        },
+        {
+          "index": 9,
+          "text": "الكلب"
+        },
+        {
+          "index": 10,
+          "text": "باقي"
+        },
+        {
+          "index": 11,
+          "text": "نقوده",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "That is why, even today, Dog runs towards a car to peep inside and find the driver who owes him his change.",
+      "targetText": "لهذا السبب يركض الكلب،حتى اليوم أمام كل سيارة ،وينظر إليها نظرة سريعة للبحث عن السائق الذي أخذ باقي النقود.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لهذا"
+        },
+        {
+          "index": 1,
+          "text": "السبب"
+        },
+        {
+          "index": 2,
+          "text": "يركض"
+        },
+        {
+          "index": 3,
+          "text": "الكلب،حتى"
+        },
+        {
+          "index": 4,
+          "text": "اليوم"
+        },
+        {
+          "index": 5,
+          "text": "أمام"
+        },
+        {
+          "index": 6,
+          "text": "كل"
+        },
+        {
+          "index": 7,
+          "text": "سيارة"
+        },
+        {
+          "index": 8,
+          "text": "وينظر",
+          "leadingPunct": "،"
+        },
+        {
+          "index": 9,
+          "text": "إليها"
+        },
+        {
+          "index": 10,
+          "text": "نظرة"
+        },
+        {
+          "index": 11,
+          "text": "سريعة"
+        },
+        {
+          "index": 12,
+          "text": "للبحث"
+        },
+        {
+          "index": 13,
+          "text": "عن"
+        },
+        {
+          "index": 14,
+          "text": "السائق"
+        },
+        {
+          "index": 15,
+          "text": "الذي"
+        },
+        {
+          "index": 16,
+          "text": "أخذ"
+        },
+        {
+          "index": 17,
+          "text": "باقي"
+        },
+        {
+          "index": 18,
+          "text": "النقود",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Goat runs away from the sound of a car. She is afraid she will be arrested for not paying her fare.",
+      "targetText": "أما الماعز فقد كانت تهرب عندما تسمع صوت أي سيارة فهي تخاف أن يقبض عليها لأنها لم تدفع ما عليها من النقود.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أما"
+        },
+        {
+          "index": 1,
+          "text": "الماعز"
+        },
+        {
+          "index": 2,
+          "text": "فقد"
+        },
+        {
+          "index": 3,
+          "text": "كانت"
+        },
+        {
+          "index": 4,
+          "text": "تهرب"
+        },
+        {
+          "index": 5,
+          "text": "عندما"
+        },
+        {
+          "index": 6,
+          "text": "تسمع"
+        },
+        {
+          "index": 7,
+          "text": "صوت"
+        },
+        {
+          "index": 8,
+          "text": "أي"
+        },
+        {
+          "index": 9,
+          "text": "سيارة"
+        },
+        {
+          "index": 10,
+          "text": "فهي"
+        },
+        {
+          "index": 11,
+          "text": "تخاف"
+        },
+        {
+          "index": 12,
+          "text": "أن"
+        },
+        {
+          "index": 13,
+          "text": "يقبض"
+        },
+        {
+          "index": 14,
+          "text": "عليها"
+        },
+        {
+          "index": 15,
+          "text": "لأنها"
+        },
+        {
+          "index": 16,
+          "text": "لم"
+        },
+        {
+          "index": 17,
+          "text": "تدفع"
+        },
+        {
+          "index": 18,
+          "text": "ما"
+        },
+        {
+          "index": 19,
+          "text": "عليها"
+        },
+        {
+          "index": 20,
+          "text": "من"
+        },
+        {
+          "index": 21,
+          "text": "النقود",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "And Cow is not bothered when a car is coming. Cow takes her time crossing the road because she knows she paid her fare in full.",
+      "targetText": "أما البقرة فهي لاتهتم عندما تأتي أي سيارة. وتأخذ كثل وقتها بعبور الشارع لأنها تعرف أنها دفعت كل ماعليها كاملا.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "أما"
+        },
+        {
+          "index": 1,
+          "text": "البقرة"
+        },
+        {
+          "index": 2,
+          "text": "فهي"
+        },
+        {
+          "index": 3,
+          "text": "لاتهتم"
+        },
+        {
+          "index": 4,
+          "text": "عندما"
+        },
+        {
+          "index": 5,
+          "text": "تأتي"
+        },
+        {
+          "index": 6,
+          "text": "أي"
+        },
+        {
+          "index": 7,
+          "text": "سيارة",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "وتأخذ"
+        },
+        {
+          "index": 9,
+          "text": "كثل"
+        },
+        {
+          "index": 10,
+          "text": "وقتها"
+        },
+        {
+          "index": 11,
+          "text": "بعبور"
+        },
+        {
+          "index": 12,
+          "text": "الشارع"
+        },
+        {
+          "index": 13,
+          "text": "لأنها"
+        },
+        {
+          "index": 14,
+          "text": "تعرف"
+        },
+        {
+          "index": 15,
+          "text": "أنها"
+        },
+        {
+          "index": 16,
+          "text": "دفعت"
+        },
+        {
+          "index": 17,
+          "text": "كل"
+        },
+        {
+          "index": 18,
+          "text": "ماعليها"
+        },
+        {
+          "index": 19,
+          "text": "كاملا",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 120,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

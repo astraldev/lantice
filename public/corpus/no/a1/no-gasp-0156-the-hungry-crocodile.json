@@ -1,0 +1,216 @@
+{
+  "id": "no-gasp-0156-the-hungry-crocodile",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Den sultne krokodillen",
+  "sourceTitle": "The hungry crocodile",
+  "summary": "Once there was a very hungry crocodile.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Once there was a very hungry crocodile.",
+      "targetText": "Det var en gang en veldig sulten krokodille.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "gang"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "veldig"
+        },
+        {
+          "index": 6,
+          "text": "sulten"
+        },
+        {
+          "index": 7,
+          "text": "krokodille",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "He searched for food slowly and quietly. And then...",
+      "targetText": "Han lette etter mat sakte og lydløst. Og så ...",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "lette"
+        },
+        {
+          "index": 2,
+          "text": "etter"
+        },
+        {
+          "index": 3,
+          "text": "mat"
+        },
+        {
+          "index": 4,
+          "text": "sakte"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "lydløst",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Og"
+        },
+        {
+          "index": 8,
+          "text": "så",
+          "trailingPunct": "..."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "POW!!! The crocodile strikes!",
+      "targetText": "Pang! Krokodillen slår til!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pang",
+          "trailingPunct": "!"
+        },
+        {
+          "index": 1,
+          "text": "Krokodillen"
+        },
+        {
+          "index": 2,
+          "text": "slår"
+        },
+        {
+          "index": 3,
+          "text": "til",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "After that he is no longer hungry, and he is happy.",
+      "targetText": "Etterpå er han ikke sulten lenger, og han er fornøyd.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Etterpå"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "han"
+        },
+        {
+          "index": 3,
+          "text": "ikke"
+        },
+        {
+          "index": 4,
+          "text": "sulten"
+        },
+        {
+          "index": 5,
+          "text": "lenger",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "han"
+        },
+        {
+          "index": 8,
+          "text": "er"
+        },
+        {
+          "index": 9,
+          "text": "fornøyd",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Until he gets hungry again.",
+      "targetText": "Til han blir sulten igjen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Til"
+        },
+        {
+          "index": 1,
+          "text": "han"
+        },
+        {
+          "index": 2,
+          "text": "blir"
+        },
+        {
+          "index": 3,
+          "text": "sulten"
+        },
+        {
+          "index": 4,
+          "text": "igjen",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 36,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

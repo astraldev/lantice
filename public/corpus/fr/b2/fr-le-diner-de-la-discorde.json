@@ -1,0 +1,1597 @@
+{
+  "id": "fr-le-diner-de-la-discorde",
+  "language": "fr",
+  "languageLabel": "French",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "Le dîner de la discorde",
+  "sourceTitle": "Le dîner de la discorde",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Sunday dinner at the Montforts' was an institution. Every week, the family gathered around a mahogany table in the sixteenth arrondissement.",
+      "targetText": "Le dîner du dimanche chez les Montfort était une institution. Chaque semaine, la famille se réunissait autour d'une table d'acajou dans le seizième arrondissement.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "dîner",
+          "gloss": "the dinner"
+        },
+        {
+          "index": 2,
+          "text": "du"
+        },
+        {
+          "index": 3,
+          "text": "dimanche"
+        },
+        {
+          "index": 4,
+          "text": "chez"
+        },
+        {
+          "index": 5,
+          "text": "les"
+        },
+        {
+          "index": 6,
+          "text": "Montfort"
+        },
+        {
+          "index": 7,
+          "text": "était"
+        },
+        {
+          "index": 8,
+          "text": "une"
+        },
+        {
+          "index": 9,
+          "text": "institution",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Chaque"
+        },
+        {
+          "index": 11,
+          "text": "semaine",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "la"
+        },
+        {
+          "index": 13,
+          "text": "famille"
+        },
+        {
+          "index": 14,
+          "text": "se"
+        },
+        {
+          "index": 15,
+          "text": "réunissait"
+        },
+        {
+          "index": 16,
+          "text": "autour"
+        },
+        {
+          "index": 17,
+          "text": "une",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 18,
+          "text": "table"
+        },
+        {
+          "index": 19,
+          "text": "acajou",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 20,
+          "text": "dans"
+        },
+        {
+          "index": 21,
+          "text": "le"
+        },
+        {
+          "index": 22,
+          "text": "seizième"
+        },
+        {
+          "index": 23,
+          "text": "arrondissement",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "That Sunday, Clara arrived first, as always. Her mother arranged the silverware with surgical precision. Her father read Le Figaro in his armchair.",
+      "targetText": "Ce dimanche-là, Clara arriva la première, comme toujours. Sa mère disposait les couverts avec une précision chirurgicale. Son père lisait Le Figaro dans son fauteuil.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ce"
+        },
+        {
+          "index": 1,
+          "text": "dimanche-là",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "Clara"
+        },
+        {
+          "index": 3,
+          "text": "arriva"
+        },
+        {
+          "index": 4,
+          "text": "la"
+        },
+        {
+          "index": 5,
+          "text": "première",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "comme"
+        },
+        {
+          "index": 7,
+          "text": "toujours",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Sa"
+        },
+        {
+          "index": 9,
+          "text": "mère"
+        },
+        {
+          "index": 10,
+          "text": "disposait"
+        },
+        {
+          "index": 11,
+          "text": "les"
+        },
+        {
+          "index": 12,
+          "text": "couverts"
+        },
+        {
+          "index": 13,
+          "text": "avec"
+        },
+        {
+          "index": 14,
+          "text": "une"
+        },
+        {
+          "index": 15,
+          "text": "précision"
+        },
+        {
+          "index": 16,
+          "text": "chirurgicale",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Son"
+        },
+        {
+          "index": 18,
+          "text": "père"
+        },
+        {
+          "index": 19,
+          "text": "lisait"
+        },
+        {
+          "index": 20,
+          "text": "Le"
+        },
+        {
+          "index": 21,
+          "text": "Figaro"
+        },
+        {
+          "index": 22,
+          "text": "dans"
+        },
+        {
+          "index": 23,
+          "text": "son"
+        },
+        {
+          "index": 24,
+          "text": "fauteuil",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Her brother, Antoine, walked in with a bottle under his arm. He had chosen a Saint-Émilion grand cru, a wine their father particularly cherished. But the label bore the name of an estate Clara knew well.",
+      "targetText": "Son frère, Antoine, entra avec une bouteille sous le bras. Il avait choisi un saint-émilion grand cru, un vin que leur père affectionnait particulièrement. Mais l'étiquette portait le nom d'un domaine que Clara connaissait bien.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Son"
+        },
+        {
+          "index": 1,
+          "text": "frère",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "Antoine",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "entra"
+        },
+        {
+          "index": 4,
+          "text": "avec"
+        },
+        {
+          "index": 5,
+          "text": "une"
+        },
+        {
+          "index": 6,
+          "text": "bouteille",
+          "gloss": "the bottle"
+        },
+        {
+          "index": 7,
+          "text": "sous"
+        },
+        {
+          "index": 8,
+          "text": "le"
+        },
+        {
+          "index": 9,
+          "text": "bras",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Il"
+        },
+        {
+          "index": 11,
+          "text": "avait"
+        },
+        {
+          "index": 12,
+          "text": "choisi"
+        },
+        {
+          "index": 13,
+          "text": "un"
+        },
+        {
+          "index": 14,
+          "text": "saint-émilion"
+        },
+        {
+          "index": 15,
+          "text": "grand"
+        },
+        {
+          "index": 16,
+          "text": "cru",
+          "trailingPunct": ","
+        },
+        {
+          "index": 17,
+          "text": "un"
+        },
+        {
+          "index": 18,
+          "text": "vin"
+        },
+        {
+          "index": 19,
+          "text": "que"
+        },
+        {
+          "index": 20,
+          "text": "leur"
+        },
+        {
+          "index": 21,
+          "text": "père"
+        },
+        {
+          "index": 22,
+          "text": "affectionnait"
+        },
+        {
+          "index": 23,
+          "text": "particulièrement",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Mais"
+        },
+        {
+          "index": 25,
+          "text": "étiquette",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 26,
+          "text": "portait"
+        },
+        {
+          "index": 27,
+          "text": "le"
+        },
+        {
+          "index": 28,
+          "text": "nom"
+        },
+        {
+          "index": 29,
+          "text": "un",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 30,
+          "text": "domaine",
+          "gloss": "the estate; the vineyard"
+        },
+        {
+          "index": 31,
+          "text": "que"
+        },
+        {
+          "index": 32,
+          "text": "Clara"
+        },
+        {
+          "index": 33,
+          "text": "connaissait"
+        },
+        {
+          "index": 34,
+          "text": "bien",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "When Antoine placed the bottle on the table, silence fell. The father looked up from his newspaper. The mother stopped arranging the silverware. Clara felt the floor give way beneath her.",
+      "targetText": "Quand Antoine posa la bouteille sur la table, le silence se fit. Le père leva les yeux de son journal. La mère cessa de disposer les couverts. Clara sentit le sol se dérober sous elle.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Quand"
+        },
+        {
+          "index": 1,
+          "text": "Antoine"
+        },
+        {
+          "index": 2,
+          "text": "posa"
+        },
+        {
+          "index": 3,
+          "text": "la"
+        },
+        {
+          "index": 4,
+          "text": "bouteille",
+          "gloss": "the bottle"
+        },
+        {
+          "index": 5,
+          "text": "sur"
+        },
+        {
+          "index": 6,
+          "text": "la"
+        },
+        {
+          "index": 7,
+          "text": "table",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "le"
+        },
+        {
+          "index": 9,
+          "text": "silence"
+        },
+        {
+          "index": 10,
+          "text": "se"
+        },
+        {
+          "index": 11,
+          "text": "fit",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Le"
+        },
+        {
+          "index": 13,
+          "text": "père"
+        },
+        {
+          "index": 14,
+          "text": "leva"
+        },
+        {
+          "index": 15,
+          "text": "les"
+        },
+        {
+          "index": 16,
+          "text": "yeux"
+        },
+        {
+          "index": 17,
+          "text": "de"
+        },
+        {
+          "index": 18,
+          "text": "son"
+        },
+        {
+          "index": 19,
+          "text": "journal",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "La"
+        },
+        {
+          "index": 21,
+          "text": "mère"
+        },
+        {
+          "index": 22,
+          "text": "cessa"
+        },
+        {
+          "index": 23,
+          "text": "de"
+        },
+        {
+          "index": 24,
+          "text": "disposer"
+        },
+        {
+          "index": 25,
+          "text": "les"
+        },
+        {
+          "index": 26,
+          "text": "couverts",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "Clara"
+        },
+        {
+          "index": 28,
+          "text": "sentit"
+        },
+        {
+          "index": 29,
+          "text": "le"
+        },
+        {
+          "index": 30,
+          "text": "sol"
+        },
+        {
+          "index": 31,
+          "text": "se"
+        },
+        {
+          "index": 32,
+          "text": "dérober"
+        },
+        {
+          "index": 33,
+          "text": "sous"
+        },
+        {
+          "index": 34,
+          "text": "elle",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The estate in question belonged to Hélène, their father's former business partner. She had left the family business under conditions that no one ever mentioned openly.",
+      "targetText": "Le domaine en question appartenait à Hélène, l'ancienne associée de leur père. Elle avait quitté l'entreprise familiale dans des conditions que personne n'évoquait jamais ouvertement.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "domaine",
+          "gloss": "the estate; the vineyard"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "question"
+        },
+        {
+          "index": 4,
+          "text": "appartenait"
+        },
+        {
+          "index": 5,
+          "text": "à"
+        },
+        {
+          "index": 6,
+          "text": "Hélène",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "ancienne",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 8,
+          "text": "associée"
+        },
+        {
+          "index": 9,
+          "text": "de"
+        },
+        {
+          "index": 10,
+          "text": "leur"
+        },
+        {
+          "index": 11,
+          "text": "père",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Elle"
+        },
+        {
+          "index": 13,
+          "text": "avait"
+        },
+        {
+          "index": 14,
+          "text": "quitté"
+        },
+        {
+          "index": 15,
+          "text": "entreprise",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 16,
+          "text": "familiale"
+        },
+        {
+          "index": 17,
+          "text": "dans"
+        },
+        {
+          "index": 18,
+          "text": "des"
+        },
+        {
+          "index": 19,
+          "text": "conditions"
+        },
+        {
+          "index": 20,
+          "text": "que"
+        },
+        {
+          "index": 21,
+          "text": "personne"
+        },
+        {
+          "index": 22,
+          "text": "évoquait",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 23,
+          "text": "jamais"
+        },
+        {
+          "index": 24,
+          "text": "ouvertement",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "For twenty years, no one had uttered that name at the table. That evening, a simple wine had brought it back to the surface. Clara glared at her brother.",
+      "targetText": "Pendant vingt ans, personne n'avait prononcé ce nom à table. Ce soir-là, un simple vin l'avait ramené à la surface. Clara fusilla son frère du regard.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Pendant"
+        },
+        {
+          "index": 1,
+          "text": "vingt"
+        },
+        {
+          "index": 2,
+          "text": "ans",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "personne"
+        },
+        {
+          "index": 4,
+          "text": "avait",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 5,
+          "text": "prononcé"
+        },
+        {
+          "index": 6,
+          "text": "ce"
+        },
+        {
+          "index": 7,
+          "text": "nom"
+        },
+        {
+          "index": 8,
+          "text": "à"
+        },
+        {
+          "index": 9,
+          "text": "table",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Ce"
+        },
+        {
+          "index": 11,
+          "text": "soir-là",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "un"
+        },
+        {
+          "index": 13,
+          "text": "simple"
+        },
+        {
+          "index": 14,
+          "text": "vin"
+        },
+        {
+          "index": 15,
+          "text": "avait",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 16,
+          "text": "ramené"
+        },
+        {
+          "index": 17,
+          "text": "à"
+        },
+        {
+          "index": 18,
+          "text": "la"
+        },
+        {
+          "index": 19,
+          "text": "surface",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Clara"
+        },
+        {
+          "index": 21,
+          "text": "fusilla"
+        },
+        {
+          "index": 22,
+          "text": "son"
+        },
+        {
+          "index": 23,
+          "text": "frère"
+        },
+        {
+          "index": 24,
+          "text": "du"
+        },
+        {
+          "index": 25,
+          "text": "regard",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "Antoine broke the silence with a falsely light tone. \"It's an excellent vintage. I thought it would please everyone.\"",
+      "targetText": "Antoine brisa le silence d'un ton faussement léger. « C'est un excellent millésime. Je me suis dit que cela ferait plaisir à tout le monde. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Antoine"
+        },
+        {
+          "index": 1,
+          "text": "brisa"
+        },
+        {
+          "index": 2,
+          "text": "le"
+        },
+        {
+          "index": 3,
+          "text": "silence"
+        },
+        {
+          "index": 4,
+          "text": "un",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 5,
+          "text": "ton"
+        },
+        {
+          "index": 6,
+          "text": "faussement"
+        },
+        {
+          "index": 7,
+          "text": "léger",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "est",
+          "leadingPunct": "« C'"
+        },
+        {
+          "index": 9,
+          "text": "un"
+        },
+        {
+          "index": 10,
+          "text": "excellent"
+        },
+        {
+          "index": 11,
+          "text": "millésime",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "Je"
+        },
+        {
+          "index": 13,
+          "text": "me"
+        },
+        {
+          "index": 14,
+          "text": "suis"
+        },
+        {
+          "index": 15,
+          "text": "dit"
+        },
+        {
+          "index": 16,
+          "text": "que"
+        },
+        {
+          "index": 17,
+          "text": "cela"
+        },
+        {
+          "index": 18,
+          "text": "ferait"
+        },
+        {
+          "index": 19,
+          "text": "plaisir"
+        },
+        {
+          "index": 20,
+          "text": "à"
+        },
+        {
+          "index": 21,
+          "text": "tout"
+        },
+        {
+          "index": 22,
+          "text": "le"
+        },
+        {
+          "index": 23,
+          "text": "monde",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "\"You know very well what you're doing,\" Clara replied, her voice trembling with contained anger. \"This bottle is not a coincidence.\"",
+      "targetText": "« Tu sais très bien ce que tu fais, » répondit Clara, la voix tremblante de colère contenue. « Cette bouteille n'est pas un hasard. »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Tu",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 1,
+          "text": "sais"
+        },
+        {
+          "index": 2,
+          "text": "très"
+        },
+        {
+          "index": 3,
+          "text": "bien"
+        },
+        {
+          "index": 4,
+          "text": "ce"
+        },
+        {
+          "index": 5,
+          "text": "que"
+        },
+        {
+          "index": 6,
+          "text": "tu"
+        },
+        {
+          "index": 7,
+          "text": "fais",
+          "trailingPunct": ", »"
+        },
+        {
+          "index": 8,
+          "text": "répondit"
+        },
+        {
+          "index": 9,
+          "text": "Clara",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "la"
+        },
+        {
+          "index": 11,
+          "text": "voix"
+        },
+        {
+          "index": 12,
+          "text": "tremblante"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "colère"
+        },
+        {
+          "index": 15,
+          "text": "contenue",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Cette",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 17,
+          "text": "bouteille",
+          "gloss": "the bottle"
+        },
+        {
+          "index": 18,
+          "text": "est",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 19,
+          "text": "pas"
+        },
+        {
+          "index": 20,
+          "text": "un"
+        },
+        {
+          "index": 21,
+          "text": "hasard",
+          "trailingPunct": ". »"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "The father put down his newspaper. He looked at his two children, then at the bottle. \"We're not going to ruin a dinner over a wine,\" he said. But the tension in his voice betrayed his words.",
+      "targetText": "Le père reposa son journal. Il regarda ses deux enfants, puis la bouteille. « Nous n'allons pas gâcher un dîner pour un vin, » dit-il. Mais la tension dans sa voix trahissait ses paroles.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "père"
+        },
+        {
+          "index": 2,
+          "text": "reposa"
+        },
+        {
+          "index": 3,
+          "text": "son"
+        },
+        {
+          "index": 4,
+          "text": "journal",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Il"
+        },
+        {
+          "index": 6,
+          "text": "regarda"
+        },
+        {
+          "index": 7,
+          "text": "ses"
+        },
+        {
+          "index": 8,
+          "text": "deux"
+        },
+        {
+          "index": 9,
+          "text": "enfants",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "puis"
+        },
+        {
+          "index": 11,
+          "text": "la"
+        },
+        {
+          "index": 12,
+          "text": "bouteille",
+          "trailingPunct": ".",
+          "gloss": "the bottle"
+        },
+        {
+          "index": 13,
+          "text": "Nous",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 14,
+          "text": "allons",
+          "leadingPunct": "n'"
+        },
+        {
+          "index": 15,
+          "text": "pas"
+        },
+        {
+          "index": 16,
+          "text": "gâcher"
+        },
+        {
+          "index": 17,
+          "text": "un"
+        },
+        {
+          "index": 18,
+          "text": "dîner",
+          "gloss": "the dinner"
+        },
+        {
+          "index": 19,
+          "text": "pour"
+        },
+        {
+          "index": 20,
+          "text": "un"
+        },
+        {
+          "index": 21,
+          "text": "vin",
+          "trailingPunct": ", »"
+        },
+        {
+          "index": 22,
+          "text": "dit-il",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "Mais"
+        },
+        {
+          "index": 24,
+          "text": "la"
+        },
+        {
+          "index": 25,
+          "text": "tension"
+        },
+        {
+          "index": 26,
+          "text": "dans"
+        },
+        {
+          "index": 27,
+          "text": "sa"
+        },
+        {
+          "index": 28,
+          "text": "voix"
+        },
+        {
+          "index": 29,
+          "text": "trahissait"
+        },
+        {
+          "index": 30,
+          "text": "ses"
+        },
+        {
+          "index": 31,
+          "text": "paroles",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Dinner unfolded in an electric atmosphere. Each bite seemed to weigh heavily. The mother changed the subject three times, without success. The wine sat on the table, opened but untouched in the glasses.",
+      "targetText": "Le dîner se déroula dans une atmosphère électrique. Chaque bouchée semblait peser. La mère changea de sujet trois fois, sans succès. Le vin restait sur la table, ouvert mais intact dans les verres.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Le"
+        },
+        {
+          "index": 1,
+          "text": "dîner",
+          "gloss": "the dinner"
+        },
+        {
+          "index": 2,
+          "text": "se"
+        },
+        {
+          "index": 3,
+          "text": "déroula"
+        },
+        {
+          "index": 4,
+          "text": "dans"
+        },
+        {
+          "index": 5,
+          "text": "une"
+        },
+        {
+          "index": 6,
+          "text": "atmosphère"
+        },
+        {
+          "index": 7,
+          "text": "électrique",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Chaque"
+        },
+        {
+          "index": 9,
+          "text": "bouchée"
+        },
+        {
+          "index": 10,
+          "text": "semblait"
+        },
+        {
+          "index": 11,
+          "text": "peser",
+          "trailingPunct": "."
+        },
+        {
+          "index": 12,
+          "text": "La"
+        },
+        {
+          "index": 13,
+          "text": "mère"
+        },
+        {
+          "index": 14,
+          "text": "changea"
+        },
+        {
+          "index": 15,
+          "text": "de"
+        },
+        {
+          "index": 16,
+          "text": "sujet"
+        },
+        {
+          "index": 17,
+          "text": "trois"
+        },
+        {
+          "index": 18,
+          "text": "fois",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "sans"
+        },
+        {
+          "index": 20,
+          "text": "succès",
+          "trailingPunct": "."
+        },
+        {
+          "index": 21,
+          "text": "Le"
+        },
+        {
+          "index": 22,
+          "text": "vin"
+        },
+        {
+          "index": 23,
+          "text": "restait"
+        },
+        {
+          "index": 24,
+          "text": "sur"
+        },
+        {
+          "index": 25,
+          "text": "la"
+        },
+        {
+          "index": 26,
+          "text": "table",
+          "trailingPunct": ","
+        },
+        {
+          "index": 27,
+          "text": "ouvert"
+        },
+        {
+          "index": 28,
+          "text": "mais"
+        },
+        {
+          "index": 29,
+          "text": "intact"
+        },
+        {
+          "index": 30,
+          "text": "dans"
+        },
+        {
+          "index": 31,
+          "text": "les"
+        },
+        {
+          "index": 32,
+          "text": "verres",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "As they left, Clara grabbed Antoine by the arm in the hallway. “Why today? Why this wine?” He looked at her for a long moment. “Because it's time this story came out, Clara. Don't you think?”",
+      "targetText": "En partant, Clara attrapa Antoine par le bras dans l'entrée. « Pourquoi aujourd'hui ? Pourquoi ce vin ? » Il la regarda longuement. « Parce qu'il est temps que cette histoire sorte, Clara. Tu ne crois pas ? »",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "partant",
+          "trailingPunct": ","
+        },
+        {
+          "index": 2,
+          "text": "Clara"
+        },
+        {
+          "index": 3,
+          "text": "attrapa"
+        },
+        {
+          "index": 4,
+          "text": "Antoine"
+        },
+        {
+          "index": 5,
+          "text": "par"
+        },
+        {
+          "index": 6,
+          "text": "le"
+        },
+        {
+          "index": 7,
+          "text": "bras"
+        },
+        {
+          "index": 8,
+          "text": "dans"
+        },
+        {
+          "index": 9,
+          "text": "entrée",
+          "leadingPunct": "l'",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Pourquoi",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 11,
+          "text": "aujourd'hui",
+          "trailingPunct": " ?"
+        },
+        {
+          "index": 12,
+          "text": "Pourquoi"
+        },
+        {
+          "index": 13,
+          "text": "ce"
+        },
+        {
+          "index": 14,
+          "text": "vin",
+          "trailingPunct": " ? »"
+        },
+        {
+          "index": 15,
+          "text": "Il"
+        },
+        {
+          "index": 16,
+          "text": "la"
+        },
+        {
+          "index": 17,
+          "text": "regarda"
+        },
+        {
+          "index": 18,
+          "text": "longuement",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Parce",
+          "leadingPunct": "« "
+        },
+        {
+          "index": 20,
+          "text": "il",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 21,
+          "text": "est"
+        },
+        {
+          "index": 22,
+          "text": "temps"
+        },
+        {
+          "index": 23,
+          "text": "que"
+        },
+        {
+          "index": 24,
+          "text": "cette"
+        },
+        {
+          "index": 25,
+          "text": "histoire"
+        },
+        {
+          "index": 26,
+          "text": "sorte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 27,
+          "text": "Clara",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Tu"
+        },
+        {
+          "index": 29,
+          "text": "ne"
+        },
+        {
+          "index": 30,
+          "text": "crois"
+        },
+        {
+          "index": 31,
+          "text": "pas",
+          "trailingPunct": " ? »"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "Clara didn't answer. She walked down the stairs thinking about all those years of silence, the dinners where everyone pretended not to know what everyone knew. Maybe Antoine was right.",
+      "targetText": "Clara ne répondit pas. Elle descendit l'escalier en pensant à toutes ces années de silence, aux dîners où l'on feignait d'ignorer ce que tout le monde savait. Peut-être qu'Antoine avait raison.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Clara"
+        },
+        {
+          "index": 1,
+          "text": "ne"
+        },
+        {
+          "index": 2,
+          "text": "répondit"
+        },
+        {
+          "index": 3,
+          "text": "pas",
+          "trailingPunct": "."
+        },
+        {
+          "index": 4,
+          "text": "Elle"
+        },
+        {
+          "index": 5,
+          "text": "descendit"
+        },
+        {
+          "index": 6,
+          "text": "escalier",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 7,
+          "text": "en"
+        },
+        {
+          "index": 8,
+          "text": "pensant"
+        },
+        {
+          "index": 9,
+          "text": "à"
+        },
+        {
+          "index": 10,
+          "text": "toutes"
+        },
+        {
+          "index": 11,
+          "text": "ces"
+        },
+        {
+          "index": 12,
+          "text": "années"
+        },
+        {
+          "index": 13,
+          "text": "de"
+        },
+        {
+          "index": 14,
+          "text": "silence",
+          "trailingPunct": ","
+        },
+        {
+          "index": 15,
+          "text": "aux"
+        },
+        {
+          "index": 16,
+          "text": "dîners"
+        },
+        {
+          "index": 17,
+          "text": "où"
+        },
+        {
+          "index": 18,
+          "text": "on",
+          "leadingPunct": "l'"
+        },
+        {
+          "index": 19,
+          "text": "feignait"
+        },
+        {
+          "index": 20,
+          "text": "ignorer",
+          "leadingPunct": "d'"
+        },
+        {
+          "index": 21,
+          "text": "ce"
+        },
+        {
+          "index": 22,
+          "text": "que"
+        },
+        {
+          "index": 23,
+          "text": "tout"
+        },
+        {
+          "index": 24,
+          "text": "le"
+        },
+        {
+          "index": 25,
+          "text": "monde"
+        },
+        {
+          "index": 26,
+          "text": "savait",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "Peut-être"
+        },
+        {
+          "index": 28,
+          "text": "Antoine",
+          "leadingPunct": "qu'"
+        },
+        {
+          "index": 29,
+          "text": "avait"
+        },
+        {
+          "index": 30,
+          "text": "raison",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 344,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-french/b2-stories/le-diner-de-la-discorde"
+  },
+  "summary": "A wine choice at a family dinner in a bourgeois Parisian home escalates into a confrontation about an old betrayal.",
+  "readingMinutes": 3,
+  "accents": [
+    "é",
+    "è",
+    "ê",
+    "ë",
+    "à",
+    "â",
+    "ç",
+    "ù",
+    "û",
+    "ô",
+    "î",
+    "ï",
+    "œ"
+  ]
+}

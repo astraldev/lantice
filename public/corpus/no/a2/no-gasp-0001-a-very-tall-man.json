@@ -1,0 +1,441 @@
+{
+  "id": "no-gasp-0001-a-very-tall-man",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "En veldig høy mann",
+  "sourceTitle": "A very tall man",
+  "summary": "His hoe was too short.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "His hoe was too short.",
+      "targetText": "Hakka hans var for kort.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hakka"
+        },
+        {
+          "index": 1,
+          "text": "hans"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "kort",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "His doorway was too low.",
+      "targetText": "Døråpningen hans var for lav.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Døråpningen"
+        },
+        {
+          "index": 1,
+          "text": "hans"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "lav",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "His bed was too short.",
+      "targetText": "Sengen hans var for kort.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sengen"
+        },
+        {
+          "index": 1,
+          "text": "hans"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "kort",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "His bicycle was too short.",
+      "targetText": "Sykkelen hans var for lav.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sykkelen"
+        },
+        {
+          "index": 1,
+          "text": "hans"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "lav",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "This man was too tall!",
+      "targetText": "Denne mannen var for høy!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Denne"
+        },
+        {
+          "index": 1,
+          "text": "mannen"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "høy",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "He made a very long hoe handle.",
+      "targetText": "Han lagde et veldig langt hakkeskaft.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "lagde"
+        },
+        {
+          "index": 2,
+          "text": "et"
+        },
+        {
+          "index": 3,
+          "text": "veldig"
+        },
+        {
+          "index": 4,
+          "text": "langt"
+        },
+        {
+          "index": 5,
+          "text": "hakkeskaft",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "He made very high door frames.",
+      "targetText": "Han lagde en veldig høy dørramme.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "lagde"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "veldig"
+        },
+        {
+          "index": 4,
+          "text": "høy"
+        },
+        {
+          "index": 5,
+          "text": "dørramme",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "He made a very long bed.",
+      "targetText": "Han lagde en veldig lang seng.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "lagde"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "veldig"
+        },
+        {
+          "index": 4,
+          "text": "lang"
+        },
+        {
+          "index": 5,
+          "text": "seng",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "He bought a very high bicycle.",
+      "targetText": "Han kjøpte en veldig høy sykkel.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "kjøpte"
+        },
+        {
+          "index": 2,
+          "text": "en"
+        },
+        {
+          "index": 3,
+          "text": "veldig"
+        },
+        {
+          "index": 4,
+          "text": "høy"
+        },
+        {
+          "index": 5,
+          "text": "sykkel",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "He sat on a very high chair. He ate with a very long fork.",
+      "targetText": "Han satt på en veldig høy stol. Han spiste med en veldig lang gaffel.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "satt"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "en"
+        },
+        {
+          "index": 4,
+          "text": "veldig"
+        },
+        {
+          "index": 5,
+          "text": "høy"
+        },
+        {
+          "index": 6,
+          "text": "stol",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Han"
+        },
+        {
+          "index": 8,
+          "text": "spiste"
+        },
+        {
+          "index": 9,
+          "text": "med"
+        },
+        {
+          "index": 10,
+          "text": "en"
+        },
+        {
+          "index": 11,
+          "text": "veldig"
+        },
+        {
+          "index": 12,
+          "text": "lang"
+        },
+        {
+          "index": 13,
+          "text": "gaffel",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "He left his house and lived in a big forest. He lived for many years.",
+      "targetText": "Han reiste fra huset sitt og bodde i en stor skog. Han levde i mange år.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "reiste"
+        },
+        {
+          "index": 2,
+          "text": "fra"
+        },
+        {
+          "index": 3,
+          "text": "huset"
+        },
+        {
+          "index": 4,
+          "text": "sitt"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "bodde"
+        },
+        {
+          "index": 7,
+          "text": "i"
+        },
+        {
+          "index": 8,
+          "text": "en"
+        },
+        {
+          "index": 9,
+          "text": "stor"
+        },
+        {
+          "index": 10,
+          "text": "skog",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Han"
+        },
+        {
+          "index": 12,
+          "text": "levde"
+        },
+        {
+          "index": 13,
+          "text": "i"
+        },
+        {
+          "index": 14,
+          "text": "mange"
+        },
+        {
+          "index": 15,
+          "text": "år",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 79,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

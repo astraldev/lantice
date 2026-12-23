@@ -1,0 +1,656 @@
+{
+  "id": "no-gasp-0095-zama-is-great",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "A2",
+  "title": "Zama er flink!",
+  "sourceTitle": "Zama is great!",
+  "summary": "My little brother sleeps very late. I wake early, because I am great!",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "My little brother sleeps very late. I wake early, because I am great!",
+      "targetText": "Lillebroren min sover veldig lenge. Jeg våkner tidlig fordi jeg er flink!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Lillebroren"
+        },
+        {
+          "index": 1,
+          "text": "min"
+        },
+        {
+          "index": 2,
+          "text": "sover"
+        },
+        {
+          "index": 3,
+          "text": "veldig"
+        },
+        {
+          "index": 4,
+          "text": "lenge",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Jeg"
+        },
+        {
+          "index": 6,
+          "text": "våkner"
+        },
+        {
+          "index": 7,
+          "text": "tidlig"
+        },
+        {
+          "index": 8,
+          "text": "fordi"
+        },
+        {
+          "index": 9,
+          "text": "jeg"
+        },
+        {
+          "index": 10,
+          "text": "er"
+        },
+        {
+          "index": 11,
+          "text": "flink",
+          "trailingPunct": "!"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "I am the one who lets in the sun.",
+      "targetText": "Jeg er den som slipper solen inn.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "den"
+        },
+        {
+          "index": 3,
+          "text": "som"
+        },
+        {
+          "index": 4,
+          "text": "slipper"
+        },
+        {
+          "index": 5,
+          "text": "solen"
+        },
+        {
+          "index": 6,
+          "text": "inn",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "\"You're my morning star,\" says Ma.",
+      "targetText": "«Du er min morgenstjerne», sier mamma.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Du",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "min"
+        },
+        {
+          "index": 3,
+          "text": "morgenstjerne",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 4,
+          "text": "sier"
+        },
+        {
+          "index": 5,
+          "text": "mamma",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "I wash myself, I don't need any help.",
+      "targetText": "Jeg vasker meg selv, jeg vil ikke ha hjelp.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "vasker"
+        },
+        {
+          "index": 2,
+          "text": "meg"
+        },
+        {
+          "index": 3,
+          "text": "selv",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "jeg"
+        },
+        {
+          "index": 5,
+          "text": "vil"
+        },
+        {
+          "index": 6,
+          "text": "ikke"
+        },
+        {
+          "index": 7,
+          "text": "ha"
+        },
+        {
+          "index": 8,
+          "text": "hjelp",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "I can cope with cold water and blue smelly soap.",
+      "targetText": "Jeg tåler kaldt vann og blå stinkende såpe.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "tåler"
+        },
+        {
+          "index": 2,
+          "text": "kaldt"
+        },
+        {
+          "index": 3,
+          "text": "vann"
+        },
+        {
+          "index": 4,
+          "text": "og"
+        },
+        {
+          "index": 5,
+          "text": "blå"
+        },
+        {
+          "index": 6,
+          "text": "stinkende"
+        },
+        {
+          "index": 7,
+          "text": "såpe",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Ma reminds, \"Don't forget teeth.\" I reply, \"Never, not me!\"",
+      "targetText": "Mamma minner meg på tannpussen: «Glem ikke tennene.» Jeg svarer: «Aldri, ikke jeg!»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Mamma"
+        },
+        {
+          "index": 1,
+          "text": "minner"
+        },
+        {
+          "index": 2,
+          "text": "meg"
+        },
+        {
+          "index": 3,
+          "text": "på"
+        },
+        {
+          "index": 4,
+          "text": "tannpussen",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 5,
+          "text": "Glem",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 6,
+          "text": "ikke"
+        },
+        {
+          "index": 7,
+          "text": "tennene",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 8,
+          "text": "Jeg"
+        },
+        {
+          "index": 9,
+          "text": "svarer",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 10,
+          "text": "Aldri",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 11,
+          "text": "ikke"
+        },
+        {
+          "index": 12,
+          "text": "jeg",
+          "trailingPunct": "!»"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "After washing, I greet Grandpa and Auntie, and wish them a good day.",
+      "targetText": "Etter kroppsvasken hilser jeg på bestefar og tante og ønsker dem en god dag.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Etter"
+        },
+        {
+          "index": 1,
+          "text": "kroppsvasken"
+        },
+        {
+          "index": 2,
+          "text": "hilser"
+        },
+        {
+          "index": 3,
+          "text": "jeg"
+        },
+        {
+          "index": 4,
+          "text": "på"
+        },
+        {
+          "index": 5,
+          "text": "bestefar"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "tante"
+        },
+        {
+          "index": 8,
+          "text": "og"
+        },
+        {
+          "index": 9,
+          "text": "ønsker"
+        },
+        {
+          "index": 10,
+          "text": "dem"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "god"
+        },
+        {
+          "index": 13,
+          "text": "dag",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Then I dress myself, \"I'm big now Ma,\" I say.",
+      "targetText": "Så kler jeg på meg selv. «Jeg er stor nå, mamma», sier jeg.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Så"
+        },
+        {
+          "index": 1,
+          "text": "kler"
+        },
+        {
+          "index": 2,
+          "text": "jeg"
+        },
+        {
+          "index": 3,
+          "text": "på"
+        },
+        {
+          "index": 4,
+          "text": "meg"
+        },
+        {
+          "index": 5,
+          "text": "selv",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Jeg",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 7,
+          "text": "er"
+        },
+        {
+          "index": 8,
+          "text": "stor"
+        },
+        {
+          "index": 9,
+          "text": "nå",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "mamma",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 11,
+          "text": "sier"
+        },
+        {
+          "index": 12,
+          "text": "jeg",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "I can close my buttons and buckle my shoes.",
+      "targetText": "Jeg kan kneppe knapper og spenne skoene mine.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "kan"
+        },
+        {
+          "index": 2,
+          "text": "kneppe"
+        },
+        {
+          "index": 3,
+          "text": "knapper"
+        },
+        {
+          "index": 4,
+          "text": "og"
+        },
+        {
+          "index": 5,
+          "text": "spenne"
+        },
+        {
+          "index": 6,
+          "text": "skoene"
+        },
+        {
+          "index": 7,
+          "text": "mine",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "And I make sure little brother knows all the school news.",
+      "targetText": "Og jeg sørger for at lillebror får vite alt nytt fra skolen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Og"
+        },
+        {
+          "index": 1,
+          "text": "jeg"
+        },
+        {
+          "index": 2,
+          "text": "sørger"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "at"
+        },
+        {
+          "index": 5,
+          "text": "lillebror"
+        },
+        {
+          "index": 6,
+          "text": "får"
+        },
+        {
+          "index": 7,
+          "text": "vite"
+        },
+        {
+          "index": 8,
+          "text": "alt"
+        },
+        {
+          "index": 9,
+          "text": "nytt"
+        },
+        {
+          "index": 10,
+          "text": "fra"
+        },
+        {
+          "index": 11,
+          "text": "skolen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "In class I do my best in every way.",
+      "targetText": "I timene gjør jeg alltid mitt beste.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "I"
+        },
+        {
+          "index": 1,
+          "text": "timene"
+        },
+        {
+          "index": 2,
+          "text": "gjør"
+        },
+        {
+          "index": 3,
+          "text": "jeg"
+        },
+        {
+          "index": 4,
+          "text": "alltid"
+        },
+        {
+          "index": 5,
+          "text": "mitt"
+        },
+        {
+          "index": 6,
+          "text": "beste",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "I do all these good things every day. But the thing I like most, is to play and play!",
+      "targetText": "Jeg gjør alle disse gode tingene hver dag. Men det jeg liker mest, er å leke og leke!",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "gjør"
+        },
+        {
+          "index": 2,
+          "text": "alle"
+        },
+        {
+          "index": 3,
+          "text": "disse"
+        },
+        {
+          "index": 4,
+          "text": "gode"
+        },
+        {
+          "index": 5,
+          "text": "tingene"
+        },
+        {
+          "index": 6,
+          "text": "hver"
+        },
+        {
+          "index": 7,
+          "text": "dag",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Men"
+        },
+        {
+          "index": 9,
+          "text": "det"
+        },
+        {
+          "index": 10,
+          "text": "jeg"
+        },
+        {
+          "index": 11,
+          "text": "liker"
+        },
+        {
+          "index": 12,
+          "text": "mest",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "er"
+        },
+        {
+          "index": 14,
+          "text": "å"
+        },
+        {
+          "index": 15,
+          "text": "leke"
+        },
+        {
+          "index": 16,
+          "text": "og"
+        },
+        {
+          "index": 17,
+          "text": "leke",
+          "trailingPunct": "!"
+        }
+      ]
+    }
+  ],
+  "wordCount": 127,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

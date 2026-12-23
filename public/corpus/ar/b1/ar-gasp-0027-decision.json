@@ -1,0 +1,726 @@
+{
+  "id": "ar-gasp-0027-decision",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "B1",
+  "title": "القرار",
+  "sourceTitle": "Decision",
+  "summary": "My village had many problems. We made a long line to fetch water from one tap.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "My village had many problems. We made a long line to fetch water from one tap.",
+      "targetText": "كان لقريتي العديد من المشاكل. فنحن نقف صفا طويلا لنجلب الماء من صنبورواحد.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "لقريتي"
+        },
+        {
+          "index": 2,
+          "text": "العديد"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "المشاكل",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "فنحن"
+        },
+        {
+          "index": 6,
+          "text": "نقف"
+        },
+        {
+          "index": 7,
+          "text": "صفا"
+        },
+        {
+          "index": 8,
+          "text": "طويلا"
+        },
+        {
+          "index": 9,
+          "text": "لنجلب"
+        },
+        {
+          "index": 10,
+          "text": "الماء"
+        },
+        {
+          "index": 11,
+          "text": "من"
+        },
+        {
+          "index": 12,
+          "text": "صنبورواحد",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "We waited for food donated by others.",
+      "targetText": "و ننتظر المعونات من الأخرين.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "و"
+        },
+        {
+          "index": 1,
+          "text": "ننتظر"
+        },
+        {
+          "index": 2,
+          "text": "المعونات"
+        },
+        {
+          "index": 3,
+          "text": "من"
+        },
+        {
+          "index": 4,
+          "text": "الأخرين",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "We locked our houses early because of thieves.",
+      "targetText": "و نقفل أبواب منازلنا باكرا خوفا من اللصوص.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "و"
+        },
+        {
+          "index": 1,
+          "text": "نقفل"
+        },
+        {
+          "index": 2,
+          "text": "أبواب"
+        },
+        {
+          "index": 3,
+          "text": "منازلنا"
+        },
+        {
+          "index": 4,
+          "text": "باكرا"
+        },
+        {
+          "index": 5,
+          "text": "خوفا"
+        },
+        {
+          "index": 6,
+          "text": "من"
+        },
+        {
+          "index": 7,
+          "text": "اللصوص",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Many children dropped out of school.",
+      "targetText": "ترك العديد من الأطفال المدرسة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ترك"
+        },
+        {
+          "index": 1,
+          "text": "العديد"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأطفال"
+        },
+        {
+          "index": 4,
+          "text": "المدرسة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Young girls worked as maids in other villages.",
+      "targetText": "والفتيات الصغيرات يعملن خادمات في القرى الأخرى.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "والفتيات"
+        },
+        {
+          "index": 1,
+          "text": "الصغيرات"
+        },
+        {
+          "index": 2,
+          "text": "يعملن"
+        },
+        {
+          "index": 3,
+          "text": "خادمات"
+        },
+        {
+          "index": 4,
+          "text": "في"
+        },
+        {
+          "index": 5,
+          "text": "القرى"
+        },
+        {
+          "index": 6,
+          "text": "الأخرى",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Young boys roamed around the village while others worked on people's farms.",
+      "targetText": "يتسكع الصبية الصغار في جميع أنحاء القرية ، بينما يعمل الأخرون في مزارع الناس.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "يتسكع"
+        },
+        {
+          "index": 1,
+          "text": "الصبية"
+        },
+        {
+          "index": 2,
+          "text": "الصغار"
+        },
+        {
+          "index": 3,
+          "text": "في"
+        },
+        {
+          "index": 4,
+          "text": "جميع"
+        },
+        {
+          "index": 5,
+          "text": "أنحاء"
+        },
+        {
+          "index": 6,
+          "text": "القرية",
+          "trailingPunct": " ،"
+        },
+        {
+          "index": 7,
+          "text": "بينما"
+        },
+        {
+          "index": 8,
+          "text": "يعمل"
+        },
+        {
+          "index": 9,
+          "text": "الأخرون"
+        },
+        {
+          "index": 10,
+          "text": "في"
+        },
+        {
+          "index": 11,
+          "text": "مزارع"
+        },
+        {
+          "index": 12,
+          "text": "الناس",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "When the wind blew, waste paper hung on trees and fences.",
+      "targetText": "عندما تهب الرياح تعلق مخلفات الأوراق على الأشجار والأسوار.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "عندما"
+        },
+        {
+          "index": 1,
+          "text": "تهب"
+        },
+        {
+          "index": 2,
+          "text": "الرياح"
+        },
+        {
+          "index": 3,
+          "text": "تعلق"
+        },
+        {
+          "index": 4,
+          "text": "مخلفات"
+        },
+        {
+          "index": 5,
+          "text": "الأوراق"
+        },
+        {
+          "index": 6,
+          "text": "على"
+        },
+        {
+          "index": 7,
+          "text": "الأشجار"
+        },
+        {
+          "index": 8,
+          "text": "والأسوار",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "People were cut by broken glass that was thrown carelessly.",
+      "targetText": "يجرح الناس بالزجاج المكسورالمهمل.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "يجرح"
+        },
+        {
+          "index": 1,
+          "text": "الناس"
+        },
+        {
+          "index": 2,
+          "text": "بالزجاج"
+        },
+        {
+          "index": 3,
+          "text": "المكسورالمهمل",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Then one day, the tap dried up and our containers were empty.",
+      "targetText": "وفي أحد الأيام جف الصنبور،وأصبحت أوعيتنا فارغة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وفي"
+        },
+        {
+          "index": 1,
+          "text": "أحد"
+        },
+        {
+          "index": 2,
+          "text": "الأيام"
+        },
+        {
+          "index": 3,
+          "text": "جف"
+        },
+        {
+          "index": 4,
+          "text": "الصنبور،وأصبحت"
+        },
+        {
+          "index": 5,
+          "text": "أوعيتنا"
+        },
+        {
+          "index": 6,
+          "text": "فارغة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "My father walked from house to house asking people to attend a village meeting.",
+      "targetText": "دار أبي من منزل إلى منزل، ليدعوهم لاجتماع القرية.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "دار"
+        },
+        {
+          "index": 1,
+          "text": "أبي"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "منزل"
+        },
+        {
+          "index": 4,
+          "text": "إلى"
+        },
+        {
+          "index": 5,
+          "text": "منزل",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 6,
+          "text": "ليدعوهم"
+        },
+        {
+          "index": 7,
+          "text": "لاجتماع"
+        },
+        {
+          "index": 8,
+          "text": "القرية",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "People gathered under a big tree and listened.",
+      "targetText": "اجتمع الناس تحت الشجرة الكبيرة و استمعوا.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "اجتمع"
+        },
+        {
+          "index": 1,
+          "text": "الناس"
+        },
+        {
+          "index": 2,
+          "text": "تحت"
+        },
+        {
+          "index": 3,
+          "text": "الشجرة"
+        },
+        {
+          "index": 4,
+          "text": "الكبيرة"
+        },
+        {
+          "index": 5,
+          "text": "و"
+        },
+        {
+          "index": 6,
+          "text": "استمعوا",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "My father stood up and said, \"We need to work together to solve our problems.\"",
+      "targetText": "وقف أبي و قال: نحن بحاجة لأن نعمل معا لحل المشكلة.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وقف"
+        },
+        {
+          "index": 1,
+          "text": "أبي"
+        },
+        {
+          "index": 2,
+          "text": "و"
+        },
+        {
+          "index": 3,
+          "text": "قال",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 4,
+          "text": "نحن"
+        },
+        {
+          "index": 5,
+          "text": "بحاجة"
+        },
+        {
+          "index": 6,
+          "text": "لأن"
+        },
+        {
+          "index": 7,
+          "text": "نعمل"
+        },
+        {
+          "index": 8,
+          "text": "معا"
+        },
+        {
+          "index": 9,
+          "text": "لحل"
+        },
+        {
+          "index": 10,
+          "text": "المشكلة",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "Eight-year-old Juma, sitting on a tree trunk shouted, \"I can help with cleaning up.\"",
+      "targetText": "صرخ جوما الطفل ذو الثماني سنوات: أنا استطيع أن أساعد بالتنظيف",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صرخ"
+        },
+        {
+          "index": 1,
+          "text": "جوما"
+        },
+        {
+          "index": 2,
+          "text": "الطفل"
+        },
+        {
+          "index": 3,
+          "text": "ذو"
+        },
+        {
+          "index": 4,
+          "text": "الثماني"
+        },
+        {
+          "index": 5,
+          "text": "سنوات",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 6,
+          "text": "أنا"
+        },
+        {
+          "index": 7,
+          "text": "استطيع"
+        },
+        {
+          "index": 8,
+          "text": "أن"
+        },
+        {
+          "index": 9,
+          "text": "أساعد"
+        },
+        {
+          "index": 10,
+          "text": "بالتنظيف"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "One woman said, \"The women can join me to grow food.\"",
+      "targetText": "قالت امرأة : النساء يستطعن الإنضمام إلي لزراعة المحصيل الغذائية.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "قالت"
+        },
+        {
+          "index": 1,
+          "text": "امرأة",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 2,
+          "text": "النساء"
+        },
+        {
+          "index": 3,
+          "text": "يستطعن"
+        },
+        {
+          "index": 4,
+          "text": "الإنضمام"
+        },
+        {
+          "index": 5,
+          "text": "إلي"
+        },
+        {
+          "index": 6,
+          "text": "لزراعة"
+        },
+        {
+          "index": 7,
+          "text": "المحصيل"
+        },
+        {
+          "index": 8,
+          "text": "الغذائية",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "Another man stood up and said, \"The men will dig a well.\"",
+      "targetText": "وقف رجل آخر و قال:الرجال سيحفرون بئرا.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "وقف"
+        },
+        {
+          "index": 1,
+          "text": "رجل"
+        },
+        {
+          "index": 2,
+          "text": "آخر"
+        },
+        {
+          "index": 3,
+          "text": "و"
+        },
+        {
+          "index": 4,
+          "text": "قال:الرجال"
+        },
+        {
+          "index": 5,
+          "text": "سيحفرون"
+        },
+        {
+          "index": 6,
+          "text": "بئرا",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "We all shouted with one voice, \"We must change our lives.\" From that day we worked together to solve our problems.",
+      "targetText": "صرخنا جميعا : يجب علينا تغير حياتنا من اليوم سنعمل معا لحل مشاكلنا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "صرخنا"
+        },
+        {
+          "index": 1,
+          "text": "جميعا",
+          "trailingPunct": " :"
+        },
+        {
+          "index": 2,
+          "text": "يجب"
+        },
+        {
+          "index": 3,
+          "text": "علينا"
+        },
+        {
+          "index": 4,
+          "text": "تغير"
+        },
+        {
+          "index": 5,
+          "text": "حياتنا"
+        },
+        {
+          "index": 6,
+          "text": "من"
+        },
+        {
+          "index": 7,
+          "text": "اليوم"
+        },
+        {
+          "index": 8,
+          "text": "سنعمل"
+        },
+        {
+          "index": 9,
+          "text": "معا"
+        },
+        {
+          "index": 10,
+          "text": "لحل"
+        },
+        {
+          "index": 11,
+          "text": "مشاكلنا"
+        }
+      ]
+    }
+  ],
+  "wordCount": 137,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

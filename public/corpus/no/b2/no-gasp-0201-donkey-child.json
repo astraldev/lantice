@@ -1,0 +1,2292 @@
+{
+  "id": "no-gasp-0201-donkey-child",
+  "language": "no",
+  "languageLabel": "Norwegian",
+  "dir": "ltr",
+  "level": "B2",
+  "title": "Eselbarnet",
+  "sourceTitle": "Donkey Child",
+  "summary": "It was a little girl who first saw the mysterious shape in the distance.",
+  "readingMinutes": 4,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "It was a little girl who first saw the mysterious shape in the distance.",
+      "targetText": "Det var ei lita jente som først så den mystiske skikkelsen i det fjerne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Det"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "ei"
+        },
+        {
+          "index": 3,
+          "text": "lita"
+        },
+        {
+          "index": 4,
+          "text": "jente"
+        },
+        {
+          "index": 5,
+          "text": "som"
+        },
+        {
+          "index": 6,
+          "text": "først"
+        },
+        {
+          "index": 7,
+          "text": "så"
+        },
+        {
+          "index": 8,
+          "text": "den"
+        },
+        {
+          "index": 9,
+          "text": "mystiske"
+        },
+        {
+          "index": 10,
+          "text": "skikkelsen"
+        },
+        {
+          "index": 11,
+          "text": "i"
+        },
+        {
+          "index": 12,
+          "text": "det"
+        },
+        {
+          "index": 13,
+          "text": "fjerne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "As the shape moved closer, she saw that it was a heavily pregnant woman.",
+      "targetText": "Etter hvert som skikkelsen kom nærmere, så hun at det var en høygravid kvinne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Etter"
+        },
+        {
+          "index": 1,
+          "text": "hvert"
+        },
+        {
+          "index": 2,
+          "text": "som"
+        },
+        {
+          "index": 3,
+          "text": "skikkelsen"
+        },
+        {
+          "index": 4,
+          "text": "kom"
+        },
+        {
+          "index": 5,
+          "text": "nærmere",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "så"
+        },
+        {
+          "index": 7,
+          "text": "hun"
+        },
+        {
+          "index": 8,
+          "text": "at"
+        },
+        {
+          "index": 9,
+          "text": "det"
+        },
+        {
+          "index": 10,
+          "text": "var"
+        },
+        {
+          "index": 11,
+          "text": "en"
+        },
+        {
+          "index": 12,
+          "text": "høygravid"
+        },
+        {
+          "index": 13,
+          "text": "kvinne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Shy but brave, the little girl moved nearer to the woman. \"We must keep her with us,\" the little girl's people decided. \"We'll keep her and her child safe.\"",
+      "targetText": "Sjenert, men modig, gikk den lille jenta nærmere kvinnen. «Vi må beholde henne her hos oss», bestemte de som var med den lille jenta. «Vi skal beskytte henne og barnet hennes.»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sjenert",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "men"
+        },
+        {
+          "index": 2,
+          "text": "modig",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "gikk"
+        },
+        {
+          "index": 4,
+          "text": "den"
+        },
+        {
+          "index": 5,
+          "text": "lille"
+        },
+        {
+          "index": 6,
+          "text": "jenta"
+        },
+        {
+          "index": 7,
+          "text": "nærmere"
+        },
+        {
+          "index": 8,
+          "text": "kvinnen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Vi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 10,
+          "text": "må"
+        },
+        {
+          "index": 11,
+          "text": "beholde"
+        },
+        {
+          "index": 12,
+          "text": "henne"
+        },
+        {
+          "index": 13,
+          "text": "her"
+        },
+        {
+          "index": 14,
+          "text": "hos"
+        },
+        {
+          "index": 15,
+          "text": "oss",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 16,
+          "text": "bestemte"
+        },
+        {
+          "index": 17,
+          "text": "de"
+        },
+        {
+          "index": 18,
+          "text": "som"
+        },
+        {
+          "index": 19,
+          "text": "var"
+        },
+        {
+          "index": 20,
+          "text": "med"
+        },
+        {
+          "index": 21,
+          "text": "den"
+        },
+        {
+          "index": 22,
+          "text": "lille"
+        },
+        {
+          "index": 23,
+          "text": "jenta",
+          "trailingPunct": "."
+        },
+        {
+          "index": 24,
+          "text": "Vi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 25,
+          "text": "skal"
+        },
+        {
+          "index": 26,
+          "text": "beskytte"
+        },
+        {
+          "index": 27,
+          "text": "henne"
+        },
+        {
+          "index": 28,
+          "text": "og"
+        },
+        {
+          "index": 29,
+          "text": "barnet"
+        },
+        {
+          "index": 30,
+          "text": "hennes",
+          "trailingPunct": ".»"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The child was soon on its way. \"Push!\" \"Bring blankets!\" \"Water!\" \"Puuuuussssshhh!!!\"",
+      "targetText": "Barnet var snart på vei. «Trykk!» «Hent pledd!» «Vann!» «Tryyyykk!»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Barnet"
+        },
+        {
+          "index": 1,
+          "text": "var"
+        },
+        {
+          "index": 2,
+          "text": "snart"
+        },
+        {
+          "index": 3,
+          "text": "på"
+        },
+        {
+          "index": 4,
+          "text": "vei",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Trykk",
+          "leadingPunct": "«",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 6,
+          "text": "Hent",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 7,
+          "text": "pledd",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 8,
+          "text": "Vann",
+          "leadingPunct": "«",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 9,
+          "text": "Tryyyykk",
+          "leadingPunct": "«",
+          "trailingPunct": "!»"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "But when they saw the baby, everyone jumped back in shock. \"A donkey?!\"",
+      "targetText": "Men da de fikk se babyen, vek alle tilbake i sjokk. «Et esel?»",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Men"
+        },
+        {
+          "index": 1,
+          "text": "da"
+        },
+        {
+          "index": 2,
+          "text": "de"
+        },
+        {
+          "index": 3,
+          "text": "fikk"
+        },
+        {
+          "index": 4,
+          "text": "se"
+        },
+        {
+          "index": 5,
+          "text": "babyen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "vek"
+        },
+        {
+          "index": 7,
+          "text": "alle"
+        },
+        {
+          "index": 8,
+          "text": "tilbake"
+        },
+        {
+          "index": 9,
+          "text": "i"
+        },
+        {
+          "index": 10,
+          "text": "sjokk",
+          "trailingPunct": "."
+        },
+        {
+          "index": 11,
+          "text": "Et",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 12,
+          "text": "esel",
+          "trailingPunct": "?»"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Everyone began to argue. \"We said we would keep mother and child safe, and that's what we'll do,\" said some. \"But they will bring us bad luck!\" said others.",
+      "targetText": "Alle sammen begynte å krangle. «Vi sa vi skulle beskytte mor og barn, og det skal vi gjøre», sa noen. «Men de kommer til å bringe ulykke!» sa andre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Alle"
+        },
+        {
+          "index": 1,
+          "text": "sammen"
+        },
+        {
+          "index": 2,
+          "text": "begynte"
+        },
+        {
+          "index": 3,
+          "text": "å"
+        },
+        {
+          "index": 4,
+          "text": "krangle",
+          "trailingPunct": "."
+        },
+        {
+          "index": 5,
+          "text": "Vi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 6,
+          "text": "sa"
+        },
+        {
+          "index": 7,
+          "text": "vi"
+        },
+        {
+          "index": 8,
+          "text": "skulle"
+        },
+        {
+          "index": 9,
+          "text": "beskytte"
+        },
+        {
+          "index": 10,
+          "text": "mor"
+        },
+        {
+          "index": 11,
+          "text": "og"
+        },
+        {
+          "index": 12,
+          "text": "barn",
+          "trailingPunct": ","
+        },
+        {
+          "index": 13,
+          "text": "og"
+        },
+        {
+          "index": 14,
+          "text": "det"
+        },
+        {
+          "index": 15,
+          "text": "skal"
+        },
+        {
+          "index": 16,
+          "text": "vi"
+        },
+        {
+          "index": 17,
+          "text": "gjøre",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 18,
+          "text": "sa"
+        },
+        {
+          "index": 19,
+          "text": "noen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Men",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 21,
+          "text": "de"
+        },
+        {
+          "index": 22,
+          "text": "kommer"
+        },
+        {
+          "index": 23,
+          "text": "til"
+        },
+        {
+          "index": 24,
+          "text": "å"
+        },
+        {
+          "index": 25,
+          "text": "bringe"
+        },
+        {
+          "index": 26,
+          "text": "ulykke",
+          "trailingPunct": "!»"
+        },
+        {
+          "index": 27,
+          "text": "sa"
+        },
+        {
+          "index": 28,
+          "text": "andre",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "And so the woman found herself alone again. She wondered what to do with this awkward child. She wondered what to do with herself.",
+      "targetText": "Og slik var det at kvinnen ble alene igjen. Hun lurte på hva hun skulle gjøre med dette rare barnet. Hun lurte på hva hun skulle gjøre med seg selv.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Og"
+        },
+        {
+          "index": 1,
+          "text": "slik"
+        },
+        {
+          "index": 2,
+          "text": "var"
+        },
+        {
+          "index": 3,
+          "text": "det"
+        },
+        {
+          "index": 4,
+          "text": "at"
+        },
+        {
+          "index": 5,
+          "text": "kvinnen"
+        },
+        {
+          "index": 6,
+          "text": "ble"
+        },
+        {
+          "index": 7,
+          "text": "alene"
+        },
+        {
+          "index": 8,
+          "text": "igjen",
+          "trailingPunct": "."
+        },
+        {
+          "index": 9,
+          "text": "Hun"
+        },
+        {
+          "index": 10,
+          "text": "lurte"
+        },
+        {
+          "index": 11,
+          "text": "på"
+        },
+        {
+          "index": 12,
+          "text": "hva"
+        },
+        {
+          "index": 13,
+          "text": "hun"
+        },
+        {
+          "index": 14,
+          "text": "skulle"
+        },
+        {
+          "index": 15,
+          "text": "gjøre"
+        },
+        {
+          "index": 16,
+          "text": "med"
+        },
+        {
+          "index": 17,
+          "text": "dette"
+        },
+        {
+          "index": 18,
+          "text": "rare"
+        },
+        {
+          "index": 19,
+          "text": "barnet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 20,
+          "text": "Hun"
+        },
+        {
+          "index": 21,
+          "text": "lurte"
+        },
+        {
+          "index": 22,
+          "text": "på"
+        },
+        {
+          "index": 23,
+          "text": "hva"
+        },
+        {
+          "index": 24,
+          "text": "hun"
+        },
+        {
+          "index": 25,
+          "text": "skulle"
+        },
+        {
+          "index": 26,
+          "text": "gjøre"
+        },
+        {
+          "index": 27,
+          "text": "med"
+        },
+        {
+          "index": 28,
+          "text": "seg"
+        },
+        {
+          "index": 29,
+          "text": "selv",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "But finally she had to accept that he was her child and she was his mother.",
+      "targetText": "Men til slutt godtok hun at han var hennes barn, og at hun var moren hans.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Men"
+        },
+        {
+          "index": 1,
+          "text": "til"
+        },
+        {
+          "index": 2,
+          "text": "slutt"
+        },
+        {
+          "index": 3,
+          "text": "godtok"
+        },
+        {
+          "index": 4,
+          "text": "hun"
+        },
+        {
+          "index": 5,
+          "text": "at"
+        },
+        {
+          "index": 6,
+          "text": "han"
+        },
+        {
+          "index": 7,
+          "text": "var"
+        },
+        {
+          "index": 8,
+          "text": "hennes"
+        },
+        {
+          "index": 9,
+          "text": "barn",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "og"
+        },
+        {
+          "index": 11,
+          "text": "at"
+        },
+        {
+          "index": 12,
+          "text": "hun"
+        },
+        {
+          "index": 13,
+          "text": "var"
+        },
+        {
+          "index": 14,
+          "text": "moren"
+        },
+        {
+          "index": 15,
+          "text": "hans",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "paragraphIndex": 2,
+      "sourceText": "Now, if the child had stayed that same, small size, everything might have been different. But the donkey child grew and grew until he could no longer fit on his mother's back. And no matter how hard he tried, he could not behave like a human being. His mother was often tired and frustrated. Sometimes she made him do work meant for animals.",
+      "targetText": "Hvis bare barnet hadde beholdt den lille størrelsen, hadde alt kanskje vært annerledes. Men eselbarnet vokste og vokste, helt til han ikke lenger fikk plass på morens rygg. Og uansett hvor hardt han forsøkte, klarte han ikke å oppføre seg som et menneske. Moren hans var ofte sliten og frustrert. Noen ganger satte hun ham til å gjøre arbeid som var ment for dyr.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Hvis"
+        },
+        {
+          "index": 1,
+          "text": "bare"
+        },
+        {
+          "index": 2,
+          "text": "barnet"
+        },
+        {
+          "index": 3,
+          "text": "hadde"
+        },
+        {
+          "index": 4,
+          "text": "beholdt"
+        },
+        {
+          "index": 5,
+          "text": "den"
+        },
+        {
+          "index": 6,
+          "text": "lille"
+        },
+        {
+          "index": 7,
+          "text": "størrelsen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "hadde"
+        },
+        {
+          "index": 9,
+          "text": "alt"
+        },
+        {
+          "index": 10,
+          "text": "kanskje"
+        },
+        {
+          "index": 11,
+          "text": "vært"
+        },
+        {
+          "index": 12,
+          "text": "annerledes",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Men"
+        },
+        {
+          "index": 14,
+          "text": "eselbarnet"
+        },
+        {
+          "index": 15,
+          "text": "vokste"
+        },
+        {
+          "index": 16,
+          "text": "og"
+        },
+        {
+          "index": 17,
+          "text": "vokste",
+          "trailingPunct": ","
+        },
+        {
+          "index": 18,
+          "text": "helt"
+        },
+        {
+          "index": 19,
+          "text": "til"
+        },
+        {
+          "index": 20,
+          "text": "han"
+        },
+        {
+          "index": 21,
+          "text": "ikke"
+        },
+        {
+          "index": 22,
+          "text": "lenger"
+        },
+        {
+          "index": 23,
+          "text": "fikk"
+        },
+        {
+          "index": 24,
+          "text": "plass"
+        },
+        {
+          "index": 25,
+          "text": "på"
+        },
+        {
+          "index": 26,
+          "text": "morens"
+        },
+        {
+          "index": 27,
+          "text": "rygg",
+          "trailingPunct": "."
+        },
+        {
+          "index": 28,
+          "text": "Og"
+        },
+        {
+          "index": 29,
+          "text": "uansett"
+        },
+        {
+          "index": 30,
+          "text": "hvor"
+        },
+        {
+          "index": 31,
+          "text": "hardt"
+        },
+        {
+          "index": 32,
+          "text": "han"
+        },
+        {
+          "index": 33,
+          "text": "forsøkte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 34,
+          "text": "klarte"
+        },
+        {
+          "index": 35,
+          "text": "han"
+        },
+        {
+          "index": 36,
+          "text": "ikke"
+        },
+        {
+          "index": 37,
+          "text": "å"
+        },
+        {
+          "index": 38,
+          "text": "oppføre"
+        },
+        {
+          "index": 39,
+          "text": "seg"
+        },
+        {
+          "index": 40,
+          "text": "som"
+        },
+        {
+          "index": 41,
+          "text": "et"
+        },
+        {
+          "index": 42,
+          "text": "menneske",
+          "trailingPunct": "."
+        },
+        {
+          "index": 43,
+          "text": "Moren"
+        },
+        {
+          "index": 44,
+          "text": "hans"
+        },
+        {
+          "index": 45,
+          "text": "var"
+        },
+        {
+          "index": 46,
+          "text": "ofte"
+        },
+        {
+          "index": 47,
+          "text": "sliten"
+        },
+        {
+          "index": 48,
+          "text": "og"
+        },
+        {
+          "index": 49,
+          "text": "frustrert",
+          "trailingPunct": "."
+        },
+        {
+          "index": 50,
+          "text": "Noen"
+        },
+        {
+          "index": 51,
+          "text": "ganger"
+        },
+        {
+          "index": 52,
+          "text": "satte"
+        },
+        {
+          "index": 53,
+          "text": "hun"
+        },
+        {
+          "index": 54,
+          "text": "ham"
+        },
+        {
+          "index": 55,
+          "text": "til"
+        },
+        {
+          "index": 56,
+          "text": "å"
+        },
+        {
+          "index": 57,
+          "text": "gjøre"
+        },
+        {
+          "index": 58,
+          "text": "arbeid"
+        },
+        {
+          "index": 59,
+          "text": "som"
+        },
+        {
+          "index": 60,
+          "text": "var"
+        },
+        {
+          "index": 61,
+          "text": "ment"
+        },
+        {
+          "index": 62,
+          "text": "for"
+        },
+        {
+          "index": 63,
+          "text": "dyr",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "paragraphIndex": 3,
+      "sourceText": "Confusion and anger built up inside Donkey. He couldn't do this and he couldn't do that. He couldn't be like this and he couldn't be like that. He became so angry that, one day, he kicked his mother to the ground.",
+      "targetText": "Esel ble fylt av forvirring og sinne. Han kunne ikke gjøre ditt, og han kunne ikke gjøre datt. Han kunne ikke være på én måte, og han kunne ikke være på en annen måte. Han ble så sint at han en dag sparket ned huset til moren sin.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Esel"
+        },
+        {
+          "index": 1,
+          "text": "ble"
+        },
+        {
+          "index": 2,
+          "text": "fylt"
+        },
+        {
+          "index": 3,
+          "text": "av"
+        },
+        {
+          "index": 4,
+          "text": "forvirring"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "sinne",
+          "trailingPunct": "."
+        },
+        {
+          "index": 7,
+          "text": "Han"
+        },
+        {
+          "index": 8,
+          "text": "kunne"
+        },
+        {
+          "index": 9,
+          "text": "ikke"
+        },
+        {
+          "index": 10,
+          "text": "gjøre"
+        },
+        {
+          "index": 11,
+          "text": "ditt",
+          "trailingPunct": ","
+        },
+        {
+          "index": 12,
+          "text": "og"
+        },
+        {
+          "index": 13,
+          "text": "han"
+        },
+        {
+          "index": 14,
+          "text": "kunne"
+        },
+        {
+          "index": 15,
+          "text": "ikke"
+        },
+        {
+          "index": 16,
+          "text": "gjøre"
+        },
+        {
+          "index": 17,
+          "text": "datt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Han"
+        },
+        {
+          "index": 19,
+          "text": "kunne"
+        },
+        {
+          "index": 20,
+          "text": "ikke"
+        },
+        {
+          "index": 21,
+          "text": "være"
+        },
+        {
+          "index": 22,
+          "text": "på"
+        },
+        {
+          "index": 23,
+          "text": "én"
+        },
+        {
+          "index": 24,
+          "text": "måte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 25,
+          "text": "og"
+        },
+        {
+          "index": 26,
+          "text": "han"
+        },
+        {
+          "index": 27,
+          "text": "kunne"
+        },
+        {
+          "index": 28,
+          "text": "ikke"
+        },
+        {
+          "index": 29,
+          "text": "være"
+        },
+        {
+          "index": 30,
+          "text": "på"
+        },
+        {
+          "index": 31,
+          "text": "en"
+        },
+        {
+          "index": 32,
+          "text": "annen"
+        },
+        {
+          "index": 33,
+          "text": "måte",
+          "trailingPunct": "."
+        },
+        {
+          "index": 34,
+          "text": "Han"
+        },
+        {
+          "index": 35,
+          "text": "ble"
+        },
+        {
+          "index": 36,
+          "text": "så"
+        },
+        {
+          "index": 37,
+          "text": "sint"
+        },
+        {
+          "index": 38,
+          "text": "at"
+        },
+        {
+          "index": 39,
+          "text": "han"
+        },
+        {
+          "index": 40,
+          "text": "en"
+        },
+        {
+          "index": 41,
+          "text": "dag"
+        },
+        {
+          "index": 42,
+          "text": "sparket"
+        },
+        {
+          "index": 43,
+          "text": "ned"
+        },
+        {
+          "index": 44,
+          "text": "huset"
+        },
+        {
+          "index": 45,
+          "text": "til"
+        },
+        {
+          "index": 46,
+          "text": "moren"
+        },
+        {
+          "index": 47,
+          "text": "sin",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "paragraphIndex": 3,
+      "sourceText": "Donkey was filled with shame. He started to run away as far and fast as he could.",
+      "targetText": "Esel skammet seg. Han begynte å løpe vekk så fort han kunne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Esel"
+        },
+        {
+          "index": 1,
+          "text": "skammet"
+        },
+        {
+          "index": 2,
+          "text": "seg",
+          "trailingPunct": "."
+        },
+        {
+          "index": 3,
+          "text": "Han"
+        },
+        {
+          "index": 4,
+          "text": "begynte"
+        },
+        {
+          "index": 5,
+          "text": "å"
+        },
+        {
+          "index": 6,
+          "text": "løpe"
+        },
+        {
+          "index": 7,
+          "text": "vekk"
+        },
+        {
+          "index": 8,
+          "text": "så"
+        },
+        {
+          "index": 9,
+          "text": "fort"
+        },
+        {
+          "index": 10,
+          "text": "han"
+        },
+        {
+          "index": 11,
+          "text": "kunne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "paragraphIndex": 3,
+      "sourceText": "By the time he stopped running, it was night, and Donkey was lost. \"Hee haw?\" he whispered to the darkness. \"Hee Haw?\" it echoed back. He was alone. Curling himself into a tight ball, he fell into a deep and troubled sleep.",
+      "targetText": "Når han hadde sluttet å løpe, var det blitt kveld, og Esel hadde gått seg vill. «Hi ha», hvisket han inn i mørket. «Hi ha?» lød ekkoet. Han var alene. Han krøket seg sammen til en liten ball og falt i en dyp og forstyrret søvn.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Når"
+        },
+        {
+          "index": 1,
+          "text": "han"
+        },
+        {
+          "index": 2,
+          "text": "hadde"
+        },
+        {
+          "index": 3,
+          "text": "sluttet"
+        },
+        {
+          "index": 4,
+          "text": "å"
+        },
+        {
+          "index": 5,
+          "text": "løpe",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "var"
+        },
+        {
+          "index": 7,
+          "text": "det"
+        },
+        {
+          "index": 8,
+          "text": "blitt"
+        },
+        {
+          "index": 9,
+          "text": "kveld",
+          "trailingPunct": ","
+        },
+        {
+          "index": 10,
+          "text": "og"
+        },
+        {
+          "index": 11,
+          "text": "Esel"
+        },
+        {
+          "index": 12,
+          "text": "hadde"
+        },
+        {
+          "index": 13,
+          "text": "gått"
+        },
+        {
+          "index": 14,
+          "text": "seg"
+        },
+        {
+          "index": 15,
+          "text": "vill",
+          "trailingPunct": "."
+        },
+        {
+          "index": 16,
+          "text": "Hi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 17,
+          "text": "ha",
+          "trailingPunct": "»,"
+        },
+        {
+          "index": 18,
+          "text": "hvisket"
+        },
+        {
+          "index": 19,
+          "text": "han"
+        },
+        {
+          "index": 20,
+          "text": "inn"
+        },
+        {
+          "index": 21,
+          "text": "i"
+        },
+        {
+          "index": 22,
+          "text": "mørket",
+          "trailingPunct": "."
+        },
+        {
+          "index": 23,
+          "text": "Hi",
+          "leadingPunct": "«"
+        },
+        {
+          "index": 24,
+          "text": "ha",
+          "trailingPunct": "?»"
+        },
+        {
+          "index": 25,
+          "text": "lød"
+        },
+        {
+          "index": 26,
+          "text": "ekkoet",
+          "trailingPunct": "."
+        },
+        {
+          "index": 27,
+          "text": "Han"
+        },
+        {
+          "index": 28,
+          "text": "var"
+        },
+        {
+          "index": 29,
+          "text": "alene",
+          "trailingPunct": "."
+        },
+        {
+          "index": 30,
+          "text": "Han"
+        },
+        {
+          "index": 31,
+          "text": "krøket"
+        },
+        {
+          "index": 32,
+          "text": "seg"
+        },
+        {
+          "index": 33,
+          "text": "sammen"
+        },
+        {
+          "index": 34,
+          "text": "til"
+        },
+        {
+          "index": 35,
+          "text": "en"
+        },
+        {
+          "index": 36,
+          "text": "liten"
+        },
+        {
+          "index": 37,
+          "text": "ball"
+        },
+        {
+          "index": 38,
+          "text": "og"
+        },
+        {
+          "index": 39,
+          "text": "falt"
+        },
+        {
+          "index": 40,
+          "text": "i"
+        },
+        {
+          "index": 41,
+          "text": "en"
+        },
+        {
+          "index": 42,
+          "text": "dyp"
+        },
+        {
+          "index": 43,
+          "text": "og"
+        },
+        {
+          "index": 44,
+          "text": "forstyrret"
+        },
+        {
+          "index": 45,
+          "text": "søvn",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "paragraphIndex": 4,
+      "sourceText": "Donkey woke up to find a strange old man staring down at him. He looked into the old man's eyes and started to feel a twinkle of hope.",
+      "targetText": "Esel våknet opp til en merkelig gammel mann som stirret ned på ham. Han så inn i den gamle mannens øyne og begynte å kjenne et snev av håp.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Esel"
+        },
+        {
+          "index": 1,
+          "text": "våknet"
+        },
+        {
+          "index": 2,
+          "text": "opp"
+        },
+        {
+          "index": 3,
+          "text": "til"
+        },
+        {
+          "index": 4,
+          "text": "en"
+        },
+        {
+          "index": 5,
+          "text": "merkelig"
+        },
+        {
+          "index": 6,
+          "text": "gammel"
+        },
+        {
+          "index": 7,
+          "text": "mann"
+        },
+        {
+          "index": 8,
+          "text": "som"
+        },
+        {
+          "index": 9,
+          "text": "stirret"
+        },
+        {
+          "index": 10,
+          "text": "ned"
+        },
+        {
+          "index": 11,
+          "text": "på"
+        },
+        {
+          "index": 12,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 13,
+          "text": "Han"
+        },
+        {
+          "index": 14,
+          "text": "så"
+        },
+        {
+          "index": 15,
+          "text": "inn"
+        },
+        {
+          "index": 16,
+          "text": "i"
+        },
+        {
+          "index": 17,
+          "text": "den"
+        },
+        {
+          "index": 18,
+          "text": "gamle"
+        },
+        {
+          "index": 19,
+          "text": "mannens"
+        },
+        {
+          "index": 20,
+          "text": "øyne"
+        },
+        {
+          "index": 21,
+          "text": "og"
+        },
+        {
+          "index": 22,
+          "text": "begynte"
+        },
+        {
+          "index": 23,
+          "text": "å"
+        },
+        {
+          "index": 24,
+          "text": "kjenne"
+        },
+        {
+          "index": 25,
+          "text": "et"
+        },
+        {
+          "index": 26,
+          "text": "snev"
+        },
+        {
+          "index": 27,
+          "text": "av"
+        },
+        {
+          "index": 28,
+          "text": "håp",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "paragraphIndex": 4,
+      "sourceText": "Donkey went to stay with the old man, who taught him many different ways to survive. Donkey listened and learned, and so did the old man. They helped each other, and they laughed together.",
+      "targetText": "Esel dro for å bo med den gamle mannen, som lærte ham mange forskjellige måter å overleve på. Esel lyttet og lærte, og det gjorde den gamle mannen også. De hjalp hverandre, og de lo sammen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Esel"
+        },
+        {
+          "index": 1,
+          "text": "dro"
+        },
+        {
+          "index": 2,
+          "text": "for"
+        },
+        {
+          "index": 3,
+          "text": "å"
+        },
+        {
+          "index": 4,
+          "text": "bo"
+        },
+        {
+          "index": 5,
+          "text": "med"
+        },
+        {
+          "index": 6,
+          "text": "den"
+        },
+        {
+          "index": 7,
+          "text": "gamle"
+        },
+        {
+          "index": 8,
+          "text": "mannen",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "som"
+        },
+        {
+          "index": 10,
+          "text": "lærte"
+        },
+        {
+          "index": 11,
+          "text": "ham"
+        },
+        {
+          "index": 12,
+          "text": "mange"
+        },
+        {
+          "index": 13,
+          "text": "forskjellige"
+        },
+        {
+          "index": 14,
+          "text": "måter"
+        },
+        {
+          "index": 15,
+          "text": "å"
+        },
+        {
+          "index": 16,
+          "text": "overleve"
+        },
+        {
+          "index": 17,
+          "text": "på",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Esel"
+        },
+        {
+          "index": 19,
+          "text": "lyttet"
+        },
+        {
+          "index": 20,
+          "text": "og"
+        },
+        {
+          "index": 21,
+          "text": "lærte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 22,
+          "text": "og"
+        },
+        {
+          "index": 23,
+          "text": "det"
+        },
+        {
+          "index": 24,
+          "text": "gjorde"
+        },
+        {
+          "index": 25,
+          "text": "den"
+        },
+        {
+          "index": 26,
+          "text": "gamle"
+        },
+        {
+          "index": 27,
+          "text": "mannen"
+        },
+        {
+          "index": 28,
+          "text": "også",
+          "trailingPunct": "."
+        },
+        {
+          "index": 29,
+          "text": "De"
+        },
+        {
+          "index": 30,
+          "text": "hjalp"
+        },
+        {
+          "index": 31,
+          "text": "hverandre",
+          "trailingPunct": ","
+        },
+        {
+          "index": 32,
+          "text": "og"
+        },
+        {
+          "index": 33,
+          "text": "de"
+        },
+        {
+          "index": 34,
+          "text": "lo"
+        },
+        {
+          "index": 35,
+          "text": "sammen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "paragraphIndex": 4,
+      "sourceText": "One morning, the old man asked Donkey to carry him to the top of a mountain.",
+      "targetText": "En morgen ba den gamle mannen Esel om å bære ham opp til toppen av et fjell.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "En"
+        },
+        {
+          "index": 1,
+          "text": "morgen"
+        },
+        {
+          "index": 2,
+          "text": "ba"
+        },
+        {
+          "index": 3,
+          "text": "den"
+        },
+        {
+          "index": 4,
+          "text": "gamle"
+        },
+        {
+          "index": 5,
+          "text": "mannen"
+        },
+        {
+          "index": 6,
+          "text": "Esel"
+        },
+        {
+          "index": 7,
+          "text": "om"
+        },
+        {
+          "index": 8,
+          "text": "å"
+        },
+        {
+          "index": 9,
+          "text": "bære"
+        },
+        {
+          "index": 10,
+          "text": "ham"
+        },
+        {
+          "index": 11,
+          "text": "opp"
+        },
+        {
+          "index": 12,
+          "text": "til"
+        },
+        {
+          "index": 13,
+          "text": "toppen"
+        },
+        {
+          "index": 14,
+          "text": "av"
+        },
+        {
+          "index": 15,
+          "text": "et"
+        },
+        {
+          "index": 16,
+          "text": "fjell",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "paragraphIndex": 5,
+      "sourceText": "High up amongst the clouds they fell asleep. Donkey dreamed that his mother was sick and calling to him. And when he woke up...",
+      "targetText": "Høyt oppe blant skyene sovnet de. Esel drømte at moren hans var syk og ropte på ham. Og da han våknet ...",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Høyt"
+        },
+        {
+          "index": 1,
+          "text": "oppe"
+        },
+        {
+          "index": 2,
+          "text": "blant"
+        },
+        {
+          "index": 3,
+          "text": "skyene"
+        },
+        {
+          "index": 4,
+          "text": "sovnet"
+        },
+        {
+          "index": 5,
+          "text": "de",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "Esel"
+        },
+        {
+          "index": 7,
+          "text": "drømte"
+        },
+        {
+          "index": 8,
+          "text": "at"
+        },
+        {
+          "index": 9,
+          "text": "moren"
+        },
+        {
+          "index": 10,
+          "text": "hans"
+        },
+        {
+          "index": 11,
+          "text": "var"
+        },
+        {
+          "index": 12,
+          "text": "syk"
+        },
+        {
+          "index": 13,
+          "text": "og"
+        },
+        {
+          "index": 14,
+          "text": "ropte"
+        },
+        {
+          "index": 15,
+          "text": "på"
+        },
+        {
+          "index": 16,
+          "text": "ham",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "Og"
+        },
+        {
+          "index": 18,
+          "text": "da"
+        },
+        {
+          "index": 19,
+          "text": "han"
+        },
+        {
+          "index": 20,
+          "text": "våknet",
+          "trailingPunct": "..."
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "paragraphIndex": 5,
+      "sourceText": "... the clouds had disappeared along with his friend, the old man.",
+      "targetText": "... hadde skyene forsvunnet, i likhet med vennen hans, den gamle mannen.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "hadde",
+          "leadingPunct": "..."
+        },
+        {
+          "index": 1,
+          "text": "skyene"
+        },
+        {
+          "index": 2,
+          "text": "forsvunnet",
+          "trailingPunct": ","
+        },
+        {
+          "index": 3,
+          "text": "i"
+        },
+        {
+          "index": 4,
+          "text": "likhet"
+        },
+        {
+          "index": 5,
+          "text": "med"
+        },
+        {
+          "index": 6,
+          "text": "vennen"
+        },
+        {
+          "index": 7,
+          "text": "hans",
+          "trailingPunct": ","
+        },
+        {
+          "index": 8,
+          "text": "den"
+        },
+        {
+          "index": 9,
+          "text": "gamle"
+        },
+        {
+          "index": 10,
+          "text": "mannen",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "paragraphIndex": 5,
+      "sourceText": "Donkey finally knew what to do.",
+      "targetText": "Esel visste omsider hva han skulle gjøre.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Esel"
+        },
+        {
+          "index": 1,
+          "text": "visste"
+        },
+        {
+          "index": 2,
+          "text": "omsider"
+        },
+        {
+          "index": 3,
+          "text": "hva"
+        },
+        {
+          "index": 4,
+          "text": "han"
+        },
+        {
+          "index": 5,
+          "text": "skulle"
+        },
+        {
+          "index": 6,
+          "text": "gjøre",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "paragraphIndex": 6,
+      "sourceText": "Donkey found his mother, alone and mourning her lost child. They stared at each other for a long time. And then hugged each other very hard.",
+      "targetText": "Esel fant moren sin, som var alene og sørget over tapet av barnet sitt. De stirret på hverandre lenge. Og så klemte de hverandre veldig hardt.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Esel"
+        },
+        {
+          "index": 1,
+          "text": "fant"
+        },
+        {
+          "index": 2,
+          "text": "moren"
+        },
+        {
+          "index": 3,
+          "text": "sin",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "som"
+        },
+        {
+          "index": 5,
+          "text": "var"
+        },
+        {
+          "index": 6,
+          "text": "alene"
+        },
+        {
+          "index": 7,
+          "text": "og"
+        },
+        {
+          "index": 8,
+          "text": "sørget"
+        },
+        {
+          "index": 9,
+          "text": "over"
+        },
+        {
+          "index": 10,
+          "text": "tapet"
+        },
+        {
+          "index": 11,
+          "text": "av"
+        },
+        {
+          "index": 12,
+          "text": "barnet"
+        },
+        {
+          "index": 13,
+          "text": "sitt",
+          "trailingPunct": "."
+        },
+        {
+          "index": 14,
+          "text": "De"
+        },
+        {
+          "index": 15,
+          "text": "stirret"
+        },
+        {
+          "index": 16,
+          "text": "på"
+        },
+        {
+          "index": 17,
+          "text": "hverandre"
+        },
+        {
+          "index": 18,
+          "text": "lenge",
+          "trailingPunct": "."
+        },
+        {
+          "index": 19,
+          "text": "Og"
+        },
+        {
+          "index": 20,
+          "text": "så"
+        },
+        {
+          "index": 21,
+          "text": "klemte"
+        },
+        {
+          "index": 22,
+          "text": "de"
+        },
+        {
+          "index": 23,
+          "text": "hverandre"
+        },
+        {
+          "index": 24,
+          "text": "veldig"
+        },
+        {
+          "index": 25,
+          "text": "hardt",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "paragraphIndex": 6,
+      "sourceText": "The donkey child and his mother have grown together and found many ways of living side by side. Slowly, all around them, other families have started to settle.",
+      "targetText": "Eselbarnet og moren hans har utviklet seg i fellesskap og funnet mange måter å leve side ved side. Sakte, men sikkert har andre familier begynt å slå seg ned rundt dem.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Eselbarnet"
+        },
+        {
+          "index": 1,
+          "text": "og"
+        },
+        {
+          "index": 2,
+          "text": "moren"
+        },
+        {
+          "index": 3,
+          "text": "hans"
+        },
+        {
+          "index": 4,
+          "text": "har"
+        },
+        {
+          "index": 5,
+          "text": "utviklet"
+        },
+        {
+          "index": 6,
+          "text": "seg"
+        },
+        {
+          "index": 7,
+          "text": "i"
+        },
+        {
+          "index": 8,
+          "text": "fellesskap"
+        },
+        {
+          "index": 9,
+          "text": "og"
+        },
+        {
+          "index": 10,
+          "text": "funnet"
+        },
+        {
+          "index": 11,
+          "text": "mange"
+        },
+        {
+          "index": 12,
+          "text": "måter"
+        },
+        {
+          "index": 13,
+          "text": "å"
+        },
+        {
+          "index": 14,
+          "text": "leve"
+        },
+        {
+          "index": 15,
+          "text": "side"
+        },
+        {
+          "index": 16,
+          "text": "ved"
+        },
+        {
+          "index": 17,
+          "text": "side",
+          "trailingPunct": "."
+        },
+        {
+          "index": 18,
+          "text": "Sakte",
+          "trailingPunct": ","
+        },
+        {
+          "index": 19,
+          "text": "men"
+        },
+        {
+          "index": 20,
+          "text": "sikkert"
+        },
+        {
+          "index": 21,
+          "text": "har"
+        },
+        {
+          "index": 22,
+          "text": "andre"
+        },
+        {
+          "index": 23,
+          "text": "familier"
+        },
+        {
+          "index": 24,
+          "text": "begynt"
+        },
+        {
+          "index": 25,
+          "text": "å"
+        },
+        {
+          "index": 26,
+          "text": "slå"
+        },
+        {
+          "index": 27,
+          "text": "seg"
+        },
+        {
+          "index": 28,
+          "text": "ned"
+        },
+        {
+          "index": 29,
+          "text": "rundt"
+        },
+        {
+          "index": 30,
+          "text": "dem",
+          "trailingPunct": "."
+        }
+      ]
+    }
+  ],
+  "wordCount": 505,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/nb"
+  },
+  "accents": [
+    "æ",
+    "ø",
+    "å"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "ar-gasp-0156-the-hungry-crocodile",
+  "language": "ar",
+  "languageLabel": "Arabic",
+  "dir": "rtl",
+  "level": "A1",
+  "title": "التمساح الجائع",
+  "sourceTitle": "The hungry crocodile",
+  "summary": "Once there was a very hungry crocodile.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Once there was a very hungry crocodile.",
+      "targetText": "في يوم من الأيام، كان هنالك تمساح جائع",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "في"
+        },
+        {
+          "index": 1,
+          "text": "يوم"
+        },
+        {
+          "index": 2,
+          "text": "من"
+        },
+        {
+          "index": 3,
+          "text": "الأيام",
+          "trailingPunct": "،"
+        },
+        {
+          "index": 4,
+          "text": "كان"
+        },
+        {
+          "index": 5,
+          "text": "هنالك"
+        },
+        {
+          "index": 6,
+          "text": "تمساح"
+        },
+        {
+          "index": 7,
+          "text": "جائع"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "He searched for food slowly and quietly. And then...",
+      "targetText": "كان يبحث عن الطعام ببطء وهدوء. وفجأة...",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "كان"
+        },
+        {
+          "index": 1,
+          "text": "يبحث"
+        },
+        {
+          "index": 2,
+          "text": "عن"
+        },
+        {
+          "index": 3,
+          "text": "الطعام"
+        },
+        {
+          "index": 4,
+          "text": "ببطء"
+        },
+        {
+          "index": 5,
+          "text": "وهدوء",
+          "trailingPunct": "."
+        },
+        {
+          "index": 6,
+          "text": "وفجأة",
+          "trailingPunct": "..."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "POW!!! The crocodile strikes!",
+      "targetText": "!طجججج!!! قفز التمساح",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "طجججج",
+          "leadingPunct": "!",
+          "trailingPunct": "!!!"
+        },
+        {
+          "index": 1,
+          "text": "قفز"
+        },
+        {
+          "index": 2,
+          "text": "التمساح"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "After that he is no longer hungry, and he is happy.",
+      "targetText": "لم يعد التمساح جائعا بعد ذلك بل أصبح سعيدا",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "لم"
+        },
+        {
+          "index": 1,
+          "text": "يعد"
+        },
+        {
+          "index": 2,
+          "text": "التمساح"
+        },
+        {
+          "index": 3,
+          "text": "جائعا"
+        },
+        {
+          "index": 4,
+          "text": "بعد"
+        },
+        {
+          "index": 5,
+          "text": "ذلك"
+        },
+        {
+          "index": 6,
+          "text": "بل"
+        },
+        {
+          "index": 7,
+          "text": "أصبح"
+        },
+        {
+          "index": 8,
+          "text": "سعيدا"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "Until he gets hungry again.",
+      "targetText": "إلى أن يجوع مرة أخرى",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "إلى"
+        },
+        {
+          "index": 1,
+          "text": "أن"
+        },
+        {
+          "index": 2,
+          "text": "يجوع"
+        },
+        {
+          "index": 3,
+          "text": "مرة"
+        },
+        {
+          "index": 4,
+          "text": "أخرى"
+        }
+      ]
+    }
+  ],
+  "wordCount": 32,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
+  },
+  "accents": [
+    "أ",
+    "إ",
+    "آ",
+    "ة",
+    "ى",
+    "ئ",
+    "ؤ",
+    "ء"
+  ]
+}

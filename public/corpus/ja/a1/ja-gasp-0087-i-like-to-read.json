@@ -1,0 +1,356 @@
+{
+  "id": "ja-gasp-0087-i-like-to-read",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "本を読むのが好き！",
+  "sourceTitle": "I like to read!",
+  "summary": "I like to read.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "I like to read.",
+      "targetText": "本が読みたいな。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "本"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "読"
+        },
+        {
+          "index": 3,
+          "text": "みたい"
+        },
+        {
+          "index": 4,
+          "text": "な",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "Who can I read to?",
+      "targetText": "誰に読んであげようかな？",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "誰"
+        },
+        {
+          "index": 1,
+          "text": "に"
+        },
+        {
+          "index": 2,
+          "text": "読"
+        },
+        {
+          "index": 3,
+          "text": "んで"
+        },
+        {
+          "index": 4,
+          "text": "あ"
+        },
+        {
+          "index": 5,
+          "text": "げ"
+        },
+        {
+          "index": 6,
+          "text": "よう"
+        },
+        {
+          "index": 7,
+          "text": "かな",
+          "trailingPunct": "？"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "My sister is asleep.",
+      "targetText": "妹は寝ている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "妹"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "寝"
+        },
+        {
+          "index": 3,
+          "text": "て"
+        },
+        {
+          "index": 4,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "誰に読んであげようかな？",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "誰"
+        },
+        {
+          "index": 1,
+          "text": "に"
+        },
+        {
+          "index": 2,
+          "text": "読"
+        },
+        {
+          "index": 3,
+          "text": "んで"
+        },
+        {
+          "index": 4,
+          "text": "あ"
+        },
+        {
+          "index": 5,
+          "text": "げ"
+        },
+        {
+          "index": 6,
+          "text": "よう"
+        },
+        {
+          "index": 7,
+          "text": "かな",
+          "trailingPunct": "？"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "My mother and grandmother are busy.",
+      "targetText": "お母さんとお婆ちゃんは忙しそう。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お母さん"
+        },
+        {
+          "index": 1,
+          "text": "と"
+        },
+        {
+          "index": 2,
+          "text": "お"
+        },
+        {
+          "index": 3,
+          "text": "婆ちゃん"
+        },
+        {
+          "index": 4,
+          "text": "は"
+        },
+        {
+          "index": 5,
+          "text": "忙"
+        },
+        {
+          "index": 6,
+          "text": "しそう",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "Who can I read to?",
+      "targetText": "誰に読んであげようかな？",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "誰"
+        },
+        {
+          "index": 1,
+          "text": "に"
+        },
+        {
+          "index": 2,
+          "text": "読"
+        },
+        {
+          "index": 3,
+          "text": "んで"
+        },
+        {
+          "index": 4,
+          "text": "あ"
+        },
+        {
+          "index": 5,
+          "text": "げ"
+        },
+        {
+          "index": 6,
+          "text": "よう"
+        },
+        {
+          "index": 7,
+          "text": "かな",
+          "trailingPunct": "？"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "My father and grandfather are busy.",
+      "targetText": "お父さんとお爺ちゃんも忙しそう。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "お父さん"
+        },
+        {
+          "index": 1,
+          "text": "と"
+        },
+        {
+          "index": 2,
+          "text": "お"
+        },
+        {
+          "index": 3,
+          "text": "爺"
+        },
+        {
+          "index": 4,
+          "text": "ちゃん"
+        },
+        {
+          "index": 5,
+          "text": "も"
+        },
+        {
+          "index": 6,
+          "text": "忙"
+        },
+        {
+          "index": 7,
+          "text": "しそう",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "Who can I read to? I can read to myself!",
+      "targetText": "誰に読んであげようかな？自分に読んであげればいいんだ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "誰"
+        },
+        {
+          "index": 1,
+          "text": "に"
+        },
+        {
+          "index": 2,
+          "text": "読"
+        },
+        {
+          "index": 3,
+          "text": "んで"
+        },
+        {
+          "index": 4,
+          "text": "あ"
+        },
+        {
+          "index": 5,
+          "text": "げ"
+        },
+        {
+          "index": 6,
+          "text": "よう"
+        },
+        {
+          "index": 7,
+          "text": "かな",
+          "trailingPunct": "？"
+        },
+        {
+          "index": 8,
+          "text": "自分"
+        },
+        {
+          "index": 9,
+          "text": "に"
+        },
+        {
+          "index": 10,
+          "text": "読"
+        },
+        {
+          "index": 11,
+          "text": "んで"
+        },
+        {
+          "index": 12,
+          "text": "あ"
+        },
+        {
+          "index": 13,
+          "text": "げ"
+        },
+        {
+          "index": 14,
+          "text": "れ"
+        },
+        {
+          "index": 15,
+          "text": "ばいいん"
+        },
+        {
+          "index": 16,
+          "text": "だ",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 66,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}

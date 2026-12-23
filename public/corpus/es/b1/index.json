@@ -1,0 +1,93 @@
+{
+  "language": "es",
+  "languageLabel": "Spanish",
+  "dir": "ltr",
+  "level": "B1",
+  "storyCount": 6,
+  "stories": [
+    {
+      "id": "es-el-puente-de-septiembre",
+      "language": "es",
+      "languageLabel": "Spanish",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "El puente de septiembre",
+      "sourceTitle": "El puente de septiembre",
+      "summary": "A planned beach weekend in Cádiz turns into an unexpected exploration of a hidden cove when rain forces two friends off the sand.",
+      "sentenceCount": 10,
+      "wordCount": 250,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/es/b1/es-el-puente-de-septiembre.json"
+    },
+    {
+      "id": "es-la-bandeja-equivocada",
+      "language": "es",
+      "languageLabel": "Spanish",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "La bandeja equivocada",
+      "sourceTitle": "La bandeja equivocada",
+      "summary": "At a Granada bakery-café, Lucía’s pastry order disappears just before an important studio meeting.",
+      "sentenceCount": 8,
+      "wordCount": 188,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/es/b1/es-la-bandeja-equivocada.json"
+    },
+    {
+      "id": "es-la-carta-de-reclamacion",
+      "language": "es",
+      "languageLabel": "Spanish",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "La carta de reclamación",
+      "sourceTitle": "La carta de reclamación",
+      "summary": "Sofia must draft a formal complaint letter for a dissatisfied client but struggles to balance firmness and politeness in a Valencia office.",
+      "sentenceCount": 10,
+      "wordCount": 232,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/es/b1/es-la-carta-de-reclamacion.json"
+    },
+    {
+      "id": "es-la-cola-en-el-banco",
+      "language": "es",
+      "languageLabel": "Spanish",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "La cola en el banco",
+      "sourceTitle": "La cola en el banco",
+      "summary": "Ana joins a long bank queue in Madrid and overhears a conversation that changes her rushed morning into something unexpected.",
+      "sentenceCount": 10,
+      "wordCount": 214,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/es/b1/es-la-cola-en-el-banco.json"
+    },
+    {
+      "id": "es-la-feria-del-libro-en-madrid",
+      "language": "es",
+      "languageLabel": "Spanish",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "La Feria del Libro en Madrid",
+      "sourceTitle": "La Feria del Libro en Madrid",
+      "summary": "At Madrid's Book Fair, Isa finds a novel, meets its author, and leaves with a dedication worth sharing.",
+      "sentenceCount": 7,
+      "wordCount": 151,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/es/b1/es-la-feria-del-libro-en-madrid.json"
+    },
+    {
+      "id": "es-la-fila-en-la-farmacia",
+      "language": "es",
+      "languageLabel": "Spanish",
+      "dir": "ltr",
+      "level": "B1",
+      "title": "La fila en la farmacia",
+      "sourceTitle": "La fila en la farmacia",
+      "summary": "In Seville's pharmacy queue, Elena buys nasal spray while her mother on speaker and a stranger warn about the midday sun.",
+      "sentenceCount": 8,
+      "wordCount": 182,
+      "readingMinutes": 2,
+      "storyPath": "/corpus/es/b1/es-la-fila-en-la-farmacia.json"
+    }
+  ]
+}

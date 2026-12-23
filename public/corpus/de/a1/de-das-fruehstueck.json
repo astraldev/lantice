@@ -1,0 +1,442 @@
+{
+  "id": "de-das-fruehstueck",
+  "language": "de",
+  "languageLabel": "German",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "Das Frühstück",
+  "sourceTitle": "Das Frühstück",
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Every morning, Anna wakes up at seven o'clock.",
+      "targetText": "Jeden Morgen wacht Anna um sieben Uhr auf.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeden"
+        },
+        {
+          "index": 1,
+          "text": "Morgen"
+        },
+        {
+          "index": 2,
+          "text": "wacht",
+          "gloss": "wakes up"
+        },
+        {
+          "index": 3,
+          "text": "Anna"
+        },
+        {
+          "index": 4,
+          "text": "um"
+        },
+        {
+          "index": 5,
+          "text": "sieben"
+        },
+        {
+          "index": 6,
+          "text": "Uhr"
+        },
+        {
+          "index": 7,
+          "text": "auf",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "She heads into the kitchen and brews some coffee. The coffee is steaming hot and robust.",
+      "targetText": "Sie geht in die Küche und macht Kaffee. Der Kaffee ist heiß und stark.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "geht"
+        },
+        {
+          "index": 2,
+          "text": "in"
+        },
+        {
+          "index": 3,
+          "text": "die"
+        },
+        {
+          "index": 4,
+          "text": "Küche",
+          "gloss": "the kitchen"
+        },
+        {
+          "index": 5,
+          "text": "und"
+        },
+        {
+          "index": 6,
+          "text": "macht",
+          "gloss": "makes"
+        },
+        {
+          "index": 7,
+          "text": "Kaffee",
+          "trailingPunct": "."
+        },
+        {
+          "index": 8,
+          "text": "Der"
+        },
+        {
+          "index": 9,
+          "text": "Kaffee"
+        },
+        {
+          "index": 10,
+          "text": "ist"
+        },
+        {
+          "index": 11,
+          "text": "heiß"
+        },
+        {
+          "index": 12,
+          "text": "und"
+        },
+        {
+          "index": 13,
+          "text": "stark",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "Anna sits at the table, gazing out the window. Today, the sun is shining brightly.",
+      "targetText": "Anna setzt sich an den Tisch und schaut aus dem Fenster. Heute scheint die Sonne.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Anna"
+        },
+        {
+          "index": 1,
+          "text": "setzt"
+        },
+        {
+          "index": 2,
+          "text": "sich"
+        },
+        {
+          "index": 3,
+          "text": "an"
+        },
+        {
+          "index": 4,
+          "text": "den"
+        },
+        {
+          "index": 5,
+          "text": "Tisch"
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "schaut"
+        },
+        {
+          "index": 8,
+          "text": "aus"
+        },
+        {
+          "index": 9,
+          "text": "dem"
+        },
+        {
+          "index": 10,
+          "text": "Fenster",
+          "trailingPunct": ".",
+          "gloss": "the window"
+        },
+        {
+          "index": 11,
+          "text": "Heute"
+        },
+        {
+          "index": 12,
+          "text": "scheint"
+        },
+        {
+          "index": 13,
+          "text": "die"
+        },
+        {
+          "index": 14,
+          "text": "Sonne",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "She smiles and drinks her coffee.",
+      "targetText": "Sie lächelt und trinkt ihren Kaffee.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "lächelt"
+        },
+        {
+          "index": 2,
+          "text": "und"
+        },
+        {
+          "index": 3,
+          "text": "trinkt"
+        },
+        {
+          "index": 4,
+          "text": "ihren"
+        },
+        {
+          "index": 5,
+          "text": "Kaffee",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "\"Today is going to be a good day,\" Anna thinks.",
+      "targetText": "„Heute wird ein guter Tag“, denkt Anna.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Heute",
+          "leadingPunct": "„"
+        },
+        {
+          "index": 1,
+          "text": "wird"
+        },
+        {
+          "index": 2,
+          "text": "ein"
+        },
+        {
+          "index": 3,
+          "text": "guter"
+        },
+        {
+          "index": 4,
+          "text": "Tag",
+          "trailingPunct": "“,"
+        },
+        {
+          "index": 5,
+          "text": "denkt"
+        },
+        {
+          "index": 6,
+          "text": "Anna",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "She eats a bread roll with butter and jam.",
+      "targetText": "Sie isst ein Brötchen mit Butter und Marmelade.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Sie"
+        },
+        {
+          "index": 1,
+          "text": "isst"
+        },
+        {
+          "index": 2,
+          "text": "ein"
+        },
+        {
+          "index": 3,
+          "text": "Brötchen",
+          "gloss": "the bread roll"
+        },
+        {
+          "index": 4,
+          "text": "mit"
+        },
+        {
+          "index": 5,
+          "text": "Butter"
+        },
+        {
+          "index": 6,
+          "text": "und"
+        },
+        {
+          "index": 7,
+          "text": "Marmelade",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The roll is fresh from the bakery. Afterwards, she showers and gets dressed.",
+      "targetText": "Das Brötchen ist frisch von der Bäckerei. Danach duscht sie und zieht sich an.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Das"
+        },
+        {
+          "index": 1,
+          "text": "Brötchen",
+          "gloss": "the bread roll"
+        },
+        {
+          "index": 2,
+          "text": "ist"
+        },
+        {
+          "index": 3,
+          "text": "frisch"
+        },
+        {
+          "index": 4,
+          "text": "von"
+        },
+        {
+          "index": 5,
+          "text": "der"
+        },
+        {
+          "index": 6,
+          "text": "Bäckerei",
+          "trailingPunct": ".",
+          "gloss": "the bakery"
+        },
+        {
+          "index": 7,
+          "text": "Danach"
+        },
+        {
+          "index": 8,
+          "text": "duscht"
+        },
+        {
+          "index": 9,
+          "text": "sie"
+        },
+        {
+          "index": 10,
+          "text": "und"
+        },
+        {
+          "index": 11,
+          "text": "zieht"
+        },
+        {
+          "index": 12,
+          "text": "sich"
+        },
+        {
+          "index": 13,
+          "text": "an",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "At eight, Anna leaves the house and heads to work.",
+      "targetText": "Um acht Uhr verlässt Anna das Haus und geht zur Arbeit.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Um"
+        },
+        {
+          "index": 1,
+          "text": "acht"
+        },
+        {
+          "index": 2,
+          "text": "Uhr"
+        },
+        {
+          "index": 3,
+          "text": "verlässt"
+        },
+        {
+          "index": 4,
+          "text": "Anna"
+        },
+        {
+          "index": 5,
+          "text": "das"
+        },
+        {
+          "index": 6,
+          "text": "Haus"
+        },
+        {
+          "index": 7,
+          "text": "und"
+        },
+        {
+          "index": 8,
+          "text": "geht"
+        },
+        {
+          "index": 9,
+          "text": "zur"
+        },
+        {
+          "index": 10,
+          "text": "Arbeit",
+          "trailingPunct": ".",
+          "gloss": "work"
+        }
+      ]
+    }
+  ],
+  "wordCount": 83,
+  "source": {
+    "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://melolingua.com/learn-german/a1-stories/das-fruehstueck"
+  },
+  "summary": "Every morning, Anna wakes up at seven o'clock. She goes to the kitchen and makes coffee. The coffee is hot and strong. Anna sits down at the table and looks out the window.",
+  "readingMinutes": 1,
+  "accents": [
+    "ä",
+    "ö",
+    "ü",
+    "ß"
+  ]
+}

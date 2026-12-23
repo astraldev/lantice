@@ -1,0 +1,334 @@
+{
+  "id": "ja-gasp-0002-look-at-the-animals",
+  "language": "ja",
+  "languageLabel": "Japanese",
+  "dir": "ltr",
+  "level": "A1",
+  "title": "動物たちを見てごらん",
+  "sourceTitle": "Look at the animals",
+  "summary": "Look at the animals.",
+  "readingMinutes": 1,
+  "sentences": [
+    {
+      "index": 0,
+      "paragraphIndex": 0,
+      "sourceText": "Look at the animals.",
+      "targetText": "動物たちを見てごらん。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "動物"
+        },
+        {
+          "index": 1,
+          "text": "たち"
+        },
+        {
+          "index": 2,
+          "text": "を"
+        },
+        {
+          "index": 3,
+          "text": "見"
+        },
+        {
+          "index": 4,
+          "text": "て"
+        },
+        {
+          "index": 5,
+          "text": "ごらん",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "paragraphIndex": 0,
+      "sourceText": "The cow says, \"Moo.\"",
+      "targetText": "うしが「モー」とないている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "うし"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "モー",
+          "leadingPunct": "「",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 3,
+          "text": "と"
+        },
+        {
+          "index": 4,
+          "text": "ない"
+        },
+        {
+          "index": 5,
+          "text": "て"
+        },
+        {
+          "index": 6,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "paragraphIndex": 0,
+      "sourceText": "The goat says, \"Meh, meh.\"",
+      "targetText": "やぎが「メー、メー」とないている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "やぎ"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "メー",
+          "leadingPunct": "「",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 3,
+          "text": "メー",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 4,
+          "text": "と"
+        },
+        {
+          "index": 5,
+          "text": "ない"
+        },
+        {
+          "index": 6,
+          "text": "て"
+        },
+        {
+          "index": 7,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "paragraphIndex": 1,
+      "sourceText": "The horse says, \"Neigh.\"",
+      "targetText": "うまが「ヒヒーン」とないている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "うま"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "ヒヒ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 3,
+          "text": "ーン",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 4,
+          "text": "と"
+        },
+        {
+          "index": 5,
+          "text": "ない"
+        },
+        {
+          "index": 6,
+          "text": "て"
+        },
+        {
+          "index": 7,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "paragraphIndex": 1,
+      "sourceText": "The pig says, \"Grunt.\"",
+      "targetText": "ぶたが「ブーブー」とないている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "ぶた"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "ブーブー",
+          "leadingPunct": "「",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 3,
+          "text": "と"
+        },
+        {
+          "index": 4,
+          "text": "ない"
+        },
+        {
+          "index": 5,
+          "text": "て"
+        },
+        {
+          "index": 6,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "paragraphIndex": 1,
+      "sourceText": "The chicken says, \"Cluck.\"",
+      "targetText": "にわとりが「コッコッ」とないている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "にわとり"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "コッコッ",
+          "leadingPunct": "「",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 3,
+          "text": "と"
+        },
+        {
+          "index": 4,
+          "text": "ない"
+        },
+        {
+          "index": 5,
+          "text": "て"
+        },
+        {
+          "index": 6,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "paragraphIndex": 2,
+      "sourceText": "The dog says, \"Woof.\"",
+      "targetText": "いぬが「ワン」とほえている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "いぬ"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "ワン",
+          "leadingPunct": "「",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 3,
+          "text": "と"
+        },
+        {
+          "index": 4,
+          "text": "ほ"
+        },
+        {
+          "index": 5,
+          "text": "えて"
+        },
+        {
+          "index": 6,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "paragraphIndex": 2,
+      "sourceText": "The farmer says, \"Shhh!\"",
+      "targetText": "農夫が「しーっ！」と言っている。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "農夫"
+        },
+        {
+          "index": 1,
+          "text": "が"
+        },
+        {
+          "index": 2,
+          "text": "しーっ",
+          "leadingPunct": "「",
+          "trailingPunct": "！」"
+        },
+        {
+          "index": 3,
+          "text": "と"
+        },
+        {
+          "index": 4,
+          "text": "言"
+        },
+        {
+          "index": 5,
+          "text": "って"
+        },
+        {
+          "index": 6,
+          "text": "いる",
+          "trailingPunct": "。"
+        }
+      ]
+    }
+  ],
+  "wordCount": 57,
+  "source": {
+    "dataset": "Global Storybooks (African Storybook Project)",
+    "license": "CC-BY-NC-4.0",
+    "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ja"
+  }
+}
