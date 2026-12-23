@@ -4,29 +4,42 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
 
-  // nanime@0.4.2 caps its Nuxt module at <5.0.0, so app/plugins/nanime.ts loads nanime/vue.
-  modules: ['@nuxt/fonts'],
+  modules: [
+    '@nuxt/fonts',
+    '@nuxt/icon',
+    '@nuxt/image',
+    '@nuxtjs/color-mode',
+    '@nuxtjs/seo',
+    '@pinia/nuxt',
+    '@vueuse/nuxt',
+    'nanime',
+  ],
 
   css: ['~/assets/css/main.css'],
 
+  site: {
+    name: 'Practice Language',
+    description: 'Translate graded stories word by word with local-first progress.',
+    defaultLocale: 'en',
+  },
+
   app: {
     head: {
-      title: 'Practice Language',
-      meta: [
-        { name: 'color-scheme', content: 'light dark' },
-        {
-          name: 'description',
-          content: 'Translate graded stories word by word with local-first progress.',
-        },
-      ],
+      meta: [{ name: 'color-scheme', content: 'light dark' }],
     },
   },
 
   fonts: {
-    families: [
-      { name: 'Newsreader', provider: 'google' },
-      { name: 'Plus Jakarta Sans', provider: 'google' },
-    ],
+    families: [{ name: 'Geom', provider: 'google' }],
+  },
+
+  icon: {
+    mode: 'svg',
+  },
+
+  nanime: {
+    reducedMotion: 'system',
+    aliases: true,
   },
 
   vite: {
@@ -34,7 +47,7 @@ export default defineNuxtConfig({
   },
 
   nitro: {
-    features: {
+    experimental: {
       websocket: true,
     },
   },
