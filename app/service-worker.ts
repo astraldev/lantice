@@ -10,9 +10,15 @@ import { NetworkFirst, StaleWhileRevalidate } from '@vite-pwa/workbox-swkit/stra
 
 import { STORY_CACHE } from '~/utils/story-cache'
 
-declare const self: { __WB_MANIFEST: (PrecacheEntry | string)[] }
+declare const self: ServiceWorkerGlobalScope & { __WB_MANIFEST: (PrecacheEntry | string)[] }
 
-// A new worker waits until every tab is closed, so an open page keeps the files it started with.
+// A new worker waits until every tab is closed or someone presses Reload, so an open page keeps
+// the files it started with.
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SKIP_WAITING') {
+    void self.skipWaiting()
+  }
+})
 clientsClaim()
 cleanupOutdatedCaches()
 

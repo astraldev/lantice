@@ -11,5 +11,6 @@
       </main>
     </div>
     <SiteFooter />
+    <SiteUpdateToast />
   </div>
 </template>

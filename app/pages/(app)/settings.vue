@@ -92,6 +92,7 @@ useSeoMeta({
           label="Effects"
           description="Animations and confetti"
         />
+        <ProfileInstallRow />
       </ProfileSettingsCard>
 
       <ProfileSettingsCard

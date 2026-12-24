@@ -206,6 +206,7 @@ useSeoMeta({
       </template>
     </main>
 
+    <SiteUpdateToast v-if="session.isCompleted" />
     <PracticePauseDialog
       v-model:open="timer.isPaused"
       :has-accents="accents.length > 0"

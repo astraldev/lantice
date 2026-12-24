@@ -7,6 +7,8 @@ const STORIES_IN_A_ROW = 6
 test.use({ serviceWorkers: 'allow' })
 
 test.beforeEach(async ({ request }) => {
+  // The browser first saves the whole app.
+  test.slow()
   const worker = await request.get('/service-worker.js')
   const isBuilt = worker.headers()['content-type']?.includes('javascript') ?? false
   test.skip(!isBuilt, 'Only a build works offline')
@@ -17,7 +19,9 @@ async function waitUntilSaved(app: App) {
   const stories = await app.listStories('fr', 'A1')
   const path = `/corpus/fr/a1/${stories.at(-1)?.id}.json`
   await expect
-    .poll(() => app.page.evaluate(async (url) => Boolean(await caches.match(url)), path))
+    .poll(() => app.page.evaluate(async (url) => Boolean(await caches.match(url)), path), {
+      timeout: 60_000,
+    })
     .toBe(true)
   return stories
 }
@@ -26,7 +30,6 @@ test('stories that were never opened can be finished in a row without a connecti
   app,
   context,
 }) => {
-  test.slow()
   await app.open('/')
   const items = (await waitUntilSaved(app)).slice(0, STORIES_IN_A_ROW)
   const stories = await Promise.all(items.map((item) => app.readStory(item)))
@@ -77,4 +80,42 @@ test('the browser can install the app', async ({ app, request }) => {
   for (const icon of manifest.icons) {
     expect((await request.get(icon.src)).headers()['content-type']).toBe('image/png')
   }
+})
+
+test('a new version waits for a reload, and never shows during a story', async ({ app }) => {
+  const story = await app.startStory('fr', 'A1')
+  await waitUntilSaved(app)
+  await app.page.evaluate(async () => {
+    const registration = await navigator.serviceWorker.register('/service-worker.js?next')
+    const isWaiting = () => registration.waiting?.scriptURL.endsWith('?next')
+    while (!isWaiting()) {
+      await new Promise((resolve) => setTimeout(resolve, 100))
+    }
+  })
+  await expect(app.view('update-toast')).toHaveCount(0)
+
+  await app.typeWords(listAllWords(story))
+  await expect(app.view('story-summary')).toBeVisible()
+  await expect(app.view('update-toast')).toBeVisible()
+
+  const reloaded = app.page.waitForEvent('load')
+  await app.action('reload-app').click()
+  await reloaded
+})
+
+test('settings offer to install the app when the browser can', async ({ app }) => {
+  await app.open('/settings')
+  await expect(app.view('install')).toHaveCount(0)
+  await app.page.evaluate(() => {
+    const event = Object.assign(new Event('beforeinstallprompt'), {
+      prompt: () => document.body.setAttribute('data-prompted', ''),
+      userChoice: Promise.resolve({ outcome: 'accepted', platform: 'web' }),
+    })
+    window.dispatchEvent(event)
+  })
+
+  await app.action('install-app').click()
+
+  await expect(app.page.locator('body[data-prompted]')).toHaveCount(1)
+  await expect(app.view('install')).toHaveCount(0)
 })

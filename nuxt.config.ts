@@ -1,6 +1,6 @@
 import tailwindcss from '@tailwindcss/vite'
 import { format, minutesToMilliseconds, secondsToMilliseconds } from 'date-fns'
-import { secondsInWeek, secondsInYear } from 'date-fns/constants'
+import { secondsInHour, secondsInWeek, secondsInYear } from 'date-fns/constants'
 
 import { version } from './package.json'
 
@@ -133,6 +133,7 @@ export default defineNuxtConfig({
 
   pwa: {
     strategies: 'buildSW',
+    client: { installPrompt: true, periodicSyncForUpdates: secondsInHour },
     buildSW: {
       swSrc: '~/service-worker.ts',
       globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],

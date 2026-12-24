@@ -1,0 +1,26 @@
+<script setup lang="ts">
+import { useAppVersion } from '~/composables/useAppVersion'
+
+const { hasUpdate, update, postponeUpdate } = useAppVersion()
+</script>
+
+<template>
+  <div role="status" class="fixed inset-x-4 bottom-4 z-30 mx-auto max-w-md">
+    <div
+      v-if="hasUpdate"
+      data-view="update-toast"
+      class="flex animate-appear items-center gap-2 panel border border-(--border-subtle) py-3 pr-3 pl-5 shadow-lg"
+    >
+      <p class="mr-auto">New version ready</p>
+      <UiButton data-action="reload-app" @click="update">Reload</UiButton>
+      <UiButton
+        data-action="postpone-update"
+        variant="icon"
+        aria-label="Not now"
+        @click="postponeUpdate"
+      >
+        <Icon name="lucide:x" class="size-5" aria-hidden="true" />
+      </UiButton>
+    </div>
+  </div>
+</template>
