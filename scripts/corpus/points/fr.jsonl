@@ -270,23 +270,23 @@
 {"story":"fr-la-reunion-des-anciens","sentence":1,"token":12,"text":"pas","ext":{"alternatives":[{"words":"plus"}]}}
 {"story":"fr-la-reunion-des-anciens","sentence":2,"token":2,"text":"fouillant","ext":{"alternatives":[{"words":"farfouillant"}]}}
 {"story":"fr-la-reunion-des-anciens","sentence":2,"token":19,"text":"la cantonade","ext":{"alternatives":[{"words":"tout le monde"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":2,"token":23,"text":"souvenez","ext":{"alternatives":[{"words":"rappelez"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":3,"token":2,"text":"illuminèrent","ext":{"alternatives":[{"words":"éclairèrent"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":4,"token":5,"text":"silhouette","ext":{"alternatives":[{"words":"figure"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":5,"token":4,"text":"demanda","ext":{"alternatives":[{"words":"interrogea"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":6,"token":17,"text":"regardait","ext":{"alternatives":[{"words":"fixait"},{"words":"contemplait"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":7,"token":4,"text":"continuait à bourdonner","ext":{"alternatives":[{"words":"bourdonnait toujours"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":8,"token":0,"text":"Personne","ext":{"alternatives":[{"words":"aucun"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":8,"token":8,"text":"ce","ext":{"alternatives":[{"words":"tout ce"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":9,"token":23,"text":"renvoyée","ext":{"alternatives":[{"words":"licenciée"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":10,"token":1,"text":"reposa","ext":{"alternatives":[{"words":"remit"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":10,"token":16,"text":"Personne","ext":{"alternatives":[{"words":"aucun"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":11,"token":1,"text":"patron","ext":{"alternatives":[{"words":"propriétaire"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":11,"token":4,"text":"apporta","ext":{"alternatives":[{"words":"servit"},{"words":"offrit"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":12,"token":2,"text":"reprit","ext":{"alternatives":[{"words":"recommença"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":13,"token":3,"text":"glissa","ext":{"alternatives":[{"words":"mit"},{"words":"rangea"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":13,"token":12,"text":"chercherait","ext":{"alternatives":[{"words":"allait chercher"}]}}
-{"story":"fr-la-reunion-des-anciens","sentence":13,"token":29,"text":"racontés","ext":{"alternatives":[{"words":"dits"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":3,"token":2,"text":"souvenez","ext":{"alternatives":[{"words":"rappelez"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":4,"token":2,"text":"illuminèrent","ext":{"alternatives":[{"words":"éclairèrent"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":5,"token":5,"text":"silhouette","ext":{"alternatives":[{"words":"figure"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":6,"token":4,"text":"demanda","ext":{"alternatives":[{"words":"interrogea"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":7,"token":17,"text":"regardait","ext":{"alternatives":[{"words":"fixait"},{"words":"contemplait"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":8,"token":4,"text":"continuait à bourdonner","ext":{"alternatives":[{"words":"bourdonnait toujours"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":9,"token":0,"text":"Personne","ext":{"alternatives":[{"words":"aucun"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":9,"token":8,"text":"ce","ext":{"alternatives":[{"words":"tout ce"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":11,"token":14,"text":"renvoyée","ext":{"alternatives":[{"words":"licenciée"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":12,"token":1,"text":"reposa","ext":{"alternatives":[{"words":"remit"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":12,"token":16,"text":"Personne","ext":{"alternatives":[{"words":"aucun"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":13,"token":1,"text":"patron","ext":{"alternatives":[{"words":"propriétaire"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":13,"token":4,"text":"apporta","ext":{"alternatives":[{"words":"servit"},{"words":"offrit"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":14,"token":2,"text":"reprit","ext":{"alternatives":[{"words":"recommença"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":15,"token":3,"text":"glissa","ext":{"alternatives":[{"words":"mit"},{"words":"rangea"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":15,"token":12,"text":"chercherait","ext":{"alternatives":[{"words":"allait chercher"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":16,"token":13,"text":"racontés","ext":{"alternatives":[{"words":"dits"}]}}
 {"story":"fr-le-musee-rodin-en-octobre","sentence":0,"token":2,"text":"réservé sa visite","ext":{"alternatives":[{"words":"pris son billet"}]}}
 {"story":"fr-le-musee-rodin-en-octobre","sentence":0,"token":10,"text":"détestait","ext":{"alternatives":[{"words":"avait horreur de"}]}}
 {"story":"fr-le-musee-rodin-en-octobre","sentence":0,"token":17,"text":"attirait","ext":{"alternatives":[{"words":"amenait"}]}}
@@ -304,25 +304,25 @@
 {"story":"fr-le-musee-rodin-en-octobre","sentence":7,"token":15,"text":"continuait","ext":{"alternatives":[{"words":"se poursuivait"},{"words":"se prolongeait"}]}}
 {"story":"fr-les-voisins-du-dessous","sentence":0,"token":8,"text":"perturbait","ext":{"alternatives":[{"words":"dérangeait"},{"words":"troublait"}]}}
 {"story":"fr-les-voisins-du-dessous","sentence":2,"token":10,"text":"mot","ext":{"alternatives":[{"words":"message"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":2,"token":19,"text":"bruyants","ext":{"alternatives":[{"words":"forts"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":3,"token":10,"text":"vexée","ext":{"alternatives":[{"words":"offensée"},{"words":"blessée"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":3,"token":11,"text":"Ensuite","ext":{"alternatives":[{"words":"puis"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":4,"token":5,"text":"souvent","ext":{"alternatives":[{"words":"fréquemment"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":5,"token":17,"text":"colocation","ext":{"alternatives":[{"words":"coloc"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":5,"token":19,"text":"répète","ext":{"alternatives":[{"words":"travaille"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":5,"token":27,"text":"ferai","ext":{"alternatives":[{"words":"vais faire"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":6,"token":23,"text":"voulais","ext":{"alternatives":[{"words":"souhaitais"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":6,"token":26,"text":"désagréable","ext":{"alternatives":[{"words":"méchant"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":7,"token":1,"text":"restèrent","ext":{"alternatives":[{"words":"demeurèrent"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":7,"token":12,"text":"remarqua","ext":{"alternatives":[{"words":"aperçut"},{"words":"vit"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":9,"token":26,"text":"prête","ext":{"alternatives":[{"words":"passe"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":10,"token":5,"text":"déposa","ext":{"alternatives":[{"words":"laissa"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":10,"token":18,"text":"mieux","ext":{"alternatives":[{"words":"meilleur"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":11,"token":2,"text":"rendit le prêt","ext":{"alternatives":[{"words":"retourna le prêt"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":11,"token":19,"text":"discuter","ext":{"alternatives":[{"words":"parler"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":12,"token":9,"text":"désormais","ext":{"alternatives":[{"words":"maintenant"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":12,"token":17,"text":"SMS","ext":{"alternatives":[{"words":"message"},{"words":"texto"}]}}
-{"story":"fr-les-voisins-du-dessous","sentence":12,"token":18,"text":"amical","ext":{"alternatives":[{"words":"gentil"},{"words":"sympathique"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":3,"token":4,"text":"bruyants","ext":{"alternatives":[{"words":"forts"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":4,"token":10,"text":"vexée","ext":{"alternatives":[{"words":"offensée"},{"words":"blessée"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":4,"token":11,"text":"Ensuite","ext":{"alternatives":[{"words":"puis"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":5,"token":5,"text":"souvent","ext":{"alternatives":[{"words":"fréquemment"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":7,"token":7,"text":"colocation","ext":{"alternatives":[{"words":"coloc"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":7,"token":9,"text":"répète","ext":{"alternatives":[{"words":"travaille"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":7,"token":17,"text":"ferai","ext":{"alternatives":[{"words":"vais faire"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":9,"token":8,"text":"voulais","ext":{"alternatives":[{"words":"souhaitais"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":9,"token":11,"text":"désagréable","ext":{"alternatives":[{"words":"méchant"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":10,"token":1,"text":"restèrent","ext":{"alternatives":[{"words":"demeurèrent"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":10,"token":12,"text":"remarqua","ext":{"alternatives":[{"words":"aperçut"},{"words":"vit"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":13,"token":11,"text":"prête","ext":{"alternatives":[{"words":"passe"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":14,"token":5,"text":"déposa","ext":{"alternatives":[{"words":"laissa"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":14,"token":18,"text":"mieux","ext":{"alternatives":[{"words":"meilleur"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":15,"token":2,"text":"rendit le prêt","ext":{"alternatives":[{"words":"retourna le prêt"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":15,"token":19,"text":"discuter","ext":{"alternatives":[{"words":"parler"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":17,"token":1,"text":"désormais","ext":{"alternatives":[{"words":"maintenant"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":17,"token":9,"text":"SMS","ext":{"alternatives":[{"words":"message"},{"words":"texto"}]}}
+{"story":"fr-les-voisins-du-dessous","sentence":17,"token":10,"text":"amical","ext":{"alternatives":[{"words":"gentil"},{"words":"sympathique"}]}}
 {"story":"fr-un-dimanche-en-provence","sentence":0,"token":2,"text":"réservé","ext":{"alternatives":[{"words":"loué"}]}}
 {"story":"fr-un-dimanche-en-provence","sentence":2,"token":5,"text":"semblait","ext":{"alternatives":[{"words":"paraissait"}]}}
 {"story":"fr-un-dimanche-en-provence","sentence":2,"token":6,"text":"endormi","ext":{"alternatives":[{"words":"assoupi"}]}}
@@ -330,7 +330,7 @@
 {"story":"fr-un-dimanche-en-provence","sentence":5,"token":2,"text":"déconseille","ext":{"alternatives":[{"words":"déconseillerais"}]}}
 {"story":"fr-un-dimanche-en-provence","sentence":5,"token":5,"text":"touristique","ext":{"alternatives":[{"words":"des touristes"}]}}
 {"story":"fr-un-dimanche-en-provence","sentence":5,"token":9,"text":"essuyant","ext":{"alternatives":[{"words":"séchant"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":6,"token":4,"text":"indiquait","ext":{"alternatives":[{"words":"proposait"},{"words":"suggérait"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":7,"token":4,"text":"indiquait","ext":{"alternatives":[{"words":"proposait"},{"words":"suggérait"}]}}
 {"story":"fr-la-fabrique-du-souvenir","sentence":0,"token":10,"text":"découvrit","ext":{"alternatives":[{"words":"a découvert"}]}}
 {"story":"fr-le-debat-en-classe","sentence":0,"token":5,"text":"portait sur","ext":{"alternatives":[{"words":"concernait"}]}}
 {"story":"fr-le-debat-en-classe","sentence":1,"token":17,"text":"mais","ext":{"alternatives":[{"words":"cependant"}]}}
@@ -344,14 +344,14 @@
 {"story":"fr-le-debat-en-classe","sentence":7,"token":8,"text":"réelle","ext":{"alternatives":[{"words":"sincère"},{"words":"véritable"}]}}
 {"story":"fr-le-debat-en-classe","sentence":8,"token":7,"text":"prit la parole","ext":{"alternatives":[{"words":"parla"}]}}
 {"story":"fr-le-debat-en-classe","sentence":8,"token":12,"text":"tremblait","ext":{"alternatives":[{"words":"tremblotait"}]}}
-{"story":"fr-le-debat-en-classe","sentence":9,"token":2,"text":"tourna","ext":{"alternatives":[{"words":"retourna"}]}}
-{"story":"fr-le-debat-en-classe","sentence":9,"token":5,"text":"surpris","ext":{"alternatives":[{"words":"étonné"}]}}
-{"story":"fr-le-debat-en-classe","sentence":9,"token":6,"text":"Donc","ext":{"alternatives":[{"words":"alors"}]}}
-{"story":"fr-le-debat-en-classe","sentence":10,"token":7,"text":"intervint","ext":{"alternatives":[{"words":"prit la parole"}]}}
-{"story":"fr-le-debat-en-classe","sentence":10,"token":13,"text":"assurance","ext":{"alternatives":[{"words":"confiance"}]}}
-{"story":"fr-le-debat-en-classe","sentence":11,"token":4,"text":"autrement","ext":{"alternatives":[{"words":"différemment"}]}}
-{"story":"fr-le-debat-en-classe","sentence":11,"token":5,"text":"désormais","ext":{"alternatives":[{"words":"maintenant"}]}}
-{"story":"fr-le-debat-en-classe","sentence":13,"token":20,"text":"position","ext":{"alternatives":[{"words":"parti"}]}}
+{"story":"fr-le-debat-en-classe","sentence":10,"token":2,"text":"tourna","ext":{"alternatives":[{"words":"retourna"}]}}
+{"story":"fr-le-debat-en-classe","sentence":10,"token":5,"text":"surpris","ext":{"alternatives":[{"words":"étonné"}]}}
+{"story":"fr-le-debat-en-classe","sentence":10,"token":6,"text":"Donc","ext":{"alternatives":[{"words":"alors"}]}}
+{"story":"fr-le-debat-en-classe","sentence":12,"token":7,"text":"intervint","ext":{"alternatives":[{"words":"prit la parole"}]}}
+{"story":"fr-le-debat-en-classe","sentence":12,"token":13,"text":"assurance","ext":{"alternatives":[{"words":"confiance"}]}}
+{"story":"fr-le-debat-en-classe","sentence":13,"token":4,"text":"autrement","ext":{"alternatives":[{"words":"différemment"}]}}
+{"story":"fr-le-debat-en-classe","sentence":13,"token":5,"text":"désormais","ext":{"alternatives":[{"words":"maintenant"}]}}
+{"story":"fr-le-debat-en-classe","sentence":16,"token":20,"text":"position","ext":{"alternatives":[{"words":"parti"}]}}
 {"story":"fr-le-diner-de-la-discorde","sentence":0,"token":1,"text":"dîner du dimanche","ext":{"alternatives":[{"words":"repas du dimanche"}]}}
 {"story":"fr-le-diner-de-la-discorde","sentence":1,"token":5,"text":"réunissait","ext":{"alternatives":[{"words":"rassemblait"},{"words":"retrouvait"}]}}
 {"story":"fr-le-diner-de-la-discorde","sentence":2,"token":10,"text":"disposait","ext":{"alternatives":[{"words":"arrangeait"},{"words":"plaçait"}]}}
@@ -364,70 +364,70 @@
 {"story":"fr-le-diner-de-la-discorde","sentence":11,"token":16,"text":"ramené","ext":{"alternatives":[{"words":"fait revenir"}]}}
 {"story":"fr-le-diner-de-la-discorde","sentence":12,"token":1,"text":"fusilla son frère du regard","ext":{"alternatives":[{"words":"foudroya son frère du regard"}]}}
 {"story":"fr-le-diner-de-la-discorde","sentence":13,"token":6,"text":"faussement","ext":{"alternatives":[{"words":"prétendument"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":13,"token":17,"text":"cela","ext":{"alternatives":[{"words":"ça"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":14,"token":8,"text":"répondit","ext":{"alternatives":[{"words":"répliqua"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":15,"token":2,"text":"reposa","ext":{"alternatives":[{"words":"posa"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":16,"token":3,"text":"gâcher","ext":{"alternatives":[{"words":"gâter"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":16,"token":9,"text":"dit-il","ext":{"alternatives":[{"words":"a-t-il dit"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":17,"token":3,"text":"déroula","ext":{"alternatives":[{"words":"passa"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":18,"token":2,"text":"restait","ext":{"alternatives":[{"words":"demeurait"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":18,"token":8,"text":"intact","ext":{"alternatives":[{"words":"intouché"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":19,"token":3,"text":"attrapa","ext":{"alternatives":[{"words":"saisit"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":19,"token":26,"text":"sorte","ext":{"alternatives":[{"words":"éclate"}]}}
-{"story":"fr-le-diner-de-la-discorde","sentence":21,"token":15,"text":"feignait","ext":{"alternatives":[{"words":"faisait semblant"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":14,"token":9,"text":"cela","ext":{"alternatives":[{"words":"ça"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":15,"token":8,"text":"répondit","ext":{"alternatives":[{"words":"répliqua"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":16,"token":2,"text":"reposa","ext":{"alternatives":[{"words":"posa"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":17,"token":3,"text":"gâcher","ext":{"alternatives":[{"words":"gâter"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":17,"token":9,"text":"dit-il","ext":{"alternatives":[{"words":"a-t-il dit"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":18,"token":3,"text":"déroula","ext":{"alternatives":[{"words":"passa"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":19,"token":2,"text":"restait","ext":{"alternatives":[{"words":"demeurait"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":19,"token":8,"text":"intact","ext":{"alternatives":[{"words":"intouché"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":20,"token":3,"text":"attrapa","ext":{"alternatives":[{"words":"saisit"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":21,"token":7,"text":"sorte","ext":{"alternatives":[{"words":"éclate"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":23,"token":15,"text":"feignait","ext":{"alternatives":[{"words":"faisait semblant"}]}}
 {"story":"fr-le-stage-qui-change-tout","sentence":0,"token":4,"text":"entamait","ext":{"alternatives":[{"words":"commençait"}]}}
 {"story":"fr-le-stage-qui-change-tout","sentence":0,"token":12,"text":"start-up","ext":{"alternatives":[{"words":"startup"}]}}
 {"story":"fr-le-stage-qui-change-tout","sentence":1,"token":0,"text":"ambiance","ext":{"alternatives":[{"words":"atmosphère"}]}}
 {"story":"fr-le-stage-qui-change-tout","sentence":3,"token":1,"text":"lorsque","ext":{"alternatives":[{"words":"quand"}]}}
 {"story":"fr-le-stage-qui-change-tout","sentence":3,"token":15,"text":"courriel","ext":{"alternatives":[{"words":"mail"},{"words":"e-mail"}]}}
 {"story":"fr-le-stage-qui-change-tout","sentence":4,"token":6,"text":"conseillé","ext":{"alternatives":[{"words":"recommandé"},{"words":"dit"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":6,"token":16,"text":"rapport","ext":{"alternatives":[{"words":"compte rendu"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":7,"token":1,"text":"sentit","ext":{"alternatives":[{"words":"a senti"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":9,"token":17,"text":"tendit","ext":{"alternatives":[{"words":"donna"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":10,"token":19,"text":"exécute","ext":{"alternatives":[{"words":"réalise"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":11,"token":5,"text":"croisa","ext":{"alternatives":[{"words":"rencontra"},{"words":"tomba sur"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":12,"token":13,"text":"attendait","ext":{"alternatives":[{"words":"voulait"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":14,"token":1,"text":"demanda","ext":{"alternatives":[{"words":"sollicita"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":14,"token":3,"text":"entretien","ext":{"alternatives":[{"words":"rendez-vous"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":15,"token":4,"text":"prépara","ext":{"alternatives":[{"words":"a préparé"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":16,"token":7,"text":"proposa","ext":{"alternatives":[{"words":"suggéra"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":16,"token":13,"text":"bien plus","ext":{"alternatives":[{"words":"beaucoup plus"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":17,"token":6,"text":"tendit","ext":{"alternatives":[{"words":"donna"},{"words":"remit"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":17,"token":13,"text":"ravis","ext":{"alternatives":[{"words":"heureux"},{"words":"enchantés"}]}}
-{"story":"fr-le-stage-qui-change-tout","sentence":18,"token":5,"text":"repensa au","ext":{"alternatives":[{"words":"se souvint du"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":7,"token":6,"text":"rapport","ext":{"alternatives":[{"words":"compte rendu"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":8,"token":1,"text":"sentit","ext":{"alternatives":[{"words":"a senti"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":10,"token":17,"text":"tendit","ext":{"alternatives":[{"words":"donna"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":12,"token":3,"text":"exécute","ext":{"alternatives":[{"words":"réalise"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":13,"token":5,"text":"croisa","ext":{"alternatives":[{"words":"rencontra"},{"words":"tomba sur"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":15,"token":13,"text":"attendait","ext":{"alternatives":[{"words":"voulait"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":17,"token":1,"text":"demanda","ext":{"alternatives":[{"words":"sollicita"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":17,"token":3,"text":"entretien","ext":{"alternatives":[{"words":"rendez-vous"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":19,"token":4,"text":"prépara","ext":{"alternatives":[{"words":"a préparé"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":20,"token":7,"text":"proposa","ext":{"alternatives":[{"words":"suggéra"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":20,"token":13,"text":"bien plus","ext":{"alternatives":[{"words":"beaucoup plus"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":21,"token":6,"text":"tendit","ext":{"alternatives":[{"words":"donna"},{"words":"remit"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":22,"token":2,"text":"ravis","ext":{"alternatives":[{"words":"heureux"},{"words":"enchantés"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":23,"token":5,"text":"repensa au","ext":{"alternatives":[{"words":"se souvint du"}]}}
 {"story":"fr-les-coulisses-du-journal","sentence":0,"token":10,"text":"investigation","ext":{"alternatives":[{"words":"enquête"}]}}
 {"story":"fr-les-coulisses-du-journal","sentence":1,"token":4,"text":"recoupait","ext":{"alternatives":[{"words":"comparait"},{"words":"croisait"}]}}
 {"story":"fr-les-coulisses-du-journal","sentence":1,"token":15,"text":"douteuses","ext":{"alternatives":[{"words":"suspectes"}]}}
 {"story":"fr-les-coulisses-du-journal","sentence":3,"token":1,"text":"était","ext":{"alternatives":[{"words":"fut"}]}}
 {"story":"fr-les-coulisses-du-journal","sentence":4,"token":9,"text":"dit-il","ext":{"alternatives":[{"words":"déclara-t-il"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":5,"token":2,"text":"silencieuse","ext":{"alternatives":[{"words":"muette"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":5,"token":7,"text":"portée","ext":{"alternatives":[{"words":"gravité"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":6,"token":6,"text":"enterrer","ext":{"alternatives":[{"words":"étouffer"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":7,"token":5,"text":"insista-t-elle","ext":{"alternatives":[{"words":"a-t-elle insisté"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":8,"token":12,"text":"comme ça","ext":{"alternatives":[{"words":"ainsi"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":9,"token":4,"text":"devint","ext":{"alternatives":[{"words":"devenait"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":11,"token":1,"text":"repensait","ext":{"alternatives":[{"words":"pensait encore"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":12,"token":3,"text":"prit","ext":{"alternatives":[{"words":"a pris"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":13,"token":3,"text":"confier","ext":{"alternatives":[{"words":"remettre"},{"words":"donner"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":13,"token":11,"text":"signaler","ext":{"alternatives":[{"words":"déclarer"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":15,"token":5,"text":"parut","ext":{"alternatives":[{"words":"fut publié"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":16,"token":2,"text":"reçut","ext":{"alternatives":[{"words":"a reçu"}]}}
-{"story":"fr-les-coulisses-du-journal","sentence":17,"token":14,"text":"laissa","ext":{"alternatives":[{"words":"posa"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":6,"token":1,"text":"hésita","ext":{"alternatives":[{"words":"a hésité"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":8,"token":3,"text":"prépare","ext":{"alternatives":[{"words":"vais préparer"},{"words":"préparerai"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":8,"token":12,"text":"raconte","ext":{"alternatives":[{"words":"raconterai"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":9,"token":1,"text":"posa","ext":{"alternatives":[{"words":"mit"},{"words":"plaça"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":10,"token":15,"text":"pendant que","ext":{"alternatives":[{"words":"tandis que"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":10,"token":18,"text":"parlait","ext":{"alternatives":[{"words":"racontait"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":11,"token":1,"text":"racontait","ext":{"alternatives":[{"words":"a raconté"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":12,"token":4,"text":"verrez","ext":{"alternatives":[{"words":"découvrirez"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":12,"token":9,"text":"vrai repas","ext":{"alternatives":[{"words":"authentique repas"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":12,"token":24,"text":"les guides","ext":{"alternatives":[{"words":"un guide"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":14,"token":2,"text":"les assiettes","ext":{"alternatives":[{"words":"la vaisselle"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":14,"token":5,"text":"réalisa","ext":{"alternatives":[{"words":"comprit"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":15,"token":3,"text":"pédala","ext":{"alternatives":[{"words":"roula"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":16,"token":11,"text":"récits","ext":{"alternatives":[{"words":"histoires"}]}}
-{"story":"fr-un-dimanche-en-provence","sentence":16,"token":14,"text":"resteraient","ext":{"alternatives":[{"words":"dureraient"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":6,"token":2,"text":"silencieuse","ext":{"alternatives":[{"words":"muette"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":6,"token":7,"text":"portée","ext":{"alternatives":[{"words":"gravité"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":7,"token":6,"text":"enterrer","ext":{"alternatives":[{"words":"étouffer"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":8,"token":5,"text":"insista-t-elle","ext":{"alternatives":[{"words":"a-t-elle insisté"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":10,"token":12,"text":"comme ça","ext":{"alternatives":[{"words":"ainsi"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":11,"token":4,"text":"devint","ext":{"alternatives":[{"words":"devenait"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":13,"token":1,"text":"repensait","ext":{"alternatives":[{"words":"pensait encore"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":14,"token":3,"text":"prit","ext":{"alternatives":[{"words":"a pris"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":15,"token":3,"text":"confier","ext":{"alternatives":[{"words":"remettre"},{"words":"donner"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":15,"token":11,"text":"signaler","ext":{"alternatives":[{"words":"déclarer"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":18,"token":5,"text":"parut","ext":{"alternatives":[{"words":"fut publié"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":19,"token":2,"text":"reçut","ext":{"alternatives":[{"words":"a reçu"}]}}
+{"story":"fr-les-coulisses-du-journal","sentence":21,"token":8,"text":"laissa","ext":{"alternatives":[{"words":"posa"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":7,"token":1,"text":"hésita","ext":{"alternatives":[{"words":"a hésité"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":9,"token":3,"text":"prépare","ext":{"alternatives":[{"words":"vais préparer"},{"words":"préparerai"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":9,"token":12,"text":"raconte","ext":{"alternatives":[{"words":"raconterai"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":10,"token":1,"text":"posa","ext":{"alternatives":[{"words":"mit"},{"words":"plaça"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":11,"token":15,"text":"pendant que","ext":{"alternatives":[{"words":"tandis que"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":11,"token":18,"text":"parlait","ext":{"alternatives":[{"words":"racontait"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":12,"token":1,"text":"racontait","ext":{"alternatives":[{"words":"a raconté"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":13,"token":4,"text":"verrez","ext":{"alternatives":[{"words":"découvrirez"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":14,"token":2,"text":"vrai repas","ext":{"alternatives":[{"words":"authentique repas"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":14,"token":17,"text":"les guides","ext":{"alternatives":[{"words":"un guide"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":16,"token":2,"text":"les assiettes","ext":{"alternatives":[{"words":"la vaisselle"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":16,"token":5,"text":"réalisa","ext":{"alternatives":[{"words":"comprit"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":17,"token":3,"text":"pédala","ext":{"alternatives":[{"words":"roula"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":18,"token":11,"text":"récits","ext":{"alternatives":[{"words":"histoires"}]}}
+{"story":"fr-un-dimanche-en-provence","sentence":18,"token":14,"text":"resteraient","ext":{"alternatives":[{"words":"dureraient"}]}}
 {"story":"fr-la-carte-postale","sentence":0,"token":1,"text":"triant","ext":{"alternatives":[{"words":"classant"}]}}
 {"story":"fr-la-carte-postale","sentence":0,"token":7,"text":"tomba sur","ext":{"alternatives":[{"words":"trouva"},{"words":"découvrit"}]}}
 {"story":"fr-la-carte-postale","sentence":2,"token":2,"text":"factrice","ext":{"alternatives":[{"words":"postière"}]}}
@@ -437,16 +437,16 @@
 {"story":"fr-la-carte-postale","sentence":6,"token":3,"text":"jeter la carte au rebut","ext":{"alternatives":[{"words":"mettre la carte au rebut"}]}}
 {"story":"fr-la-carte-postale","sentence":6,"token":10,"text":"glissa","ext":{"alternatives":[{"words":"mit"},{"words":"rangea"}]}}
 {"story":"fr-la-carte-postale","sentence":8,"token":1,"text":"interrogea","ext":{"alternatives":[{"words":"questionna"}]}}
-{"story":"fr-la-carte-postale","sentence":9,"token":7,"text":"retrouver","ext":{"alternatives":[{"words":"trouver"}]}}
-{"story":"fr-la-carte-postale","sentence":11,"token":1,"text":"vieille dame","ext":{"alternatives":[{"words":"dame âgée"}]}}
-{"story":"fr-la-carte-postale","sentence":11,"token":10,"text":"tremblèrent","ext":{"alternatives":[{"words":"tremblaient"}]}}
-{"story":"fr-la-carte-postale","sentence":11,"token":27,"text":"partir en mer","ext":{"alternatives":[{"words":"prendre la mer"}]}}
-{"story":"fr-la-carte-postale","sentence":12,"token":18,"text":"rentré","ext":{"alternatives":[{"words":"revenu"}]}}
-{"story":"fr-la-carte-postale","sentence":13,"token":4,"text":"corps et biens","ext":{"alternatives":[{"words":"sans laisser de trace"}]}}
-{"story":"fr-la-carte-postale","sentence":14,"token":15,"text":"cru","ext":{"alternatives":[{"words":"pensé"}]}}
-{"story":"fr-la-carte-postale","sentence":14,"token":23,"text":"serra","ext":{"alternatives":[{"words":"pressa"}]}}
-{"story":"fr-la-carte-postale","sentence":15,"token":1,"text":"resta","ext":{"alternatives":[{"words":"demeura"}]}}
-{"story":"fr-la-carte-postale","sentence":16,"token":5,"text":"apaisé","ext":{"alternatives":[{"words":"soulagé"}]}}
+{"story":"fr-la-carte-postale","sentence":10,"token":7,"text":"retrouver","ext":{"alternatives":[{"words":"trouver"}]}}
+{"story":"fr-la-carte-postale","sentence":12,"token":1,"text":"vieille dame","ext":{"alternatives":[{"words":"dame âgée"}]}}
+{"story":"fr-la-carte-postale","sentence":12,"token":10,"text":"tremblèrent","ext":{"alternatives":[{"words":"tremblaient"}]}}
+{"story":"fr-la-carte-postale","sentence":13,"token":12,"text":"partir en mer","ext":{"alternatives":[{"words":"prendre la mer"}]}}
+{"story":"fr-la-carte-postale","sentence":14,"token":18,"text":"rentré","ext":{"alternatives":[{"words":"revenu"}]}}
+{"story":"fr-la-carte-postale","sentence":15,"token":4,"text":"corps et biens","ext":{"alternatives":[{"words":"sans laisser de trace"}]}}
+{"story":"fr-la-carte-postale","sentence":16,"token":15,"text":"cru","ext":{"alternatives":[{"words":"pensé"}]}}
+{"story":"fr-la-carte-postale","sentence":17,"token":1,"text":"serra","ext":{"alternatives":[{"words":"pressa"}]}}
+{"story":"fr-la-carte-postale","sentence":18,"token":1,"text":"resta","ext":{"alternatives":[{"words":"demeura"}]}}
+{"story":"fr-la-carte-postale","sentence":19,"token":5,"text":"apaisé","ext":{"alternatives":[{"words":"soulagé"}]}}
 {"story":"fr-la-fabrique-du-souvenir","sentence":1,"token":7,"text":"achevées","ext":{"alternatives":[{"words":"terminées"},{"words":"finies"}]}}
 {"story":"fr-la-fabrique-du-souvenir","sentence":1,"token":9,"text":"à peine","ext":{"alternatives":[{"words":"tout juste"}]}}
 {"story":"fr-la-fabrique-du-souvenir","sentence":2,"token":3,"text":"était peintre","ext":{"alternatives":[{"words":"peignait"}]}}

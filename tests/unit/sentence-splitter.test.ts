@@ -62,6 +62,28 @@ describe('sentence splitter', () => {
     ])
   })
 
+  it('joins a sentence that the translation leaves out to its neighbour', () => {
+    const parts = splitPair(
+      'Tom sleeps on the mat. Ana runs in the big garden. Then they stop.',
+      'Tom dort sur le tapis. Ana court dans le grand jardin.',
+    )
+    expect(parts.map((part) => [part.sourceText, part.targetText])).toEqual([
+      ['Tom sleeps on the mat.', 'Tom dort sur le tapis.'],
+      ['Ana runs in the big garden. Then they stop.', 'Ana court dans le grand jardin.'],
+    ])
+  })
+
+  it('keeps a quote in one part', () => {
+    const parts = splitPair(
+      'Ana shouted, "Stop! Stop!" Tom ran home fast.',
+      'Ana a crié « Stop, stop ! » Tom a couru vite.',
+    )
+    expect(parts.map((part) => [part.sourceText, part.targetText])).toEqual([
+      ['Ana shouted, "Stop! Stop!"', 'Ana a crié « Stop, stop ! »'],
+      ['Tom ran home fast.', 'Tom a couru vite.'],
+    ])
+  })
+
   it('keeps a line whole when the two languages have different sentence counts', () => {
     const parts = splitPair(
       'The cat sleeps on the mat. The dog runs in the garden.',

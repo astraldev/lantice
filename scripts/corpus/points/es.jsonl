@@ -223,8 +223,8 @@
 {"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":8,"text":"hace ella","ext":{"alternatives":[{"words":"está haciendo"}]}}
 {"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":14,"text":"la cuerda","ext":{"alternatives":[{"words":"a la comba"}]}}
 {"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":15,"text":"cuerda","ext":{"alternatives":[{"words":"soga"}]}}
-{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":24,"text":"eliminado","ext":{"alternatives":[{"words":"eliminada"}]}}
-{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":23,"text":"Quedas eliminado","ext":{"alternatives":[{"words":"Estás fuera"},{"words":"Estás eliminado"}]}}
+{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":1,"token":4,"text":"eliminado","ext":{"alternatives":[{"words":"eliminada"}]}}
+{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":1,"token":3,"text":"Quedas eliminado","ext":{"alternatives":[{"words":"Estás fuera"},{"words":"Estás eliminado"}]}}
 {"story":"es-la-cena","sentence":0,"token":0,"text":"Esta noche","ext":{"alternatives":[{"words":"Hoy por la noche"}]}}
 {"story":"es-la-cena","sentence":0,"token":5,"text":"prepara","ext":{"alternatives":[{"words":"está preparando"}]}}
 {"story":"es-la-cena","sentence":0,"token":15,"text":"llena de","ext":{"alternatives":[{"words":"repleta de"},{"words":"rebosante de"}]}}
@@ -564,27 +564,27 @@
 {"story":"es-el-mercado-de-artesanos","sentence":4,"token":11,"text":"manchas","ext":{"alternatives":[{"words":"lunares"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":5,"token":1,"text":"cuesta","ext":{"alternatives":[{"words":"vale"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":5,"token":7,"text":"titubeante","ext":{"alternatives":[{"words":"vacilante"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":5,"token":16,"text":"intervino","ext":{"alternatives":[{"words":"interrumpió"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":6,"token":5,"text":"caro o barato","ext":{"alternatives":[{"words":"barato o caro"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":7,"token":15,"text":"aquella","ext":{"alternatives":[{"words":"esa"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":7,"token":21,"text":"recuerdo","ext":{"alternatives":[{"words":"souvenir"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":8,"token":2,"text":"empezó a hablar","ext":{"alternatives":[{"words":"comenzó a hablar"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":8,"token":14,"text":"lengua materna","ext":{"alternatives":[{"words":"idioma materno"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":10,"token":1,"text":"ha dicho","ext":{"alternatives":[{"words":"dijo"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":10,"token":16,"text":"lo pagas","ext":{"alternatives":[{"words":"pagar el precio"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":11,"token":1,"text":"intuyó","ext":{"alternatives":[{"words":"sintió"},{"words":"percibió"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":11,"token":12,"text":"lugar de irse","ext":{"alternatives":[{"words":"vez de irse"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":11,"token":14,"text":"irse","ext":{"alternatives":[{"words":"marcharse"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":11,"token":22,"text":"hizo","ext":{"alternatives":[{"words":"hiciste"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":13,"token":21,"text":"un manantial","ext":{"alternatives":[{"words":"una fuente"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":13,"token":22,"text":"manantial","ext":{"alternatives":[{"words":"ojo de agua"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":13,"token":32,"text":"carreteras","ext":{"alternatives":[{"words":"rutas"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":14,"token":14,"text":"se quedó sin agua","ext":{"alternatives":[{"words":"quedó sin agua"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":15,"token":3,"text":"guarda","ext":{"alternatives":[{"words":"conserva"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":15,"token":19,"text":"para tanto","ext":{"alternatives":[{"words":"importante"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":16,"token":11,"text":"cristal","ext":{"alternatives":[{"words":"vidrio"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":18,"token":1,"text":"salir del","ext":{"alternatives":[{"words":"irse del"},{"words":"dejar el"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":19,"token":0,"text":"Algunas","ext":{"alternatives":[{"words":"Ciertas"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":6,"token":1,"text":"intervino","ext":{"alternatives":[{"words":"interrumpió"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":7,"token":5,"text":"caro o barato","ext":{"alternatives":[{"words":"barato o caro"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":8,"token":15,"text":"aquella","ext":{"alternatives":[{"words":"esa"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":8,"token":21,"text":"recuerdo","ext":{"alternatives":[{"words":"souvenir"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":9,"token":2,"text":"empezó a hablar","ext":{"alternatives":[{"words":"comenzó a hablar"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":9,"token":14,"text":"lengua materna","ext":{"alternatives":[{"words":"idioma materno"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":11,"token":1,"text":"ha dicho","ext":{"alternatives":[{"words":"dijo"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":11,"token":16,"text":"lo pagas","ext":{"alternatives":[{"words":"pagar el precio"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":12,"token":1,"text":"intuyó","ext":{"alternatives":[{"words":"sintió"},{"words":"percibió"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":12,"token":12,"text":"lugar de irse","ext":{"alternatives":[{"words":"vez de irse"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":12,"token":14,"text":"irse","ext":{"alternatives":[{"words":"marcharse"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":13,"token":2,"text":"hizo","ext":{"alternatives":[{"words":"hiciste"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":15,"token":21,"text":"un manantial","ext":{"alternatives":[{"words":"una fuente"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":15,"token":22,"text":"manantial","ext":{"alternatives":[{"words":"ojo de agua"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":15,"token":32,"text":"carreteras","ext":{"alternatives":[{"words":"rutas"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":16,"token":14,"text":"se quedó sin agua","ext":{"alternatives":[{"words":"quedó sin agua"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":17,"token":3,"text":"guarda","ext":{"alternatives":[{"words":"conserva"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":17,"token":19,"text":"para tanto","ext":{"alternatives":[{"words":"importante"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":18,"token":11,"text":"cristal","ext":{"alternatives":[{"words":"vidrio"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":20,"token":1,"text":"salir del","ext":{"alternatives":[{"words":"irse del"},{"words":"dejar el"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":21,"token":0,"text":"Algunas","ext":{"alternatives":[{"words":"Ciertas"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":0,"token":15,"text":"vestíbulo","ext":{"alternatives":[{"words":"hall"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":0,"token":6,"text":"maleta pequeña","ext":{"alternatives":[{"words":"pequeña maleta"},{"words":"valija pequeña"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":1,"token":2,"text":"app","ext":{"alternatives":[{"words":"aplicación"}]}}
@@ -614,23 +614,23 @@
 {"story":"es-la-entrevista-final","sentence":5,"token":1,"text":"ensayado","ext":{"alternatives":[{"words":"practicado"}]}}
 {"story":"es-la-entrevista-final","sentence":5,"token":18,"text":"contenido","ext":{"alternatives":[{"words":"fondo"}]}}
 {"story":"es-la-entrevista-final","sentence":6,"token":3,"text":"silenciosa","ext":{"alternatives":[{"words":"callada"}]}}
-{"story":"es-la-entrevista-final","sentence":7,"token":36,"text":"guion","ext":{"alternatives":[{"words":"libreto"}]}}
-{"story":"es-la-entrevista-final","sentence":8,"token":8,"text":"repente","ext":{"alternatives":[{"words":"pronto"}]}}
-{"story":"es-la-entrevista-final","sentence":9,"token":3,"text":"inventar","ext":{"alternatives":[{"words":"inventarse"}]}}
-{"story":"es-la-entrevista-final","sentence":10,"token":8,"text":"lideré","ext":{"alternatives":[{"words":"dirigí"}]}}
-{"story":"es-la-entrevista-final","sentence":11,"token":0,"text":"Tenía prisa por","ext":{"alternatives":[{"words":"Estaba apurada por"}]}}
-{"story":"es-la-entrevista-final","sentence":11,"token":1,"text":"prisa por","ext":{"alternatives":[{"words":"apuro por"}]}}
-{"story":"es-la-entrevista-final","sentence":11,"token":4,"text":"el plazo","ext":{"alternatives":[{"words":"la fecha límite"}]}}
-{"story":"es-la-entrevista-final","sentence":11,"token":16,"text":"renunciaron","ext":{"alternatives":[{"words":"dimitieron"}]}}
-{"story":"es-la-entrevista-final","sentence":13,"token":4,"text":"liderar","ext":{"alternatives":[{"words":"dirigir"}]}}
-{"story":"es-la-entrevista-final","sentence":13,"token":14,"text":"espacio","ext":{"alternatives":[{"words":"ambiente"}]}}
-{"story":"es-la-entrevista-final","sentence":15,"token":14,"text":"oír","ext":{"alternatives":[{"words":"escuchar"}]}}
-{"story":"es-la-entrevista-final","sentence":18,"token":6,"text":"puesto","ext":{"alternatives":[{"words":"cargo"},{"words":"empleo"}]}}
-{"story":"es-la-entrevista-final","sentence":19,"token":0,"text":"Al salir","ext":{"alternatives":[{"words":"Cuando salía"}]}}
-{"story":"es-la-entrevista-final","sentence":19,"token":1,"text":"salir","ext":{"alternatives":[{"words":"irse"}]}}
-{"story":"es-la-entrevista-final","sentence":20,"token":0,"text":"Vuelva","ext":{"alternatives":[{"words":"Regrese"}]}}
-{"story":"es-la-entrevista-final","sentence":20,"token":7,"text":"general","ext":{"alternatives":[{"words":"ejecutivo"}]}}
-{"story":"es-la-entrevista-final","sentence":21,"token":2,"text":"supo","ext":{"alternatives":[{"words":"sabía"}]}}
+{"story":"es-la-entrevista-final","sentence":8,"token":11,"text":"guion","ext":{"alternatives":[{"words":"libreto"}]}}
+{"story":"es-la-entrevista-final","sentence":9,"token":8,"text":"repente","ext":{"alternatives":[{"words":"pronto"}]}}
+{"story":"es-la-entrevista-final","sentence":10,"token":3,"text":"inventar","ext":{"alternatives":[{"words":"inventarse"}]}}
+{"story":"es-la-entrevista-final","sentence":11,"token":8,"text":"lideré","ext":{"alternatives":[{"words":"dirigí"}]}}
+{"story":"es-la-entrevista-final","sentence":12,"token":0,"text":"Tenía prisa por","ext":{"alternatives":[{"words":"Estaba apurada por"}]}}
+{"story":"es-la-entrevista-final","sentence":12,"token":1,"text":"prisa por","ext":{"alternatives":[{"words":"apuro por"}]}}
+{"story":"es-la-entrevista-final","sentence":12,"token":4,"text":"el plazo","ext":{"alternatives":[{"words":"la fecha límite"}]}}
+{"story":"es-la-entrevista-final","sentence":12,"token":16,"text":"renunciaron","ext":{"alternatives":[{"words":"dimitieron"}]}}
+{"story":"es-la-entrevista-final","sentence":15,"token":4,"text":"liderar","ext":{"alternatives":[{"words":"dirigir"}]}}
+{"story":"es-la-entrevista-final","sentence":15,"token":14,"text":"espacio","ext":{"alternatives":[{"words":"ambiente"}]}}
+{"story":"es-la-entrevista-final","sentence":17,"token":14,"text":"oír","ext":{"alternatives":[{"words":"escuchar"}]}}
+{"story":"es-la-entrevista-final","sentence":20,"token":6,"text":"puesto","ext":{"alternatives":[{"words":"cargo"},{"words":"empleo"}]}}
+{"story":"es-la-entrevista-final","sentence":21,"token":0,"text":"Al salir","ext":{"alternatives":[{"words":"Cuando salía"}]}}
+{"story":"es-la-entrevista-final","sentence":21,"token":1,"text":"salir","ext":{"alternatives":[{"words":"irse"}]}}
+{"story":"es-la-entrevista-final","sentence":22,"token":0,"text":"Vuelva","ext":{"alternatives":[{"words":"Regrese"}]}}
+{"story":"es-la-entrevista-final","sentence":22,"token":7,"text":"general","ext":{"alternatives":[{"words":"ejecutivo"}]}}
+{"story":"es-la-entrevista-final","sentence":23,"token":2,"text":"supo","ext":{"alternatives":[{"words":"sabía"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":0,"token":8,"text":"el despacho","ext":{"alternatives":[{"words":"la oficina"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":0,"token":31,"text":"ventanales","ext":{"alternatives":[{"words":"cristales"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":1,"token":20,"text":"releía","ext":{"alternatives":[{"words":"volvía a leer"}]}}
