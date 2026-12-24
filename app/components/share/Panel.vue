@@ -1,0 +1,49 @@
+<script setup lang="ts">
+import { shallowRef, useTemplateRef } from 'vue'
+
+import type { ShareProgress } from '~/components/share/Card.vue'
+import { useShareImage } from '~/composables/useShareImage'
+import { SHARE_THEMES } from '~/utils/share-themes'
+import type { ShareTheme } from '~/utils/share-themes'
+
+const props = defineProps<ShareProgress>()
+
+const theme = shallowRef<ShareTheme>(SHARE_THEMES[0])
+
+const { isReady, hasFailed, canShare, draw, share, save } = useShareImage(
+  useTemplateRef('picture'),
+  theme,
+  'lantice-progress.png',
+)
+</script>
+
+<template>
+  <div class="flex flex-col gap-6">
+    <div class="flex items-center gap-3">
+      <div class="min-w-0 flex-1 overflow-hidden rounded-2xl">
+        <div ref="picture" data-view="share-picture">
+          <ShareCard v-bind="props" :theme="theme" />
+        </div>
+      </div>
+      <ShareThemePicker v-model="theme" />
+    </div>
+
+    <div v-if="hasFailed" class="flex flex-wrap items-center justify-between gap-3">
+      <p role="alert" class="text-(--error)">The picture could not be made.</p>
+      <UiButton data-action="retry-picture" @click="draw">Try again</UiButton>
+    </div>
+    <div v-else class="flex flex-wrap gap-3">
+      <UiButton v-if="canShare" data-action="share-picture" variant="primary" @click="share">
+        Share
+      </UiButton>
+      <UiButton
+        data-action="save-picture"
+        :variant="canShare ? 'secondary' : 'primary'"
+        :disabled="!isReady"
+        @click="save"
+      >
+        Save image
+      </UiButton>
+    </div>
+  </div>
+</template>

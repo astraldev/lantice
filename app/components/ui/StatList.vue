@@ -4,7 +4,7 @@ import { computed, onMounted, shallowRef } from 'vue'
 
 import { useEffectsStore } from '~/stores/profile/effects'
 
-interface Stat {
+export interface Stat {
   /** Stable name of the measure. */
   id: string
   /** What the numbers measure. */

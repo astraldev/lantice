@@ -6,6 +6,7 @@ import { computed, onMounted, ref, shallowRef } from 'vue'
 import { useDeviceLink } from '~/composables/useDeviceLink'
 import { useAccountStore } from '~/stores/profile/account'
 import { usePairedDevicesStore } from '~/stores/profile/paired-devices'
+import { downloadFile } from '~/utils/download-file'
 import { PairingCode } from '~/utils/sync/pairing-code'
 
 type SendStep = 'waiting' | 'asking' | 'sending' | 'done'
@@ -51,13 +52,8 @@ async function start() {
 }
 
 async function downloadBackup() {
-  const file = new Blob([await accountStore.exportProfile()], { type: 'application/json' })
-  const url = URL.createObjectURL(file)
-  const link = document.createElement('a')
-  link.href = url
-  link.download = BACKUP_FILE_NAME
-  link.click()
-  URL.revokeObjectURL(url)
+  const profile = await accountStore.exportProfile()
+  downloadFile(new File([profile], BACKUP_FILE_NAME, { type: 'application/json' }))
 }
 
 onMounted(start)

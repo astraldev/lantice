@@ -6,7 +6,7 @@ import { useCourseStore } from '~/stores/practice/course'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
 import { calculateAccuracyPercent } from '~/utils/practice/metrics'
-import { formatPracticePath } from '~/utils/practice/route'
+import { findSupportedLanguage, formatPracticePath } from '~/utils/practice/route'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 import { splitPracticeTime } from '~/utils/time'
 
@@ -44,6 +44,12 @@ const stats = computed(() => {
   ]
 })
 
+const shareMeta = computed(() => {
+  const codes = new Set(sessions.value.map((item) => item.language))
+  const names = [...codes].map((code) => findSupportedLanguage(code)?.name ?? code)
+  return `I practice ${new Intl.ListFormat('en-GB').format(names)}`
+})
+
 const continuePath = computed(() => {
   const latest = sessions.value.find((item) => item.language === courseStore.language.code)
   if (!latest || latest.completed) {
@@ -70,6 +76,14 @@ useSeoMeta({
 <template>
   <div class="flex flex-col gap-10">
     <SitePageHeader title="Profile">
+      <div v-if="isReady && finishedKeys.size > 0" class="animate-appear">
+        <ShareDialog
+          title="My progress"
+          :meta="shareMeta"
+          :stats="stats"
+          illustration="reading-side"
+        />
+      </div>
       <UiButton data-action="continue-reading" variant="primary" :to="continuePath"
         >Continue reading</UiButton
       >

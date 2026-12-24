@@ -120,7 +120,7 @@ export default defineNuxtConfig({
     mode: 'svg',
     cssLayer: 'base',
     customCollections: [{ prefix: 'brand', dir: './app/assets/icons' }],
-    clientBundle: { scan: true },
+    clientBundle: { scan: { globInclude: ['app/**/*.vue', 'app/utils/share-themes.ts'] } },
   },
 
   nanime: {

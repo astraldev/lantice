@@ -70,6 +70,8 @@ const stats = computed(() => {
     .filter((stat) => stat.parts.length > 0)
 })
 
+const shareMeta = computed(() => `I translated this ${props.levelLabel} story`)
+
 const skippedWords = computed(() =>
   props.session.skippedWords.map((item) => ({
     ...item,
@@ -113,6 +115,12 @@ onMounted(() => {
               >Pick a new level</UiButton
             >
             <UiButton data-action="play-again" @click="emit('restarted')">Play again</UiButton>
+            <ShareDialog
+              :title="story.title"
+              :meta="shareMeta"
+              :stats="stats"
+              illustration="reading"
+            />
           </div>
         </div>
         <UiIllustration name="reading" alt="" figure-class="max-md:hidden" />

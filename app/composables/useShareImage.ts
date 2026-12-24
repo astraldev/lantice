@@ -1,0 +1,96 @@
+import { onMounted, shallowRef, watch } from 'vue'
+import type { ShallowRef, WatchSource } from 'vue'
+
+import { downloadFile } from '~/utils/download-file'
+
+const IMAGE_WIDTH = 1080
+
+/** Copy in the drawings that `<use>` loads from a file, which a picture cannot load itself. */
+async function inlineDrawings(element: HTMLElement) {
+  const links = [...element.querySelectorAll('use')]
+
+  await Promise.all(
+    links.map(async (link) => {
+      const [path = '', id = ''] = (link.getAttribute('href') ?? '').split('#')
+      const text = await $fetch<string>(path, { responseType: 'text' })
+      const drawing = new DOMParser()
+        .parseFromString(text, 'image/svg+xml')
+        .querySelector(`#${id}`)
+      if (drawing) {
+        drawing.removeAttribute('id')
+        link.replaceWith(drawing)
+      }
+    }),
+  )
+}
+
+/** Turn an element into a picture in this browser, and again whenever `look` changes. */
+export function useShareImage(
+  target: Readonly<ShallowRef<HTMLElement | null>>,
+  look: WatchSource,
+  fileName: string,
+) {
+  const isReady = shallowRef(false)
+  const hasFailed = shallowRef(false)
+  const canShare = shallowRef(false)
+  let drawing: Promise<File | undefined> = Promise.resolve(undefined)
+
+  async function createFile(): Promise<File | undefined> {
+    const element = target.value
+    if (!element) {
+      return undefined
+    }
+
+    try {
+      const { toBlob } = await import('html-to-image')
+      await inlineDrawings(element)
+      const image = await toBlob(element, { pixelRatio: IMAGE_WIDTH / element.offsetWidth })
+      if (!image) {
+        throw new Error('The browser returned no image')
+      }
+
+      const file = new File([image], fileName, { type: image.type })
+      canShare.value = navigator.canShare?.({ files: [file] }) ?? false
+      isReady.value = true
+      return file
+    } catch {
+      hasFailed.value = true
+      return undefined
+    }
+  }
+
+  function draw() {
+    hasFailed.value = false
+    drawing = createFile()
+  }
+
+  async function share() {
+    const file = await drawing
+    if (!file) {
+      return
+    }
+
+    try {
+      await navigator.share({ files: [file] })
+    } catch (error) {
+      // Closing the share sheet is not a failure.
+      if (error instanceof DOMException && error.name === 'AbortError') {
+        return
+      }
+      canShare.value = false
+    }
+  }
+
+  async function save() {
+    const file = await drawing
+    if (file) {
+      downloadFile(file)
+    }
+  }
+
+  // Drawn ahead of the click, since Safari only opens the share sheet right after one.
+  onMounted(draw)
+  watch(look, draw, { flush: 'post' })
+
+  return { isReady, hasFailed, canShare, draw, share, save }
+}
