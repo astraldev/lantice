@@ -4,12 +4,17 @@ import { SentenceTokenizer } from './tokenizer/sentence-tokenizer.ts'
 
 const englishTokenizer = new SentenceTokenizer({ language: ENGLISH.code })
 
+/** Make the English words the ones to type, with their stored extensions. */
 function flipSentence(sentence: AlignedSentence): AlignedSentence {
+  const tokens = englishTokenizer.tokenize(sentence.sourceText).map((token, position) => {
+    const ext = sentence.sourceExt?.[position]
+    return ext ? { ...token, ext } : token
+  })
   return {
     ...sentence,
     sourceText: sentence.targetText,
     targetText: sentence.sourceText,
-    tokens: englishTokenizer.tokenize(sentence.sourceText),
+    tokens,
   }
 }
 

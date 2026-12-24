@@ -1,3 +1,5 @@
+import type { TokenExtensions } from '../data/token-extensions'
+
 /** CEFR levels, after an easier `A0` for first words. */
 export type CefrLevel = 'A0' | 'A1' | 'A2' | 'B1' | 'B2'
 
@@ -22,6 +24,8 @@ export interface TargetWordToken {
   trailingPunct?: string
   /** Short English meaning. */
   gloss?: string
+  /** Extra data on the word, such as other wording that counts as correct. */
+  ext?: TokenExtensions
 }
 
 /** English sentence paired with its translation. */
@@ -34,6 +38,11 @@ export interface AlignedSentence {
   targetText: string
   /** Words of the translation. */
   tokens: TargetWordToken[]
+  /**
+   * Extensions on the English words, by word position. English is split into words on the
+   * device, so its words are not stored and their extensions wait here.
+   */
+  sourceExt?: Record<number, TokenExtensions>
 }
 
 /** Credit for a story collection. */

@@ -49,7 +49,7 @@ const milestone = computed(() => {
 
 const stats = computed(() => {
   const { activeDurationMs, session, story } = props
-  const wordCount = story.wordCount - session.skippedKeys.length
+  const wordCount = story.wordCount - session.skippedWords.length
   const measures = [
     { id: 'words-typed', label: 'Words typed', parts: [{ value: wordCount, suffix: '' }] },
     {

@@ -64,4 +64,52 @@ describe('useTranslationSession', () => {
     expect(session.restore({ sentenceIndex: 9, wordIndex: 0 })).toBe(false)
     expect(session).toMatchObject({ sentenceIndex: 0, skippedKeys: [] })
   })
+
+  it('accepts an alternative and adds its second word once the first is typed', () => {
+    const session = useTranslationSession({
+      sentences: [
+        {
+          index: 0,
+          sourceText: 'Un été.',
+          targetText: 'One summer.',
+          tokens: [
+            { index: 0, text: 'One', ext: { alternatives: [{ words: 'a hot', span: 1 }] } },
+            { index: 1, text: 'summer' },
+          ],
+        },
+      ],
+    })
+    typeText(session, 'a')
+    expect(session.activeTokens.map(({ text }) => text)).toEqual(['One', 'summer'])
+    typeText(session, ' ')
+    expect(session.activeTokens.map(({ text }) => text)).toEqual(['A', 'hot', 'summer'])
+    session.skip()
+    expect(session.skippedKeys).toEqual(['0:0.1'])
+    expect(session.skippedWords.map(({ word }) => word)).toEqual(['One'])
+    typeText(session, 'summer')
+    expect(session.isCompleted).toBe(true)
+  })
+
+  it('waits on the last word while a longer spelling still fits', () => {
+    const session = useTranslationSession({
+      sentences: [
+        {
+          index: 0,
+          sourceText: 'Ami.',
+          targetText: 'Friend.',
+          tokens: [
+            {
+              index: 0,
+              text: 'friend',
+              ext: { alternatives: [{ words: 'friends', span: 1 }] },
+            },
+          ],
+        },
+      ],
+    })
+    typeText(session, 'friend')
+    expect(session.isCompleted).toBe(false)
+    typeText(session, 's')
+    expect(session.isCompleted).toBe(true)
+  })
 })

@@ -1,6 +1,7 @@
 import { computed, onMounted, shallowRef, watch } from 'vue'
 import type { Ref } from 'vue'
 import type { PlayableStory } from '~~/shared/types/corpus'
+import { readSourceKey } from '~~/shared/utils/word-key'
 
 import { useDictionary } from '~/composables/useDictionary'
 import { useSessionTimer } from '~/composables/useSessionTimer'
@@ -94,7 +95,7 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
     session.skip()
     const { language } = story.value.typed
     const key = session.skippedKeys.at(-1)
-    const skipped = session.skippedWords.find((item) => item.key === key)
+    const skipped = key && session.skippedWords.find((item) => item.key === readSourceKey(key))
     if (!skipped) {
       return
     }

@@ -43,6 +43,13 @@ attribution on each story and in the manifest, and update the credits in
 7. `server/providers/free-dictionary.ts`: `LANGUAGE_CODES`, if the service uses another code.
 8. Regenerate, and check that every level has stories.
 
+## Token points
+
+`scripts/corpus/points/<language>.jsonl` adds extra data to words, such as other wording that
+counts as correct. The build checks every line and stops on one that no longer matches its
+words, which a tokenizer change can cause. The `token-extensions` skill covers the format, and
+`alternative-answers` covers producing the alternatives.
+
 ## Tokenizer
 
 `shared/utils/tokenizer/` splits sentences into the words people type. `Intl.Segmenter` finds
