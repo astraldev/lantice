@@ -120,5 +120,6 @@ darken a light card on a dark page.
 
 ## Before handing back
 
-Take screenshots in light and dark, at desktop and phone width. Check that nothing is clipped or
+Take screenshots in light and dark, at desktop and phone width, and a film of anything that moves.
+`AGENTS.md` has the commands. Check that nothing is clipped or
 flashes on reload, and look for the same fault across the whole site.

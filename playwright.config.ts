@@ -7,6 +7,8 @@ export default defineConfig({
   testMatch: '**/*.test.ts',
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
+  // Each worker opens its own Chrome, which is too much for a laptop in use.
+  workers: process.env.CI ? undefined : 1,
   reporter: 'list',
   // GitHub's machines are slower than a laptop. A check that passes does not wait any longer.
   timeout: 60_000,

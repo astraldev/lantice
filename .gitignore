@@ -26,5 +26,6 @@ logs
 
 # Behavior test output
 test-results
+.playwright-cli
 .unlighthouse
 playwright-report

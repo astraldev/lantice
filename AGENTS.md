@@ -52,6 +52,30 @@ teaching: say "practice" in copy, not "learn".
   the screens you changed. Say what you did not run.
 - GitHub skips changes to docs, and runs the behavior tests that `scripts/affected-tests.ts` names.
   Add a new screen or test file there.
+- Look at every visible change with Playwright's own command line, not with a script of your own. It keeps
+  one Chrome open between commands. `pnpm exec playwright cli --help` lists them all.
+
+  ```bash
+  look() { pnpm exec playwright cli "$@"; }
+  look open http://localhost:3000/practice/fr/a0 --browser chrome --mobile # without --mobile for desktop
+  look set-color-scheme dark
+  look click '[data-action=skip-word]'
+  look screenshot --filename .cache/still.png
+  look close
+  ```
+
+  For an animation, record it between `open` and `close`, then lay its frames out in one picture. Recording
+  needs `pnpm exec playwright install ffmpeg` once, and the grid needs the full `ffmpeg`.
+
+  ```bash
+  sleep 2 # the loading screen
+  look video-start .cache/film.webm --fps 60 --size 360x732
+  look type 'Je chante'
+  sleep 1 # the animation
+  look video-stop
+  ffmpeg -y -i .cache/film.webm -vf 'fps=15,scale=240:-1,tile=6x4' -frames:v 1 .cache/film.png
+  ```
+
 - Commit only when asked, straight to `main`.
 - A push to `main` deploys only when `version` in `package.json` is not the one that is live. So the
   last commit before a push that changes the app raises it, as `chore(release): 1.0.1`. Raise the

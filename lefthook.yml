@@ -7,7 +7,7 @@ pre-commit:
       stage_fixed: true
     format:
       glob: '*.{js,ts,vue,mjs,mts,css,json,md}'
-      run: pnpm oxfmt --write {staged_files}
+      run: pnpm oxfmt --write --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
 
 commit-msg:
