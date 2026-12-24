@@ -29,19 +29,23 @@ case except names and `I`. The app capitalizes the first word of a sentence itse
 ## Two kinds of line
 
 - **Shared lines** hold everywhere their words appear. Use them for swaps that are right in
-  any sentence: spelling, plain vocabulary, contractions. Write them by hand. A few hundred
-  cover the corpus.
+  any sentence: spelling, plain vocabulary, contractions. Write them by hand.
 - **Pinned lines** hold at one story, sentence and word. Use them for wording that depends on
   the sentence. Draft these from the stories.
 
 ## Draft pinned lines
 
-1. Dump each story language to a text file: for each sentence, the story's own text, the English
+1. Dump each story language from `public/corpus` to a text file: for each sentence, the story's own text, the English
    text, and the English words numbered the way the build counts them.
 
    ```ts
    const english = new SentenceTokenizer({ language: 'en' })
-   const words = english.tokenize(sentence.sourceText).map((token, n) => `${n}:${token.text}`)
+   for (const sentence of story.sentences) {
+     const words = english
+       .tokenize(sentence.sourceText)
+       .map((token, n) => `${n}:${token.text}`)
+     lines.push(`${story.id} ${sentence.index}`, sentence.targetText, words.join(' '))
+   }
    ```
 
 2. Give each language's file to a separate agent, with the rules above and the pinned line

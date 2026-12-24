@@ -2,10 +2,10 @@ import { useTimeoutFn } from '@vueuse/core'
 import { computed, reactive, ref, shallowRef, toValue } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 import type { AlignedSentence } from '~~/shared/types/corpus'
-import { AnswerRoute } from '~~/shared/utils/answer-route'
 import { doesCharMatch } from '~~/shared/utils/diacritics'
 import { formatWordKey, readSourceKey } from '~~/shared/utils/word-key'
 
+import { AnswerRoute } from '~/utils/practice/answer-route'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
 interface TranslationSessionOptions {
@@ -169,7 +169,6 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     skippedWords,
     correctChars,
     totalTypedChars,
-    activeSentence,
     activeTokens,
     activeSpelling,
     isWordComplete,

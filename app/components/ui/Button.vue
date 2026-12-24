@@ -7,7 +7,6 @@ import { computed } from 'vue'
 defineOptions({ inheritAttrs: false })
 
 const buttonVariants = cva(
-  // Sized in em, so a parent's font size scales the whole button.
   'inline-flex min-h-[2.75em] items-center justify-center gap-[0.5em] rounded-2xl transition disabled:cursor-not-allowed disabled:opacity-45',
   {
     variants: {

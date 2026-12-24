@@ -2,7 +2,6 @@
 import { useFocus, useResizeObserver } from '@vueuse/core'
 import { computed, nextTick, shallowRef, useId, useTemplateRef, watch } from 'vue'
 import type { TextDirection } from '~~/shared/types/corpus'
-import type { RouteWord } from '~~/shared/utils/answer-route'
 import { formatWordKey } from '~~/shared/utils/word-key'
 
 import type { WordTileState } from '~/components/practice/WordTile.vue'
@@ -10,6 +9,7 @@ import { useDictionary } from '~/composables/useDictionary'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { useTypingInput } from '~/composables/useTypingInput'
 import { useEffectsStore } from '~/stores/profile/effects'
+import type { RouteWord } from '~/utils/practice/answer-route'
 import { readWordWindow } from '~/utils/practice/word-window'
 
 export interface TranslationCanvasProps {
@@ -31,8 +31,11 @@ export interface TranslationCanvasProps {
   hasHint?: boolean
 }
 
-/** Sentence, its words, and the spelling being typed when it differs from the story's. */
-type MorphSource = [number, readonly RouteWord[], string | undefined]
+type MorphSource = [
+  sentence: number,
+  words: readonly RouteWord[],
+  spelling: string | undefined,
+]
 
 const emit = defineEmits<{
   typed: [char: string]
@@ -53,17 +56,20 @@ const dictionary = useDictionary()
 const inputId = useId()
 const inputRef = useTemplateRef('typingInput')
 const tilesRef = useTemplateRef('tiles')
+const frameRef = useTemplateRef('frame')
 const { focused } = useFocus(inputRef)
 const effects = useEffectsStore()
-const { typing: typingConfig } = useAppConfig()
+const appConfig = useAppConfig()
 // A new word box appears in place. Only the boxes that stay slide and resize.
 const tileLayout = useAnimeLayout(tilesRef, {
   children: '[data-layout-id]',
-  duration: typingConfig.tileMorph.durationMs,
-  ease: typingConfig.tileMorph.ease,
+  duration: appConfig.typing.tileMorph.durationMs,
+  ease: appConfig.typing.tileMorph.ease,
   enterFrom: { opacity: 1 },
   swapAt: { opacity: 1 },
 })
+// A keyboard that opens shrinks the words' frame and can cover the word.
+useResizeObserver(frameRef, revealActiveTile)
 const typing = useTypingInput({
   input: inputRef,
   readText: () => props.session.currentInput,
@@ -116,7 +122,7 @@ const shownRange = computed(() => {
     active: session.wordIndex,
     length,
     showsEarlier,
-    window: typingConfig.wordWindow,
+    window: appConfig.typing.wordWindow,
   })
 })
 const shownTiles = computed(() =>
@@ -160,16 +166,15 @@ async function morphTiles(next: MorphSource, previous: MorphSource) {
   if (effects.isReduced || next[0] !== previous[0]) {
     return
   }
-  tileLayout.record()
-  await nextTick()
+  await tileLayout.patch(() => undefined)
   // The boxes are measured in their final place only once they stop moving.
-  tileLayout.animate().then(revealActiveTile)
+  await revealActiveTile()
 }
 
 async function revealActiveTile() {
   await nextTick()
   const activeTile = tilesRef.value?.querySelector<HTMLElement>('[data-active]')
-  const frame = tilesRef.value?.parentElement
+  const frame = frameRef.value
   if (!activeTile || !frame) {
     return
   }
@@ -190,17 +195,15 @@ watch(() => props.isPaused, focusInput, { flush: 'post' })
 watch(
   [() => props.session.sentenceIndex, () => props.session.activeTokens, alternativeSpelling],
   morphTiles,
-  { flush: 'pre' },
 )
 watch(() => [props.session.sentenceIndex, props.session.wordIndex], revealActiveTile)
-// A keyboard that opens shrinks the words' frame and can cover the word.
-useResizeObserver(() => tilesRef.value?.parentElement, revealActiveTile)
 
 defineExpose({ focusInput })
 </script>
 
 <template>
   <label
+    ref="frame"
     :for="inputId"
     class="relative block cursor-text compact:min-h-12 compact:shrink compact:overflow-y-auto"
   >
@@ -237,7 +240,7 @@ defineExpose({ focusInput })
         v-if="shownRange.start > 0"
         data-action="show-earlier"
         type="button"
-        class="inline-flex min-h-12 items-center rounded-2xl bg-(--surface-subtle) px-3 text-sm text-(--ink-secondary) transition hover:text-(--ink-primary) compact:min-h-10"
+        class="word-box bg-(--surface-subtle) text-sm text-(--ink-secondary) transition hover:text-(--ink-primary)"
         @mousedown.prevent
         @click="showEarlier"
       >
@@ -255,7 +258,7 @@ defineExpose({ focusInput })
         data-view="words-left"
         dir="ltr"
         :data-amount="wordsLeft"
-        class="inline-flex min-h-12 items-center rounded-2xl border border-dashed border-(--border-subtle) px-3 text-sm text-(--ink-secondary) compact:min-h-10"
+        class="word-box border border-dashed border-(--border-subtle) text-sm text-(--ink-secondary)"
       >
         +{{ wordsLeft }}<span class="sr-only"> more words</span>
       </span>

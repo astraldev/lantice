@@ -8,31 +8,47 @@ export interface ProgressRingProps {
 
 const props = defineProps<ProgressRingProps>()
 
-const { radius, ditherStep } = useAppConfig().typing.ring
-const circumference = 2 * Math.PI * radius
+const RADIUS = 11
+const STROKE = 4
+/** Arc of each dithered step at the end of the filled part. */
+const DITHER_STEP = 5
+const SIZE = 2 * RADIUS + STROKE + 2
+const CENTER = SIZE / 2
+const CIRCUMFERENCE = 2 * Math.PI * RADIUS
 
 const halfDitherId = useId()
 const quarterDitherId = useId()
-const halfDither = `url(#${halfDitherId})`
-const quarterDither = `url(#${quarterDitherId})`
 
-/** Dash lengths that draw the filled arc, then a half and a quarter dither at its end. */
-const ring = computed(() => {
-  const filled = (circumference * props.percent) / 100
-  const hasDither = props.percent < 100 && filled > ditherStep * 2
-  const solid = hasDither ? filled - ditherStep * 2 : filled
-  return {
-    hasDither,
-    solid: `${solid} ${circumference}`,
-    step: `${ditherStep} ${circumference}`,
-    halfOffset: -solid,
-    quarterOffset: -(solid + ditherStep),
+/** Arcs drawn over the track: the filled part, then a half and a quarter dither at its end. */
+const arcs = computed(() => {
+  const filled = (CIRCUMFERENCE * props.percent) / 100
+  const hasDither = props.percent < 100 && filled > DITHER_STEP * 2
+  const solid = hasDither ? filled - DITHER_STEP * 2 : filled
+  const step = `${DITHER_STEP} ${CIRCUMFERENCE}`
+  const solidArc = {
+    key: 'solid',
+    dash: `${solid} ${CIRCUMFERENCE}`,
+    offset: 0,
+    stroke: 'var(--accent-fill)',
   }
+  if (!hasDither) {
+    return [solidArc]
+  }
+  return [
+    solidArc,
+    { key: 'half', dash: step, offset: -solid, stroke: `url(#${halfDitherId})` },
+    {
+      key: 'quarter',
+      dash: step,
+      offset: -(solid + DITHER_STEP),
+      stroke: `url(#${quarterDitherId})`,
+    },
+  ]
 })
 </script>
 
 <template>
-  <svg viewBox="0 0 28 28" class="size-7 -rotate-90" aria-hidden="true">
+  <svg :viewBox="`0 0 ${SIZE} ${SIZE}`" class="size-7 -rotate-90" aria-hidden="true">
     <defs>
       <pattern :id="halfDitherId" width="4" height="4" patternUnits="userSpaceOnUse">
         <rect width="2" height="2" class="fill-(--accent-fill)" />
@@ -43,43 +59,24 @@ const ring = computed(() => {
       </pattern>
     </defs>
     <circle
-      cx="14"
-      cy="14"
-      :r="radius"
+      :cx="CENTER"
+      :cy="CENTER"
+      :r="RADIUS"
       fill="none"
-      stroke-width="4"
+      :stroke-width="STROKE"
       class="stroke-(--surface-subtle)"
     />
     <circle
-      cx="14"
-      cy="14"
-      :r="radius"
+      v-for="arc in arcs"
+      :key="arc.key"
+      :cx="CENTER"
+      :cy="CENTER"
+      :r="RADIUS"
       fill="none"
-      stroke-width="4"
-      :stroke-dasharray="ring.solid"
-      class="stroke-(--accent-fill)"
+      :stroke-width="STROKE"
+      :stroke="arc.stroke"
+      :stroke-dasharray="arc.dash"
+      :stroke-dashoffset="arc.offset"
     />
-    <template v-if="ring.hasDither">
-      <circle
-        cx="14"
-        cy="14"
-        :r="radius"
-        fill="none"
-        stroke-width="4"
-        :stroke="halfDither"
-        :stroke-dasharray="ring.step"
-        :stroke-dashoffset="ring.halfOffset"
-      />
-      <circle
-        cx="14"
-        cy="14"
-        :r="radius"
-        fill="none"
-        stroke-width="4"
-        :stroke="quarterDither"
-        :stroke-dasharray="ring.step"
-        :stroke-dashoffset="ring.quarterOffset"
-      />
-    </template>
   </svg>
 </template>

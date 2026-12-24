@@ -7,6 +7,7 @@ import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
 import { downloadTemplate } from 'giget'
 
+import { STORY_LINE_MAX_CHARS } from '../shared/data/story-lines.ts'
 import type { CefrLevel, Story } from '../shared/types/corpus.ts'
 import { buildManifest, summarizeStory } from './corpus/build-manifest.ts'
 import { parseGlobalStorybookPair } from './corpus/global-storybooks.ts'
@@ -17,8 +18,6 @@ import { buildWordIndex } from './corpus/word-index.ts'
 
 /** One file per typed language, such as `en.jsonl`. */
 const POINTS_FOLDER = resolve(import.meta.dirname, 'corpus/points')
-/** Story lines longer than this split into parts. Matches `typing.pictureUpToChars` in the app. */
-const SPLIT_ABOVE_CHARS = 140
 const MELOLINGUA_URL = `${MELOLINGUA_SOURCE.attributionUrl}/resolve/main/stories.json`
 const STORYBOOK_FOLDERS = [
   { language: 'ja', repository: 'global-asp', folder: 'ja' },
@@ -122,7 +121,7 @@ const main = defineCommand({
   },
   async run({ args }) {
     const out = resolve(args.out)
-    const splitter = new SentenceSplitter(SPLIT_ABOVE_CHARS)
+    const splitter = new SentenceSplitter(STORY_LINE_MAX_CHARS)
     const stories = await loadPoints(
       (await Promise.all([loadMeloLingua(), loadStorybooks()]))
         .flat()

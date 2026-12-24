@@ -65,7 +65,7 @@ describe('useTranslationSession', () => {
     expect(session).toMatchObject({ sentenceIndex: 0, skippedKeys: [] })
   })
 
-  it('accepts an alternative and adds its second word once the first is typed', () => {
+  it('accepts an alternative, adds its second word once the first is typed, and skips that word by its own key', () => {
     const session = useTranslationSession({
       sentences: [
         {
@@ -80,12 +80,12 @@ describe('useTranslationSession', () => {
       ],
     })
     typeText(session, 'a')
-    expect(session.activeTokens.map(({ text }) => text)).toEqual(['One', 'summer'])
+    expect(session.activeTokens.map((token) => token.text)).toEqual(['One', 'summer'])
     typeText(session, ' ')
-    expect(session.activeTokens.map(({ text }) => text)).toEqual(['A', 'hot', 'summer'])
+    expect(session.activeTokens.map((token) => token.text)).toEqual(['A', 'hot', 'summer'])
     session.skip()
     expect(session.skippedKeys).toEqual(['0:0.1'])
-    expect(session.skippedWords.map(({ word }) => word)).toEqual(['One'])
+    expect(session.skippedWords.map((skipped) => skipped.word)).toEqual(['One'])
     typeText(session, 'summer')
     expect(session.isCompleted).toBe(true)
   })

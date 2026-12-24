@@ -8,13 +8,18 @@ import { expect, test } from '../support/behavior-test'
 /** A narrow phone with its keyboard open. */
 const PHONE_WITH_KEYBOARD = { width: 350, height: 410 }
 
+interface StoryLevel {
+  language: LanguageCode
+  level: CefrLevel
+}
+
 /** Open the story of a level whose first sentence has the most words. */
-async function startLongestStory(app: App, language: LanguageCode, level: CefrLevel) {
+async function startLongestStory(app: App, place: StoryLevel) {
   const stories = await Promise.all(
-    (await app.listStories(language, level)).map((item) => app.readStory(item)),
+    (await app.listStories(place.language, place.level)).map((item) => app.readStory(item)),
   )
   const lengths = stories.map((story) => listWords(story, 0).length)
-  return app.startStory(language, level, lengths.indexOf(Math.max(...lengths)))
+  return app.startStory(place.language, place.level, lengths.indexOf(Math.max(...lengths)))
 }
 
 /** Whether a person can see the top of the element, with nothing drawn over it. */
@@ -262,7 +267,7 @@ test('Japanese can be finished', async ({ app }) => {
 
 test('typing on a phone does not scroll the page to the word field', async ({ app }) => {
   await app.page.setViewportSize(PHONE_WITH_KEYBOARD)
-  const story = await startLongestStory(app, 'no', 'B2')
+  const story = await startLongestStory(app, { language: 'no', level: 'B2' })
 
   await app.type(listWords(story, 0)[0]?.slice(0, 2) ?? '')
 
@@ -273,14 +278,17 @@ test('the story stays in view while typing a word far down a long sentence', asy
   app,
 }) => {
   await app.page.setViewportSize(PHONE_WITH_KEYBOARD)
-  const story = await startLongestStory(app, 'no', 'B2')
+  const story = await startLongestStory(app, { language: 'no', level: 'B2' })
   const words = listWords(story, 0)
+  const last = words.at(-1)
+  // Past the words shown around the active one, so the earlier words are folded away.
+  expect(words.length).toBeGreaterThan(10)
 
-  for (let index = 0; index < 40; index += 1) {
+  for (let index = 0; index < words.length - 1; index += 1) {
     // A tap does not scroll the page first, as Playwright's click does to centre its target.
     await app.action('skip-word').dispatchEvent('click')
   }
-  await app.type(words[40]?.slice(0, 1) ?? '')
+  await app.type(last?.charAt(0) ?? '')
 
   await expect.poll(() => isTopShown(app.view('read-sentence'))).toBe(true)
   await expect.poll(() => isTopShown(app.words('active'))).toBe(true)

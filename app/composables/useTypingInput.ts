@@ -36,7 +36,7 @@ export function useTypingInput(options: TypingInputOptions) {
   }
 
   /** Compare the field with the accepted letters, then erase and type the difference. */
-  function readChange() {
+  function applyFieldChange() {
     const typed = options.input.value?.value ?? ''
     const accepted = options.readText()
     let shared = 0
@@ -63,12 +63,12 @@ export function useTypingInput(options: TypingInputOptions) {
   function onCompositionEnd() {
     isComposing.value = false
     composingText.value = ''
-    readChange()
+    applyFieldChange()
   }
 
   function onInput() {
     if (!isComposing.value) {
-      readChange()
+      applyFieldChange()
     }
   }
 

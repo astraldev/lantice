@@ -98,5 +98,5 @@ A shared line that matches nothing is not an error.
   in `sentence.sourceExt`, keyed by word position.
 - `orientStory` in `shared/utils/orient-story.ts` puts `sourceExt` on the English words when
   English is the side being typed.
-- `AnswerRoute` in `shared/utils/answer-route.ts` reads `ext.alternatives`. The words an
+- `AnswerRoute` in `app/utils/practice/answer-route.ts` reads `ext.alternatives`. The words an
   alternative puts in carry only the alternatives that can still follow, not other extensions.

@@ -45,7 +45,7 @@ attribution on each story and in the manifest, and update the credits in
 
 ## Long lines
 
-A line longer than `SPLIT_ABOVE_CHARS` in `scripts/corpus.ts` splits into parts that are read
+A line longer than `STORY_LINE_MAX_CHARS` in `shared/data/story-lines.ts` splits into parts that are read
 and typed one after another (`scripts/corpus/sentence-splitter.ts`). It splits only at sentence
 ends, and only when the English and the translation have the same number of sentences, so a
 line whose two sides don't line up stays whole. The split runs before the token points, so a

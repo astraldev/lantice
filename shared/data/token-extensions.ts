@@ -1,7 +1,7 @@
 import * as v from 'valibot'
 
 /** Letters, digits, apostrophes and hyphens, with single spaces between words. */
-export const WORDS_PATTERN = /^[\p{L}\p{N}'-]+(?: [\p{L}\p{N}'-]+)*$/u
+const WORDS_PATTERN = /^[\p{L}\p{N}'-]+(?: [\p{L}\p{N}'-]+)*$/u
 
 /** Words as typed, with no punctuation. */
 export const words = v.pipe(v.string(), v.regex(WORDS_PATTERN))
@@ -20,6 +20,7 @@ function defineExtension<Schema extends v.GenericSchema>(
   return extension
 }
 
+/** First word of `text`, in lower case, which groups lines and alternatives by how they start. */
 export function readFirstWord(text: string): string {
   return text.split(' ')[0]?.toLocaleLowerCase() ?? ''
 }
@@ -50,13 +51,14 @@ export const TOKEN_EXTENSIONS = {
 export type TokenExtensionName = keyof typeof TOKEN_EXTENSIONS
 
 /** One entry of an extension, as written in the data files. */
-export type TokenExtensionValue<Name extends TokenExtensionName> = v.InferOutput<
+type TokenExtensionValue<Name extends TokenExtensionName> = v.InferOutput<
   (typeof TOKEN_EXTENSIONS)[Name]['entry']
 >
 
 /** One entry of an extension on a word, with how many of the story's words it covers. */
 export type TokenExtensionEntry<Name extends TokenExtensionName> =
   TokenExtensionValue<Name> & {
+    /** Number of the story's words the entry replaces, from the word it sits on. */
     span: number
   }
 
@@ -70,6 +72,7 @@ export type TokenExtensions = {
   [Name in TokenExtensionName]?: TokenExtensionEntry<Name>[]
 }
 
+/** Whether `name` is registered in `TOKEN_EXTENSIONS`. */
 export function isTokenExtensionName(name: string): name is TokenExtensionName {
   return Object.hasOwn(TOKEN_EXTENSIONS, name)
 }

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { TargetWordToken } from '~~/shared/types/corpus'
-import { AnswerRoute } from '~~/shared/utils/answer-route'
+
+import { AnswerRoute } from '~/utils/practice/answer-route'
 
 const tokens: TargetWordToken[] = [
   {
@@ -23,11 +24,24 @@ const tokens: TargetWordToken[] = [
   },
 ]
 
+/** The alternative that typing `typed` at `position` starts. */
+function readAlternative(route: AnswerRoute, place: { position: number; typed: string }) {
+  const alternative = route.candidates(place.position, place.typed)[0]?.alternative
+  if (!alternative) {
+    throw new Error(`The route must offer an alternative for "${place.typed}"`)
+  }
+  return alternative
+}
+
 describe('AnswerRoute', () => {
-  it('offers the story word first, then each alternative that fits', () => {
+  it('offers the story word first, then each alternative that fits, and knows which ends the sentence', () => {
     const route = AnswerRoute.of(tokens)
-    expect(route.candidates(0, '').map(({ text }) => text)).toEqual(['He', 'She', 'She'])
-    expect(route.candidates(0, 'S').map(({ text }) => text)).toEqual(['She', 'She'])
+    expect(route.candidates(0, '').map((candidate) => candidate.text)).toEqual([
+      'He',
+      'She',
+      'She',
+    ])
+    expect(route.candidates(0, 'S').map((candidate) => candidate.text)).toEqual(['She', 'She'])
     expect(route.candidates(2, 'a')).toEqual([
       { text: 'around', alternative: { words: 'around', span: 1, reason: 'Same meaning' } },
     ])
@@ -35,14 +49,10 @@ describe('AnswerRoute', () => {
     expect(route.read(0, 'She')).toMatchObject({ endsSentence: false })
   })
 
-  it('adds the later words of an alternative only once its first word is taken', () => {
+  it('adds the later words of an alternative only once its first word is taken, leaving the old route as it was', () => {
     const route = AnswerRoute.of(tokens)
-    const alternative = route.candidates(0, 'She')[0]?.alternative
-    if (!alternative) {
-      throw new Error('The fixture must offer an alternative')
-    }
-    const taken = route.take(0, alternative)
-    expect(taken.words.map(({ text, key }) => [text, key])).toEqual([
+    const taken = route.take(0, readAlternative(route, { position: 0, typed: 'She' }))
+    expect(taken.words.map((word) => [word.text, word.key])).toEqual([
       ['She', '0'],
       ['was', '0.1'],
       ['looking', '0.2'],
@@ -56,16 +66,9 @@ describe('AnswerRoute', () => {
 
   it('goes on with another alternative that starts with the same word', () => {
     const route = AnswerRoute.of(tokens)
-    const first = route.candidates(0, 'She')[0]?.alternative
-    if (!first) {
-      throw new Error('The fixture must offer an alternative')
-    }
-    const taken = route.take(0, first)
-    const second = taken.candidates(2, 's')[0]?.alternative
-    if (!second) {
-      throw new Error('The route must offer the other ending')
-    }
-    expect(taken.take(2, second).words.map(({ text, key }) => [text, key])).toEqual([
+    const taken = route.take(0, readAlternative(route, { position: 0, typed: 'She' }))
+    const second = readAlternative(taken, { position: 2, typed: 's' })
+    expect(taken.take(2, second).words.map((word) => [word.text, word.key])).toEqual([
       ['She', '0'],
       ['was', '0.1'],
       ['searching', '0.2'],
@@ -75,10 +78,7 @@ describe('AnswerRoute', () => {
 
   it('keeps the punctuation and records the alternative that was typed', () => {
     const route = AnswerRoute.of(tokens)
-    const alternative = route.candidates(2, 'a')[0]?.alternative
-    if (!alternative) {
-      throw new Error('The fixture must offer an alternative')
-    }
+    const alternative = readAlternative(route, { position: 2, typed: 'a' })
     expect(route.take(2, alternative).at(2)).toMatchObject({
       text: 'around',
       trailingPunct: '.',

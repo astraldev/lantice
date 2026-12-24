@@ -189,7 +189,8 @@ body {
 
 /*
  * A phone with little height, such as one with its keyboard open. The typing screen then fits
- * the screen. An iPhone keyboard covers the page without shortening it, so the page marks itself.
+ * the screen. An iPhone keyboard covers the page without shortening it, so the practice page sets
+ * `data-keyboard-open`.
  */
 @custom-variant compact {
   @media (width < 40rem) and (height < 40rem) {
@@ -199,6 +200,19 @@ body {
     &:where([data-keyboard-open], [data-keyboard-open] *) {
       @slot;
     }
+  }
+}
+
+/* The shape of a word box while typing, shared by the words and the buttons beside them. */
+@utility word-box {
+  display: inline-flex;
+  min-height: --spacing(12);
+  align-items: center;
+  border-radius: var(--radius-2xl);
+  padding-inline: --spacing(3);
+
+  @variant compact {
+    min-height: --spacing(10);
   }
 }
 

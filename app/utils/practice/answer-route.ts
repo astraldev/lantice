@@ -1,5 +1,5 @@
-import type { TokenExtensionEntry } from '../data/token-extensions.ts'
-import type { TargetWordToken } from '../types/corpus.ts'
+import type { TokenExtensionEntry } from '~~/shared/data/token-extensions'
+import type { TargetWordToken } from '~~/shared/types/corpus'
 
 /** Other wording that counts as correct from a word on. */
 export type TokenAlternative = TokenExtensionEntry<'alternatives'>
@@ -16,8 +16,18 @@ export interface RouteWord extends TargetWordToken {
 
 /** A spelling the word at a position accepts, and the alternative it starts, if any. */
 export interface AnswerCandidate {
+  /** Spelling of the word at that position. */
   text: string
+  /** Alternative the spelling starts, or none for the story's own word. */
   alternative?: TokenAlternative
+}
+
+/** An alternative taken at a word, and the place within its words that typing has reached. */
+interface FollowingPlace {
+  /** Alternative being typed. */
+  alternative: TokenAlternative
+  /** Its word that typing has reached, from 0. */
+  offset: number
 }
 
 /** What the letters typed so far reach at one word. */
@@ -51,10 +61,12 @@ export class AnswerRoute {
     )
   }
 
+  /** Number of words left to type, counting words an alternative put in. */
   get length(): number {
     return this.words.length
   }
 
+  /** Word at `position`, if there is one. */
   at(position: number): RouteWord | undefined {
     return this.words[position]
   }
@@ -112,7 +124,7 @@ export class AnswerRoute {
       if (offset === lastPart && last.trailingPunct) {
         word.trailingPunct = last.trailingPunct
       }
-      const following = offset > 0 ? this.readFollowing(first, alternative, offset) : []
+      const following = offset > 0 ? this.readFollowing(first, { alternative, offset }) : []
       if (following.length > 0) {
         word.ext = { alternatives: following }
       }
@@ -145,26 +157,22 @@ export class AnswerRoute {
    * Other alternatives that share the words of `alternative` before `offset` and differ at it,
    * so typing can turn to them at that word.
    */
-  private readFollowing(
-    word: RouteWord,
-    alternative: TokenAlternative,
-    offset: number,
-  ): TokenAlternative[] {
-    const taken = alternative.words.split(' ')
-    const shared = taken.slice(0, offset).join(' ')
+  private readFollowing(word: RouteWord, place: FollowingPlace): TokenAlternative[] {
+    const taken = place.alternative.words.split(' ')
+    const shared = taken.slice(0, place.offset).join(' ')
     return (word.ext?.alternatives ?? [])
-      .filter((other) => other !== alternative)
+      .filter((other) => other !== place.alternative)
       .map((other) => ({ other, parts: other.words.split(' ') }))
       .filter(
-        ({ parts }) =>
-          parts.length > offset &&
-          parts.slice(0, offset).join(' ') === shared &&
-          parts[offset] !== taken[offset],
+        (entry) =>
+          entry.parts.length > place.offset &&
+          entry.parts.slice(0, place.offset).join(' ') === shared &&
+          entry.parts[place.offset] !== taken[place.offset],
       )
-      .map(({ other, parts }) => ({
-        ...other,
-        words: parts.slice(offset).join(' '),
-        span: taken.length - offset,
+      .map((entry) => ({
+        ...entry.other,
+        words: entry.parts.slice(place.offset).join(' '),
+        span: taken.length - place.offset,
       }))
   }
 }

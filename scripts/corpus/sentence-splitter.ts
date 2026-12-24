@@ -32,6 +32,7 @@ export class SentenceSplitter {
     this.maxChars = maxChars
   }
 
+  /** The story with its long lines split, and every sentence numbered again. */
   split(story: Story): Story {
     const sentences = story.sentences
       .flatMap((sentence) => this.splitSentence(sentence, story.language))
@@ -50,12 +51,12 @@ export class SentenceSplitter {
     return this.joinPieces(pieces).map((piece) => ({ ...sentence, ...piece }))
   }
 
-  /** Pairs each English sentence with its translation, or `null` when they don't line up. */
-  private readPieces(sentence: AlignedSentence, language: string): Piece[] | null {
+  /** Pairs each English sentence with its translation, or nothing when they don't line up. */
+  private readPieces(sentence: AlignedSentence, language: string): Piece[] | undefined {
     const english = this.readSentences(sentence.sourceText, ENGLISH.code)
     const target = this.readSentences(sentence.targetText, language)
     if (english.length < 2 || english.length !== target.length) {
-      return null
+      return undefined
     }
     const pieces: Piece[] = []
     let start = 0
@@ -63,12 +64,12 @@ export class SentenceSplitter {
       const words = this.readTools(language).words.tokenize(targetText)
       const tokens = sentence.tokens.slice(start, start + words.length)
       if (!words.length || words.some((word, n) => word.text !== tokens[n]?.text)) {
-        return null
+        return undefined
       }
       start += words.length
       pieces.push({ sourceText: english[index] ?? '', targetText, tokens })
     }
-    return start === sentence.tokens.length ? pieces : null
+    return start === sentence.tokens.length ? pieces : undefined
   }
 
   /** Puts neighbouring pieces back together while they stay within `maxChars`. */
@@ -96,7 +97,7 @@ export class SentenceSplitter {
   /** Splits at sentence ends. An opening quote left at the end moves to the next sentence. */
   private readSentences(text: string, language: string): string[] {
     const sentences = [...this.readTools(language).sentences.segment(text)].map(
-      ({ segment }) => segment,
+      (part) => part.segment,
     )
     for (const [index, sentence] of sentences.entries()) {
       const opening = OPENING_PUNCT.exec(sentence.trimEnd())?.[0]

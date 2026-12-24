@@ -18,7 +18,7 @@ const slotVariants = cva('inline-block h-0.5 translate-y-2.5 self-center rounded
   },
 })
 const tileVariants = cva(
-  'inline-flex min-h-12 items-center rounded-2xl border px-3 text-xl font-medium compact:min-h-10 compact:px-2.5 compact:text-lg',
+  'word-box border text-xl font-medium compact:px-2.5 compact:text-lg',
   {
     variants: {
       state: {

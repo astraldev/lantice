@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { STORY_LINE_MAX_CHARS } from '~~/shared/data/story-lines'
 import type { PlayableStory } from '~~/shared/types/corpus'
 
 export interface SourceStoryPaneProps {
@@ -11,13 +12,9 @@ export interface SourceStoryPaneProps {
 
 const props = defineProps<SourceStoryPaneProps>()
 
-const { typing } = useAppConfig()
-
 const current = computed(() => props.story.sentences[props.activeSentenceIndex])
 const previous = computed(() => props.story.sentences[props.activeSentenceIndex - 1])
-const isLong = computed(
-  () => (current.value?.sourceText.length ?? 0) > typing.pictureUpToChars,
-)
+const isLong = computed(() => (current.value?.sourceText.length ?? 0) > STORY_LINE_MAX_CHARS)
 </script>
 
 <template>

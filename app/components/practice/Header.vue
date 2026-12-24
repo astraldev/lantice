@@ -60,7 +60,7 @@ const ringLabel = computed(() => `Story details, ${Math.round(props.progressPerc
             side="bottom"
             align="start"
             :side-offset="6"
-            class="z-30 flex max-w-72 origin-(--reka-popover-content-transform-origin) animate-grow flex-col gap-0.5 panel border border-(--border-subtle) px-4 py-3 text-sm text-(--ink-secondary) shadow-lg focus:outline-none data-[state=closed]:animate-shrink"
+            class="z-30 flex max-w-72 origin-(--reka-popover-content-transform-origin) animate-grow flex-col gap-0.5 panel border border-(--border-subtle) px-4 py-3 text-sm text-(--ink-secondary) shadow-lg focus:outline-hidden data-[state=closed]:animate-shrink"
           >
             <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
             <span>{{ levelLabel }} · sentence {{ sentenceLabel }}</span>

@@ -49,6 +49,7 @@ const { stories, details, story, hasFailed } = useStory({
 })
 
 const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun(story)
+useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], measureKeyboard)
 
 const canvasRef = useTemplateRef('canvas')
 /** Height of a phone keyboard that covers the page instead of shortening it, as on an iPhone. */
@@ -84,9 +85,7 @@ const progressPercent = computed(() => {
 const canPause = computed(() => story.value !== null && !session.isCompleted)
 const isKeyboardOpen = computed(() => keyboardInset.value > 0)
 /** A keyboard that covers part of the page makes the page shorter, so the words stay above it. */
-const pageStyle = computed(() =>
-  isKeyboardOpen.value ? { height: `calc(100dvh - ${keyboardInset.value}px)` } : undefined,
-)
+const pageStyle = computed(() => ({ '--keyboard-inset': `${keyboardInset.value}px` }))
 
 const nextStoryPath = computed(() => {
   const position = stories.value.findIndex((item) => item.id === details.value?.id)
@@ -114,11 +113,11 @@ const isLevelFinished = computed(() =>
 function measureKeyboard() {
   const viewport = defaultWindow?.visualViewport
   // A zoomed page shrinks the visible area too, and that is not a keyboard.
-  if (!viewport || viewport.scale !== 1) {
+  if (!defaultWindow || !viewport || viewport.scale !== 1) {
     keyboardInset.value = 0
     return
   }
-  const covered = window.innerHeight - viewport.height - viewport.offsetTop
+  const covered = defaultWindow.innerHeight - viewport.height - viewport.offsetTop
   keyboardInset.value = Math.max(0, Math.round(covered))
 }
 
@@ -126,8 +125,6 @@ function insertAccent(char: string) {
   type(char)
   canvasRef.value?.focusInput()
 }
-
-useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], measureKeyboard)
 
 watch([isReady, () => session.isCompleted, dictionary.isOpen], async () => {
   await nextTick()
@@ -146,7 +143,7 @@ usePageSeo({
 
 <template>
   <div
-    class="flex flex-1 flex-col compact:h-dvh compact:flex-none"
+    class="flex flex-1 flex-col compact:h-[calc(100dvh-var(--keyboard-inset))] compact:flex-none"
     :data-keyboard-open="isKeyboardOpen || undefined"
     :style="pageStyle"
   >

@@ -65,18 +65,20 @@ export class TokenPoints {
     this.language = language
   }
 
+  /** Read and check the points in `jsonl`, one JSON object per line, for `language`. */
   static parse(jsonl: string, language: string): TokenPoints {
     const lines = jsonl
       .split('\n')
       .map((line, index) => ({ line: line.trim(), number: index + 1 }))
-      .filter(({ line }) => line)
-      .map(({ line, number }) => {
-        const result = v.safeParse(lineSchema, JSON.parse(line))
+      .filter((entry) => entry.line)
+      .map((entry) => {
+        const result = v.safeParse(lineSchema, JSON.parse(entry.line))
         if (!result.success) {
-          throw new Error(`Point on line ${number} is not valid: ${line}`)
+          throw new Error(`Point on line ${entry.number} is not valid: ${entry.line}`)
         }
         const { ext, ...place } = result.output
-        return { ...place, values: TokenPoints.readValues({ ext, text: place.text, number }) }
+        const values = TokenPoints.readValues({ ext, text: place.text, number: entry.number })
+        return { ...place, values }
       })
     return new TokenPoints(lines, language)
   }
@@ -109,7 +111,7 @@ export class TokenPoints {
     const byWord: WordExtensions = new Map()
     for (const line of this.pinned.get(place.key) ?? []) {
       const span = line.text.split(' ').length
-      const actual = tokens.slice(line.token, line.token + span).map(({ text }) => text)
+      const actual = tokens.slice(line.token, line.token + span).map((token) => token.text)
       if (actual.join(' ') !== line.text) {
         throw new Error(
           `Point for "${line.text}" in ${place.key} finds "${actual.join(' ')}" at word ${line.token}.`,
