@@ -11,7 +11,7 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
-    include: ['tests/**/*.test.ts'],
+    include: ['tests/{unit,integration}/**/*.test.ts'],
     testTimeout: 20_000,
     // Lets a test load a second copy of the package to act as a second device.
     server: { deps: { inline: [/@trystero-p2p/] } },

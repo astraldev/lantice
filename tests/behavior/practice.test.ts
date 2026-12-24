@@ -1,0 +1,223 @@
+import { listAllWords, listWords } from '../support/app'
+import { expect, test } from '../support/behavior-test'
+
+test('typing every word finishes the story and leads to the next one', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  const [, next] = await app.listStories('fr', 'A0')
+
+  await app.typeWords(listAllWords(story))
+
+  await expect(app.view('story-summary')).toBeVisible()
+  expect(await app.readStat('words-typed')).toEqual([story.wordCount])
+  expect(await app.readStat('accuracy')).toEqual([100])
+  await app.action('next-story').click()
+  const nextStory = next && (await app.readStory(next))
+  await expect(app.view('read-sentence')).toHaveText(nextStory?.sentences[0]?.sourceText ?? '')
+})
+
+test('a finished story is marked on the stories page and counted in the profile', async ({
+  app,
+}) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listAllWords(story))
+  await expect(app.view('story-summary')).toBeVisible()
+
+  await app.action('leave-story').click()
+  await app.action('change-level').click()
+  await app.action('pick-level', 'A0').click()
+  await app.open('/practice')
+
+  await expect(app.action('pick-story', story.id)).toHaveAttribute('data-finished', 'true')
+  await app.open('/profile')
+  await expect.poll(() => app.readStat('stories-finished')).toEqual([1])
+})
+
+test('a wrong letter is not accepted, and an unaccented one is', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  const accented = story.sentences.findIndex((sentence) =>
+    sentence.tokens.some((token) => /[éèê]/.test(token.text)),
+  )
+  for (let index = 0; index < accented; index += 1) {
+    await app.typeWords(listWords(story, index))
+  }
+
+  await app.type('#')
+  await expect(app.words('completed')).toHaveCount(0)
+  const words = listWords(story, accented)
+  await app.typeWords(words.map((word) => word.normalize('NFD').replace(/\p{M}/gu, '')))
+
+  await expect(app.view('sentence-position')).toContainText(`${accented + 2} /`)
+})
+
+test('a skipped word lowers accuracy and is kept in the profile with its meaning', async ({
+  app,
+}) => {
+  await app.page.route('**/api/dictionary/**', (route) =>
+    route.fulfill({ json: { word: '', entries: [], sourceUrl: '' } }),
+  )
+  const story = await app.startStory('fr', 'A0')
+  const words = listAllWords(story)
+  const skipped = words[0] ?? ''
+
+  await app.action('type-word').press('Tab')
+  await app.typeWords(words.slice(1))
+
+  await expect(app.view('story-summary')).toBeVisible()
+  const [accuracy] = await app.readStat('accuracy')
+  expect(accuracy).toBeLessThan(100)
+  await app.open('/profile')
+  await app.action('open-skipped-word', skipped).click()
+  await expect(app.view('meaning')).toContainText(new RegExp(skipped, 'i'))
+})
+
+test('a half-finished story opens where it was left', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords([...listWords(story, 0), listWords(story, 1)[0] ?? ''])
+  await expect(app.words('completed')).toHaveCount(1)
+
+  await app.page.reload()
+
+  await expect(app.view('sentence-position')).toContainText('2 /')
+  await expect(app.words('completed')).toHaveCount(1)
+})
+
+test('nothing can be typed while the story is paused', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+
+  await app.action('pause').click()
+  await expect(app.action('type-word')).toBeDisabled()
+  await app.action('keep-playing').click()
+
+  await expect(app.action('type-word')).toBeEnabled()
+  await app.typeWords([listWords(story, 0)[0] ?? ''])
+  await expect(app.words('completed')).toHaveCount(1)
+})
+
+test('switching to English shows the translation, and keeps its own progress', async ({
+  app,
+}) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listWords(story, 0))
+  await expect(app.view('sentence-position')).toContainText('2 /')
+
+  await app.open('/onboarding?step=3')
+  await app.action('pick-level', 'A0').click()
+  await app.open('/practice')
+  await app.action('choose-direction').selectOption('to-english')
+  await app.action('pick-story', story.id).click()
+  await app.action('open-story').click()
+
+  await expect(app.view('sentence-position')).toContainText('1 /')
+  await expect(app.view('read-sentence')).toHaveText(story.sentences[0]?.targetText ?? '')
+  await expect(app.action('type-word')).toBeFocused()
+  await app.typeWords((story.sentences[0]?.sourceText ?? '').match(/[\p{L}']+/gu) ?? [])
+  await expect(app.view('sentence-position')).toContainText('2 /')
+})
+
+test('the letter button gives away one letter at a time', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  const [word = ''] = listWords(story, 0)
+
+  await app.action('show-letter').click()
+  await expect(app.words('active')).toContainText(word.slice(0, 1))
+  await app.type(`${word.slice(1)} `)
+
+  await expect(app.words('completed')).toHaveCount(1)
+})
+
+test('the skip button moves on to the next word', async ({ app }) => {
+  await app.startStory('fr', 'A0')
+
+  await app.action('skip-word').click()
+
+  await expect(app.words('skipped')).toHaveCount(1)
+  await expect(app.action('type-word')).toBeFocused()
+})
+
+test('a finished word opens its meaning without losing the place', async ({ app }) => {
+  await app.page.route('**/api/dictionary/**', (route) =>
+    route.fulfill({ json: { word: '', entries: [], sourceUrl: '' } }),
+  )
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listWords(story, 0).slice(0, 1))
+
+  await app.words('completed').click()
+  await expect(app.view('word-panel')).toBeVisible()
+  await app.page.keyboard.press('Escape')
+
+  await expect(app.view('word-panel')).toHaveCount(0)
+  await expect(app.words('completed')).toHaveCount(1)
+  await expect(app.action('type-word')).toBeFocused()
+})
+
+test('starting over from the pause screen clears the story', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords([...listWords(story, 0), listWords(story, 1)[0] ?? ''])
+  await expect(app.words('completed')).toHaveCount(1)
+
+  await app.action('type-word').press('Escape')
+  await app.action('start-over').click()
+
+  await expect(app.view('sentence-position')).toContainText('1 /')
+  await expect(app.words('completed')).toHaveCount(0)
+  await expect(app.action('type-word')).toBeEnabled()
+})
+
+test('leaving from the pause screen keeps the place', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listWords(story, 0))
+
+  await app.action('pause').click()
+  await app.action('leave-paused-story').click()
+  await app.page.waitForURL('/practice')
+  await app.startStory('fr', 'A0')
+
+  await expect(app.view('sentence-position')).toContainText('2 /')
+})
+
+test('a finished story can be played again from the start', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listAllWords(story))
+
+  await app.action('play-again').click()
+
+  await expect(app.view('sentence-position')).toContainText('1 /')
+  await expect(app.action('type-word')).toBeFocused()
+})
+
+test('the last story of a level leads to the choice of a new one', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0', -1)
+  for (const _ of listAllWords(story)) {
+    await app.action('type-word').press('Tab')
+  }
+
+  await app.action('pick-new-level').click()
+
+  await expect(app.action('pick-language', 'fr')).toBeVisible()
+})
+
+test('a story that no longer exists says so and leads back', async ({ app }) => {
+  await app.open('/practice/fr/a0?story=gone')
+
+  await expect(app.view('story-error')).toBeVisible()
+  await app.action('back-to-stories').click()
+
+  await expect(app.view('story-preview')).toBeVisible()
+})
+
+test('Arabic runs from right to left and can be finished', async ({ app }) => {
+  const story = await app.startStory('ar', 'A0')
+  await expect(app.view('typed-sentence')).toHaveAttribute('dir', 'rtl')
+
+  await app.typeWords(listAllWords(story))
+
+  await expect(app.view('story-summary')).toBeVisible()
+})
+
+test('Japanese can be finished', async ({ app }) => {
+  const story = await app.startStory('ja', 'A0')
+
+  await app.typeWords(listAllWords(story))
+
+  await expect(app.view('story-summary')).toBeVisible()
+})

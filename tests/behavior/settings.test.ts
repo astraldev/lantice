@@ -1,0 +1,98 @@
+import { DEMO_PHRASES } from '~~/shared/data/demo-phrases'
+
+import { listAllWords } from '../support/app'
+import { expect, test } from '../support/behavior-test'
+
+test('hiding word lengths removes them from stories', async ({ app }) => {
+  await app.startStory('fr', 'A0')
+  await expect(app.view('word-length').first()).toBeVisible()
+
+  await app.open('/settings')
+  await app.action('switch-word-lengths').click()
+  await expect(app.action('switch-word-lengths')).toHaveAttribute('data-state', 'unchecked')
+  await app.startStory('fr', 'A0')
+
+  await expect(app.view('word-length')).toHaveCount(0)
+})
+
+test('exact accents refuse a plain letter and offer the accented ones', async ({ app }) => {
+  await app.open('/settings')
+  await app.action('switch-exact-accents').click()
+  await expect(app.action('switch-exact-accents')).toHaveAttribute('data-state', 'checked')
+  const story = await app.startStory('fr', 'A0')
+  const words = listAllWords(story)
+  const position = words.findIndex((word) => word.includes('é'))
+  const [before = '', after = ''] = words[position]?.split('é') ?? []
+  await app.typeWords(words.slice(0, position))
+
+  await app.type(`${before}e`)
+  await expect(app.words('active')).not.toContainText(`${before}é`)
+  await app.action('insert-accent', 'é').click()
+  await app.type(after)
+
+  await expect(app.words('active')).toContainText(words[position] ?? '')
+})
+
+test('keeping the profile leaves everything as it was', async ({ app }) => {
+  await app.open('/settings')
+  await app.action('type-name').fill('Ada')
+  await app.action('save-details').click()
+
+  await app.action('delete-profile').click()
+  await app.action('keep-profile').click()
+  await app.page.reload()
+
+  await expect(app.action('type-name')).toHaveValue('Ada')
+})
+
+test('deleting the profile removes the name and the progress', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listAllWords(story).slice(0, 1))
+  await app.open('/settings')
+  await app.action('type-name').fill('Ada')
+  await app.action('save-details').click()
+  await expect(app.action('save-details')).toBeDisabled()
+
+  await app.action('delete-profile').click()
+  await app.action('confirm-delete').click()
+  await app.page.waitForURL('/')
+
+  await app.open('/settings')
+  await expect(app.action('type-name')).toHaveValue('')
+  await app.open('/profile')
+  await expect(app.view('stat', 'stories-finished')).toBeVisible()
+  await expect(app.action('open-recent-story')).toHaveCount(0)
+})
+
+test('turning effects off stops the confetti, also after a reload', async ({ app }) => {
+  const [first, second] = DEMO_PHRASES
+  const confetti = app.page.locator('body > canvas')
+  await app.open('/')
+  await app.action('choose-language').selectOption('es')
+  await app.type(first?.translations.es ?? '')
+  await expect(confetti).toBeVisible()
+
+  await app.open('/settings')
+  await app.action('switch-effects').click()
+  await app.open('/')
+  const wasThrown = confetti.waitFor({ state: 'attached', timeout: 3000 }).then(
+    () => true,
+    () => false,
+  )
+  await app.type(first?.translations.es ?? '')
+  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+
+  expect(await wasThrown).toBe(false)
+  await expect(app.page.locator('html')).toHaveClass(/no-effects/)
+})
+
+test('the theme stays the way it was switched', async ({ app }) => {
+  await app.page.emulateMedia({ colorScheme: 'light' })
+  await app.open('/')
+
+  await app.action('switch-theme').click()
+  await expect(app.page.locator('html')).toHaveClass(/dark/)
+  await app.page.reload()
+
+  await expect(app.page.locator('html')).toHaveClass(/dark/)
+})
