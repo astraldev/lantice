@@ -12,8 +12,8 @@ teaching: say "practice" in copy, not "learn".
   never names a client package.
 - **One saved course** (language, level, direction) drives every screen. No component keeps its
   own copy.
-- **No hydration flash.** Browser-only data starts from a default: numbers roll from zero,
-  sections show a skeleton.
+- **No hydration flash.** `SiteLoadingScreen` covers the first page until `useFirstLoadStore` is done.
+  Later pages start from a default: numbers roll from zero, sections show a skeleton.
 - **Tests find elements by `data-action`, `data-view` and `data-value`**, never by wording or
   looks. Tag new controls.
 - `public/corpus` is generated. Never edit it by hand.
@@ -32,7 +32,7 @@ teaching: say "practice" in copy, not "learn".
   with `prerenderRoutes`, as `practice/index.vue` does.
 - Only the dictionary and the sync relay run on the server, with 10 ms of CPU for each request.
   `pnpm measure:cpu` checks that. `pnpm measure:lighthouse` checks every page for a score of at least 85.
-- Icons are bundled by scanning `.vue` files for their full name. An icon named elsewhere, or
+- Icons are bundled by scanning `.vue` files and `share-themes.ts` for their full name. An icon named elsewhere, or
   built from parts, is fetched from the server.
 - After a dependency change, look for `run_worker_first` in `.output/server/wrangler.json`. It
   sends static files through the server.

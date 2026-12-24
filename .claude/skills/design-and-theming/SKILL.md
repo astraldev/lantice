@@ -42,7 +42,9 @@ with color and a little confetti, not a sentence. Wording follows the
 
 ## Loading and motion
 
-- Browser-only data must not pop in. Use the store's `isReady`:
+- The first page of a visit waits behind `SiteLoadingScreen`. Data that a page fetches in the
+  browser calls `useFirstLoadStore().waitFor()`, as `useCorpus.ts` does.
+- On later pages, browser-only data must not pop in. Use the store's `isReady`:
 
 ```vue
 <UiSkeleton v-if="!isReady" :count="3" shape-class="h-24 rounded-2xl" />
