@@ -7,7 +7,10 @@ const OPENING_PUNCT = /[\p{Ps}\p{Pi}]+(?=\s*$)/u
 /** Closing quotes and brackets, such as `」` or `»`. */
 const CLOSING_PUNCT = /^[\p{Pe}\p{Pf}]+/u
 
-/** How sentences of the two languages pair up, after Gale and Church's aligner. */
+/**
+ * How sentences of the two languages pair up, after Gale and Church's aligner:
+ * https://aclanthology.org/J93-1004/
+ */
 const PAIRING = {
   /**
    * How many English and translated sentences may pair, and what a pairing other than one to one
