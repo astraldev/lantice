@@ -417,3 +417,16 @@ test('leaving the tab with a dialog open does not open the pause dialog over it'
   await expect(app.action('send-report')).toBeVisible()
   await expect(app.action('keep-playing')).toHaveCount(0)
 })
+
+test('the next story opens at its top after a summary that was scrolled', async ({ app }) => {
+  const story = await app.startStory('fr', 'A1')
+  await app.typeWords(listAllWords(story))
+  await expect(app.view('story-summary')).toBeVisible()
+  await app.page.evaluate(() => window.scrollTo({ top: 260 }))
+
+  await app.action('next-story').click()
+
+  await expect(app.action('type-word')).toBeFocused()
+  await expect(app.view('read-sentence')).toBeInViewport({ ratio: 1 })
+  expect(await app.page.evaluate(() => window.scrollY)).toBe(0)
+})

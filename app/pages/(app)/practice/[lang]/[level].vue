@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { defaultWindow, useEventListener } from '@vueuse/core'
-import { computed, nextTick, shallowRef, useTemplateRef, watch } from 'vue'
+import { computed, shallowRef, useTemplateRef, watch } from 'vue'
 import { CEFR_LEVELS, ENGLISH } from '~~/shared/data/languages'
 
 import { useConfetti } from '~/composables/useConfetti'
@@ -106,6 +106,10 @@ const progressPercent = computed(() => {
 const canPause = computed(() => story.value !== null && !session.isCompleted)
 /** A story is open and not finished. Only then does the page fit the screen of a phone. */
 const isTyping = computed(() => canPause.value && !hasFailed.value)
+/** The words are on screen with no dialog over them, so the field can have the focus. */
+const takesKeys = computed(
+  () => isReady.value && isTyping.value && !dictionary.isOpen.value && !isReporting.value,
+)
 
 const reportPlace = computed(() => ({
   storyId: story.value?.id ?? '',
@@ -164,14 +168,11 @@ function insertAccent(char: string) {
   canvasRef.value?.focusInput()
 }
 
-watch([isReady, () => session.isCompleted, dictionary.isOpen, isReporting], async () => {
-  await nextTick()
-  if (session.isCompleted) {
-    window.scrollTo({ top: 0 })
-  } else if (isReady.value && !dictionary.isOpen.value && !isReporting.value) {
-    canvasRef.value?.focusInput()
-  }
+// The next story has the same path, so the page would stay where the summary was scrolled to.
+watch([isReady, () => session.isCompleted], () => window.scrollTo({ top: 0 }), {
+  flush: 'post',
 })
+watch(takesKeys, () => canvasRef.value?.focusInput(), { flush: 'post' })
 
 usePageSeo({
   title: `${levelLabel.value} stories`,
