@@ -26,8 +26,18 @@ teaching: say "practice" in copy, not "learn".
 - Never stop the server on port 3000. It is the owner's.
 - Never build in this folder while that server runs, or run two builds at once. They share
   `.nuxt`. Build a copy.
-- `BASE_URL` points behavior tests at another server. Only Chrome is installed, so pass
-  `--project=chromium`. Ask before downloading other browsers.
+- `BASE_URL` points behavior tests at another server. They run in Chrome only, by choice.
+- The content policy blocks scripts, styles and requests to other hosts. Test new packages in a
+  build, not only in dev.
+- Nothing renders per request. Every page is built once as a static file, without a query. Read the
+  query with `usePageQuery`, never `route.query`. A page with a parameter in its path must be named
+  with `prerenderRoutes`, as `practice/index.vue` does.
+- Only the dictionary and the sync relay run on the server, with 10 ms of CPU for each request.
+  `pnpm measure:cpu` checks that. `pnpm measure:lighthouse` checks every page for a score of 85.
+- Icons are bundled by scanning `.vue` files for their full name. An icon named elsewhere, or built from
+  parts, is fetched from the server.
+- After a dependency change, look for `run_worker_first` in `.output/server/wrangler.json`. It
+  sends static files through the server.
 
 ## Working here
 

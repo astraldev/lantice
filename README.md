@@ -1,75 +1,140 @@
-# Nuxt Minimal Starter
+# Practice Language
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Practice a language by translating short stories, one word at a time.
 
-## Setup
+## About
 
-Make sure to install dependencies:
+The story shows "The cat is sleeping", and you type "Le chat dort". Each word has to be right
+before the next one starts. When you are stuck, you can reveal a letter or skip the word.
+
+You can practice:
+
+- French
+- Spanish
+- German
+- Japanese
+- Norwegian
+- Arabic
+
+Every language has stories in five levels, from A0 for beginners to B2. You can also turn a story
+around, so that it shows the other language and you type English.
+
+You do not need an account. Your progress stays in your browser. If you use two devices, you can
+connect them, and they copy your progress directly to each other.
+
+## Credits
+
+| Used for       | Source                            | License                   |
+| -------------- | --------------------------------- | ------------------------- |
+| Stories        | [MeloLingua][melolingua]          | CC BY-NC 4.0              |
+| Stories        | [Global Storybooks][storybooks]   | CC BY 4.0 or CC BY-NC 4.0 |
+| Word meanings  | [Wiktionary][wiktionary]          | CC BY-SA 4.0              |
+| Word lookups   | [Free Dictionary API][dictionary] |                           |
+| Illustrations  | [Open Doodles][doodles]           | CC0 1.0                   |
+| Icons and logo | [Lucide][lucide]                  | ISC                       |
+| Logo           | [Heroicons][heroicons]            | MIT                       |
+| Font           | [Geom][geom]                      |                           |
+
+The CC BY-NC stories do not allow commercial use, so you cannot sell them or charge for access to
+them.
+
+Made by [@astraldev](https://github.com/astraldev).
+
+## Contributing
+
+Open an issue before you start on a feature or a redesign, so the idea is agreed on before you
+write the code. You can send a fix as a pull request without an issue.
+
+Read [AGENTS.md](AGENTS.md) before you change the code. It lists the project rules that you cannot
+see from the code itself.
+
+Before you open a pull request:
+
+1. Add or update a test for what you changed.
+2. Run [the checks](#run-the-checks). GitHub runs the same ones on your pull request.
+3. Write commit messages as [Conventional Commits][commits], such as
+   `fix(sync): reconnect after a lost connection`. Git refuses any other message.
+
+Report a mistake in a story to the project it came from. The files in `public/corpus` are copied
+from there by a script, which overwrites any edit you make to them.
+
+## Development
+
+### Start the app
+
+Install Node 26 and pnpm. Then install the packages:
 
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+Start the app, and open `http://localhost:3000`:
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+### Run the checks
 
-Build the application for production:
+| Command              | What it checks             |
+| -------------------- | -------------------------- |
+| `pnpm lint`          | Code rules and formatting  |
+| `pnpm typecheck`     | Types                      |
+| `pnpm test`          | Unit and integration tests |
+| `pnpm test:behavior` | The running app, in Chrome |
+
+`pnpm lint:fix` corrects the formatting, and the code rules that have an automatic fix.
+
+### Measure a build
+
+GitHub measures every pull request, and refuses a build that misses one of these limits:
+
+| Command                   | Limit                                                                  |
+| ------------------------- | ---------------------------------------------------------------------- |
+| `pnpm measure:cpu`        | 10 ms of CPU time for each request, the most on Cloudflare's free plan |
+| `pnpm measure:lighthouse` | A Lighthouse score of 85 for each page, in every category              |
+
+To run them yourself, build the app first:
 
 ```bash
-# npm
-npm run build
-
-# pnpm
 pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
 ```
 
-Locally preview production build:
+`pnpm measure:lighthouse` also needs the build running, so start it in another terminal:
 
 ```bash
-# npm
-npm run preview
-
-# pnpm
 pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+### Deploy
+
+GitHub publishes every push to `main` that passes the checks. It publishes the same build that it
+measured, so a build over the limit never goes live.
+
+Add these to the repository's settings on GitHub, under Secrets and variables → Actions:
+
+| Name                    | Kind     | Value                                              |
+| ----------------------- | -------- | -------------------------------------------------- |
+| `SITE_URL`              | Variable | Address of the site, such as `https://example.com` |
+| `CLOUDFLARE_API_TOKEN`  | Secret   | A token that can edit Workers                      |
+| `CLOUDFLARE_ACCOUNT_ID` | Secret   | The account that runs the site                     |
+
+Nothing is published while `SITE_URL` is empty.
+
+### Update the stories
+
+Download the stories again and replace everything in `public/corpus`:
+
+```bash
+node scripts/corpus.ts
+```
+
+[commits]: https://www.conventionalcommits.org
+[dictionary]: https://freedictionaryapi.com
+[doodles]: https://www.opendoodles.com
+[geom]: https://fonts.google.com/specimen/Geom
+[heroicons]: https://github.com/tailwindlabs/heroicons
+[lucide]: https://github.com/lucide-icons/lucide
+[melolingua]: https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories
+[storybooks]: https://github.com/global-asp/global-asp
+[wiktionary]: https://en.wiktionary.org
