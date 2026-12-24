@@ -1,19 +1,33 @@
 # Changelog
 
+## 1.2.2 (24 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/c644e89...9b23469)
+
+### Refactors
+
+- Follow the code-writing rules in the splitter and reports ([10140fa](https://github.com/astraldev/lantice/commit/10140fa))
+- **reports:** Follow the updated code-writing rules ([9b23469](https://github.com/astraldev/lantice/commit/9b23469))
+  - The report dialog's Send button reads Sending while a report goes out.
+
+### Tests
+
+- Keep the error place in view on a long checkout path ([2ab75e4](https://github.com/astraldev/lantice/commit/2ab75e4))
+
 ## 1.2.1 (24 Dec 2026)
 
-[compare changes](https://github.com/astraldev/lantice/compare/d6873e4...66a92b3)
+[compare changes](https://github.com/astraldev/lantice/compare/d6873e4...8b41b2d)
 
 ### Features
 
-- **practice:** Report a problem with a sentence ([66a92b3](https://github.com/astraldev/lantice/commit/66a92b3))
+- **practice:** Report a problem with a sentence ([8b41b2d](https://github.com/astraldev/lantice/commit/8b41b2d))
   - Added `PracticeReportDialog` and `POST /api/reports`, which writes one `problem-report` line to the Workers log.
   - Added `RecentErrors`, which keeps the page's last errors for a report.
 
 ### Fixes
 
-- **corpus:** Split long lines whose sentence counts differ ([d450a5d](https://github.com/astraldev/lantice/commit/d450a5d))
-- **practice:** Keep the footer off the result page and close dialogs with back ([9a16940](https://github.com/astraldev/lantice/commit/9a16940))
+- **corpus:** Split long lines whose sentence counts differ ([280bb94](https://github.com/astraldev/lantice/commit/280bb94))
+- **practice:** Keep the footer off the result page and close dialogs with back ([119a0dc](https://github.com/astraldev/lantice/commit/119a0dc))
   - The page fits a phone only while a story is typed, and the footer hides then.
   - Added `useCloseWatcher`, which closes dialogs with Android's back button.
   - Share cards keep their colors under Chrome's dark theme for sites.
