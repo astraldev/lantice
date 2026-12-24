@@ -32,7 +32,7 @@ Static pages, story bundles, and fonts are delivered by our web host and Google 
 
 Story datasets are bundled as static files and never send your typed translations to third-party language APIs.
 
-When you look up a word in the [dictionary](/dictionary), our server requests that word from the [Free Dictionary API](https://freedictionaryapi.com), which serves [Wiktionary](https://en.wiktionary.org), and keeps the public answer for up to a week. The API does not receive your IP address, profile, or progress.
+When you look up a word in the [dictionary](/dictionary), our server requests that word from the [Free Dictionary API](https://freedictionaryapi.com), which serves [Wiktionary](https://en.wiktionary.org), and keeps the public answer for up to a week. Our web host and your browser may keep a copy for another week. The API does not receive your IP address, profile, or progress.
 
 ## Deleting your data
 

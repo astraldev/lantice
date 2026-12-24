@@ -1,6 +1,6 @@
 import tailwindcss from '@tailwindcss/vite'
-import { secondsToMilliseconds } from 'date-fns'
-import { secondsInWeek } from 'date-fns/constants'
+import { minutesToMilliseconds, secondsToMilliseconds } from 'date-fns'
+import { secondsInWeek, secondsInYear } from 'date-fns/constants'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -15,11 +15,14 @@ export default defineNuxtConfig({
     '@vueuse/nuxt',
     'nanime',
     '@nuxtjs/mdc',
+    'nuxt-security',
   ],
 
   css: ['~/assets/css/main.css'],
 
   site: {
+    /** `NUXT_SITE_URL` replaces it in a deployed build. */
+    url: 'http://localhost:3000',
     name: 'Practice Language',
     description: 'Translate graded stories word by word with local-first progress.',
     defaultLocale: 'en',
@@ -35,7 +38,6 @@ export default defineNuxtConfig({
       ],
       script: [
         {
-          // Runs before the page is drawn, so nothing moves when effects are off.
           innerHTML:
             "if(localStorage.getItem('effects')==='false')document.documentElement.classList.add('no-effects')",
         },
@@ -49,21 +51,64 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     dictionary: {
-      /** Free Dictionary API, which serves Wiktionary as JSON. */
       apiUrl: 'https://freedictionaryapi.com/api/v1',
-      timeoutMs: secondsToMilliseconds(8),
-      /** Most meanings shown for each part of speech. */
+      timeoutMs: secondsToMilliseconds(5),
       maxDefinitions: 4,
+      cacheSeconds: secondsInWeek,
+    },
+    relay: {
+      maxFrameChars: 65_536,
+      maxTopicsPerPeer: 16,
     },
     public: {
-      /** WebSocket relay for device sync. Empty uses this server. */
+      /** WebSocket relay for device sync. Empty uses this server, which needs a host with WebSockets. */
       relayUrl: '',
     },
   },
 
   routeRules: {
-    '/api/dictionary/**': { cache: { maxAge: secondsInWeek } },
+    '/**': { prerender: true },
+    '/api/dictionary/**': {
+      security: {
+        rateLimiter: {
+          tokensPerInterval: 60,
+          interval: minutesToMilliseconds(1),
+          ipHeader: 'cf-connecting-ip',
+        },
+      },
+    },
   },
+
+  security: {
+    headers: {
+      contentSecurityPolicy: {
+        'default-src': ["'self'"],
+        'connect-src': ["'self'"],
+        'font-src': ["'self'"],
+        'script-src': ["'self'", "'nonce-{{nonce}}'"],
+        'style-src': ["'self'", "'unsafe-inline'"],
+        'worker-src': ["'self'", 'blob:'],
+      },
+      strictTransportSecurity: { maxAge: secondsInYear, includeSubdomains: false },
+    },
+    allowedMethodsRestricter: { methods: ['GET', 'HEAD'] },
+    rateLimiter: false,
+    xssValidator: false,
+    corsHandler: false,
+    removeLoggers: false,
+    ssg: { exportToPresets: false },
+  },
+
+  $development: {
+    security: {
+      headers: { contentSecurityPolicy: { 'upgrade-insecure-requests': false } },
+    },
+  },
+
+  aiReady: { zeroRuntimeMarkdown: true },
+  ogImage: { zeroRuntime: true },
+  sitemap: { zeroRuntime: true },
+  skewProtection: { enabled: false },
 
   mdc: {
     highlight: false,
@@ -72,7 +117,8 @@ export default defineNuxtConfig({
 
   icon: {
     mode: 'svg',
-    customCollections: [{ prefix: 'brand', dir: './design/logo' }],
+    customCollections: [{ prefix: 'brand', dir: './app/assets/icons' }],
+    clientBundle: { scan: true },
   },
 
   nanime: {
@@ -85,7 +131,11 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    preset: 'cloudflare-durable',
+    cloudflare: { deployConfig: true },
+    prerender: { routes: ['/404.html', '/robots.txt'] },
     serverAssets: [{ baseName: 'legal', dir: '../content/legal' }],
+    storage: { cache: { driver: 'lru-cache', max: 1000 } },
     experimental: {
       websocket: true,
     },

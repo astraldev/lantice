@@ -4,6 +4,7 @@
 .nuxt
 .nitro
 .cache
+.wrangler
 dist
 
 # Node dependencies
@@ -25,4 +26,5 @@ logs
 
 # Behavior test output
 test-results
+.unlighthouse
 playwright-report
