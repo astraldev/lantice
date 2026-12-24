@@ -13,6 +13,10 @@ interface TranslationSessionOptions {
   sentences: MaybeRefOrGetter<AlignedSentence[]>
   /** Accents must be typed exactly. @default false */
   strictAccents?: MaybeRefOrGetter<boolean>
+  /** Go to the next word on the last letter, without a space. @default false */
+  autoAdvance?: MaybeRefOrGetter<boolean>
+  /** Called when a sentence is done and another one follows. */
+  onSentenceFinished?: () => void
 }
 
 type SavedSession = Pick<
@@ -61,6 +65,12 @@ export function useTranslationSession(options: TranslationSessionOptions) {
 
   const activeSpelling = computed(() => reading.value?.spelling ?? '')
   const isWordComplete = computed(() => reading.value?.completed !== undefined)
+  /** The word was skipped and stays on show until the person moves on. */
+  const isRevealed = computed(
+    () =>
+      activeToken.value !== undefined &&
+      skippedKeys.value.includes(formatWordKey(sentenceIndex.value, activeToken.value.key)),
+  )
   const skippedWords = computed(() => {
     const keys = new Set(skippedKeys.value.map(readSourceKey))
     return sentences.value.flatMap((sentence) =>
@@ -87,13 +97,60 @@ export function useTranslationSession(options: TranslationSessionOptions) {
       sentenceIndex.value += 1
       wordIndex.value = 0
       typedRoute.value = undefined
+      options.onSentenceFinished?.()
     } else {
       isCompleted.value = true
     }
   }
 
+  /** Move on when the letters finish the word and nothing longer can follow. */
+  function advanceIfSettled() {
+    const isLastSentence = sentenceIndex.value === sentences.value.length - 1
+    const canAdvance = toValue(options.autoAdvance)
+      ? reading.value?.isSettled
+      : isLastSentence && reading.value?.endsSentence
+    if (canAdvance) {
+      advance()
+    }
+  }
+
+  /** The letter that `char` stands for after `input`, if any is accepted there. */
+  function findLetter(char: string, input: string) {
+    const strictAccents = toValue(options.strictAccents) ?? false
+    return activeRoute.value
+      .candidates(wordIndex.value, input)
+      .map((candidate) => candidate.text[input.length])
+      .find(
+        (letter) =>
+          letter !== undefined &&
+          doesCharMatch({ typed: char, expected: letter, strictAccents }),
+      )
+  }
+
+  /** Whether typing all of `text` would move on to the next word by itself. */
+  function wouldAdvance(text: string): boolean {
+    if (!toValue(options.autoAdvance) || !activeToken.value || isRevealed.value) {
+      return false
+    }
+    let input = ''
+    for (const char of text) {
+      const letter = findLetter(char, input)
+      if (!letter) {
+        return false
+      }
+      input += letter
+    }
+    return activeRoute.value.read(wordIndex.value, input).isSettled
+  }
+
   function typeChar(char: string) {
     if (!activeToken.value) {
+      return
+    }
+    if (isRevealed.value) {
+      if (char === ' ') {
+        advance()
+      }
       return
     }
     if (char === ' ') {
@@ -102,28 +159,22 @@ export function useTranslationSession(options: TranslationSessionOptions) {
       }
       return
     }
-    const nextLetters = (reading.value?.open ?? [])
-      .map((candidate) => candidate.text[currentInput.value.length])
-      .filter((letter) => letter !== undefined)
-    if (nextLetters.length === 0) {
+    const hasLettersLeft = reading.value?.open.some(
+      (candidate) => candidate.text.length > currentInput.value.length,
+    )
+    if (!hasLettersLeft) {
       return
     }
 
     totalTypedChars.value += 1
-    const strictAccents = toValue(options.strictAccents) ?? false
-    const expected = nextLetters.find((letter) =>
-      doesCharMatch({ typed: char, expected: letter, strictAccents }),
-    )
+    const expected = findLetter(char, currentInput.value)
     if (!expected) {
       typoFlash.start()
       return
     }
     correctChars.value += 1
     currentInput.value += expected
-    const isLastSentence = sentenceIndex.value === sentences.value.length - 1
-    if (isLastSentence && reading.value?.endsSentence) {
-      advance()
-    }
+    advanceIfSettled()
   }
 
   function backspace() {
@@ -132,19 +183,31 @@ export function useTranslationSession(options: TranslationSessionOptions) {
 
   /** Fill in the next letter. */
   function peek() {
+    if (isRevealed.value) {
+      return
+    }
     currentInput.value += activeSpelling.value[currentInput.value.length] ?? ''
+    if (toValue(options.autoAdvance)) {
+      advanceIfSettled()
+    }
   }
 
-  /** Give up on the word. The letters left count as missed, which lowers accuracy. */
+  /**
+   * Give up on the word and show it. The letters left count as missed, which lowers accuracy.
+   * Skipping again moves on.
+   */
   function skip() {
     const token = activeToken.value
     if (!token) {
       return
     }
+    if (isRevealed.value) {
+      advance()
+      return
+    }
     totalTypedChars.value += activeSpelling.value.length - currentInput.value.length
     skippedKeys.value = [...skippedKeys.value, formatWordKey(sentenceIndex.value, token.key)]
     currentInput.value = ''
-    advance()
   }
 
   /** Go to a saved position, or to the start when there is none that fits the story. */
@@ -178,9 +241,11 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     activeSpelling,
     resumeWordIndex,
     isWordComplete,
+    isRevealed,
     isCompleted,
     hasTypoFlash: typoFlash.isPending,
     typeChar,
+    wouldAdvance,
     backspace,
     peek,
     skip,

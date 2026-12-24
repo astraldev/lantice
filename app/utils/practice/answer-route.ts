@@ -36,6 +36,8 @@ export interface AnswerReading {
   spelling: string
   /** Way the letters already complete, if any. */
   completed?: AnswerCandidate
+  /** Whether the word is complete, with no longer spelling still open. */
+  isSettled: boolean
   /** Whether finishing here ends the sentence, with no longer spelling still open. */
   endsSentence: boolean
 }
@@ -87,11 +89,13 @@ export class AnswerRoute {
     const open = this.candidates(position, typed)
     const completed = open.find((candidate) => candidate.text === typed)
     const hasLonger = open.some((candidate) => candidate.text.length > typed.length)
+    const isSettled = completed !== undefined && !hasLonger
     return {
       open,
       spelling: open[0]?.text ?? '',
       completed,
-      endsSentence: Boolean(completed && !hasLonger && this.isLastWord(position, completed)),
+      isSettled,
+      endsSentence: isSettled && this.isLastWord(position, completed),
     }
   }
 

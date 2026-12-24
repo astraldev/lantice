@@ -96,7 +96,13 @@ async function send() {
           :is-selected="kind === item.id"
           @click="kind = item.id"
         >
-          {{ item.label }}
+          <span>{{ item.label }}</span>
+          <Icon
+            v-if="kind === item.id"
+            name="lucide:check"
+            class="size-5 shrink-0 text-(--accent)"
+            aria-hidden="true"
+          />
         </UiChoiceCard>
       </li>
     </ul>

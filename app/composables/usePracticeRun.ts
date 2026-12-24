@@ -1,3 +1,4 @@
+import { useMediaQuery } from '@vueuse/core'
 import { computed, onMounted, shallowRef, watch } from 'vue'
 import type { Ref } from 'vue'
 import type { PlayableStory } from '~~/shared/types/corpus'
@@ -11,8 +12,15 @@ import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
 import { useAccountStore } from '~/stores/profile/account'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 
+interface PracticeRunOptions {
+  /** Story to run. */
+  story: Readonly<Ref<PlayableStory | null>>
+  /** Called when a sentence is done and another one follows. */
+  onSentenceFinished: () => void
+}
+
 /** Run a story from first keystroke to summary, saving and resuming progress on this device. */
-export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
+export function usePracticeRun({ story, onSentenceFinished }: PracticeRunOptions) {
   const accountStore = useAccountStore()
   const historyStore = usePracticeHistoryStore()
   const skippedWordsStore = useSkippedWordsStore()
@@ -21,6 +29,8 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
   const session = useTranslationSession({
     sentences: () => story.value?.sentences ?? [],
     strictAccents: () => accountStore.preferences.strictAccents,
+    autoAdvance: useMediaQuery('(pointer: coarse)'),
+    onSentenceFinished,
   })
   const timer = useSessionTimer({
     isCompleted: () => session.isCompleted,
@@ -96,6 +106,9 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
     }
     timer.start()
     session.skip()
+    if (!session.isRevealed) {
+      return
+    }
     const { language } = story.value.typed
     const key = session.skippedKeys.at(-1)
     const skipped = key && session.skippedWords.find((item) => item.key === readSourceKey(key))
@@ -113,9 +126,15 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
 
   // Progress is saved after every word, and when a pause may be the end of the visit.
   watch(
-    () => [session.sentenceIndex, session.wordIndex, session.isCompleted, timer.isPaused],
-    ([sentence, word, completed, paused]) => {
-      if (isReady.value && (sentence || word || completed || paused)) {
+    () => [
+      session.sentenceIndex,
+      session.wordIndex,
+      session.isRevealed,
+      session.isCompleted,
+      timer.isPaused,
+    ],
+    (progress) => {
+      if (isReady.value && progress.some(Boolean)) {
         void save()
       }
     },

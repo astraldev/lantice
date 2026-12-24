@@ -2,6 +2,7 @@ import { useResizeObserver } from '@vueuse/core'
 import { computed, nextTick, watch } from 'vue'
 import type { ShallowRef } from 'vue'
 
+import { animate, stagger } from '#nanime/utils'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { useEffectsStore } from '~/stores/profile/effects'
 
@@ -14,10 +15,13 @@ interface TileMotionOptions {
   session: () => TranslationSession
 }
 
-/** Keep the word being typed in view, and slide the boxes when an alternative changes them. */
+/**
+ * Keep the word being typed in view, slide the boxes when an alternative changes them, and bring in
+ * the boxes of a new sentence one after another.
+ */
 export function useTileMotion(options: TileMotionOptions) {
   const effects = useEffectsStore()
-  const { tileMorph } = useAppConfig().typing
+  const { tileMorph, tileEntrance } = useAppConfig().typing
 
   const tileLayout = useAnimeLayout(options.tiles, {
     children: '[data-layout-id]',
@@ -65,13 +69,30 @@ export function useTileMotion(options: TileMotionOptions) {
     await revealActiveTile()
   }
 
+  async function enterTiles() {
+    if (effects.isReduced) {
+      return
+    }
+    await nextTick()
+    const boxes = [...(options.tiles.value?.children ?? [])]
+    if (boxes.length === 0) {
+      return
+    }
+    animate(boxes, {
+      opacity: { from: 0, to: 1 },
+      y: { from: tileEntrance.rise, to: 0 },
+      duration: tileEntrance.durationMs,
+      delay: stagger(tileEntrance.staggerMs),
+      ease: 'out(3)',
+      onComplete: (animation) => animation.revert(),
+    })
+  }
+
   watch([sentenceIndex, wordIndex], revealActiveTile)
   // Compared by sentence and not by position, since a new sentence can take the old one's position.
-  watch([sentence, activeTokens, alternativeSpelling], ([current], [previous]) => {
-    if (current === previous) {
-      return morphTiles()
-    }
-  })
+  watch([sentence, activeTokens, alternativeSpelling], ([current], [previous]) =>
+    current === previous ? morphTiles() : enterTiles(),
+  )
 
   useResizeObserver(options.frame, revealActiveTile)
 }

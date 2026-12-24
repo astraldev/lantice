@@ -4,6 +4,7 @@ import { expect, test } from '../support/behavior-test'
 const WORD_PREVIEW_COUNT = 24
 
 test('an unfinished story can be continued from the profile', async ({ app }) => {
+  await app.pickLevel('A0')
   const story = await app.startStory('fr', 'A0')
   await app.typeWords(listWords(story, 0))
   await expect(app.view('sentence-position')).toContainText('2 /')
@@ -14,6 +15,20 @@ test('an unfinished story can be continued from the profile', async ({ app }) =>
   await app.action('continue-reading').click()
 
   await expect(app.view('sentence-position')).toContainText('2 /')
+})
+
+test('continuing after a change of level does not go back to the old one', async ({ app }) => {
+  await app.pickLevel('A0')
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listWords(story, 0))
+  await expect(app.view('sentence-position')).toContainText('2 /')
+  await app.pickLevel('A1')
+  const [harderStory] = await app.listStories('fr', 'A1')
+
+  await app.open('/profile')
+  await app.action('continue-reading').click()
+
+  await expect(app.action('pick-story', harderStory?.id)).toBeVisible()
 })
 
 test('a recent story opens the same story', async ({ app }) => {
@@ -29,9 +44,7 @@ test('a recent story opens the same story', async ({ app }) => {
 
 test('a long list of skipped words opens in full on request', async ({ app }) => {
   await app.startStory('fr', 'A1', -1)
-  for (let count = 0; count < WORD_PREVIEW_COUNT * 2; count += 1) {
-    await app.action('type-word').press('Tab')
-  }
+  await app.skipWords(WORD_PREVIEW_COUNT * 2)
   await app.open('/profile')
   await expect(app.action('open-skipped-word')).toHaveCount(WORD_PREVIEW_COUNT)
 

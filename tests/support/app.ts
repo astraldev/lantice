@@ -72,6 +72,12 @@ export class App {
     return response.json()
   }
 
+  /** Change the level of the saved course. */
+  async pickLevel(level: CefrLevel) {
+    await this.open('/onboarding?step=3')
+    await this.action('pick-level', level).click()
+  }
+
   /** Open a story of a level, the easiest unless `position` says otherwise. */
   async startStory(language: LanguageCode, level: CefrLevel, position = 0): Promise<Story> {
     const item = (await this.listStories(language, level)).at(position)
@@ -92,6 +98,13 @@ export class App {
   async typeWords(words: string[]) {
     for (const word of words) {
       await this.type(`${word} `)
+    }
+  }
+
+  /** Skip words with the keyboard: once to show each word, and once to move on. */
+  async skipWords(count: number) {
+    for (let press = 0; press < count * 2; press += 1) {
+      await this.action('type-word').press('Tab')
     }
   }
 

@@ -57,6 +57,7 @@ useTileMotion({ frame: frameRef, tiles: tilesRef, session: () => props.session }
 const typing = useTypingInput({
   input: inputRef,
   readText: () => props.session.currentInput,
+  finishesWord: props.session.wouldAdvance,
   onType: (char) => emit('typed', char),
   onErase: props.session.backspace,
   onLoneAlt: () => emit('peeked'),
@@ -99,14 +100,13 @@ const tiles = computed(() => {
 
 const shownRange = computed(() => {
   const { session } = props
-  const length = tiles.value.length
   if (session.isCompleted) {
-    return { start: 0, end: length }
+    return { start: 0, end: tiles.value.length }
   }
   const showsEarlier = earlierSentence.value === session.sentenceIndex
   return readWordWindow({
     active: session.wordIndex,
-    length,
+    words: session.activeTokens.map((token) => token.text),
     showsEarlier,
     window: appConfig.typing.wordWindow,
   })

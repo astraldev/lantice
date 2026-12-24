@@ -92,7 +92,7 @@ test('a skipped word lowers accuracy and is kept in the profile with its meaning
   const words = listAllWords(story)
   const skipped = words[0] ?? ''
 
-  await app.action('type-word').press('Tab')
+  await app.skipWords(1)
   await app.typeWords(words.slice(1))
 
   await expect(app.view('story-summary')).toBeVisible()
@@ -172,13 +172,53 @@ test('the letter button gives away one letter at a time', async ({ app }) => {
   await expect(app.words('completed')).toHaveCount(1)
 })
 
-test('the skip button moves on to the next word', async ({ app }) => {
-  await app.startStory('fr', 'A0')
+test('a skipped word stays on show until the person moves on', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  const [word = ''] = listWords(story, 0)
 
   await app.action('skip-word').click()
 
-  await expect(app.words('skipped')).toHaveCount(1)
+  await expect(app.words('skipped')).toContainText(word)
+  await expect(app.words('active')).toHaveCount(0)
+  await expect(app.action('show-letter')).toBeDisabled()
+  await app.page.reload()
+  await app.action('next-word').click()
+
+  await expect(app.words('active')).toHaveCount(1)
   await expect(app.action('type-word')).toBeFocused()
+})
+
+test.describe('on a touch screen', () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: SHORT_PHONE })
+
+  test('a story can be typed without a space between words', async ({ app }) => {
+    const story = await app.startStory('fr', 'A0')
+
+    for (const word of listAllWords(story)) {
+      await app.type(word)
+    }
+
+    await expect(app.view('story-summary')).toBeVisible()
+    expect(await app.readStat('accuracy')).toEqual([100])
+  })
+
+  test('a word that the keyboard is still composing moves on when it is finished', async ({
+    app,
+  }) => {
+    const story = await app.startStory('fr', 'A0')
+    const keyboard = await app.page.context().newCDPSession(app.page)
+
+    const [word = ''] = listWords(story, 0)
+    for (let length = 1; length <= word.length; length += 1) {
+      await keyboard.send('Input.imeSetComposition', {
+        text: word.slice(0, length),
+        selectionStart: length,
+        selectionEnd: length,
+      })
+    }
+
+    await expect(app.words('completed')).toHaveText(word)
+  })
 })
 
 test('a finished word opens its meaning without losing the place', async ({ app }) => {
@@ -232,9 +272,7 @@ test('a finished story can be played again from the start', async ({ app }) => {
 
 test('the last story of a level leads to the choice of a new one', async ({ app }) => {
   const story = await app.startStory('fr', 'A0', -1)
-  for (const _ of listAllWords(story)) {
-    await app.action('type-word').press('Tab')
-  }
+  await app.skipWords(listAllWords(story).length)
 
   await app.action('pick-new-level').click()
 
@@ -289,6 +327,7 @@ test('the story stays in view while typing a word far down a long sentence', asy
   for (let index = 0; index < words.length - 1; index += 1) {
     // A tap does not scroll the page first, as Playwright's click does to centre its target.
     await app.action('skip-word').dispatchEvent('click')
+    await app.action('next-word').dispatchEvent('click')
   }
   await app.type(last?.charAt(0) ?? '')
 
@@ -300,10 +339,10 @@ test('a long sentence shows only the words around the one being typed', async ({
   const story = await startLongestStory(app, { language: 'no', level: 'B2' })
   expect(listWords(story, 0).length).toBeGreaterThan(10)
 
-  await app.action('skip-word').click()
-  await app.action('skip-word').click()
+  await app.skipWords(6)
 
   await expect(app.view('word')).toHaveCount(4)
+  await expect(app.action('show-earlier')).toBeVisible()
   await expect(app.view('words-left')).toBeVisible()
 })
 
@@ -314,9 +353,7 @@ test('the footer is out of the way while typing on a phone, and back after', asy
   const story = await app.startStory('fr', 'A0')
 
   await expect(app.view('site-footer')).toBeHidden()
-  for (const _ of listAllWords(story)) {
-    await app.action('type-word').press('Tab')
-  }
+  await app.skipWords(listAllWords(story).length)
 
   await expect(app.view('site-footer')).toBeVisible()
 })
@@ -324,9 +361,7 @@ test('the footer is out of the way while typing on a phone, and back after', asy
 test('a finished story on a short phone is not drawn under the footer', async ({ app }) => {
   await app.page.setViewportSize(SHORT_PHONE)
   const story = await app.startStory('fr', 'A0')
-  for (const _ of listAllWords(story)) {
-    await app.action('type-word').press('Tab')
-  }
+  await app.skipWords(listAllWords(story).length)
   await expect(app.view('story-summary')).toBeVisible()
 
   const summaryBottom = await app

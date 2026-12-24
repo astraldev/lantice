@@ -2,12 +2,16 @@ import { ref, shallowRef, watch } from 'vue'
 import type { ShallowRef } from 'vue'
 
 const SAFARI_COMPOSITION_KEY_CODE = 229
+/** Japanese text is converted while it is composed, so it is not final before the keyboard says so. */
+const CONVERTED_TEXT = /[\p{scx=Hira}\p{scx=Kana}\p{scx=Han}]/u
 
 interface TypingInputOptions {
   /** Field that receives the keys. */
   input: Readonly<ShallowRef<HTMLInputElement | null>>
   /** Letters accepted so far in the current word, which the field always holds. */
   readText: () => string
+  /** Whether composed text finishes the word, so it is taken without waiting for the keyboard. */
+  finishesWord: (text: string) => boolean
   /** Called with each typed character. */
   onType: (char: string) => void
   /** Called for each character that was deleted. */
@@ -63,7 +67,11 @@ export function useTypingInput(options: TypingInputOptions) {
   }
 
   function onInput() {
-    if (!isComposing.value) {
+    const text = options.input.value?.value ?? ''
+    // Android composes every word, and would otherwise hand it over only after a space.
+    if (isComposing.value && !CONVERTED_TEXT.test(text) && options.finishesWord(text)) {
+      onCompositionEnd()
+    } else if (!isComposing.value) {
       applyFieldChange()
     }
   }

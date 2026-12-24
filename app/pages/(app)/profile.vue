@@ -52,7 +52,13 @@ const shareMeta = computed(() => {
 })
 
 const continuePath = computed(() => {
-  const latest = sessions.value.find((item) => item.language === courseStore.language.code)
+  const { language, level, direction } = courseStore.course
+  const latest = sessions.value.find(
+    (item) =>
+      item.language === language &&
+      item.level === level &&
+      (item.direction ?? 'from-english') === direction,
+  )
   if (!latest || latest.completed) {
     return '/practice'
   }

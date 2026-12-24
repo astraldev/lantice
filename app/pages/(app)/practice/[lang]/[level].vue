@@ -3,6 +3,7 @@ import { defaultWindow, useEventListener } from '@vueuse/core'
 import { computed, nextTick, shallowRef, useTemplateRef, watch } from 'vue'
 import { CEFR_LEVELS, ENGLISH } from '~~/shared/data/languages'
 
+import { useConfetti } from '~/composables/useConfetti'
 import { useStory } from '~/composables/useCorpus'
 import { useDictionary } from '~/composables/useDictionary'
 import { usePageQuery } from '~/composables/usePageQuery'
@@ -48,7 +49,12 @@ const { stories, details, story, hasFailed } = useStory({
   storyId: () => readQuery('story'),
 })
 
-const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun(story)
+const { celebrate } = useConfetti(useTemplateRef('lesson'))
+const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun({
+  story,
+  onSentenceFinished: () =>
+    void celebrate({ particleCount: 12, spread: 55, startVelocity: 16 }),
+})
 useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], measureKeyboard)
 
 const canvasRef = useTemplateRef('canvas')
@@ -95,6 +101,12 @@ const reportPlace = computed(() => ({
   expected: session.activeTokens[session.wordIndex]?.text ?? '',
   typed: session.currentInput,
 }))
+
+const skipButton = computed(() =>
+  session.isRevealed
+    ? ({ action: 'next-word', label: 'Next word', variant: 'primary' } as const)
+    : ({ action: 'skip-word', label: 'Skip word', variant: 'secondary' } as const),
+)
 
 const isKeyboardOpen = computed(() => isTyping.value && keyboardInset.value > 0)
 const pageStyle = computed(() => ({ '--keyboard-inset': `${keyboardInset.value}px` }))
@@ -204,6 +216,7 @@ usePageSeo({
 
       <template v-else>
         <div
+          ref="lesson"
           class="my-auto flex flex-col gap-8 pb-8 compact:my-0 compact:min-h-0 compact:flex-1 compact:justify-center compact:gap-3 compact:pb-0"
         >
           <PracticeSourceStoryPane
@@ -227,7 +240,7 @@ usePageSeo({
 
         <div
           data-view="typing-tools"
-          class="sticky bottom-3 z-10 flex shrink-0 flex-col gap-2 panel border border-(--border-subtle) p-2 text-sm shadow-lg sm:text-base compact:mt-3"
+          class="sticky bottom-3 z-10 flex shrink-0 flex-col gap-2 text-sm max-sm:panel max-sm:border max-sm:border-(--border-subtle) max-sm:p-2 max-sm:shadow-lg sm:text-base compact:mt-3"
         >
           <PracticeAccentBar
             v-if="showsAccentBar"
@@ -235,26 +248,28 @@ usePageSeo({
             :label="`${languageName} special characters`"
             @inserted="insertAccent"
           />
-          <div class="flex justify-between gap-2">
+          <div class="flex gap-2">
             <UiButton
-              data-action="skip-word"
+              :data-action="skipButton.action"
+              :variant="skipButton.variant"
               button-class="flex-1 whitespace-nowrap max-sm:px-3 sm:flex-none"
               @mousedown.prevent
               @click="skip"
             >
-              <span>Skip word</span>
+              <span>{{ skipButton.label }}</span>
               <UiKeyHint name="Tab" />
             </UiButton>
-            <PracticeReportDialog v-model:open="isReporting" :place="reportPlace" />
             <UiButton
               data-action="show-letter"
-              button-class="flex-1 whitespace-nowrap max-sm:px-3 sm:flex-none"
+              :disabled="session.isRevealed"
+              button-class="flex-1 whitespace-nowrap max-sm:order-1 max-sm:px-3 sm:mr-auto sm:flex-none"
               @mousedown.prevent
               @click="peek"
             >
               <span>Show letter</span>
               <UiKeyHint name="Alt" />
             </UiButton>
+            <PracticeReportDialog v-model:open="isReporting" :place="reportPlace" />
           </div>
         </div>
       </template>

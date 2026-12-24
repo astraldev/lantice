@@ -55,6 +55,22 @@ describe('useTranslationSession', () => {
     expect(session).toMatchObject({ correctChars: 3, totalTypedChars: 5 })
   })
 
+  it('keeps a skipped word on show until a space', () => {
+    const session = useTranslationSession({ sentences })
+    session.skip()
+    typeText(session, 'un')
+    session.peek()
+    expect(session).toMatchObject({ wordIndex: 0, currentInput: '', isRevealed: true })
+    typeText(session, ' ')
+    expect(session).toMatchObject({ wordIndex: 1, isRevealed: false, totalTypedChars: 2 })
+  })
+
+  it('moves on without a space when asked to, and ignores a space typed anyway', () => {
+    const session = useTranslationSession({ sentences, autoAdvance: true })
+    typeText(session, 'un ete')
+    expect(session).toMatchObject({ sentenceIndex: 1, correctChars: 5, totalTypedChars: 5 })
+  })
+
   it('returns to a saved place, and to the start when the place no longer exists', () => {
     const session = useTranslationSession({ sentences })
     expect(session.restore({ sentenceIndex: 1, wordIndex: 0, skippedKeys: ['0:1'] })).toBe(
@@ -85,6 +101,7 @@ describe('useTranslationSession', () => {
     expect(session.activeTokens.map((token) => token.text)).toEqual(['A', 'hot', 'summer'])
     expect(session).toMatchObject({ wordIndex: 1, resumeWordIndex: 0 })
     session.skip()
+    session.skip()
     expect(session).toMatchObject({ wordIndex: 2, resumeWordIndex: 1 })
     expect(session.skippedKeys).toEqual(['0:0.1'])
     expect(session.skippedWords.map((skipped) => skipped.word)).toEqual(['One'])
@@ -92,8 +109,9 @@ describe('useTranslationSession', () => {
     expect(session.isCompleted).toBe(true)
   })
 
-  it('waits on the last word while a longer spelling still fits', () => {
+  it.each([false, true])('waits while a longer spelling still fits', (autoAdvance) => {
     const session = useTranslationSession({
+      autoAdvance,
       sentences: [
         {
           index: 0,

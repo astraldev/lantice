@@ -37,10 +37,14 @@ rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md)
 
 ## Typing screen
 
-- The tools sit in a `panel` bar that is `sticky` at the bottom.
+- The tools are `sticky` at the bottom. On phones they sit in a `panel` bar. On desktop they have no
+  background, with Skip word and Show letter on the left and the report button on the right.
 - With little height, such as a phone with its keyboard open, everything fits the screen and the page
   never scrolls. The `compact` variant in `main.css` holds these rules.
-- Nothing jumps. Tiles slide and resize, and a new tile appears without an animation of its own.
+- Nothing jumps. Tiles slide and resize, and a new tile appears without an animation of its own. Only
+  a new sentence brings its tiles in one after another.
+- A finished sentence gets a very small burst of confetti. The big one is for a finished story.
+- Earlier words fold behind "See previous" only when the sentence takes a lot of room.
 - On phones the page fits the screen and the footer hides only while a story is being typed. The
   summary after it scrolls like any page.
 - Every control in the tools bar is a `raised` button, an icon one too.

@@ -114,6 +114,6 @@ function handlePick() {
     <span v-if="showsSlot" data-view="word-length" :class="slotClass" aria-hidden="true" />
     <span v-if="trailingPunct" class="whitespace-pre">{{ trailingPunct }}</span>
     <span v-if="state === 'skipped'" class="sr-only">(skipped)</span>
-    <UiKeyHint v-if="showsSpaceHint" name="Space" lang="en" class="ml-2" />
+    <UiKeyHint v-if="showsSpaceHint" name="Space" is-on-touch lang="en" class="ml-2" />
   </component>
 </template>

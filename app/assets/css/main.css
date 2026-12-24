@@ -110,10 +110,15 @@ body {
 @utility panel {
   --surface-subtle: light-dark(var(--gray-3), var(--gray-5));
   --border-subtle: light-dark(var(--gray-5), var(--gray-6));
+  --accent-soft: light-dark(
+    oklch(92% 0.045 var(--accent-hue)),
+    oklch(35% 0.009 var(--dark-hue))
+  );
   border-radius: 1.5rem;
   background-color: light-dark(var(--gray-1), var(--gray-3));
 
   @media (forced-colors: active) {
+    --accent-soft: Canvas;
     border: 1px solid CanvasText;
   }
 }

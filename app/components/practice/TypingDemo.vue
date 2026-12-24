@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useCycleList, useTimeoutFn } from '@vueuse/core'
+import { useCycleList, useMediaQuery, useTimeoutFn } from '@vueuse/core'
 import { storeToRefs } from 'pinia'
 import { computed, useTemplateRef, watch } from 'vue'
 import { DEMO_PHRASES } from '~~/shared/data/demo-phrases'
@@ -29,7 +29,10 @@ const sentence = computed(() => {
     tokens: targetText.split(' ').map((text, index) => ({ index, text })),
   }
 })
-const session = useTranslationSession({ sentences: () => [sentence.value] })
+const session = useTranslationSession({
+  sentences: () => [sentence.value],
+  autoAdvance: useMediaQuery('(pointer: coarse)'),
+})
 
 const nextPhrase = useTimeoutFn(
   () => {
