@@ -35,7 +35,7 @@ function handleSelect(id: string) {
   <p v-if="error" role="alert">
     Stories did not load. Check your connection and reload the page.
   </p>
-  <ul v-else class="grid min-h-60 content-start gap-3 sm:grid-cols-2 sm:gap-4">
+  <ul v-else class="grid min-h-60 stagger content-start gap-3 sm:grid-cols-2 sm:gap-4">
     <li v-for="item in items" :key="item.id">
       <UiChoiceCard
         data-action="pick-first-story"

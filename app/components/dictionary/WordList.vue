@@ -2,7 +2,7 @@
 import { cva } from 'class-variance-authority'
 import { computed } from 'vue'
 
-const wordVariants = cva('min-h-11 w-full rounded-xl px-3 text-start transition-colors', {
+const wordVariants = cva('min-h-11 w-full press rounded-xl px-3 text-start transition', {
   variants: {
     selected: {
       true: 'bg-(--accent-soft) text-(--accent)',

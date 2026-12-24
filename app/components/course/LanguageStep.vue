@@ -17,7 +17,7 @@ function pick(code: LanguageCode) {
 </script>
 
 <template>
-  <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+  <ul class="grid stagger gap-3 sm:grid-cols-2 lg:grid-cols-3">
     <li v-for="item in SUPPORTED_LANGUAGES" :key="item.code">
       <UiChoiceCard
         data-action="pick-language"

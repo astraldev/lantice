@@ -16,7 +16,7 @@ const buttonVariants = cva(
         secondary:
           'raised border border-(--border-subtle) bg-(--surface-subtle) px-5 text-(--ink-primary) hover:border-(--border-strong)',
         ghost: 'px-3 text-[0.9375rem] text-(--ink-secondary) hover:text-(--ink-primary)',
-        icon: 'min-h-9 min-w-9 rounded-full text-(--ink-muted) hover:bg-(--hover-tint) hover:text-(--ink-primary) pointer-coarse:min-h-11 pointer-coarse:min-w-11',
+        icon: 'min-h-9 min-w-9 press rounded-full text-(--ink-muted) hover:bg-(--hover-tint) hover:text-(--ink-primary) pointer-coarse:min-h-11 pointer-coarse:min-w-11',
         danger:
           'raised border border-(--border-subtle) bg-(--surface-subtle) px-5 text-(--error) hover:border-(--error)',
       },

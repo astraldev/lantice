@@ -2,7 +2,7 @@
 import { cva } from 'class-variance-authority'
 import { computed } from 'vue'
 
-const cardVariants = cva('flex size-full gap-4 rounded-2xl transition-colors', {
+const cardVariants = cva('flex size-full press gap-4 rounded-2xl transition', {
   variants: {
     layout: {
       stacked: 'flex-col items-center justify-center px-3 py-7 text-center',

@@ -5,7 +5,7 @@ import { ENGLISH } from '~~/shared/data/languages'
 import { useDictionary } from '~/composables/useDictionary'
 
 const CHIP_CLASS =
-  'flex min-h-11 items-center gap-2 rounded-2xl border border-transparent bg-(--accent-soft) px-3 transition-colors hover:border-(--accent)'
+  'flex min-h-11 press items-center gap-2 rounded-2xl border border-transparent bg-(--accent-soft) px-3 transition hover:border-(--accent)'
 
 interface SkippedWord {
   /** Word that was skipped. */

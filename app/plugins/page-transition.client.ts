@@ -3,11 +3,6 @@ import type { TransitionProps } from 'vue'
 import { animate, stagger } from '#nanime/utils'
 import { useEffectsStore } from '~/stores/profile/effects'
 
-const LEAVE_DURATION_MS = 110
-const ENTER_DURATION_MS = 420
-const ENTER_STAGGER_MS = 55
-const ENTER_OFFSET_PX = 18
-
 /** The old page fades out, then the parts of the new one rise into place one after another. */
 const pageTransition: TransitionProps = {
   mode: 'out-in',
@@ -19,7 +14,7 @@ const pageTransition: TransitionProps = {
     }
     animate(page, {
       opacity: 0,
-      duration: LEAVE_DURATION_MS,
+      duration: 110,
       ease: 'out(2)',
       onComplete: done,
     })
@@ -29,11 +24,15 @@ const pageTransition: TransitionProps = {
       done()
       return
     }
-    animate(page.children, {
+    // A list marked `data-stagger` enters item by item.
+    const parts = [...page.children].flatMap((part) =>
+      part.hasAttribute('data-stagger') ? [...part.children] : part,
+    )
+    animate(parts, {
       opacity: { from: 0 },
-      y: { from: ENTER_OFFSET_PX },
-      duration: ENTER_DURATION_MS,
-      delay: stagger(ENTER_STAGGER_MS),
+      y: { from: 18 },
+      duration: 420,
+      delay: stagger(55),
       ease: 'out(3)',
       onComplete(animation) {
         // A leftover transform would keep `position: sticky` and dialogs from working inside.

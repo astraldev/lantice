@@ -31,7 +31,7 @@ const switchId = useId()
       class="inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 border-(--border-strong) bg-(--border-strong) transition-colors data-[state=checked]:border-(--accent-fill) data-[state=checked]:bg-(--accent-fill)"
     >
       <SwitchThumb
-        class="block size-6 translate-x-0.5 rounded-full bg-white shadow transition-transform data-[state=checked]:translate-x-6"
+        class="block size-6 translate-x-0.5 rounded-full bg-white shadow transition-transform duration-200 ease-overshoot data-[state=checked]:translate-x-6"
       />
     </SwitchRoot>
   </div>

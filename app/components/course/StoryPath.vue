@@ -9,13 +9,13 @@ import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 
 const nodeVariants = cva(
-  'flex size-16 shrink-0 items-center justify-center rounded-full text-xl font-medium tabular-nums transition-colors',
+  'flex size-16 shrink-0 items-center justify-center rounded-full text-xl font-medium tabular-nums transition',
   {
     variants: {
       state: {
         selected: 'bg-(--accent-soft) text-(--accent)',
         finished: 'bg-(--correct-soft) text-(--correct)',
-        open: 'bg-(--surface-subtle) text-(--ink-secondary)',
+        open: 'bg-(--surface-subtle) text-(--ink-secondary) group-hover:bg-(--border-subtle)',
       },
     },
   },
@@ -102,19 +102,16 @@ function pick(id: string) {
     </p>
 
     <div class="min-h-dvh">
-      <div
-        v-if="hasStories"
-        class="grid animate-appear items-start gap-10 md:grid-cols-2 lg:gap-16"
-      >
+      <div v-if="hasStories" class="grid items-start gap-10 md:grid-cols-2 lg:gap-16">
         <CourseStoryPreview
           v-if="selected"
           :story="selected"
           :direction="course.direction"
           :session="selectedSession"
-          class="md:sticky md:top-8 md:order-2"
+          class="animate-appear md:sticky md:top-8 md:order-2"
         />
 
-        <ol aria-label="Stories" class="flex flex-col gap-5">
+        <ol aria-label="Stories" class="flex stagger flex-col gap-5">
           <li v-for="node in nodes" :key="node.id" :class="node.offsetClass">
             <button
               data-action="pick-story"
@@ -122,7 +119,7 @@ function pick(id: string) {
               :data-finished="node.isDone || undefined"
               type="button"
               :aria-pressed="node.isSelected"
-              class="flex w-full items-center gap-4 rounded-full text-left"
+              class="group flex w-full press items-center gap-4 rounded-full text-left transition"
               @click="pick(node.id)"
             >
               <span :class="node.nodeClass">

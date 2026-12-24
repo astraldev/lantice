@@ -55,7 +55,7 @@ const progressText = computed(() => {
       has-backdrop
       figure-class="-mt-8 -mb-4 max-w-96 max-md:hidden"
     />
-    <div class="flex flex-col gap-1">
+    <div :key="story.id" class="flex animate-appear flex-col gap-1">
       <h2
         class="text-2xl font-semibold tracking-tight text-balance sm:text-3xl"
         :lang="story.language"

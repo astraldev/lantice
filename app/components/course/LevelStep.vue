@@ -25,7 +25,7 @@ function pick(level: CefrLevel) {
 </script>
 
 <template>
-  <ul class="flex flex-col gap-3">
+  <ul class="flex stagger flex-col gap-3">
     <li v-for="item in levels" :key="item.code">
       <UiChoiceCard
         data-action="pick-level"

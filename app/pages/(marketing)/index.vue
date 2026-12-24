@@ -61,7 +61,7 @@ useSeoMeta({
       </div>
     </section>
 
-    <ol aria-label="How it works" class="grid gap-8 sm:grid-cols-3">
+    <ol data-stagger aria-label="How it works" class="grid gap-8 sm:grid-cols-3">
       <li v-for="step in STEPS" :key="step.title" class="flex flex-col gap-2">
         <Icon :name="step.icon" class="size-7 text-(--accent)" aria-hidden="true" />
         <h2 class="text-xl font-semibold tracking-tight">{{ step.title }}</h2>

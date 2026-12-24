@@ -4,8 +4,6 @@ import type { ShallowRef } from 'vue'
 import { animate } from '#nanime/utils'
 import { useEffectsStore } from '~/stores/profile/effects'
 
-const DURATION_MS = 280
-
 /** Grow or shrink the parent of `content` smoothly whenever the content changes height. */
 export function useAnimatedHeight(content: Readonly<ShallowRef<HTMLElement | null>>) {
   const effects = useEffectsStore()
@@ -27,7 +25,7 @@ export function useAnimatedHeight(content: Readonly<ShallowRef<HTMLElement | nul
     frame.style.overflow = 'hidden'
     animate(frame, {
       height,
-      duration: DURATION_MS,
+      duration: 280,
       ease: 'out(3)',
       onComplete() {
         frame.style.overflow = ''

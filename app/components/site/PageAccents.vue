@@ -4,9 +4,6 @@ import { useTemplateRef, watch } from 'vue'
 import { animate, stagger } from '#nanime/utils'
 import { useEffectsStore } from '~/stores/profile/effects'
 
-const WIGGLE_DURATION_MS = 700
-const WIGGLE_STAGGER_MS = 50
-
 const route = useRoute()
 const effects = useEffectsStore()
 const layerRef = useTemplateRef('layer')
@@ -18,8 +15,8 @@ function wiggle() {
   animate(layerRef.value.children, {
     rotate: [0, 14, -10, 0],
     scale: [1, 1.12, 1],
-    duration: WIGGLE_DURATION_MS,
-    delay: stagger(WIGGLE_STAGGER_MS),
+    duration: 700,
+    delay: stagger(50),
     ease: 'inOut(2)',
   })
 }

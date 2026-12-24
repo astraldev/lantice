@@ -34,13 +34,13 @@ useSeoMeta({
   <div class="flex flex-1 flex-col gap-8">
     <SitePageHeader title="Languages" />
 
-    <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <ul data-stagger class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       <li v-for="item in languages" :key="item.language.code">
         <NuxtLink
           data-action="pick-language"
           :data-value="item.language.code"
           to="/onboarding?step=3"
-          class="block h-full overflow-hidden rounded-2xl bg-(--surface-subtle) transition-colors hover:bg-(--border-subtle)"
+          class="block h-full press overflow-hidden rounded-2xl bg-(--surface-subtle) transition hover:bg-(--border-subtle)"
           @click="pick(item.language.code)"
         >
           <CourseLanguageCardFace

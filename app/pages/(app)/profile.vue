@@ -86,7 +86,7 @@ useSeoMeta({
         <ProfileStoryList
           v-else-if="recentSessions.length > 0"
           :sessions="recentSessions"
-          class="animate-appear"
+          class="stagger"
         />
         <p v-else class="animate-appear text-(--ink-secondary)">
           Stories you open show up here.
