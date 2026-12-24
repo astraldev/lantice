@@ -52,6 +52,7 @@ const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun(st
 useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], measureKeyboard)
 
 const canvasRef = useTemplateRef('canvas')
+const isReporting = shallowRef(false)
 /** Height that an iPhone keyboard covers. Other phones shorten the page instead. */
 const keyboardInset = shallowRef(0)
 
@@ -85,6 +86,15 @@ const progressPercent = computed(() => {
 const canPause = computed(() => story.value !== null && !session.isCompleted)
 /** A story is open and not finished. Only then does the page fit the screen of a phone. */
 const isTyping = computed(() => canPause.value && !hasFailed.value)
+
+const reportPlace = computed(() => ({
+  storyId: story.value?.id ?? '',
+  direction: direction.value,
+  sentence: session.sentenceIndex,
+  word: session.resumeWordIndex,
+  expected: session.activeTokens[session.wordIndex]?.text ?? '',
+  typed: session.currentInput,
+}))
 
 const isKeyboardOpen = computed(() => isTyping.value && keyboardInset.value > 0)
 const pageStyle = computed(() => ({ '--keyboard-inset': `${keyboardInset.value}px` }))
@@ -128,11 +138,11 @@ function insertAccent(char: string) {
   canvasRef.value?.focusInput()
 }
 
-watch([isReady, () => session.isCompleted, dictionary.isOpen], async () => {
+watch([isReady, () => session.isCompleted, dictionary.isOpen, isReporting], async () => {
   await nextTick()
   if (session.isCompleted) {
     window.scrollTo({ top: 0 })
-  } else if (isReady.value && !dictionary.isOpen.value) {
+  } else if (isReady.value && !dictionary.isOpen.value && !isReporting.value) {
     canvasRef.value?.focusInput()
   }
 })
@@ -228,16 +238,17 @@ usePageSeo({
           <div class="flex justify-between gap-2">
             <UiButton
               data-action="skip-word"
-              button-class="flex-1"
+              button-class="flex-1 whitespace-nowrap max-sm:px-3 sm:flex-none"
               @mousedown.prevent
               @click="skip"
             >
               <span>Skip word</span>
               <UiKeyHint name="Tab" />
             </UiButton>
+            <PracticeReportDialog v-model:open="isReporting" :place="reportPlace" />
             <UiButton
               data-action="show-letter"
-              button-class="flex-1"
+              button-class="flex-1 whitespace-nowrap max-sm:px-3 sm:flex-none"
               @mousedown.prevent
               @click="peek"
             >

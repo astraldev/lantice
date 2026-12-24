@@ -337,3 +337,26 @@ test('a finished story on a short phone is not drawn under the footer', async ({
     .evaluate((element) => element.getBoundingClientRect().top)
   expect(footerTop).toBeGreaterThanOrEqual(summaryBottom)
 })
+
+test('a problem with a sentence can be reported from the typing screen', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  const reported = app.page.waitForRequest('**/api/reports')
+
+  await app.type(listWords(story, 0)[0]?.charAt(0) ?? '')
+  await app.page.evaluate(() =>
+    setTimeout(() => Promise.reject(new Error('Broken on purpose'))),
+  )
+  await app.action('report-problem').click()
+  await app.action('pick-report-kind', 'translation-wrong').click()
+  await app.action('send-report').click()
+
+  const body: unknown = (await reported).postDataJSON()
+  expect(body).toMatchObject({
+    kind: 'translation-wrong',
+    storyId: story.id,
+    sentence: 0,
+    word: 0,
+  })
+  await expect(app.action('report-problem')).toHaveAttribute('data-state', 'sent')
+  await expect(app.action('type-word')).toBeFocused()
+})

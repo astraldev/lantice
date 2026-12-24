@@ -7,6 +7,8 @@
     "not_found_handling": "404-page",
   },
   "cache": { "enabled": true },
+  // Problem reports are lines in the log.
+  "observability": { "enabled": true },
   "durable_objects": {
     "bindings": [{ "name": "$DurableObject", "class_name": "$DurableObject" }],
   },
