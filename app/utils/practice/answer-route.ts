@@ -10,8 +10,6 @@ export interface RouteWord extends TargetWordToken {
   key: string
   /** Place within the wording that replaced the story's word, from 0. */
   part: number
-  /** Alternative typed in place of the story's words, so the app can show its reason. */
-  chosen?: TokenAlternative
 }
 
 /** A spelling the word at a position accepts, and the alternative it starts, if any. */
@@ -77,10 +75,13 @@ export class AnswerRoute {
     if (!word) {
       return []
     }
-    const others = (word.ext?.alternatives ?? []).map((alternative) => ({
-      text: this.readWords(word, alternative)[0] ?? '',
-      alternative,
-    }))
+    // The one that replaces fewest words goes first, since typing can turn from it to a longer one.
+    const others = (word.ext?.alternatives ?? [])
+      .toSorted((a, b) => a.span - b.span)
+      .map((alternative) => ({
+        text: this.readWords(word, alternative)[0] ?? '',
+        alternative,
+      }))
     return [{ text: word.text }, ...others].filter(
       (candidate) => candidate.text && candidate.text.startsWith(typed),
     )
@@ -116,7 +117,6 @@ export class AnswerRoute {
         text,
         key: part === 0 ? String(first.index) : `${first.index}.${part}`,
         part,
-        chosen: alternative,
       }
       if (offset === 0 && first.leadingPunct) {
         word.leadingPunct = first.leadingPunct
@@ -165,6 +165,7 @@ export class AnswerRoute {
       .map((other) => ({ other, parts: other.words.split(' ') }))
       .filter(
         (entry) =>
+          entry.other.span >= place.alternative.span &&
           entry.parts.length > place.offset &&
           entry.parts.slice(0, place.offset).join(' ') === shared &&
           entry.parts[place.offset] !== taken[place.offset],
@@ -172,7 +173,7 @@ export class AnswerRoute {
       .map((entry) => ({
         ...entry.other,
         words: entry.parts.slice(place.offset).join(' '),
-        span: taken.length - place.offset,
+        span: taken.length - place.offset + entry.other.span - place.alternative.span,
       }))
   }
 }

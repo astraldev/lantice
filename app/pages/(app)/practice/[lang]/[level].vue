@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { defaultWindow, useEventListener } from '@vueuse/core'
-import { computed, nextTick, shallowRef, useTemplateRef, watch } from 'vue'
+import { computed, nextTick, useTemplateRef, watch } from 'vue'
 import { CEFR_LEVELS, ENGLISH } from '~~/shared/data/languages'
 
 import { useStory } from '~/composables/useCorpus'
 import { useDictionary } from '~/composables/useDictionary'
+import { useKeyboardInset } from '~/composables/useKeyboardInset'
 import { usePageQuery } from '~/composables/usePageQuery'
 import { usePageSeo } from '~/composables/usePageSeo'
 import { usePracticeRun } from '~/composables/usePracticeRun'
@@ -49,11 +49,9 @@ const { stories, details, story, hasFailed } = useStory({
 })
 
 const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun(story)
-useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], measureKeyboard)
+const keyboardInset = useKeyboardInset()
 
 const canvasRef = useTemplateRef('canvas')
-/** Height of a phone keyboard that covers the page instead of shortening it, as on an iPhone. */
-const keyboardInset = shallowRef(0)
 
 const languageName = computed(() => language.value?.name ?? '')
 const typedName = computed(() =>
@@ -83,7 +81,6 @@ const progressPercent = computed(() => {
 })
 
 const canPause = computed(() => story.value !== null && !session.isCompleted)
-const isKeyboardOpen = computed(() => keyboardInset.value > 0)
 /** A keyboard that covers part of the page makes the page shorter, so the words stay above it. */
 const pageStyle = computed(() => ({ '--keyboard-inset': `${keyboardInset.value}px` }))
 
@@ -110,17 +107,6 @@ const isLevelFinished = computed(() =>
   ),
 )
 
-function measureKeyboard() {
-  const viewport = defaultWindow?.visualViewport
-  // A zoomed page shrinks the visible area too, and that is not a keyboard.
-  if (!defaultWindow || !viewport || viewport.scale !== 1) {
-    keyboardInset.value = 0
-    return
-  }
-  const covered = defaultWindow.innerHeight - viewport.height - viewport.offsetTop
-  keyboardInset.value = Math.max(0, Math.round(covered))
-}
-
 function insertAccent(char: string) {
   type(char)
   canvasRef.value?.focusInput()
@@ -144,7 +130,7 @@ usePageSeo({
 <template>
   <div
     class="flex flex-1 flex-col compact:h-[calc(100dvh-var(--keyboard-inset))] compact:flex-none"
-    :data-keyboard-open="isKeyboardOpen || undefined"
+    :data-keyboard-open="keyboardInset > 0 || undefined"
     :style="pageStyle"
   >
     <PracticeHeader

@@ -20,7 +20,7 @@ const tokens: TargetWordToken[] = [
     index: 2,
     text: 'for',
     trailingPunct: '.',
-    ext: { alternatives: [{ words: 'around', span: 1, reason: 'Same meaning' }] },
+    ext: { alternatives: [{ words: 'around', span: 1 }] },
   },
 ]
 
@@ -43,7 +43,7 @@ describe('AnswerRoute', () => {
     ])
     expect(route.candidates(0, 'S').map((candidate) => candidate.text)).toEqual(['She', 'She'])
     expect(route.candidates(2, 'a')).toEqual([
-      { text: 'around', alternative: { words: 'around', span: 1, reason: 'Same meaning' } },
+      { text: 'around', alternative: { words: 'around', span: 1 } },
     ])
     expect(route.read(2, 'around')).toMatchObject({ spelling: 'around', endsSentence: true })
     expect(route.read(0, 'She')).toMatchObject({ endsSentence: false })
@@ -76,13 +76,37 @@ describe('AnswerRoute', () => {
     ])
   })
 
-  it('keeps the punctuation and records the alternative that was typed', () => {
+  it('replaces more of the story when the wording turned to covers more words', () => {
+    const route = AnswerRoute.of([
+      {
+        index: 0,
+        text: 'is',
+        ext: {
+          alternatives: [
+            { words: 'will soon leave', span: 3 },
+            { words: 'will leave', span: 2 },
+          ],
+        },
+      },
+      { index: 1, text: 'leaving' },
+      { index: 2, text: 'soon' },
+    ])
+    const taken = route.take(0, readAlternative(route, { position: 0, typed: 'will' }))
+    expect(taken.words.map((word) => word.text)).toEqual(['will', 'leave', 'soon'])
+    const longer = readAlternative(taken, { position: 1, typed: 's' })
+    expect(taken.take(1, longer).words.map((word) => word.text)).toEqual([
+      'will',
+      'soon',
+      'leave',
+    ])
+  })
+
+  it('keeps the punctuation of the word that was replaced', () => {
     const route = AnswerRoute.of(tokens)
     const alternative = readAlternative(route, { position: 2, typed: 'a' })
     expect(route.take(2, alternative).at(2)).toMatchObject({
       text: 'around',
       trailingPunct: '.',
-      chosen: { reason: 'Same meaning' },
     })
   })
 })

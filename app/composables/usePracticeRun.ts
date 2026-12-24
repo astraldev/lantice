@@ -48,7 +48,7 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
       level: current.level,
       sentenceIndex: session.sentenceIndex,
       sentenceCount: current.sentences.length,
-      wordIndex: session.wordIndex,
+      wordIndex: session.resumeWordIndex,
       activeDurationMs: timer.activeDurationMs,
       completed: session.isCompleted,
       skippedKeys: [...session.skippedKeys],
@@ -65,7 +65,9 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
     if (progressKey.value !== key) {
       return
     }
-    if (saved && !saved.completed && session.restore(saved)) {
+    // A story whose lines were split since then starts over, as its positions no longer match.
+    const isSameText = saved?.sentenceCount === story.value?.sentences.length
+    if (saved && !saved.completed && isSameText && session.restore(saved)) {
       timer.restore(saved.activeDurationMs)
     }
     isReady.value = true

@@ -23,10 +23,10 @@ function readPoints(jsonl: string) {
 describe('token points', () => {
   it('stores a point on the English word it names', () => {
     const points = readPoints(
-      '{"story":"fr-story","sentence":0,"token":1,"text":"like","ext":{"alternatives":[{"words":"love","reason":"Close enough"}]}}',
+      '{"story":"fr-story","sentence":0,"token":1,"text":"like","ext":{"alternatives":[{"words":"love"}]}}',
     )
     expect(points).toEqual({
-      1: { alternatives: [{ words: 'love', reason: 'Close enough', span: 1 }] },
+      1: { alternatives: [{ words: 'love', span: 1 }] },
     })
   })
 

@@ -55,6 +55,8 @@ export function useTranslationSession(options: TranslationSessionOptions) {
       ? activeRoute.value.read(wordIndex.value, currentInput.value)
       : undefined,
   )
+  /** Story word to resume at, since an alternative can move the later words. */
+  const resumeWordIndex = computed(() => activeToken.value?.index ?? wordIndex.value)
   const activeSpelling = computed(() => reading.value?.spelling ?? '')
   const isWordComplete = computed(() => reading.value?.completed !== undefined)
   const skippedWords = computed(() => {
@@ -171,6 +173,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     totalTypedChars,
     activeTokens,
     activeSpelling,
+    resumeWordIndex,
     isWordComplete,
     isCompleted,
     hasTypoFlash: typoFlash.isPending,

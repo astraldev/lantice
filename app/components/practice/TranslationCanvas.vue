@@ -1,15 +1,14 @@
 <script setup lang="ts">
-import { useFocus, useResizeObserver } from '@vueuse/core'
-import { computed, nextTick, shallowRef, useId, useTemplateRef, watch } from 'vue'
+import { useFocus } from '@vueuse/core'
+import { computed, shallowRef, useId, useTemplateRef, watch } from 'vue'
 import type { TextDirection } from '~~/shared/types/corpus'
 import { formatWordKey } from '~~/shared/utils/word-key'
 
 import type { WordTileState } from '~/components/practice/WordTile.vue'
 import { useDictionary } from '~/composables/useDictionary'
+import { useTileMotion } from '~/composables/useTileMotion'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { useTypingInput } from '~/composables/useTypingInput'
-import { useEffectsStore } from '~/stores/profile/effects'
-import type { RouteWord } from '~/utils/practice/answer-route'
 import { readWordWindow } from '~/utils/practice/word-window'
 
 export interface TranslationCanvasProps {
@@ -30,12 +29,6 @@ export interface TranslationCanvasProps {
   /** Tell people how to start while the field is not focused. @default true */
   hasHint?: boolean
 }
-
-type MorphSource = [
-  sentence: number,
-  words: readonly RouteWord[],
-  spelling: string | undefined,
-]
 
 const emit = defineEmits<{
   typed: [char: string]
@@ -58,18 +51,8 @@ const inputRef = useTemplateRef('typingInput')
 const tilesRef = useTemplateRef('tiles')
 const frameRef = useTemplateRef('frame')
 const { focused } = useFocus(inputRef)
-const effects = useEffectsStore()
 const appConfig = useAppConfig()
-// A new word box appears in place. Only the boxes that stay slide and resize.
-const tileLayout = useAnimeLayout(tilesRef, {
-  children: '[data-layout-id]',
-  duration: appConfig.typing.tileMorph.durationMs,
-  ease: appConfig.typing.tileMorph.ease,
-  enterFrom: { opacity: 1 },
-  swapAt: { opacity: 1 },
-})
-// A keyboard that opens shrinks the words' frame and can cover the word.
-useResizeObserver(frameRef, revealActiveTile)
+useTileMotion({ frame: frameRef, tiles: tilesRef, readSession: () => props.session })
 const typing = useTypingInput({
   input: inputRef,
   readText: () => props.session.currentInput,
@@ -117,11 +100,10 @@ const shownRange = computed(() => {
   if (session.isCompleted) {
     return { start: 0, end: length }
   }
-  const showsEarlier = earlierSentence.value === session.sentenceIndex
   return readWordWindow({
     active: session.wordIndex,
     length,
-    showsEarlier,
+    showsEarlier: earlierSentence.value === session.sentenceIndex,
     window: appConfig.typing.wordWindow,
   })
 })
@@ -129,12 +111,6 @@ const shownTiles = computed(() =>
   tiles.value.slice(shownRange.value.start, shownRange.value.end),
 )
 const wordsLeft = computed(() => tiles.value.length - shownRange.value.end)
-/** The spelling being typed when it differs from the story's word, which resizes its box. */
-const alternativeSpelling = computed(() => {
-  const { session } = props
-  const word = session.activeTokens[session.wordIndex]
-  return word?.text === session.activeSpelling ? undefined : session.activeSpelling
-})
 const inputLabel = computed(() => `Type your ${props.languageLabel} translation`)
 
 function readState(position: number, isSkipped: boolean): WordTileState {
@@ -161,42 +137,7 @@ function focusInput() {
   }
 }
 
-/** Slides the boxes when an alternative changes them, but not when a new sentence starts. */
-async function morphTiles(next: MorphSource, previous: MorphSource) {
-  if (effects.isReduced || next[0] !== previous[0]) {
-    return
-  }
-  await tileLayout.patch(() => undefined)
-  // The boxes are measured in their final place only once they stop moving.
-  await revealActiveTile()
-}
-
-async function revealActiveTile() {
-  await nextTick()
-  const activeTile = tilesRef.value?.querySelector<HTMLElement>('[data-active]')
-  const frame = frameRef.value
-  if (!activeTile || !frame) {
-    return
-  }
-  if (getComputedStyle(frame).overflowY === 'visible') {
-    activeTile.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
-    return
-  }
-  // With little height only the words' frame scrolls, and only as far as the word needs. A
-  // scroll to where it already is stops an earlier scroll that would carry the word away.
-  const top = activeTile.offsetTop
-  const bottom = top + activeTile.offsetHeight
-  const lowest = Math.max(frame.scrollTop, bottom - frame.clientHeight)
-  frame.scrollTo({ top: Math.min(top, lowest), behavior: 'smooth' })
-}
-
 watch(() => props.isPaused, focusInput, { flush: 'post' })
-
-watch(
-  [() => props.session.sentenceIndex, () => props.session.activeTokens, alternativeSpelling],
-  morphTiles,
-)
-watch(() => [props.session.sentenceIndex, props.session.wordIndex], revealActiveTile)
 
 defineExpose({ focusInput })
 </script>

@@ -78,8 +78,8 @@ export class SentenceSplitter {
     for (const piece of pieces) {
       const last = parts.at(-1)
       const joined = last && {
-        sourceText: `${last.sourceText} ${piece.sourceText}`,
-        targetText: `${last.targetText} ${piece.targetText}`,
+        sourceText: last.sourceText + piece.sourceText,
+        targetText: last.targetText + piece.targetText,
         tokens: [...last.tokens, ...piece.tokens],
       }
       if (joined && this.measure(joined) <= this.maxChars) {
@@ -89,12 +89,16 @@ export class SentenceSplitter {
       }
     }
     return parts.map((part) => ({
-      ...part,
+      sourceText: part.sourceText.trim(),
+      targetText: part.targetText.trim(),
       tokens: part.tokens.map((token, index) => ({ ...token, index })),
     }))
   }
 
-  /** Splits at sentence ends. An opening quote left at the end moves to the next sentence. */
+  /**
+   * Splits at sentence ends and keeps the spaces after them. An opening quote left at the end
+   * moves to the next sentence.
+   */
   private readSentences(text: string, language: string): string[] {
     const sentences = [...this.readTools(language).sentences.segment(text)].map(
       (part) => part.segment,
@@ -106,12 +110,12 @@ export class SentenceSplitter {
         sentences[index + 1] = `${opening}${sentences[index + 1]}`
       }
     }
-    return sentences.map((sentence) => sentence.trim()).filter(Boolean)
+    return sentences.filter((sentence) => sentence.trim())
   }
 
   /** Length of the longer side, since either side can be the one that is read. */
   private measure(piece: Pick<Piece, 'sourceText' | 'targetText'>): number {
-    return Math.max(piece.sourceText.length, piece.targetText.length)
+    return Math.max(piece.sourceText.trim().length, piece.targetText.trim().length)
   }
 
   private readTools(language: string): LanguageTools {

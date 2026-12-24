@@ -2,10 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { buildStory } from '~~/scripts/corpus/build-story'
 import { SentenceSplitter } from '~~/scripts/corpus/sentence-splitter'
 
-function splitPair(sourceText: string, targetText: string) {
+function splitPair(sourceText: string, targetText: string, language = 'fr') {
   const story = buildStory({
-    id: 'fr-story',
-    language: 'fr',
+    id: 'story',
+    language,
     level: 'A1',
     title: 'Le chat',
     sourceTitle: 'The cat',
@@ -47,6 +47,18 @@ describe('sentence splitter', () => {
     expect(parts.map((part) => part.sourceText)).toEqual([
       'I sing. You dance.',
       'We run far away.',
+    ])
+  })
+
+  it('adds no space between sentences of a language written without them', () => {
+    const parts = splitPair(
+      'I sing. You dance. We run far away.',
+      '私は歌う。あなたは踊る。私たちは遠くへ走る。',
+      'ja',
+    )
+    expect(parts.map((part) => part.targetText)).toEqual([
+      '私は歌う。あなたは踊る。',
+      '私たちは遠くへ走る。',
     ])
   })
 

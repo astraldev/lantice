@@ -19,6 +19,8 @@ const {
   words,
   canLookUpSearch,
   shownWord,
+  previousWord,
+  nextWord,
   examples,
   pickLetter,
   pickWord,
@@ -44,11 +46,6 @@ const isEntryOpen = computed({
     isEntryClosed.value = !isOpen
   },
 })
-const shownPosition = computed(() => words.value.indexOf(shownWord.value))
-const previousWord = computed(() => words.value[shownPosition.value - 1])
-const nextWord = computed(() =>
-  shownPosition.value < 0 ? undefined : words.value[shownPosition.value + 1],
-)
 
 function openWord(word: string) {
   pickWord(word)

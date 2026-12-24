@@ -35,8 +35,6 @@ export const TOKEN_EXTENSIONS = {
     entry: v.strictObject({
       /** Words to type instead. */
       words,
-      /** Why the wording is accepted, such as `British spelling`. */
-      reason: v.optional(v.pipe(v.string(), v.minLength(1))),
     }),
     // Typing the first word must tell the two apart.
     verify: (entry, text) => {

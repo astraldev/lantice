@@ -98,6 +98,13 @@ export function useWordBrowser() {
     return entries.map((entry) => entry.word)
   })
 
+  /** Position of the shown word in the list, or -1 when it is not listed. */
+  const shownPosition = computed(() => words.value.indexOf(shownWord.value))
+  const previousWord = computed(() => words.value[shownPosition.value - 1])
+  const nextWord = computed(() =>
+    shownPosition.value < 0 ? undefined : words.value[shownPosition.value + 1],
+  )
+
   function pickLetter(letter: string) {
     pickedLetter.value = letter
     search.value = ''
@@ -126,6 +133,8 @@ export function useWordBrowser() {
     words,
     canLookUpSearch,
     shownWord,
+    previousWord,
+    nextWord,
     examples,
     pickLetter,
     pickWord,
