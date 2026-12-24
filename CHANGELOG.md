@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.6 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/78497a4...eec17aa)
+
+### Fixes
+
+- **practice:** Keep a wrong letter in the word until it is deleted ([33bdb3e](https://github.com/astraldev/lantice/commit/33bdb3e))
+  - A wrong letter shows struck through, and nothing more can be typed before Backspace.
+  - Show letter and the accent buttons replace it.
+  - Letters count while an Android keyboard is still composing them.
+- **corpus:** Accept respond where reply and answer already count ([eec17aa](https://github.com/astraldev/lantice/commit/eec17aa))
+
 ## 1.2.5 (24 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/3448559...56384c1)
