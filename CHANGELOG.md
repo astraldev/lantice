@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.2.1 (24 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/d6873e4...66a92b3)
+
+### Features
+
+- **practice:** Report a problem with a sentence ([66a92b3](https://github.com/astraldev/lantice/commit/66a92b3))
+  - Added `PracticeReportDialog` and `POST /api/reports`, which writes one `problem-report` line to the Workers log.
+  - Added `RecentErrors`, which keeps the page's last errors for a report.
+
+### Fixes
+
+- **corpus:** Split long lines whose sentence counts differ ([d450a5d](https://github.com/astraldev/lantice/commit/d450a5d))
+- **practice:** Keep the footer off the result page and close dialogs with back ([9a16940](https://github.com/astraldev/lantice/commit/9a16940))
+  - The page fits a phone only while a story is typed, and the footer hides then.
+  - Added `useCloseWatcher`, which closes dialogs with Android's back button.
+  - Share cards keep their colors under Chrome's dark theme for sites.
+  - Filled in `Promise.withResolvers` for Safari before 17.4.
+
+### Documentation
+
+- **changelog:** List every commit and link each release's changes ([d9003fd](https://github.com/astraldev/lantice/commit/d9003fd))
+
 ## 1.2.0 (24 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/363b78d...d6873e4)
