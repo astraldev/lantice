@@ -27,7 +27,6 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test --changed ${{ github.event.pull_request.base.sha || github.event.before }}
 
-  # Publishes the build it tested, unless the site already runs the version in package.json.
   site:
     needs: code
     runs-on: ubuntu-latest
@@ -37,18 +36,22 @@ jobs:
         with:
           fetch-depth: 0
       - uses: ./.github/actions/setup
+      - id: live
+        run: |
+          page=$(curl --silent "$SITE_URL" || true)
+          version=$(node -p "require('./package.json').version")
+          echo "commit=$(grep -oE 'commit/[0-9a-f]{7}' <<< "$page" | head -1 | cut -d/ -f2)" >> "$GITHUB_OUTPUT"
+          grep -qF "Version $version (" <<< "$page" || echo 'outdated=true' >> "$GITHUB_OUTPUT"
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
       - run: pnpm build
         env:
           NUXT_SITE_URL: ${{ vars.SITE_URL || 'http://localhost:3000' }}
           NUXT_PUBLIC_COMMIT: ${{ github.sha }}
       - run: pnpm measure:cpu
-      # Compares with the commit that is live, so a cancelled run leaves nothing untested.
-      - run: |
-          live=$(curl --silent "$SITE_URL" | grep --only-matching --extended-regexp 'commit/[0-9a-f]{7}' | head -1)
-          pnpm test:behavior $(node scripts/affected-tests.ts "${live#commit/}")
-        env:
-          SITE_URL: ${{ vars.SITE_URL }}
-      - run: |
+      - run: pnpm test:behavior $(node scripts/affected-tests.ts "${{ steps.live.outputs.commit }}")
+      - if: steps.live.outputs.outdated
+        run: |
           pnpm preview &
           curl --silent --output /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/
           pnpm measure:lighthouse
@@ -57,11 +60,8 @@ jobs:
         with:
           name: behavior-traces
           path: test-results
-      - if: github.ref == 'refs/heads/main' && vars.SITE_URL
-        run: |
-          version=$(node -p "require('./package.json').version")
-          curl --silent "$SITE_URL" | grep --quiet --fixed-strings "Version $version (" || pnpm wrangler deploy
+      - if: steps.live.outputs.outdated && github.ref == 'refs/heads/main' && vars.SITE_URL
+        run: pnpm wrangler deploy
         env:
-          SITE_URL: ${{ vars.SITE_URL }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
