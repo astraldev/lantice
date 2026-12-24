@@ -13,6 +13,8 @@ export default defineConfig({
     environment: 'node',
     include: ['tests/{unit,integration,measure}/**/*.test.ts'],
     testTimeout: 20_000,
+    // With `--changed`, these run every test. A release changes only the version in `package.json`.
+    forceRerunTriggers: ['**/pnpm-lock.yaml', '**/{vitest,vite}.config.*'],
     provide: {
       /** CPU time that Cloudflare's free plan gives a request. */
       cpuLimitMs: 10,
