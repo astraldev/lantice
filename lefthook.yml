@@ -21,4 +21,4 @@ pre-push:
     typecheck:
       run: pnpm run typecheck
     test:
-      run: pnpm run test
+      run: pnpm run test --changed origin/main

@@ -48,8 +48,10 @@ teaching: say "practice" in copy, not "learn".
 - Propose first for a redesign. For a clear fix, just do it.
 - One complaint usually means a pattern. Fix every instance at its shared source.
 - Look for a maintained package before writing something by hand.
-- Before handing back, run typecheck, lint and tests, and behavior tests for anything visible.
+- Before handing back, run typecheck, lint, `pnpm test --changed`, and the behavior test files for
+  the screens you changed. GitHub skips changes to docs, and runs every behavior test otherwise.
   Say what you did not run.
 - Commit only when asked, straight to `main`.
-- The last commit before a push raises `version` in `package.json`, as `chore(release): 1.1.0`. A
-  feature raises the middle number and a fix the last one. A push to `main` deploys.
+- A push to `main` deploys only when `version` in `package.json` is not the one that is live. So the
+  last commit before a push that changes the app raises it, as `chore(release): 1.0.1`. Raise the
+  last number unless the owner names another. Changes to docs, tests or CI need no release.

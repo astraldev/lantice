@@ -1,0 +1,60 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: &docs ['*.md', '.claude/**', LICENSE]
+  pull_request:
+    paths-ignore: *docs
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test --changed ${{ github.event.pull_request.base.sha || github.event.before }}
+
+  # Publishes the build it tested, unless the site already runs the version in package.json.
+  site:
+    needs: code
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - run: pnpm build
+        env:
+          NUXT_SITE_URL: ${{ vars.SITE_URL || 'http://localhost:3000' }}
+          NUXT_PUBLIC_COMMIT: ${{ github.sha }}
+      - run: pnpm measure:cpu
+      - run: pnpm test:behavior
+      - run: |
+          pnpm preview &
+          curl --silent --output /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/
+          pnpm measure:lighthouse
+      - if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: behavior-traces
+          path: test-results
+      - if: github.ref == 'refs/heads/main' && vars.SITE_URL
+        run: |
+          version=$(node -p "require('./package.json').version")
+          curl --silent "$SITE_URL" | grep --quiet --fixed-strings "Version $version (" || pnpm wrangler deploy
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
