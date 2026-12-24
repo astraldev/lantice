@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.5 (24 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/3448559...56384c1)
+
+### Performance
+
+- **ui:** Draw the moving dots with a third of the work ([490b036](https://github.com/astraldev/lantice/commit/490b036))
+
+### Refactors
+
+- **practice:** Await the exit animation directly ([56384c1](https://github.com/astraldev/lantice/commit/56384c1))
+
 ## 1.2.4 (24 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/f69ba86...eebd319)
