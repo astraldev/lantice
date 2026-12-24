@@ -30,7 +30,7 @@ interface AskOptions {
   timeoutMs?: number
 }
 
-const APP_ID = 'practice-language'
+const APP_ID = 'lantice'
 /** Share of the secret that names the room. Too little to guess the rest from. */
 const ROOM_NAME_SHARE = 0.4
 

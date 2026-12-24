@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "language-practice",
+  "name": "lantice",
   "compatibility_date": "2026-12-01",
   "assets": {
     "html_handling": "drop-trailing-slash",

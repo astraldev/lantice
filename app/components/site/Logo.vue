@@ -1,9 +1,9 @@
 <template>
-  <NuxtLink
-    to="/"
-    class="inline-flex min-h-11 items-center gap-2 font-semibold tracking-tight"
-  >
-    <Icon name="brand:logo" mode="css" class="size-6 shrink-0" aria-hidden="true" />
-    <span>Practice Language</span>
+  <NuxtLink to="/" class="inline-flex min-h-11 items-center gap-2">
+    <Icon name="brand:logo" mode="css" class="size-9 shrink-0" aria-hidden="true" />
+    <span class="flex flex-col gap-1">
+      <span class="text-xl leading-none font-semibold tracking-tight">Lantice</span>
+      <span class="text-xs leading-none text-(--ink-secondary)">Language practice</span>
+    </span>
   </NuxtLink>
 </template>

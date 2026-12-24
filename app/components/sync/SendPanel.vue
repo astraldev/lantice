@@ -10,7 +10,7 @@ import { PairingCode } from '~/utils/sync/pairing-code'
 
 type SendStep = 'waiting' | 'asking' | 'sending' | 'done'
 
-const BACKUP_FILE_NAME = 'practice-language-backup.json'
+const BACKUP_FILE_NAME = 'lantice-backup.json'
 
 const emit = defineEmits<{
   finished: []

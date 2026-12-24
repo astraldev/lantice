@@ -1,12 +1,12 @@
 ---
 title: Privacy Policy
-description: How Practice Language keeps your data on your own device.
+description: How Lantice keeps your data on your own device.
 updated: December 2026
 ---
 
 ## Overview
 
-Practice Language is a local-first web application built by [@astraldev](https://github.com/astraldev). You do not need an email address, password, or remote account to use any feature.
+Lantice is a local-first web application built by [@astraldev](https://github.com/astraldev). You do not need an email address, password, or remote account to use any feature.
 
 We do not run analytics trackers, advertising pixels, behavioral profiling scripts, or a server-side user database.
 

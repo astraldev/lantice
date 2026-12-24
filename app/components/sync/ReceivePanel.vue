@@ -53,7 +53,7 @@ async function restoreBackup(files: FileList | null) {
     doneText.value = 'Done. The backup is combined with your progress here.'
     step.value = 'done'
   } catch {
-    errorText.value = 'This file is not a Practice Language backup.'
+    errorText.value = 'This file is not a Lantice backup.'
   }
 }
 

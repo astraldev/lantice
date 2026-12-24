@@ -25,7 +25,7 @@ const STEPS = [
 
 useHead({ titleTemplate: '%s' })
 useSeoMeta({
-  title: 'Practice Language',
+  title: 'Lantice: language practice',
   description: 'Read a story in English and retype it in a new language, word by word.',
 })
 </script>

@@ -23,7 +23,7 @@ export default defineNuxtConfig({
   site: {
     /** `NUXT_SITE_URL` replaces it in a deployed build. */
     url: 'http://localhost:3000',
-    name: 'Practice Language',
+    name: 'Lantice',
     description: 'Translate graded stories word by word with local-first progress.',
     defaultLocale: 'en',
   },
@@ -118,6 +118,7 @@ export default defineNuxtConfig({
 
   icon: {
     mode: 'svg',
+    cssLayer: 'base',
     customCollections: [{ prefix: 'brand', dir: './app/assets/icons' }],
     clientBundle: { scan: true },
   },

@@ -34,7 +34,7 @@ async function loadMeloLingua(): Promise<Story[]> {
 }
 
 async function loadStorybooks(): Promise<Story[]> {
-  const root = await mkdtemp(join(tmpdir(), 'language-practice-'))
+  const root = await mkdtemp(join(tmpdir(), 'lantice-'))
   try {
     const repositories = ['global-asp', 'asp-source', 'sbc-source']
     await Promise.all(
