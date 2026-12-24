@@ -1,17 +1,23 @@
+import { existsSync } from 'node:fs'
 import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
-import { dirname, join, resolve } from 'node:path'
+import { basename, dirname, join, resolve } from 'node:path'
 
 import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
 import { downloadTemplate } from 'giget'
 
+import { STORY_LINE_MAX_CHARS } from '../shared/data/story-lines.ts'
 import type { CefrLevel, Story } from '../shared/types/corpus.ts'
 import { buildManifest, summarizeStory } from './corpus/build-manifest.ts'
 import { parseGlobalStorybookPair } from './corpus/global-storybooks.ts'
 import { MELOLINGUA_SOURCE, parseMeloLinguaStories } from './corpus/melo-lingua.ts'
+import { SentenceSplitter } from './corpus/sentence-splitter.ts'
+import { TokenPoints } from './corpus/token-points.ts'
 import { buildWordIndex } from './corpus/word-index.ts'
 
+/** One file per typed language, such as `en.jsonl`. */
+const POINTS_FOLDER = resolve(import.meta.dirname, 'corpus/points')
 const MELOLINGUA_URL = `${MELOLINGUA_SOURCE.attributionUrl}/resolve/main/stories.json`
 const STORYBOOK_FOLDERS = [
   { language: 'ja', repository: 'global-asp', folder: 'ja' },
@@ -81,6 +87,19 @@ async function loadStorybooks(): Promise<Story[]> {
   }
 }
 
+async function loadPoints(stories: Story[]): Promise<Story[]> {
+  if (!existsSync(POINTS_FOLDER)) {
+    return stories
+  }
+  const names = (await readdir(POINTS_FOLDER)).filter((name) => name.endsWith('.jsonl'))
+  let result = stories
+  for (const name of names.toSorted()) {
+    const jsonl = await readFile(join(POINTS_FOLDER, name), 'utf8')
+    result = TokenPoints.parse(jsonl, basename(name, '.jsonl')).applyTo(result)
+  }
+  return result
+}
+
 /** Average words in a sentence. Lists start with the easiest story. */
 function measureSentence(story: Story): number {
   return story.wordCount / story.sentences.length
@@ -101,9 +120,15 @@ const main = defineCommand({
   },
   async run({ args }) {
     const out = resolve(args.out)
-    const stories = (await Promise.all([loadMeloLingua(), loadStorybooks()]))
-      .flat()
-      .toSorted((a, b) => measureSentence(a) - measureSentence(b) || a.id.localeCompare(b.id))
+    const splitter = new SentenceSplitter(STORY_LINE_MAX_CHARS)
+    const stories = await loadPoints(
+      (await Promise.all([loadMeloLingua(), loadStorybooks()]))
+        .flat()
+        .toSorted(
+          (a, b) => measureSentence(a) - measureSentence(b) || a.id.localeCompare(b.id),
+        )
+        .map((story) => splitter.split(story)),
+    )
     const manifest = buildManifest(stories)
 
     await rm(out, { recursive: true, force: true })
@@ -117,7 +142,7 @@ const main = defineCommand({
         const levelStories = own[index] ?? []
         await writeJson(join(folder, 'index.json'), levelStories.map(summarizeStory))
         for (const story of levelStories) {
-          await writeJson(join(folder, `${story.id}.json`), story)
+          await writeJson(join(folder, `${story.id}.json`), story, 0)
         }
       }
       const words = buildWordIndex(own.flat(), code)

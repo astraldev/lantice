@@ -22,6 +22,8 @@ const accountSchema = v.object({
   /** Age group, such as 25 to 34. */
   ageRange: v.optional(text),
   preferences: preferencesSchema,
+  /** Progress and skipped words saved before this time were reset, on every device. */
+  progressResetAtMs: v.optional(amount),
   createdAtMs: amount,
   updatedAtMs: amount,
 })
@@ -120,7 +122,16 @@ function mergeAccounts(local: LocalAccount, incoming: LocalAccount): LocalAccoun
     displayName: named.displayName,
     place: named.place,
     ageRange: named.ageRange,
+    progressResetAtMs: readResetTime(local, incoming),
   }
+}
+
+/** The later reset of two accounts, so a reset on one device holds on the other. */
+function readResetTime(local: LocalAccount, incoming: LocalAccount): number | undefined {
+  const times = [local.progressResetAtMs, incoming.progressResetAtMs].filter(
+    (time) => time !== undefined,
+  )
+  return times.length > 0 ? Math.max(...times) : undefined
 }
 
 /** Combine two profiles into the local one, keeping the latest progress of each. */
@@ -158,10 +169,12 @@ export function mergeSnapshots(
     })
   }
 
+  const account = { ...mergeAccounts(local.account, incoming.account), id: accountId }
+  const resetAtMs = account.progressResetAtMs ?? 0
   return {
-    account: { ...mergeAccounts(local.account, incoming.account), id: accountId },
-    sessions: [...sessions.values()],
-    skippedWords: [...words.values()],
+    account,
+    sessions: [...sessions.values()].filter((item) => item.updatedAtMs > resetAtMs),
+    skippedWords: [...words.values()].filter((item) => item.updatedAtMs > resetAtMs),
   }
 }
 

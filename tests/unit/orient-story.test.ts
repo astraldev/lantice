@@ -40,4 +40,17 @@ describe('orientStory', () => {
       'said',
     ])
   })
+
+  it('puts the stored English extensions on the English words', () => {
+    const sentence = story.sentences[0]
+    if (!sentence) {
+      throw new Error('The fixture must have a sentence')
+    }
+    const ext = { alternatives: [{ words: 'house', span: 1 }] }
+    const withPoints = { ...story, sentences: [{ ...sentence, sourceExt: { 1: ext } }] }
+    expect(orientStory(withPoints, 'to-english').sentences[0]?.tokens[1]?.ext).toEqual(ext)
+    expect(
+      orientStory(withPoints, 'from-english').sentences[0]?.tokens[1]?.ext,
+    ).toBeUndefined()
+  })
 })

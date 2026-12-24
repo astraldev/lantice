@@ -331,8 +331,8 @@
     },
     {
       "index": 3,
-      "sourceText": "Faces lit up. The photo showed the class in front of the school, on a day of a general strike. But in the background, a figure smiled mysteriously.",
-      "targetText": "Les visages s'illuminèrent. La photo montrait la classe devant le lycée, un jour de grève générale. Mais au second plan, une silhouette souriait d'un air mystérieux.",
+      "sourceText": "Faces lit up. The photo showed the class in front of the school, on a day of a general strike.",
+      "targetText": "Les visages s'illuminèrent. La photo montrait la classe devant le lycée, un jour de grève générale.",
       "tokens": [
         {
           "index": 0,
@@ -401,54 +401,61 @@
           "index": 15,
           "text": "générale",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "But in the background, a figure smiled mysteriously.",
+      "targetText": "Mais au second plan, une silhouette souriait d'un air mystérieux.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Mais"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "au"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "second"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "plan",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "une"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "silhouette"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "souriait"
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "un",
           "leadingPunct": "d'"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "air"
         },
         {
-          "index": 25,
+          "index": 9,
           "text": "mystérieux",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "\"Who is this person?\" asked Sophie, squinting. \"I've never seen her.\" An awkward silence settled around the table.",
       "targetText": "« Qui est cette personne ? » demanda Sophie en plissant les yeux. « Je ne l'ai jamais vue. » Un silence gêné s'installa autour de la table.",
       "tokens": [
@@ -555,7 +562,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "\"This photo hides a secret,\" Pierre murmured, his gaze fixed on the image. Looks froze. Everyone stared at the photo in silence.",
       "targetText": "« Ce cliché cache un secret, » murmura Pierre, le regard fixé sur l'image. Les regards se figèrent. Chacun regardait la photo en silence.",
       "tokens": [
@@ -659,9 +666,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The café around them kept buzzing, but their table had become an island. No one wanted to be the first to say what they knew or guessed.",
-      "targetText": "Le café autour d'eux continuait à bourdonner, mais leur table était devenue une île. Personne ne voulait être le premier à dire ce qu'il savait ou devinait.",
+      "index": 7,
+      "sourceText": "The café around them kept buzzing, but their table had become an island.",
+      "targetText": "Le café autour d'eux continuait à bourdonner, mais leur table était devenue une île.",
       "tokens": [
         {
           "index": 0,
@@ -721,65 +728,72 @@
           "index": 13,
           "text": "île",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "No one wanted to be the first to say what they knew or guessed.",
+      "targetText": "Personne ne voulait être le premier à dire ce qu'il savait ou devinait.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Personne"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "ne"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "voulait"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "être"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "le"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "premier"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "à"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "dire"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "ce"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "il",
           "leadingPunct": "qu'"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "savait"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "ou"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "devinait",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
+      "index": 9,
       "sourceText": "“It was Ms. Le Goff, our substitute teacher,” Marcel finally said. “She joined us outside the school to support the strike. The administration dismissed her the next day.”",
       "targetText": "« C'était Mme Le Goff, notre remplaçante », dit enfin Marcel. « Elle nous avait rejoints devant le lycée pour soutenir la grève. La direction l'a renvoyée le lendemain. »",
       "tokens": [
@@ -898,7 +912,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 10,
       "sourceText": "Sophie put the photo back on the table. “And we said nothing to defend her,” she murmured. No one contradicted her.",
       "targetText": "Sophie reposa la photo sur la table. « Et nous n'avons rien dit pour la défendre », murmura-t-elle. Personne ne la contredit.",
       "tokens": [
@@ -991,9 +1005,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "The café owner brought a round of kouign-amann. The conversation resumed, but lower, as if the weight of unspoken years pressed on their shoulders.",
-      "targetText": "Le patron du café apporta une tournée de kouign-amann. La conversation reprit, mais plus basse, comme si le poids des années non dites pesait sur leurs épaules.",
+      "index": 11,
+      "sourceText": "The café owner brought a round of kouign-amann.",
+      "targetText": "Le patron du café apporta une tournée de kouign-amann.",
       "tokens": [
         {
           "index": 0,
@@ -1031,86 +1045,93 @@
           "index": 8,
           "text": "kouign-amann",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "The conversation resumed, but lower, as if the weight of unspoken years pressed on their shoulders.",
+      "targetText": "La conversation reprit, mais plus basse, comme si le poids des années non dites pesait sur leurs épaules.",
+      "tokens": [
         {
-          "index": 9,
+          "index": 0,
           "text": "La"
         },
         {
-          "index": 10,
+          "index": 1,
           "text": "conversation"
         },
         {
-          "index": 11,
+          "index": 2,
           "text": "reprit",
           "trailingPunct": ","
         },
         {
-          "index": 12,
+          "index": 3,
           "text": "mais"
         },
         {
-          "index": 13,
+          "index": 4,
           "text": "plus"
         },
         {
-          "index": 14,
+          "index": 5,
           "text": "basse",
           "trailingPunct": ","
         },
         {
-          "index": 15,
+          "index": 6,
           "text": "comme"
         },
         {
-          "index": 16,
+          "index": 7,
           "text": "si"
         },
         {
-          "index": 17,
+          "index": 8,
           "text": "le"
         },
         {
-          "index": 18,
+          "index": 9,
           "text": "poids"
         },
         {
-          "index": 19,
+          "index": 10,
           "text": "des"
         },
         {
-          "index": 20,
+          "index": 11,
           "text": "années"
         },
         {
-          "index": 21,
+          "index": 12,
           "text": "non"
         },
         {
-          "index": 22,
+          "index": 13,
           "text": "dites"
         },
         {
-          "index": 23,
+          "index": 14,
           "text": "pesait"
         },
         {
-          "index": 24,
+          "index": 15,
           "text": "sur"
         },
         {
-          "index": 25,
+          "index": 16,
           "text": "leurs"
         },
         {
-          "index": 26,
+          "index": 17,
           "text": "épaules",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
+      "index": 13,
       "sourceText": "As he left, Pierre slipped the photo into his pocket. The next day, he would look for Ms. Le Goff. Some memories, he understood, should not stay buried but finally be told.",
       "targetText": "En partant, Pierre glissa la photo dans sa poche. Le lendemain, il chercherait Mme Le Goff. Certains souvenirs, comprit-il, ne demandent pas à rester enfouis, mais à être enfin racontés.",
       "tokens": [

@@ -610,8 +610,8 @@
     },
     {
       "index": 3,
-      "sourceText": "Street life was difficult and most of the boys struggled daily just to get food. Sometimes they were arrested, sometimes they were beaten. When they were sick, there was no one to help. The group depended on the little money they got from begging, and from selling plastics and other recycling. Life was even more difficult because of fights with rival groups who wanted control of parts of the city.",
-      "targetText": "كانت الحياة في الشارع صعبة وكان أغلب الأطفال يعانون يومياً من أجل لقمة العيش. فكانت الشرطة تلقي عليهم القبض أحياناً، وأحياناً أخرى كانوا يتعرضون للضرب. وكانوا إذا ما مرضوا لا يجدون من يقدم لهم يد المساعدة. كانت مجموعة الأطفال تعتمد على النزر القليل من المال الذي كانوا يحصلون عليه من التسول ومن بيع البلاستيك ومواد أخرى مما تقع إعادة تدويره. كانت الحياة تزداد صعوبة خاصة بسبب المعارك التي تحدث بين جماعات الأطفال المتنافسة من أجل السيطرة على أحياء المدينة.",
+      "sourceText": "Street life was difficult and most of the boys struggled daily just to get food.",
+      "targetText": "كانت الحياة في الشارع صعبة وكان أغلب الأطفال يعانون يومياً من أجل لقمة العيش.",
       "tokens": [
         {
           "index": 0,
@@ -669,276 +669,297 @@
           "index": 13,
           "text": "العيش",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Sometimes they were arrested, sometimes they were beaten. When they were sick, there was no one to help.",
+      "targetText": "فكانت الشرطة تلقي عليهم القبض أحياناً، وأحياناً أخرى كانوا يتعرضون للضرب. وكانوا إذا ما مرضوا لا يجدون من يقدم لهم يد المساعدة.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "فكانت"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "الشرطة"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "تلقي"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "عليهم"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "القبض"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "أحيانا",
           "trailingPunct": "،"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "وأحيانا"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "أخرى"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "كانوا"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "يتعرضون"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "للضرب",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "وكانوا"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "إذا"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "ما"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "مرضوا"
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "لا"
         },
         {
-          "index": 30,
+          "index": 16,
           "text": "يجدون"
         },
         {
-          "index": 31,
+          "index": 17,
           "text": "من"
         },
         {
-          "index": 32,
+          "index": 18,
           "text": "يقدم"
         },
         {
-          "index": 33,
+          "index": 19,
           "text": "لهم"
         },
         {
-          "index": 34,
+          "index": 20,
           "text": "يد"
         },
         {
-          "index": 35,
+          "index": 21,
           "text": "المساعدة",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "The group depended on the little money they got from begging, and from selling plastics and other recycling.",
+      "targetText": "كانت مجموعة الأطفال تعتمد على النزر القليل من المال الذي كانوا يحصلون عليه من التسول ومن بيع البلاستيك ومواد أخرى مما تقع إعادة تدويره.",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "كانت"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "مجموعة"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "الأطفال"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "تعتمد"
         },
         {
-          "index": 40,
+          "index": 4,
           "text": "على"
         },
         {
-          "index": 41,
+          "index": 5,
           "text": "النزر"
         },
         {
-          "index": 42,
+          "index": 6,
           "text": "القليل"
         },
         {
-          "index": 43,
+          "index": 7,
           "text": "من"
         },
         {
-          "index": 44,
+          "index": 8,
           "text": "المال"
         },
         {
-          "index": 45,
+          "index": 9,
           "text": "الذي"
         },
         {
-          "index": 46,
+          "index": 10,
           "text": "كانوا"
         },
         {
-          "index": 47,
+          "index": 11,
           "text": "يحصلون"
         },
         {
-          "index": 48,
+          "index": 12,
           "text": "عليه"
         },
         {
-          "index": 49,
+          "index": 13,
           "text": "من"
         },
         {
-          "index": 50,
+          "index": 14,
           "text": "التسول"
         },
         {
-          "index": 51,
+          "index": 15,
           "text": "ومن"
         },
         {
-          "index": 52,
+          "index": 16,
           "text": "بيع"
         },
         {
-          "index": 53,
+          "index": 17,
           "text": "البلاستيك"
         },
         {
-          "index": 54,
+          "index": 18,
           "text": "ومواد"
         },
         {
-          "index": 55,
+          "index": 19,
           "text": "أخرى"
         },
         {
-          "index": 56,
+          "index": 20,
           "text": "مما"
         },
         {
-          "index": 57,
+          "index": 21,
           "text": "تقع"
         },
         {
-          "index": 58,
+          "index": 22,
           "text": "إعادة"
         },
         {
-          "index": 59,
+          "index": 23,
           "text": "تدويره",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Life was even more difficult because of fights with rival groups who wanted control of parts of the city.",
+      "targetText": "كانت الحياة تزداد صعوبة خاصة بسبب المعارك التي تحدث بين جماعات الأطفال المتنافسة من أجل السيطرة على أحياء المدينة.",
+      "tokens": [
         {
-          "index": 60,
+          "index": 0,
           "text": "كانت"
         },
         {
-          "index": 61,
+          "index": 1,
           "text": "الحياة"
         },
         {
-          "index": 62,
+          "index": 2,
           "text": "تزداد"
         },
         {
-          "index": 63,
+          "index": 3,
           "text": "صعوبة"
         },
         {
-          "index": 64,
+          "index": 4,
           "text": "خاصة"
         },
         {
-          "index": 65,
+          "index": 5,
           "text": "بسبب"
         },
         {
-          "index": 66,
+          "index": 6,
           "text": "المعارك"
         },
         {
-          "index": 67,
+          "index": 7,
           "text": "التي"
         },
         {
-          "index": 68,
+          "index": 8,
           "text": "تحدث"
         },
         {
-          "index": 69,
+          "index": 9,
           "text": "بين"
         },
         {
-          "index": 70,
+          "index": 10,
           "text": "جماعات"
         },
         {
-          "index": 71,
+          "index": 11,
           "text": "الأطفال"
         },
         {
-          "index": 72,
+          "index": 12,
           "text": "المتنافسة"
         },
         {
-          "index": 73,
+          "index": 13,
           "text": "من"
         },
         {
-          "index": 74,
+          "index": 14,
           "text": "أجل"
         },
         {
-          "index": 75,
+          "index": 15,
           "text": "السيطرة"
         },
         {
-          "index": 76,
+          "index": 16,
           "text": "على"
         },
         {
-          "index": 77,
+          "index": 17,
           "text": "أحياء"
         },
         {
-          "index": 78,
+          "index": 18,
           "text": "المدينة",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 7,
       "sourceText": "One day while Magozwe was looking through the dustbins, he found an old tattered storybook. He cleaned the dirt from it and put it in his sack. Every day after that he would take out the book and look at the pictures. He did not know how to read the words.",
       "targetText": "وفي يوم من الأيام، بينما كان ماقزوي يبحث في صناديق القمامة عن شيء يأكله، إذ به يجد مجموعة قصص رثة ممزقة. قام ماقزوي بتنظيف القصص من الأوساخ ووضعها في جرابه. وكان كل يوم يخرج الكتاب من كيسه وينظر إلى الصور، إذ لم يكن ماقزوي يعرف قراءة الكلمات.",
       "tokens": [
@@ -1139,7 +1160,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 8,
       "sourceText": "The pictures told the story of a boy who grew up to be a pilot. Magozwe would daydream of being a pilot. Sometimes, he imagined that he was the boy in the story.",
       "targetText": "كانت الصور تحكي قصة طفل نشأ ليكون طياراً. أصبح ماقزوي يمضي يومه حالماً بأن يكون طياراً، وكان من حين لآخر يرى نفسه مكان ذاك الولد الذي تصفه الصور.",
       "tokens": [
@@ -1261,7 +1282,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 9,
       "sourceText": "It was cold and Magozwe was standing on the road begging. A man walked up to him. \"Hello, I'm Thomas. I work near here, at a place where you can get something to eat,\" said the man. He pointed to a yellow house with a blue roof. \"I hope you will go there to get some food?\" he asked. Magozwe looked at the man, and then at the house. \"Maybe,\" he said, and walked away.",
       "targetText": "كان الجو بارداً وكان ماقزوي يقف متسولاً في الطريق عندما تقدم إليه رجل قائلا: \"أهلاً... أنا توماس. أعمل قريباً من هنا، في مكان يمكن أن تجد فيه شيئاً تأكله\". وأشار بإصبعه إلى منزل أصفر ذي سقف أزرق، وسأل ماقزوي: \"ألا ترغب في الذهاب إلى هناك لتناول بعض الطعام؟\". نظر ماقزوي إلى الرجل ثم إلى المنزل وقال: \"ربما\" وانصرف بعيداً.",
       "tokens": [
@@ -1518,9 +1539,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Over the months that followed, the homeless boys got used to seeing Thomas around. He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people's lives. He was serious and patient, never rude or disrespectful. Some of the boys started going to the yellow and blue house to get food at midday.",
-      "targetText": "توالت الأشهر بعد ذلك، وتعود الأولاد المشردون على رؤية توماس يرتاد المكان الذي يتواجدون فيه. كان يحب الحديث إلى الناس، وخاصة من كانوا يعيشون في الشوارع. كان يستمع إلى قصص حياتهم. وكان جدياً، صبوراً، ولم يكن قاسياً أبداً ولا قليل الاحترام لهم. بدأ بعض الصبيان يترددون على المنزل ذي اللونين الأصفر والأزرق للحصول على ما يسد رمقهم عند منتصف النهار.",
+      "index": 10,
+      "sourceText": "Over the months that followed, the homeless boys got used to seeing Thomas around.",
+      "targetText": "توالت الأشهر بعد ذلك، وتعود الأولاد المشردون على رؤية توماس يرتاد المكان الذي يتواجدون فيه.",
       "tokens": [
         {
           "index": 0,
@@ -1583,198 +1604,219 @@
           "index": 14,
           "text": "فيه",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people's lives.",
+      "targetText": "كان يحب الحديث إلى الناس، وخاصة من كانوا يعيشون في الشوارع. كان يستمع إلى قصص حياتهم.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "كان"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "يحب"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "الحديث"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "إلى"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "الناس",
           "trailingPunct": "،"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "وخاصة"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "من"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "كانوا"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "يعيشون"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "في"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "الشوارع",
           "trailingPunct": "."
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "كان"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "يستمع"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "إلى"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "قصص"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "حياتهم",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "He was serious and patient, never rude or disrespectful.",
+      "targetText": "وكان جدياً، صبوراً، ولم يكن قاسياً أبداً ولا قليل الاحترام لهم.",
+      "tokens": [
         {
-          "index": 31,
+          "index": 0,
           "text": "وكان"
         },
         {
-          "index": 32,
+          "index": 1,
           "text": "جديا",
           "trailingPunct": "،"
         },
         {
-          "index": 33,
+          "index": 2,
           "text": "صبورا",
           "trailingPunct": "،"
         },
         {
-          "index": 34,
+          "index": 3,
           "text": "ولم"
         },
         {
-          "index": 35,
+          "index": 4,
           "text": "يكن"
         },
         {
-          "index": 36,
+          "index": 5,
           "text": "قاسيا"
         },
         {
-          "index": 37,
+          "index": 6,
           "text": "أبدا"
         },
         {
-          "index": 38,
+          "index": 7,
           "text": "ولا"
         },
         {
-          "index": 39,
+          "index": 8,
           "text": "قليل"
         },
         {
-          "index": 40,
+          "index": 9,
           "text": "الاحترام"
         },
         {
-          "index": 41,
+          "index": 10,
           "text": "لهم",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "Some of the boys started going to the yellow and blue house to get food at midday.",
+      "targetText": "بدأ بعض الصبيان يترددون على المنزل ذي اللونين الأصفر والأزرق للحصول على ما يسد رمقهم عند منتصف النهار.",
+      "tokens": [
         {
-          "index": 42,
+          "index": 0,
           "text": "بدأ"
         },
         {
-          "index": 43,
+          "index": 1,
           "text": "بعض"
         },
         {
-          "index": 44,
+          "index": 2,
           "text": "الصبيان"
         },
         {
-          "index": 45,
+          "index": 3,
           "text": "يترددون"
         },
         {
-          "index": 46,
+          "index": 4,
           "text": "على"
         },
         {
-          "index": 47,
+          "index": 5,
           "text": "المنزل"
         },
         {
-          "index": 48,
+          "index": 6,
           "text": "ذي"
         },
         {
-          "index": 49,
+          "index": 7,
           "text": "اللونين"
         },
         {
-          "index": 50,
+          "index": 8,
           "text": "الأصفر"
         },
         {
-          "index": 51,
+          "index": 9,
           "text": "والأزرق"
         },
         {
-          "index": 52,
+          "index": 10,
           "text": "للحصول"
         },
         {
-          "index": 53,
+          "index": 11,
           "text": "على"
         },
         {
-          "index": 54,
+          "index": 12,
           "text": "ما"
         },
         {
-          "index": 55,
+          "index": 13,
           "text": "يسد"
         },
         {
-          "index": 56,
+          "index": 14,
           "text": "رمقهم"
         },
         {
-          "index": 57,
+          "index": 15,
           "text": "عند"
         },
         {
-          "index": 58,
+          "index": 16,
           "text": "منتصف"
         },
         {
-          "index": 59,
+          "index": 17,
           "text": "النهار",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
+      "index": 14,
       "sourceText": "Magozwe was sitting on the pavement looking at his picture book when Thomas sat down next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a pilot,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"I don't know, I can't read,\" said Magozwe quietly.",
       "targetText": "كان ماقزوي يوما ما جالساً على الرصيف يتأمل كتاب الصور عندما جلس توماس لجانبه وسأله: \"عما تحكي هذه القصة؟\". أجاب ماقزوي: \"عن ولد أصبح طياراً\". قال توماس: \"ما اسم هذا الولد؟\" أجاب ماقزوي بهدوء: \"لا أعرف. لا أستطيع القراءة\".",
       "tokens": [
@@ -1950,7 +1992,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 15,
       "sourceText": "When they met, Magozwe began to tell his own story to Thomas. It was the story of his uncle and why he ran away. Thomas didn't talk a lot, and he didn't tell Magozwe what to do, but he always listened carefully. Sometimes they would talk while they ate at the house with the blue roof.",
       "targetText": "عندما تقابلا، بدأ ماقزوي يسرد قصته على توماس، قصته مع خاله وكيف هرب منه. لم يتكلم توماس كثيرا، ولم يُمْلِ على ماقزوي ما يجب عليه فعله، لكنه كان يصغي إليه بانتباه طوال الوقت. وكانا أحياناً يواصلان حديثهما بينما يتناولان الطعام في المنزل ذي السقف الأزرق.",
       "tokens": [
@@ -2144,7 +2186,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 16,
       "sourceText": "Around Magozwe's tenth birthday, Thomas gave him a new storybook. It was a story about a village boy who grew up to be a famous soccer player. Thomas read that story to Magozwe many times, until one day he said, \"I think it's time you went to school and learned to read. What do you think?\" Thomas explained that he knew of a place where children could stay, and go to school.",
       "targetText": "وبحلول عيد ميلاد ماقزوي العاشر، أهداه توماس قصةً جديدةً. كانت القصة تحكي عن ولد نشأ في قرية ليصبح بعد ذلك لاعب كرة قدم مشهور. قرأ توماس القصة مرات عديدة لماقزوي، ثم قال له في أحد الأيام: \"أظن أن الوقت قد حان لتذهب إلى المدرسة وتتعلم القراءة، ما رأيك؟\" وأوضح له بأنه يعرف مكانا يمكن لأطفال الشوارع أن يقيموا فيه ويرتادوا المدرسة.",
       "tokens": [
@@ -2404,7 +2446,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 17,
       "sourceText": "Magozwe thought about this new place, and about going to school. What if his uncle was right and he was too stupid to learn anything? What if they beat him at this new place? He was afraid. \"Maybe it is better to stay living on the street,\" he thought.",
       "targetText": "فكر ماقزوي في هذا المكان الجديد وفي الذهاب إلى المدرسة وتساءل: \"ماذا لو كان خاله على حق حينما نعته بالغبي؟ لن يستطيع تعلم أي شيء عند ذلك. ماذا لو قاموا بضربه في ذاك المكان الجديد؟\" شعر ماقزوي بالخوف وقال محدثا نفسه: \"قد يكون من الأفضل لي مواصلة العيش في الشارع\".",
       "tokens": [
@@ -2619,7 +2661,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 18,
       "sourceText": "He shared his fears with Thomas. Over time the man reassured the boy that life could be better at the new place.",
       "targetText": "أعلم ماقزوي توماس بمخاوفه. وبمرور الوقت طمأن توماس الصبي بأن الحياة قد تكون أفضل في المكان الجديد.",
       "tokens": [
@@ -2696,7 +2738,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 19,
       "sourceText": "And so Magozwe moved into a room in a house with a green roof. He shared the room with two other boys. Altogether there were ten children living at that house. Along with Auntie Cissy and her husband, three dogs, a cat, and an old goat.",
       "targetText": "لذا انتقل ماقزوي للعيش بغرفة في منزل ذي سقف أخضر. تقاسم الغرفة مع صبيين آخرين. كان المنزل يضم عشرة أولاد إلى جانب العمة سيسي وزوجها وثلاثة كلاب وقطة وعنزة عجوز.",
       "tokens": [
@@ -2826,7 +2868,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 20,
       "sourceText": "Magozwe started school and it was difficult. He had a lot to catch up. Sometimes he wanted to give up. But he thought about the pilot and the soccer player in the storybooks. Like them, he did not give up.",
       "targetText": "بدأ ماقزوي الدراسة. كانت صعبة في البدء، وكان عليه أن يعمل جاهداً لتدارك ضعفه. مرت عليه لحظات يأس أراد فيها أن يغادر المكان لكنه كان في كل مرة يتذكر قائد الطائرة ولاعب كرة القدم اللذين تحكي عنهما القصص، وعقد العزم على ألا يغادر المدرسة وأن يواصل تعليمه.",
       "tokens": [
@@ -3026,7 +3068,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 21,
       "sourceText": "Magozwe was sitting in the yard at the house with the green roof, reading a storybook from school. Thomas came up and sat next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a teacher,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"His name is Magozwe,\" said Magozwe with a smile.",
       "targetText": "وفي يوم من الأيام، كان ماقزوي جالسا في فناء المنزل ذي السقف الأخضر يقرأ قصة من المدرسة عندما أقبل توماس وجلس لجانبه سائلا: \"عما تتحدث القصة؟\" رد ماقزوي قائلا: \"إنها تحكي عن صبي أصبح مدرسا\" سأل توماس: \"ما اسم هذا الصبي؟\" أجاب ماقروي مبتسما: \"اسمه ماقزوي\".",
       "tokens": [

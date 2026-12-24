@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "The Oaxaca artisan market buzzes on Saturday mornings. Clara, an English tourist, was walking through the stalls with Pablo, a local guide who knew every corner of the market.",
-      "targetText": "El mercado de artesanos de Oaxaca bulle los sábados por la mañana. Clara, una turista inglesa, recorría los puestos con Pablo, un guía local que conocía cada rincón del mercado.",
+      "sourceText": "The Oaxaca artisan market buzzes on Saturday mornings.",
+      "targetText": "El mercado de artesanos de Oaxaca bulle los sábados por la mañana.",
       "tokens": [
         {
           "index": 0,
@@ -66,87 +66,94 @@
           "index": 11,
           "text": "mañana",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Clara, an English tourist, was walking through the stalls with Pablo, a local guide who knew every corner of the market.",
+      "targetText": "Clara, una turista inglesa, recorría los puestos con Pablo, un guía local que conocía cada rincón del mercado.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Clara",
           "trailingPunct": ","
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "una"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "turista"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "inglesa",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "recorría"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "los"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "puestos"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "con"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "Pablo",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "un"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "guía"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "local"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "que"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "conocía"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "cada"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "rincón"
         },
         {
-          "index": 28,
+          "index": 16,
           "text": "del"
         },
         {
-          "index": 29,
+          "index": 17,
           "text": "mercado",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "Pablo pointed out the textiles, the wooden masks, and the clay pieces while explaining the origin of each piece with a confidence that Clara admired.",
       "targetText": "Pablo señalaba los textiles, las máscaras de madera y las piezas de barro mientras explicaba el origen de cada pieza con una seguridad que Clara admiraba.",
       "tokens": [
@@ -260,9 +267,9 @@
       ]
     },
     {
-      "index": 2,
-      "sourceText": "At a stall at the back, a Zapotec artisan was arranging hand-painted clay pieces shaped like animals and flowers. Clara stopped in front of a small figure: a jaguar with blue spots.",
-      "targetText": "En un puesto del fondo, un artesano zapoteca ordenaba piezas de barro pintadas a mano con formas de animales y flores. Clara se detuvo frente a una figura pequeña: un jaguar con manchas azules.",
+      "index": 3,
+      "sourceText": "At a stall at the back, a Zapotec artisan was arranging hand-painted clay pieces shaped like animals and flowers.",
+      "targetText": "En un puesto del fondo, un artesano zapoteca ordenaba piezas de barro pintadas a mano con formas de animales y flores.",
       "tokens": [
         {
           "index": 0,
@@ -351,65 +358,72 @@
           "index": 20,
           "text": "flores",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Clara stopped in front of a small figure: a jaguar with blue spots.",
+      "targetText": "Clara se detuvo frente a una figura pequeña: un jaguar con manchas azules.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Clara"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "se"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "detuvo"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "frente"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "a"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "una"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "figura"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "pequeña",
           "trailingPunct": ":"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "un"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "jaguar"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "con"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "manchas"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "azules",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
+      "index": 5,
       "sourceText": "'How much does it cost?' Clara asked in her halting Spanish. The artisan smiled and said a price. Pablo interjected: 'He says three hundred pesos. A bit expensive, but it's authentic.'",
       "targetText": "—¿Cuánto cuesta? —preguntó Clara en su español titubeante. El artesano sonrió y dijo un precio. Pablo intervino: «Dice que trescientos pesos. Un poco caro, pero es auténtico».",
       "tokens": [
@@ -535,9 +549,9 @@
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Clara didn't know if it was expensive or cheap. She liked the figure, but something in the artisan's gaze made her feel that this piece wasn't a simple travel souvenir.",
-      "targetText": "Clara no sabía si era caro o barato. Le gustaba la figura, pero algo en la mirada del artesano la hizo sentir que aquella pieza no era un simple recuerdo de viaje.",
+      "index": 6,
+      "sourceText": "Clara didn't know if it was expensive or cheap.",
+      "targetText": "Clara no sabía si era caro o barato.",
       "tokens": [
         {
           "index": 0,
@@ -571,112 +585,119 @@
           "index": 7,
           "text": "barato",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "She liked the figure, but something in the artisan's gaze made her feel that this piece wasn't a simple travel souvenir.",
+      "targetText": "Le gustaba la figura, pero algo en la mirada del artesano la hizo sentir que aquella pieza no era un simple recuerdo de viaje.",
+      "tokens": [
         {
-          "index": 8,
+          "index": 0,
           "text": "Le"
         },
         {
-          "index": 9,
+          "index": 1,
           "text": "gustaba"
         },
         {
-          "index": 10,
+          "index": 2,
           "text": "la"
         },
         {
-          "index": 11,
+          "index": 3,
           "text": "figura",
           "trailingPunct": ","
         },
         {
-          "index": 12,
+          "index": 4,
           "text": "pero"
         },
         {
-          "index": 13,
+          "index": 5,
           "text": "algo"
         },
         {
-          "index": 14,
+          "index": 6,
           "text": "en"
         },
         {
-          "index": 15,
+          "index": 7,
           "text": "la"
         },
         {
-          "index": 16,
+          "index": 8,
           "text": "mirada"
         },
         {
-          "index": 17,
+          "index": 9,
           "text": "del"
         },
         {
-          "index": 18,
+          "index": 10,
           "text": "artesano",
           "gloss": "artisan / craftsman"
         },
         {
-          "index": 19,
+          "index": 11,
           "text": "la"
         },
         {
-          "index": 20,
+          "index": 12,
           "text": "hizo"
         },
         {
-          "index": 21,
+          "index": 13,
           "text": "sentir"
         },
         {
-          "index": 22,
+          "index": 14,
           "text": "que"
         },
         {
-          "index": 23,
+          "index": 15,
           "text": "aquella"
         },
         {
-          "index": 24,
+          "index": 16,
           "text": "pieza"
         },
         {
-          "index": 25,
+          "index": 17,
           "text": "no"
         },
         {
-          "index": 26,
+          "index": 18,
           "text": "era"
         },
         {
-          "index": 27,
+          "index": 19,
           "text": "un"
         },
         {
-          "index": 28,
+          "index": 20,
           "text": "simple"
         },
         {
-          "index": 29,
+          "index": 21,
           "text": "recuerdo"
         },
         {
-          "index": 30,
+          "index": 22,
           "text": "de"
         },
         {
-          "index": 31,
+          "index": 23,
           "text": "viaje",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "The artisan started speaking in Spanish, but mid-sentence he switched to his mother tongue and said something Clara didn't understand. Pablo frowned and didn't translate.",
-      "targetText": "El artesano empezó a hablar en español, pero a media frase cambió a su lengua materna y dijo algo que Clara no entendió. Pablo frunció el ceño y no tradujo.",
+      "index": 8,
+      "sourceText": "The artisan started speaking in Spanish, but mid-sentence he switched to his mother tongue and said something Clara didn't understand.",
+      "targetText": "El artesano empezó a hablar en español, pero a media frase cambió a su lengua materna y dijo algo que Clara no entendió.",
       "tokens": [
         {
           "index": 0,
@@ -772,40 +793,47 @@
           "index": 22,
           "text": "entendió",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "Pablo frowned and didn't translate.",
+      "targetText": "Pablo frunció el ceño y no tradujo.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Pablo"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "frunció"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "el"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "ceño"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "y"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "no"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "tradujo",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
+      "index": 10,
       "sourceText": "'What did he say?' Clara asked. Pablo hesitated. 'It's not important. Workshop things. Do you want to haggle or pay the price?'",
       "targetText": "—¿Qué ha dicho? —preguntó Clara. Pablo dudó. «No es importante. Cosas del taller. ¿Quieres regatear o lo pagas?»",
       "tokens": [
@@ -894,7 +922,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "sourceText": "Clara sensed that Pablo was avoiding something. She paid the three hundred pesos, but instead of leaving, she stayed looking at the piece. 'Why did you make this jaguar?' she asked the artisan directly.",
       "targetText": "Clara intuyó que Pablo evitaba algo. Pagó los trescientos pesos, pero en lugar de irse, se quedó mirando la pieza. «¿Por qué hizo ese jaguar?», preguntó directamente al artesano.",
       "tokens": [
@@ -1025,9 +1053,9 @@
       ]
     },
     {
-      "index": 8,
-      "sourceText": "The artisan looked her in the eyes. Then, with gestures and scattered words, he told her a story that Clara half-understood: the jaguar was the guardian of a spring that his grandfather had protected until the roads came.",
-      "targetText": "El artesano la miró a los ojos. Entonces, con gestos y palabras sueltas, le contó una historia que Clara entendió a medias: el jaguar era el guardián de un manantial que su abuelo había protegido hasta que llegaron las carreteras.",
+      "index": 12,
+      "sourceText": "The artisan looked her in the eyes.",
+      "targetText": "El artesano la miró a los ojos.",
       "tokens": [
         {
           "index": 0,
@@ -1058,150 +1086,157 @@
           "index": 6,
           "text": "ojos",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "Then, with gestures and scattered words, he told her a story that Clara half-understood: the jaguar was the guardian of a spring that his grandfather had protected until the roads came.",
+      "targetText": "Entonces, con gestos y palabras sueltas, le contó una historia que Clara entendió a medias: el jaguar era el guardián de un manantial que su abuelo había protegido hasta que llegaron las carreteras.",
+      "tokens": [
         {
-          "index": 7,
+          "index": 0,
           "text": "Entonces",
           "trailingPunct": ","
         },
         {
-          "index": 8,
+          "index": 1,
           "text": "con"
         },
         {
-          "index": 9,
+          "index": 2,
           "text": "gestos"
         },
         {
-          "index": 10,
+          "index": 3,
           "text": "y"
         },
         {
-          "index": 11,
+          "index": 4,
           "text": "palabras"
         },
         {
-          "index": 12,
+          "index": 5,
           "text": "sueltas",
           "trailingPunct": ","
         },
         {
-          "index": 13,
+          "index": 6,
           "text": "le"
         },
         {
-          "index": 14,
+          "index": 7,
           "text": "contó"
         },
         {
-          "index": 15,
+          "index": 8,
           "text": "una"
         },
         {
-          "index": 16,
+          "index": 9,
           "text": "historia"
         },
         {
-          "index": 17,
+          "index": 10,
           "text": "que"
         },
         {
-          "index": 18,
+          "index": 11,
           "text": "Clara"
         },
         {
-          "index": 19,
+          "index": 12,
           "text": "entendió"
         },
         {
-          "index": 20,
+          "index": 13,
           "text": "a"
         },
         {
-          "index": 21,
+          "index": 14,
           "text": "medias",
           "trailingPunct": ":"
         },
         {
-          "index": 22,
+          "index": 15,
           "text": "el"
         },
         {
-          "index": 23,
+          "index": 16,
           "text": "jaguar"
         },
         {
-          "index": 24,
+          "index": 17,
           "text": "era"
         },
         {
-          "index": 25,
+          "index": 18,
           "text": "el"
         },
         {
-          "index": 26,
+          "index": 19,
           "text": "guardián"
         },
         {
-          "index": 27,
+          "index": 20,
           "text": "de"
         },
         {
-          "index": 28,
+          "index": 21,
           "text": "un"
         },
         {
-          "index": 29,
+          "index": 22,
           "text": "manantial",
           "gloss": "spring / water source"
         },
         {
-          "index": 30,
+          "index": 23,
           "text": "que"
         },
         {
-          "index": 31,
+          "index": 24,
           "text": "su"
         },
         {
-          "index": 32,
+          "index": 25,
           "text": "abuelo"
         },
         {
-          "index": 33,
+          "index": 26,
           "text": "había"
         },
         {
-          "index": 34,
+          "index": 27,
           "text": "protegido"
         },
         {
-          "index": 35,
+          "index": 28,
           "text": "hasta"
         },
         {
-          "index": 36,
+          "index": 29,
           "text": "que"
         },
         {
-          "index": 37,
+          "index": 30,
           "text": "llegaron"
         },
         {
-          "index": 38,
+          "index": 31,
           "text": "las"
         },
         {
-          "index": 39,
+          "index": 32,
           "text": "carreteras",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Pablo listened in silence. When the artisan finished, Pablo said: 'He says the jaguar was left without water. That the figure holds the memory of the place where he grew up. I didn't want to translate it because I didn't know if it was a big deal.'",
-      "targetText": "Pablo escuchó en silencio. Cuando el artesano terminó, Pablo dijo: «Dice que el jaguar se quedó sin agua. Que la figura guarda la memoria del lugar donde él creció. No quise traducirlo porque no sabía si era para tanto».",
+      "index": 14,
+      "sourceText": "Pablo listened in silence. When the artisan finished, Pablo said: 'He says the jaguar was left without water.",
+      "targetText": "Pablo escuchó en silencio. Cuando el artesano terminó, Pablo dijo: «Dice que el jaguar se quedó sin agua.",
       "tokens": [
         {
           "index": 0,
@@ -1280,99 +1315,106 @@
           "index": 17,
           "text": "agua",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "That the figure holds the memory of the place where he grew up. I didn't want to translate it because I didn't know if it was a big deal.'",
+      "targetText": "Que la figura guarda la memoria del lugar donde él creció. No quise traducirlo porque no sabía si era para tanto».",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Que"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "la"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "figura"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "guarda"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "la"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "memoria"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "del"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "lugar"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "donde"
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "él"
         },
         {
-          "index": 28,
+          "index": 10,
           "text": "creció",
           "trailingPunct": "."
         },
         {
-          "index": 29,
+          "index": 11,
           "text": "No"
         },
         {
-          "index": 30,
+          "index": 12,
           "text": "quise"
         },
         {
-          "index": 31,
+          "index": 13,
           "text": "traducirlo"
         },
         {
-          "index": 32,
+          "index": 14,
           "text": "porque"
         },
         {
-          "index": 33,
+          "index": 15,
           "text": "no"
         },
         {
-          "index": 34,
+          "index": 16,
           "text": "sabía"
         },
         {
-          "index": 35,
+          "index": 17,
           "text": "si"
         },
         {
-          "index": 36,
+          "index": 18,
           "text": "era"
         },
         {
-          "index": 37,
+          "index": 19,
           "text": "para"
         },
         {
-          "index": 38,
+          "index": 20,
           "text": "tanto",
           "trailingPunct": "»."
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "Clara put the piece away more carefully than if it were made of glass. It wasn't a decorative jaguar: it was a clay testimony, the memory of a place that no longer existed.",
-      "targetText": "Clara guardó la pieza con más cuidado que si fuera de cristal. No era un jaguar decorativo: era un testimonio de barro, la memoria de un lugar que ya no existía.",
+      "index": 16,
+      "sourceText": "Clara put the piece away more carefully than if it were made of glass.",
+      "targetText": "Clara guardó la pieza con más cuidado que si fuera de cristal.",
       "tokens": [
         {
           "index": 0,
@@ -1422,94 +1464,101 @@
           "index": 11,
           "text": "cristal",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "It wasn't a decorative jaguar: it was a clay testimony, the memory of a place that no longer existed.",
+      "targetText": "No era un jaguar decorativo: era un testimonio de barro, la memoria de un lugar que ya no existía.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "No"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "era"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "un"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "jaguar"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "decorativo",
           "trailingPunct": ":"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "era"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "un"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "testimonio",
           "gloss": "testimony / witness"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "de"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "barro",
           "trailingPunct": ",",
           "gloss": "clay / earthenware"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "la"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "memoria"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "de"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "un"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "lugar"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "que"
         },
         {
-          "index": 28,
+          "index": 16,
           "text": "ya"
         },
         {
-          "index": 29,
+          "index": 17,
           "text": "no"
         },
         {
-          "index": 30,
+          "index": 18,
           "text": "existía",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 11,
-      "sourceText": "Upon leaving the market, Clara said: 'You know? I prefer not having understood the full translation. Some stories feel better without exact words.'",
-      "targetText": "Al salir del mercado, Clara dijo: «¿Sabes? Prefiero no haber entendido la traducción completa. Algunas historias se sienten mejor sin palabras exactas».",
+      "index": 18,
+      "sourceText": "Upon leaving the market, Clara said: 'You know? I prefer not having understood the full translation.",
+      "targetText": "Al salir del mercado, Clara dijo: «¿Sabes? Prefiero no haber entendido la traducción completa.",
       "tokens": [
         {
           "index": 0,
@@ -1571,37 +1620,44 @@
           "index": 13,
           "text": "completa",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "Some stories feel better without exact words.'",
+      "targetText": "Algunas historias se sienten mejor sin palabras exactas».",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Algunas"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "historias"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "se"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "sienten"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "mejor"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "sin"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "palabras"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "exactas",
           "trailingPunct": "»."
         }

@@ -713,8 +713,8 @@
     },
     {
       "index": 7,
-      "sourceText": "Lucía accepted on one condition: if the confused customer came back, they wouldn’t embarrass him in front of everyone. Ten minutes later, the man came back with the box almost full and said, “I grabbed them without looking; I’m really sorry.”",
-      "targetText": "Lucía aceptó con una condición: si volvía el cliente confundido, no lo avergonzarían delante de todos. Diez minutos después, el hombre volvió con la caja casi llena y dijo: “Los cogí sin mirar; mil disculpas”.",
+      "sourceText": "Lucía accepted on one condition: if the confused customer came back, they wouldn’t embarrass him in front of everyone.",
+      "targetText": "Lucía aceptó con una condición: si volvía el cliente confundido, no lo avergonzarían delante de todos.",
       "tokens": [
         {
           "index": 0,
@@ -782,86 +782,93 @@
           "index": 15,
           "text": "todos",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "Ten minutes later, the man came back with the box almost full and said, “I grabbed them without looking; I’m really sorry.”",
+      "targetText": "Diez minutos después, el hombre volvió con la caja casi llena y dijo: “Los cogí sin mirar; mil disculpas”.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Diez"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "minutos"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "después",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "el"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "hombre"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "volvió"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "con"
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "la"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "caja"
         },
         {
-          "index": 25,
+          "index": 9,
           "text": "casi"
         },
         {
-          "index": 26,
+          "index": 10,
           "text": "llena"
         },
         {
-          "index": 27,
+          "index": 11,
           "text": "y"
         },
         {
-          "index": 28,
+          "index": 12,
           "text": "dijo",
           "trailingPunct": ":"
         },
         {
-          "index": 29,
+          "index": 13,
           "text": "Los",
           "leadingPunct": "“"
         },
         {
-          "index": 30,
+          "index": 14,
           "text": "cogí",
           "gloss": "I took them"
         },
         {
-          "index": 31,
+          "index": 15,
           "text": "sin"
         },
         {
-          "index": 32,
+          "index": 16,
           "text": "mirar",
           "trailingPunct": ";"
         },
         {
-          "index": 33,
+          "index": 17,
           "text": "mil"
         },
         {
-          "index": 34,
+          "index": 18,
           "text": "disculpas",
           "trailingPunct": "”."
         }

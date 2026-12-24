@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "The small bus stop in my village was busy with people and overloaded buses. On the ground were even more things to load. Touts were shouting the names where their buses were going.",
-      "targetText": "Den lille busstasjonen i landsbyen min var travel og stappfull av busser. På bakken var det flere ting som skulle lastes. Medhjelpere ropte navnene på stedene dit bussene gikk.",
+      "sourceText": "The small bus stop in my village was busy with people and overloaded buses. On the ground were even more things to load.",
+      "targetText": "Den lille busstasjonen i landsbyen min var travel og stappfull av busser. På bakken var det flere ting som skulle lastes.",
       "tokens": [
         {
           "index": 0,
@@ -103,44 +103,51 @@
           "index": 20,
           "text": "lastes",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Touts were shouting the names where their buses were going.",
+      "targetText": "Medhjelpere ropte navnene på stedene dit bussene gikk.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Medhjelpere"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "ropte"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "navnene"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "på"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "stedene"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "dit"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "bussene"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "gikk",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "\"City! City! Going west!\" I heard a tout shouting. That was the bus I needed to catch.",
       "targetText": "«Byen! Byen! Vestover!» hørte jeg en medhjelper rope. Det var bussen jeg måtte ta.",
       "tokens": [
@@ -209,9 +216,9 @@
       ]
     },
     {
-      "index": 2,
-      "sourceText": "The city bus was almost full, but more people were still pushing to get on. Some packed their luggage under the bus. Others put theirs on the racks inside.",
-      "targetText": "Bussen til byen var nesten full, men flere folk dyttet for å komme om bord. Noen plasserte bagasjen sin i bagasjerommet under bussen. Andre la den på hyllene inne i bussen.",
+      "index": 3,
+      "sourceText": "The city bus was almost full, but more people were still pushing to get on. Some packed their luggage under the bus.",
+      "targetText": "Bussen til byen var nesten full, men flere folk dyttet for å komme om bord. Noen plasserte bagasjen sin i bagasjerommet under bussen.",
       "tokens": [
         {
           "index": 0,
@@ -307,46 +314,53 @@
           "index": 22,
           "text": "bussen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Others put theirs on the racks inside.",
+      "targetText": "Andre la den på hyllene inne i bussen.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Andre"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "la"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "den"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "på"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "hyllene"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "inne"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "i"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "bussen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "New passengers clutched their tickets as they looked for somewhere to sit in the crowded bus. Women with young children made them comfortable for the long journey.",
-      "targetText": "Nye passasjerer klamret seg til billettene sine mens de så etter et sted å sitte siden det var trangt om plassen. Kvinner med unge barn la til rette for dem så de skulle få det behagelig under den lange reisen.",
+      "index": 5,
+      "sourceText": "New passengers clutched their tickets as they looked for somewhere to sit in the crowded bus.",
+      "targetText": "Nye passasjerer klamret seg til billettene sine mens de så etter et sted å sitte siden det var trangt om plassen.",
       "tokens": [
         {
           "index": 0,
@@ -432,90 +446,97 @@
           "index": 20,
           "text": "plassen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Women with young children made them comfortable for the long journey.",
+      "targetText": "Kvinner med unge barn la til rette for dem så de skulle få det behagelig under den lange reisen.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Kvinner"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "med"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "unge"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "barn"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "la"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "til"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "rette"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "for"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "dem"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "så"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "de"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "skulle"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "få"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "det"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "behagelig"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "under"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "den"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "lange"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "reisen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "I squeezed in next to a window. The person sitting next to me was holding tightly to a green plastic bag. He wore old sandals, a worn out coat, and he looked nervous.",
-      "targetText": "Jeg presset meg inn ved siden av et vindu. Personen som satt ved siden av meg, holdt hardt om en grønn plastpose. Han hadde på seg gamle sandaler, en utslitt frakk, og han så nervøs ut.",
+      "index": 7,
+      "sourceText": "I squeezed in next to a window. The person sitting next to me was holding tightly to a green plastic bag.",
+      "targetText": "Jeg presset meg inn ved siden av et vindu. Personen som satt ved siden av meg, holdt hardt om en grønn plastpose.",
       "tokens": [
         {
           "index": 0,
@@ -607,72 +628,79 @@
           "index": 21,
           "text": "plastpose",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "He wore old sandals, a worn out coat, and he looked nervous.",
+      "targetText": "Han hadde på seg gamle sandaler, en utslitt frakk, og han så nervøs ut.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "hadde"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "på"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "seg"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "gamle"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "sandaler",
           "trailingPunct": ","
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "en"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "utslitt"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "frakk",
           "trailingPunct": ","
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "han"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "så"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "nervøs"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "ut",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "I looked outside the bus and realised that I was leaving my village, the place where I had grown up. I was going to the big city.",
-      "targetText": "Jeg så ut av bussen og innså at jeg var i ferd med å forlate landsbyen min, stedet hvor jeg hadde vokst opp. Jeg skulle dra til den store byen.",
+      "index": 9,
+      "sourceText": "I looked outside the bus and realised that I was leaving my village, the place where I had grown up.",
+      "targetText": "Jeg så ut av bussen og innså at jeg var i ferd med å forlate landsbyen min, stedet hvor jeg hadde vokst opp.",
       "tokens": [
         {
           "index": 0,
@@ -767,42 +795,49 @@
           "index": 22,
           "text": "opp",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "I was going to the big city.",
+      "targetText": "Jeg skulle dra til den store byen.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Jeg"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "skulle"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "dra"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "til"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "den"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "store"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "byen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The loading was completed and all passengers were seated. Hawkers still pushed their way into the bus to sell their goods to the passengers. Everyone was shouting the names of what was available for sale. The words sounded funny to me.",
-      "targetText": "Lastingen av bagasjen var ferdig, og alle passasjerene hadde satt seg. Gateselgere presset seg fortsatt inn i bussen for å selge varene sine til passasjerene. Alle ropte navnene på det de hadde til salgs. Jeg syntes ordene hørtes merkelige ut.",
+      "index": 11,
+      "sourceText": "The loading was completed and all passengers were seated.",
+      "targetText": "Lastingen av bagasjen var ferdig, og alle passasjerene hadde satt seg.",
       "tokens": [
         {
           "index": 0,
@@ -849,132 +884,146 @@
           "index": 10,
           "text": "seg",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "Hawkers still pushed their way into the bus to sell their goods to the passengers.",
+      "targetText": "Gateselgere presset seg fortsatt inn i bussen for å selge varene sine til passasjerene.",
+      "tokens": [
         {
-          "index": 11,
+          "index": 0,
           "text": "Gateselgere"
         },
         {
-          "index": 12,
+          "index": 1,
           "text": "presset"
         },
         {
-          "index": 13,
+          "index": 2,
           "text": "seg"
         },
         {
-          "index": 14,
+          "index": 3,
           "text": "fortsatt"
         },
         {
-          "index": 15,
+          "index": 4,
           "text": "inn"
         },
         {
-          "index": 16,
+          "index": 5,
           "text": "i"
         },
         {
-          "index": 17,
+          "index": 6,
           "text": "bussen"
         },
         {
-          "index": 18,
+          "index": 7,
           "text": "for"
         },
         {
-          "index": 19,
+          "index": 8,
           "text": "å"
         },
         {
-          "index": 20,
+          "index": 9,
           "text": "selge"
         },
         {
-          "index": 21,
+          "index": 10,
           "text": "varene"
         },
         {
-          "index": 22,
+          "index": 11,
           "text": "sine"
         },
         {
-          "index": 23,
+          "index": 12,
           "text": "til"
         },
         {
-          "index": 24,
+          "index": 13,
           "text": "passasjerene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "Everyone was shouting the names of what was available for sale. The words sounded funny to me.",
+      "targetText": "Alle ropte navnene på det de hadde til salgs. Jeg syntes ordene hørtes merkelige ut.",
+      "tokens": [
         {
-          "index": 25,
+          "index": 0,
           "text": "Alle"
         },
         {
-          "index": 26,
+          "index": 1,
           "text": "ropte"
         },
         {
-          "index": 27,
+          "index": 2,
           "text": "navnene"
         },
         {
-          "index": 28,
+          "index": 3,
           "text": "på"
         },
         {
-          "index": 29,
+          "index": 4,
           "text": "det"
         },
         {
-          "index": 30,
+          "index": 5,
           "text": "de"
         },
         {
-          "index": 31,
+          "index": 6,
           "text": "hadde"
         },
         {
-          "index": 32,
+          "index": 7,
           "text": "til"
         },
         {
-          "index": 33,
+          "index": 8,
           "text": "salgs",
           "trailingPunct": "."
         },
         {
-          "index": 34,
+          "index": 9,
           "text": "Jeg"
         },
         {
-          "index": 35,
+          "index": 10,
           "text": "syntes"
         },
         {
-          "index": 36,
+          "index": 11,
           "text": "ordene"
         },
         {
-          "index": 37,
+          "index": 12,
           "text": "hørtes"
         },
         {
-          "index": 38,
+          "index": 13,
           "text": "merkelige"
         },
         {
-          "index": 39,
+          "index": 14,
           "text": "ut",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "A few passengers bought drinks, others bought small snacks and began to chew. Those who did not have any money, like me, just watched.",
-      "targetText": "Noen få passasjerer kjøpte noe å drikke, andre kjøpte små snacks som de begynte å tygge på. De som ikke hadde noen penger, som jeg, bare så på.",
+      "index": 14,
+      "sourceText": "A few passengers bought drinks, others bought small snacks and began to chew.",
+      "targetText": "Noen få passasjerer kjøpte noe å drikke, andre kjøpte små snacks som de begynte å tygge på.",
       "tokens": [
         {
           "index": 0,
@@ -1045,60 +1094,67 @@
           "index": 16,
           "text": "på",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "Those who did not have any money, like me, just watched.",
+      "targetText": "De som ikke hadde noen penger, som jeg, bare så på.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "De"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "som"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "hadde"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "noen"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "penger",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "som"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "jeg",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "bare"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "så"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "på",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "These activities were interrupted by the hooting of the bus, a sign that we were ready to leave. The tout yelled at the hawkers to get out.",
-      "targetText": "Disse aktivitetene ble avbrutt av tutingen til bussen, et tegn på at vi var klare til å dra. En medhjelper ropte at gateselgerne måtte komme seg ut.",
+      "index": 16,
+      "sourceText": "These activities were interrupted by the hooting of the bus, a sign that we were ready to leave.",
+      "targetText": "Disse aktivitetene ble avbrutt av tutingen til bussen, et tegn på at vi var klare til å dra.",
       "tokens": [
         {
           "index": 0,
@@ -1173,50 +1229,57 @@
           "index": 17,
           "text": "dra",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "The tout yelled at the hawkers to get out.",
+      "targetText": "En medhjelper ropte at gateselgerne måtte komme seg ut.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "En"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "medhjelper"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "ropte"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "at"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "gateselgerne"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "måtte"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "komme"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "seg"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "ut",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Hawkers pushed each other to make their way out of the bus. Some gave back change to the travellers. Others made last minute attempts to sell more items.",
-      "targetText": "Gateselgere dyttet hverandre for å komme seg ut av bussen. Noen ga tilbake vekslepenger til de reisende. Andre forsøkte i siste liten å selge noen flere varer.",
+      "index": 18,
+      "sourceText": "Hawkers pushed each other to make their way out of the bus. Some gave back change to the travellers.",
+      "targetText": "Gateselgere dyttet hverandre for å komme seg ut av bussen. Noen ga tilbake vekslepenger til de reisende.",
       "tokens": [
         {
           "index": 0,
@@ -1287,52 +1350,59 @@
           "index": 16,
           "text": "reisende",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "Others made last minute attempts to sell more items.",
+      "targetText": "Andre forsøkte i siste liten å selge noen flere varer.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Andre"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "forsøkte"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "i"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "siste"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "liten"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "selge"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "noen"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "flere"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "varer",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
+      "index": 20,
       "sourceText": "As the bus left the bus stop, I stared out of the window. I wondered if I would ever go back to my village again.",
       "targetText": "Idet bussen forlot busstasjonen, stirret jeg ut av vinduet. Jeg lurte på om jeg noensinne skulle komme tilbake til landsbyen min igjen.",
       "tokens": [
@@ -1430,7 +1500,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 21,
       "sourceText": "As the journey progressed, the inside of the bus got very hot. I closed my eyes hoping to sleep.",
       "targetText": "Etter hvert som reisen fortsatte, ble det veldig varmt i bussen. Jeg lukket øynene og håpet å få sove.",
       "tokens": [
@@ -1516,9 +1586,9 @@
       ]
     },
     {
-      "index": 12,
-      "sourceText": "But my mind drifted back home. Will my mother be safe? Will my rabbits fetch any money? Will my brother remember to water my tree seedlings?",
-      "targetText": "Men tankene mine vandret hjem. Kommer moren min til å bli trygg? Kommer kaninene mine til å innbringe noen penger? Kommer broren min til å huske å vanne de nyutsprungne trærne mine?",
+      "index": 22,
+      "sourceText": "But my mind drifted back home. Will my mother be safe? Will my rabbits fetch any money?",
+      "targetText": "Men tankene mine vandret hjem. Kommer moren min til å bli trygg? Kommer kaninene mine til å innbringe noen penger?",
       "tokens": [
         {
           "index": 0,
@@ -1602,60 +1672,67 @@
           "index": 19,
           "text": "penger",
           "trailingPunct": "?"
-        },
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "sourceText": "Will my brother remember to water my tree seedlings?",
+      "targetText": "Kommer broren min til å huske å vanne de nyutsprungne trærne mine?",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Kommer"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "broren"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "min"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "til"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "huske"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "å"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "vanne"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "de"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "nyutsprungne"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "trærne"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "mine",
           "trailingPunct": "?"
         }
       ]
     },
     {
-      "index": 13,
+      "index": 24,
       "sourceText": "On the way, I memorised the name of the place where my uncle lived in the big city. I was still mumbling it when I fell asleep.",
       "targetText": "På veien lærte jeg meg utenat navnet på stedet i den store byen der onkelen min bodde. Jeg mumlet fortsatt da jeg falt i søvn.",
       "tokens": [
@@ -1764,9 +1841,9 @@
       ]
     },
     {
-      "index": 14,
-      "sourceText": "Nine hours later, I woke up with loud banging and calling for passengers going back to my village. I grabbed my small bag and jumped out of the bus.",
-      "targetText": "Ni timer senere våknet jeg av høylytt banking og roping etter passasjerer som skulle tilbake til landsbyen min. Jeg grep fatt i den lille veska mi og hoppet ut av bussen.",
+      "index": 25,
+      "sourceText": "Nine hours later, I woke up with loud banging and calling for passengers going back to my village.",
+      "targetText": "Ni timer senere våknet jeg av høylytt banking og roping etter passasjerer som skulle tilbake til landsbyen min.",
       "tokens": [
         {
           "index": 0,
@@ -1840,64 +1917,71 @@
           "index": 17,
           "text": "min",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sourceText": "I grabbed my small bag and jumped out of the bus.",
+      "targetText": "Jeg grep fatt i den lille veska mi og hoppet ut av bussen.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Jeg"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "grep"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "fatt"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "i"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "den"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "lille"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "veska"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "mi"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "og"
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "hoppet"
         },
         {
-          "index": 28,
+          "index": 10,
           "text": "ut"
         },
         {
-          "index": 29,
+          "index": 11,
           "text": "av"
         },
         {
-          "index": 30,
+          "index": 12,
           "text": "bussen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 15,
+      "index": 27,
       "sourceText": "The return bus was filling up quickly. Soon it would make its way back east. The most important thing for me now, was to start looking for my uncle's house.",
       "targetText": "Bussen som skulle tilbake, ble fylt opp fort. Det viktigste for meg nå var å begynne å lete etter huset til onkelen min.",
       "tokens": [

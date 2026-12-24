@@ -65,6 +65,24 @@ test('deleting the profile removes the name and the progress', async ({ app }) =
   await expect(app.action('open-recent-story')).toHaveCount(0)
 })
 
+test('resetting the progress keeps the name', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listAllWords(story).slice(0, 1))
+  await app.open('/settings')
+  await app.action('type-name').fill('Ada')
+  await app.action('save-details').click()
+  await expect(app.action('save-details')).toBeDisabled()
+
+  await app.action('reset-progress').click()
+  await app.action('confirm-reset').click()
+  await app.page.reload()
+
+  await expect(app.action('type-name')).toHaveValue('Ada')
+  await app.open('/profile')
+  await expect(app.view('stat', 'stories-finished')).toBeVisible()
+  await expect(app.action('open-recent-story')).toHaveCount(0)
+})
+
 test('turning effects off stops the confetti, also after a reload', async ({ app }) => {
   const [first, second] = DEMO_PHRASES
   const confetti = app.page.locator('body > canvas')

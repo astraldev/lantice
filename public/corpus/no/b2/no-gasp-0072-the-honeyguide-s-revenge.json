@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "This is the story of Ngede, the Honeyguide, and a greedy young man named Gingile. One day while Gingile was out hunting he heard the call of Ngede. Gingile's mouth began to water at the thought of honey. He stopped and listened carefully, searching until he saw the bird in the branches above his head. \"Chitik-chitik-chitik,\" the little bird rattled, as he flew to the next tree, and the next. \"Chitik, chitik, chitik,\" he called, stopping from time to time to be sure that Gingile followed.",
-      "targetText": "Dette er historien om Ngede, honningguiden, og en grådig ung mann ved navn Gingile. En dag mens Gingile var ute på jakt, kalte Ngede på ham. Gingile fikk vann i munnen ved tanken på honning. Han stoppet og lyttet oppmerksomt, og lette til han så fuglen i grenene over hodet sitt. «Tsjitikk, tsjitikk, tsjitikk», kvitret den lille fuglen idet den fløy til det neste treet, og det neste. «Tsjitikk, tsjitikk, tsjitikk», kallet han, og stoppet innimellom for å forsikre seg om at Gingile fulgte etter.",
+      "sourceText": "This is the story of Ngede, the Honeyguide, and a greedy young man named Gingile.",
+      "targetText": "Dette er historien om Ngede, honningguiden, og en grådig ung mann ved navn Gingile.",
       "tokens": [
         {
           "index": 0,
@@ -76,314 +76,342 @@
           "index": 13,
           "text": "Gingile",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "One day while Gingile was out hunting he heard the call of Ngede. Gingile's mouth began to water at the thought of honey.",
+      "targetText": "En dag mens Gingile var ute på jakt, kalte Ngede på ham. Gingile fikk vann i munnen ved tanken på honning.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "En"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "dag"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "mens"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "Gingile"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "var"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "ute"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "på"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "jakt",
           "trailingPunct": ","
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "kalte"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "Ngede"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "på"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "ham",
           "trailingPunct": "."
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "Gingile"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "fikk"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "vann"
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "i"
         },
         {
-          "index": 30,
+          "index": 16,
           "text": "munnen"
         },
         {
-          "index": 31,
+          "index": 17,
           "text": "ved"
         },
         {
-          "index": 32,
+          "index": 18,
           "text": "tanken"
         },
         {
-          "index": 33,
+          "index": 19,
           "text": "på"
         },
         {
-          "index": 34,
+          "index": 20,
           "text": "honning",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "He stopped and listened carefully, searching until he saw the bird in the branches above his head.",
+      "targetText": "Han stoppet og lyttet oppmerksomt, og lette til han så fuglen i grenene over hodet sitt.",
+      "tokens": [
         {
-          "index": 35,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 36,
+          "index": 1,
           "text": "stoppet"
         },
         {
-          "index": 37,
+          "index": 2,
           "text": "og"
         },
         {
-          "index": 38,
+          "index": 3,
           "text": "lyttet"
         },
         {
-          "index": 39,
+          "index": 4,
           "text": "oppmerksomt",
           "trailingPunct": ","
         },
         {
-          "index": 40,
+          "index": 5,
           "text": "og"
         },
         {
-          "index": 41,
+          "index": 6,
           "text": "lette"
         },
         {
-          "index": 42,
+          "index": 7,
           "text": "til"
         },
         {
-          "index": 43,
+          "index": 8,
           "text": "han"
         },
         {
-          "index": 44,
+          "index": 9,
           "text": "så"
         },
         {
-          "index": 45,
+          "index": 10,
           "text": "fuglen"
         },
         {
-          "index": 46,
+          "index": 11,
           "text": "i"
         },
         {
-          "index": 47,
+          "index": 12,
           "text": "grenene"
         },
         {
-          "index": 48,
+          "index": 13,
           "text": "over"
         },
         {
-          "index": 49,
+          "index": 14,
           "text": "hodet"
         },
         {
-          "index": 50,
+          "index": 15,
           "text": "sitt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "\"Chitik-chitik-chitik,\" the little bird rattled, as he flew to the next tree, and the next.",
+      "targetText": "«Tsjitikk, tsjitikk, tsjitikk», kvitret den lille fuglen idet den fløy til det neste treet, og det neste.",
+      "tokens": [
         {
-          "index": 51,
+          "index": 0,
           "text": "Tsjitikk",
           "leadingPunct": "«",
           "trailingPunct": ","
         },
         {
-          "index": 52,
+          "index": 1,
           "text": "tsjitikk",
           "trailingPunct": ","
         },
         {
-          "index": 53,
+          "index": 2,
           "text": "tsjitikk",
           "trailingPunct": "»,"
         },
         {
-          "index": 54,
+          "index": 3,
           "text": "kvitret"
         },
         {
-          "index": 55,
+          "index": 4,
           "text": "den"
         },
         {
-          "index": 56,
+          "index": 5,
           "text": "lille"
         },
         {
-          "index": 57,
+          "index": 6,
           "text": "fuglen"
         },
         {
-          "index": 58,
+          "index": 7,
           "text": "idet"
         },
         {
-          "index": 59,
+          "index": 8,
           "text": "den"
         },
         {
-          "index": 60,
+          "index": 9,
           "text": "fløy"
         },
         {
-          "index": 61,
+          "index": 10,
           "text": "til"
         },
         {
-          "index": 62,
+          "index": 11,
           "text": "det"
         },
         {
-          "index": 63,
+          "index": 12,
           "text": "neste"
         },
         {
-          "index": 64,
+          "index": 13,
           "text": "treet",
           "trailingPunct": ","
         },
         {
-          "index": 65,
+          "index": 14,
           "text": "og"
         },
         {
-          "index": 66,
+          "index": 15,
           "text": "det"
         },
         {
-          "index": 67,
+          "index": 16,
           "text": "neste",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "\"Chitik, chitik, chitik,\" he called, stopping from time to time to be sure that Gingile followed.",
+      "targetText": "«Tsjitikk, tsjitikk, tsjitikk», kallet han, og stoppet innimellom for å forsikre seg om at Gingile fulgte etter.",
+      "tokens": [
         {
-          "index": 68,
+          "index": 0,
           "text": "Tsjitikk",
           "leadingPunct": "«",
           "trailingPunct": ","
         },
         {
-          "index": 69,
+          "index": 1,
           "text": "tsjitikk",
           "trailingPunct": ","
         },
         {
-          "index": 70,
+          "index": 2,
           "text": "tsjitikk",
           "trailingPunct": "»,"
         },
         {
-          "index": 71,
+          "index": 3,
           "text": "kallet"
         },
         {
-          "index": 72,
+          "index": 4,
           "text": "han",
           "trailingPunct": ","
         },
         {
-          "index": 73,
+          "index": 5,
           "text": "og"
         },
         {
-          "index": 74,
+          "index": 6,
           "text": "stoppet"
         },
         {
-          "index": 75,
+          "index": 7,
           "text": "innimellom"
         },
         {
-          "index": 76,
+          "index": 8,
           "text": "for"
         },
         {
-          "index": 77,
+          "index": 9,
           "text": "å"
         },
         {
-          "index": 78,
+          "index": 10,
           "text": "forsikre"
         },
         {
-          "index": 79,
+          "index": 11,
           "text": "seg"
         },
         {
-          "index": 80,
+          "index": 12,
           "text": "om"
         },
         {
-          "index": 81,
+          "index": 13,
           "text": "at"
         },
         {
-          "index": 82,
+          "index": 14,
           "text": "Gingile"
         },
         {
-          "index": 83,
+          "index": 15,
           "text": "fulgte"
         },
         {
-          "index": 84,
+          "index": 16,
           "text": "etter",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "After half an hour, they reached a huge wild fig tree. Ngede hopped about madly among the branches. He then settled on one branch and cocked his head at Gingile as if to say, \"Here it is! Come now! What is taking you so long?\" Gingile couldn't see any bees from under the tree, but he trusted Ngede.",
-      "targetText": "Etter en halvtime nådde de et stort vilt fikentre. Ngede hoppet rundt som en gal blant grenene. Han slo seg ned på en gren og strakk hodet mot Gingile som om han sa: «Her er det! Kom nå! Hvorfor bruker du så lang tid?» Gingile kunne ikke se noen bier fra under treet, men han stolte på Ngede.",
+      "index": 5,
+      "sourceText": "After half an hour, they reached a huge wild fig tree. Ngede hopped about madly among the branches.",
+      "targetText": "Etter en halvtime nådde de et stort vilt fikentre. Ngede hoppet rundt som en gal blant grenene.",
       "tokens": [
         {
           "index": 0,
@@ -454,184 +482,198 @@
           "index": 16,
           "text": "grenene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "He then settled on one branch and cocked his head at Gingile as if to say, \"Here it is! Come now! What is taking you so long?\"",
+      "targetText": "Han slo seg ned på en gren og strakk hodet mot Gingile som om han sa: «Her er det! Kom nå! Hvorfor bruker du så lang tid?»",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "slo"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "seg"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "ned"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "på"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "en"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "gren"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "og"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "strakk"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "hodet"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "mot"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "Gingile"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "som"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "om"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "han"
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "sa",
           "trailingPunct": ":"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "Her",
           "leadingPunct": "«"
         },
         {
-          "index": 34,
+          "index": 17,
           "text": "er"
         },
         {
-          "index": 35,
+          "index": 18,
           "text": "det",
           "trailingPunct": "!"
         },
         {
-          "index": 36,
+          "index": 19,
           "text": "Kom"
         },
         {
-          "index": 37,
+          "index": 20,
           "text": "nå",
           "trailingPunct": "!"
         },
         {
-          "index": 38,
+          "index": 21,
           "text": "Hvorfor"
         },
         {
-          "index": 39,
+          "index": 22,
           "text": "bruker"
         },
         {
-          "index": 40,
+          "index": 23,
           "text": "du"
         },
         {
-          "index": 41,
+          "index": 24,
           "text": "så"
         },
         {
-          "index": 42,
+          "index": 25,
           "text": "lang"
         },
         {
-          "index": 43,
+          "index": 26,
           "text": "tid",
           "trailingPunct": "?»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Gingile couldn't see any bees from under the tree, but he trusted Ngede.",
+      "targetText": "Gingile kunne ikke se noen bier fra under treet, men han stolte på Ngede.",
+      "tokens": [
         {
-          "index": 44,
+          "index": 0,
           "text": "Gingile"
         },
         {
-          "index": 45,
+          "index": 1,
           "text": "kunne"
         },
         {
-          "index": 46,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 47,
+          "index": 3,
           "text": "se"
         },
         {
-          "index": 48,
+          "index": 4,
           "text": "noen"
         },
         {
-          "index": 49,
+          "index": 5,
           "text": "bier"
         },
         {
-          "index": 50,
+          "index": 6,
           "text": "fra"
         },
         {
-          "index": 51,
+          "index": 7,
           "text": "under"
         },
         {
-          "index": 52,
+          "index": 8,
           "text": "treet",
           "trailingPunct": ","
         },
         {
-          "index": 53,
+          "index": 9,
           "text": "men"
         },
         {
-          "index": 54,
+          "index": 10,
           "text": "han"
         },
         {
-          "index": 55,
+          "index": 11,
           "text": "stolte"
         },
         {
-          "index": 56,
+          "index": 12,
           "text": "på"
         },
         {
-          "index": 57,
+          "index": 13,
           "text": "Ngede",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "So Gingile put down his hunting spear under the tree, gathered some dry twigs and made a small fire. When the fire was burning well, he put a long dry stick into the heart of the fire. This wood was especially known to make lots of smoke while it burned. He began climbing, holding the cool end of the smoking stick in his teeth.",
-      "targetText": "Så Gingile la spydet sitt ned under treet og samlet noen tørre kvister og tente et lite bål. Da ilden brant godt, stakk han en lang, tørr kjepp inn i hjertet av bålet. Denne veden var kjent for å lage mye røyk mens den brant. Han begynte å klatre mens han holdt den kjølige enden av kjeppen mellom tennene.",
+      "index": 8,
+      "sourceText": "So Gingile put down his hunting spear under the tree, gathered some dry twigs and made a small fire.",
+      "targetText": "Så Gingile la spydet sitt ned under treet og samlet noen tørre kvister og tente et lite bål.",
       "tokens": [
         {
           "index": 0,
@@ -705,182 +747,203 @@
           "index": 17,
           "text": "bål",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "When the fire was burning well, he put a long dry stick into the heart of the fire.",
+      "targetText": "Da ilden brant godt, stakk han en lang, tørr kjepp inn i hjertet av bålet.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Da"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "ilden"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "brant"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "godt",
           "trailingPunct": ","
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "stakk"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "han"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "en"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "lang",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "tørr"
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "kjepp"
         },
         {
-          "index": 28,
+          "index": 10,
           "text": "inn"
         },
         {
-          "index": 29,
+          "index": 11,
           "text": "i"
         },
         {
-          "index": 30,
+          "index": 12,
           "text": "hjertet"
         },
         {
-          "index": 31,
+          "index": 13,
           "text": "av"
         },
         {
-          "index": 32,
+          "index": 14,
           "text": "bålet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "This wood was especially known to make lots of smoke while it burned.",
+      "targetText": "Denne veden var kjent for å lage mye røyk mens den brant.",
+      "tokens": [
         {
-          "index": 33,
+          "index": 0,
           "text": "Denne"
         },
         {
-          "index": 34,
+          "index": 1,
           "text": "veden"
         },
         {
-          "index": 35,
+          "index": 2,
           "text": "var"
         },
         {
-          "index": 36,
+          "index": 3,
           "text": "kjent"
         },
         {
-          "index": 37,
+          "index": 4,
           "text": "for"
         },
         {
-          "index": 38,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 39,
+          "index": 6,
           "text": "lage"
         },
         {
-          "index": 40,
+          "index": 7,
           "text": "mye"
         },
         {
-          "index": 41,
+          "index": 8,
           "text": "røyk"
         },
         {
-          "index": 42,
+          "index": 9,
           "text": "mens"
         },
         {
-          "index": 43,
+          "index": 10,
           "text": "den"
         },
         {
-          "index": 44,
+          "index": 11,
           "text": "brant",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "He began climbing, holding the cool end of the smoking stick in his teeth.",
+      "targetText": "Han begynte å klatre mens han holdt den kjølige enden av kjeppen mellom tennene.",
+      "tokens": [
         {
-          "index": 45,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 46,
+          "index": 1,
           "text": "begynte"
         },
         {
-          "index": 47,
+          "index": 2,
           "text": "å"
         },
         {
-          "index": 48,
+          "index": 3,
           "text": "klatre"
         },
         {
-          "index": 49,
+          "index": 4,
           "text": "mens"
         },
         {
-          "index": 50,
+          "index": 5,
           "text": "han"
         },
         {
-          "index": 51,
+          "index": 6,
           "text": "holdt"
         },
         {
-          "index": 52,
+          "index": 7,
           "text": "den"
         },
         {
-          "index": 53,
+          "index": 8,
           "text": "kjølige"
         },
         {
-          "index": 54,
+          "index": 9,
           "text": "enden"
         },
         {
-          "index": 55,
+          "index": 10,
           "text": "av"
         },
         {
-          "index": 56,
+          "index": 11,
           "text": "kjeppen"
         },
         {
-          "index": 57,
+          "index": 12,
           "text": "mellom"
         },
         {
-          "index": 58,
+          "index": 13,
           "text": "tennene",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Soon he could hear the loud buzzing of the busy bees. They were coming in and out of a hollow in the tree trunk – their hive. When Gingile reached the hive he pushed the smoking end of the stick into the hollow. The bees came rushing out, angry and mean. They flew away because they didn't like the smoke – but not before they had given Gingile some painful stings!",
-      "targetText": "Snart kunne han høre summingen til de travle biene. De kom inn og ut av et hulrom i trestammen – bolet deres. Da Gingile nådde bolet, dyttet han den rykende enden inn i hulrommet. Biene for ut, sinte og klare til angrep. De fløy bort siden de ikke likte røyken – men ikke før de hadde gitt Gingile noen smertefulle stikk!",
+      "index": 12,
+      "sourceText": "Soon he could hear the loud buzzing of the busy bees. They were coming in and out of a hollow in the tree trunk – their hive.",
+      "targetText": "Snart kunne han høre summingen til de travle biene. De kom inn og ut av et hulrom i trestammen – bolet deres.",
       "tokens": [
         {
           "index": 0,
@@ -968,171 +1031,185 @@
           "index": 20,
           "text": "deres",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "When Gingile reached the hive he pushed the smoking end of the stick into the hollow. The bees came rushing out, angry and mean.",
+      "targetText": "Da Gingile nådde bolet, dyttet han den rykende enden inn i hulrommet. Biene for ut, sinte og klare til angrep.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Da"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "Gingile"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "nådde"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "bolet",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "dyttet"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "han"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "den"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "rykende"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "enden"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "inn"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "i"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "hulrommet",
           "trailingPunct": "."
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "Biene"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "for"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "ut",
           "trailingPunct": ","
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "sinte"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "og"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "klare"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "til"
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "angrep",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "They flew away because they didn't like the smoke – but not before they had given Gingile some painful stings!",
+      "targetText": "De fløy bort siden de ikke likte røyken – men ikke før de hadde gitt Gingile noen smertefulle stikk!",
+      "tokens": [
         {
-          "index": 41,
+          "index": 0,
           "text": "De"
         },
         {
-          "index": 42,
+          "index": 1,
           "text": "fløy"
         },
         {
-          "index": 43,
+          "index": 2,
           "text": "bort"
         },
         {
-          "index": 44,
+          "index": 3,
           "text": "siden"
         },
         {
-          "index": 45,
+          "index": 4,
           "text": "de"
         },
         {
-          "index": 46,
+          "index": 5,
           "text": "ikke"
         },
         {
-          "index": 47,
+          "index": 6,
           "text": "likte"
         },
         {
-          "index": 48,
+          "index": 7,
           "text": "røyken",
           "trailingPunct": " –"
         },
         {
-          "index": 49,
+          "index": 8,
           "text": "men"
         },
         {
-          "index": 50,
+          "index": 9,
           "text": "ikke"
         },
         {
-          "index": 51,
+          "index": 10,
           "text": "før"
         },
         {
-          "index": 52,
+          "index": 11,
           "text": "de"
         },
         {
-          "index": 53,
+          "index": 12,
           "text": "hadde"
         },
         {
-          "index": 54,
+          "index": 13,
           "text": "gitt"
         },
         {
-          "index": 55,
+          "index": 14,
           "text": "Gingile"
         },
         {
-          "index": 56,
+          "index": 15,
           "text": "noen"
         },
         {
-          "index": 57,
+          "index": 16,
           "text": "smertefulle"
         },
         {
-          "index": 58,
+          "index": 17,
           "text": "stikk",
           "trailingPunct": "!"
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "When the bees were out, Gingile pushed his hands into the nest. He took out handfuls of the heavy comb, dripping with rich honey and full of fat, white grubs. He put the comb carefully in the pouch he carried on his shoulder, and started to climb down the tree.",
-      "targetText": "Da biene var ute, stakk Gingile hånden sin inn i bolet. Han tok ut håndfuller med tunge vokskaker som dryppet av deilig honning og var fulle av feite, hvite larver. Han la vokskakene forsiktig i veska han bar på skulderen og begynte å klatre ned fra treet.",
+      "index": 15,
+      "sourceText": "When the bees were out, Gingile pushed his hands into the nest.",
+      "targetText": "Da biene var ute, stakk Gingile hånden sin inn i bolet.",
       "tokens": [
         {
           "index": 0,
@@ -1179,160 +1256,174 @@
           "index": 10,
           "text": "bolet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "He took out handfuls of the heavy comb, dripping with rich honey and full of fat, white grubs.",
+      "targetText": "Han tok ut håndfuller med tunge vokskaker som dryppet av deilig honning og var fulle av feite, hvite larver.",
+      "tokens": [
         {
-          "index": 11,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 12,
+          "index": 1,
           "text": "tok"
         },
         {
-          "index": 13,
+          "index": 2,
           "text": "ut"
         },
         {
-          "index": 14,
+          "index": 3,
           "text": "håndfuller"
         },
         {
-          "index": 15,
+          "index": 4,
           "text": "med"
         },
         {
-          "index": 16,
+          "index": 5,
           "text": "tunge"
         },
         {
-          "index": 17,
+          "index": 6,
           "text": "vokskaker"
         },
         {
-          "index": 18,
+          "index": 7,
           "text": "som"
         },
         {
-          "index": 19,
+          "index": 8,
           "text": "dryppet"
         },
         {
-          "index": 20,
+          "index": 9,
           "text": "av"
         },
         {
-          "index": 21,
+          "index": 10,
           "text": "deilig"
         },
         {
-          "index": 22,
+          "index": 11,
           "text": "honning"
         },
         {
-          "index": 23,
+          "index": 12,
           "text": "og"
         },
         {
-          "index": 24,
+          "index": 13,
           "text": "var"
         },
         {
-          "index": 25,
+          "index": 14,
           "text": "fulle"
         },
         {
-          "index": 26,
+          "index": 15,
           "text": "av"
         },
         {
-          "index": 27,
+          "index": 16,
           "text": "feite",
           "trailingPunct": ","
         },
         {
-          "index": 28,
+          "index": 17,
           "text": "hvite"
         },
         {
-          "index": 29,
+          "index": 18,
           "text": "larver",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "He put the comb carefully in the pouch he carried on his shoulder, and started to climb down the tree.",
+      "targetText": "Han la vokskakene forsiktig i veska han bar på skulderen og begynte å klatre ned fra treet.",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "la"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "vokskakene"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "forsiktig"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "i"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "veska"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "han"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "bar"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "på"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "skulderen"
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "og"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "begynte"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "å"
         },
         {
-          "index": 43,
+          "index": 13,
           "text": "klatre"
         },
         {
-          "index": 44,
+          "index": 14,
           "text": "ned"
         },
         {
-          "index": 45,
+          "index": 15,
           "text": "fra"
         },
         {
-          "index": 46,
+          "index": 16,
           "text": "treet",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Ngede eagerly watched everything that Gingile was doing. He was waiting for him to leave a fat piece of honeycomb as a thank-you offering to the Honeyguide. Ngede flittered from branch to branch, closer and closer to the ground. Finally Gingile reached the bottom of the tree. Ngede perched on a rock near the boy and waited for his reward.",
-      "targetText": "Ngede så ivrig på alt Gingile gjorde. Han ventet på at han skulle legge igjen en tjukk vokskake som en takkegave til honningguiden. Ngede svinset fra gren til gren, nærmere og nærmere bakken. Til slutt nådde Gingile foten av treet. Ngede satt på en stein nær gutten og ventet på belønningen sin.",
+      "index": 18,
+      "sourceText": "Ngede eagerly watched everything that Gingile was doing.",
+      "targetText": "Ngede så ivrig på alt Gingile gjorde.",
       "tokens": [
         {
           "index": 0,
@@ -1362,10 +1453,195 @@
           "index": 6,
           "text": "gjorde",
           "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "He was waiting for him to leave a fat piece of honeycomb as a thank-you offering to the Honeyguide.",
+      "targetText": "Han ventet på at han skulle legge igjen en tjukk vokskake som en takkegave til honningguiden.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Han"
+        },
+        {
+          "index": 1,
+          "text": "ventet"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "at"
+        },
+        {
+          "index": 4,
+          "text": "han"
+        },
+        {
+          "index": 5,
+          "text": "skulle"
+        },
+        {
+          "index": 6,
+          "text": "legge"
         },
         {
           "index": 7,
-          "text": "Han"
+          "text": "igjen"
+        },
+        {
+          "index": 8,
+          "text": "en"
+        },
+        {
+          "index": 9,
+          "text": "tjukk"
+        },
+        {
+          "index": 10,
+          "text": "vokskake"
+        },
+        {
+          "index": 11,
+          "text": "som"
+        },
+        {
+          "index": 12,
+          "text": "en"
+        },
+        {
+          "index": 13,
+          "text": "takkegave"
+        },
+        {
+          "index": 14,
+          "text": "til"
+        },
+        {
+          "index": 15,
+          "text": "honningguiden",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sourceText": "Ngede flittered from branch to branch, closer and closer to the ground. Finally Gingile reached the bottom of the tree.",
+      "targetText": "Ngede svinset fra gren til gren, nærmere og nærmere bakken. Til slutt nådde Gingile foten av treet.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ngede"
+        },
+        {
+          "index": 1,
+          "text": "svinset"
+        },
+        {
+          "index": 2,
+          "text": "fra"
+        },
+        {
+          "index": 3,
+          "text": "gren"
+        },
+        {
+          "index": 4,
+          "text": "til"
+        },
+        {
+          "index": 5,
+          "text": "gren",
+          "trailingPunct": ","
+        },
+        {
+          "index": 6,
+          "text": "nærmere"
+        },
+        {
+          "index": 7,
+          "text": "og"
+        },
+        {
+          "index": 8,
+          "text": "nærmere"
+        },
+        {
+          "index": 9,
+          "text": "bakken",
+          "trailingPunct": "."
+        },
+        {
+          "index": 10,
+          "text": "Til"
+        },
+        {
+          "index": 11,
+          "text": "slutt"
+        },
+        {
+          "index": 12,
+          "text": "nådde"
+        },
+        {
+          "index": 13,
+          "text": "Gingile"
+        },
+        {
+          "index": 14,
+          "text": "foten"
+        },
+        {
+          "index": 15,
+          "text": "av"
+        },
+        {
+          "index": 16,
+          "text": "treet",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sourceText": "Ngede perched on a rock near the boy and waited for his reward.",
+      "targetText": "Ngede satt på en stein nær gutten og ventet på belønningen sin.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Ngede"
+        },
+        {
+          "index": 1,
+          "text": "satt"
+        },
+        {
+          "index": 2,
+          "text": "på"
+        },
+        {
+          "index": 3,
+          "text": "en"
+        },
+        {
+          "index": 4,
+          "text": "stein"
+        },
+        {
+          "index": 5,
+          "text": "nær"
+        },
+        {
+          "index": 6,
+          "text": "gutten"
+        },
+        {
+          "index": 7,
+          "text": "og"
         },
         {
           "index": 8,
@@ -1377,181 +1653,17 @@
         },
         {
           "index": 10,
-          "text": "at"
-        },
-        {
-          "index": 11,
-          "text": "han"
-        },
-        {
-          "index": 12,
-          "text": "skulle"
-        },
-        {
-          "index": 13,
-          "text": "legge"
-        },
-        {
-          "index": 14,
-          "text": "igjen"
-        },
-        {
-          "index": 15,
-          "text": "en"
-        },
-        {
-          "index": 16,
-          "text": "tjukk"
-        },
-        {
-          "index": 17,
-          "text": "vokskake"
-        },
-        {
-          "index": 18,
-          "text": "som"
-        },
-        {
-          "index": 19,
-          "text": "en"
-        },
-        {
-          "index": 20,
-          "text": "takkegave"
-        },
-        {
-          "index": 21,
-          "text": "til"
-        },
-        {
-          "index": 22,
-          "text": "honningguiden",
-          "trailingPunct": "."
-        },
-        {
-          "index": 23,
-          "text": "Ngede"
-        },
-        {
-          "index": 24,
-          "text": "svinset"
-        },
-        {
-          "index": 25,
-          "text": "fra"
-        },
-        {
-          "index": 26,
-          "text": "gren"
-        },
-        {
-          "index": 27,
-          "text": "til"
-        },
-        {
-          "index": 28,
-          "text": "gren",
-          "trailingPunct": ","
-        },
-        {
-          "index": 29,
-          "text": "nærmere"
-        },
-        {
-          "index": 30,
-          "text": "og"
-        },
-        {
-          "index": 31,
-          "text": "nærmere"
-        },
-        {
-          "index": 32,
-          "text": "bakken",
-          "trailingPunct": "."
-        },
-        {
-          "index": 33,
-          "text": "Til"
-        },
-        {
-          "index": 34,
-          "text": "slutt"
-        },
-        {
-          "index": 35,
-          "text": "nådde"
-        },
-        {
-          "index": 36,
-          "text": "Gingile"
-        },
-        {
-          "index": 37,
-          "text": "foten"
-        },
-        {
-          "index": 38,
-          "text": "av"
-        },
-        {
-          "index": 39,
-          "text": "treet",
-          "trailingPunct": "."
-        },
-        {
-          "index": 40,
-          "text": "Ngede"
-        },
-        {
-          "index": 41,
-          "text": "satt"
-        },
-        {
-          "index": 42,
-          "text": "på"
-        },
-        {
-          "index": 43,
-          "text": "en"
-        },
-        {
-          "index": 44,
-          "text": "stein"
-        },
-        {
-          "index": 45,
-          "text": "nær"
-        },
-        {
-          "index": 46,
-          "text": "gutten"
-        },
-        {
-          "index": 47,
-          "text": "og"
-        },
-        {
-          "index": 48,
-          "text": "ventet"
-        },
-        {
-          "index": 49,
-          "text": "på"
-        },
-        {
-          "index": 50,
           "text": "belønningen"
         },
         {
-          "index": 51,
+          "index": 11,
           "text": "sin",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
+      "index": 22,
       "sourceText": "But, Gingile put out the fire, picked up his spear and started walking home, ignoring the bird. Ngede called out angrily, \"VIC-torr! VIC-torrr!\" Gingile stopped, stared at the little bird and laughed aloud. \"You want some honey, do you, my friend? Ha! But I did all the work, and got all the stings. Why should I share any of this lovely honey with you?\" Then he walked off. Ngede was furious! This was no way to treat him! But he would get his revenge.",
       "targetText": "Men Gingile slukket bålet, plukket opp spydet, begynte å gå hjem og overså fuglen. Ngede ropte sint: «SEI-er, SEI-er!» Gingile stoppet og stirret på den lille fuglen og lo høyt. «Du vil ha litt honning, du, lille venn? Ha! Men jeg gjorde alt arbeidet og fikk alle stikkene. Hvorfor skulle jeg dele noe av denne deilige honningen med deg?» Ngede var rasende! Dette var da ingen måte å behandle ham på! Men han skulle få sin hevn.",
       "tokens": [
@@ -1884,9 +1996,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "One day several weeks later Gingile again heard the honey call of Ngede. He remembered the delicious honey, and eagerly followed the bird once again. After leading Gingile along the edge of the forest, Ngede stopped to rest in a great umbrella thorn. \"Ahh,\" thought Gingile. \"The hive must be in this tree.\" He quickly made his small fire and began to climb, the smoking branch in his teeth. Ngede sat and watched.",
-      "targetText": "En dag flere uker senere hørte Gingile igjen kallet fra Ngede. Han husket den deilige honningen og fulgte ivrig etter fuglen nok en gang. Etter at den hadde ledet Gingile langs skogkanten, stoppet den for å hvile i et stort akasietre. «Å», tenkte Gingile. «Bolet må være i dette treet.» Han tente raskt det lille bålet sitt og begynte å klatre med den rykende grenen mellom tennene. Ngede satt og ventet.",
+      "index": 23,
+      "sourceText": "One day several weeks later Gingile again heard the honey call of Ngede.",
+      "targetText": "En dag flere uker senere hørte Gingile igjen kallet fra Ngede.",
       "tokens": [
         {
           "index": 0,
@@ -1932,263 +2044,291 @@
           "index": 10,
           "text": "Ngede",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "He remembered the delicious honey, and eagerly followed the bird once again.",
+      "targetText": "Han husket den deilige honningen og fulgte ivrig etter fuglen nok en gang.",
+      "tokens": [
         {
-          "index": 11,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 12,
+          "index": 1,
           "text": "husket"
         },
         {
-          "index": 13,
+          "index": 2,
           "text": "den"
         },
         {
-          "index": 14,
+          "index": 3,
           "text": "deilige"
         },
         {
-          "index": 15,
+          "index": 4,
           "text": "honningen"
         },
         {
-          "index": 16,
+          "index": 5,
           "text": "og"
         },
         {
-          "index": 17,
+          "index": 6,
           "text": "fulgte"
         },
         {
-          "index": 18,
+          "index": 7,
           "text": "ivrig"
         },
         {
-          "index": 19,
+          "index": 8,
           "text": "etter"
         },
         {
-          "index": 20,
+          "index": 9,
           "text": "fuglen"
         },
         {
-          "index": 21,
+          "index": 10,
           "text": "nok"
         },
         {
-          "index": 22,
+          "index": 11,
           "text": "en"
         },
         {
-          "index": 23,
+          "index": 12,
           "text": "gang",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "sourceText": "After leading Gingile along the edge of the forest, Ngede stopped to rest in a great umbrella thorn. \"Ahh,\" thought Gingile.",
+      "targetText": "Etter at den hadde ledet Gingile langs skogkanten, stoppet den for å hvile i et stort akasietre. «Å», tenkte Gingile.",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "Etter"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "at"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "den"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "hadde"
         },
         {
-          "index": 28,
+          "index": 4,
           "text": "ledet"
         },
         {
-          "index": 29,
+          "index": 5,
           "text": "Gingile"
         },
         {
-          "index": 30,
+          "index": 6,
           "text": "langs"
         },
         {
-          "index": 31,
+          "index": 7,
           "text": "skogkanten",
           "trailingPunct": ","
         },
         {
-          "index": 32,
+          "index": 8,
           "text": "stoppet"
         },
         {
-          "index": 33,
+          "index": 9,
           "text": "den"
         },
         {
-          "index": 34,
+          "index": 10,
           "text": "for"
         },
         {
-          "index": 35,
+          "index": 11,
           "text": "å"
         },
         {
-          "index": 36,
+          "index": 12,
           "text": "hvile"
         },
         {
-          "index": 37,
+          "index": 13,
           "text": "i"
         },
         {
-          "index": 38,
+          "index": 14,
           "text": "et"
         },
         {
-          "index": 39,
+          "index": 15,
           "text": "stort"
         },
         {
-          "index": 40,
+          "index": 16,
           "text": "akasietre",
           "trailingPunct": "."
         },
         {
-          "index": 41,
+          "index": 17,
           "text": "Å",
           "leadingPunct": "«",
           "trailingPunct": "»,"
         },
         {
-          "index": 42,
+          "index": 18,
           "text": "tenkte"
         },
         {
-          "index": 43,
+          "index": 19,
           "text": "Gingile",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sourceText": "\"The hive must be in this tree.\" He quickly made his small fire and began to climb, the smoking branch in his teeth.",
+      "targetText": "«Bolet må være i dette treet.» Han tente raskt det lille bålet sitt og begynte å klatre med den rykende grenen mellom tennene.",
+      "tokens": [
         {
-          "index": 44,
+          "index": 0,
           "text": "Bolet",
           "leadingPunct": "«"
         },
         {
-          "index": 45,
+          "index": 1,
           "text": "må"
         },
         {
-          "index": 46,
+          "index": 2,
           "text": "være"
         },
         {
-          "index": 47,
+          "index": 3,
           "text": "i"
         },
         {
-          "index": 48,
+          "index": 4,
           "text": "dette"
         },
         {
-          "index": 49,
+          "index": 5,
           "text": "treet",
           "trailingPunct": ".»"
         },
         {
-          "index": 50,
+          "index": 6,
           "text": "Han"
         },
         {
-          "index": 51,
+          "index": 7,
           "text": "tente"
         },
         {
-          "index": 52,
+          "index": 8,
           "text": "raskt"
         },
         {
-          "index": 53,
+          "index": 9,
           "text": "det"
         },
         {
-          "index": 54,
+          "index": 10,
           "text": "lille"
         },
         {
-          "index": 55,
+          "index": 11,
           "text": "bålet"
         },
         {
-          "index": 56,
+          "index": 12,
           "text": "sitt"
         },
         {
-          "index": 57,
+          "index": 13,
           "text": "og"
         },
         {
-          "index": 58,
+          "index": 14,
           "text": "begynte"
         },
         {
-          "index": 59,
+          "index": 15,
           "text": "å"
         },
         {
-          "index": 60,
+          "index": 16,
           "text": "klatre"
         },
         {
-          "index": 61,
+          "index": 17,
           "text": "med"
         },
         {
-          "index": 62,
+          "index": 18,
           "text": "den"
         },
         {
-          "index": 63,
+          "index": 19,
           "text": "rykende"
         },
         {
-          "index": 64,
+          "index": 20,
           "text": "grenen"
         },
         {
-          "index": 65,
+          "index": 21,
           "text": "mellom"
         },
         {
-          "index": 66,
+          "index": 22,
           "text": "tennene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "sourceText": "Ngede sat and watched.",
+      "targetText": "Ngede satt og ventet.",
+      "tokens": [
         {
-          "index": 67,
+          "index": 0,
           "text": "Ngede"
         },
         {
-          "index": 68,
+          "index": 1,
           "text": "satt"
         },
         {
-          "index": 69,
+          "index": 2,
           "text": "og"
         },
         {
-          "index": 70,
+          "index": 3,
           "text": "ventet",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Gingile climbed, wondering why he didn't hear the usual buzzing. \"Perhaps the hive is deep in the tree,\" he thought to himself. He pulled himself up another branch. But instead of the hive, he was staring into the face of a leopard! Leopard was very angry at having her sleep so rudely interrupted. She narrowed her eyes, opened her mouth to reveal her very large and very sharp teeth.",
-      "targetText": "Gingile klatret, men lurte på hvorfor han ikke hørte den sedvanlige summingen. «Kanskje bolet er dypt inne i treet», tenkte han for seg selv. Han dro seg opp etter en annen gren. Men i stedet for bolet, stirret han inn i øynene til en leopard! Leopard var veldig sint fordi søvnen hennes ble så brått avbrutt. Hun knep igjen øynene og åpnet munnen for å vise de veldig lange og skarpe tennene sine.",
+      "index": 28,
+      "sourceText": "Gingile climbed, wondering why he didn't hear the usual buzzing.",
+      "targetText": "Gingile klatret, men lurte på hvorfor han ikke hørte den sedvanlige summingen.",
       "tokens": [
         {
           "index": 0,
@@ -2239,265 +2379,286 @@
           "index": 11,
           "text": "summingen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "sourceText": "\"Perhaps the hive is deep in the tree,\" he thought to himself. He pulled himself up another branch.",
+      "targetText": "«Kanskje bolet er dypt inne i treet», tenkte han for seg selv. Han dro seg opp etter en annen gren.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Kanskje",
           "leadingPunct": "«"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "bolet"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "er"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "dypt"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "inne"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "i"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "treet",
           "trailingPunct": "»,"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "tenkte"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "han"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "for"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "seg"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "selv",
           "trailingPunct": "."
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "Han"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "dro"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "seg"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "opp"
         },
         {
-          "index": 28,
+          "index": 16,
           "text": "etter"
         },
         {
-          "index": 29,
+          "index": 17,
           "text": "en"
         },
         {
-          "index": 30,
+          "index": 18,
           "text": "annen"
         },
         {
-          "index": 31,
+          "index": 19,
           "text": "gren",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "sourceText": "But instead of the hive, he was staring into the face of a leopard! Leopard was very angry at having her sleep so rudely interrupted.",
+      "targetText": "Men i stedet for bolet, stirret han inn i øynene til en leopard! Leopard var veldig sint fordi søvnen hennes ble så brått avbrutt.",
+      "tokens": [
         {
-          "index": 32,
+          "index": 0,
           "text": "Men"
         },
         {
-          "index": 33,
+          "index": 1,
           "text": "i"
         },
         {
-          "index": 34,
+          "index": 2,
           "text": "stedet"
         },
         {
-          "index": 35,
+          "index": 3,
           "text": "for"
         },
         {
-          "index": 36,
+          "index": 4,
           "text": "bolet",
           "trailingPunct": ","
         },
         {
-          "index": 37,
+          "index": 5,
           "text": "stirret"
         },
         {
-          "index": 38,
+          "index": 6,
           "text": "han"
         },
         {
-          "index": 39,
+          "index": 7,
           "text": "inn"
         },
         {
-          "index": 40,
+          "index": 8,
           "text": "i"
         },
         {
-          "index": 41,
+          "index": 9,
           "text": "øynene"
         },
         {
-          "index": 42,
+          "index": 10,
           "text": "til"
         },
         {
-          "index": 43,
+          "index": 11,
           "text": "en"
         },
         {
-          "index": 44,
+          "index": 12,
           "text": "leopard",
           "trailingPunct": "!"
         },
         {
-          "index": 45,
+          "index": 13,
           "text": "Leopard"
         },
         {
-          "index": 46,
+          "index": 14,
           "text": "var"
         },
         {
-          "index": 47,
+          "index": 15,
           "text": "veldig"
         },
         {
-          "index": 48,
+          "index": 16,
           "text": "sint"
         },
         {
-          "index": 49,
+          "index": 17,
           "text": "fordi"
         },
         {
-          "index": 50,
+          "index": 18,
           "text": "søvnen"
         },
         {
-          "index": 51,
+          "index": 19,
           "text": "hennes"
         },
         {
-          "index": 52,
+          "index": 20,
           "text": "ble"
         },
         {
-          "index": 53,
+          "index": 21,
           "text": "så"
         },
         {
-          "index": 54,
+          "index": 22,
           "text": "brått"
         },
         {
-          "index": 55,
+          "index": 23,
           "text": "avbrutt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "sourceText": "She narrowed her eyes, opened her mouth to reveal her very large and very sharp teeth.",
+      "targetText": "Hun knep igjen øynene og åpnet munnen for å vise de veldig lange og skarpe tennene sine.",
+      "tokens": [
         {
-          "index": 56,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 57,
+          "index": 1,
           "text": "knep"
         },
         {
-          "index": 58,
+          "index": 2,
           "text": "igjen"
         },
         {
-          "index": 59,
+          "index": 3,
           "text": "øynene"
         },
         {
-          "index": 60,
+          "index": 4,
           "text": "og"
         },
         {
-          "index": 61,
+          "index": 5,
           "text": "åpnet"
         },
         {
-          "index": 62,
+          "index": 6,
           "text": "munnen"
         },
         {
-          "index": 63,
+          "index": 7,
           "text": "for"
         },
         {
-          "index": 64,
+          "index": 8,
           "text": "å"
         },
         {
-          "index": 65,
+          "index": 9,
           "text": "vise"
         },
         {
-          "index": 66,
+          "index": 10,
           "text": "de"
         },
         {
-          "index": 67,
+          "index": 11,
           "text": "veldig"
         },
         {
-          "index": 68,
+          "index": 12,
           "text": "lange"
         },
         {
-          "index": 69,
+          "index": 13,
           "text": "og"
         },
         {
-          "index": 70,
+          "index": 14,
           "text": "skarpe"
         },
         {
-          "index": 71,
+          "index": 15,
           "text": "tennene"
         },
         {
-          "index": 72,
+          "index": 16,
           "text": "sine",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Before Leopard could take a swipe at Gingile, he rushed down the tree. In his hurry he missed a branch, and landed with a heavy thud on the ground twisting his ankle. He hobbled off as fast as he could. Luckily for him, Leopard was still too sleepy to chase him. Ngede, the Honeyguide, had his revenge. And Gingile learned his lesson.",
-      "targetText": "Før Leopard kunne svinge labben etter Gingile, skyndte han seg ned fra treet. I hastverket bommet han på en gren og landet med et høyt brak på bakken og forstuet ankelen. Han hinket videre så fort han kunne. Heldigvis for ham var Leopard fortsatt for søvnig til å jage ham. Ngede, honningguiden, hadde fått sin hevn. Og Gingile hadde fått seg en lærepenge.",
+      "index": 32,
+      "sourceText": "Before Leopard could take a swipe at Gingile, he rushed down the tree.",
+      "targetText": "Før Leopard kunne svinge labben etter Gingile, skyndte han seg ned fra treet.",
       "tokens": [
         {
           "index": 0,
@@ -2552,220 +2713,241 @@
           "index": 12,
           "text": "treet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "sourceText": "In his hurry he missed a branch, and landed with a heavy thud on the ground twisting his ankle. He hobbled off as fast as he could.",
+      "targetText": "I hastverket bommet han på en gren og landet med et høyt brak på bakken og forstuet ankelen. Han hinket videre så fort han kunne.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "I"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "hastverket"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "bommet"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "han"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "på"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "en"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "gren"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "og"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "landet"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "med"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "et"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "høyt"
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "brak"
         },
         {
-          "index": 26,
+          "index": 13,
           "text": "på"
         },
         {
-          "index": 27,
+          "index": 14,
           "text": "bakken"
         },
         {
-          "index": 28,
+          "index": 15,
           "text": "og"
         },
         {
-          "index": 29,
+          "index": 16,
           "text": "forstuet"
         },
         {
-          "index": 30,
+          "index": 17,
           "text": "ankelen",
           "trailingPunct": "."
         },
         {
-          "index": 31,
+          "index": 18,
           "text": "Han"
         },
         {
-          "index": 32,
+          "index": 19,
           "text": "hinket"
         },
         {
-          "index": 33,
+          "index": 20,
           "text": "videre"
         },
         {
-          "index": 34,
+          "index": 21,
           "text": "så"
         },
         {
-          "index": 35,
+          "index": 22,
           "text": "fort"
         },
         {
-          "index": 36,
+          "index": 23,
           "text": "han"
         },
         {
-          "index": 37,
+          "index": 24,
           "text": "kunne",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "sourceText": "Luckily for him, Leopard was still too sleepy to chase him. Ngede, the Honeyguide, had his revenge.",
+      "targetText": "Heldigvis for ham var Leopard fortsatt for søvnig til å jage ham. Ngede, honningguiden, hadde fått sin hevn.",
+      "tokens": [
         {
-          "index": 38,
+          "index": 0,
           "text": "Heldigvis"
         },
         {
-          "index": 39,
+          "index": 1,
           "text": "for"
         },
         {
-          "index": 40,
+          "index": 2,
           "text": "ham"
         },
         {
-          "index": 41,
+          "index": 3,
           "text": "var"
         },
         {
-          "index": 42,
+          "index": 4,
           "text": "Leopard"
         },
         {
-          "index": 43,
+          "index": 5,
           "text": "fortsatt"
         },
         {
-          "index": 44,
+          "index": 6,
           "text": "for"
         },
         {
-          "index": 45,
+          "index": 7,
           "text": "søvnig"
         },
         {
-          "index": 46,
+          "index": 8,
           "text": "til"
         },
         {
-          "index": 47,
+          "index": 9,
           "text": "å"
         },
         {
-          "index": 48,
+          "index": 10,
           "text": "jage"
         },
         {
-          "index": 49,
+          "index": 11,
           "text": "ham",
           "trailingPunct": "."
         },
         {
-          "index": 50,
+          "index": 12,
           "text": "Ngede",
           "trailingPunct": ","
         },
         {
-          "index": 51,
+          "index": 13,
           "text": "honningguiden",
           "trailingPunct": ","
         },
         {
-          "index": 52,
+          "index": 14,
           "text": "hadde"
         },
         {
-          "index": 53,
+          "index": 15,
           "text": "fått"
         },
         {
-          "index": 54,
+          "index": 16,
           "text": "sin"
         },
         {
-          "index": 55,
+          "index": 17,
           "text": "hevn",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "sourceText": "And Gingile learned his lesson.",
+      "targetText": "Og Gingile hadde fått seg en lærepenge.",
+      "tokens": [
         {
-          "index": 56,
+          "index": 0,
           "text": "Og"
         },
         {
-          "index": 57,
+          "index": 1,
           "text": "Gingile"
         },
         {
-          "index": 58,
+          "index": 2,
           "text": "hadde"
         },
         {
-          "index": 59,
+          "index": 3,
           "text": "fått"
         },
         {
-          "index": 60,
+          "index": 4,
           "text": "seg"
         },
         {
-          "index": 61,
+          "index": 5,
           "text": "en"
         },
         {
-          "index": 62,
+          "index": 6,
           "text": "lærepenge",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "And so, when the children of Gingile hear the story of Ngede they have respect for the little bird. Whenever they harvest honey, they make sure to leave the biggest part of the comb for Honeyguide!",
-      "targetText": "Og på den måten, når barna til Gingile hører fortellingen om Ngede, respekterer de den lille fuglen. Hver gang de sanker honning sørger de for å gi den største delen av vokskaka til honningguiden!",
+      "index": 36,
+      "sourceText": "And so, when the children of Gingile hear the story of Ngede they have respect for the little bird.",
+      "targetText": "Og på den måten, når barna til Gingile hører fortellingen om Ngede, respekterer de den lille fuglen.",
       "tokens": [
         {
           "index": 0,
@@ -2837,73 +3019,80 @@
           "index": 16,
           "text": "fuglen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "sourceText": "Whenever they harvest honey, they make sure to leave the biggest part of the comb for Honeyguide!",
+      "targetText": "Hver gang de sanker honning sørger de for å gi den største delen av vokskaka til honningguiden!",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Hver"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "gang"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "de"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "sanker"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "honning"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "sørger"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "de"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "for"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "å"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "gi"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "den"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "største"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "delen"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "av"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "vokskaka"
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "til"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "honningguiden",
           "trailingPunct": "!"
         }

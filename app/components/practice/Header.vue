@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import { PopoverContent, PopoverPortal, PopoverRoot, PopoverTrigger } from 'reka-ui'
+import { computed } from 'vue'
+
 export interface HeaderProps {
   /** Target-language story title. */
   title: string
@@ -18,7 +21,9 @@ const emit = defineEmits<{
   paused: []
 }>()
 
-defineProps<HeaderProps>()
+const props = defineProps<HeaderProps>()
+
+const ringLabel = computed(() => `Story details, ${Math.round(props.progressPercent)}% done`)
 </script>
 
 <template>
@@ -39,8 +44,30 @@ defineProps<HeaderProps>()
         :value="progressPercent"
         max="100"
         aria-label="Story progress"
-        class="story-progress h-2 min-w-0 flex-1"
+        class="story-progress h-2 min-w-0 flex-1 compact:hidden"
       />
+      <PopoverRoot>
+        <PopoverTrigger
+          data-action="open-story-details"
+          :aria-label="ringLabel"
+          class="hidden size-9 press place-items-center rounded-full compact:grid"
+        >
+          <PracticeProgressRing :percent="progressPercent" />
+        </PopoverTrigger>
+        <PopoverPortal>
+          <PopoverContent
+            data-view="story-details"
+            side="bottom"
+            align="start"
+            :side-offset="6"
+            class="z-30 flex max-w-72 origin-(--reka-popover-content-transform-origin) animate-grow flex-col gap-0.5 panel border border-(--border-subtle) px-4 py-3 text-sm text-(--ink-secondary) shadow-lg focus:outline-hidden data-[state=closed]:animate-shrink"
+          >
+            <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
+            <span>{{ levelLabel }} · sentence {{ sentenceLabel }}</span>
+          </PopoverContent>
+        </PopoverPortal>
+      </PopoverRoot>
+      <span class="hidden flex-1 compact:block" />
       <SiteOfflineBadge />
       <span class="w-10 text-right text-sm text-(--ink-secondary) tabular-nums">
         {{ formattedDuration }}
@@ -57,7 +84,7 @@ defineProps<HeaderProps>()
       </UiButton>
     </div>
     <h1
-      class="mx-auto w-full max-w-5xl px-5 pb-2 text-sm font-normal text-(--ink-secondary) sm:px-8"
+      class="mx-auto w-full max-w-5xl px-5 pb-2 text-sm font-normal text-(--ink-secondary) sm:px-8 compact:sr-only"
     >
       <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
       <span class="ml-2 whitespace-nowrap">{{ levelLabel }}</span>

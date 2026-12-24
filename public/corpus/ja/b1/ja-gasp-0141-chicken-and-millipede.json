@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
-      "targetText": "鶏とヤスデは友達だった。しかし、彼らはいつもお互い競い合っていた。ある日、彼らはどちらが上手いか見るためにサッカーをすることに決めた。",
+      "sourceText": "Chicken and Millipede were friends. But they were always competing with each other.",
+      "targetText": "鶏とヤスデは友達だった。 しかし、彼らはいつもお互い競い合っていた。",
       "tokens": [
         {
           "index": 0,
@@ -84,83 +84,90 @@
           "index": 15,
           "text": "た",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "One day they decided to play football to see who the best player was.",
+      "targetText": "ある日、彼らはどちらが上手いか見るためにサッカーをすることに決めた。",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "ある"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "日",
           "trailingPunct": "、"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "彼ら"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "は"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "どちら"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "が"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "上手い"
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "か"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "見る"
         },
         {
-          "index": 25,
+          "index": 9,
           "text": "ため"
         },
         {
-          "index": 26,
+          "index": 10,
           "text": "に"
         },
         {
-          "index": 27,
+          "index": 11,
           "text": "サッカー"
         },
         {
-          "index": 28,
+          "index": 12,
           "text": "を"
         },
         {
-          "index": 29,
+          "index": 13,
           "text": "する"
         },
         {
-          "index": 30,
+          "index": 14,
           "text": "ことに"
         },
         {
-          "index": 31,
+          "index": 15,
           "text": "決め"
         },
         {
-          "index": 32,
+          "index": 16,
           "text": "た",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
-      "targetText": "彼らはサッカー場へ行き、試合を始めた。鶏の足は速かったが、ヤスデはもっと速かった。鶏は遠くに蹴ったが、ヤスデはより遠くに蹴った。鶏は不機嫌になり始めた。",
+      "index": 2,
+      "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster.",
+      "targetText": "彼らはサッカー場へ行き、試合を始めた。 鶏の足は速かったが、ヤスデはもっと速かった。",
       "tokens": [
         {
           "index": 0,
@@ -253,92 +260,99 @@
           "index": 21,
           "text": "かった",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
+      "targetText": "鶏は遠くに蹴ったが、ヤスデはより遠くに蹴った。 鶏は不機嫌になり始めた。",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "鶏"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "遠く"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "に"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "蹴った"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "が",
           "trailingPunct": "、"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "ヤスデ"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "は"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "より"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "遠く"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "に"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "蹴った",
           "trailingPunct": "。"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "鶏"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "は"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "不機嫌"
         },
         {
-          "index": 37,
+          "index": 15,
           "text": "に"
         },
         {
-          "index": 38,
+          "index": 16,
           "text": "なり"
         },
         {
-          "index": 39,
+          "index": 17,
           "text": "始め"
         },
         {
-          "index": 40,
+          "index": 18,
           "text": "た",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken's turn to defend the goal.",
-      "targetText": "彼らはペナルティーキックをすることに決めた。初めにヤスデがゴールキーパーをした。鶏はわずか1点を決めた。次は鶏がゴールを守る番に代わった。",
+      "index": 4,
+      "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal.",
+      "targetText": "彼らはペナルティーキックをすることに決めた。 初めにヤスデがゴールキーパーをした。 鶏はわずか1点を決めた。",
       "tokens": [
         {
           "index": 0,
@@ -438,56 +452,63 @@
           "index": 23,
           "text": "た",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Then it was the chicken's turn to defend the goal.",
+      "targetText": "次は鶏がゴールを守る番に代わった。",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "次"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "鶏"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "が"
         },
         {
-          "index": 28,
+          "index": 4,
           "text": "ゴール"
         },
         {
-          "index": 29,
+          "index": 5,
           "text": "を"
         },
         {
-          "index": 30,
+          "index": 6,
           "text": "守る"
         },
         {
-          "index": 31,
+          "index": 7,
           "text": "番"
         },
         {
-          "index": 32,
+          "index": 8,
           "text": "に"
         },
         {
-          "index": 33,
+          "index": 9,
           "text": "代"
         },
         {
-          "index": 34,
+          "index": 10,
           "text": "わった",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 3,
+      "index": 6,
       "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals.",
       "targetText": "ヤスデはボールを蹴って点を決め、ドリブルをして点を決め、そして、ヘディングで点を決めた。ヤスデは5点も決めた。",
       "tokens": [
@@ -619,7 +640,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 7,
       "sourceText": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss.",
       "targetText": "鶏は負けて怒り狂った。彼女はとてもあきらめの悪い敗者だった。友達が大騒ぎしたので、ヤスデは笑い始めた。",
       "tokens": [
@@ -726,7 +747,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 8,
       "sourceText": "Chicken was so angry that she opened her beak wide and swallowed the millipede.",
       "targetText": "鶏はとても怒って、くちばしを大きく開き、ヤスデを飲み込んだ。",
       "tokens": [
@@ -800,7 +821,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 9,
       "sourceText": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything. Mother Millipede was worried.",
       "targetText": "鶏が家に向かって歩いているとき、ヤスデのお母さんに会った。ヤスデのお母さんは「私の息子を見なかったかい？」と尋ねた。鶏は何も言わなかった。ヤスデのお母さんは心配した。",
       "tokens": [
@@ -986,7 +1007,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 10,
       "sourceText": "Then Mother Millipede heard a tiny voice. \"Help me mom!\" cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken.",
       "targetText": "そのとき、ヤスデのお母さんは「お母さん助けて！」という小さな泣き声を聞いた。お母さんは周りを見渡し、注意深く聞いた。その声は鶏の身体の中からしていた。",
       "tokens": [
@@ -1160,7 +1181,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 11,
       "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.",
       "targetText": "ヤスデのお母さんは「特別な力を使いなさい！」と叫んだ。ヤスデはくさい臭いとひどい味を出すことができる。鶏は気持ち悪くなり始めた。",
       "tokens": [
@@ -1312,7 +1333,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 12,
       "sourceText": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!",
       "targetText": "鶏はゲップを飲み込んだり吐き出したりした。その後彼女はくしゃみと咳をした。さらに、咳をした。ヤスデの不快なこと！",
       "tokens": [
@@ -1448,7 +1469,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 13,
       "sourceText": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.",
       "targetText": "鶏は咳をして、そしてついに咳と一緒にお腹のヤスデが出てきた。ヤスデとヤスデのお母さんは隠れるために木の上まで這った。",
       "tokens": [
@@ -1590,7 +1611,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 14,
       "sourceText": "From that time, chickens and millipedes were enemies.",
       "targetText": "その時から鶏とヤスデは敵どうしなのである。",
       "tokens": [

@@ -270,8 +270,8 @@
     },
     {
       "index": 4,
-      "sourceText": "Akatope was warned by her elderly mother not to come out of the hut but she would not listen. Whenever her mother was not aware, Akatope would sneak out to play with the other children.",
-      "targetText": "Akatope ble advart av sin gamle mor om at hun ikke måtte gå ut av hytta, men hun hørte ikke etter. Hver gang moren ikke var klar over det, snek Akatope seg ut for å leke med de andre barna.",
+      "sourceText": "Akatope was warned by her elderly mother not to come out of the hut but she would not listen.",
+      "targetText": "Akatope ble advart av sin gamle mor om at hun ikke måtte gå ut av hytta, men hun hørte ikke etter.",
       "tokens": [
         {
           "index": 0,
@@ -358,89 +358,96 @@
           "index": 20,
           "text": "etter",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Whenever her mother was not aware, Akatope would sneak out to play with the other children.",
+      "targetText": "Hver gang moren ikke var klar over det, snek Akatope seg ut for å leke med de andre barna.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Hver"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "gang"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "moren"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "ikke"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "var"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "klar"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "over"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "det",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "snek"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "Akatope"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "seg"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "ut"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "for"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "å"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "leke"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "med"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "de"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "andre"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "barna",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "One day as Akatope was out playing with the other children, it began to rain hard.",
       "targetText": "En dag da Akatope var ute og lekte med de andre barna, begynte det å regne kraftig.",
       "tokens": [
@@ -517,9 +524,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The other children ran to their huts but as Akatope ran to hers, her legs started to dissolve. She hunched over and sat down between bushes.",
-      "targetText": "De andre barna løp til hyttene sine, men da Akatope løp til sin, begynte beina hennes å gå i oppløsning. Hun krøkte seg sammen mellom buskene.",
+      "index": 7,
+      "sourceText": "The other children ran to their huts but as Akatope ran to hers, her legs started to dissolve.",
+      "targetText": "De andre barna løp til hyttene sine, men da Akatope løp til sin, begynte beina hennes å gå i oppløsning.",
       "tokens": [
         {
           "index": 0,
@@ -603,36 +610,43 @@
           "index": 19,
           "text": "oppløsning",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "She hunched over and sat down between bushes.",
+      "targetText": "Hun krøkte seg sammen mellom buskene.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "krøkte"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "seg"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "sammen"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "mellom"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "buskene",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
+      "index": 9,
       "sourceText": "The other children told their parents what had happened to Akatope. They were very sad and shocked.",
       "targetText": "De andre barna fortalte foreldrene sine hva som hadde hendt med Akatope. De var lei seg og sjokkerte.",
       "tokens": [
@@ -713,9 +727,9 @@
       ]
     },
     {
-      "index": 8,
-      "sourceText": "When the elderly woman heard what had happened to her only child, she cried for many days. The villagers who visited her, decided to bring another little girl who had been orphaned to take the place of Akatope.",
-      "targetText": "Da den gamle damen hørte hva som hadde hendt barnet hennes, gråt hun i flere dager. Landsbyboerne bestemte seg for å ta med seg en annen liten jente som hadde blitt foreldreløs, til å ta Akatopes plass.",
+      "index": 10,
+      "sourceText": "When the elderly woman heard what had happened to her only child, she cried for many days.",
+      "targetText": "Da den gamle damen hørte hva som hadde hendt barnet hennes, gråt hun i flere dager.",
       "tokens": [
         {
           "index": 0,
@@ -782,97 +796,104 @@
           "index": 15,
           "text": "dager",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "The villagers who visited her, decided to bring another little girl who had been orphaned to take the place of Akatope.",
+      "targetText": "Landsbyboerne bestemte seg for å ta med seg en annen liten jente som hadde blitt foreldreløs, til å ta Akatopes plass.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Landsbyboerne"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "bestemte"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "seg"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "for"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "ta"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "med"
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "seg"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "en"
         },
         {
-          "index": 25,
+          "index": 9,
           "text": "annen"
         },
         {
-          "index": 26,
+          "index": 10,
           "text": "liten"
         },
         {
-          "index": 27,
+          "index": 11,
           "text": "jente"
         },
         {
-          "index": 28,
+          "index": 12,
           "text": "som"
         },
         {
-          "index": 29,
+          "index": 13,
           "text": "hadde"
         },
         {
-          "index": 30,
+          "index": 14,
           "text": "blitt"
         },
         {
-          "index": 31,
+          "index": 15,
           "text": "foreldreløs",
           "trailingPunct": ","
         },
         {
-          "index": 32,
+          "index": 16,
           "text": "til"
         },
         {
-          "index": 33,
+          "index": 17,
           "text": "å"
         },
         {
-          "index": 34,
+          "index": 18,
           "text": "ta"
         },
         {
-          "index": 35,
+          "index": 19,
           "text": "Akatopes"
         },
         {
-          "index": 36,
+          "index": 20,
           "text": "plass",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
+      "index": 12,
       "sourceText": "But that was not necessary. A big surprise awaited the elderly woman!",
       "targetText": "Men det var ikke nødvendig. En stor overraskelse ventet den gamle damen!",
       "tokens": [
@@ -929,7 +950,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 13,
       "sourceText": "Few days after the orphan girl had been welcomed to the elderly woman's home, there was a gentle knock on the door.",
       "targetText": "Få dager etter at den foreldreløse jenta hadde blitt ønsket velkommen i den gamle damens hjem, banket det på døra.",
       "tokens": [
@@ -1018,7 +1039,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 14,
       "sourceText": "\"Who could that be,\" the elderly woman wondered. When she opened the door, she could not contain her joy.",
       "targetText": "«Hvem kan det være», undret den gamle damen. Da hun åpnet døra var hun fra seg av begeistring.",
       "tokens": [
@@ -1101,7 +1122,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 15,
       "sourceText": "Akatope had come home. But she was tired and sick.",
       "targetText": "Akatope hadde kommet hjem. Men hun var trøtt og syk.",
       "tokens": [
@@ -1150,9 +1171,9 @@
       ]
     },
     {
-      "index": 13,
-      "sourceText": "Akatope's elderly mother sold everything she owned. She used the money to treat Akatope. Akatope grew up to be the most beautiful girl in the village.",
-      "targetText": "Akatopes gamle mor solgte alt hun eide. Hun brukte pengene til å behandle Akatope. Akatope vokste opp til å bli den vakreste jenta i landsbyen.",
+      "index": 16,
+      "sourceText": "Akatope's elderly mother sold everything she owned. She used the money to treat Akatope.",
+      "targetText": "Akatopes gamle mor solgte alt hun eide. Hun brukte pengene til å behandle Akatope.",
       "tokens": [
         {
           "index": 0,
@@ -1211,49 +1232,56 @@
           "index": 13,
           "text": "Akatope",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "Akatope grew up to be the most beautiful girl in the village.",
+      "targetText": "Akatope vokste opp til å bli den vakreste jenta i landsbyen.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Akatope"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "vokste"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "opp"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "til"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "bli"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "den"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "vakreste"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "jenta"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "i"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "landsbyen",
           "trailingPunct": "."
         }

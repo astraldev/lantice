@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import type { PlayableStory } from '~~/shared/types/corpus'
-import { formatWordKey } from '~~/shared/utils/word-key'
+import { formatWordKey, readSourceKey } from '~~/shared/utils/word-key'
 
 export interface StoryReviewProps {
   /** Completed story with aligned sentences. */
@@ -13,7 +13,7 @@ export interface StoryReviewProps {
 const props = defineProps<StoryReviewProps>()
 
 const sentences = computed(() => {
-  const skipped = new Set(props.skippedKeys)
+  const skipped = new Set(props.skippedKeys.map(readSourceKey))
   return props.story.sentences.map((sentence) => ({
     index: sentence.index,
     sourceText: sentence.sourceText,

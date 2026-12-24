@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Nadia thought the day would be ordinary. She arrived at the office at nine, turned on her computer, and began answering her emails.",
-      "targetText": "Nadia pensait que la journée serait ordinaire. Elle est arrivée au bureau à neuf heures, a allumé son ordinateur et a commencé à répondre à ses e-mails.",
+      "sourceText": "Nadia thought the day would be ordinary.",
+      "targetText": "Nadia pensait que la journée serait ordinaire.",
       "tokens": [
         {
           "index": 0,
@@ -47,96 +47,103 @@
           "index": 6,
           "text": "ordinaire",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "She arrived at the office at nine, turned on her computer, and began answering her emails.",
+      "targetText": "Elle est arrivée au bureau à neuf heures, a allumé son ordinateur et a commencé à répondre à ses e-mails.",
+      "tokens": [
         {
-          "index": 7,
+          "index": 0,
           "text": "Elle"
         },
         {
-          "index": 8,
+          "index": 1,
           "text": "est"
         },
         {
-          "index": 9,
+          "index": 2,
           "text": "arrivée"
         },
         {
-          "index": 10,
+          "index": 3,
           "text": "au"
         },
         {
-          "index": 11,
+          "index": 4,
           "text": "bureau"
         },
         {
-          "index": 12,
+          "index": 5,
           "text": "à"
         },
         {
-          "index": 13,
+          "index": 6,
           "text": "neuf"
         },
         {
-          "index": 14,
+          "index": 7,
           "text": "heures",
           "trailingPunct": ","
         },
         {
-          "index": 15,
+          "index": 8,
           "text": "a"
         },
         {
-          "index": 16,
+          "index": 9,
           "text": "allumé"
         },
         {
-          "index": 17,
+          "index": 10,
           "text": "son"
         },
         {
-          "index": 18,
+          "index": 11,
           "text": "ordinateur"
         },
         {
-          "index": 19,
+          "index": 12,
           "text": "et"
         },
         {
-          "index": 20,
+          "index": 13,
           "text": "a"
         },
         {
-          "index": 21,
+          "index": 14,
           "text": "commencé"
         },
         {
-          "index": 22,
+          "index": 15,
           "text": "à"
         },
         {
-          "index": 23,
+          "index": 16,
           "text": "répondre",
           "gloss": "to answer"
         },
         {
-          "index": 24,
+          "index": 17,
           "text": "à"
         },
         {
-          "index": 25,
+          "index": 18,
           "text": "ses"
         },
         {
-          "index": 26,
+          "index": 19,
           "text": "e-mails",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "However, her colleagues seemed quieter than usual. At ten, her manager asked her to come to the meeting room.",
-      "targetText": "Pourtant, ses collègues semblaient plus silencieux que d'habitude. À dix heures, son manager lui a demandé de venir dans la salle de réunion.",
+      "index": 2,
+      "sourceText": "However, her colleagues seemed quieter than usual.",
+      "targetText": "Pourtant, ses collègues semblaient plus silencieux que d'habitude.",
       "tokens": [
         {
           "index": 0,
@@ -174,73 +181,80 @@
           "text": "habitude",
           "leadingPunct": "d'",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "At ten, her manager asked her to come to the meeting room.",
+      "targetText": "À dix heures, son manager lui a demandé de venir dans la salle de réunion.",
+      "tokens": [
         {
-          "index": 8,
+          "index": 0,
           "text": "À"
         },
         {
-          "index": 9,
+          "index": 1,
           "text": "dix"
         },
         {
-          "index": 10,
+          "index": 2,
           "text": "heures",
           "trailingPunct": ","
         },
         {
-          "index": 11,
+          "index": 3,
           "text": "son"
         },
         {
-          "index": 12,
+          "index": 4,
           "text": "manager"
         },
         {
-          "index": 13,
+          "index": 5,
           "text": "lui"
         },
         {
-          "index": 14,
+          "index": 6,
           "text": "a"
         },
         {
-          "index": 15,
+          "index": 7,
           "text": "demandé"
         },
         {
-          "index": 16,
+          "index": 8,
           "text": "de"
         },
         {
-          "index": 17,
+          "index": 9,
           "text": "venir"
         },
         {
-          "index": 18,
+          "index": 10,
           "text": "dans"
         },
         {
-          "index": 19,
+          "index": 11,
           "text": "la"
         },
         {
-          "index": 20,
+          "index": 12,
           "text": "salle"
         },
         {
-          "index": 21,
+          "index": 13,
           "text": "de"
         },
         {
-          "index": 22,
+          "index": 14,
           "text": "réunion",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
+      "index": 4,
       "sourceText": "When Nadia opened the door, everyone shouted, \"Surprise!\"",
       "targetText": "Quand Nadia a ouvert la porte, tout le monde a crié : « Surprise ! »",
       "tokens": [
@@ -299,7 +313,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 5,
       "sourceText": "On the table, there was a chocolate cake and a large card signed by the team.",
       "targetText": "Sur la table, il y avait un gâteau au chocolat et une grande carte signée par l'équipe.",
       "tokens": [
@@ -377,7 +391,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 6,
       "sourceText": "Nadia had forgotten it was her work anniversary. She laughed and thanked everyone.",
       "targetText": "Nadia avait oublié que c'était son anniversaire de travail. Elle a ri, puis elle a remercié tout le monde.",
       "tokens": [
@@ -465,7 +479,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 7,
       "sourceText": "The meeting lasted only fifteen minutes, but it changed her entire day.",
       "targetText": "La réunion a duré seulement quinze minutes, mais elle a changé toute sa journée.",
       "tokens": [

@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { computed, useId } from 'vue'
+import { useMediaQuery } from '@vueuse/core'
+import { computed, shallowRef, useId, useTemplateRef } from 'vue'
 
+import { useAnimatedHeight } from '~/composables/useAnimatedHeight'
 import { usePageSeo } from '~/composables/usePageSeo'
 import { useWordBrowser } from '~/composables/useWordBrowser'
 import { LANGUAGE_OPTIONS } from '~/utils/practice/language-options'
@@ -17,15 +19,42 @@ const {
   words,
   canLookUpSearch,
   shownWord,
+  previousWord,
+  nextWord,
   examples,
   pickLetter,
   pickWord,
   pickSearch,
 } = useWordBrowser()
 
+const isNarrow = useMediaQuery('(width < 48rem)')
+
+useAnimatedHeight(useTemplateRef('letterFrame'))
+useAnimatedHeight(useTemplateRef('wordFrame'))
+
 const languageId = useId()
 const wordId = useId()
+
+const isEntryClosed = shallowRef(false)
+
 const languageClass = computed(() => (isLanguageKnown.value ? '' : 'invisible'))
+const isEntryOpen = computed({
+  get: () =>
+    isNarrow.value && shownWord.value !== '' && !isLoading.value && !isEntryClosed.value,
+  set: (isOpen) => {
+    isEntryClosed.value = !isOpen
+  },
+})
+
+function openWord(word: string) {
+  pickWord(word)
+  isEntryClosed.value = false
+}
+
+function openSearch() {
+  pickSearch()
+  isEntryClosed.value = false
+}
 
 usePageSeo({
   title: 'Dictionary',
@@ -37,7 +66,7 @@ usePageSeo({
   <div class="flex flex-col gap-8">
     <SitePageHeader title="Dictionary" lead="Every word from the stories, with examples." />
 
-    <form class="flex flex-wrap gap-3" role="search" @submit.prevent="pickSearch">
+    <form class="flex flex-wrap gap-3" role="search" @submit.prevent="openSearch">
       <div class="flex flex-col gap-1.5 max-sm:w-full">
         <label :for="languageId">Language</label>
         <UiSelect
@@ -67,61 +96,85 @@ usePageSeo({
       </div>
     </form>
 
-    <DictionaryLetterPicker
-      :letters="letters"
-      :selected="activeLetter"
-      :lang="language"
-      :dir="direction"
-      @picked="pickLetter"
-    />
+    <div>
+      <div ref="letterFrame">
+        <UiSkeleton
+          v-if="isLoading"
+          :count="5"
+          shape-class="size-11 rounded-xl border-2 border-transparent bg-clip-padding"
+          class="-mx-2 flex flex-wrap"
+        />
+        <DictionaryLetterPicker
+          v-else
+          :letters="letters"
+          :selected="activeLetter"
+          :lang="language"
+          :dir="direction"
+          @picked="pickLetter"
+        />
+      </div>
+    </div>
 
     <div class="grid min-h-dvh content-start items-start gap-8 md:grid-cols-2">
       <section
         data-view="meaning"
         aria-label="Meaning"
-        class="flex flex-col gap-5 md:sticky md:top-8 md:order-2"
+        class="flex flex-col gap-5 max-md:hidden md:sticky md:top-8 md:order-2"
       >
         <template v-if="shownWord && !isLoading">
           <h2 class="text-2xl font-semibold tracking-tight" :lang="language" :dir="direction">
             {{ shownWord }}
           </h2>
-          <DictionaryDefinition :word="shownWord" :language="language" />
-          <div v-if="examples.length > 0" class="divider flex flex-col gap-6">
-            <h3 class="text-(--ink-secondary)">In a story</h3>
-            <div v-for="example in examples" :key="example.target" class="flex flex-col gap-3">
-              <p :lang="language" :dir="direction">{{ example.target }}</p>
-              <p class="text-(--ink-secondary) italic">{{ example.source }}</p>
-            </div>
-          </div>
+          <DictionaryEntry
+            :word="shownWord"
+            :language="language"
+            :dir="direction"
+            :examples="examples"
+          />
         </template>
         <p v-else class="text-(--ink-secondary)">Pick a word to see what it means.</p>
       </section>
 
-      <UiSkeleton
-        v-if="isLoading"
-        :count="16"
-        shape-class="h-8 rounded-xl"
-        class="grid grid-cols-2 gap-3"
-      />
-      <p v-else-if="hasFailed" role="alert">
-        The word list did not load. Check your connection and reload the page.
-      </p>
-      <div v-else class="flex flex-col gap-6">
-        <div v-if="canLookUpSearch" class="flex flex-col items-start gap-3">
-          <p>No story uses this word.</p>
-          <UiButton data-action="look-up-anyway" @click="pickSearch"
-            >Look it up anyway</UiButton
-          >
+      <div>
+        <div ref="wordFrame">
+          <UiSkeleton
+            v-if="isLoading"
+            :count="2"
+            shape-class="my-3.5 h-4 w-32 rounded-full"
+            class="flex flex-col"
+          />
+          <p v-else-if="hasFailed" role="alert">
+            The word list did not load. Check your connection and reload the page.
+          </p>
+          <div v-else class="flex flex-col gap-6">
+            <div v-if="canLookUpSearch" class="flex flex-col items-start gap-3">
+              <p>No story uses this word.</p>
+              <UiButton data-action="look-up-anyway" @click="openSearch"
+                >Look it up anyway</UiButton
+              >
+            </div>
+            <DictionaryWordList
+              v-if="words.length > 0"
+              :words="words"
+              :selected="shownWord"
+              :lang="language"
+              :dir="direction"
+              @picked="openWord"
+            />
+          </div>
         </div>
-        <DictionaryWordList
-          v-if="words.length > 0"
-          :words="words"
-          :selected="shownWord"
-          :lang="language"
-          :dir="direction"
-          @picked="pickWord"
-        />
       </div>
     </div>
+
+    <DictionaryEntryDialog
+      v-model:open="isEntryOpen"
+      :word="shownWord"
+      :language="language"
+      :dir="direction"
+      :examples="examples"
+      :previous-word="previousWord"
+      :next-word="nextWord"
+      @picked="openWord"
+    />
   </div>
 </template>

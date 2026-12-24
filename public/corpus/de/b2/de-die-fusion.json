@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "The conference room on the sixteenth floor smelled of coffee and tension. Eight people sat around a long oak table, with folders, laptops, and notes in front of them. The planned merger of the Product Development and Sales departments was close to completion — at least on paper.",
-      "targetText": "Der Konferenzraum im sechzehnten Stock roch nach Kaffee und Anspannung. Acht Menschen saßen um einen langen Eichentisch, vor sich Ordner, Laptops und Notizen. Die geplante Fusion der Abteilungen Produktentwicklung und Vertrieb stand kurz vor dem Abschluss — jedenfalls auf dem Papier.",
+      "sourceText": "The conference room on the sixteenth floor smelled of coffee and tension.",
+      "targetText": "Der Konferenzraum im sechzehnten Stock roch nach Kaffee und Anspannung.",
       "tokens": [
         {
           "index": 0,
@@ -58,137 +58,151 @@
           "index": 9,
           "text": "Anspannung",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Eight people sat around a long oak table, with folders, laptops, and notes in front of them.",
+      "targetText": "Acht Menschen saßen um einen langen Eichentisch, vor sich Ordner, Laptops und Notizen.",
+      "tokens": [
         {
-          "index": 10,
+          "index": 0,
           "text": "Acht"
         },
         {
-          "index": 11,
+          "index": 1,
           "text": "Menschen"
         },
         {
-          "index": 12,
+          "index": 2,
           "text": "saßen"
         },
         {
-          "index": 13,
+          "index": 3,
           "text": "um"
         },
         {
-          "index": 14,
+          "index": 4,
           "text": "einen"
         },
         {
-          "index": 15,
+          "index": 5,
           "text": "langen"
         },
         {
-          "index": 16,
+          "index": 6,
           "text": "Eichentisch",
           "trailingPunct": ","
         },
         {
-          "index": 17,
+          "index": 7,
           "text": "vor"
         },
         {
-          "index": 18,
+          "index": 8,
           "text": "sich"
         },
         {
-          "index": 19,
+          "index": 9,
           "text": "Ordner",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 10,
           "text": "Laptops"
         },
         {
-          "index": 21,
+          "index": 11,
           "text": "und"
         },
         {
-          "index": 22,
+          "index": 12,
           "text": "Notizen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The planned merger of the Product Development and Sales departments was close to completion — at least on paper.",
+      "targetText": "Die geplante Fusion der Abteilungen Produktentwicklung und Vertrieb stand kurz vor dem Abschluss — jedenfalls auf dem Papier.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "geplante"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "Fusion",
           "gloss": "merger"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "der"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "Abteilungen"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "Produktentwicklung"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "und"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "Vertrieb"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "stand"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "kurz"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "vor"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "dem"
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "Abschluss",
           "trailingPunct": " —"
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "jedenfalls"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "auf"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "dem"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "Papier",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 3,
       "sourceText": "But after just five minutes it became clear that two worlds were colliding here. Dr. Brenner, head of Product Development, spoke of agile processes, innovation cycles, and technical excellence. Her counterpart, Mr. Krüger from Sales, recited customer numbers, revenue forecasts, and market shares.",
       "targetText": "Doch schon nach fünf Minuten wurde klar, dass hier zwei Welten aufeinandertrafen. Frau Dr. Brenner, Leiterin der Produktentwicklung, sprach von agilen Prozessen, Innovationszyklen und technischer Exzellenz. Ihr Gegenüber, Herr Krüger vom Vertrieb, zählte Kundenzahlen, Umsatzprognosen und Marktanteile auf.",
       "tokens": [
@@ -358,9 +372,9 @@
       ]
     },
     {
-      "index": 2,
-      "sourceText": "\"We cannot deliver products that aren't fully developed,\" said Dr. Brenner emphatically. \"Quality is not an optional feature. It is the product.\"",
-      "targetText": "„Wir können keine Produkte ausliefern, die nicht fertig entwickelt sind“, sagte Frau Dr. Brenner mit Nachdruck. „Qualität ist kein optionales Feature. Sie ist das Produkt.“",
+      "index": 4,
+      "sourceText": "\"We cannot deliver products that aren't fully developed,\" said Dr. Brenner emphatically.",
+      "targetText": "„Wir können keine Produkte ausliefern, die nicht fertig entwickelt sind“, sagte Frau Dr. Brenner mit Nachdruck.",
       "tokens": [
         {
           "index": 0,
@@ -430,50 +444,57 @@
           "index": 15,
           "text": "Nachdruck",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "\"Quality is not an optional feature. It is the product.\"",
+      "targetText": "„Qualität ist kein optionales Feature. Sie ist das Produkt.“",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Qualität",
           "leadingPunct": "„"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "ist"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "kein"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "optionales"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "Feature",
           "trailingPunct": "."
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "Sie"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "ist"
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "das"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "Produkt",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 3,
+      "index": 6,
       "sourceText": "Mr. Krüger didn't let up. \"And we can't retain customers if the competition overtakes us with features we've had on the roadmap for a year. Innovation is useless if nobody buys it.\"",
       "targetText": "Herr Krüger ließ nicht locker. „Und wir können keine Kunden binden, wenn die Konkurrenz uns mit Funktionen überholt, die wir seit einem Jahr auf der Roadmap haben. Innovation nützt nichts, wenn niemand sie kauft.“",
       "tokens": [
@@ -623,7 +644,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 7,
       "sourceText": "The mediator, Mr. Beck, a man in his late fifties with a gray beard and a quiet voice that was barely audible in the commotion, slowly stood up. \"Ladies and gentlemen, we won't get anywhere by repeating our positions. Let's define the common goals.\"",
       "targetText": "Der Mediator, Herr Beck, ein Endfünfziger mit grauem Bart und einer ruhigen Stimme, die man im Trubel kaum hörte, stand langsam auf. „Meine Damen und Herren, wir kommen hier nicht weiter, indem wir unsere Standpunkte wiederholen. Lassen Sie uns die gemeinsamen Ziele definieren.“",
       "tokens": [
@@ -813,7 +834,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 8,
       "sourceText": "A brief silence ensued. Then Dr. Brenner began: \"We want technological leadership. Products that set standards. For that we need time and resources.\" Mr. Krüger added: \"We want market penetration. Products that sell. For that we need speed.\"",
       "targetText": "Es entstand eine kurze Stille. Dann begann Frau Dr. Brenner: „Wir wollen technologische Führerschaft. Produkte, die Maßstäbe setzen. Dafür brauchen wir Zeit und Ressourcen.“ Herr Krüger ergänzte: „Wir wollen Marktdurchdringung. Produkte, die sich verkaufen. Dafür brauchen wir Tempo.“",
       "tokens": [
@@ -986,7 +1007,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 9,
       "sourceText": "Mr. Beck drew two circles on the whiteboard: one for \"Quality\" and one for \"Speed.\" \"What if we could achieve both? Not perfectly, but better than the market expects?\"",
       "targetText": "Herr Beck malte zwei Kreise auf das Whiteboard: einen für „Qualität“ und einen für „Geschwindigkeit“. „Was wäre, wenn wir beides erreichen könnten? Nicht perfekt, aber besser als der Markt erwartet?“",
       "tokens": [
@@ -1123,9 +1144,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "The answer came from a young employee in the third row who had held back until now. \"Last quarter we developed a prototype in six weeks because the team was allowed to work autonomously. It was good. Maybe the solution lies in team autonomy and not in control.\"",
-      "targetText": "Die Antwort kam von einer jungen Mitarbeiterin aus der dritten Reihe, die sich bisher zurückgehalten hatte. „Wir haben im letzten Quartal einen Prototyp in sechs Wochen entwickelt, weil das Team eigenverantwortlich arbeiten durfte. Der war gut. Vielleicht liegt die Lösung in der Autonomie der Teams und nicht in der Kontrolle.“",
+      "index": 10,
+      "sourceText": "The answer came from a young employee in the third row who had held back until now.",
+      "targetText": "Die Antwort kam von einer jungen Mitarbeiterin aus der dritten Reihe, die sich bisher zurückgehalten hatte.",
       "tokens": [
         {
           "index": 0,
@@ -1192,152 +1213,166 @@
           "index": 15,
           "text": "hatte",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "\"Last quarter we developed a prototype in six weeks because the team was allowed to work autonomously. It was good.",
+      "targetText": "„Wir haben im letzten Quartal einen Prototyp in sechs Wochen entwickelt, weil das Team eigenverantwortlich arbeiten durfte. Der war gut.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Wir",
           "leadingPunct": "„"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "haben"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "im"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "letzten"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "Quartal"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "einen"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "Prototyp"
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "in"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "sechs"
         },
         {
-          "index": 25,
+          "index": 9,
           "text": "Wochen"
         },
         {
-          "index": 26,
+          "index": 10,
           "text": "entwickelt",
           "trailingPunct": ","
         },
         {
-          "index": 27,
+          "index": 11,
           "text": "weil"
         },
         {
-          "index": 28,
+          "index": 12,
           "text": "das"
         },
         {
-          "index": 29,
+          "index": 13,
           "text": "Team"
         },
         {
-          "index": 30,
+          "index": 14,
           "text": "eigenverantwortlich"
         },
         {
-          "index": 31,
+          "index": 15,
           "text": "arbeiten"
         },
         {
-          "index": 32,
+          "index": 16,
           "text": "durfte",
           "trailingPunct": "."
         },
         {
-          "index": 33,
+          "index": 17,
           "text": "Der"
         },
         {
-          "index": 34,
+          "index": 18,
           "text": "war"
         },
         {
-          "index": 35,
+          "index": 19,
           "text": "gut",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "Maybe the solution lies in team autonomy and not in control.\"",
+      "targetText": "Vielleicht liegt die Lösung in der Autonomie der Teams und nicht in der Kontrolle.“",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "Vielleicht"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "liegt"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "die"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "Lösung"
         },
         {
-          "index": 40,
+          "index": 4,
           "text": "in"
         },
         {
-          "index": 41,
+          "index": 5,
           "text": "der"
         },
         {
-          "index": 42,
+          "index": 6,
           "text": "Autonomie"
         },
         {
-          "index": 43,
+          "index": 7,
           "text": "der"
         },
         {
-          "index": 44,
+          "index": 8,
           "text": "Teams"
         },
         {
-          "index": 45,
+          "index": 9,
           "text": "und"
         },
         {
-          "index": 46,
+          "index": 10,
           "text": "nicht"
         },
         {
-          "index": 47,
+          "index": 11,
           "text": "in"
         },
         {
-          "index": 48,
+          "index": 12,
           "text": "der"
         },
         {
-          "index": 49,
+          "index": 13,
           "text": "Kontrolle",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 8,
+      "index": 13,
       "sourceText": "Dr. Brenner frowned, but she didn't contradict. Mr. Krüger leaned back and thought. \"Six weeks? With what resource allocation?\" he finally asked.",
       "targetText": "Frau Dr. Brenner runzelte die Stirn, aber sie widersprach nicht. Herr Krüger lehnte sich zurück und dachte nach. „Sechs Wochen? Mit welchem Ressourceneinsatz?“, fragte er schließlich.",
       "tokens": [
@@ -1456,9 +1491,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "At the end of the day the team had found a compromise: a joint pilot project with mixed teams, limited to three months, with clear quality criteria and milestones. Both sides agreed to test the model.",
-      "targetText": "Am Ende des Tages hatte das Team einen Kompromiss gefunden: ein gemeinsames Pilotprojekt mit gemischten Teams, befristet auf drei Monate, mit klaren Qualitätskriterien und Meilensteinen. Beide Seiten erklärten sich bereit, das Modell zu testen.",
+      "index": 14,
+      "sourceText": "At the end of the day the team had found a compromise: a joint pilot project with mixed teams, limited to three months, with clear quality criteria and milestones.",
+      "targetText": "Am Ende des Tages hatte das Team einen Kompromiss gefunden: ein gemeinsames Pilotprojekt mit gemischten Teams, befristet auf drei Monate, mit klaren Qualitätskriterien und Meilensteinen.",
       "tokens": [
         {
           "index": 0,
@@ -1564,49 +1599,56 @@
           "index": 24,
           "text": "Meilensteinen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "Both sides agreed to test the model.",
+      "targetText": "Beide Seiten erklärten sich bereit, das Modell zu testen.",
+      "tokens": [
         {
-          "index": 25,
+          "index": 0,
           "text": "Beide"
         },
         {
-          "index": 26,
+          "index": 1,
           "text": "Seiten"
         },
         {
-          "index": 27,
+          "index": 2,
           "text": "erklärten"
         },
         {
-          "index": 28,
+          "index": 3,
           "text": "sich"
         },
         {
-          "index": 29,
+          "index": 4,
           "text": "bereit",
           "trailingPunct": ","
         },
         {
-          "index": 30,
+          "index": 5,
           "text": "das"
         },
         {
-          "index": 31,
+          "index": 6,
           "text": "Modell"
         },
         {
-          "index": 32,
+          "index": 7,
           "text": "zu"
         },
         {
-          "index": 33,
+          "index": 8,
           "text": "testen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
+      "index": 16,
       "sourceText": "Mr. Beck noted the agreement on a sheet of paper. \"Then let's record: pilot phase begins on August first. Evaluation after two months. If the results are right, the model will be extended to the entire merged department.\"",
       "targetText": "Herr Beck notierte die Vereinbarung auf einem Blatt Papier. „Dann halten wir fest: Pilotphase beginnt am ersten August. Evaluierung nach zwei Monaten. Wenn die Ergebnisse stimmen, wird das Modell auf die gesamte fusionierte Abteilung ausgeweitet.“",
       "tokens": [
@@ -1760,7 +1802,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 17,
       "sourceText": "As everyone left, Dr. Brenner nodded at Mr. Krüger. It wasn't a smile, but it was a gesture. Perhaps the beginning of something new.",
       "targetText": "Als alle gingen, nickte Frau Dr. Brenner Herrn Krüger zu. Es war kein Lächeln, aber es war eine Geste. Vielleicht der Beginn von etwas Neuem.",
       "tokens": [

@@ -122,8 +122,8 @@
     },
     {
       "index": 1,
-      "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
-      "targetText": "ذهبوا إلى ملعب كرة القدم وبدأوا لعبتهم. كانت الدجاجة سريعة، ولكن كانت الدودة أسرع. كانت الدجاجة تركل بعيداً، ولكن الدودة كانت تركل أبعد من ذلك. فبدأت الدجاجة تشعر بالغضب.",
+      "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster.",
+      "targetText": "ذهبوا إلى ملعب كرة القدم وبدأوا لعبتهم. كانت الدجاجة سريعة، ولكن كانت الدودة أسرع.",
       "tokens": [
         {
           "index": 0,
@@ -183,76 +183,83 @@
           "index": 13,
           "text": "أسرع",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
+      "targetText": "كانت الدجاجة تركل بعيداً، ولكن الدودة كانت تركل أبعد من ذلك. فبدأت الدجاجة تشعر بالغضب.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "كانت"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "الدجاجة"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "تركل"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "بعيدا",
           "trailingPunct": "،"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "ولكن"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "الدودة"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "كانت"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "تركل"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "أبعد"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "من"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "ذلك",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "فبدأت"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "الدجاجة"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "تشعر"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "بالغضب",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken's turn to defend the goal.",
-      "targetText": "بعد ذلك قرروا لعب ركلات الترجيح. في المرة الأولى كانت الدودة هي حارس المرمى. فسجلت الدجاجة هدفاً واحداً فقط. ثم جاء دور الدجاجة لتكون هي حارس المرمى.",
+      "index": 3,
+      "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal.",
+      "targetText": "بعد ذلك قرروا لعب ركلات الترجيح. في المرة الأولى كانت الدودة هي حارس المرمى. فسجلت الدجاجة هدفاً واحداً فقط.",
       "tokens": [
         {
           "index": 0,
@@ -332,46 +339,53 @@
           "index": 18,
           "text": "فقط",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Then it was the chicken's turn to defend the goal.",
+      "targetText": "ثم جاء دور الدجاجة لتكون هي حارس المرمى.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "ثم"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "جاء"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "دور"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "الدجاجة"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "لتكون"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "هي"
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "حارس"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "المرمى",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals.",
-      "targetText": "ركلت الدودة الكرة فسجلت هدفاً. ناورت الدودة بالكرة وسجلت هدفاً. سددت الدودة الكرة برأسها في المرمى وسجلت هدفاً. سجلت الدودة خمسة أهداف.",
+      "index": 5,
+      "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored.",
+      "targetText": "ركلت الدودة الكرة فسجلت هدفاً. ناورت الدودة بالكرة وسجلت هدفاً. سددت الدودة الكرة برأسها في المرمى وسجلت هدفاً.",
       "tokens": [
         {
           "index": 0,
@@ -447,28 +461,35 @@
           "index": 17,
           "text": "هدفا",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Millipede scored five goals.",
+      "targetText": "سجلت الدودة خمسة أهداف.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "سجلت"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "الدودة"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "خمسة"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "أهداف",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 7,
       "sourceText": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss.",
       "targetText": "كانت الدجاجة غاضبة لأنها خسرت، حيث أنها لم تكن تتمتع بالروح الرياضية. ضحكت الدودة لأن صديقتها الدجاجة أثارت ضجة لخسارتها.",
       "tokens": [
@@ -558,7 +579,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 8,
       "sourceText": "Chicken was so angry that she opened her beak wide and swallowed the millipede.",
       "targetText": "كانت الدجاجة غاضبة لدرجة أنها فتحت منقارها واسعاً وابتلعت الدودة.",
       "tokens": [
@@ -606,9 +627,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything. Mother Millipede was worried.",
-      "targetText": "بينما كانت الدجاجة تمشي في طريقها إلى المنزل، التقت بوالدة الدودة. سألت والدة الدودة الدجاجة: \"هل رأيت ابنتي؟\" لكن الدجاجة لم تقل أي شيء. كانت والدة الدودة قلقة.",
+      "index": 9,
+      "sourceText": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything.",
+      "targetText": "بينما كانت الدجاجة تمشي في طريقها إلى المنزل، التقت بوالدة الدودة. سألت والدة الدودة الدجاجة: \"هل رأيت ابنتي؟\" لكن الدجاجة لم تقل أي شيء.",
       "tokens": [
         {
           "index": 0,
@@ -711,28 +732,35 @@
           "index": 23,
           "text": "شيء",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "Mother Millipede was worried.",
+      "targetText": "كانت والدة الدودة قلقة.",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "كانت"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "والدة"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "الدودة"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "قلقة",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "sourceText": "Then Mother Millipede heard a tiny voice. \"Help me mom!\" cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken.",
       "targetText": "ثم سمعت والدة الدودة صوتا صغيراً يبكي: \"ساعديني يا أمي!\". نظرت والدة الدودة في جميع الأنحاء واستمعت بعناية، فوجدت الصوت يأتي من داخل الدجاجة.",
       "tokens": [
@@ -840,9 +868,9 @@
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.",
-      "targetText": "صاحت والدة الدودة \"استخدمي القوة الخاصة بك يا ابنتي!\". حيث يستطيع الديدان إخراج رائحة كريهة وطعم سيئ. بدأت الدجاجة تشعر بالمرض.",
+      "index": 12,
+      "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste.",
+      "targetText": "صاحت والدة الدودة \"استخدمي القوة الخاصة بك يا ابنتي!\". حيث يستطيع الديدان إخراج رائحة كريهة وطعم سيئ.",
       "tokens": [
         {
           "index": 0,
@@ -914,28 +942,35 @@
           "index": 16,
           "text": "سيئ",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "Chicken began to feel ill.",
+      "targetText": "بدأت الدجاجة تشعر بالمرض.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "بدأت"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "الدجاجة"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "تشعر"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "بالمرض",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
+      "index": 14,
       "sourceText": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!",
       "targetText": "تجشأت الدجاجة. ثم ابتلعت وبصقت. ثم عطست وسعلت. ثم سعلت. كان طعم الدودة مثيراً للاشمئزاز!",
       "tokens": [
@@ -1007,7 +1042,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 15,
       "sourceText": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.",
       "targetText": "استمرت الدجاجة تسعل حتى سعلت الدودة خارجاً من بطنها. زحفت الدودة ووالدتها سريعاً فوق شجرة للاختفاء.",
       "tokens": [
@@ -1080,7 +1115,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 16,
       "sourceText": "From that time, chickens and millipedes were enemies.",
       "targetText": "ومنذ ذلك الوقت، أصبح الدجاج والديدان الأعداء.",
       "tokens": [

@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "While sorting the morning mail, Julie came across a yellowed postcard addressed to an address that no longer existed. The village of Honfleur — Rue des Pêcheurs, number fourteen.",
-      "targetText": "En triant le courrier du matin, Julie tomba sur une carte postale jaunie adressée à une adresse qui n'existait plus. Le village de Honfleur — rue des Pêcheurs, numéro quatorze.",
+      "sourceText": "While sorting the morning mail, Julie came across a yellowed postcard addressed to an address that no longer existed.",
+      "targetText": "En triant le courrier du matin, Julie tomba sur une carte postale jaunie adressée à une adresse qui n'existait plus.",
       "tokens": [
         {
           "index": 0,
@@ -100,52 +100,59 @@
           "index": 19,
           "text": "plus",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The village of Honfleur — Rue des Pêcheurs, number fourteen.",
+      "targetText": "Le village de Honfleur — rue des Pêcheurs, numéro quatorze.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Le"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "village"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "de"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "Honfleur",
           "trailingPunct": " —"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "rue"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "des"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "Pêcheurs",
           "trailingPunct": ","
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "numéro"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "quatorze",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "Julie had been a postal worker for six years in this Norman village. She knew every street, every mailbox, every family name. But this name — Cardin — meant nothing to her.",
-      "targetText": "Julie était factrice depuis six ans dans ce village normand. Elle connaissait chaque rue, chaque boîte aux lettres, chaque nom de famille. Mais ce nom — Cardin — ne lui disait rien.",
+      "index": 2,
+      "sourceText": "Julie had been a postal worker for six years in this Norman village. She knew every street, every mailbox, every family name.",
+      "targetText": "Julie était factrice depuis six ans dans ce village normand. Elle connaissait chaque rue, chaque boîte aux lettres, chaque nom de famille.",
       "tokens": [
         {
           "index": 0,
@@ -238,48 +245,55 @@
           "index": 21,
           "text": "famille",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "But this name — Cardin — meant nothing to her.",
+      "targetText": "Mais ce nom — Cardin — ne lui disait rien.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Mais"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "ce"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "nom",
           "trailingPunct": " —"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "Cardin",
           "trailingPunct": " —"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "ne"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "lui"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "disait"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "rien",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "The stamp was dated 1985. The ink, faded but legible, bore a brief message: “I'm leaving tomorrow. I'll come back. I love you.” There was no signature. Just two initials: P.M.",
-      "targetText": "Le timbre datait de 1985. L'encre, délavée mais lisible, portait un message bref : « Je pars demain. Je reviendrai. Je t'aime. » Il n'y avait pas de signature. Juste deux initiales : P.M.",
+      "index": 4,
+      "sourceText": "The stamp was dated 1985. The ink, faded but legible, bore a brief message: “I'm leaving tomorrow. I'll come back. I love you.”",
+      "targetText": "Le timbre datait de 1985. L'encre, délavée mais lisible, portait un message bref : « Je pars demain. Je reviendrai. Je t'aime.",
       "tokens": [
         {
           "index": 0,
@@ -371,57 +385,64 @@
           "text": "aime",
           "leadingPunct": "t'",
           "trailingPunct": ". »"
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "There was no signature. Just two initials: P.M.",
+      "targetText": "» Il n'y avait pas de signature. Juste deux initiales : P.M.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Il"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "y",
           "leadingPunct": "n'"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "avait"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "pas"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "de"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "signature",
           "trailingPunct": "."
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "Juste"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "deux"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "initiales",
           "trailingPunct": " :"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "P.M",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Instead of throwing the card away, Julie slipped it into her jacket pocket. Something about this message — the urgency, the vulnerability — touched her more than she could explain.",
-      "targetText": "Au lieu de jeter la carte au rebut, Julie la glissa dans la poche de sa veste. Quelque chose dans ce message — l'urgence, la vulnérabilité — la touchait plus qu'elle n'aurait su l'expliquer.",
+      "index": 6,
+      "sourceText": "Instead of throwing the card away, Julie slipped it into her jacket pocket.",
+      "targetText": "Au lieu de jeter la carte au rebut, Julie la glissa dans la poche de sa veste.",
       "tokens": [
         {
           "index": 0,
@@ -492,71 +513,78 @@
           "index": 16,
           "text": "veste",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Something about this message — the urgency, the vulnerability — touched her more than she could explain.",
+      "targetText": "Quelque chose dans ce message — l'urgence, la vulnérabilité — la touchait plus qu'elle n'aurait su l'expliquer.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Quelque"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "chose"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "dans"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "ce"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "message",
           "trailingPunct": " —"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "urgence",
           "leadingPunct": "l'",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "la"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "vulnérabilité",
           "trailingPunct": " —"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "la"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "touchait"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "plus"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "elle",
           "leadingPunct": "qu'"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "aurait",
           "leadingPunct": "n'"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "su"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "expliquer",
           "leadingPunct": "l'",
           "trailingPunct": "."
@@ -564,7 +592,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 8,
       "sourceText": "She asked the baker, then the tobacco shop owner. \"Cardin? Wait... the old house near the lighthouse, before the war. But no one has lived there for ages.\"",
       "targetText": "Elle interrogea la boulangère, puis le patron du tabac. « Cardin ? Attendez... la vieille maison près du phare, avant la guerre. Mais personne n'y habite plus depuis des lustres. »",
       "tokens": [
@@ -692,9 +720,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Julie didn't get discouraged. She wanted to find the sender or the recipient. One afternoon, she knocked on the door of the Saint-Joseph retirement home, the oldest in the village.",
-      "targetText": "Julie ne se découragea pas. Elle voulait retrouver l'expéditeur ou le destinataire. Un après-midi, elle frappa à la porte de la Maison de retraite Saint-Joseph, la plus ancienne du village.",
+      "index": 9,
+      "sourceText": "Julie didn't get discouraged. She wanted to find the sender or the recipient.",
+      "targetText": "Julie ne se découragea pas. Elle voulait retrouver l'expéditeur ou le destinataire.",
       "tokens": [
         {
           "index": 0,
@@ -747,86 +775,93 @@
           "index": 11,
           "text": "destinataire",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "One afternoon, she knocked on the door of the Saint-Joseph retirement home, the oldest in the village.",
+      "targetText": "Un après-midi, elle frappa à la porte de la Maison de retraite Saint-Joseph, la plus ancienne du village.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Un"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "après-midi",
           "trailingPunct": ","
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "elle"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "frappa"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "à"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "la"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "porte"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "de"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "la"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "Maison"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "de"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "retraite"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "Saint-Joseph",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "la"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "plus"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "ancienne"
         },
         {
-          "index": 28,
+          "index": 16,
           "text": "du"
         },
         {
-          "index": 29,
+          "index": 17,
           "text": "village",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
+      "index": 11,
       "sourceText": "An elderly lady, Mathilde Cardin, recognized the handwriting immediately. Her fingers trembled as she touched the card. \"It's from Pierre,\" she murmured. \"My husband. He wrote to me just before going out to sea.\"",
       "targetText": "Une vieille dame, Mathilde Cardin, reconnut l'écriture immédiatement. Ses doigts tremblèrent en touchant la carte. « C'est de Pierre, » murmura-t-elle. « Mon mari. Il m'a écrit juste avant de partir en mer. »",
       "tokens": [
@@ -965,9 +1000,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Mathilde told her story: Pierre had promised to return after one last fishing season. He never came back. The ship had disappeared without a trace in November 1985.",
-      "targetText": "Mathilde raconta son histoire : Pierre avait promis de revenir après une dernière saison de pêche. Il n'était jamais rentré. Le bateau avait disparu corps et biens en novembre 1985.",
+      "index": 12,
+      "sourceText": "Mathilde told her story: Pierre had promised to return after one last fishing season. He never came back.",
+      "targetText": "Mathilde raconta son histoire : Pierre avait promis de revenir après une dernière saison de pêche. Il n'était jamais rentré.",
       "tokens": [
         {
           "index": 0,
@@ -1048,52 +1083,59 @@
           "index": 18,
           "text": "rentré",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "The ship had disappeared without a trace in November 1985.",
+      "targetText": "Le bateau avait disparu corps et biens en novembre 1985.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Le"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "bateau"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "avait"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "disparu"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "corps"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "et"
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "biens"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "en"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "novembre"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "1985",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
+      "index": 14,
       "sourceText": "\"The card never arrived,\" Mathilde said, wiping her eyes. \"For years, I thought he had left without a word.\" She clutched the card to her chest. \"Now I know he wrote to me.\"",
       "targetText": "« La carte n'est jamais arrivée, » dit Mathilde en essuyant ses yeux. « Pendant des années, j'ai cru qu'il était parti sans un mot. » Elle serra la carte contre sa poitrine. « Maintenant, je sais qu'il m'a écrit. »",
       "tokens": [
@@ -1255,9 +1297,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Julie stayed silent for a moment. She hadn't done anything extraordinary—just her job, with a bit of persistence. But this simple gesture had soothed a wound more than forty years old.",
-      "targetText": "Julie resta un moment silencieuse. Elle n'avait rien fait d'extraordinaire — juste son travail, avec un peu d'obstination. Mais ce simple geste avait apaisé une blessure vieille de plus de quarante ans.",
+      "index": 15,
+      "sourceText": "Julie stayed silent for a moment. She hadn't done anything extraordinary—just her job, with a bit of persistence.",
+      "targetText": "Julie resta un moment silencieuse. Elle n'avait rien fait d'extraordinaire — juste son travail, avec un peu d'obstination.",
       "tokens": [
         {
           "index": 0,
@@ -1333,68 +1375,75 @@
           "text": "obstination",
           "leadingPunct": "d'",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "But this simple gesture had soothed a wound more than forty years old.",
+      "targetText": "Mais ce simple geste avait apaisé une blessure vieille de plus de quarante ans.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Mais"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "ce"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "simple"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "geste"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "avait"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "apaisé"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "une"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "blessure"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "vieille"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "de"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "plus"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "de"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "quarante"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "ans",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
+      "index": 17,
       "sourceText": "Leaving, Julie looked at the gray sky of Honfleur. The wind smelled of salt and iodine. A sailor's last message from 1985 had finally arrived—more than forty years late, but it had arrived.",
       "targetText": "En sortant, Julie regarda le ciel gris de Honfleur. Le vent sentait le sel et l'iode. Le dernier message d'un marin de 1985 était enfin arrivé. Plus de quarante ans plus tard, mais il était arrivé.",
       "tokens": [

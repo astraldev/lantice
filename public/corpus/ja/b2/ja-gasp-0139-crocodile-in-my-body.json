@@ -920,8 +920,8 @@
     },
     {
       "index": 4,
-      "sourceText": "I have to take my medicine every day at the same time. Otherwise my crocodile wakes up in a bad mood and eats my soldiers again. I don't want him to do that, so I remind my Gogo to give me my special medicine right on time.",
-      "targetText": "私は、決められた時間に毎日、薬を飲まなければならないわ。もし飲まなかったら、機嫌悪く起きだして体の中の兵隊さんをまた食べだすの。私は、それが嫌だから、おばあちゃんにちょうど時間通りにその特別な薬を渡してもらうようにしているの。",
+      "sourceText": "I have to take my medicine every day at the same time. Otherwise my crocodile wakes up in a bad mood and eats my soldiers again.",
+      "targetText": "私は、決められた時間に毎日、薬を飲まなければならないわ。 もし飲まなかったら、機嫌悪く起きだして体の中の兵隊さんをまた食べだすの。",
       "tokens": [
         {
           "index": 0,
@@ -1099,120 +1099,127 @@
           "index": 42,
           "text": "の",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "I don't want him to do that, so I remind my Gogo to give me my special medicine right on time.",
+      "targetText": "私は、それが嫌だから、おばあちゃんにちょうど時間通りにその特別な薬を渡してもらうようにしているの。",
+      "tokens": [
         {
-          "index": 43,
+          "index": 0,
           "text": "私"
         },
         {
-          "index": 44,
+          "index": 1,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 45,
+          "index": 2,
           "text": "それ"
         },
         {
-          "index": 46,
+          "index": 3,
           "text": "が"
         },
         {
-          "index": 47,
+          "index": 4,
           "text": "嫌"
         },
         {
-          "index": 48,
+          "index": 5,
           "text": "だから",
           "trailingPunct": "、"
         },
         {
-          "index": 49,
+          "index": 6,
           "text": "お"
         },
         {
-          "index": 50,
+          "index": 7,
           "text": "ばあちゃん"
         },
         {
-          "index": 51,
+          "index": 8,
           "text": "に"
         },
         {
-          "index": 52,
+          "index": 9,
           "text": "ちょうど"
         },
         {
-          "index": 53,
+          "index": 10,
           "text": "時間"
         },
         {
-          "index": 54,
+          "index": 11,
           "text": "通り"
         },
         {
-          "index": 55,
+          "index": 12,
           "text": "に"
         },
         {
-          "index": 56,
+          "index": 13,
           "text": "その"
         },
         {
-          "index": 57,
+          "index": 14,
           "text": "特別"
         },
         {
-          "index": 58,
+          "index": 15,
           "text": "な"
         },
         {
-          "index": 59,
+          "index": 16,
           "text": "薬"
         },
         {
-          "index": 60,
+          "index": 17,
           "text": "を"
         },
         {
-          "index": 61,
+          "index": 18,
           "text": "渡し"
         },
         {
-          "index": 62,
+          "index": 19,
           "text": "て"
         },
         {
-          "index": 63,
+          "index": 20,
           "text": "もらう"
         },
         {
-          "index": 64,
+          "index": 21,
           "text": "よう"
         },
         {
-          "index": 65,
+          "index": 22,
           "text": "にし"
         },
         {
-          "index": 66,
+          "index": 23,
           "text": "て"
         },
         {
-          "index": 67,
+          "index": 24,
           "text": "いる"
         },
         {
-          "index": 68,
+          "index": 25,
           "text": "の",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "If I eat good food like vegetables and fruit, my soldiers in my body get stronger and don't let my crocodile catch them. I think he goes to sleep for a while, because then I am well and strong and able to play with my friends again. I am so happy when he goes to sleep and I am able to play.",
-      "targetText": "野菜やフルーツなどの健康に良いものを食べると、体の中にいる兵隊さんは、強くなって、噛みつかれることもなくなるわ。きっと彼はしばらくのあいだ眠るから私はまた友だちとあそべるのよ。私はそんな時間がすごくしあわせだわ。",
+      "index": 6,
+      "sourceText": "If I eat good food like vegetables and fruit, my soldiers in my body get stronger and don't let my crocodile catch them.",
+      "targetText": "野菜やフルーツなどの健康に良いものを食べると、体の中にいる兵隊さんは、強くなって、噛みつかれることもなくなるわ。",
       "tokens": [
         {
           "index": 0,
@@ -1341,119 +1348,133 @@
           "index": 30,
           "text": "わ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "I think he goes to sleep for a while, because then I am well and strong and able to play with my friends again.",
+      "targetText": "きっと彼はしばらくのあいだ眠るから私はまた友だちとあそべるのよ。",
+      "tokens": [
         {
-          "index": 31,
+          "index": 0,
           "text": "きっと"
         },
         {
-          "index": 32,
+          "index": 1,
           "text": "彼"
         },
         {
-          "index": 33,
+          "index": 2,
           "text": "は"
         },
         {
-          "index": 34,
+          "index": 3,
           "text": "しばらく"
         },
         {
-          "index": 35,
+          "index": 4,
           "text": "の"
         },
         {
-          "index": 36,
+          "index": 5,
           "text": "あいだ"
         },
         {
-          "index": 37,
+          "index": 6,
           "text": "眠る"
         },
         {
-          "index": 38,
+          "index": 7,
           "text": "から"
         },
         {
-          "index": 39,
+          "index": 8,
           "text": "私"
         },
         {
-          "index": 40,
+          "index": 9,
           "text": "は"
         },
         {
-          "index": 41,
+          "index": 10,
           "text": "また"
         },
         {
-          "index": 42,
+          "index": 11,
           "text": "友だち"
         },
         {
-          "index": 43,
+          "index": 12,
           "text": "と"
         },
         {
-          "index": 44,
+          "index": 13,
           "text": "あそべる"
         },
         {
-          "index": 45,
+          "index": 14,
           "text": "の"
         },
         {
-          "index": 46,
+          "index": 15,
           "text": "よ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "I am so happy when he goes to sleep and I am able to play.",
+      "targetText": "私はそんな時間がすごくしあわせだわ。",
+      "tokens": [
         {
-          "index": 47,
+          "index": 0,
           "text": "私"
         },
         {
-          "index": 48,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 49,
+          "index": 2,
           "text": "そんな"
         },
         {
-          "index": 50,
+          "index": 3,
           "text": "時間"
         },
         {
-          "index": 51,
+          "index": 4,
           "text": "が"
         },
         {
-          "index": 52,
+          "index": 5,
           "text": "す"
         },
         {
-          "index": 53,
+          "index": 6,
           "text": "ごく"
         },
         {
-          "index": 54,
+          "index": 7,
           "text": "しあわせ"
         },
         {
-          "index": 55,
+          "index": 8,
           "text": "だ"
         },
         {
-          "index": 56,
+          "index": 9,
           "text": "わ",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "My Gogo took me to the clinic a while ago and got something special to feed my crocodile. It makes him go to sleep, and he doesn't eat my soldiers. Then I am able to do all the fun things that other children do, like run and climb and dance.",
-      "targetText": "さっき、おばあちゃんが私をお医者さんのところにつれて行ってくれて、彼を眠らせる餌を買って来たわ。それは、彼をねむりにつかせて、私の兵士を食べちゃわないようにするの。そして、私は、他の子と同じように走ったり、登ったり、ダンスしたりして楽しむことができるの。",
+      "index": 9,
+      "sourceText": "My Gogo took me to the clinic a while ago and got something special to feed my crocodile.",
+      "targetText": "さっき、おばあちゃんが私をお医者さんのところにつれて行ってくれて、彼を眠らせる餌を買って来たわ。",
       "tokens": [
         {
           "index": 0,
@@ -1565,203 +1586,217 @@
           "index": 26,
           "text": "わ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "It makes him go to sleep, and he doesn't eat my soldiers.",
+      "targetText": "それは、彼をねむりにつかせて、私の兵士を食べちゃわないようにするの。",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "それ"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "彼"
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "を"
         },
         {
-          "index": 31,
+          "index": 4,
           "text": "ね"
         },
         {
-          "index": 32,
+          "index": 5,
           "text": "む"
         },
         {
-          "index": 33,
+          "index": 6,
           "text": "り"
         },
         {
-          "index": 34,
+          "index": 7,
           "text": "に"
         },
         {
-          "index": 35,
+          "index": 8,
           "text": "つ"
         },
         {
-          "index": 36,
+          "index": 9,
           "text": "か"
         },
         {
-          "index": 37,
+          "index": 10,
           "text": "せ"
         },
         {
-          "index": 38,
+          "index": 11,
           "text": "て",
           "trailingPunct": "、"
         },
         {
-          "index": 39,
+          "index": 12,
           "text": "私"
         },
         {
-          "index": 40,
+          "index": 13,
           "text": "の"
         },
         {
-          "index": 41,
+          "index": 14,
           "text": "兵士"
         },
         {
-          "index": 42,
+          "index": 15,
           "text": "を"
         },
         {
-          "index": 43,
+          "index": 16,
           "text": "食"
         },
         {
-          "index": 44,
+          "index": 17,
           "text": "べ"
         },
         {
-          "index": 45,
+          "index": 18,
           "text": "ちゃ"
         },
         {
-          "index": 46,
+          "index": 19,
           "text": "わ"
         },
         {
-          "index": 47,
+          "index": 20,
           "text": "ない"
         },
         {
-          "index": 48,
+          "index": 21,
           "text": "よう"
         },
         {
-          "index": 49,
+          "index": 22,
           "text": "に"
         },
         {
-          "index": 50,
+          "index": 23,
           "text": "する"
         },
         {
-          "index": 51,
-          "text": "の",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 52,
-          "text": "そして",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 53,
-          "text": "私"
-        },
-        {
-          "index": 54,
-          "text": "は",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 55,
-          "text": "他の"
-        },
-        {
-          "index": 56,
-          "text": "子"
-        },
-        {
-          "index": 57,
-          "text": "と"
-        },
-        {
-          "index": 58,
-          "text": "同じ"
-        },
-        {
-          "index": 59,
-          "text": "よう"
-        },
-        {
-          "index": 60,
-          "text": "に"
-        },
-        {
-          "index": 61,
-          "text": "走ったり",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 62,
-          "text": "登ったり",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 63,
-          "text": "ダンス"
-        },
-        {
-          "index": 64,
-          "text": "した"
-        },
-        {
-          "index": 65,
-          "text": "り"
-        },
-        {
-          "index": 66,
-          "text": "し"
-        },
-        {
-          "index": 67,
-          "text": "て"
-        },
-        {
-          "index": 68,
-          "text": "楽しむ"
-        },
-        {
-          "index": 69,
-          "text": "こと"
-        },
-        {
-          "index": 70,
-          "text": "が"
-        },
-        {
-          "index": 71,
-          "text": "できる"
-        },
-        {
-          "index": 72,
+          "index": 24,
           "text": "の",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 7,
+      "index": 11,
+      "sourceText": "Then I am able to do all the fun things that other children do, like run and climb and dance.",
+      "targetText": "そして、私は、他の子と同じように走ったり、登ったり、ダンスしたりして楽しむことができるの。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "そして",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 1,
+          "text": "私"
+        },
+        {
+          "index": 2,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 3,
+          "text": "他の"
+        },
+        {
+          "index": 4,
+          "text": "子"
+        },
+        {
+          "index": 5,
+          "text": "と"
+        },
+        {
+          "index": 6,
+          "text": "同じ"
+        },
+        {
+          "index": 7,
+          "text": "よう"
+        },
+        {
+          "index": 8,
+          "text": "に"
+        },
+        {
+          "index": 9,
+          "text": "走ったり",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 10,
+          "text": "登ったり",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 11,
+          "text": "ダンス"
+        },
+        {
+          "index": 12,
+          "text": "した"
+        },
+        {
+          "index": 13,
+          "text": "り"
+        },
+        {
+          "index": 14,
+          "text": "し"
+        },
+        {
+          "index": 15,
+          "text": "て"
+        },
+        {
+          "index": 16,
+          "text": "楽しむ"
+        },
+        {
+          "index": 17,
+          "text": "こと"
+        },
+        {
+          "index": 18,
+          "text": "が"
+        },
+        {
+          "index": 19,
+          "text": "できる"
+        },
+        {
+          "index": 20,
+          "text": "の",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 12,
       "sourceText": "I love my Gogo very much. She is good and kind to me. She gives me good food to eat and sees that I take extra vitamins as well to keep my soldiers strong, so that I don't get sick. If I do get sick she takes me to the clinic straight away, so that I can get medicine to make me better. I love it when she puts me on her lap and reads stories to me before I go to bed.",
       "targetText": "私はおばあちゃんが本当に好きだわ。すごく優しくて兵隊さんをつよくするような健康な食べ物をつくってくれるの。それでももし気分がわるくなったらすぐにお医者さんのところに連れて行ってくれて、薬をもらえるから気分がよくなるのよ。私はねるまえにおばあちゃんの膝の上に座って物語を聞かせてくれるのが好きなの。",
       "tokens": [
@@ -2121,7 +2156,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 13,
       "sourceText": "After Gogo has put me to bed, I think of many things. I think about learning to read at big school. If I keep taking my special medicine that puts my crocodile to sleep, I will look after my Gogo and read her stories when she is very old and can't see so well anymore. When I am a grown woman, I would like to study. I want to help to find a medicine that will put all the crocodiles in other peoples' bodies, to sleep forever.",
       "targetText": "おばあちゃんが、私をベッドに行かせた後、私はいろいろなことを考えるわ。例えば、大きな学校の講義で、色々なことを学んだり、もしあの特別な薬を飲み続けるならば、おばあちゃんが年をとって、あまり目がみえなくなってきたら、彼女の世話をして、物語を聞かせるわ。大人になったら色々なことを学びたいなぁ。他の人たちの体の中にいるワニを永遠に寝かせる薬を見つける手助けをしたいわ。",
       "tokens": [
@@ -2549,7 +2584,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 14,
       "sourceText": "I will learn to live with my crocodile and keep him asleep as much as I can. I will have as many friends as I can. And have as much fun as I can every day",
       "targetText": "私は、「エイリアンズ」との生き方を学んで、彼をできる限り寝かせるわ。私はできるだけ多くの友だちをつくって毎日できるだけたのしむの。",
       "tokens": [
@@ -2682,7 +2717,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 15,
       "sourceText": "My Gogo, my aunts and uncles, and friends love me, even though I have a crocodile called Horrible InVader living in my body.",
       "targetText": "おばあちゃん、叔母や叔父、そして友達は、「エイリアンズ」というワニを体の中に飼ってるけど、私をとても可愛がってくれるわ。",
       "tokens": [

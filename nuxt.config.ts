@@ -33,6 +33,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
+      viewport: 'width=device-width, initial-scale=1, interactive-widget=resizes-content',
       meta: [{ name: 'color-scheme', content: 'light dark' }],
       link: [
         { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },

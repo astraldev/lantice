@@ -1,6 +1,7 @@
 import { computed, onMounted, shallowRef, watch } from 'vue'
 import type { Ref } from 'vue'
 import type { PlayableStory } from '~~/shared/types/corpus'
+import { readSourceKey } from '~~/shared/utils/word-key'
 
 import { useDictionary } from '~/composables/useDictionary'
 import { useSessionTimer } from '~/composables/useSessionTimer'
@@ -47,7 +48,7 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
       level: current.level,
       sentenceIndex: session.sentenceIndex,
       sentenceCount: current.sentences.length,
-      wordIndex: session.wordIndex,
+      wordIndex: session.resumeWordIndex,
       activeDurationMs: timer.activeDurationMs,
       completed: session.isCompleted,
       skippedKeys: [...session.skippedKeys],
@@ -64,7 +65,10 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
     if (progressKey.value !== key) {
       return
     }
-    if (saved && !saved.completed && session.restore(saved)) {
+    // Positions saved before the story's lines were split no longer match.
+    const canResume =
+      saved?.completed === false && saved.sentenceCount === story.value?.sentences.length
+    if (canResume && session.restore(saved)) {
       timer.restore(saved.activeDurationMs)
     }
     isReady.value = true
@@ -94,7 +98,7 @@ export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
     session.skip()
     const { language } = story.value.typed
     const key = session.skippedKeys.at(-1)
-    const skipped = session.skippedWords.find((item) => item.key === key)
+    const skipped = key && session.skippedWords.find((item) => item.key === readSourceKey(key))
     if (!skipped) {
       return
     }

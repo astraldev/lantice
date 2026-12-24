@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
-      "targetText": "昔々、人々は何も知らなかった。彼らは農作物の育て方も、服の縫い方も鉄の道具を作る方法も知らなかった。空に住んでた神ニヤメが世界のすべての知恵を持っていた。彼はそれを安全に粘土でできた壺にしまっていた。",
+      "sourceText": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools.",
+      "targetText": "昔々、人々は何も知らなかった。 彼らは農作物の育て方も、服の縫い方も鉄の道具を作る方法も知らなかった。",
       "tokens": [
         {
           "index": 0,
@@ -145,151 +145,158 @@
           "index": 30,
           "text": "なかった",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
+      "targetText": "空に住んでた神ニヤメが世界のすべての知恵を持っていた。 彼はそれを安全に粘土でできた壺にしまっていた。",
+      "tokens": [
         {
-          "index": 31,
+          "index": 0,
           "text": "空"
         },
         {
-          "index": 32,
+          "index": 1,
           "text": "に"
         },
         {
-          "index": 33,
+          "index": 2,
           "text": "住"
         },
         {
-          "index": 34,
+          "index": 3,
           "text": "んで"
         },
         {
-          "index": 35,
+          "index": 4,
           "text": "た"
         },
         {
-          "index": 36,
+          "index": 5,
           "text": "神"
         },
         {
-          "index": 37,
+          "index": 6,
           "text": "ニヤメ"
         },
         {
-          "index": 38,
+          "index": 7,
           "text": "が"
         },
         {
-          "index": 39,
+          "index": 8,
           "text": "世界"
         },
         {
-          "index": 40,
+          "index": 9,
           "text": "の"
         },
         {
-          "index": 41,
+          "index": 10,
           "text": "すべて"
         },
         {
-          "index": 42,
+          "index": 11,
           "text": "の"
         },
         {
-          "index": 43,
+          "index": 12,
           "text": "知恵"
         },
         {
-          "index": 44,
+          "index": 13,
           "text": "を"
         },
         {
-          "index": 45,
+          "index": 14,
           "text": "持"
         },
         {
-          "index": 46,
+          "index": 15,
           "text": "って"
         },
         {
-          "index": 47,
+          "index": 16,
           "text": "い"
         },
         {
-          "index": 48,
+          "index": 17,
           "text": "た",
           "trailingPunct": "。"
         },
         {
-          "index": 49,
+          "index": 18,
           "text": "彼"
         },
         {
-          "index": 50,
+          "index": 19,
           "text": "は"
         },
         {
-          "index": 51,
+          "index": 20,
           "text": "それ"
         },
         {
-          "index": 52,
+          "index": 21,
           "text": "を"
         },
         {
-          "index": 53,
+          "index": 22,
           "text": "安全"
         },
         {
-          "index": 54,
+          "index": 23,
           "text": "に"
         },
         {
-          "index": 55,
+          "index": 24,
           "text": "粘土"
         },
         {
-          "index": 56,
+          "index": 25,
           "text": "で"
         },
         {
-          "index": 57,
+          "index": 26,
           "text": "でき"
         },
         {
-          "index": 58,
+          "index": 27,
           "text": "た"
         },
         {
-          "index": 59,
+          "index": 28,
           "text": "壺"
         },
         {
-          "index": 60,
+          "index": 29,
           "text": "に"
         },
         {
-          "index": 61,
+          "index": 30,
           "text": "しま"
         },
         {
-          "index": 62,
+          "index": 31,
           "text": "って"
         },
         {
-          "index": 63,
+          "index": 32,
           "text": "い"
         },
         {
-          "index": 64,
+          "index": 33,
           "text": "た",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new. It was so exciting!",
-      "targetText": "ある日、ニヤメは知恵の壺をアナンシにあげることにした。アナんシは粘土でできた壺の中をのぞき込む度に、何か新しいものを学んだ。彼はそれを楽しんだ。",
+      "index": 2,
+      "sourceText": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new.",
+      "targetText": "ある日、ニヤメは知恵の壺をアナンシにあげることにした。 アナんシは粘土でできた壺の中をのぞき込む度に、何か新しいものを学んだ。",
       "tokens": [
         {
           "index": 0,
@@ -442,40 +449,47 @@
           "index": 36,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "It was so exciting!",
+      "targetText": "彼はそれを楽しんだ。",
+      "tokens": [
         {
-          "index": 37,
+          "index": 0,
           "text": "彼"
         },
         {
-          "index": 38,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 39,
+          "index": 2,
           "text": "それ"
         },
         {
-          "index": 40,
+          "index": 3,
           "text": "を"
         },
         {
-          "index": 41,
+          "index": 4,
           "text": "楽"
         },
         {
-          "index": 42,
+          "index": 5,
           "text": "しん"
         },
         {
-          "index": 43,
+          "index": 6,
           "text": "だ",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 2,
+      "index": 4,
       "sourceText": "Greedy Anansi thought, \"I'll keep the pot safe at the top of a tall tree. Then I can have it all to myself!\" He spun a long thread, wound it round the clay pot, and tied it to his stomach. He began to climb the tree. But it was hard climbing the tree with the pot bumping him in the knees all the time.",
       "targetText": "強欲なアナンシはこう思った。「高い木の上に壺を置いておけば安全だ。そうしたら独り占めすることができる！」彼は壺を長い紐でお腹に巻いた。木を登り始めた。しかしずっと膝の間で壺が跳ねて木を登ることは難しかった。",
       "tokens": [
@@ -737,7 +751,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 5,
       "sourceText": "All the time Anansi's young son had been standing at the bottom of the tree watching. He said, \"Wouldn't it be easier to climb if you tied the pot to your back instead?\" Anansi tried tying the clay pot full of wisdom to his back, and it really was a lot easier.",
       "targetText": "ずっとアナンシの若い息子は木の下でそれを見ながら立っていた。そして彼はこう言った。「お腹の代わりに、背中の方に壺を結んだほうがかんたんじゃない？」アナンシは背中の方に粘土でできた知恵の壺を結びつけてみたが、本当にそのほうが簡単だった。",
       "tokens": [
@@ -1015,7 +1029,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 6,
       "sourceText": "In no time he reached the top of the tree. But then he stopped and thought, \"I'm supposed to be the one with all the wisdom, and here my son was cleverer than me!\" Anansi was so angry about this that he threw the clay pot down out of the tree.",
       "targetText": "すぐに木の頂上に着いた。しかしそこで彼は止まって、こう考えた。「僕は全ての知恵を持っているはずなのに、自分の息子の方が賢いじゃないか！」アナンシはこのことにとても怒って、壺を木からほうり投げた。",
       "tokens": [
@@ -1250,9 +1264,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "It smashed into pieces on the ground. The wisdom was free for everyone to share. And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do.",
-      "targetText": "壺は壊れて地面にバラバラに割れた。その知恵はみんなに自由に共有された。そうやって人々は農業や服の作り方や、鉄製の道具の作り方、そしてその他の全ての知恵を学ぶことができた。",
+      "index": 7,
+      "sourceText": "It smashed into pieces on the ground. The wisdom was free for everyone to share.",
+      "targetText": "壺は壊れて地面にバラバラに割れた。 その知恵はみんなに自由に共有された。",
       "tokens": [
         {
           "index": 0,
@@ -1343,119 +1357,126 @@
           "index": 21,
           "text": "た",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do.",
+      "targetText": "そうやって人々は農業や服の作り方や、鉄製の道具の作り方、そしてその他の全ての知恵を学ぶことができた。",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "そう"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "や"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "って"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "人々"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "は"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "農業"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "や"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "服"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "の"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "作り方"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "や",
           "trailingPunct": "、"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "鉄製"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "の"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "道具"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "の"
         },
         {
-          "index": 37,
+          "index": 15,
           "text": "作り方",
           "trailingPunct": "、"
         },
         {
-          "index": 38,
+          "index": 16,
           "text": "そして"
         },
         {
-          "index": 39,
+          "index": 17,
           "text": "その他"
         },
         {
-          "index": 40,
+          "index": 18,
           "text": "の"
         },
         {
-          "index": 41,
+          "index": 19,
           "text": "全て"
         },
         {
-          "index": 42,
+          "index": 20,
           "text": "の"
         },
         {
-          "index": 43,
+          "index": 21,
           "text": "知恵"
         },
         {
-          "index": 44,
+          "index": 22,
           "text": "を"
         },
         {
-          "index": 45,
+          "index": 23,
           "text": "学ぶ"
         },
         {
-          "index": 46,
+          "index": 24,
           "text": "こと"
         },
         {
-          "index": 47,
+          "index": 25,
           "text": "が"
         },
         {
-          "index": 48,
+          "index": 26,
           "text": "でき"
         },
         {
-          "index": 49,
+          "index": 27,
           "text": "た",
           "trailingPunct": "。"
         }

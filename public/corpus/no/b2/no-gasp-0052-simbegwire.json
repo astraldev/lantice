@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "When Simbegwire's mother died, she was very sad. Simbegwire's father did his best to take care of his daughter. Slowly, they learned to feel happy again, without Simbegwire's mother. Every morning they sat and talked about the day ahead. Every evening they made dinner together. After they washed the dishes, Simbegwire's father helped her with homework.",
-      "targetText": "Da Simbegwires mor døde, ble hun veldig lei seg. Simbegwires far gjorde sitt beste for å ta hånd om datteren sin. Litt etter litt ble de lykkelige igjen, uten Simbegwires mor. Hver morgen satt de og snakket om dagen som lå foran dem. Hver kveld lagde de middag sammen. Etter at de hadde tatt oppvasken, hjalp Simbegwires far henne med leksene.",
+      "sourceText": "When Simbegwire's mother died, she was very sad. Simbegwire's father did his best to take care of his daughter.",
+      "targetText": "Da Simbegwires mor døde, ble hun veldig lei seg. Simbegwires far gjorde sitt beste for å ta hånd om datteren sin.",
       "tokens": [
         {
           "index": 0,
@@ -104,179 +104,193 @@
           "index": 20,
           "text": "sin",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Slowly, they learned to feel happy again, without Simbegwire's mother. Every morning they sat and talked about the day ahead.",
+      "targetText": "Litt etter litt ble de lykkelige igjen, uten Simbegwires mor. Hver morgen satt de og snakket om dagen som lå foran dem.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Litt"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "etter"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "litt"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "ble"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "de"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "lykkelige"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "igjen",
           "trailingPunct": ","
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "uten"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "Simbegwires"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "mor",
           "trailingPunct": "."
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "Hver"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "morgen"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "satt"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "de"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "og"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "snakket"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "om"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "dagen"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "som"
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "lå"
         },
         {
-          "index": 41,
+          "index": 20,
           "text": "foran"
         },
         {
-          "index": 42,
+          "index": 21,
           "text": "dem",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "Every evening they made dinner together. After they washed the dishes, Simbegwire's father helped her with homework.",
+      "targetText": "Hver kveld lagde de middag sammen. Etter at de hadde tatt oppvasken, hjalp Simbegwires far henne med leksene.",
+      "tokens": [
         {
-          "index": 43,
+          "index": 0,
           "text": "Hver"
         },
         {
-          "index": 44,
+          "index": 1,
           "text": "kveld"
         },
         {
-          "index": 45,
+          "index": 2,
           "text": "lagde"
         },
         {
-          "index": 46,
+          "index": 3,
           "text": "de"
         },
         {
-          "index": 47,
+          "index": 4,
           "text": "middag"
         },
         {
-          "index": 48,
+          "index": 5,
           "text": "sammen",
           "trailingPunct": "."
         },
         {
-          "index": 49,
+          "index": 6,
           "text": "Etter"
         },
         {
-          "index": 50,
+          "index": 7,
           "text": "at"
         },
         {
-          "index": 51,
+          "index": 8,
           "text": "de"
         },
         {
-          "index": 52,
+          "index": 9,
           "text": "hadde"
         },
         {
-          "index": 53,
+          "index": 10,
           "text": "tatt"
         },
         {
-          "index": 54,
+          "index": 11,
           "text": "oppvasken",
           "trailingPunct": ","
         },
         {
-          "index": 55,
+          "index": 12,
           "text": "hjalp"
         },
         {
-          "index": 56,
+          "index": 13,
           "text": "Simbegwires"
         },
         {
-          "index": 57,
+          "index": 14,
           "text": "far"
         },
         {
-          "index": 58,
+          "index": 15,
           "text": "henne"
         },
         {
-          "index": 59,
+          "index": 16,
           "text": "med"
         },
         {
-          "index": 60,
+          "index": 17,
           "text": "leksene",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "One day, Simbegwire's father came home later than usual. \"Where are you my child?\" he called. Simbegwire ran to her father. She stopped still when she saw that he was holding a woman's hand. \"I want you to meet someone special, my child. This is Anita,\" he said smiling.",
-      "targetText": "En dag kom Simbegwires far hjem senere enn vanlig. «Hvor er du, jenta mi?» ropte han. Simbegwire løp til faren sin. Hun stoppet opp da hun så at han holdt en dame i hånden. «Jeg vil at du skal møte en spesiell kvinne, jenta mi. Dette er Anita», sa han og smilte.",
+      "index": 3,
+      "sourceText": "One day, Simbegwire's father came home later than usual. \"Where are you my child?\" he called. Simbegwire ran to her father.",
+      "targetText": "En dag kom Simbegwires far hjem senere enn vanlig. «Hvor er du, jenta mi?» ropte han. Simbegwire løp til faren sin.",
       "tokens": [
         {
           "index": 0,
@@ -367,143 +381,157 @@
           "index": 20,
           "text": "sin",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "She stopped still when she saw that he was holding a woman's hand. \"I want you to meet someone special, my child.",
+      "targetText": "Hun stoppet opp da hun så at han holdt en dame i hånden. «Jeg vil at du skal møte en spesiell kvinne, jenta mi.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "stoppet"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "opp"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "da"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "hun"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "så"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "at"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "han"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "holdt"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "en"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "dame"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "i"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "hånden",
           "trailingPunct": "."
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "Jeg",
           "leadingPunct": "«"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "vil"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "at"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "du"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "skal"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "møte"
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "en"
         },
         {
-          "index": 41,
+          "index": 20,
           "text": "spesiell"
         },
         {
-          "index": 42,
+          "index": 21,
           "text": "kvinne",
           "trailingPunct": ","
         },
         {
-          "index": 43,
+          "index": 22,
           "text": "jenta"
         },
         {
-          "index": 44,
+          "index": 23,
           "text": "mi",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "This is Anita,\" he said smiling.",
+      "targetText": "Dette er Anita», sa han og smilte.",
+      "tokens": [
         {
-          "index": 45,
+          "index": 0,
           "text": "Dette"
         },
         {
-          "index": 46,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 47,
+          "index": 2,
           "text": "Anita",
           "trailingPunct": "»,"
         },
         {
-          "index": 48,
+          "index": 3,
           "text": "sa"
         },
         {
-          "index": 49,
+          "index": 4,
           "text": "han"
         },
         {
-          "index": 50,
+          "index": 5,
           "text": "og"
         },
         {
-          "index": 51,
+          "index": 6,
           "text": "smilte",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "\"Hello Simbegwire, your father told me a lot about you,\" said Anita. But she did not smile or take the girl's hand. Simbegwire's father was happy and excited. He talked about the three of them living together, and how good their life would be. \"My child, I hope you will accept Anita as your mother,\" he said.",
-      "targetText": "«Hei Simbegwire, faren din har fortalt meg mye om deg», sa Anita. Men hun smilte ikke og tok ikke hånden til jenta. Simbegwires far var glad og begeistret. Han snakket om at de tre skulle bo sammen, og hvor godt de skulle få det. «Jenta mi, jeg håper du vil akseptere Anita som moren din», sa han.",
+      "index": 6,
+      "sourceText": "\"Hello Simbegwire, your father told me a lot about you,\" said Anita. But she did not smile or take the girl's hand.",
+      "targetText": "«Hei Simbegwire, faren din har fortalt meg mye om deg», sa Anita. Men hun smilte ikke og tok ikke hånden til jenta.",
       "tokens": [
         {
           "index": 0,
@@ -597,160 +625,174 @@
           "index": 21,
           "text": "jenta",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Simbegwire's father was happy and excited. He talked about the three of them living together, and how good their life would be.",
+      "targetText": "Simbegwires far var glad og begeistret. Han snakket om at de tre skulle bo sammen, og hvor godt de skulle få det.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Simbegwires"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "far"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "var"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "glad"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "og"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "begeistret",
           "trailingPunct": "."
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "Han"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "snakket"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "om"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "at"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "de"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "tre"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "skulle"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "bo"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "sammen",
           "trailingPunct": ","
         },
         {
-          "index": 37,
+          "index": 15,
           "text": "og"
         },
         {
-          "index": 38,
+          "index": 16,
           "text": "hvor"
         },
         {
-          "index": 39,
+          "index": 17,
           "text": "godt"
         },
         {
-          "index": 40,
+          "index": 18,
           "text": "de"
         },
         {
-          "index": 41,
+          "index": 19,
           "text": "skulle"
         },
         {
-          "index": 42,
+          "index": 20,
           "text": "få"
         },
         {
-          "index": 43,
+          "index": 21,
           "text": "det",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "\"My child, I hope you will accept Anita as your mother,\" he said.",
+      "targetText": "«Jenta mi, jeg håper du vil akseptere Anita som moren din», sa han.",
+      "tokens": [
         {
-          "index": 44,
+          "index": 0,
           "text": "Jenta",
           "leadingPunct": "«"
         },
         {
-          "index": 45,
+          "index": 1,
           "text": "mi",
           "trailingPunct": ","
         },
         {
-          "index": 46,
+          "index": 2,
           "text": "jeg"
         },
         {
-          "index": 47,
+          "index": 3,
           "text": "håper"
         },
         {
-          "index": 48,
+          "index": 4,
           "text": "du"
         },
         {
-          "index": 49,
+          "index": 5,
           "text": "vil"
         },
         {
-          "index": 50,
+          "index": 6,
           "text": "akseptere"
         },
         {
-          "index": 51,
+          "index": 7,
           "text": "Anita"
         },
         {
-          "index": 52,
+          "index": 8,
           "text": "som"
         },
         {
-          "index": 53,
+          "index": 9,
           "text": "moren"
         },
         {
-          "index": 54,
+          "index": 10,
           "text": "din",
           "trailingPunct": "»,"
         },
         {
-          "index": 55,
+          "index": 11,
           "text": "sa"
         },
         {
-          "index": 56,
+          "index": 12,
           "text": "han",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Simbegwire's life changed. She no longer had time to sit with her father in the mornings. Anita gave her so many household chores that she was too tired to do her school work in the evenings. She went straight to bed after dinner. Her only comfort was the colourful blanket her mother gave her. Simbegwire's father did not seem to notice that his daughter was unhappy.",
-      "targetText": "Livet til Simbegwire forandret seg. Hun hadde ikke lenger tid til å sitte sammen med faren sin om morgenen. Anita ga henne så mye husarbeid at hun ble for sliten til å gjøre leksene om kvelden. Hun gikk rett til sengs etter middag. Den eneste trøsten hun hadde var et fargerikt teppe moren hennes hadde gitt henne. Det virket ikke som Simbegwires far merket at datteren hans var ulykkelig.",
+      "index": 9,
+      "sourceText": "Simbegwire's life changed. She no longer had time to sit with her father in the mornings.",
+      "targetText": "Livet til Simbegwire forandret seg. Hun hadde ikke lenger tid til å sitte sammen med faren sin om morgenen.",
       "tokens": [
         {
           "index": 0,
@@ -829,217 +871,238 @@
           "index": 18,
           "text": "morgenen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "Anita gave her so many household chores that she was too tired to do her school work in the evenings. She went straight to bed after dinner.",
+      "targetText": "Anita ga henne så mye husarbeid at hun ble for sliten til å gjøre leksene om kvelden. Hun gikk rett til sengs etter middag.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Anita"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "ga"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "henne"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "så"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "mye"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "husarbeid"
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "at"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "hun"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "ble"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "for"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "sliten"
         },
         {
-          "index": 30,
+          "index": 11,
           "text": "til"
         },
         {
-          "index": 31,
+          "index": 12,
           "text": "å"
         },
         {
-          "index": 32,
+          "index": 13,
           "text": "gjøre"
         },
         {
-          "index": 33,
+          "index": 14,
           "text": "leksene"
         },
         {
-          "index": 34,
+          "index": 15,
           "text": "om"
         },
         {
-          "index": 35,
+          "index": 16,
           "text": "kvelden",
           "trailingPunct": "."
         },
         {
-          "index": 36,
+          "index": 17,
           "text": "Hun"
         },
         {
-          "index": 37,
+          "index": 18,
           "text": "gikk"
         },
         {
-          "index": 38,
+          "index": 19,
           "text": "rett"
         },
         {
-          "index": 39,
+          "index": 20,
           "text": "til"
         },
         {
-          "index": 40,
+          "index": 21,
           "text": "sengs"
         },
         {
-          "index": 41,
+          "index": 22,
           "text": "etter"
         },
         {
-          "index": 42,
+          "index": 23,
           "text": "middag",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "Her only comfort was the colourful blanket her mother gave her.",
+      "targetText": "Den eneste trøsten hun hadde var et fargerikt teppe moren hennes hadde gitt henne.",
+      "tokens": [
         {
-          "index": 43,
+          "index": 0,
           "text": "Den"
         },
         {
-          "index": 44,
+          "index": 1,
           "text": "eneste"
         },
         {
-          "index": 45,
+          "index": 2,
           "text": "trøsten"
         },
         {
-          "index": 46,
+          "index": 3,
           "text": "hun"
         },
         {
-          "index": 47,
+          "index": 4,
           "text": "hadde"
         },
         {
-          "index": 48,
+          "index": 5,
           "text": "var"
         },
         {
-          "index": 49,
+          "index": 6,
           "text": "et"
         },
         {
-          "index": 50,
+          "index": 7,
           "text": "fargerikt"
         },
         {
-          "index": 51,
+          "index": 8,
           "text": "teppe"
         },
         {
-          "index": 52,
+          "index": 9,
           "text": "moren"
         },
         {
-          "index": 53,
+          "index": 10,
           "text": "hennes"
         },
         {
-          "index": 54,
+          "index": 11,
           "text": "hadde"
         },
         {
-          "index": 55,
+          "index": 12,
           "text": "gitt"
         },
         {
-          "index": 56,
+          "index": 13,
           "text": "henne",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "Simbegwire's father did not seem to notice that his daughter was unhappy.",
+      "targetText": "Det virket ikke som Simbegwires far merket at datteren hans var ulykkelig.",
+      "tokens": [
         {
-          "index": 57,
+          "index": 0,
           "text": "Det"
         },
         {
-          "index": 58,
+          "index": 1,
           "text": "virket"
         },
         {
-          "index": 59,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 60,
+          "index": 3,
           "text": "som"
         },
         {
-          "index": 61,
+          "index": 4,
           "text": "Simbegwires"
         },
         {
-          "index": 62,
+          "index": 5,
           "text": "far"
         },
         {
-          "index": 63,
+          "index": 6,
           "text": "merket"
         },
         {
-          "index": 64,
+          "index": 7,
           "text": "at"
         },
         {
-          "index": 65,
+          "index": 8,
           "text": "datteren"
         },
         {
-          "index": 66,
+          "index": 9,
           "text": "hans"
         },
         {
-          "index": 67,
+          "index": 10,
           "text": "var"
         },
         {
-          "index": 68,
+          "index": 11,
           "text": "ulykkelig",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "After a few months, Simbegwire's father told them that he would be away from home for a while. \"I have to travel for my job,\" he said. \"But I know you will look after each other.\" Simbegwire's face fell, but her father did not notice. Anita did not say anything. She was not happy either.",
-      "targetText": "Etter noen måneder fortalte Simbegwires far dem at han skulle være borte en stund. «Jeg må reise på grunn av jobben min», sa han. «Men jeg vet at dere kommer til ta vare på hverandre.» Simbegwire så trist ut, men faren la ikke merke til det. Anita sa ikke noe. Hun var ikke glad hun heller.",
+      "index": 13,
+      "sourceText": "After a few months, Simbegwire's father told them that he would be away from home for a while. \"I have to travel for my job,\" he said.",
+      "targetText": "Etter noen måneder fortalte Simbegwires far dem at han skulle være borte en stund. «Jeg må reise på grunn av jobben min», sa han.",
       "tokens": [
         {
           "index": 0,
@@ -1140,147 +1203,161 @@
           "index": 23,
           "text": "han",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "\"But I know you will look after each other.\" Simbegwire's face fell, but her father did not notice. Anita did not say anything.",
+      "targetText": "«Men jeg vet at dere kommer til ta vare på hverandre.» Simbegwire så trist ut, men faren la ikke merke til det. Anita sa ikke noe.",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "Men",
           "leadingPunct": "«"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "jeg"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "vet"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "at"
         },
         {
-          "index": 28,
+          "index": 4,
           "text": "dere"
         },
         {
-          "index": 29,
+          "index": 5,
           "text": "kommer"
         },
         {
-          "index": 30,
+          "index": 6,
           "text": "til"
         },
         {
-          "index": 31,
+          "index": 7,
           "text": "ta"
         },
         {
-          "index": 32,
+          "index": 8,
           "text": "vare"
         },
         {
-          "index": 33,
+          "index": 9,
           "text": "på"
         },
         {
-          "index": 34,
+          "index": 10,
           "text": "hverandre",
           "trailingPunct": ".»"
         },
         {
-          "index": 35,
+          "index": 11,
           "text": "Simbegwire"
         },
         {
-          "index": 36,
+          "index": 12,
           "text": "så"
         },
         {
-          "index": 37,
+          "index": 13,
           "text": "trist"
         },
         {
-          "index": 38,
+          "index": 14,
           "text": "ut",
           "trailingPunct": ","
         },
         {
-          "index": 39,
+          "index": 15,
           "text": "men"
         },
         {
-          "index": 40,
+          "index": 16,
           "text": "faren"
         },
         {
-          "index": 41,
+          "index": 17,
           "text": "la"
         },
         {
-          "index": 42,
+          "index": 18,
           "text": "ikke"
         },
         {
-          "index": 43,
+          "index": 19,
           "text": "merke"
         },
         {
-          "index": 44,
+          "index": 20,
           "text": "til"
         },
         {
-          "index": 45,
+          "index": 21,
           "text": "det",
           "trailingPunct": "."
         },
         {
-          "index": 46,
+          "index": 22,
           "text": "Anita"
         },
         {
-          "index": 47,
+          "index": 23,
           "text": "sa"
         },
         {
-          "index": 48,
+          "index": 24,
           "text": "ikke"
         },
         {
-          "index": 49,
+          "index": 25,
           "text": "noe",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "She was not happy either.",
+      "targetText": "Hun var ikke glad hun heller.",
+      "tokens": [
         {
-          "index": 50,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 51,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 52,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 53,
+          "index": 3,
           "text": "glad"
         },
         {
-          "index": 54,
+          "index": 4,
           "text": "hun"
         },
         {
-          "index": 55,
+          "index": 5,
           "text": "heller",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Things got worse for Simbegwire. If she didn't finish her chores, or she complained, Anita hit her. And at dinner, the woman ate most of the food, leaving Simbegwire with only a few scraps. Each night Simbegwire cried herself to sleep, hugging her mother's blanket.",
-      "targetText": "Ting ble bare verre for Simbegwire. Hvis hun ikke gjorde ferdig husarbeidet, eller klagde, slo Anita henne. Og under middagen spiste Anita det meste av maten, slik at Simbegwire bare fikk noen få rester. Hver natt gråt Simbegwire til hun falt i søvn mens hun klemte rundt teppet fra moren sin.",
+      "index": 16,
+      "sourceText": "Things got worse for Simbegwire. If she didn't finish her chores, or she complained, Anita hit her.",
+      "targetText": "Ting ble bare verre for Simbegwire. Hvis hun ikke gjorde ferdig husarbeidet, eller klagde, slo Anita henne.",
       "tokens": [
         {
           "index": 0,
@@ -1353,152 +1430,166 @@
           "index": 16,
           "text": "henne",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "And at dinner, the woman ate most of the food, leaving Simbegwire with only a few scraps.",
+      "targetText": "Og under middagen spiste Anita det meste av maten, slik at Simbegwire bare fikk noen få rester.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Og"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "under"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "middagen"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "spiste"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "Anita"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "det"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "meste"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "av"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "maten",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "slik"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "at"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "Simbegwire"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "bare"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "fikk"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "noen"
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "få"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "rester",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "Each night Simbegwire cried herself to sleep, hugging her mother's blanket.",
+      "targetText": "Hver natt gråt Simbegwire til hun falt i søvn mens hun klemte rundt teppet fra moren sin.",
+      "tokens": [
         {
-          "index": 34,
+          "index": 0,
           "text": "Hver"
         },
         {
-          "index": 35,
+          "index": 1,
           "text": "natt"
         },
         {
-          "index": 36,
+          "index": 2,
           "text": "gråt"
         },
         {
-          "index": 37,
+          "index": 3,
           "text": "Simbegwire"
         },
         {
-          "index": 38,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 39,
+          "index": 5,
           "text": "hun"
         },
         {
-          "index": 40,
+          "index": 6,
           "text": "falt"
         },
         {
-          "index": 41,
+          "index": 7,
           "text": "i"
         },
         {
-          "index": 42,
+          "index": 8,
           "text": "søvn"
         },
         {
-          "index": 43,
+          "index": 9,
           "text": "mens"
         },
         {
-          "index": 44,
+          "index": 10,
           "text": "hun"
         },
         {
-          "index": 45,
+          "index": 11,
           "text": "klemte"
         },
         {
-          "index": 46,
+          "index": 12,
           "text": "rundt"
         },
         {
-          "index": 47,
+          "index": 13,
           "text": "teppet"
         },
         {
-          "index": 48,
+          "index": 14,
           "text": "fra"
         },
         {
-          "index": 49,
+          "index": 15,
           "text": "moren"
         },
         {
-          "index": 50,
+          "index": 16,
           "text": "sin",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "One morning, Simbegwire was late getting out of bed. \"You lazy girl!\" Anita shouted. She pulled Simbegwire out of bed. The precious blanket caught on a nail, and tore in two.",
-      "targetText": "En morgen brukte Simbegwire lang tid på å stå opp. «Din latsabb!» ropte Anita. Hun dro Simbegwire ut av sengen. Teppet hun var så glad i satt fast på en spiker og revnet.",
+      "index": 19,
+      "sourceText": "One morning, Simbegwire was late getting out of bed. \"You lazy girl!\" Anita shouted. She pulled Simbegwire out of bed.",
+      "targetText": "En morgen brukte Simbegwire lang tid på å stå opp. «Din latsabb!» ropte Anita. Hun dro Simbegwire ut av sengen.",
       "tokens": [
         {
           "index": 0,
@@ -1584,66 +1675,73 @@
           "index": 19,
           "text": "sengen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sourceText": "The precious blanket caught on a nail, and tore in two.",
+      "targetText": "Teppet hun var så glad i satt fast på en spiker og revnet.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Teppet"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "hun"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "var"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "så"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "glad"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "i"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "satt"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "fast"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "på"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "en"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "spiker"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "og"
         },
         {
-          "index": 32,
+          "index": 12,
           "text": "revnet",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Simbegwire was very upset. She decided to run away from home. She took the pieces of her mother's blanket, packed some food, and left the house. She followed the road her father had taken.",
-      "targetText": "Simbegwire ble veldig opprørt. Hun bestemte seg for å rømme. Hun tok bitene fra morens teppe, pakket litt mat og dro av gårde. Hun fulgte den samme veien som faren hennes hadde tatt.",
+      "index": 21,
+      "sourceText": "Simbegwire was very upset. She decided to run away from home.",
+      "targetText": "Simbegwire ble veldig opprørt. Hun bestemte seg for å rømme.",
       "tokens": [
         {
           "index": 0,
@@ -1686,108 +1784,115 @@
           "index": 9,
           "text": "rømme",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "She took the pieces of her mother's blanket, packed some food, and left the house. She followed the road her father had taken.",
+      "targetText": "Hun tok bitene fra morens teppe, pakket litt mat og dro av gårde. Hun fulgte den samme veien som faren hennes hadde tatt.",
+      "tokens": [
         {
-          "index": 10,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 11,
+          "index": 1,
           "text": "tok"
         },
         {
-          "index": 12,
+          "index": 2,
           "text": "bitene"
         },
         {
-          "index": 13,
+          "index": 3,
           "text": "fra"
         },
         {
-          "index": 14,
+          "index": 4,
           "text": "morens"
         },
         {
-          "index": 15,
+          "index": 5,
           "text": "teppe",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 6,
           "text": "pakket"
         },
         {
-          "index": 17,
+          "index": 7,
           "text": "litt"
         },
         {
-          "index": 18,
+          "index": 8,
           "text": "mat"
         },
         {
-          "index": 19,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 20,
+          "index": 10,
           "text": "dro"
         },
         {
-          "index": 21,
+          "index": 11,
           "text": "av"
         },
         {
-          "index": 22,
+          "index": 12,
           "text": "gårde",
           "trailingPunct": "."
         },
         {
-          "index": 23,
+          "index": 13,
           "text": "Hun"
         },
         {
-          "index": 24,
+          "index": 14,
           "text": "fulgte"
         },
         {
-          "index": 25,
+          "index": 15,
           "text": "den"
         },
         {
-          "index": 26,
+          "index": 16,
           "text": "samme"
         },
         {
-          "index": 27,
+          "index": 17,
           "text": "veien"
         },
         {
-          "index": 28,
+          "index": 18,
           "text": "som"
         },
         {
-          "index": 29,
+          "index": 19,
           "text": "faren"
         },
         {
-          "index": 30,
+          "index": 20,
           "text": "hennes"
         },
         {
-          "index": 31,
+          "index": 21,
           "text": "hadde"
         },
         {
-          "index": 32,
+          "index": 22,
           "text": "tatt",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "When it came to evening, she climbed a tall tree near a stream and made a bed for herself in the branches. As she went to sleep, she sang: \"Maama, maama, maama, you left me. You left me and never came back. Father doesn't love me anymore. Mother, when are you coming back? You left me.\"",
-      "targetText": "Da kvelden kom, klatret hun opp i et høyt tre ved en bekk og redde seg en seng i grenene. Da hun gikk og la seg, sang hun: «Mamma, mamma, mamma, du forlot meg. Du forlot meg og kom aldri tilbake. Pappa er ikke glad i meg lenger. Mamma, når kommer du tilbake? Du forlot meg.»",
+      "index": 23,
+      "sourceText": "When it came to evening, she climbed a tall tree near a stream and made a bed for herself in the branches.",
+      "targetText": "Da kvelden kom, klatret hun opp i et høyt tre ved en bekk og redde seg en seng i grenene.",
       "tokens": [
         {
           "index": 0,
@@ -1870,169 +1975,183 @@
           "index": 19,
           "text": "grenene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "As she went to sleep, she sang: \"Maama, maama, maama, you left me. You left me and never came back. Father doesn't love me anymore.",
+      "targetText": "Da hun gikk og la seg, sang hun: «Mamma, mamma, mamma, du forlot meg. Du forlot meg og kom aldri tilbake. Pappa er ikke glad i meg lenger.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Da"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "hun"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "gikk"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "og"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "la"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "seg",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "sang"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "hun",
           "trailingPunct": ":"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "Mamma",
           "leadingPunct": "«",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "mamma",
           "trailingPunct": ","
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "mamma",
           "trailingPunct": ","
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "du"
         },
         {
-          "index": 32,
+          "index": 12,
           "text": "forlot"
         },
         {
-          "index": 33,
+          "index": 13,
           "text": "meg",
           "trailingPunct": "."
         },
         {
-          "index": 34,
+          "index": 14,
           "text": "Du"
         },
         {
-          "index": 35,
+          "index": 15,
           "text": "forlot"
         },
         {
-          "index": 36,
+          "index": 16,
           "text": "meg"
         },
         {
-          "index": 37,
+          "index": 17,
           "text": "og"
         },
         {
-          "index": 38,
+          "index": 18,
           "text": "kom"
         },
         {
-          "index": 39,
+          "index": 19,
           "text": "aldri"
         },
         {
-          "index": 40,
+          "index": 20,
           "text": "tilbake",
           "trailingPunct": "."
         },
         {
-          "index": 41,
+          "index": 21,
           "text": "Pappa"
         },
         {
-          "index": 42,
+          "index": 22,
           "text": "er"
         },
         {
-          "index": 43,
+          "index": 23,
           "text": "ikke"
         },
         {
-          "index": 44,
+          "index": 24,
           "text": "glad"
         },
         {
-          "index": 45,
+          "index": 25,
           "text": "i"
         },
         {
-          "index": 46,
+          "index": 26,
           "text": "meg"
         },
         {
-          "index": 47,
+          "index": 27,
           "text": "lenger",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "sourceText": "Mother, when are you coming back? You left me.\"",
+      "targetText": "Mamma, når kommer du tilbake? Du forlot meg.»",
+      "tokens": [
         {
-          "index": 48,
+          "index": 0,
           "text": "Mamma",
           "trailingPunct": ","
         },
         {
-          "index": 49,
+          "index": 1,
           "text": "når"
         },
         {
-          "index": 50,
+          "index": 2,
           "text": "kommer"
         },
         {
-          "index": 51,
+          "index": 3,
           "text": "du"
         },
         {
-          "index": 52,
+          "index": 4,
           "text": "tilbake",
           "trailingPunct": "?"
         },
         {
-          "index": 53,
+          "index": 5,
           "text": "Du"
         },
         {
-          "index": 54,
+          "index": 6,
           "text": "forlot"
         },
         {
-          "index": 55,
+          "index": 7,
           "text": "meg",
           "trailingPunct": ".»"
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "The next morning, Simbegwire sang the song again. When the women came to wash their clothes at the stream, they heard the sad song coming from the tall tree. They thought it was only the wind rustling the leaves, and carried on with their work. But one of the women listened very carefully to the song.",
-      "targetText": "Neste morgen sang Simbegwire sangen igjen. Da kvinnene kom for å vaske klærne sine i bekken, hørte de den triste sangen fra høyt oppe i treet. De trodde det bare var vinden som raslet med bladene og fortsatte med arbeidet sitt. Men én av kvinnene hørte veldig nøye på sangen.",
+      "index": 26,
+      "sourceText": "The next morning, Simbegwire sang the song again.",
+      "targetText": "Neste morgen sang Simbegwire sangen igjen.",
       "tokens": [
         {
           "index": 0,
@@ -2058,193 +2177,214 @@
           "index": 5,
           "text": "igjen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "sourceText": "When the women came to wash their clothes at the stream, they heard the sad song coming from the tall tree.",
+      "targetText": "Da kvinnene kom for å vaske klærne sine i bekken, hørte de den triste sangen fra høyt oppe i treet.",
+      "tokens": [
         {
-          "index": 6,
+          "index": 0,
           "text": "Da"
         },
         {
-          "index": 7,
+          "index": 1,
           "text": "kvinnene"
         },
         {
-          "index": 8,
+          "index": 2,
           "text": "kom"
         },
         {
-          "index": 9,
+          "index": 3,
           "text": "for"
         },
         {
-          "index": 10,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 11,
+          "index": 5,
           "text": "vaske"
         },
         {
-          "index": 12,
+          "index": 6,
           "text": "klærne"
         },
         {
-          "index": 13,
+          "index": 7,
           "text": "sine"
         },
         {
-          "index": 14,
+          "index": 8,
           "text": "i"
         },
         {
-          "index": 15,
+          "index": 9,
           "text": "bekken",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 10,
           "text": "hørte"
         },
         {
-          "index": 17,
+          "index": 11,
           "text": "de"
         },
         {
-          "index": 18,
+          "index": 12,
           "text": "den"
         },
         {
-          "index": 19,
+          "index": 13,
           "text": "triste"
         },
         {
-          "index": 20,
+          "index": 14,
           "text": "sangen"
         },
         {
-          "index": 21,
+          "index": 15,
           "text": "fra"
         },
         {
-          "index": 22,
+          "index": 16,
           "text": "høyt"
         },
         {
-          "index": 23,
+          "index": 17,
           "text": "oppe"
         },
         {
-          "index": 24,
+          "index": 18,
           "text": "i"
         },
         {
-          "index": 25,
+          "index": 19,
           "text": "treet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "sourceText": "They thought it was only the wind rustling the leaves, and carried on with their work.",
+      "targetText": "De trodde det bare var vinden som raslet med bladene og fortsatte med arbeidet sitt.",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "De"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "trodde"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "det"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "bare"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "var"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "vinden"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "som"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "raslet"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "med"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "bladene"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "og"
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "fortsatte"
         },
         {
-          "index": 38,
+          "index": 12,
           "text": "med"
         },
         {
-          "index": 39,
+          "index": 13,
           "text": "arbeidet"
         },
         {
-          "index": 40,
+          "index": 14,
           "text": "sitt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "sourceText": "But one of the women listened very carefully to the song.",
+      "targetText": "Men én av kvinnene hørte veldig nøye på sangen.",
+      "tokens": [
         {
-          "index": 41,
+          "index": 0,
           "text": "Men"
         },
         {
-          "index": 42,
+          "index": 1,
           "text": "én"
         },
         {
-          "index": 43,
+          "index": 2,
           "text": "av"
         },
         {
-          "index": 44,
+          "index": 3,
           "text": "kvinnene"
         },
         {
-          "index": 45,
+          "index": 4,
           "text": "hørte"
         },
         {
-          "index": 46,
+          "index": 5,
           "text": "veldig"
         },
         {
-          "index": 47,
+          "index": 6,
           "text": "nøye"
         },
         {
-          "index": 48,
+          "index": 7,
           "text": "på"
         },
         {
-          "index": 49,
+          "index": 8,
           "text": "sangen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, \"Simbegwire, my brother's child!\" The other women stopped washing and helped Simbegwire to climb down from the tree. Her aunt hugged the little girl and tried to comfort her.",
-      "targetText": "Denne kvinnen så opp i treet. Da hun så jenta og bitene av det fargerike teppet, ropte hun: «Simbegwire, min brors datter!» De andre kvinnene stoppet å vaske og hjalp Simbegwire med å klatre ned fra treet. Tanta hennes ga den lille jenta en klem og prøvde å trøste henne.",
+      "index": 30,
+      "sourceText": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, \"Simbegwire, my brother's child!\"",
+      "targetText": "Denne kvinnen så opp i treet. Da hun så jenta og bitene av det fargerike teppet, ropte hun: «Simbegwire, min brors datter!»",
       "tokens": [
         {
           "index": 0,
@@ -2339,127 +2479,141 @@
           "index": 21,
           "text": "datter",
           "trailingPunct": "!»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "sourceText": "The other women stopped washing and helped Simbegwire to climb down from the tree.",
+      "targetText": "De andre kvinnene stoppet å vaske og hjalp Simbegwire med å klatre ned fra treet.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "De"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "andre"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "kvinnene"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "stoppet"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "vaske"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "og"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "hjalp"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "Simbegwire"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "med"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "å"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "klatre"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "ned"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "fra"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "treet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "sourceText": "Her aunt hugged the little girl and tried to comfort her.",
+      "targetText": "Tanta hennes ga den lille jenta en klem og prøvde å trøste henne.",
+      "tokens": [
         {
-          "index": 37,
+          "index": 0,
           "text": "Tanta"
         },
         {
-          "index": 38,
+          "index": 1,
           "text": "hennes"
         },
         {
-          "index": 39,
+          "index": 2,
           "text": "ga"
         },
         {
-          "index": 40,
+          "index": 3,
           "text": "den"
         },
         {
-          "index": 41,
+          "index": 4,
           "text": "lille"
         },
         {
-          "index": 42,
+          "index": 5,
           "text": "jenta"
         },
         {
-          "index": 43,
+          "index": 6,
           "text": "en"
         },
         {
-          "index": 44,
+          "index": 7,
           "text": "klem"
         },
         {
-          "index": 45,
+          "index": 8,
           "text": "og"
         },
         {
-          "index": 46,
+          "index": 9,
           "text": "prøvde"
         },
         {
-          "index": 47,
+          "index": 10,
           "text": "å"
         },
         {
-          "index": 48,
+          "index": 11,
           "text": "trøste"
         },
         {
-          "index": 49,
+          "index": 12,
           "text": "henne",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 11,
-      "sourceText": "Simbegwire's aunt took the child to her own house. She gave Simbegwire warm food, and tucked her in bed with her mother's blanket. That night, Simbegwire cried as she went to sleep. But they were tears of relief. She knew her aunt would look after her.",
-      "targetText": "Simbegwires tante tok med seg barnet til sitt eget hus. Hun ga Simbegwire varm mat og la henne til å sove med morens teppe. Den natten gråt Simbegwire idet hun sovnet. Men det var fordi hun var så lettet. Hun visste at tanta hennes ville ta seg av henne.",
+      "index": 33,
+      "sourceText": "Simbegwire's aunt took the child to her own house. She gave Simbegwire warm food, and tucked her in bed with her mother's blanket.",
+      "targetText": "Simbegwires tante tok med seg barnet til sitt eget hus. Hun ga Simbegwire varm mat og la henne til å sove med morens teppe.",
       "tokens": [
         {
           "index": 0,
@@ -2558,116 +2712,123 @@
           "index": 23,
           "text": "teppe",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "sourceText": "That night, Simbegwire cried as she went to sleep. But they were tears of relief. She knew her aunt would look after her.",
+      "targetText": "Den natten gråt Simbegwire idet hun sovnet. Men det var fordi hun var så lettet. Hun visste at tanta hennes ville ta seg av henne.",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "Den"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "natten"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "gråt"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "Simbegwire"
         },
         {
-          "index": 28,
+          "index": 4,
           "text": "idet"
         },
         {
-          "index": 29,
+          "index": 5,
           "text": "hun"
         },
         {
-          "index": 30,
+          "index": 6,
           "text": "sovnet",
           "trailingPunct": "."
         },
         {
-          "index": 31,
+          "index": 7,
           "text": "Men"
         },
         {
-          "index": 32,
+          "index": 8,
           "text": "det"
         },
         {
-          "index": 33,
+          "index": 9,
           "text": "var"
         },
         {
-          "index": 34,
+          "index": 10,
           "text": "fordi"
         },
         {
-          "index": 35,
+          "index": 11,
           "text": "hun"
         },
         {
-          "index": 36,
+          "index": 12,
           "text": "var"
         },
         {
-          "index": 37,
+          "index": 13,
           "text": "så"
         },
         {
-          "index": 38,
+          "index": 14,
           "text": "lettet",
           "trailingPunct": "."
         },
         {
-          "index": 39,
+          "index": 15,
           "text": "Hun"
         },
         {
-          "index": 40,
+          "index": 16,
           "text": "visste"
         },
         {
-          "index": 41,
+          "index": 17,
           "text": "at"
         },
         {
-          "index": 42,
+          "index": 18,
           "text": "tanta"
         },
         {
-          "index": 43,
+          "index": 19,
           "text": "hennes"
         },
         {
-          "index": 44,
+          "index": 20,
           "text": "ville"
         },
         {
-          "index": 45,
+          "index": 21,
           "text": "ta"
         },
         {
-          "index": 46,
+          "index": 22,
           "text": "seg"
         },
         {
-          "index": 47,
+          "index": 23,
           "text": "av"
         },
         {
-          "index": 48,
+          "index": 24,
           "text": "henne",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 12,
-      "sourceText": "When Simbegwire's father returned home, he found her room empty. \"What happened, Anita?\" he asked with a heavy heart. The woman explained that Simbegwire had run away. \"I wanted her to respect me,\" she said. \"But perhaps I was too strict.\" Simbegwire's father left the house and went in the direction of the stream. He continued to his sister's village to find out if she had seen Simbegwire.",
-      "targetText": "Da Simbegwires far kom hjem, så han at rommet hennes var tomt. «Hva har skjedd, Anita?» spurte han bekymret. Kvinnen svarte at Simbegwire hadde stukket av. «Jeg ville at hun skulle respektere meg», sa hun. «Men kanskje jeg var for streng.» Simbegwires far forlot huset og gikk i retning av bekken. Han fortsatte til landsbyen til søstera si for å finne ut om hun hadde sett Simbegwire.",
+      "index": 35,
+      "sourceText": "When Simbegwire's father returned home, he found her room empty. \"What happened, Anita?\" he asked with a heavy heart.",
+      "targetText": "Da Simbegwires far kom hjem, så han at rommet hennes var tomt. «Hva har skjedd, Anita?» spurte han bekymret.",
       "tokens": [
         {
           "index": 0,
@@ -2750,213 +2911,234 @@
           "index": 18,
           "text": "bekymret",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "sourceText": "The woman explained that Simbegwire had run away. \"I wanted her to respect me,\" she said. \"But perhaps I was too strict.\"",
+      "targetText": "Kvinnen svarte at Simbegwire hadde stukket av. «Jeg ville at hun skulle respektere meg», sa hun. «Men kanskje jeg var for streng.»",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Kvinnen"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "svarte"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "at"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "Simbegwire"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "hadde"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "stukket"
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "av",
           "trailingPunct": "."
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "Jeg",
           "leadingPunct": "«"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "ville"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "at"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "hun"
         },
         {
-          "index": 30,
+          "index": 11,
           "text": "skulle"
         },
         {
-          "index": 31,
+          "index": 12,
           "text": "respektere"
         },
         {
-          "index": 32,
+          "index": 13,
           "text": "meg",
           "trailingPunct": "»,"
         },
         {
-          "index": 33,
+          "index": 14,
           "text": "sa"
         },
         {
-          "index": 34,
+          "index": 15,
           "text": "hun",
           "trailingPunct": "."
         },
         {
-          "index": 35,
+          "index": 16,
           "text": "Men",
           "leadingPunct": "«"
         },
         {
-          "index": 36,
+          "index": 17,
           "text": "kanskje"
         },
         {
-          "index": 37,
+          "index": 18,
           "text": "jeg"
         },
         {
-          "index": 38,
+          "index": 19,
           "text": "var"
         },
         {
-          "index": 39,
+          "index": 20,
           "text": "for"
         },
         {
-          "index": 40,
+          "index": 21,
           "text": "streng",
           "trailingPunct": ".»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "sourceText": "Simbegwire's father left the house and went in the direction of the stream.",
+      "targetText": "Simbegwires far forlot huset og gikk i retning av bekken.",
+      "tokens": [
         {
-          "index": 41,
+          "index": 0,
           "text": "Simbegwires"
         },
         {
-          "index": 42,
+          "index": 1,
           "text": "far"
         },
         {
-          "index": 43,
+          "index": 2,
           "text": "forlot"
         },
         {
-          "index": 44,
+          "index": 3,
           "text": "huset"
         },
         {
-          "index": 45,
+          "index": 4,
           "text": "og"
         },
         {
-          "index": 46,
+          "index": 5,
           "text": "gikk"
         },
         {
-          "index": 47,
+          "index": 6,
           "text": "i"
         },
         {
-          "index": 48,
+          "index": 7,
           "text": "retning"
         },
         {
-          "index": 49,
+          "index": 8,
           "text": "av"
         },
         {
-          "index": 50,
+          "index": 9,
           "text": "bekken",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "sourceText": "He continued to his sister's village to find out if she had seen Simbegwire.",
+      "targetText": "Han fortsatte til landsbyen til søstera si for å finne ut om hun hadde sett Simbegwire.",
+      "tokens": [
         {
-          "index": 51,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 52,
+          "index": 1,
           "text": "fortsatte"
         },
         {
-          "index": 53,
+          "index": 2,
           "text": "til"
         },
         {
-          "index": 54,
+          "index": 3,
           "text": "landsbyen"
         },
         {
-          "index": 55,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 56,
+          "index": 5,
           "text": "søstera"
         },
         {
-          "index": 57,
+          "index": 6,
           "text": "si"
         },
         {
-          "index": 58,
+          "index": 7,
           "text": "for"
         },
         {
-          "index": 59,
+          "index": 8,
           "text": "å"
         },
         {
-          "index": 60,
+          "index": 9,
           "text": "finne"
         },
         {
-          "index": 61,
+          "index": 10,
           "text": "ut"
         },
         {
-          "index": 62,
+          "index": 11,
           "text": "om"
         },
         {
-          "index": 63,
+          "index": 12,
           "text": "hun"
         },
         {
-          "index": 64,
+          "index": 13,
           "text": "hadde"
         },
         {
-          "index": 65,
+          "index": 14,
           "text": "sett"
         },
         {
-          "index": 66,
+          "index": 15,
           "text": "Simbegwire",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 13,
-      "sourceText": "Simbegwire was playing with her cousins when she saw her father from far away. She was scared he might be angry, so she ran inside the house to hide. But her father went to her and said, \"Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you. I am proud of you and I love you.\" They agreed that Simbegwire would stay with her aunt as long as she wanted to.",
-      "targetText": "Simbegwire lekte med fetterne og kusinene sine da hun så faren sin på lang avstand. Hun var redd han skulle bli sint, så hun løp inn i huset og gjemte seg. Men faren hennes gikk til henne og sa: «Simbegwire, du har funnet den beste moren i verden. En som er glad i deg og forstår deg. Jeg er stolt av deg og glad i deg.» De ble enige om at Simbegwire skulle bli boende hos tanta si så lenge hun ville.",
+      "index": 39,
+      "sourceText": "Simbegwire was playing with her cousins when she saw her father from far away.",
+      "targetText": "Simbegwire lekte med fetterne og kusinene sine da hun så faren sin på lang avstand.",
       "tokens": [
         {
           "index": 0,
@@ -3018,39 +3200,295 @@
           "index": 14,
           "text": "avstand",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "sourceText": "She was scared he might be angry, so she ran inside the house to hide.",
+      "targetText": "Hun var redd han skulle bli sint, så hun løp inn i huset og gjemte seg.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "redd"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "han"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "skulle"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "bli"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "sint",
           "trailingPunct": ","
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "så"
+        },
+        {
+          "index": 8,
+          "text": "hun"
+        },
+        {
+          "index": 9,
+          "text": "løp"
+        },
+        {
+          "index": 10,
+          "text": "inn"
+        },
+        {
+          "index": 11,
+          "text": "i"
+        },
+        {
+          "index": 12,
+          "text": "huset"
+        },
+        {
+          "index": 13,
+          "text": "og"
+        },
+        {
+          "index": 14,
+          "text": "gjemte"
+        },
+        {
+          "index": 15,
+          "text": "seg",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "sourceText": "But her father went to her and said, \"Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you.",
+      "targetText": "Men faren hennes gikk til henne og sa: «Simbegwire, du har funnet den beste moren i verden. En som er glad i deg og forstår deg.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Men"
+        },
+        {
+          "index": 1,
+          "text": "faren"
+        },
+        {
+          "index": 2,
+          "text": "hennes"
+        },
+        {
+          "index": 3,
+          "text": "gikk"
+        },
+        {
+          "index": 4,
+          "text": "til"
+        },
+        {
+          "index": 5,
+          "text": "henne"
+        },
+        {
+          "index": 6,
+          "text": "og"
+        },
+        {
+          "index": 7,
+          "text": "sa",
+          "trailingPunct": ":"
+        },
+        {
+          "index": 8,
+          "text": "Simbegwire",
+          "leadingPunct": "«",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "du"
+        },
+        {
+          "index": 10,
+          "text": "har"
+        },
+        {
+          "index": 11,
+          "text": "funnet"
+        },
+        {
+          "index": 12,
+          "text": "den"
+        },
+        {
+          "index": 13,
+          "text": "beste"
+        },
+        {
+          "index": 14,
+          "text": "moren"
+        },
+        {
+          "index": 15,
+          "text": "i"
+        },
+        {
+          "index": 16,
+          "text": "verden",
+          "trailingPunct": "."
+        },
+        {
+          "index": 17,
+          "text": "En"
+        },
+        {
+          "index": 18,
+          "text": "som"
+        },
+        {
+          "index": 19,
+          "text": "er"
+        },
+        {
+          "index": 20,
+          "text": "glad"
+        },
+        {
+          "index": 21,
+          "text": "i"
+        },
+        {
+          "index": 22,
+          "text": "deg"
+        },
+        {
+          "index": 23,
+          "text": "og"
+        },
+        {
+          "index": 24,
+          "text": "forstår"
+        },
+        {
+          "index": 25,
+          "text": "deg",
+          "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "sourceText": "I am proud of you and I love you.\" They agreed that Simbegwire would stay with her aunt as long as she wanted to.",
+      "targetText": "Jeg er stolt av deg og glad i deg.» De ble enige om at Simbegwire skulle bli boende hos tanta si så lenge hun ville.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Jeg"
+        },
+        {
+          "index": 1,
+          "text": "er"
+        },
+        {
+          "index": 2,
+          "text": "stolt"
+        },
+        {
+          "index": 3,
+          "text": "av"
+        },
+        {
+          "index": 4,
+          "text": "deg"
+        },
+        {
+          "index": 5,
+          "text": "og"
+        },
+        {
+          "index": 6,
+          "text": "glad"
+        },
+        {
+          "index": 7,
+          "text": "i"
+        },
+        {
+          "index": 8,
+          "text": "deg",
+          "trailingPunct": ".»"
+        },
+        {
+          "index": 9,
+          "text": "De"
+        },
+        {
+          "index": 10,
+          "text": "ble"
+        },
+        {
+          "index": 11,
+          "text": "enige"
+        },
+        {
+          "index": 12,
+          "text": "om"
+        },
+        {
+          "index": 13,
+          "text": "at"
+        },
+        {
+          "index": 14,
+          "text": "Simbegwire"
+        },
+        {
+          "index": 15,
+          "text": "skulle"
+        },
+        {
+          "index": 16,
+          "text": "bli"
+        },
+        {
+          "index": 17,
+          "text": "boende"
+        },
+        {
+          "index": 18,
+          "text": "hos"
+        },
+        {
+          "index": 19,
+          "text": "tanta"
+        },
+        {
+          "index": 20,
+          "text": "si"
+        },
+        {
+          "index": 21,
+          "text": "så"
+        },
+        {
+          "index": 22,
+          "text": "lenge"
         },
         {
           "index": 23,
@@ -3058,250 +3496,15 @@
         },
         {
           "index": 24,
-          "text": "løp"
-        },
-        {
-          "index": 25,
-          "text": "inn"
-        },
-        {
-          "index": 26,
-          "text": "i"
-        },
-        {
-          "index": 27,
-          "text": "huset"
-        },
-        {
-          "index": 28,
-          "text": "og"
-        },
-        {
-          "index": 29,
-          "text": "gjemte"
-        },
-        {
-          "index": 30,
-          "text": "seg",
-          "trailingPunct": "."
-        },
-        {
-          "index": 31,
-          "text": "Men"
-        },
-        {
-          "index": 32,
-          "text": "faren"
-        },
-        {
-          "index": 33,
-          "text": "hennes"
-        },
-        {
-          "index": 34,
-          "text": "gikk"
-        },
-        {
-          "index": 35,
-          "text": "til"
-        },
-        {
-          "index": 36,
-          "text": "henne"
-        },
-        {
-          "index": 37,
-          "text": "og"
-        },
-        {
-          "index": 38,
-          "text": "sa",
-          "trailingPunct": ":"
-        },
-        {
-          "index": 39,
-          "text": "Simbegwire",
-          "leadingPunct": "«",
-          "trailingPunct": ","
-        },
-        {
-          "index": 40,
-          "text": "du"
-        },
-        {
-          "index": 41,
-          "text": "har"
-        },
-        {
-          "index": 42,
-          "text": "funnet"
-        },
-        {
-          "index": 43,
-          "text": "den"
-        },
-        {
-          "index": 44,
-          "text": "beste"
-        },
-        {
-          "index": 45,
-          "text": "moren"
-        },
-        {
-          "index": 46,
-          "text": "i"
-        },
-        {
-          "index": 47,
-          "text": "verden",
-          "trailingPunct": "."
-        },
-        {
-          "index": 48,
-          "text": "En"
-        },
-        {
-          "index": 49,
-          "text": "som"
-        },
-        {
-          "index": 50,
-          "text": "er"
-        },
-        {
-          "index": 51,
-          "text": "glad"
-        },
-        {
-          "index": 52,
-          "text": "i"
-        },
-        {
-          "index": 53,
-          "text": "deg"
-        },
-        {
-          "index": 54,
-          "text": "og"
-        },
-        {
-          "index": 55,
-          "text": "forstår"
-        },
-        {
-          "index": 56,
-          "text": "deg",
-          "trailingPunct": "."
-        },
-        {
-          "index": 57,
-          "text": "Jeg"
-        },
-        {
-          "index": 58,
-          "text": "er"
-        },
-        {
-          "index": 59,
-          "text": "stolt"
-        },
-        {
-          "index": 60,
-          "text": "av"
-        },
-        {
-          "index": 61,
-          "text": "deg"
-        },
-        {
-          "index": 62,
-          "text": "og"
-        },
-        {
-          "index": 63,
-          "text": "glad"
-        },
-        {
-          "index": 64,
-          "text": "i"
-        },
-        {
-          "index": 65,
-          "text": "deg",
-          "trailingPunct": ".»"
-        },
-        {
-          "index": 66,
-          "text": "De"
-        },
-        {
-          "index": 67,
-          "text": "ble"
-        },
-        {
-          "index": 68,
-          "text": "enige"
-        },
-        {
-          "index": 69,
-          "text": "om"
-        },
-        {
-          "index": 70,
-          "text": "at"
-        },
-        {
-          "index": 71,
-          "text": "Simbegwire"
-        },
-        {
-          "index": 72,
-          "text": "skulle"
-        },
-        {
-          "index": 73,
-          "text": "bli"
-        },
-        {
-          "index": 74,
-          "text": "boende"
-        },
-        {
-          "index": 75,
-          "text": "hos"
-        },
-        {
-          "index": 76,
-          "text": "tanta"
-        },
-        {
-          "index": 77,
-          "text": "si"
-        },
-        {
-          "index": 78,
-          "text": "så"
-        },
-        {
-          "index": 79,
-          "text": "lenge"
-        },
-        {
-          "index": 80,
-          "text": "hun"
-        },
-        {
-          "index": 81,
           "text": "ville",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 14,
-      "sourceText": "Her father visited her every day. Eventually, he came with Anita. She reached out for Simbegwire's hand. \"I'm so sorry little one, I was wrong,\" she cried. \"Will you let me try again?\" Simbegwire looked at her father and his worried face. Then she stepped forward slowly and put her arms around Anita.",
-      "targetText": "Faren hennes besøkte henne hver dag. Etter hvert kom han med Anita. Hun rakte hånden til Simbegwire. «Jeg er veldig lei meg, vesla, jeg tok feil», gråt hun. «Vil du la meg prøve igjen?» Simbegwire så på faren sin og den bekymrede minen hans. Da gikk hun bort til Anita og la langsomt armene rundt henne.",
+      "index": 43,
+      "sourceText": "Her father visited her every day. Eventually, he came with Anita. She reached out for Simbegwire's hand.",
+      "targetText": "Faren hennes besøkte henne hver dag. Etter hvert kom han med Anita. Hun rakte hånden til Simbegwire.",
       "tokens": [
         {
           "index": 0,
@@ -3373,178 +3576,192 @@
           "index": 16,
           "text": "Simbegwire",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "sourceText": "\"I'm so sorry little one, I was wrong,\" she cried. \"Will you let me try again?\" Simbegwire looked at her father and his worried face.",
+      "targetText": "«Jeg er veldig lei meg, vesla, jeg tok feil», gråt hun. «Vil du la meg prøve igjen?» Simbegwire så på faren sin og den bekymrede minen hans.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Jeg",
           "leadingPunct": "«"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "veldig"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "lei"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "meg",
           "trailingPunct": ","
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "vesla",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "jeg"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "tok"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "feil",
           "trailingPunct": "»,"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "gråt"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "hun",
           "trailingPunct": "."
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "Vil",
           "leadingPunct": "«"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "du"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "la"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "meg"
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "prøve"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "igjen",
           "trailingPunct": "?»"
         },
         {
-          "index": 34,
+          "index": 17,
           "text": "Simbegwire"
         },
         {
-          "index": 35,
+          "index": 18,
           "text": "så"
         },
         {
-          "index": 36,
+          "index": 19,
           "text": "på"
         },
         {
-          "index": 37,
+          "index": 20,
           "text": "faren"
         },
         {
-          "index": 38,
+          "index": 21,
           "text": "sin"
         },
         {
-          "index": 39,
+          "index": 22,
           "text": "og"
         },
         {
-          "index": 40,
+          "index": 23,
           "text": "den"
         },
         {
-          "index": 41,
+          "index": 24,
           "text": "bekymrede"
         },
         {
-          "index": 42,
+          "index": 25,
           "text": "minen"
         },
         {
-          "index": 43,
+          "index": 26,
           "text": "hans",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "sourceText": "Then she stepped forward slowly and put her arms around Anita.",
+      "targetText": "Da gikk hun bort til Anita og la langsomt armene rundt henne.",
+      "tokens": [
         {
-          "index": 44,
+          "index": 0,
           "text": "Da"
         },
         {
-          "index": 45,
+          "index": 1,
           "text": "gikk"
         },
         {
-          "index": 46,
+          "index": 2,
           "text": "hun"
         },
         {
-          "index": 47,
+          "index": 3,
           "text": "bort"
         },
         {
-          "index": 48,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 49,
+          "index": 5,
           "text": "Anita"
         },
         {
-          "index": 50,
+          "index": 6,
           "text": "og"
         },
         {
-          "index": 51,
+          "index": 7,
           "text": "la"
         },
         {
-          "index": 52,
+          "index": 8,
           "text": "langsomt"
         },
         {
-          "index": 53,
+          "index": 9,
           "text": "armene"
         },
         {
-          "index": 54,
+          "index": 10,
           "text": "rundt"
         },
         {
-          "index": 55,
+          "index": 11,
           "text": "henne",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 15,
-      "sourceText": "The next week, Anita invited Simbegwire, with her cousins and aunt, to the house for a meal. What a feast! Anita prepared all of Simbegwire's favourite foods, and everyone ate until they were full. Then the children played while the adults talked. Simbegwire felt happy and brave. She decided that soon, very soon, she would return home to live with her father and her stepmother.",
-      "targetText": "Neste uke ba Anita Simbegwire, sammen med fetterne, kusinene og tanta, hjem til seg på et måltid. For en fest! Anita lagde alle yndlingsrettene til Simbegwire, og alle spiste til de var gode og mette. Deretter lekte barna mens de voksne snakket. Simbegwire følte seg glad og modig. Hun bestemte seg for at snart, veldig snart, skulle hun flytte hjem og bo med faren og stemoren sin.",
+      "index": 46,
+      "sourceText": "The next week, Anita invited Simbegwire, with her cousins and aunt, to the house for a meal. What a feast!",
+      "targetText": "Neste uke ba Anita Simbegwire, sammen med fetterne, kusinene og tanta, hjem til seg på et måltid. For en fest!",
       "tokens": [
         {
           "index": 0,
@@ -3630,199 +3847,213 @@
           "index": 19,
           "text": "fest",
           "trailingPunct": "!"
-        },
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "sourceText": "Anita prepared all of Simbegwire's favourite foods, and everyone ate until they were full. Then the children played while the adults talked.",
+      "targetText": "Anita lagde alle yndlingsrettene til Simbegwire, og alle spiste til de var gode og mette. Deretter lekte barna mens de voksne snakket.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Anita"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "lagde"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "alle"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "yndlingsrettene"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "Simbegwire",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "og"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "alle"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "spiste"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "til"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "de"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "var"
         },
         {
-          "index": 32,
+          "index": 12,
           "text": "gode"
         },
         {
-          "index": 33,
+          "index": 13,
           "text": "og"
         },
         {
-          "index": 34,
+          "index": 14,
           "text": "mette",
           "trailingPunct": "."
         },
         {
-          "index": 35,
+          "index": 15,
           "text": "Deretter"
         },
         {
-          "index": 36,
+          "index": 16,
           "text": "lekte"
         },
         {
-          "index": 37,
+          "index": 17,
           "text": "barna"
         },
         {
-          "index": 38,
+          "index": 18,
           "text": "mens"
         },
         {
-          "index": 39,
+          "index": 19,
           "text": "de"
         },
         {
-          "index": 40,
+          "index": 20,
           "text": "voksne"
         },
         {
-          "index": 41,
+          "index": 21,
           "text": "snakket",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "sourceText": "Simbegwire felt happy and brave. She decided that soon, very soon, she would return home to live with her father and her stepmother.",
+      "targetText": "Simbegwire følte seg glad og modig. Hun bestemte seg for at snart, veldig snart, skulle hun flytte hjem og bo med faren og stemoren sin.",
+      "tokens": [
         {
-          "index": 42,
+          "index": 0,
           "text": "Simbegwire"
         },
         {
-          "index": 43,
+          "index": 1,
           "text": "følte"
         },
         {
-          "index": 44,
+          "index": 2,
           "text": "seg"
         },
         {
-          "index": 45,
+          "index": 3,
           "text": "glad"
         },
         {
-          "index": 46,
+          "index": 4,
           "text": "og"
         },
         {
-          "index": 47,
+          "index": 5,
           "text": "modig",
           "trailingPunct": "."
         },
         {
-          "index": 48,
+          "index": 6,
           "text": "Hun"
         },
         {
-          "index": 49,
+          "index": 7,
           "text": "bestemte"
         },
         {
-          "index": 50,
+          "index": 8,
           "text": "seg"
         },
         {
-          "index": 51,
+          "index": 9,
           "text": "for"
         },
         {
-          "index": 52,
+          "index": 10,
           "text": "at"
         },
         {
-          "index": 53,
+          "index": 11,
           "text": "snart",
           "trailingPunct": ","
         },
         {
-          "index": 54,
+          "index": 12,
           "text": "veldig"
         },
         {
-          "index": 55,
+          "index": 13,
           "text": "snart",
           "trailingPunct": ","
         },
         {
-          "index": 56,
+          "index": 14,
           "text": "skulle"
         },
         {
-          "index": 57,
+          "index": 15,
           "text": "hun"
         },
         {
-          "index": 58,
+          "index": 16,
           "text": "flytte"
         },
         {
-          "index": 59,
+          "index": 17,
           "text": "hjem"
         },
         {
-          "index": 60,
+          "index": 18,
           "text": "og"
         },
         {
-          "index": 61,
+          "index": 19,
           "text": "bo"
         },
         {
-          "index": 62,
+          "index": 20,
           "text": "med"
         },
         {
-          "index": 63,
+          "index": 21,
           "text": "faren"
         },
         {
-          "index": 64,
+          "index": 22,
           "text": "og"
         },
         {
-          "index": 65,
+          "index": 23,
           "text": "stemoren"
         },
         {
-          "index": 66,
+          "index": 24,
           "text": "sin",
           "trailingPunct": "."
         }

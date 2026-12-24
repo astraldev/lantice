@@ -13,6 +13,8 @@
   --animate-disappear: disappear 180ms ease-in forwards;
   --animate-slide-in: slide-in 180ms ease-out;
   --animate-slide-out: slide-out 180ms ease-in forwards;
+  --animate-grow: grow 180ms ease-out;
+  --animate-shrink: shrink 140ms ease-in forwards;
   --ease-overshoot: cubic-bezier(0.34, 1.5, 0.64, 1);
   --animate-caret: caret 1s steps(2, jump-none) infinite;
 
@@ -42,6 +44,18 @@
   @keyframes slide-out {
     to {
       translate: calc(100% + 0.5rem) 0;
+    }
+  }
+  @keyframes grow {
+    from {
+      opacity: 0;
+      scale: 0.4;
+    }
+  }
+  @keyframes shrink {
+    to {
+      opacity: 0;
+      scale: 0.4;
     }
   }
   @keyframes caret {
@@ -170,6 +184,30 @@ body {
 @utility press {
   &:active:not(:disabled) {
     scale: 0.97;
+  }
+}
+
+/* A phone with little height. An iPhone keyboard does not shorten the page, so it sets the attribute. */
+@custom-variant compact {
+  @media (width < 40rem) and (height < 40rem) {
+    @slot;
+  }
+  @media (width < 40rem) {
+    &:where([data-keyboard-open], [data-keyboard-open] *) {
+      @slot;
+    }
+  }
+}
+
+@utility word-box {
+  display: inline-flex;
+  min-height: --spacing(12);
+  align-items: center;
+  border-radius: var(--radius-2xl);
+  padding-inline: --spacing(3);
+
+  @variant compact {
+    min-height: --spacing(10);
   }
 }
 

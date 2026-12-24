@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Long long ago people didn't know anything. They didn't know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
-      "targetText": "For lenge, lenge siden visste ikke folk noen ting. De visste ikke hvordan man dyrket jorda, de kunne ikke veve tøy eller lage redskaper av jern. Det var guden Nyame oppe i himmelen som hadde all verdens visdom. Han gjemte den i en leirkrukke.",
+      "sourceText": "Long long ago people didn't know anything.",
+      "targetText": "For lenge, lenge siden visste ikke folk noen ting.",
       "tokens": [
         {
           "index": 0,
@@ -55,157 +55,171 @@
           "index": 8,
           "text": "ting",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "They didn't know how to plant crops, or how to weave cloth, or how to make iron tools.",
+      "targetText": "De visste ikke hvordan man dyrket jorda, de kunne ikke veve tøy eller lage redskaper av jern.",
+      "tokens": [
         {
-          "index": 9,
+          "index": 0,
           "text": "De"
         },
         {
-          "index": 10,
+          "index": 1,
           "text": "visste"
         },
         {
-          "index": 11,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 12,
+          "index": 3,
           "text": "hvordan"
         },
         {
-          "index": 13,
+          "index": 4,
           "text": "man"
         },
         {
-          "index": 14,
+          "index": 5,
           "text": "dyrket"
         },
         {
-          "index": 15,
+          "index": 6,
           "text": "jorda",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 7,
           "text": "de"
         },
         {
-          "index": 17,
+          "index": 8,
           "text": "kunne"
         },
         {
-          "index": 18,
+          "index": 9,
           "text": "ikke"
         },
         {
-          "index": 19,
+          "index": 10,
           "text": "veve"
         },
         {
-          "index": 20,
+          "index": 11,
           "text": "tøy"
         },
         {
-          "index": 21,
+          "index": 12,
           "text": "eller"
         },
         {
-          "index": 22,
+          "index": 13,
           "text": "lage"
         },
         {
-          "index": 23,
+          "index": 14,
           "text": "redskaper"
         },
         {
-          "index": 24,
+          "index": 15,
           "text": "av"
         },
         {
-          "index": 25,
+          "index": 16,
           "text": "jern",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
+      "targetText": "Det var guden Nyame oppe i himmelen som hadde all verdens visdom. Han gjemte den i en leirkrukke.",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "Det"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "guden"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "Nyame"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "oppe"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "i"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "himmelen"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "som"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "hadde"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "all"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "verdens"
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "visdom",
           "trailingPunct": "."
         },
         {
-          "index": 38,
+          "index": 12,
           "text": "Han"
         },
         {
-          "index": 39,
+          "index": 13,
           "text": "gjemte"
         },
         {
-          "index": 40,
+          "index": 14,
           "text": "den"
         },
         {
-          "index": 41,
+          "index": 15,
           "text": "i"
         },
         {
-          "index": 42,
+          "index": 16,
           "text": "en"
         },
         {
-          "index": 43,
+          "index": 17,
           "text": "leirkrukke",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new. It was so exciting!",
-      "targetText": "En dag bestemte Nyame seg for å gi krukka med visdom til Anansi. Hver gang Anansi så i krukka lærte han noe nytt. Det var spennende!",
+      "index": 3,
+      "sourceText": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new.",
+      "targetText": "En dag bestemte Nyame seg for å gi krukka med visdom til Anansi. Hver gang Anansi så i krukka lærte han noe nytt.",
       "tokens": [
         {
           "index": 0,
@@ -300,26 +314,33 @@
           "index": 22,
           "text": "nytt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "It was so exciting!",
+      "targetText": "Det var spennende!",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Det"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "spennende",
           "trailingPunct": "!"
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "Greedy Anansi thought, \"I'll keep the pot safe at the top of a tall tree. Then I can have it all to myself!\" He spun a long thread, wound it round the clay pot, and tied it to his stomach. He began to climb the tree. But it was hard climbing the tree with the pot bumping him in the knees all the time.",
-      "targetText": "Grådige Anansi tenkte: «Jeg gjemmer krukka i toppen av et høyt tre. Sånn kan jeg ha den helt for meg selv!» Han spant en lang tråd, bandt den rundt leirkrukka og knyttet den om livet. Og begynte å klatre. Men det var vanskelig å klatre i treet med krukka som slo borti knærne hans hele tiden.",
+      "index": 5,
+      "sourceText": "Greedy Anansi thought, \"I'll keep the pot safe at the top of a tall tree. Then I can have it all to myself!\"",
+      "targetText": "Grådige Anansi tenkte: «Jeg gjemmer krukka i toppen av et høyt tre. Sånn kan jeg ha den helt for meg selv!»",
       "tokens": [
         {
           "index": 0,
@@ -408,155 +429,169 @@
           "index": 20,
           "text": "selv",
           "trailingPunct": "!»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "He spun a long thread, wound it round the clay pot, and tied it to his stomach. He began to climb the tree.",
+      "targetText": "Han spant en lang tråd, bandt den rundt leirkrukka og knyttet den om livet. Og begynte å klatre.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "spant"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "en"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "lang"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "tråd",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "bandt"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "den"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "rundt"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "leirkrukka"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "knyttet"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "den"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "om"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "livet",
           "trailingPunct": "."
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "Og"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "begynte"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "å"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "klatre",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "But it was hard climbing the tree with the pot bumping him in the knees all the time.",
+      "targetText": "Men det var vanskelig å klatre i treet med krukka som slo borti knærne hans hele tiden.",
+      "tokens": [
         {
-          "index": 39,
+          "index": 0,
           "text": "Men"
         },
         {
-          "index": 40,
+          "index": 1,
           "text": "det"
         },
         {
-          "index": 41,
+          "index": 2,
           "text": "var"
         },
         {
-          "index": 42,
+          "index": 3,
           "text": "vanskelig"
         },
         {
-          "index": 43,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 44,
+          "index": 5,
           "text": "klatre"
         },
         {
-          "index": 45,
+          "index": 6,
           "text": "i"
         },
         {
-          "index": 46,
+          "index": 7,
           "text": "treet"
         },
         {
-          "index": 47,
+          "index": 8,
           "text": "med"
         },
         {
-          "index": 48,
+          "index": 9,
           "text": "krukka"
         },
         {
-          "index": 49,
+          "index": 10,
           "text": "som"
         },
         {
-          "index": 50,
+          "index": 11,
           "text": "slo"
         },
         {
-          "index": 51,
+          "index": 12,
           "text": "borti"
         },
         {
-          "index": 52,
+          "index": 13,
           "text": "knærne"
         },
         {
-          "index": 53,
+          "index": 14,
           "text": "hans"
         },
         {
-          "index": 54,
+          "index": 15,
           "text": "hele"
         },
         {
-          "index": 55,
+          "index": 16,
           "text": "tiden",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
+      "index": 8,
       "sourceText": "All the time Anansi's young son had been standing at the bottom of the tree watching. He said, \"Wouldn't it be easier to climb if you tied the pot to your back instead?\" Anansi tried tying the clay pot full of wisdom to his back, and it really was a lot easier.",
       "targetText": "Den lille sønnen til Anansi hadde stått og sett på ved foten av treet. «Hadde det ikke vært lettere å klatre med krukka på ryggen i stedet?» sa han. Anansi prøvde å binde fast leirkrukka full av visdom på ryggen. Og da ble det jo mye lettere.",
       "tokens": [
@@ -757,9 +792,9 @@
       ]
     },
     {
-      "index": 4,
-      "sourceText": "In no time he reached the top of the tree. But then he stopped and thought, \"I'm supposed to be the one with all the wisdom, and here my son was cleverer than me!\" Anansi was so angry about this that he threw the clay pot down out of the tree.",
-      "targetText": "Snart var han oppe i toppen av treet. Men så stusset han og tenkte: «Det var jo jeg som skulle ha all denne visdommen, men nå var sønnen min lurere enn meg!» Anansi ble så sint at han kastet krukka ned fra treet.",
+      "index": 9,
+      "sourceText": "In no time he reached the top of the tree.",
+      "targetText": "Snart var han oppe i toppen av treet.",
       "tokens": [
         {
           "index": 0,
@@ -793,158 +828,172 @@
           "index": 7,
           "text": "treet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "But then he stopped and thought, \"I'm supposed to be the one with all the wisdom, and here my son was cleverer than me!\"",
+      "targetText": "Men så stusset han og tenkte: «Det var jo jeg som skulle ha all denne visdommen, men nå var sønnen min lurere enn meg!»",
+      "tokens": [
         {
-          "index": 8,
+          "index": 0,
           "text": "Men"
         },
         {
-          "index": 9,
+          "index": 1,
           "text": "så"
         },
         {
-          "index": 10,
+          "index": 2,
           "text": "stusset"
         },
         {
-          "index": 11,
+          "index": 3,
           "text": "han"
         },
         {
-          "index": 12,
+          "index": 4,
           "text": "og"
         },
         {
-          "index": 13,
+          "index": 5,
           "text": "tenkte",
           "trailingPunct": ":"
         },
         {
-          "index": 14,
+          "index": 6,
           "text": "Det",
           "leadingPunct": "«"
         },
         {
-          "index": 15,
+          "index": 7,
           "text": "var"
         },
         {
-          "index": 16,
+          "index": 8,
           "text": "jo"
         },
         {
-          "index": 17,
+          "index": 9,
           "text": "jeg"
         },
         {
-          "index": 18,
+          "index": 10,
           "text": "som"
         },
         {
-          "index": 19,
+          "index": 11,
           "text": "skulle"
         },
         {
-          "index": 20,
+          "index": 12,
           "text": "ha"
         },
         {
-          "index": 21,
+          "index": 13,
           "text": "all"
         },
         {
-          "index": 22,
+          "index": 14,
           "text": "denne"
         },
         {
-          "index": 23,
+          "index": 15,
           "text": "visdommen",
           "trailingPunct": ","
         },
         {
-          "index": 24,
+          "index": 16,
           "text": "men"
         },
         {
-          "index": 25,
+          "index": 17,
           "text": "nå"
         },
         {
-          "index": 26,
+          "index": 18,
           "text": "var"
         },
         {
-          "index": 27,
+          "index": 19,
           "text": "sønnen"
         },
         {
-          "index": 28,
+          "index": 20,
           "text": "min"
         },
         {
-          "index": 29,
+          "index": 21,
           "text": "lurere"
         },
         {
-          "index": 30,
+          "index": 22,
           "text": "enn"
         },
         {
-          "index": 31,
+          "index": 23,
           "text": "meg",
           "trailingPunct": "!»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "Anansi was so angry about this that he threw the clay pot down out of the tree.",
+      "targetText": "Anansi ble så sint at han kastet krukka ned fra treet.",
+      "tokens": [
         {
-          "index": 32,
+          "index": 0,
           "text": "Anansi"
         },
         {
-          "index": 33,
+          "index": 1,
           "text": "ble"
         },
         {
-          "index": 34,
+          "index": 2,
           "text": "så"
         },
         {
-          "index": 35,
+          "index": 3,
           "text": "sint"
         },
         {
-          "index": 36,
+          "index": 4,
           "text": "at"
         },
         {
-          "index": 37,
+          "index": 5,
           "text": "han"
         },
         {
-          "index": 38,
+          "index": 6,
           "text": "kastet"
         },
         {
-          "index": 39,
+          "index": 7,
           "text": "krukka"
         },
         {
-          "index": 40,
+          "index": 8,
           "text": "ned"
         },
         {
-          "index": 41,
+          "index": 9,
           "text": "fra"
         },
         {
-          "index": 42,
+          "index": 10,
           "text": "treet",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "It smashed into pieces on the ground. The wisdom was free for everyone to share. And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do.",
-      "targetText": "Den gikk i tusen knas på bakken. Da ble det fritt for alle å dele visdommen. Og slik lærte folk å dyrke jorda, veve klær og lage redskaper av jern, og alle de andre tingene folk vet hvordan de skal lage.",
+      "index": 12,
+      "sourceText": "It smashed into pieces on the ground. The wisdom was free for everyone to share.",
+      "targetText": "Den gikk i tusen knas på bakken. Da ble det fritt for alle å dele visdommen.",
       "tokens": [
         {
           "index": 0,
@@ -1011,18 +1060,91 @@
           "index": 15,
           "text": "visdommen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do.",
+      "targetText": "Og slik lærte folk å dyrke jorda, veve klær og lage redskaper av jern, og alle de andre tingene folk vet hvordan de skal lage.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Og"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "slik"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "lærte"
+        },
+        {
+          "index": 3,
+          "text": "folk"
+        },
+        {
+          "index": 4,
+          "text": "å"
+        },
+        {
+          "index": 5,
+          "text": "dyrke"
+        },
+        {
+          "index": 6,
+          "text": "jorda",
+          "trailingPunct": ","
+        },
+        {
+          "index": 7,
+          "text": "veve"
+        },
+        {
+          "index": 8,
+          "text": "klær"
+        },
+        {
+          "index": 9,
+          "text": "og"
+        },
+        {
+          "index": 10,
+          "text": "lage"
+        },
+        {
+          "index": 11,
+          "text": "redskaper"
+        },
+        {
+          "index": 12,
+          "text": "av"
+        },
+        {
+          "index": 13,
+          "text": "jern",
+          "trailingPunct": ","
+        },
+        {
+          "index": 14,
+          "text": "og"
+        },
+        {
+          "index": 15,
+          "text": "alle"
+        },
+        {
+          "index": 16,
+          "text": "de"
+        },
+        {
+          "index": 17,
+          "text": "andre"
+        },
+        {
+          "index": 18,
+          "text": "tingene"
         },
         {
           "index": 19,
@@ -1030,88 +1152,22 @@
         },
         {
           "index": 20,
-          "text": "å"
-        },
-        {
-          "index": 21,
-          "text": "dyrke"
-        },
-        {
-          "index": 22,
-          "text": "jorda",
-          "trailingPunct": ","
-        },
-        {
-          "index": 23,
-          "text": "veve"
-        },
-        {
-          "index": 24,
-          "text": "klær"
-        },
-        {
-          "index": 25,
-          "text": "og"
-        },
-        {
-          "index": 26,
-          "text": "lage"
-        },
-        {
-          "index": 27,
-          "text": "redskaper"
-        },
-        {
-          "index": 28,
-          "text": "av"
-        },
-        {
-          "index": 29,
-          "text": "jern",
-          "trailingPunct": ","
-        },
-        {
-          "index": 30,
-          "text": "og"
-        },
-        {
-          "index": 31,
-          "text": "alle"
-        },
-        {
-          "index": 32,
-          "text": "de"
-        },
-        {
-          "index": 33,
-          "text": "andre"
-        },
-        {
-          "index": 34,
-          "text": "tingene"
-        },
-        {
-          "index": 35,
-          "text": "folk"
-        },
-        {
-          "index": 36,
           "text": "vet"
         },
         {
-          "index": 37,
+          "index": 21,
           "text": "hvordan"
         },
         {
-          "index": 38,
+          "index": 22,
           "text": "de"
         },
         {
-          "index": 39,
+          "index": 23,
           "text": "skal"
         },
         {
-          "index": 40,
+          "index": 24,
           "text": "lage",
           "trailingPunct": "."
         }

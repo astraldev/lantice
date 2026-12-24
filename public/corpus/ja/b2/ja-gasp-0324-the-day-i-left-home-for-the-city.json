@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "The small bus stop in my village was busy with people and overloaded buses. On the ground were even more things to load. Touts were shouting the names where their buses were going.",
-      "targetText": "僕の村にある小さなバス停は人でいっぱいでバスの上に荷物を積み始めていた。地面にはバスに乗せるための、もっとたくさんの荷物がある。客引きはバスの向かう町の名前を叫んでいる。",
+      "sourceText": "The small bus stop in my village was busy with people and overloaded buses. On the ground were even more things to load.",
+      "targetText": "僕の村にある小さなバス停は人でいっぱいでバスの上に荷物を積み始めていた。 地面にはバスに乗せるための、もっとたくさんの荷物がある。",
       "tokens": [
         {
           "index": 0,
@@ -164,60 +164,67 @@
           "index": 35,
           "text": "ある",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Touts were shouting the names where their buses were going.",
+      "targetText": "客引きはバスの向かう町の名前を叫んでいる。",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "客引き"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "バス"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "の"
         },
         {
-          "index": 40,
+          "index": 4,
           "text": "向かう"
         },
         {
-          "index": 41,
+          "index": 5,
           "text": "町"
         },
         {
-          "index": 42,
+          "index": 6,
           "text": "の"
         },
         {
-          "index": 43,
+          "index": 7,
           "text": "名前"
         },
         {
-          "index": 44,
+          "index": 8,
           "text": "を"
         },
         {
-          "index": 45,
+          "index": 9,
           "text": "叫"
         },
         {
-          "index": 46,
+          "index": 10,
           "text": "んで"
         },
         {
-          "index": 47,
+          "index": 11,
           "text": "いる",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "\"City! City! Going west!\" I heard a tout shouting. That was the bus I needed to catch.",
       "targetText": "「街！街！西行き！」僕は客引きが叫んでいるのを聞いた。あれは僕の乗らないといけないバスだった。",
       "tokens": [
@@ -342,7 +349,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "The city bus was almost full, but more people were still pushing to get on. Some packed their luggage under the bus. Others put theirs on the racks inside.",
       "targetText": "街行きのバスはもうすでに人で溢れていたが、さらに中へ入ろうとする人が押してくる。バスの下に荷物を詰め込んでいる人もいるし、車内の棚に詰め込む人もいる。",
       "tokens": [
@@ -537,9 +544,9 @@
       ]
     },
     {
-      "index": 3,
-      "sourceText": "New passengers clutched their tickets as they looked for somewhere to sit in the crowded bus. Women with young children made them comfortable for the long journey.",
-      "targetText": "新しい乗客は、混んでいる車内でどこか座れる席を探そうとチケットを握りしめていた。幼い子どもをつれた女のひと達は長旅に向けてくつろいでいた。",
+      "index": 4,
+      "sourceText": "New passengers clutched their tickets as they looked for somewhere to sit in the crowded bus.",
+      "targetText": "新しい乗客は、混んでいる車内でどこか座れる席を探そうとチケットを握りしめていた。",
       "tokens": [
         {
           "index": 0,
@@ -626,94 +633,101 @@
           "index": 20,
           "text": "た",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Women with young children made them comfortable for the long journey.",
+      "targetText": "幼い子どもをつれた女のひと達は長旅に向けてくつろいでいた。",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "幼い"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "子ども"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "を"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "つれ"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "た"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "女"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "の"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "ひと"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "達"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "は"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "長旅"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "に"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "向け"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "てく"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "つ"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "ろ"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "い"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "で"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "い"
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "た",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "I squeezed in next to a window. The person sitting next to me was holding tightly to a green plastic bag. He wore old sandals, a worn out coat, and he looked nervous.",
-      "targetText": "僕は窓際の席に座ることができた。僕の横に座っていた人は緑色のビニール袋を握りしめていた。彼は古びたサンダルと着古したコートを身につけており、とても不安そうだった。",
+      "index": 6,
+      "sourceText": "I squeezed in next to a window. The person sitting next to me was holding tightly to a green plastic bag.",
+      "targetText": "僕は窓際の席に座ることができた。 僕の横に座っていた人は緑色のビニール袋を握りしめていた。",
       "tokens": [
         {
           "index": 0,
@@ -836,81 +850,88 @@
           "index": 29,
           "text": "た",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "He wore old sandals, a worn out coat, and he looked nervous.",
+      "targetText": "彼は古びたサンダルと着古したコートを身につけており、とても不安そうだった。",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "彼"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "古び"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "た"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "サンダル"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "と"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "着古し"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "た"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "コート"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "を"
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "身"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "につけ"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "て"
         },
         {
-          "index": 43,
+          "index": 13,
           "text": "おり",
           "trailingPunct": "、"
         },
         {
-          "index": 44,
+          "index": 14,
           "text": "とても"
         },
         {
-          "index": 45,
+          "index": 15,
           "text": "不安"
         },
         {
-          "index": 46,
+          "index": 16,
           "text": "そうだった",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 5,
+      "index": 8,
       "sourceText": "I looked outside the bus and realised that I was leaving my village, the place where I had grown up. I was going to the big city.",
       "targetText": "僕は外を見て、僕の育った村を離れることを再確認した。僕は大きな街に行くのだ。",
       "tokens": [
@@ -1020,9 +1041,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The loading was completed and all passengers were seated. Hawkers still pushed their way into the bus to sell their goods to the passengers. Everyone was shouting the names of what was available for sale. The words sounded funny to me.",
-      "targetText": "荷物の詰め込みが終わり、乗客はみんな席についた。物売りはまだ乗客に商品を売ろうと中に押し入ってくる。みんな何を販売できるのかを叫んでいた。その言葉は僕には面白かった。",
+      "index": 9,
+      "sourceText": "The loading was completed and all passengers were seated. Hawkers still pushed their way into the bus to sell their goods to the passengers.",
+      "targetText": "荷物の詰め込みが終わり、乗客はみんな席についた。 物売りはまだ乗客に商品を売ろうと中に押し入ってくる。",
       "tokens": [
         {
           "index": 0,
@@ -1138,93 +1159,100 @@
           "index": 27,
           "text": "くる",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "Everyone was shouting the names of what was available for sale. The words sounded funny to me.",
+      "targetText": "みんな何を販売できるのかを叫んでいた。 その言葉は僕には面白かった。",
+      "tokens": [
         {
-          "index": 28,
+          "index": 0,
           "text": "みんな"
         },
         {
-          "index": 29,
+          "index": 1,
           "text": "何"
         },
         {
-          "index": 30,
+          "index": 2,
           "text": "を"
         },
         {
-          "index": 31,
+          "index": 3,
           "text": "販売"
         },
         {
-          "index": 32,
+          "index": 4,
           "text": "できる"
         },
         {
-          "index": 33,
+          "index": 5,
           "text": "の"
         },
         {
-          "index": 34,
+          "index": 6,
           "text": "か"
         },
         {
-          "index": 35,
+          "index": 7,
           "text": "を"
         },
         {
-          "index": 36,
+          "index": 8,
           "text": "叫"
         },
         {
-          "index": 37,
+          "index": 9,
           "text": "んで"
         },
         {
-          "index": 38,
+          "index": 10,
           "text": "い"
         },
         {
-          "index": 39,
+          "index": 11,
           "text": "た",
           "trailingPunct": "。"
         },
         {
-          "index": 40,
+          "index": 12,
           "text": "その"
         },
         {
-          "index": 41,
+          "index": 13,
           "text": "言葉"
         },
         {
-          "index": 42,
+          "index": 14,
           "text": "は"
         },
         {
-          "index": 43,
+          "index": 15,
           "text": "僕"
         },
         {
-          "index": 44,
+          "index": 16,
           "text": "に"
         },
         {
-          "index": 45,
+          "index": 17,
           "text": "は"
         },
         {
-          "index": 46,
+          "index": 18,
           "text": "面白"
         },
         {
-          "index": 47,
+          "index": 19,
           "text": "かった",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "sourceText": "A few passengers bought drinks, others bought small snacks and began to chew. Those who did not have any money, like me, just watched.",
       "targetText": "数人の乗客は飲み物を購入し、他の人は軽いおやつを買い、食べ始めた。僕のようにお金を持っていない人たちは、見ているだけだった。",
       "tokens": [
@@ -1392,7 +1420,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "sourceText": "These activities were interrupted by the hooting of the bus, a sign that we were ready to leave. The tout yelled at the hawkers to get out.",
       "targetText": "これらの活動はバスの間もなく出発することを知らせるブーという音に遮られた。客引きは物売りたちに出て行くように大声を出した。",
       "tokens": [
@@ -1533,9 +1561,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Hawkers pushed each other to make their way out of the bus. Some gave back change to the travellers. Others made last minute attempts to sell more items.",
-      "targetText": "物売りたちはバスから出るために押し合った。乗客に釣り銭を渡している人もいる。最後までもっと商品を売ろうとしている人もいる。",
+      "index": 13,
+      "sourceText": "Hawkers pushed each other to make their way out of the bus. Some gave back change to the travellers.",
+      "targetText": "物売りたちはバスから出るために押し合った。 乗客に釣り銭を渡している人もいる。",
       "tokens": [
         {
           "index": 0,
@@ -1618,60 +1646,67 @@
           "index": 19,
           "text": "いる",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "Others made last minute attempts to sell more items.",
+      "targetText": "最後までもっと商品を売ろうとしている人もいる。",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "最後"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "まで"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "もっと"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "商品"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "を"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "売"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "ろう"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "として"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "いる"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "人"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "も"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "いる",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 10,
+      "index": 15,
       "sourceText": "As the bus left the bus stop, I stared out of the window. I wondered if I would ever go back to my village again.",
       "targetText": "バスがバス停を出発したので、僕は窓の外を見た。僕はもうこの先村に帰ってくることがないかもしれない。と考えた。",
       "tokens": [
@@ -1818,7 +1853,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 16,
       "sourceText": "As the journey progressed, the inside of the bus got very hot. I closed my eyes hoping to sleep.",
       "targetText": "旅の道中、バスの中はとても暑かった。僕は目を閉じ、眠ろうとした。",
       "tokens": [
@@ -1905,7 +1940,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 17,
       "sourceText": "But my mind drifted back home. Will my mother be safe? Will my rabbits fetch any money? Will my brother remember to water my tree seedlings?",
       "targetText": "でも、僕は村のことを考えていた。お母さんは元気でいるだろうか。僕のうさぎは大きく育って、売れるだろうか。弟は僕の苗木に水をやることを覚えているだろうか。",
       "tokens": [
@@ -2102,7 +2137,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 18,
       "sourceText": "On the way, I memorised the name of the place where my uncle lived in the big city. I was still mumbling it when I fell asleep.",
       "targetText": "途中、僕は僕のおじさんが住んでいる大きな街の名前を思い出した。僕は眠りにつくまで、ボソボソと言い続けていた。",
       "tokens": [
@@ -2233,9 +2268,9 @@
       ]
     },
     {
-      "index": 14,
-      "sourceText": "Nine hours later, I woke up with loud banging and calling for passengers going back to my village. I grabbed my small bag and jumped out of the bus.",
-      "targetText": "9時間後、僕はバンバンという大きな音と、乗客に村へ戻ることを伝える呼びかけで目を覚ました。僕は小さなカバンを掴み、バスから飛び降りた。",
+      "index": 19,
+      "sourceText": "Nine hours later, I woke up with loud banging and calling for passengers going back to my village.",
+      "targetText": "9時間後、僕はバンバンという大きな音と、乗客に村へ戻ることを伝える呼びかけで目を覚ました。",
       "tokens": [
         {
           "index": 0,
@@ -2347,63 +2382,70 @@
           "index": 26,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sourceText": "I grabbed my small bag and jumped out of the bus.",
+      "targetText": "僕は小さなカバンを掴み、バスから飛び降りた。",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "僕"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "小さな"
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "カバン"
         },
         {
-          "index": 31,
+          "index": 4,
           "text": "を"
         },
         {
-          "index": 32,
+          "index": 5,
           "text": "掴み",
           "trailingPunct": "、"
         },
         {
-          "index": 33,
+          "index": 6,
           "text": "バス"
         },
         {
-          "index": 34,
+          "index": 7,
           "text": "から"
         },
         {
-          "index": 35,
+          "index": 8,
           "text": "飛"
         },
         {
-          "index": 36,
+          "index": 9,
           "text": "び"
         },
         {
-          "index": 37,
+          "index": 10,
           "text": "降り"
         },
         {
-          "index": 38,
+          "index": 11,
           "text": "た",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 15,
-      "sourceText": "The return bus was filling up quickly. Soon it would make its way back east. The most important thing for me now, was to start looking for my uncle's house.",
-      "targetText": "戻って行くバスはあっという間に人でいっぱいになった。もうすぐ東に向けて出発するのだろう。いま、僕にとって一番大事なことは、おじさんの家を探し始めることだ。",
+      "index": 21,
+      "sourceText": "The return bus was filling up quickly. Soon it would make its way back east.",
+      "targetText": "戻って行くバスはあっという間に人でいっぱいになった。 もうすぐ東に向けて出発するのだろう。",
       "tokens": [
         {
           "index": 0,
@@ -2490,75 +2532,82 @@
           "index": 20,
           "text": "ろう",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "The most important thing for me now, was to start looking for my uncle's house.",
+      "targetText": "いま、僕にとって一番大事なことは、おじさんの家を探し始めることだ。",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "いま",
           "trailingPunct": "、"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "僕"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "にとって"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "一番"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "大事"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "な"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "こと"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "おじさん"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "の"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "家"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "を"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "探"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "し"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "始める"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "こと"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "だ",
           "trailingPunct": "。"
         }

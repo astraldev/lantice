@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "After work, Tim stands outside the quaint corner bakery. Inside, it smells of warm bread and sweet cinnamon, a scent that awakens the senses.",
-      "targetText": "Tim steht nach der Arbeit vor der kleinen Bäckerei an der Ecke. Drinnen riecht es nach warmem Brot und süßem Zimt, ein Duft, der die Sinne weckt.",
+      "sourceText": "After work, Tim stands outside the quaint corner bakery.",
+      "targetText": "Tim steht nach der Arbeit vor der kleinen Bäckerei an der Ecke.",
       "tokens": [
         {
           "index": 0,
@@ -67,74 +67,81 @@
           "index": 11,
           "text": "Ecke",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Inside, it smells of warm bread and sweet cinnamon, a scent that awakens the senses.",
+      "targetText": "Drinnen riecht es nach warmem Brot und süßem Zimt, ein Duft, der die Sinne weckt.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Drinnen"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "riecht"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "es"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "nach"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "warmem"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "Brot"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "und"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "süßem"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "Zimt",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "ein"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "Duft",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "der"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "die"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "Sinne"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "weckt",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "The assistant smiles and asks with a friendly \"Guten Tag\" if he wants his usual two rolls.",
       "targetText": "Die Verkäuferin lächelt und fragt mit einem freundlichen „Guten Tag“, ob er wie immer zwei Brötchen möchte.",
       "tokens": [
@@ -214,7 +221,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "Tim nods, points at a dark rye loaf, and slowly says, \"Another half loaf, please.\"",
       "targetText": "Tim nickt, zeigt auf ein dunkles Roggenbrot und sagt langsam: „Noch ein halbes, bitte.“",
       "tokens": [
@@ -283,7 +290,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "He pays by card and puts the bag in his backpack.",
       "targetText": "Er zahlt mit Karte und steckt die Tüte in seinen Rucksack.",
       "tokens": [
@@ -336,7 +343,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "Outside the door, Tim deliberately smells the warm crust once more.",
       "targetText": "Vor der Tür riecht Tim noch einmal bewusst an der warmen Kruste.",
       "tokens": [
@@ -394,7 +401,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "The saleswoman waves to him and wishes him a pleasant evening.",
       "targetText": "Die Verkäuferin winkt ihm zu und wünscht ihm einen schönen Abend.",
       "tokens": [
@@ -447,7 +454,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "Outside, a pigeon nearly flutters against his shoe, but he chuckles softly and heads home, where the kitchen soon smells of fresh bread.",
       "targetText": "Draußen flattert eine Taube fast gegen seinen Schuh, aber er lacht leise und geht nach Hause, wo die Küche bald nach frischem Brot duftet.",
       "tokens": [

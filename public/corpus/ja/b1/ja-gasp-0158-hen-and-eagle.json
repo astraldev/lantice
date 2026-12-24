@@ -430,8 +430,8 @@
     },
     {
       "index": 2,
-      "sourceText": "After a good night's sleep, Hen had a brilliant idea. She began collecting the fallen feathers from all their bird friends. \"Let's sew them together on top of our own feathers,\" she said. \"Perhaps that will make it easier to travel.\"",
-      "targetText": "一晩明けて、メンドリは素晴らしい考えを思いつきました。彼女は他の鳥の抜け落ちた羽を集め始めて、こう言ったのです。「抜け落ちた羽を自分の羽に縫い付けましょう。そうすれば、きっと食べ物探しがたやすくなるでしょう。」",
+      "sourceText": "After a good night's sleep, Hen had a brilliant idea. She began collecting the fallen feathers from all their bird friends.",
+      "targetText": "一晩明けて、メンドリは素晴らしい考えを思いつきました。 彼女は他の鳥の抜け落ちた羽を集め始めて、こう言ったのです。",
       "tokens": [
         {
           "index": 0,
@@ -556,131 +556,138 @@
           "index": 29,
           "text": "です",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "\"Let's sew them together on top of our own feathers,\" she said. \"Perhaps that will make it easier to travel.\"",
+      "targetText": "「抜け落ちた羽を自分の羽に縫い付けましょう。 そうすれば、きっと食べ物探しがたやすくなるでしょう。」",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "抜",
           "leadingPunct": "「"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "け"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "落ち"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "た"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "羽"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "を"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "自分"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "の"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "羽"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "に"
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "縫い"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "付け"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "ま"
         },
         {
-          "index": 43,
+          "index": 13,
           "text": "しょう",
           "trailingPunct": "。"
         },
         {
-          "index": 44,
+          "index": 14,
           "text": "そう"
         },
         {
-          "index": 45,
+          "index": 15,
           "text": "す"
         },
         {
-          "index": 46,
+          "index": 16,
           "text": "れ"
         },
         {
-          "index": 47,
+          "index": 17,
           "text": "ば",
           "trailingPunct": "、"
         },
         {
-          "index": 48,
+          "index": 18,
           "text": "きっと"
         },
         {
-          "index": 49,
+          "index": 19,
           "text": "食べ物"
         },
         {
-          "index": 50,
+          "index": 20,
           "text": "探"
         },
         {
-          "index": 51,
+          "index": 21,
           "text": "し"
         },
         {
-          "index": 52,
+          "index": 22,
           "text": "が"
         },
         {
-          "index": 53,
+          "index": 23,
           "text": "た"
         },
         {
-          "index": 54,
+          "index": 24,
           "text": "や"
         },
         {
-          "index": 55,
+          "index": 25,
           "text": "すく"
         },
         {
-          "index": 56,
+          "index": 26,
           "text": "なる"
         },
         {
-          "index": 57,
+          "index": 27,
           "text": "で"
         },
         {
-          "index": 58,
+          "index": 28,
           "text": "しょう",
           "trailingPunct": "。」"
         }
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "Eagle was the only one in the village with a needle, so she started sewing first. She made herself a pair of beautiful wings and flew high above Hen. Hen borrowed the needle but she soon got tired of sewing. She left the needle on the cupboard and went into the kitchen to prepare food for her children.",
       "targetText": "ワシはその集落で唯一針を持っておりましたので、初めに縫うことになりました。ワシは美しい一対の翼を自身に飾り付けると、空高く飛んでいきました。メンドリは針を借りたもののすぐ縫うのに飽きてしまいましたので、戸棚に針を置き、雛達に食べ物を用意するために台所へと向かいました。",
       "tokens": [
@@ -1014,7 +1021,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "But the other birds had seen Eagle flying away. They asked Hen to lend them the needle to make wings for themselves too. Soon there were birds flying all over the sky.",
       "targetText": "一方他の鳥達はワシが飛んでいるのを見て、メンドリに「ワシと同じく翼をこしらえたいから、針を貸して欲しい」と頼みました。ほどなくして、空の至る所が飛んでいる鳥たちでいっぱいになりました。",
       "tokens": [
@@ -1252,9 +1259,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "When the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it. When they got tired of the game, they left the needle in the sand.",
-      "targetText": "さて、最後の鳥が借りた針を返しにいくと、メンドリはそこにいませんでした。そこで、メンドリの雛達は針で遊び始めました。遊びに飽きると針を砂地のどこかに置いていってしまいました。",
+      "index": 6,
+      "sourceText": "When the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it.",
+      "targetText": "さて、最後の鳥が借りた針を返しにいくと、メンドリはそこにいませんでした。 そこで、メンドリの雛達は針で遊び始めました。",
       "tokens": [
         {
           "index": 0,
@@ -1408,80 +1415,87 @@
           "index": 36,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "When they got tired of the game, they left the needle in the sand.",
+      "targetText": "遊びに飽きると針を砂地のどこかに置いていってしまいました。",
+      "tokens": [
         {
-          "index": 37,
+          "index": 0,
           "text": "遊び"
         },
         {
-          "index": 38,
+          "index": 1,
           "text": "に"
         },
         {
-          "index": 39,
+          "index": 2,
           "text": "飽きる"
         },
         {
-          "index": 40,
+          "index": 3,
           "text": "と"
         },
         {
-          "index": 41,
+          "index": 4,
           "text": "針"
         },
         {
-          "index": 42,
+          "index": 5,
           "text": "を"
         },
         {
-          "index": 43,
+          "index": 6,
           "text": "砂地"
         },
         {
-          "index": 44,
+          "index": 7,
           "text": "の"
         },
         {
-          "index": 45,
+          "index": 8,
           "text": "どこか"
         },
         {
-          "index": 46,
+          "index": 9,
           "text": "に"
         },
         {
-          "index": 47,
+          "index": 10,
           "text": "置"
         },
         {
-          "index": 48,
+          "index": 11,
           "text": "い"
         },
         {
-          "index": 49,
+          "index": 12,
           "text": "てい"
         },
         {
-          "index": 50,
+          "index": 13,
           "text": "って"
         },
         {
-          "index": 51,
+          "index": 14,
           "text": "しま"
         },
         {
-          "index": 52,
+          "index": 15,
           "text": "いま"
         },
         {
-          "index": 53,
+          "index": 16,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 6,
+      "index": 8,
       "sourceText": "Later that afternoon, Eagle returned. She asked for the needle to fix some feathers that had loosened on her journey. Hen looked on the cupboard. She looked in the kitchen. She looked in the yard. But the needle was nowhere to be found.",
       "targetText": "その日の午後、ワシは戻るなりメンドリに、「食べ物探しで緩んでしまった羽を直したいから、針を使いたい」と言いました。メンドリは戸棚を、台所を、そして庭を探しましたが、針はどこにも見当たりませんでした。",
       "tokens": [
@@ -1730,9 +1744,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "\"Just give me a day,\" Hen begged Eagle. \"Then you can fix your wing and fly away to get food again.\" \"Just one more day,\" said Eagle. \"If you can't find the needle, you'll have to give me one of your chicks as payment.\"",
-      "targetText": "メンドリはワシに「一日時間をください。そうすれば翼を直し、また食べ物探しに飛ぶことができるようになりますから」とお願いをしました。「一日だけだ。針が見つからなかったら、その代わりにおまえの雛のうちの一匹をいただくからな」とワシは答えました。",
+      "index": 9,
+      "sourceText": "\"Just give me a day,\" Hen begged Eagle. \"Then you can fix your wing and fly away to get food again.\" \"Just one more day,\" said Eagle.",
+      "targetText": "メンドリはワシに「一日時間をください。 そうすれば翼を直し、また食べ物探しに飛ぶことができるようになりますから」とお願いをしました。 「一日だけだ。",
       "tokens": [
         {
           "index": 0,
@@ -1900,118 +1914,125 @@
           "index": 39,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "\"If you can't find the needle, you'll have to give me one of your chicks as payment.\"",
+      "targetText": "針が見つからなかったら、その代わりにおまえの雛のうちの一匹をいただくからな」とワシは答えました。",
+      "tokens": [
         {
-          "index": 40,
+          "index": 0,
           "text": "針"
         },
         {
-          "index": 41,
+          "index": 1,
           "text": "が"
         },
         {
-          "index": 42,
+          "index": 2,
           "text": "見"
         },
         {
-          "index": 43,
+          "index": 3,
           "text": "つ"
         },
         {
-          "index": 44,
+          "index": 4,
           "text": "から"
         },
         {
-          "index": 45,
+          "index": 5,
           "text": "なかったら",
           "trailingPunct": "、"
         },
         {
-          "index": 46,
+          "index": 6,
           "text": "その"
         },
         {
-          "index": 47,
+          "index": 7,
           "text": "代わり"
         },
         {
-          "index": 48,
+          "index": 8,
           "text": "に"
         },
         {
-          "index": 49,
+          "index": 9,
           "text": "おまえ"
         },
         {
-          "index": 50,
+          "index": 10,
           "text": "の"
         },
         {
-          "index": 51,
+          "index": 11,
           "text": "雛"
         },
         {
-          "index": 52,
+          "index": 12,
           "text": "の"
         },
         {
-          "index": 53,
+          "index": 13,
           "text": "うち"
         },
         {
-          "index": 54,
+          "index": 14,
           "text": "の"
         },
         {
-          "index": 55,
+          "index": 15,
           "text": "一匹"
         },
         {
-          "index": 56,
+          "index": 16,
           "text": "を"
         },
         {
-          "index": 57,
+          "index": 17,
           "text": "いただく"
         },
         {
-          "index": 58,
+          "index": 18,
           "text": "から"
         },
         {
-          "index": 59,
+          "index": 19,
           "text": "な",
           "trailingPunct": "」"
         },
         {
-          "index": 60,
+          "index": 20,
           "text": "と"
         },
         {
-          "index": 61,
+          "index": 21,
           "text": "ワシ"
         },
         {
-          "index": 62,
+          "index": 22,
           "text": "は"
         },
         {
-          "index": 63,
+          "index": 23,
           "text": "答え"
         },
         {
-          "index": 64,
+          "index": 24,
           "text": "ま"
         },
         {
-          "index": 65,
+          "index": 25,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 8,
+      "index": 11,
       "sourceText": "When Eagle came the next day, she found Hen scratching in the sand, but no needle. So Eagle flew down very fast and caught one of the chicks. She carried it away. Forever after that, whenever Eagle appears, she finds Hen scratching in the sand for the needle.",
       "targetText": "次の日ワシがメンドリの所に行くと、メンドリは砂を掻いていましたが、針は見つからなかったようでした。そこでワシは素早く下降し、雛を一匹わしづかむと、持ち去っていってしまいました。それからというもの、ワシが現れる度に、針を見つけるため砂を掻いているメンドリを見かけるようになったということです。",
       "tokens": [
@@ -2367,7 +2388,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 12,
       "sourceText": "As the shadow of Eagle's wing falls on the ground, Hen warns her chicks. \"Get out of the bare and dry land.\" And they respond: \"We are not fools. We will run.\"",
       "targetText": "ワシの翼の影が地に映るたびに、メンドリは雛たちに「さあ、隠れるところのない荒野を抜けるのよ！」と用心させるようになりました。そして雛達はこう答えるのです。「ぼくたちだって間抜けじゃないんだ。走っていくよ。」",
       "tokens": [

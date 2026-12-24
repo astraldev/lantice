@@ -304,8 +304,8 @@
     },
     {
       "index": 3,
-      "sourceText": "When they were nearly home, Nozibele put her hand to her neck. She had forgotten her necklace! \"Please come back with me!\" she begged her friends. But her friends said it was too late.",
-      "targetText": "村の近くまで来たところで、ノジベレが首元に手を当てました。ノジベレはネックレスを忘れてきてしまったのです。「お願い、一緒に戻って！」と彼女は二人に頼みました。しかし二人はもう時間がおそすぎると言いました。",
+      "sourceText": "When they were nearly home, Nozibele put her hand to her neck. She had forgotten her necklace! \"Please come back with me!\"",
+      "targetText": "村の近くまで来たところで、ノジベレが首元に手を当てました。 ノジベレはネックレスを忘れてきてしまったのです。 「お願い、一緒に戻って！」",
       "tokens": [
         {
           "index": 0,
@@ -448,97 +448,104 @@
           "index": 33,
           "text": "って",
           "trailingPunct": "！」"
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "she begged her friends. But her friends said it was too late.",
+      "targetText": "と彼女は二人に頼みました。 しかし二人はもう時間がおそすぎると言いました。",
+      "tokens": [
         {
-          "index": 34,
+          "index": 0,
           "text": "と"
         },
         {
-          "index": 35,
+          "index": 1,
           "text": "彼女"
         },
         {
-          "index": 36,
+          "index": 2,
           "text": "は"
         },
         {
-          "index": 37,
+          "index": 3,
           "text": "二人"
         },
         {
-          "index": 38,
+          "index": 4,
           "text": "に"
         },
         {
-          "index": 39,
+          "index": 5,
           "text": "頼み"
         },
         {
-          "index": 40,
+          "index": 6,
           "text": "ま"
         },
         {
-          "index": 41,
+          "index": 7,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 42,
+          "index": 8,
           "text": "しかし"
         },
         {
-          "index": 43,
+          "index": 9,
           "text": "二人"
         },
         {
-          "index": 44,
+          "index": 10,
           "text": "は"
         },
         {
-          "index": 45,
+          "index": 11,
           "text": "もう"
         },
         {
-          "index": 46,
+          "index": 12,
           "text": "時間"
         },
         {
-          "index": 47,
+          "index": 13,
           "text": "が"
         },
         {
-          "index": 48,
+          "index": 14,
           "text": "お"
         },
         {
-          "index": 49,
+          "index": 15,
           "text": "そ"
         },
         {
-          "index": 50,
+          "index": 16,
           "text": "すぎる"
         },
         {
-          "index": 51,
+          "index": 17,
           "text": "と"
         },
         {
-          "index": 52,
+          "index": 18,
           "text": "言"
         },
         {
-          "index": 53,
+          "index": 19,
           "text": "いま"
         },
         {
-          "index": 54,
+          "index": 20,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "So Nozibele went back to the river alone. She found her necklace and hurried home. But she got lost in the dark.",
       "targetText": "ノジベレは一人で川に戻ることにしました。ノジベレはネックレスを見つけると村に急ぎました。しかし、彼女は夜道で迷ってしまったのです。",
       "tokens": [
@@ -677,7 +684,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "In the distance she saw light coming from a hut. She hurried towards it and knocked at the door.",
       "targetText": "遠くに小屋の光が見えました。ノジベレは急いでそこへ向かい、扉をたたきました。",
       "tokens": [
@@ -775,9 +782,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "To her surprise, a dog opened the door and said, \"What do you want?\" \"I'm lost and I need a place to sleep,\" said Nozibele. \"Come in, or I'll bite you!\" said the dog. So Nozibele went in.",
-      "targetText": "驚いたことに、犬が扉を開けて、「何がほしいんだい？」と言いました。「迷ってしまったので寝る場所がほしいのです」と彼女が答えると、犬は「入りなさい。入らないとかみつくよ！」と言いました。",
+      "index": 7,
+      "sourceText": "To her surprise, a dog opened the door and said, \"What do you want?\" \"I'm lost and I need a place to sleep,\" said Nozibele.",
+      "targetText": "驚いたことに、犬が扉を開けて、「何がほしいんだい？」 と言いました。",
       "tokens": [
         {
           "index": 0,
@@ -863,142 +870,149 @@
           "index": 19,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "\"Come in, or I'll bite you!\" said the dog. So Nozibele went in.",
+      "targetText": "「迷ってしまったので寝る場所がほしいのです」と彼女が答えると、犬は「入りなさい。 入らないとかみつくよ！」 と言いました。",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "迷",
           "leadingPunct": "「"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "って"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "し"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "まった"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "ので"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "寝る"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "場所"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "が"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "ほしい"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "の"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "です",
           "trailingPunct": "」"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "と"
         },
         {
-          "index": 32,
+          "index": 12,
           "text": "彼女"
         },
         {
-          "index": 33,
+          "index": 13,
           "text": "が"
         },
         {
-          "index": 34,
+          "index": 14,
           "text": "答える"
         },
         {
-          "index": 35,
+          "index": 15,
           "text": "と",
           "trailingPunct": "、"
         },
         {
-          "index": 36,
+          "index": 16,
           "text": "犬"
         },
         {
-          "index": 37,
+          "index": 17,
           "text": "は"
         },
         {
-          "index": 38,
+          "index": 18,
           "text": "入り",
           "leadingPunct": "「"
         },
         {
-          "index": 39,
+          "index": 19,
           "text": "な"
         },
         {
-          "index": 40,
+          "index": 20,
           "text": "さい",
           "trailingPunct": "。"
         },
         {
-          "index": 41,
+          "index": 21,
           "text": "入"
         },
         {
-          "index": 42,
+          "index": 22,
           "text": "ら"
         },
         {
-          "index": 43,
+          "index": 23,
           "text": "ない"
         },
         {
-          "index": 44,
+          "index": 24,
           "text": "と"
         },
         {
-          "index": 45,
+          "index": 25,
           "text": "かみつく"
         },
         {
-          "index": 46,
+          "index": 26,
           "text": "よ",
           "trailingPunct": "！」"
         },
         {
-          "index": 47,
+          "index": 27,
           "text": "と"
         },
         {
-          "index": 48,
+          "index": 28,
           "text": "言"
         },
         {
-          "index": 49,
+          "index": 29,
           "text": "いま"
         },
         {
-          "index": 50,
+          "index": 30,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 7,
+      "index": 9,
       "sourceText": "Then the dog said, \"Cook for me!\" \"But I've never cooked for a dog before,\" she answered. \"Cook, or I'll bite you!\" said the dog. So Nozibele cooked some food for the dog.",
       "targetText": "中に入ると、犬が「何か作ってくれ」といいましたが、ノジベレは「犬にごはんを作ったことなんかないわよ」とこたえました。すると犬は「作らないとかみつくよ！」というので、ノジベレはごはんを作りました。",
       "tokens": [
@@ -1220,7 +1234,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 10,
       "sourceText": "Then the dog said, \"Make the bed for me!\" Nozibele answered, \"I've never made a bed for a dog.\" \"Make the bed, or I'll bite you!\" the dog said. So Nozibele made the bed.",
       "targetText": "そして、犬は「おれのベッドを整えろ」と言いました。ノジベレが「犬のベッドを整えたことなんかないわ」と答えると、「やらないとかみつくよ！」というので、ノジベレははベッドを整えました。",
       "tokens": [
@@ -1422,7 +1436,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 11,
       "sourceText": "Every day she had to cook and sweep and wash for the dog. Then one day the dog said, \"Nozibele, today I have to visit some friends. Sweep the house, cook the food and wash my things before I come back.\"",
       "targetText": "ノジベレは毎日犬のために料理やそうじ、せんたくをしました。そして、ある日犬がこう言いました。「今日は友達のところに行かなきゃいけないんだ。帰ってくる前にそうじやせんたくをして、何か作っておくんだよ。」",
       "tokens": [
@@ -1681,7 +1695,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 12,
       "sourceText": "As soon as the dog had gone, Nozibele took three hairs from her head. She put one hair under the bed, one behind the door, and one in the kraal. Then she ran home as fast as she could.",
       "targetText": "犬が出て行ってすぐに、彼女は自分のかみの毛を三本抜きました。一本をベッドの下に、一本を扉の後ろに、もう一本を囲いの中に置くと、できるだけ速く村へ向かって走りました。",
       "tokens": [
@@ -1902,7 +1916,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 13,
       "sourceText": "When the dog came back, he looked for Nozibele. \"Nozibele, where are you?\" he shouted. \"I'm here, under the bed,\" said the first hair. \"I'm here, behind the door,\" said the second hair. \"I'm here, in the kraal,\" said the third hair.",
       "targetText": "犬は家に戻るとノジベレを探しました。「ノジベレ、どこにいるんだい！」と叫びました。すると、「ベッドの下にいるよ」と一本目のかみの毛が言いました。二本目が「扉の後ろにいるよ」と、三本目が「囲いの中にいるよ」と言いました。",
       "tokens": [
@@ -2176,7 +2190,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 14,
       "sourceText": "Then the dog knew that Nozibele had tricked him. So he ran and ran all the way to the village. But Nozibele's brothers were waiting there with big sticks. The dog turned and ran away and has never been seen since.",
       "targetText": "それから、犬はノジベレが自分をだましたことに気がつきました。犬は村に向かって走り続けましたが、村ではノジベレの兄弟が大きな棒を持って待っていました。犬はふり返って走りさっていき、それ以来現れることはありませんでした。",
       "tokens": [

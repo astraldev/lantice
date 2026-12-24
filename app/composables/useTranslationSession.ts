@@ -3,8 +3,9 @@ import { computed, reactive, ref, shallowRef, toValue } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 import type { AlignedSentence } from '~~/shared/types/corpus'
 import { doesCharMatch } from '~~/shared/utils/diacritics'
-import { formatWordKey } from '~~/shared/utils/word-key'
+import { formatWordKey, readSourceKey } from '~~/shared/utils/word-key'
 
+import { AnswerRoute } from '~/utils/practice/answer-route'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
 interface TranslationSessionOptions {
@@ -29,6 +30,8 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   const wordIndex = ref(0)
   const currentInput = ref('')
   const skippedKeys = ref<string[]>([])
+  /** Words of the active sentence after an alternative was typed, or none for its own words. */
+  const typedRoute = shallowRef<AnswerRoute>()
 
   const correctChars = ref(0)
   const totalTypedChars = ref(0)
@@ -38,19 +41,28 @@ export function useTranslationSession(options: TranslationSessionOptions) {
 
   const sentences = computed(() => toValue(options.sentences))
   const activeSentence = computed(() => sentences.value[sentenceIndex.value])
+
+  /** Words to type in the active sentence, with any alternative already chosen in place. */
+  const activeRoute = computed(
+    () => typedRoute.value ?? AnswerRoute.of(activeSentence.value?.tokens ?? []),
+  )
+  const activeTokens = computed(() => activeRoute.value.words)
   const activeToken = computed(() =>
-    isCompleted.value ? undefined : activeSentence.value?.tokens[wordIndex.value],
+    isCompleted.value ? undefined : activeRoute.value.at(wordIndex.value),
   )
-  const isWordComplete = computed(
-    () => currentInput.value.length === activeToken.value?.text.length,
+
+  const reading = computed(() =>
+    activeToken.value
+      ? activeRoute.value.read(wordIndex.value, currentInput.value)
+      : undefined,
   )
-  const isLastWord = computed(
-    () =>
-      sentenceIndex.value === sentences.value.length - 1 &&
-      wordIndex.value === (activeSentence.value?.tokens.length ?? 0) - 1,
-  )
+  /** The story's own position, which an alternative does not move. */
+  const resumeWordIndex = computed(() => activeToken.value?.index ?? wordIndex.value)
+
+  const activeSpelling = computed(() => reading.value?.spelling ?? '')
+  const isWordComplete = computed(() => reading.value?.completed !== undefined)
   const skippedWords = computed(() => {
-    const keys = new Set(skippedKeys.value)
+    const keys = new Set(skippedKeys.value.map(readSourceKey))
     return sentences.value.flatMap((sentence) =>
       sentence.tokens
         .map((token) => ({
@@ -64,20 +76,24 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   })
 
   function advance() {
+    const alternative = reading.value?.completed?.alternative
+    if (alternative) {
+      typedRoute.value = activeRoute.value.take(wordIndex.value, alternative)
+    }
     currentInput.value = ''
-    if (isLastWord.value) {
-      isCompleted.value = true
-    } else if (wordIndex.value + 1 < (activeSentence.value?.tokens.length ?? 0)) {
+    if (wordIndex.value + 1 < activeRoute.value.length) {
       wordIndex.value += 1
-    } else {
+    } else if (sentenceIndex.value + 1 < sentences.value.length) {
       sentenceIndex.value += 1
       wordIndex.value = 0
+      typedRoute.value = undefined
+    } else {
+      isCompleted.value = true
     }
   }
 
   function typeChar(char: string) {
-    const token = activeToken.value
-    if (!token) {
+    if (!activeToken.value) {
       return
     }
     if (char === ' ') {
@@ -86,20 +102,26 @@ export function useTranslationSession(options: TranslationSessionOptions) {
       }
       return
     }
-    const expected = token.text[currentInput.value.length]
-    if (!expected) {
+    const nextLetters = (reading.value?.open ?? [])
+      .map((candidate) => candidate.text[currentInput.value.length])
+      .filter((letter) => letter !== undefined)
+    if (nextLetters.length === 0) {
       return
     }
 
     totalTypedChars.value += 1
     const strictAccents = toValue(options.strictAccents) ?? false
-    if (!doesCharMatch({ typed: char, expected, strictAccents })) {
+    const expected = nextLetters.find((letter) =>
+      doesCharMatch({ typed: char, expected: letter, strictAccents }),
+    )
+    if (!expected) {
       typoFlash.start()
       return
     }
     correctChars.value += 1
     currentInput.value += expected
-    if (isWordComplete.value && isLastWord.value) {
+    const isLastSentence = sentenceIndex.value === sentences.value.length - 1
+    if (isLastSentence && reading.value?.endsSentence) {
       advance()
     }
   }
@@ -110,7 +132,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
 
   /** Fill in the next letter. */
   function peek() {
-    currentInput.value += activeToken.value?.text[currentInput.value.length] ?? ''
+    currentInput.value += activeSpelling.value[currentInput.value.length] ?? ''
   }
 
   /** Give up on the word. The letters left count as missed, which lowers accuracy. */
@@ -119,8 +141,9 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     if (!token) {
       return
     }
-    totalTypedChars.value += token.text.length - currentInput.value.length
-    skippedKeys.value = [...skippedKeys.value, formatWordKey(sentenceIndex.value, token.index)]
+    totalTypedChars.value += activeSpelling.value.length - currentInput.value.length
+    skippedKeys.value = [...skippedKeys.value, formatWordKey(sentenceIndex.value, token.key)]
+    currentInput.value = ''
     advance()
   }
 
@@ -133,6 +156,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     sentenceIndex.value = source?.sentenceIndex ?? 0
     wordIndex.value = source?.wordIndex ?? 0
     skippedKeys.value = source?.skippedKeys ?? []
+    typedRoute.value = undefined
     correctChars.value = source?.correctChars ?? 0
     totalTypedChars.value = source?.totalTypedChars ?? 0
     currentInput.value = ''
@@ -149,7 +173,9 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     skippedWords,
     correctChars,
     totalTypedChars,
-    activeSentence,
+    activeTokens,
+    activeSpelling,
+    resumeWordIndex,
     isWordComplete,
     isCompleted,
     hasTypoFlash: typoFlash.isPending,

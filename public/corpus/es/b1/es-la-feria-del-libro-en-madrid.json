@@ -322,8 +322,8 @@
     },
     {
       "index": 3,
-      "sourceText": "In the next tent, an author was writing dedications. Isa confessed that if the pacing falls apart too late, she leaves the book unfinished.",
-      "targetText": "En la siguiente carpa, una autora escribía dedicatorias. Isa le confesó que, si el ritmo se rompe demasiado tarde, deja el libro sin terminar.",
+      "sourceText": "In the next tent, an author was writing dedications.",
+      "targetText": "En la siguiente carpa, una autora escribía dedicatorias.",
       "tokens": [
         {
           "index": 0,
@@ -360,79 +360,86 @@
           "text": "dedicatorias",
           "trailingPunct": ".",
           "gloss": "dedications"
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Isa confessed that if the pacing falls apart too late, she leaves the book unfinished.",
+      "targetText": "Isa le confesó que, si el ritmo se rompe demasiado tarde, deja el libro sin terminar.",
+      "tokens": [
         {
-          "index": 8,
+          "index": 0,
           "text": "Isa"
         },
         {
-          "index": 9,
+          "index": 1,
           "text": "le"
         },
         {
-          "index": 10,
+          "index": 2,
           "text": "confesó"
         },
         {
-          "index": 11,
+          "index": 3,
           "text": "que",
           "trailingPunct": ","
         },
         {
-          "index": 12,
+          "index": 4,
           "text": "si"
         },
         {
-          "index": 13,
+          "index": 5,
           "text": "el"
         },
         {
-          "index": 14,
+          "index": 6,
           "text": "ritmo",
           "gloss": "narrative pacing"
         },
         {
-          "index": 15,
+          "index": 7,
           "text": "se"
         },
         {
-          "index": 16,
+          "index": 8,
           "text": "rompe"
         },
         {
-          "index": 17,
+          "index": 9,
           "text": "demasiado"
         },
         {
-          "index": 18,
+          "index": 10,
           "text": "tarde",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 11,
           "text": "deja"
         },
         {
-          "index": 20,
+          "index": 12,
           "text": "el"
         },
         {
-          "index": 21,
+          "index": 13,
           "text": "libro"
         },
         {
-          "index": 22,
+          "index": 14,
           "text": "sin"
         },
         {
-          "index": 23,
+          "index": 15,
           "text": "terminar",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "The author smiled, wrote a dedication for Isa, and read it aloud before handing the novel back to her.",
       "targetText": "La autora sonrió, escribió una dedicatoria para Isa y la leyó en voz alta antes de devolverle la novela.",
       "tokens": [
@@ -517,7 +524,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "Isa put the novel and the essay in a reusable bag and decided to call her sister before dinner to tell her about the encounter.",
       "targetText": "Isa guardó la novela y el ensayo en una bolsa reutilizable y decidió llamar a su hermana antes de cenar para contarle el encuentro.",
       "tokens": [
@@ -622,7 +629,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "That night, she opened the signed novel and read the first chapter without checking the time.",
       "targetText": "Esa noche abrió la novela firmada y leyó el primer capítulo sin mirar la hora.",
       "tokens": [

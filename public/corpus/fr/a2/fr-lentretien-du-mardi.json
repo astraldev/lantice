@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Yanis arrives ten minutes early, as the email emphasized the importance of punctuality. He exchanges firm handshakes, then sits down with his folder neatly closed.",
-      "targetText": "Yanis arrive dix minutes avant l'heure, car le courriel insistait sur l'importance de la ponctualité. Il serre deux mains fermes, puis s'assoit avec son dossier soigneusement fermé.",
+      "sourceText": "Yanis arrives ten minutes early, as the email emphasized the importance of punctuality.",
+      "targetText": "Yanis arrive dix minutes avant l'heure, car le courriel insistait sur l'importance de la ponctualité.",
       "tokens": [
         {
           "index": 0,
@@ -82,62 +82,69 @@
           "text": "ponctualité",
           "trailingPunct": ".",
           "gloss": "punctuality"
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "He exchanges firm handshakes, then sits down with his folder neatly closed.",
+      "targetText": "Il serre deux mains fermes, puis s'assoit avec son dossier soigneusement fermé.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Il"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "serre"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "deux"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "mains"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "fermes",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "puis"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "assoit",
           "leadingPunct": "s'"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "avec"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "son"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "dossier"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "soigneusement"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "fermé",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "The manager welcomes Yanis and the project team, then displays a shared calendar on a large screen.",
       "targetText": "La responsable accueille Yanis et l'équipe projet, puis affiche un calendrier partagé sur un grand écran.",
       "tokens": [
@@ -211,7 +218,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "She asks how Yanis manages his work when multiple deadlines fall in the same week.",
       "targetText": "Elle demande comment Yanis gère son travail lorsque plusieurs délais tombent la même semaine.",
       "tokens": [
@@ -276,7 +283,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "He calmly explains that he writes down three priorities each morning and updates the shared board at noon.",
       "targetText": "Il explique calmement qu'il écrit trois priorités chaque matin et met à jour le tableau partagé à midi.",
       "tokens": [
@@ -358,7 +365,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "After twenty minutes, they continue discussing possible training, then stand to say goodbye.",
       "targetText": "Après vingt minutes, ils discutent encore des formations possibles, puis se lèvent pour se dire au revoir.",
       "tokens": [
@@ -436,7 +443,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "Yanis descends the stairs, thinking about the thank-you email he will send that evening, highlighting his availability for a second interview.",
       "targetText": "Yanis descend les escaliers, pensant au mail de remerciement qu'il enverra le soir même, soulignant sa disponibilité pour un second entretien.",
       "tokens": [

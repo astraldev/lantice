@@ -28,9 +28,10 @@ const pageTransition: TransitionProps = {
     const parts = [...page.children].flatMap((part) =>
       part.hasAttribute('data-stagger') ? [...part.children] : part,
     )
+    // A part with its own entrance starts hidden, so the end values cannot be read from it.
     animate(parts, {
-      opacity: { from: 0 },
-      y: { from: 18 },
+      opacity: { from: 0, to: 1 },
+      y: { from: 18, to: 0 },
       duration: 420,
       delay: stagger(55),
       ease: 'out(3)',

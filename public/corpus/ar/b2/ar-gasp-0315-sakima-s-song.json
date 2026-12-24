@@ -183,8 +183,8 @@
     },
     {
       "index": 2,
-      "sourceText": "Sakima did many things that other six year old boys did not do. For example, he could sit with older members of the village and discuss important matters.",
-      "targetText": "فعل سكيما أشياء عديدة لا يستطيع صبيان في عمر الست سنوات أن يقوموا بها. كان مثلا يجالس كبار القوم في قريته ويناقش معهم قضايا هامة.",
+      "sourceText": "Sakima did many things that other six year old boys did not do.",
+      "targetText": "فعل سكيما أشياء عديدة لا يستطيع صبيان في عمر الست سنوات أن يقوموا بها.",
       "tokens": [
         {
           "index": 0,
@@ -242,56 +242,63 @@
           "index": 13,
           "text": "بها",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "For example, he could sit with older members of the village and discuss important matters.",
+      "targetText": "كان مثلا يجالس كبار القوم في قريته ويناقش معهم قضايا هامة.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "كان"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "مثلا"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "يجالس"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "كبار"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "القوم"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "في"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "قريته"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "ويناقش"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "معهم"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "قضايا"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "هامة",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "The parents of Sakima worked at the rich man's house. They left home early in the morning and returned late in the evening. Sakima was left with his little sister.",
       "targetText": "كان والدا سكيما يعملان في منزل الرجل الثري وكانا يغادران كوخهما باكراً في الصباح ويرجعان في وقت متأخر من المساء. وكان سكيما يمكث في المنزل مع أخته.",
       "tokens": [
@@ -408,7 +415,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "Sakima loved to sing songs. One day his mother asked him, \"Where do you learn these songs from, Sakima?\"",
       "targetText": "كان سكيما مولعاً بالغناء، فسألته أمه يوما: \"من أين حفظت هذه الأغاني يا سكيما؟\"",
       "tokens": [
@@ -475,7 +482,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "Sakima answered, \"They just come, mother. I hear them in my head and then I sing.\"",
       "targetText": "أجاب سكيما: \"إنها تأتي هكذا يا أمي، أسمعها في رأسي فأغنيها\".",
       "tokens": [
@@ -530,7 +537,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "Sakima liked to sing for his little sister, especially, if she felt hungry. His sister would listen to him singing his favourite song. She would sway to the soothing tune.",
       "targetText": "كان سكيما يحب أن يغني لأخته، خاصة إذا ما شعرت بالجوع. فكانت تصغي إلى أغنيته المفضلة وتتمايل مع اللحن المهدئ اللطيف.",
       "tokens": [
@@ -624,7 +631,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 8,
       "sourceText": "\"Can you sing it again and again, Sakima,\" his sister would beg him. Sakima would accept and sing it over and over again.",
       "targetText": "وكانت أخت سكيما تتوسل إليه: \"هلا أعدت الغناء من جديد، يا سكيما؟\". وكان سكيما يلبي طلب أخته فيعيد الغناء مرات.",
       "tokens": [
@@ -716,7 +723,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 9,
       "sourceText": "One evening when his parents returned home, they were very quiet. Sakima knew that there was something wrong.",
       "targetText": "وفي إحدى الأمسيات، رجع والدا سكيما إلى المنزل ولزما الصمت على غير العادة. عرف سكيما أن هناك شيئاً ما يقلقهما.",
       "tokens": [
@@ -806,7 +813,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 10,
       "sourceText": "\"What is wrong, mother, father?\" Sakima asked. Sakima learned that the rich man's son was missing. The man was very sad and lonely.",
       "targetText": "سأل سكيما: \"أمي، أبي، ما خطبكما؟\" أخبره والداه أن ابن الرجل الثري قد اختفى وأن والده يشعر بالوحدة وبالحزن الشديد.",
       "tokens": [
@@ -899,7 +906,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 11,
       "sourceText": "\"I can sing for him. He might be happy again,\" Sakima told his parents. But his parents dismissed him. \"He is very rich. You are only a blind boy. Do you think your song will help him?\"",
       "targetText": "قال سكيما لوالديه: \"أنا أستطيع أن أغني له... قد يفرح من جديد\". لكن والداه نهراه: \"إنه غني جداً، وأنت لا تعدو أن تكون صبياً أعمى. هل تظن أن أغنيتك سوف تساعده؟\".",
       "tokens": [
@@ -1039,7 +1046,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 12,
       "sourceText": "However, Sakima did not give up. His little sister supported him. She said, \"Sakima's songs soothe me when I am hungry. They will soothe the rich man too.\"",
       "targetText": "لكن سكيما لم ييأس، وكانت شقيقه الصغيرة تدعمه قائلة: \"إن أغاني سكيما تريحني عندما أكون جائعة. وهي سوف تريح الرجل الثري أيضا\".",
       "tokens": [
@@ -1139,7 +1146,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 13,
       "sourceText": "The following day, Sakima asked his little sister to lead him to the rich man's house.",
       "targetText": "وفي اليوم الموالي، طلب سكيما من شقيقته أن تقوده إلى منزل الرجل الثري.",
       "tokens": [
@@ -1200,7 +1207,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 14,
       "sourceText": "He stood below one big window and began to sing his favourite song. Slowly, the head of the rich man began to show through the big window.",
       "targetText": "وقف سكيما تحت نافذة كبيرة وبدأ ينشد أغنيته المفضلة. وشيئا فشيئا، بدأ الرجل الثري يطل برأسه من خلال النافذة الكبيرة.",
       "tokens": [
@@ -1290,7 +1297,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 15,
       "sourceText": "The workers stopped what they were doing. They listened to Sakima's beautiful song. But one man said, \"Nobody has been able to console the boss. Does this blind boy think he will console him?\"",
       "targetText": "توقف العمال عن العمل وأخذوا يستمعون لأغنية سكيما الرائعة. لكن أحدهم قال: \"لا أحد استطاع مواساة صاحب الضيعة إلى حد الآن. فهل يعتقد هذا الصبي الأعمى أنه قادر على مواساته؟\".",
       "tokens": [
@@ -1422,7 +1429,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 16,
       "sourceText": "Sakima finished singing his song and turned to leave. But the rich man rushed out and said, \"Please sing again.\"",
       "targetText": "أنهى سكيما الغناء واستدار مغادراً، لكن الرجل الثري خرج مسرعا وقال مخاطبا سكيما: \"أرجوك، غنِّ لي من جديد\".",
       "tokens": [
@@ -1506,7 +1513,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 17,
       "sourceText": "At that very moment, two men came carrying someone on a stretcher. They had found the rich man's son beaten up and left on the side of the road.",
       "targetText": "وفي تلك اللحظة بالذات، أقبل رجلان يحملان شخصا على محفة. إنه ابن الرجل الثري. لقد وجداه ملقا على حافة الطريق بعد أن أُشْبِعَ ضرباً.",
       "tokens": [
@@ -1613,7 +1620,7 @@
       ]
     },
     {
-      "index": 17,
+      "index": 18,
       "sourceText": "The rich man was so happy to see his son again. He rewarded Sakima for consoling him. He took his son and Sakima to hospital so Sakima could regain his sight.",
       "targetText": "فرح الرجل الثري كثيراً لرؤية ابنه من جديد وكافأ سكيما لمواساته له، فأخذه مع ابنه إلى المستشفى وقرر أن يساعده على استرجاع بصره.",
       "tokens": [

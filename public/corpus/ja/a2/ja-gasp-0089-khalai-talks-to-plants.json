@@ -970,8 +970,8 @@
     },
     {
       "index": 7,
-      "sourceText": "\"The oranges are still green,\" sighs Khalai. \"I will see you tomorrow orange tree,\" says Khalai. \"Perhaps then you will have a ripe orange for me!\"",
-      "targetText": "「オレンジの実はまだ青いわ」と、カライはため息をつきます。「また明日ね、オレンジの木さん」とカライは言います。「多分その時には私のために熟したオレンジを用意してくれるわよね！」",
+      "sourceText": "\"The oranges are still green,\" sighs Khalai. \"I will see you tomorrow orange tree,\" says Khalai.",
+      "targetText": "「オレンジの実はまだ青いわ」と、カライはため息をつきます。 「また明日ね、オレンジの木さん」とカライは言います。",
       "tokens": [
         {
           "index": 0,
@@ -1084,74 +1084,81 @@
           "index": 25,
           "text": "ます",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "\"Perhaps then you will have a ripe orange for me!\"",
+      "targetText": "「多分その時には私のために熟したオレンジを用意してくれるわよね！」",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "多分",
           "leadingPunct": "「"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "その"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "時には"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "私"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "の"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "ため"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "に"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "熟"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "した"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "オレンジ"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "を"
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "用意"
         },
         {
-          "index": 38,
+          "index": 12,
           "text": "し"
         },
         {
-          "index": 39,
+          "index": 13,
           "text": "て"
         },
         {
-          "index": 40,
+          "index": 14,
           "text": "くれる"
         },
         {
-          "index": 41,
+          "index": 15,
           "text": "わ"
         },
         {
-          "index": 42,
+          "index": 16,
           "text": "よね",
           "trailingPunct": "！」"
         }

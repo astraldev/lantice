@@ -1612,8 +1612,8 @@
     },
     {
       "index": 7,
-      "sourceText": "One day several weeks later Gingile again heard the honey call of Ngede. He remembered the delicious honey, and eagerly followed the bird once again. After leading Gingile along the edge of the forest, Ngede stopped to rest in a great umbrella thorn. \"Ahh,\" thought Gingile. \"The hive must be in this tree.\" He quickly made his small fire and began to climb, the smoking branch in his teeth. Ngede sat and watched.",
-      "targetText": "وفي يوم من الأيام، وبعد بضعة أسابيع من ذلك اللقاء، سمع جنجيل صوت نجيد يبشر من جديد بوجود العسل. تذكر جنجيل طعم العسل اللذيذ وبدأ يتبع العصفور من جديد وبكل شغف. وبعد أن قاد العصفور جنجيل على طول حافة الغابة توقف ليستريح تحت شجرة كبيرة مظللة ذات أشواكٍ. فكر جنجيل: \"أه... لا بد أن تكون خلية النحل في تلك الشجرة\". أسرع جنجيل بإشعال نار صغيرة وبدأ يتسلق الشجرة وعود الدخان بين أسنانه. في الأثناء كان نجيد قابعا يراقب عن كثب ما كان يحدث.",
+      "sourceText": "One day several weeks later Gingile again heard the honey call of Ngede.",
+      "targetText": "وفي يوم من الأيام، وبعد بضعة أسابيع من ذلك اللقاء، سمع جنجيل صوت نجيد يبشر من جديد بوجود العسل.",
       "tokens": [
         {
           "index": 0,
@@ -1693,275 +1693,303 @@
           "index": 18,
           "text": "العسل",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "He remembered the delicious honey, and eagerly followed the bird once again.",
+      "targetText": "تذكر جنجيل طعم العسل اللذيذ وبدأ يتبع العصفور من جديد وبكل شغف.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "تذكر"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "جنجيل"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "طعم"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "العسل"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "اللذيذ"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "وبدأ"
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "يتبع"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "العصفور"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "من"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "جديد"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "وبكل"
         },
         {
-          "index": 30,
+          "index": 11,
           "text": "شغف",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "After leading Gingile along the edge of the forest, Ngede stopped to rest in a great umbrella thorn. \"Ahh,\" thought Gingile.",
+      "targetText": "وبعد أن قاد العصفور جنجيل على طول حافة الغابة توقف ليستريح تحت شجرة كبيرة مظللة ذات أشواكٍ. فكر جنجيل: \"أه...",
+      "tokens": [
         {
-          "index": 31,
+          "index": 0,
           "text": "وبعد"
         },
         {
-          "index": 32,
+          "index": 1,
           "text": "أن"
         },
         {
-          "index": 33,
+          "index": 2,
           "text": "قاد"
         },
         {
-          "index": 34,
+          "index": 3,
           "text": "العصفور"
         },
         {
-          "index": 35,
+          "index": 4,
           "text": "جنجيل"
         },
         {
-          "index": 36,
+          "index": 5,
           "text": "على"
         },
         {
-          "index": 37,
+          "index": 6,
           "text": "طول"
         },
         {
-          "index": 38,
+          "index": 7,
           "text": "حافة"
         },
         {
-          "index": 39,
+          "index": 8,
           "text": "الغابة"
         },
         {
-          "index": 40,
+          "index": 9,
           "text": "توقف"
         },
         {
-          "index": 41,
+          "index": 10,
           "text": "ليستريح"
         },
         {
-          "index": 42,
+          "index": 11,
           "text": "تحت"
         },
         {
-          "index": 43,
+          "index": 12,
           "text": "شجرة"
         },
         {
-          "index": 44,
+          "index": 13,
           "text": "كبيرة"
         },
         {
-          "index": 45,
+          "index": 14,
           "text": "مظللة"
         },
         {
-          "index": 46,
+          "index": 15,
           "text": "ذات"
         },
         {
-          "index": 47,
+          "index": 16,
           "text": "أشواك",
           "trailingPunct": "."
         },
         {
-          "index": 48,
+          "index": 17,
           "text": "فكر"
         },
         {
-          "index": 49,
+          "index": 18,
           "text": "جنجيل",
           "trailingPunct": ":"
         },
         {
-          "index": 50,
+          "index": 19,
           "text": "أه",
           "leadingPunct": "\"",
           "trailingPunct": "..."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "\"The hive must be in this tree.\" He quickly made his small fire and began to climb, the smoking branch in his teeth.",
+      "targetText": "لا بد أن تكون خلية النحل في تلك الشجرة\". أسرع جنجيل بإشعال نار صغيرة وبدأ يتسلق الشجرة وعود الدخان بين أسنانه.",
+      "tokens": [
         {
-          "index": 51,
+          "index": 0,
           "text": "لا"
         },
         {
-          "index": 52,
+          "index": 1,
           "text": "بد"
         },
         {
-          "index": 53,
+          "index": 2,
           "text": "أن"
         },
         {
-          "index": 54,
+          "index": 3,
           "text": "تكون"
         },
         {
-          "index": 55,
+          "index": 4,
           "text": "خلية"
         },
         {
-          "index": 56,
+          "index": 5,
           "text": "النحل"
         },
         {
-          "index": 57,
+          "index": 6,
           "text": "في"
         },
         {
-          "index": 58,
+          "index": 7,
           "text": "تلك"
         },
         {
-          "index": 59,
+          "index": 8,
           "text": "الشجرة",
           "trailingPunct": "\"."
         },
         {
-          "index": 60,
+          "index": 9,
           "text": "أسرع"
         },
         {
-          "index": 61,
+          "index": 10,
           "text": "جنجيل"
         },
         {
-          "index": 62,
+          "index": 11,
           "text": "بإشعال"
         },
         {
-          "index": 63,
+          "index": 12,
           "text": "نار"
         },
         {
-          "index": 64,
+          "index": 13,
           "text": "صغيرة"
         },
         {
-          "index": 65,
+          "index": 14,
           "text": "وبدأ"
         },
         {
-          "index": 66,
+          "index": 15,
           "text": "يتسلق"
         },
         {
-          "index": 67,
+          "index": 16,
           "text": "الشجرة"
         },
         {
-          "index": 68,
+          "index": 17,
           "text": "وعود"
         },
         {
-          "index": 69,
+          "index": 18,
           "text": "الدخان"
         },
         {
-          "index": 70,
+          "index": 19,
           "text": "بين"
         },
         {
-          "index": 71,
+          "index": 20,
           "text": "أسنانه",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "Ngede sat and watched.",
+      "targetText": "في الأثناء كان نجيد قابعا يراقب عن كثب ما كان يحدث.",
+      "tokens": [
         {
-          "index": 72,
+          "index": 0,
           "text": "في"
         },
         {
-          "index": 73,
+          "index": 1,
           "text": "الأثناء"
         },
         {
-          "index": 74,
+          "index": 2,
           "text": "كان"
         },
         {
-          "index": 75,
+          "index": 3,
           "text": "نجيد"
         },
         {
-          "index": 76,
+          "index": 4,
           "text": "قابعا"
         },
         {
-          "index": 77,
+          "index": 5,
           "text": "يراقب"
         },
         {
-          "index": 78,
+          "index": 6,
           "text": "عن"
         },
         {
-          "index": 79,
+          "index": 7,
           "text": "كثب"
         },
         {
-          "index": 80,
+          "index": 8,
           "text": "ما"
         },
         {
-          "index": 81,
+          "index": 9,
           "text": "كان"
         },
         {
-          "index": 82,
+          "index": 10,
           "text": "يحدث",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "sourceText": "Gingile climbed, wondering why he didn't hear the usual buzzing. \"Perhaps the hive is deep in the tree,\" he thought to himself. He pulled himself up another branch. But instead of the hive, he was staring into the face of a leopard! Leopard was very angry at having her sleep so rudely interrupted. She narrowed her eyes, opened her mouth to reveal her very large and very sharp teeth.",
       "targetText": "تسلق جنجيل الشجرة مستغرباً من عدم سماع طنين النحل الذي تعود سماعه. وقال مخاطبا نفسه: \"قد تكون الخلية في عمق الشجرة.\" ثم واصل تسلق أغصان الشجرة، لكن حدث ما لم يحسب جنجيل حسابه، وعوض أن يجد خلية النحل، وجد نفسه محدقا في وجه نمرة كانت مغتاظة بعد أن وقع قطع نومها بكل تعسف. أغمضت النمرة عينيها وفتحت فمها وكشرت عن أنيابها الضخمة الحادة.",
       "tokens": [
@@ -2229,7 +2257,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 13,
       "sourceText": "Before Leopard could take a swipe at Gingile, he rushed down the tree. In his hurry he missed a branch, and landed with a heavy thud on the ground twisting his ankle. He hobbled off as fast as he could. Luckily for him, Leopard was still too sleepy to chase him. Ngede, the Honeyguide, had his revenge. And Gingile learned his lesson.",
       "targetText": "وقبل أن تنقض عليه النمرة، أسرع جنجيل بالنزول من أعلى الشجرة، لكنه أخفق في مسك غصن من أغصان الشجرة وسقط مدوياً على الأرض فالتوى كاحله عند السقوط. واصل جنيجيل طريقه يعرج، بالسرعة التي يخولها له كاحله الملتوي. ولحسن حظه أن النمرة كانت لازالت تحت تأثير النعاس فلم تلحق به. انتقم نجيد، دليل المناحل، لنفسه ولقن جنجيل درسا لن ينساه.",
       "tokens": [
@@ -2481,9 +2509,9 @@
       ]
     },
     {
-      "index": 10,
-      "sourceText": "And so, when the children of Gingile hear the story of Ngede they have respect for the little bird. Whenever they harvest honey, they make sure to leave the biggest part of the comb for Honeyguide!",
-      "targetText": "وهكذا، كلما سمع أبناء جنجيل قصة نجيد إلا واحترموا هذا العصفور الصغير. كما كانوا كلما ذهبوا لجمع العسل إلا وأصروا على أن يتركوا له أكبر قطعة من الشهد.",
+      "index": 14,
+      "sourceText": "And so, when the children of Gingile hear the story of Ngede they have respect for the little bird.",
+      "targetText": "وهكذا، كلما سمع أبناء جنجيل قصة نجيد إلا واحترموا هذا العصفور الصغير.",
       "tokens": [
         {
           "index": 0,
@@ -2534,69 +2562,76 @@
           "index": 11,
           "text": "الصغير",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "Whenever they harvest honey, they make sure to leave the biggest part of the comb for Honeyguide!",
+      "targetText": "كما كانوا كلما ذهبوا لجمع العسل إلا وأصروا على أن يتركوا له أكبر قطعة من الشهد.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "كما"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "كانوا"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "كلما"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "ذهبوا"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "لجمع"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "العسل"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "إلا"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "وأصروا"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "على"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "أن"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "يتركوا"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "له"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "أكبر"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "قطعة"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "من"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "الشهد",
           "trailingPunct": "."
         }

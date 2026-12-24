@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Deep in the Black Forest, where the firs stand so dense that even in high summer only half-light reaches the ground, lies a village that seemed to have forgotten time. The houses were made of dark wood, the shutters painted blue, and once a year the inhabitants celebrated the \"Festival of Silent Lights.\"",
-      "targetText": "Tief im Schwarzwald, dort wo die Tannen so dicht stehen, dass selbst im Hochsommer nur halbes Licht den Boden erreicht, liegt ein Dorf, das die Zeit vergessen zu haben schien. Die Häuser waren aus dunklem Holz, die Fensterläden blau gestrichen, und einmal im Jahr feierten die Bewohner das „Fest der stillen Lichter.“",
+      "sourceText": "Deep in the Black Forest, where the firs stand so dense that even in high summer only half-light reaches the ground, lies a village that seemed to have forgotten time.",
+      "targetText": "Tief im Schwarzwald, dort wo die Tannen so dicht stehen, dass selbst im Hochsommer nur halbes Licht den Boden erreicht, liegt ein Dorf, das die Zeit vergessen zu haben schien.",
       "tokens": [
         {
           "index": 0,
@@ -143,104 +143,111 @@
           "index": 29,
           "text": "schien",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The houses were made of dark wood, the shutters painted blue, and once a year the inhabitants celebrated the \"Festival of Silent Lights.\"",
+      "targetText": "Die Häuser waren aus dunklem Holz, die Fensterläden blau gestrichen, und einmal im Jahr feierten die Bewohner das „Fest der stillen Lichter.“",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "Häuser"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "waren"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "aus"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "dunklem"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "Holz",
           "trailingPunct": ","
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "die"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "Fensterläden"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "blau"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "gestrichen",
           "trailingPunct": ","
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "und"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "einmal"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "im"
         },
         {
-          "index": 43,
+          "index": 13,
           "text": "Jahr"
         },
         {
-          "index": 44,
+          "index": 14,
           "text": "feierten"
         },
         {
-          "index": 45,
+          "index": 15,
           "text": "die"
         },
         {
-          "index": 46,
+          "index": 16,
           "text": "Bewohner"
         },
         {
-          "index": 47,
+          "index": 17,
           "text": "das"
         },
         {
-          "index": 48,
+          "index": 18,
           "text": "Fest",
           "leadingPunct": "„",
           "gloss": "festival, celebration"
         },
         {
-          "index": 49,
+          "index": 19,
           "text": "der"
         },
         {
-          "index": 50,
+          "index": 20,
           "text": "stillen"
         },
         {
-          "index": 51,
+          "index": 21,
           "text": "Lichter",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "Dr. Albrecht, a historian from Freiburg, had come across the festival while researching the region's church records. The date was unusual — November 17, no saint's day, no traditional holiday. So he had traveled there to get to the bottom of the mystery.",
       "targetText": "Dr. Albrecht, ein Historiker aus Freiburg, war auf das Fest gestoßen, als er in den Kirchenbüchern der Region forschte. Das Datum war ungewöhnlich — der 17. November, kein Heiligenfest, kein traditioneller Feiertag. Also war er angereist, um dem Geheimnis auf den Grund zu gehen.",
       "tokens": [
@@ -432,7 +439,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "In the village inn \"Zum wilden Eber\" he met the oldest inhabitant of the village: Mrs. Mösle, a woman over ninety who sat at the same table every evening and watched the young guests. Dr. Albrecht sat down with her and ordered two glasses of kirsch.",
       "targetText": "Im Dorfgasthof „Zum wilden Eber“ traf er die älteste Bewohnerin des Ortes: Frau Mösle, eine Frau von über neunzig Jahren, die jeden Abend am selben Tisch saß und den jungen Gästen zusah. Dr. Albrecht setzte sich zu ihr und bestellte zwei Gläser Kirschwasser.",
       "tokens": [
@@ -619,7 +626,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "\"So you want to know why we light the candles,\" said Mrs. Mösle without looking at him. \"People tell each other it's a harvest festival. But that's only half the truth, isn't it?\" Dr. Albrecht was silent and waited.",
       "targetText": "„Sie wollen also wissen, warum wir Lichter anzünden“, sagte Frau Mösle, ohne ihn anzusehen. „Die Leute erzählen sich, es sei ein Erntedankfest. Aber das ist nur die halbe Wahrheit, nicht wahr?“ Dr. Albrecht schwieg und wartete.",
       "tokens": [
@@ -783,9 +790,9 @@
       ]
     },
     {
-      "index": 4,
-      "sourceText": "She took a sip of kirsch and began to tell. \"Two hundred years ago, in the cold November, something happened that people don't talk about. An avalanche back then buried the old path through the valley — not by snow, but by rocks. An entire farm collapsed. Seven people died. But the mayor back then — his name was Mösle, like mine — forbade talking about it. He feared people would leave the village.\"",
-      "targetText": "Sie trank einen Schluck Kirschwasser und begann zu erzählen. „Vor zweihundert Jahren, im kalten November, geschah etwas, worüber man nicht spricht. Eine Lawine verschüttete damals den alten Weg durchs Tal — nicht durch Schnee, sondern durch Steine. Ein ganzer Hof stürzte ein. Sieben Menschen starben. Aber der Bürgermeister damals — er hieß Mösle, wie ich — verbot, darüber zu reden. Er fürchtete, die Leute würden das Dorf verlassen.",
+      "index": 5,
+      "sourceText": "She took a sip of kirsch and began to tell.",
+      "targetText": "Sie trank einen Schluck Kirschwasser und begann zu erzählen.",
       "tokens": [
         {
           "index": 0,
@@ -823,252 +830,280 @@
           "index": 8,
           "text": "erzählen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "\"Two hundred years ago, in the cold November, something happened that people don't talk about.",
+      "targetText": "„Vor zweihundert Jahren, im kalten November, geschah etwas, worüber man nicht spricht.",
+      "tokens": [
         {
-          "index": 9,
+          "index": 0,
           "text": "Vor",
           "leadingPunct": "„"
         },
         {
-          "index": 10,
+          "index": 1,
           "text": "zweihundert"
         },
         {
-          "index": 11,
+          "index": 2,
           "text": "Jahren",
           "trailingPunct": ","
         },
         {
-          "index": 12,
+          "index": 3,
           "text": "im"
         },
         {
-          "index": 13,
+          "index": 4,
           "text": "kalten"
         },
         {
-          "index": 14,
+          "index": 5,
           "text": "November",
           "trailingPunct": ","
         },
         {
-          "index": 15,
+          "index": 6,
           "text": "geschah"
         },
         {
-          "index": 16,
+          "index": 7,
           "text": "etwas",
           "trailingPunct": ","
         },
         {
-          "index": 17,
+          "index": 8,
           "text": "worüber"
         },
         {
-          "index": 18,
+          "index": 9,
           "text": "man"
         },
         {
-          "index": 19,
+          "index": 10,
           "text": "nicht"
         },
         {
-          "index": 20,
+          "index": 11,
           "text": "spricht",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "An avalanche back then buried the old path through the valley — not by snow, but by rocks. An entire farm collapsed.",
+      "targetText": "Eine Lawine verschüttete damals den alten Weg durchs Tal — nicht durch Schnee, sondern durch Steine. Ein ganzer Hof stürzte ein.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Eine"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "Lawine"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "verschüttete"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "damals"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "den"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "alten"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "Weg"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "durchs"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "Tal",
           "trailingPunct": " —"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "nicht"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "durch"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "Schnee",
           "trailingPunct": ","
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "sondern"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "durch"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "Steine",
           "trailingPunct": "."
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "Ein"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "ganzer"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "Hof"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "stürzte"
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "ein",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "Seven people died. But the mayor back then — his name was Mösle, like mine — forbade talking about it.",
+      "targetText": "Sieben Menschen starben. Aber der Bürgermeister damals — er hieß Mösle, wie ich — verbot, darüber zu reden.",
+      "tokens": [
         {
-          "index": 41,
+          "index": 0,
           "text": "Sieben"
         },
         {
-          "index": 42,
+          "index": 1,
           "text": "Menschen"
         },
         {
-          "index": 43,
+          "index": 2,
           "text": "starben",
           "trailingPunct": "."
         },
         {
-          "index": 44,
+          "index": 3,
           "text": "Aber"
         },
         {
-          "index": 45,
+          "index": 4,
           "text": "der"
         },
         {
-          "index": 46,
+          "index": 5,
           "text": "Bürgermeister"
         },
         {
-          "index": 47,
+          "index": 6,
           "text": "damals",
           "trailingPunct": " —"
         },
         {
-          "index": 48,
+          "index": 7,
           "text": "er"
         },
         {
-          "index": 49,
+          "index": 8,
           "text": "hieß"
         },
         {
-          "index": 50,
+          "index": 9,
           "text": "Mösle",
           "trailingPunct": ","
         },
         {
-          "index": 51,
+          "index": 10,
           "text": "wie"
         },
         {
-          "index": 52,
+          "index": 11,
           "text": "ich",
           "trailingPunct": " —"
         },
         {
-          "index": 53,
+          "index": 12,
           "text": "verbot",
           "trailingPunct": ","
         },
         {
-          "index": 54,
+          "index": 13,
           "text": "darüber"
         },
         {
-          "index": 55,
+          "index": 14,
           "text": "zu"
         },
         {
-          "index": 56,
+          "index": 15,
           "text": "reden",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "He feared people would leave the village.\"",
+      "targetText": "Er fürchtete, die Leute würden das Dorf verlassen.",
+      "tokens": [
         {
-          "index": 57,
+          "index": 0,
           "text": "Er"
         },
         {
-          "index": 58,
+          "index": 1,
           "text": "fürchtete",
           "trailingPunct": ","
         },
         {
-          "index": 59,
+          "index": 2,
           "text": "die"
         },
         {
-          "index": 60,
+          "index": 3,
           "text": "Leute"
         },
         {
-          "index": 61,
+          "index": 4,
           "text": "würden"
         },
         {
-          "index": 62,
+          "index": 5,
           "text": "das"
         },
         {
-          "index": 63,
+          "index": 6,
           "text": "Dorf"
         },
         {
-          "index": 64,
+          "index": 7,
           "text": "verlassen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
+      "index": 10,
       "sourceText": "Mrs. Mösle paused. \"So he invented the festival. Light candles to comfort the souls, he said. But really — the festival was introduced so that no one would ask why the path was blocked and the farm had disappeared.\"",
       "targetText": "Frau Mösle machte eine Pause. „Also erfand er das Fest. Lichter anzünden, um die Seelen zu trösten, sagte er. Aber wirklich — das Fest wurde eingeführt, damit niemand fragt, warum der Weg gesperrt und der Hof verschwunden war.“",
       "tokens": [
@@ -1235,7 +1270,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 11,
       "sourceText": "Dr. Albrecht was stunned. The festival, which now attracted tourists from all over Germany, was a cover-up tactic? An invention to conceal a catastrophe? \"Does anyone else know?\" he asked quietly.",
       "targetText": "Dr. Albrecht war fassungslos. Das Fest, das inzwischen Touristen aus ganz Deutschland anzog, war eine Verschleierungstaktik? Eine Erfindung, um eine Katastrophe zu vertuschen? „Weiß das sonst jemand?“, fragte er leise.",
       "tokens": [
@@ -1373,9 +1408,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "\"My grandfather told me, and I haven't passed it on to anyone. But now I'm the last one. When I die, the truth dies with me. Or you tell it further. But consider: if the people learn that their beautiful festival is a lie, the village will break apart.\"",
-      "targetText": "„Mein Großvater hat es mir erzählt, und ich hab's niemandem weitergegeben. Aber jetzt bin ich die Letzte. Wenn ich sterbe, stirbt die Wahrheit mit mir. Oder Sie erzählen sie weiter. Aber bedenken Sie: Wenn die Leute erfahren, dass ihr schönes Fest eine Lüge ist, wird das Dorf zerbrechen.“",
+      "index": 12,
+      "sourceText": "\"My grandfather told me, and I haven't passed it on to anyone. But now I'm the last one.",
+      "targetText": "„Mein Großvater hat es mir erzählt, und ich hab's niemandem weitergegeben. Aber jetzt bin ich die Letzte.",
       "tokens": [
         {
           "index": 0,
@@ -1448,146 +1483,160 @@
           "index": 16,
           "text": "Letzte",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "When I die, the truth dies with me. Or you tell it further.",
+      "targetText": "Wenn ich sterbe, stirbt die Wahrheit mit mir. Oder Sie erzählen sie weiter.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Wenn"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "ich"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "sterbe",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "stirbt"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "die"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "Wahrheit",
           "gloss": "truth"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "mit"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "mir",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "Oder"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "Sie"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "erzählen"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "sie"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "weiter",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "But consider: if the people learn that their beautiful festival is a lie, the village will break apart.\"",
+      "targetText": "Aber bedenken Sie: Wenn die Leute erfahren, dass ihr schönes Fest eine Lüge ist, wird das Dorf zerbrechen.“",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "Aber"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "bedenken"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "Sie",
           "trailingPunct": ":"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "Wenn"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "die"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "Leute"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "erfahren",
           "trailingPunct": ","
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "dass"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "ihr"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "schönes"
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "Fest",
           "gloss": "festival, celebration"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "eine"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "Lüge"
         },
         {
-          "index": 43,
+          "index": 13,
           "text": "ist",
           "trailingPunct": ","
         },
         {
-          "index": 44,
+          "index": 14,
           "text": "wird"
         },
         {
-          "index": 45,
+          "index": 15,
           "text": "das"
         },
         {
-          "index": 46,
+          "index": 16,
           "text": "Dorf"
         },
         {
-          "index": 47,
+          "index": 17,
           "text": "zerbrechen",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Dr. Albrecht spent the night in his small guesthouse and couldn't sleep. He saw the festival photos online: happy faces, colorful lanterns, children with paper lanterns. An entire region identified with this festival. Would the truth improve anything? Or would it only destroy what was working?",
-      "targetText": "Dr. Albrecht verbrachte die Nacht in seiner kleinen Pension und konnte nicht schlafen. Er sah die Fotos des Fests im Internet: glückliche Gesichter, bunte Lampions, Kinder mit Laternen. Eine ganze Region identifizierte sich mit diesem Fest. Würde die Wahrheit etwas verbessern? Oder würde sie nur zerstören, was funktionierte?",
+      "index": 15,
+      "sourceText": "Dr. Albrecht spent the night in his small guesthouse and couldn't sleep.",
+      "targetText": "Dr. Albrecht verbrachte die Nacht in seiner kleinen Pension und konnte nicht schlafen.",
       "tokens": [
         {
           "index": 0,
@@ -1642,163 +1691,177 @@
           "index": 12,
           "text": "schlafen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "He saw the festival photos online: happy faces, colorful lanterns, children with paper lanterns.",
+      "targetText": "Er sah die Fotos des Fests im Internet: glückliche Gesichter, bunte Lampions, Kinder mit Laternen.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Er"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "sah"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "die"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "Fotos"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "des"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "Fests"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "im"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "Internet",
           "trailingPunct": ":"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "glückliche"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "Gesichter",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "bunte"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "Lampions",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "Kinder"
         },
         {
-          "index": 26,
+          "index": 13,
           "text": "mit"
         },
         {
-          "index": 27,
+          "index": 14,
           "text": "Laternen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "An entire region identified with this festival. Would the truth improve anything? Or would it only destroy what was working?",
+      "targetText": "Eine ganze Region identifizierte sich mit diesem Fest. Würde die Wahrheit etwas verbessern? Oder würde sie nur zerstören, was funktionierte?",
+      "tokens": [
         {
-          "index": 28,
+          "index": 0,
           "text": "Eine"
         },
         {
-          "index": 29,
+          "index": 1,
           "text": "ganze"
         },
         {
-          "index": 30,
+          "index": 2,
           "text": "Region"
         },
         {
-          "index": 31,
+          "index": 3,
           "text": "identifizierte"
         },
         {
-          "index": 32,
+          "index": 4,
           "text": "sich"
         },
         {
-          "index": 33,
+          "index": 5,
           "text": "mit"
         },
         {
-          "index": 34,
+          "index": 6,
           "text": "diesem"
         },
         {
-          "index": 35,
+          "index": 7,
           "text": "Fest",
           "trailingPunct": ".",
           "gloss": "festival, celebration"
         },
         {
-          "index": 36,
+          "index": 8,
           "text": "Würde"
         },
         {
-          "index": 37,
+          "index": 9,
           "text": "die"
         },
         {
-          "index": 38,
+          "index": 10,
           "text": "Wahrheit",
           "gloss": "truth"
         },
         {
-          "index": 39,
+          "index": 11,
           "text": "etwas"
         },
         {
-          "index": 40,
+          "index": 12,
           "text": "verbessern",
           "trailingPunct": "?"
         },
         {
-          "index": 41,
+          "index": 13,
           "text": "Oder"
         },
         {
-          "index": 42,
+          "index": 14,
           "text": "würde"
         },
         {
-          "index": 43,
+          "index": 15,
           "text": "sie"
         },
         {
-          "index": 44,
+          "index": 16,
           "text": "nur"
         },
         {
-          "index": 45,
+          "index": 17,
           "text": "zerstören",
           "trailingPunct": ","
         },
         {
-          "index": 46,
+          "index": 18,
           "text": "was"
         },
         {
-          "index": 47,
+          "index": 19,
           "text": "funktionierte",
           "trailingPunct": "?"
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "The next morning he went to the old cemetery behind the church. He found the graves of the seven deceased — almost invisible under moss and fern. They were buried at the edge, far from the other dead, as if they wanted to keep distance even in death.",
-      "targetText": "Am nächsten Morgen ging er zum alten Friedhof hinter der Kirche. Er fand die Gräber der sieben Verstorbenen — fast unsichtbar unter Moos und Farn. Sie waren am Rand begraben, weit weg von den anderen Toten, als wollte man auch im Tod noch Abstand wahren.",
+      "index": 18,
+      "sourceText": "The next morning he went to the old cemetery behind the church.",
+      "targetText": "Am nächsten Morgen ging er zum alten Friedhof hinter der Kirche.",
       "tokens": [
         {
           "index": 0,
@@ -1844,148 +1907,162 @@
           "index": 10,
           "text": "Kirche",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "He found the graves of the seven deceased — almost invisible under moss and fern.",
+      "targetText": "Er fand die Gräber der sieben Verstorbenen — fast unsichtbar unter Moos und Farn.",
+      "tokens": [
         {
-          "index": 11,
+          "index": 0,
           "text": "Er"
         },
         {
-          "index": 12,
+          "index": 1,
           "text": "fand"
         },
         {
-          "index": 13,
+          "index": 2,
           "text": "die"
         },
         {
-          "index": 14,
+          "index": 3,
           "text": "Gräber"
         },
         {
-          "index": 15,
+          "index": 4,
           "text": "der"
         },
         {
-          "index": 16,
+          "index": 5,
           "text": "sieben"
         },
         {
-          "index": 17,
+          "index": 6,
           "text": "Verstorbenen",
           "trailingPunct": " —"
         },
         {
-          "index": 18,
+          "index": 7,
           "text": "fast"
         },
         {
-          "index": 19,
+          "index": 8,
           "text": "unsichtbar"
         },
         {
-          "index": 20,
+          "index": 9,
           "text": "unter"
         },
         {
-          "index": 21,
+          "index": 10,
           "text": "Moos"
         },
         {
-          "index": 22,
+          "index": 11,
           "text": "und"
         },
         {
-          "index": 23,
+          "index": 12,
           "text": "Farn",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sourceText": "They were buried at the edge, far from the other dead, as if they wanted to keep distance even in death.",
+      "targetText": "Sie waren am Rand begraben, weit weg von den anderen Toten, als wollte man auch im Tod noch Abstand wahren.",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "Sie"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "waren"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "am"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "Rand"
         },
         {
-          "index": 28,
+          "index": 4,
           "text": "begraben",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 5,
           "text": "weit"
         },
         {
-          "index": 30,
+          "index": 6,
           "text": "weg"
         },
         {
-          "index": 31,
+          "index": 7,
           "text": "von"
         },
         {
-          "index": 32,
+          "index": 8,
           "text": "den"
         },
         {
-          "index": 33,
+          "index": 9,
           "text": "anderen"
         },
         {
-          "index": 34,
+          "index": 10,
           "text": "Toten",
           "trailingPunct": ","
         },
         {
-          "index": 35,
+          "index": 11,
           "text": "als"
         },
         {
-          "index": 36,
+          "index": 12,
           "text": "wollte"
         },
         {
-          "index": 37,
+          "index": 13,
           "text": "man"
         },
         {
-          "index": 38,
+          "index": 14,
           "text": "auch"
         },
         {
-          "index": 39,
+          "index": 15,
           "text": "im"
         },
         {
-          "index": 40,
+          "index": 16,
           "text": "Tod"
         },
         {
-          "index": 41,
+          "index": 17,
           "text": "noch"
         },
         {
-          "index": 42,
+          "index": 18,
           "text": "Abstand"
         },
         {
-          "index": 43,
+          "index": 19,
           "text": "wahren",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
+      "index": 21,
       "sourceText": "He sat down on a bench and wrote a long letter to himself. Then he tore it up again. When he finally left, he promised Mrs. Mösle: \"I will remain silent. Not because the truth isn't important. But because the festival belongs to the living. The dead no longer need lights. But the living need something to believe in.\"",
       "targetText": "Er setzte sich auf eine Bank und schrieb einen langen Brief an sich selbst. Dann zerriss er ihn wieder. Als er schließlich abreiste, versprach er Frau Mösle: „Ich werde schweigen. Nicht, weil die Wahrheit nicht wichtig ist. Sondern weil das Fest den Lebenden gehört. Die Toten brauchen keine Lichter mehr. Aber die Lebenden brauchen etwas, an das sie glauben können.“",
       "tokens": [
@@ -2246,7 +2323,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 22,
       "sourceText": "Mrs. Mösle nodded. She knew he had done the right thing — or at least the most humane thing. As Dr. Albrecht drove through the dark forests back to Freiburg, he saw in the rearview mirror the first lights of the festival beginning to flicker in the valley. It looked as if the firs themselves were glowing.",
       "targetText": "Frau Mösle nickte. Sie wusste, dass er das Richtige getan hatte — oder zumindest das menschlichste. Als Dr. Albrecht durch die dunklen Wälder zurück nach Freiburg fuhr, sah er im Rückspiegel die ersten Lichter des Fests, die im Tal zu flackern begannen. Es sah aus, als ob die Tannen selbst leuchteten.",
       "tokens": [

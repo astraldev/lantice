@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "It was the third interview in two weeks. Valeria had passed the technical test, the HR conversation, and now, in front of her, were the area manager and a woman who had not introduced herself.",
-      "targetText": "Era la tercera entrevista en dos semanas. Valeria había pasado la prueba técnica, la conversación con recursos humanos y ahora, frente a ella, estaban el gerente de área y una mujer que no se había presentado.",
+      "sourceText": "It was the third interview in two weeks.",
+      "targetText": "Era la tercera entrevista en dos semanas.",
       "tokens": [
         {
           "index": 0,
@@ -47,134 +47,141 @@
           "index": 6,
           "text": "semanas",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Valeria had passed the technical test, the HR conversation, and now, in front of her, were the area manager and a woman who had not introduced herself.",
+      "targetText": "Valeria había pasado la prueba técnica, la conversación con recursos humanos y ahora, frente a ella, estaban el gerente de área y una mujer que no se había presentado.",
+      "tokens": [
         {
-          "index": 7,
+          "index": 0,
           "text": "Valeria"
         },
         {
-          "index": 8,
+          "index": 1,
           "text": "había"
         },
         {
-          "index": 9,
+          "index": 2,
           "text": "pasado"
         },
         {
-          "index": 10,
+          "index": 3,
           "text": "la"
         },
         {
-          "index": 11,
+          "index": 4,
           "text": "prueba"
         },
         {
-          "index": 12,
+          "index": 5,
           "text": "técnica",
           "trailingPunct": ","
         },
         {
-          "index": 13,
+          "index": 6,
           "text": "la"
         },
         {
-          "index": 14,
+          "index": 7,
           "text": "conversación"
         },
         {
-          "index": 15,
+          "index": 8,
           "text": "con"
         },
         {
-          "index": 16,
+          "index": 9,
           "text": "recursos"
         },
         {
-          "index": 17,
+          "index": 10,
           "text": "humanos"
         },
         {
-          "index": 18,
+          "index": 11,
           "text": "y"
         },
         {
-          "index": 19,
+          "index": 12,
           "text": "ahora",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 13,
           "text": "frente"
         },
         {
-          "index": 21,
+          "index": 14,
           "text": "a"
         },
         {
-          "index": 22,
+          "index": 15,
           "text": "ella",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 16,
           "text": "estaban"
         },
         {
-          "index": 24,
+          "index": 17,
           "text": "el"
         },
         {
-          "index": 25,
+          "index": 18,
           "text": "gerente",
           "gloss": "manager"
         },
         {
-          "index": 26,
+          "index": 19,
           "text": "de"
         },
         {
-          "index": 27,
+          "index": 20,
           "text": "área"
         },
         {
-          "index": 28,
+          "index": 21,
           "text": "y"
         },
         {
-          "index": 29,
+          "index": 22,
           "text": "una"
         },
         {
-          "index": 30,
+          "index": 23,
           "text": "mujer"
         },
         {
-          "index": 31,
+          "index": 24,
           "text": "que"
         },
         {
-          "index": 32,
+          "index": 25,
           "text": "no"
         },
         {
-          "index": 33,
+          "index": 26,
           "text": "se"
         },
         {
-          "index": 34,
+          "index": 27,
           "text": "había"
         },
         {
-          "index": 35,
+          "index": 28,
           "text": "presentado",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "The manager, a man about fifty named Arturo, started with standard questions: «Tell me about your experience leading teams. What would you do if a project is delayed?»",
-      "targetText": "El gerente, un hombre de unos cincuenta años que se llamaba Arturo, comenzó con preguntas estándar: «Cuénteme sobre su experiencia liderando equipos. ¿Qué haría si un proyecto se retrasa?»",
+      "index": 2,
+      "sourceText": "The manager, a man about fifty named Arturo, started with standard questions: «Tell me about your experience leading teams.",
+      "targetText": "El gerente, un hombre de unos cincuenta años que se llamaba Arturo, comenzó con preguntas estándar: «Cuénteme sobre su experiencia liderando equipos.",
       "tokens": [
         {
           "index": 0,
@@ -269,43 +276,50 @@
           "index": 21,
           "text": "equipos",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "What would you do if a project is delayed?»",
+      "targetText": "¿Qué haría si un proyecto se retrasa?»",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Qué",
           "leadingPunct": "¿"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "haría"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "si"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "un"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "proyecto"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "se"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "retrasa",
           "trailingPunct": "?»"
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "Valeria answered confidently. She had rehearsed each answer with her older sister and knew that tone was as important as content. But the silent woman kept looking at her.",
-      "targetText": "Valeria respondía con seguridad. Había ensayado cada respuesta con su hermana mayor y sabía que el tono era tan importante como el contenido. Pero la mujer silenciosa no dejaba de mirarla.",
+      "index": 4,
+      "sourceText": "Valeria answered confidently.",
+      "targetText": "Valeria respondía con seguridad.",
       "tokens": [
         {
           "index": 0,
@@ -323,121 +337,135 @@
           "index": 3,
           "text": "seguridad",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "She had rehearsed each answer with her older sister and knew that tone was as important as content.",
+      "targetText": "Había ensayado cada respuesta con su hermana mayor y sabía que el tono era tan importante como el contenido.",
+      "tokens": [
         {
-          "index": 4,
+          "index": 0,
           "text": "Había"
         },
         {
-          "index": 5,
+          "index": 1,
           "text": "ensayado"
         },
         {
-          "index": 6,
+          "index": 2,
           "text": "cada"
         },
         {
-          "index": 7,
+          "index": 3,
           "text": "respuesta"
         },
         {
-          "index": 8,
+          "index": 4,
           "text": "con"
         },
         {
-          "index": 9,
+          "index": 5,
           "text": "su"
         },
         {
-          "index": 10,
+          "index": 6,
           "text": "hermana"
         },
         {
-          "index": 11,
+          "index": 7,
           "text": "mayor"
         },
         {
-          "index": 12,
+          "index": 8,
           "text": "y"
         },
         {
-          "index": 13,
+          "index": 9,
           "text": "sabía"
         },
         {
-          "index": 14,
+          "index": 10,
           "text": "que"
         },
         {
-          "index": 15,
+          "index": 11,
           "text": "el"
         },
         {
-          "index": 16,
+          "index": 12,
           "text": "tono"
         },
         {
-          "index": 17,
+          "index": 13,
           "text": "era"
         },
         {
-          "index": 18,
+          "index": 14,
           "text": "tan"
         },
         {
-          "index": 19,
+          "index": 15,
           "text": "importante"
         },
         {
-          "index": 20,
+          "index": 16,
           "text": "como"
         },
         {
-          "index": 21,
+          "index": 17,
           "text": "el"
         },
         {
-          "index": 22,
+          "index": 18,
           "text": "contenido",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "But the silent woman kept looking at her.",
+      "targetText": "Pero la mujer silenciosa no dejaba de mirarla.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Pero"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "la"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "mujer"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "silenciosa"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "no"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "dejaba"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "de"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "mirarla",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
+      "index": 7,
       "sourceText": "«And if I ask you to describe a professional failure, not a lesson learned, but a real mistake that still hurts?» the woman asked. Arturo raised an eyebrow; clearly that question was not in the script.",
       "targetText": "«¿Y si le pido que me describa un fracaso profesional, no una lección aprendida, sino un error real que todavía le duela?», preguntó la mujer. Arturo levantó una ceja; claramente esa pregunta no estaba en el guion.",
       "tokens": [
@@ -601,9 +629,9 @@
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Valeria felt the floor open beneath her. Suddenly, all her prepared answers became useless. She could lie or invent a minor mistake, but something in the woman's gaze told her that the interviewer would detect the fiction.",
-      "targetText": "Valeria sintió que el suelo se abría. De repente, todas las respuestas preparadas dejaron de servir. Podía mentir o inventar un error menor, pero algo en la mirada de la mujer le dijo que detectaría la ficción.",
+      "index": 8,
+      "sourceText": "Valeria felt the floor open beneath her. Suddenly, all her prepared answers became useless.",
+      "targetText": "Valeria sintió que el suelo se abría. De repente, todas las respuestas preparadas dejaron de servir.",
       "tokens": [
         {
           "index": 0,
@@ -671,99 +699,106 @@
           "index": 15,
           "text": "servir",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "She could lie or invent a minor mistake, but something in the woman's gaze told her that the interviewer would detect the fiction.",
+      "targetText": "Podía mentir o inventar un error menor, pero algo en la mirada de la mujer le dijo que detectaría la ficción.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Podía"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "mentir"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "o"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "inventar"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "un"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "error"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "menor",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "pero"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "algo"
         },
         {
-          "index": 25,
+          "index": 9,
           "text": "en"
         },
         {
-          "index": 26,
+          "index": 10,
           "text": "la"
         },
         {
-          "index": 27,
+          "index": 11,
           "text": "mirada"
         },
         {
-          "index": 28,
+          "index": 12,
           "text": "de"
         },
         {
-          "index": 29,
+          "index": 13,
           "text": "la"
         },
         {
-          "index": 30,
+          "index": 14,
           "text": "mujer"
         },
         {
-          "index": 31,
+          "index": 15,
           "text": "le"
         },
         {
-          "index": 32,
+          "index": 16,
           "text": "dijo"
         },
         {
-          "index": 33,
+          "index": 17,
           "text": "que"
         },
         {
-          "index": 34,
+          "index": 18,
           "text": "detectaría"
         },
         {
-          "index": 35,
+          "index": 19,
           "text": "la"
         },
         {
-          "index": 36,
+          "index": 20,
           "text": "ficción",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Valeria took a deep breath and spoke: «Two years ago, I led a product launch project where I did not listen to my team. I was in a hurry to meet the deadline and made unilateral decisions. The product launched, but two people quit afterward.»",
-      "targetText": "Valeria respiró hondo y habló: «Hace dos años, lideré un proyecto de lanzamiento de producto en el que no escuché a mi equipo. Tenía prisa por cumplir el plazo y tomé decisiones unilaterales. El producto salió, pero dos personas renunciaron después».",
+      "index": 10,
+      "sourceText": "Valeria took a deep breath and spoke: «Two years ago, I led a product launch project where I did not listen to my team.",
+      "targetText": "Valeria respiró hondo y habló: «Hace dos años, lideré un proyecto de lanzamiento de producto en el que no escuché a mi equipo.",
       "tokens": [
         {
           "index": 0,
@@ -860,86 +895,93 @@
           "index": 22,
           "text": "equipo",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "I was in a hurry to meet the deadline and made unilateral decisions. The product launched, but two people quit afterward.»",
+      "targetText": "Tenía prisa por cumplir el plazo y tomé decisiones unilaterales. El producto salió, pero dos personas renunciaron después».",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Tenía"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "prisa"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "por"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "cumplir"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "el"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "plazo"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "y"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "tomé"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "decisiones"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "unilaterales",
           "trailingPunct": "."
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "El"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "producto"
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "salió",
           "trailingPunct": ","
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "pero"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "dos"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "personas"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "renunciaron"
         },
         {
-          "index": 40,
+          "index": 17,
           "text": "después",
           "trailingPunct": "»."
         }
       ]
     },
     {
-      "index": 6,
+      "index": 12,
       "sourceText": "There was a silence. The woman stopped writing. «And what did you learn?» she asked. It was not the typical closing question; there was a genuine tone of curiosity.",
       "targetText": "Hubo un silencio. La mujer dejó de escribir. «¿Y qué aprendió?», preguntó. No era la típica pregunta de cierre; había un tono genuino de curiosidad.",
       "tokens": [
@@ -1054,9 +1096,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "«I learned,» said Valeria, «that leading is not just about making the right decisions, but creating a space where the team can say something is not going well without fear. I learned that trust is earned by listening, not directing.»",
-      "targetText": "«Aprendí», dijo Valeria, «que liderar no es solo tomar decisiones correctas, sino crear un espacio donde el equipo pueda decir que algo no va bien sin miedo. Aprendí que la confianza se gana escuchando, no dirigiendo».",
+      "index": 13,
+      "sourceText": "«I learned,» said Valeria, «that leading is not just about making the right decisions, but creating a space where the team can say something is not going well without fear.",
+      "targetText": "«Aprendí», dijo Valeria, «que liderar no es solo tomar decisiones correctas, sino crear un espacio donde el equipo pueda decir que algo no va bien sin miedo.",
       "tokens": [
         {
           "index": 0,
@@ -1171,52 +1213,59 @@
           "index": 26,
           "text": "miedo",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "I learned that trust is earned by listening, not directing.»",
+      "targetText": "Aprendí que la confianza se gana escuchando, no dirigiendo».",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "Aprendí"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "que"
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "la"
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "confianza",
           "gloss": "trust"
         },
         {
-          "index": 31,
+          "index": 4,
           "text": "se"
         },
         {
-          "index": 32,
+          "index": 5,
           "text": "gana"
         },
         {
-          "index": 33,
+          "index": 6,
           "text": "escuchando",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 7,
           "text": "no"
         },
         {
-          "index": 35,
+          "index": 8,
           "text": "dirigiendo",
           "trailingPunct": "»."
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Arturo nodded. The woman closed her notebook. «Thank you. That is exactly what I needed to hear. Not the perfect answer, but the honesty of the mistake.»",
-      "targetText": "Arturo asintió. La mujer cerró su cuaderno. «Gracias. Eso es exactamente lo que necesitaba oír. No la respuesta perfecta, sino la honestidad del error».",
+      "index": 15,
+      "sourceText": "Arturo nodded. The woman closed her notebook. «Thank you. That is exactly what I needed to hear.",
+      "targetText": "Arturo asintió. La mujer cerró su cuaderno. «Gracias. Eso es exactamente lo que necesitaba oír.",
       "tokens": [
         {
           "index": 0,
@@ -1282,52 +1331,59 @@
           "index": 14,
           "text": "oír",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "Not the perfect answer, but the honesty of the mistake.»",
+      "targetText": "No la respuesta perfecta, sino la honestidad del error».",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "No"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "la"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "respuesta"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "perfecta",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "sino"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "la"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "honestidad",
           "gloss": "honesty"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "del"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "error",
           "trailingPunct": "»."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Valeria smiled. She did not know if they would offer her the position, but there was something more valuable: she had told the truth, and for the first time in that process, she did not feel like a candidate, but like a person.",
-      "targetText": "Valeria sonrió. No sabía si le ofrecerían el puesto, pero había algo más valioso: había dicho la verdad y, por primera vez en ese proceso, no se sintió como una candidata, sino como una persona.",
+      "index": 17,
+      "sourceText": "Valeria smiled.",
+      "targetText": "Valeria sonrió.",
       "tokens": [
         {
           "index": 0,
@@ -1337,152 +1393,159 @@
           "index": 1,
           "text": "sonrió",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "She did not know if they would offer her the position, but there was something more valuable: she had told the truth, and for the first time in that process, she did not feel like a candidate, but like a person.",
+      "targetText": "No sabía si le ofrecerían el puesto, pero había algo más valioso: había dicho la verdad y, por primera vez en ese proceso, no se sintió como una candidata, sino como una persona.",
+      "tokens": [
         {
-          "index": 2,
+          "index": 0,
           "text": "No"
         },
         {
-          "index": 3,
+          "index": 1,
           "text": "sabía"
         },
         {
-          "index": 4,
+          "index": 2,
           "text": "si"
         },
         {
-          "index": 5,
+          "index": 3,
           "text": "le"
         },
         {
-          "index": 6,
+          "index": 4,
           "text": "ofrecerían"
         },
         {
-          "index": 7,
+          "index": 5,
           "text": "el"
         },
         {
-          "index": 8,
+          "index": 6,
           "text": "puesto",
           "trailingPunct": ",",
           "gloss": "position / job"
         },
         {
-          "index": 9,
+          "index": 7,
           "text": "pero"
         },
         {
-          "index": 10,
+          "index": 8,
           "text": "había"
         },
         {
-          "index": 11,
+          "index": 9,
           "text": "algo"
         },
         {
-          "index": 12,
+          "index": 10,
           "text": "más"
         },
         {
-          "index": 13,
+          "index": 11,
           "text": "valioso",
           "trailingPunct": ":"
         },
         {
-          "index": 14,
+          "index": 12,
           "text": "había"
         },
         {
-          "index": 15,
+          "index": 13,
           "text": "dicho"
         },
         {
-          "index": 16,
+          "index": 14,
           "text": "la"
         },
         {
-          "index": 17,
+          "index": 15,
           "text": "verdad"
         },
         {
-          "index": 18,
+          "index": 16,
           "text": "y",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 17,
           "text": "por"
         },
         {
-          "index": 20,
+          "index": 18,
           "text": "primera"
         },
         {
-          "index": 21,
+          "index": 19,
           "text": "vez"
         },
         {
-          "index": 22,
+          "index": 20,
           "text": "en"
         },
         {
-          "index": 23,
+          "index": 21,
           "text": "ese"
         },
         {
-          "index": 24,
+          "index": 22,
           "text": "proceso",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 23,
           "text": "no"
         },
         {
-          "index": 26,
+          "index": 24,
           "text": "se"
         },
         {
-          "index": 27,
+          "index": 25,
           "text": "sintió"
         },
         {
-          "index": 28,
+          "index": 26,
           "text": "como"
         },
         {
-          "index": 29,
+          "index": 27,
           "text": "una"
         },
         {
-          "index": 30,
+          "index": 28,
           "text": "candidata",
           "trailingPunct": ","
         },
         {
-          "index": 31,
+          "index": 29,
           "text": "sino"
         },
         {
-          "index": 32,
+          "index": 30,
           "text": "como"
         },
         {
-          "index": 33,
+          "index": 31,
           "text": "una"
         },
         {
-          "index": 34,
+          "index": 32,
           "text": "persona",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "As she was leaving, the silent woman caught up with her in the elevator. «Not everyone admits that kind of mistake. Come back tomorrow to speak with the CEO.»",
-      "targetText": "Al salir, la mujer silenciosa la alcanzó en el ascensor. «No todo el mundo admite un error así. Vuelva mañana para hablar con el director general».",
+      "index": 19,
+      "sourceText": "As she was leaving, the silent woman caught up with her in the elevator. «Not everyone admits that kind of mistake.",
+      "targetText": "Al salir, la mujer silenciosa la alcanzó en el ascensor. «No todo el mundo admite un error así.",
       "tokens": [
         {
           "index": 0,
@@ -1559,44 +1622,51 @@
           "index": 17,
           "text": "así",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sourceText": "Come back tomorrow to speak with the CEO.»",
+      "targetText": "Vuelva mañana para hablar con el director general».",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Vuelva"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "mañana"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "para"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "hablar"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "con"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "el"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "director"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "general",
           "trailingPunct": "»."
         }
       ]
     },
     {
-      "index": 11,
+      "index": 21,
       "sourceText": "Valeria did not know what to answer. Sometimes the door that seems to close is the one that truly opens.",
       "targetText": "Valeria no supo qué responder. A veces la puerta que parece cerrarse es la que se abre de verdad.",
       "tokens": [

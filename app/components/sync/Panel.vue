@@ -9,7 +9,9 @@ const { connectedCount, isPaired } = storeToRefs(pairedDevices)
 
 const isConnected = computed(() => connectedCount.value > 0)
 const statusText = computed(() =>
-  isConnected.value ? 'Connected and in sync' : 'Waiting for your other device',
+  isConnected.value
+    ? 'Your devices are up to date with each other'
+    : 'Open Lantice on your other device to catch up',
 )
 const statusIcon = computed(() =>
   isConnected.value ? 'lucide:circle-check' : 'lucide:circle-dashed',

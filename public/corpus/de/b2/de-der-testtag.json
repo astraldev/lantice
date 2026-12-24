@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "It is test day at a Berlin startup that manufactures smart door locks. Klara, the lead quality inspector, sits in front of a screen and works through the eleventh test round of the new software version.",
-      "targetText": "Es ist Testtag bei einer Berliner Start-up-Firma, die smarte Türschlösser herstellt. Klara, die leitende Qualitätsprüferin, sitzt vor einem Bildschirm und arbeitet sich durch die elfte Testrunde der neuen Softwareversion.",
+      "sourceText": "It is test day at a Berlin startup that manufactures smart door locks.",
+      "targetText": "Es ist Testtag bei einer Berliner Start-up-Firma, die smarte Türschlösser herstellt.",
       "tokens": [
         {
           "index": 0,
@@ -64,11 +64,63 @@
           "index": 10,
           "text": "herstellt",
           "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Klara, the lead quality inspector, sits in front of a screen and works through the eleventh test round of the new software version.",
+      "targetText": "Klara, die leitende Qualitätsprüferin, sitzt vor einem Bildschirm und arbeitet sich durch die elfte Testrunde der neuen Softwareversion.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Klara",
+          "trailingPunct": ","
+        },
+        {
+          "index": 1,
+          "text": "die"
+        },
+        {
+          "index": 2,
+          "text": "leitende"
+        },
+        {
+          "index": 3,
+          "text": "Qualitätsprüferin",
+          "trailingPunct": ","
+        },
+        {
+          "index": 4,
+          "text": "sitzt"
+        },
+        {
+          "index": 5,
+          "text": "vor"
+        },
+        {
+          "index": 6,
+          "text": "einem"
+        },
+        {
+          "index": 7,
+          "text": "Bildschirm"
+        },
+        {
+          "index": 8,
+          "text": "und"
+        },
+        {
+          "index": 9,
+          "text": "arbeitet"
+        },
+        {
+          "index": 10,
+          "text": "sich"
         },
         {
           "index": 11,
-          "text": "Klara",
-          "trailingPunct": ","
+          "text": "durch"
         },
         {
           "index": 12,
@@ -76,76 +128,31 @@
         },
         {
           "index": 13,
-          "text": "leitende"
-        },
-        {
-          "index": 14,
-          "text": "Qualitätsprüferin",
-          "trailingPunct": ","
-        },
-        {
-          "index": 15,
-          "text": "sitzt"
-        },
-        {
-          "index": 16,
-          "text": "vor"
-        },
-        {
-          "index": 17,
-          "text": "einem"
-        },
-        {
-          "index": 18,
-          "text": "Bildschirm"
-        },
-        {
-          "index": 19,
-          "text": "und"
-        },
-        {
-          "index": 20,
-          "text": "arbeitet"
-        },
-        {
-          "index": 21,
-          "text": "sich"
-        },
-        {
-          "index": 22,
-          "text": "durch"
-        },
-        {
-          "index": 23,
-          "text": "die"
-        },
-        {
-          "index": 24,
           "text": "elfte"
         },
         {
-          "index": 25,
+          "index": 14,
           "text": "Testrunde"
         },
         {
-          "index": 26,
+          "index": 15,
           "text": "der"
         },
         {
-          "index": 27,
+          "index": 16,
           "text": "neuen"
         },
         {
-          "index": 28,
+          "index": 17,
           "text": "Softwareversion",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "So far everything went according to plan. The door locks via app, unlocks via fingerprint, and the log data is sent correctly to the cloud. \"That's probably it for today,\" Klara thinks.",
-      "targetText": "Bisher verlief alles nach Plan. Die Tür verriegelt per App, entriegelt per Fingerabdruck, und die Protokolldaten werden korrekt an die Cloud gesendet. „Das war's wohl für heute“, denkt Klara.",
+      "index": 2,
+      "sourceText": "So far everything went according to plan.",
+      "targetText": "Bisher verlief alles nach Plan.",
       "tokens": [
         {
           "index": 0,
@@ -167,44 +174,71 @@
           "index": 4,
           "text": "Plan",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "The door locks via app, unlocks via fingerprint, and the log data is sent correctly to the cloud.",
+      "targetText": "Die Tür verriegelt per App, entriegelt per Fingerabdruck, und die Protokolldaten werden korrekt an die Cloud gesendet.",
+      "tokens": [
         {
-          "index": 5,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 6,
+          "index": 1,
           "text": "Tür"
         },
         {
-          "index": 7,
+          "index": 2,
           "text": "verriegelt"
         },
         {
-          "index": 8,
+          "index": 3,
           "text": "per"
         },
         {
-          "index": 9,
+          "index": 4,
           "text": "App",
           "trailingPunct": ","
         },
         {
-          "index": 10,
+          "index": 5,
           "text": "entriegelt"
         },
         {
-          "index": 11,
+          "index": 6,
           "text": "per"
         },
         {
-          "index": 12,
+          "index": 7,
           "text": "Fingerabdruck",
           "trailingPunct": ","
         },
         {
-          "index": 13,
+          "index": 8,
           "text": "und"
+        },
+        {
+          "index": 9,
+          "text": "die"
+        },
+        {
+          "index": 10,
+          "text": "Protokolldaten"
+        },
+        {
+          "index": 11,
+          "text": "werden"
+        },
+        {
+          "index": 12,
+          "text": "korrekt"
+        },
+        {
+          "index": 13,
+          "text": "an"
         },
         {
           "index": 14,
@@ -212,70 +246,57 @@
         },
         {
           "index": 15,
-          "text": "Protokolldaten"
-        },
-        {
-          "index": 16,
-          "text": "werden"
-        },
-        {
-          "index": 17,
-          "text": "korrekt"
-        },
-        {
-          "index": 18,
-          "text": "an"
-        },
-        {
-          "index": 19,
-          "text": "die"
-        },
-        {
-          "index": 20,
           "text": "Cloud"
         },
         {
-          "index": 21,
+          "index": 16,
           "text": "gesendet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "\"That's probably it for today,\" Klara thinks.",
+      "targetText": "„Das war's wohl für heute“, denkt Klara.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Das",
           "leadingPunct": "„"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "war's"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "wohl"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "für"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "heute",
           "trailingPunct": "“,"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "denkt"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "Klara",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "But in the twelfth round something strange happens. Klara sends the command \"Lock door\" and the app shows green: \"Locked.\" Klara walks to the door and presses the handle — it opens.",
-      "targetText": "Doch bei der zwölften Runde passiert etwas Merkwürdiges. Klara schickt den Befehl „Tür verriegeln“ und die App zeigt grün: „Verriegelt.“ Klara geht zur Tür und drückt die Klinke — sie öffnet sich.",
+      "index": 5,
+      "sourceText": "But in the twelfth round something strange happens. Klara sends the command \"Lock door\" and the app shows green: \"Locked.\"",
+      "targetText": "Doch bei der zwölften Runde passiert etwas Merkwürdiges. Klara schickt den Befehl „Tür verriegeln“ und die App zeigt grün: „Verriegelt.",
       "tokens": [
         {
           "index": 0,
@@ -362,59 +383,66 @@
           "text": "Verriegelt",
           "leadingPunct": "„",
           "trailingPunct": ".“"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Klara walks to the door and presses the handle — it opens.",
+      "targetText": "“Klara geht zur Tür und drückt die Klinke — sie öffnet sich.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Klara"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "geht"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "zur"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "Tür"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "und"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "drückt"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "die"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "Klinke",
           "trailingPunct": " —"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "sie"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "öffnet"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "sich",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Her pulse rises. She repeats the test: app command \"Lock,\" confirmation \"Green,\" door closed — handle down, door open. The error is reproducible.",
-      "targetText": "Ihr Puls steigt. Sie wiederholt den Test: App-Befehl „Verriegeln“, Bestätigung „Grün“, Tür zu — Klinke runter, Tür offen. Der Fehler ist reproduzierbar.",
+      "index": 7,
+      "sourceText": "Her pulse rises. She repeats the test: app command \"Lock,\" confirmation \"Green,\" door closed — handle down, door open.",
+      "targetText": "Ihr Puls steigt. Sie wiederholt den Test: App-Befehl „Verriegeln“, Bestätigung „Grün“, Tür zu — Klinke runter, Tür offen.",
       "tokens": [
         {
           "index": 0,
@@ -492,31 +520,38 @@
           "index": 16,
           "text": "offen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "The error is reproducible.",
+      "targetText": "Der Fehler ist reproduzierbar.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Der"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "Fehler",
           "gloss": "error, flaw"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "ist"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "reproduzierbar",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Klara documents the error: in the error case, the app falsely shows \"Locked\" even though the lock was never activated. The security vulnerability affects all devices with the new firmware.",
-      "targetText": "Klara dokumentiert den Fehler: Im Fehlerfall zeigt die App fälschlicherweise „Verriegelt“ an, obwohl das Schloss gar nicht aktiviert wurde. Die Sicherheitslücke betrifft alle Geräte mit der neuen Firmware.",
+      "index": 9,
+      "sourceText": "Klara documents the error: in the error case, the app falsely shows \"Locked\" even though the lock was never activated.",
+      "targetText": "Klara dokumentiert den Fehler: Im Fehlerfall zeigt die App fälschlicherweise „Verriegelt“ an, obwohl das Schloss gar nicht aktiviert wurde.",
       "tokens": [
         {
           "index": 0,
@@ -600,48 +635,55 @@
           "index": 18,
           "text": "wurde",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "The security vulnerability affects all devices with the new firmware.",
+      "targetText": "Die Sicherheitslücke betrifft alle Geräte mit der neuen Firmware.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "Sicherheitslücke"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "betrifft"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "alle"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "Geräte"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "mit"
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "der"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "neuen"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "Firmware",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
+      "index": 11,
       "sourceText": "She goes to the product manager, Mr. Wagner, a young man in a striped shirt who constantly rushes between meetings. \"Mr. Wagner, we have a problem. A serious one.\"",
       "targetText": "Sie geht zum Produktmanager, Herrn Wagner, einem jungen Mann im gestreiften Hemd, der ständig zwischen Meetings hin- und herhetzt. „Herr Wagner, wir haben ein Problem. Ein ernstes.“",
       "tokens": [
@@ -765,7 +807,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 12,
       "sourceText": "Mr. Wagner sighs and glances briefly at his watch. \"Klara, the launch is in two weeks. Can't this wait until after the market launch? It's probably just a display error.\"",
       "targetText": "Herr Wagner seufzt und schaut kurz auf seine Uhr. „Klara, der Launch ist in zwei Wochen. Kann das nicht bis nach der Markteinführung warten? Das ist doch bestimmt nur ein Anzeigefehler.“",
       "tokens": [
@@ -902,7 +944,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 13,
       "sourceText": "Klara stays calm. \"Mr. Wagner, this is not a display error. The lock opens while the app shows 'Locked.' If a customer loses their smartphone, anyone can open the door.\"",
       "targetText": "Klara bleibt ruhig. „Herr Wagner, es handelt sich nicht um einen Anzeigefehler. Das Schloss öffnet sich, während die App ‚Verriegelt‘ anzeigt. Wenn ein Kunde sein Smartphone verliert, kann jeder die Tür öffnen.“",
       "tokens": [
@@ -1048,9 +1090,9 @@
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Wagner turns pale. He calls in the development lead, a woman in her mid-forties with an impenetrable expression. Together they analyze the log files. The development lead is silent for a long time.",
-      "targetText": "Wagner wird blass. Er ruft die Entwicklungsleiterin dazu, eine Frau Mitte vierzig mit undurchdringlichem Gesichtsausdruck. Gemeinsam analysieren sie die Logdateien. Die Entwicklungsleiterin schweigt lange.",
+      "index": 14,
+      "sourceText": "Wagner turns pale. He calls in the development lead, a woman in her mid-forties with an impenetrable expression.",
+      "targetText": "Wagner wird blass. Er ruft die Entwicklungsleiterin dazu, eine Frau Mitte vierzig mit undurchdringlichem Gesichtsausdruck.",
       "tokens": [
         {
           "index": 0,
@@ -1114,51 +1156,58 @@
           "index": 14,
           "text": "Gesichtsausdruck",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "Together they analyze the log files. The development lead is silent for a long time.",
+      "targetText": "Gemeinsam analysieren sie die Logdateien. Die Entwicklungsleiterin schweigt lange.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Gemeinsam"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "analysieren"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "sie"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "die"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "Logdateien",
           "trailingPunct": "."
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "Die"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "Entwicklungsleiterin"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "schweigt"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "lange",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "\"She's right,\" she says finally. \"With a delivery of ten thousand units, that would have meant a massive recall. Plus possible claims for damages. The error must be fixed immediately.\"",
-      "targetText": "„Sie hat recht“, sagt sie schließlich. „Das hätte bei einer Auslieferung von zehntausend Einheiten einen massiven Rückruf bedeutet. Plus mögliche Schadensersatzforderungen. Der Fehler muss sofort behoben werden.“",
+      "index": 16,
+      "sourceText": "\"She's right,\" she says finally. \"With a delivery of ten thousand units, that would have meant a massive recall.",
+      "targetText": "„Sie hat recht“, sagt sie schließlich. „Das hätte bei einer Auslieferung von zehntausend Einheiten einen massiven Rückruf bedeutet.",
       "tokens": [
         {
           "index": 0,
@@ -1237,52 +1286,59 @@
           "index": 17,
           "text": "bedeutet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "Plus possible claims for damages. The error must be fixed immediately.\"",
+      "targetText": "Plus mögliche Schadensersatzforderungen. Der Fehler muss sofort behoben werden.“",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Plus"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "mögliche"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "Schadensersatzforderungen",
           "trailingPunct": "."
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "Der"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "Fehler",
           "gloss": "error, flaw"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "muss"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "sofort"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "behoben"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "werden",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "The launch is postponed by three weeks. In the company the story quickly makes the rounds: \"Did you hear? Klara stopped the entire launch. Just because a door lock didn't respond correctly.\"",
-      "targetText": "Der Launch wird um drei Wochen verschoben. In der Firma macht die Geschichte schnell die Runde: „Hast du gehört? Klara hat den gesamten Launch gestoppt. Nur weil ein Türschloss nicht richtig reagiert hat.“",
+      "index": 18,
+      "sourceText": "The launch is postponed by three weeks. In the company the story quickly makes the rounds: \"Did you hear?",
+      "targetText": "Der Launch wird um drei Wochen verschoben. In der Firma macht die Geschichte schnell die Runde: „Hast du gehört?",
       "tokens": [
         {
           "index": 0,
@@ -1363,71 +1419,78 @@
           "index": 18,
           "text": "gehört",
           "trailingPunct": "?"
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "Klara stopped the entire launch. Just because a door lock didn't respond correctly.\"",
+      "targetText": "Klara hat den gesamten Launch gestoppt. Nur weil ein Türschloss nicht richtig reagiert hat.“",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Klara"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "hat"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "den"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "gesamten"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "Launch"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "gestoppt",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "Nur"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "weil"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "ein"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "Türschloss"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "nicht"
         },
         {
-          "index": 30,
+          "index": 11,
           "text": "richtig"
         },
         {
-          "index": 31,
+          "index": 12,
           "text": "reagiert"
         },
         {
-          "index": 32,
+          "index": 13,
           "text": "hat",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 11,
-      "sourceText": "Klara hears these comments, but she doesn't let herself be deterred. At the end of the month her report is answered by the CTO with a personal email: \"Keep it up. Quality is not an accident, but the result of attitude.\"",
-      "targetText": "Klara hört diese Kommentare, aber sie lässt sich nicht beirren. Am Ende des Monats wird ihr Bericht vom CTO mit einer persönlichen E-Mail beantwortet: „Weiter so. Qualität ist kein Zufall, sondern das Ergebnis von Haltung.“",
+      "index": 20,
+      "sourceText": "Klara hears these comments, but she doesn't let herself be deterred.",
+      "targetText": "Klara hört diese Kommentare, aber sie lässt sich nicht beirren.",
       "tokens": [
         {
           "index": 0,
@@ -1470,118 +1533,132 @@
           "index": 9,
           "text": "beirren",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sourceText": "At the end of the month her report is answered by the CTO with a personal email: \"Keep it up.",
+      "targetText": "Am Ende des Monats wird ihr Bericht vom CTO mit einer persönlichen E-Mail beantwortet: „Weiter so.",
+      "tokens": [
         {
-          "index": 10,
+          "index": 0,
           "text": "Am"
         },
         {
-          "index": 11,
+          "index": 1,
           "text": "Ende"
         },
         {
-          "index": 12,
+          "index": 2,
           "text": "des"
         },
         {
-          "index": 13,
+          "index": 3,
           "text": "Monats"
         },
         {
-          "index": 14,
+          "index": 4,
           "text": "wird"
         },
         {
-          "index": 15,
+          "index": 5,
           "text": "ihr"
         },
         {
-          "index": 16,
+          "index": 6,
           "text": "Bericht"
         },
         {
-          "index": 17,
+          "index": 7,
           "text": "vom"
         },
         {
-          "index": 18,
+          "index": 8,
           "text": "CTO"
         },
         {
-          "index": 19,
+          "index": 9,
           "text": "mit"
         },
         {
-          "index": 20,
+          "index": 10,
           "text": "einer"
         },
         {
-          "index": 21,
+          "index": 11,
           "text": "persönlichen"
         },
         {
-          "index": 22,
+          "index": 12,
           "text": "E-Mail"
         },
         {
-          "index": 23,
+          "index": 13,
           "text": "beantwortet",
           "trailingPunct": ":"
         },
         {
-          "index": 24,
+          "index": 14,
           "text": "Weiter",
           "leadingPunct": "„"
         },
         {
-          "index": 25,
+          "index": 15,
           "text": "so",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "Quality is not an accident, but the result of attitude.\"",
+      "targetText": "Qualität ist kein Zufall, sondern das Ergebnis von Haltung.“",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "Qualität"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "ist"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "kein"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "Zufall",
           "trailingPunct": ","
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "sondern"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "das"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "Ergebnis"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "von"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "Haltung",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 12,
-      "sourceText": "Some colleagues are glad that the delay gives them more time for their own tasks. Others continue grumbling. But one thing is certain: if Klara had stayed quiet, thousands of customers would have received a risky product.",
-      "targetText": "Einige Kollegen sind froh, dass die Verzögerung ihnen mehr Zeit für ihre eigenen Aufgaben gibt. Andere murren weiter. Aber eines steht fest: Wäre Klara still gewesen, hätten tausende Kunden ein riskantes Produkt erhalten.",
+      "index": 23,
+      "sourceText": "Some colleagues are glad that the delay gives them more time for their own tasks. Others continue grumbling.",
+      "targetText": "Einige Kollegen sind froh, dass die Verzögerung ihnen mehr Zeit für ihre eigenen Aufgaben gibt. Andere murren weiter.",
       "tokens": [
         {
           "index": 0,
@@ -1657,74 +1734,81 @@
           "index": 17,
           "text": "weiter",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "But one thing is certain: if Klara had stayed quiet, thousands of customers would have received a risky product.",
+      "targetText": "Aber eines steht fest: Wäre Klara still gewesen, hätten tausende Kunden ein riskantes Produkt erhalten.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Aber"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "eines"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "steht"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "fest",
           "trailingPunct": ":"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "Wäre"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "Klara"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "still"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "gewesen",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "hätten"
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "tausende"
         },
         {
-          "index": 28,
+          "index": 10,
           "text": "Kunden"
         },
         {
-          "index": 29,
+          "index": 11,
           "text": "ein"
         },
         {
-          "index": 30,
+          "index": 12,
           "text": "riskantes"
         },
         {
-          "index": 31,
+          "index": 13,
           "text": "Produkt"
         },
         {
-          "index": 32,
+          "index": 14,
           "text": "erhalten",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 13,
+      "index": 25,
       "sourceText": "As Klara drives home that evening, she is tired but satisfied. She has done her job — exactly the way it needs to be done.",
       "targetText": "Als Klara an diesem Abend nach Hause fährt, ist sie müde, aber zufrieden. Sie hat ihren Job gemacht — genau so, wie er gemacht werden muss.",
       "tokens": [

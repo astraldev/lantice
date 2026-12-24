@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Jonas stands in line early at the bakery. The scent of butter and warm grain fills the air. He orders two cheese rolls and a coffee to go.",
-      "targetText": "Jonas steht früh in der Bäckerei Schlange. Der Duft von Butter und warmem Korn füllt die Luft. Er bestellt zwei Brötchen mit Käse und einen Kaffee zum Mitnehmen.",
+      "sourceText": "Jonas stands in line early at the bakery. The scent of butter and warm grain fills the air.",
+      "targetText": "Jonas steht früh in der Bäckerei Schlange. Der Duft von Butter und warmem Korn füllt die Luft.",
       "tokens": [
         {
           "index": 0,
@@ -89,57 +89,64 @@
           "index": 16,
           "text": "Luft",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "He orders two cheese rolls and a coffee to go.",
+      "targetText": "Er bestellt zwei Brötchen mit Käse und einen Kaffee zum Mitnehmen.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Er"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "bestellt"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "zwei"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "Brötchen",
           "gloss": "bread roll"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "mit"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "Käse"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "und"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "einen"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "Kaffee"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "zum"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "Mitnehmen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "He hands the saleswoman a reusable cup.",
       "targetText": "Er gibt der Verkäuferin einen wiederverwendbaren Becher.",
       "tokens": [
@@ -177,7 +184,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "She carefully places the rolls into a paper bag and explains that the rye bread will be fresh from the oven in ten minutes.",
       "targetText": "Sie legt die Brötchen sorgfältig in eine Papiertüte und erklärt, dass das Roggenbrot in zehn Minuten frisch aus dem Ofen kommt.",
       "tokens": [
@@ -274,7 +281,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "Jonas opts for the quicker choice and thanks her with a clear \"vielen Dank\" at the end.",
       "targetText": "Jonas entscheidet sich trotzdem für die schnelle Variante und bedankt sich mit einem klaren „vielen Dank“ am Ende.",
       "tokens": [
@@ -356,7 +363,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "Outside, he meets a neighbor who wants to pick up the same rye bread. They laugh about their hungry cats at home.",
       "targetText": "Draußen trifft er eine Nachbarin, die dasselbe Roggenbrot abholen will. Sie lachen über ihre hungrigen Katzen zu Hause.",
       "tokens": [
@@ -439,7 +446,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "Jonas says goodbye to his neighbor and heads to work with his breakfast.",
       "targetText": "Jonas verabschiedet sich von der Nachbarin und geht mit seinem Frühstück zur Arbeit.",
       "tokens": [

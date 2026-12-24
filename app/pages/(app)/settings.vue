@@ -65,7 +65,10 @@ usePageSeo({
     <SitePageHeader title="Settings" />
 
     <div class="grid gap-x-16 gap-y-12 md:grid-cols-2 lg:gap-x-28">
-      <ProfileSettingsCard title="About you" description="Saved only on your devices.">
+      <ProfileSettingsCard
+        title="About you"
+        description="Add your name and a little about you."
+      >
         <form class="flex w-full flex-col items-start gap-5" @submit.prevent="saveDetails">
           <ProfileDetailFields
             v-model:name="name"
@@ -80,7 +83,7 @@ usePageSeo({
 
       <ProfileSettingsCard
         title="Other devices"
-        description="Connect a phone or computer once, and they update each other whenever both have the app open."
+        description="Practice on your phone and your computer and pick up where you left off. Pair them once, and they catch up whenever both have Lantice open."
       >
         <SyncPanel />
       </ProfileSettingsCard>
@@ -91,16 +94,19 @@ usePageSeo({
           data-action="switch-effects"
           v-model="effects.isEnabled"
           label="Effects"
-          description="Animations and confetti"
+          description="Play animations as you type, and confetti when you finish"
         />
         <ProfileInstallRow />
       </ProfileSettingsCard>
 
       <ProfileSettingsCard
         title="Your data"
-        description="Everything is saved only on your devices."
+        description="Start your progress over, or delete your profile."
       >
-        <ProfileDeleteDialog @confirmed="deleteProfile" />
+        <div class="flex flex-wrap gap-3">
+          <ProfileResetDialog @confirmed="accountStore.resetProgress" />
+          <ProfileDeleteDialog @confirmed="deleteProfile" />
+        </div>
       </ProfileSettingsCard>
     </div>
   </div>

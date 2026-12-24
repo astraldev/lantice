@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "In her grandmother's studio, in the heart of Montmartre, Emma discovered a world she had never tried to understand. Canvases were stacked against the walls, some finished, others barely begun.",
-      "targetText": "Dans l'atelier de sa grand-mère, au cœur de Montmartre, Emma découvrit un univers qu'elle n'avait jamais cherché à comprendre. Des toiles s'empilaient contre les murs, certaines achevées, d'autres à peine commencées.",
+      "sourceText": "In her grandmother's studio, in the heart of Montmartre, Emma discovered a world she had never tried to understand.",
+      "targetText": "Dans l'atelier de sa grand-mère, au cœur de Montmartre, Emma découvrit un univers qu'elle n'avait jamais cherché à comprendre.",
       "tokens": [
         {
           "index": 0,
@@ -100,66 +100,73 @@
           "index": 18,
           "text": "comprendre",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Canvases were stacked against the walls, some finished, others barely begun.",
+      "targetText": "Des toiles s'empilaient contre les murs, certaines achevées, d'autres à peine commencées.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Des"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "toiles"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "empilaient",
           "leadingPunct": "s'"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "contre"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "les"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "murs",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "certaines"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "achevées",
           "trailingPunct": ","
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "autres",
           "leadingPunct": "d'"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "à"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "peine"
         },
         {
-          "index": 30,
+          "index": 11,
           "text": "commencées",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "Her grandmother, Marguerite, had been a painter for sixty years. Her works adorned a few galleries in the neighborhood, but no one had ever really studied them.",
-      "targetText": "Sa grand-mère, Marguerite, était peintre depuis soixante ans. Ses œuvres ornaient quelques galeries du quartier, mais personne ne les avait jamais vraiment étudiées.",
+      "index": 2,
+      "sourceText": "Her grandmother, Marguerite, had been a painter for sixty years.",
+      "targetText": "Sa grand-mère, Marguerite, était peintre depuis soixante ans.",
       "tokens": [
         {
           "index": 0,
@@ -195,75 +202,82 @@
           "index": 7,
           "text": "ans",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Her works adorned a few galleries in the neighborhood, but no one had ever really studied them.",
+      "targetText": "Ses œuvres ornaient quelques galeries du quartier, mais personne ne les avait jamais vraiment étudiées.",
+      "tokens": [
         {
-          "index": 8,
+          "index": 0,
           "text": "Ses"
         },
         {
-          "index": 9,
+          "index": 1,
           "text": "œuvres"
         },
         {
-          "index": 10,
+          "index": 2,
           "text": "ornaient"
         },
         {
-          "index": 11,
+          "index": 3,
           "text": "quelques"
         },
         {
-          "index": 12,
+          "index": 4,
           "text": "galeries"
         },
         {
-          "index": 13,
+          "index": 5,
           "text": "du"
         },
         {
-          "index": 14,
+          "index": 6,
           "text": "quartier",
           "trailingPunct": ","
         },
         {
-          "index": 15,
+          "index": 7,
           "text": "mais"
         },
         {
-          "index": 16,
+          "index": 8,
           "text": "personne"
         },
         {
-          "index": 17,
+          "index": 9,
           "text": "ne"
         },
         {
-          "index": 18,
+          "index": 10,
           "text": "les"
         },
         {
-          "index": 19,
+          "index": 11,
           "text": "avait"
         },
         {
-          "index": 20,
+          "index": 12,
           "text": "jamais"
         },
         {
-          "index": 21,
+          "index": 13,
           "text": "vraiment"
         },
         {
-          "index": 22,
+          "index": 14,
           "text": "étudiées",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "While tidying the studio after Marguerite's passing, Emma noticed a strange detail. Each canvas carried clues: a street name carved into the frame, a tiny date under a tree, an initial in a corner of sky.",
-      "targetText": "En rangeant l'atelier après le décès de Marguerite, Emma remarqua un détail étrange. Chaque toile portait des indices : un nom de rue gravé dans le cadre, une date minuscule sous un arbre, une initiale dans un coin de ciel.",
+      "index": 4,
+      "sourceText": "While tidying the studio after Marguerite's passing, Emma noticed a strange detail.",
+      "targetText": "En rangeant l'atelier après le décès de Marguerite, Emma remarqua un détail étrange.",
       "tokens": [
         {
           "index": 0,
@@ -320,122 +334,129 @@
           "index": 12,
           "text": "étrange",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Each canvas carried clues: a street name carved into the frame, a tiny date under a tree, an initial in a corner of sky.",
+      "targetText": "Chaque toile portait des indices : un nom de rue gravé dans le cadre, une date minuscule sous un arbre, une initiale dans un coin de ciel.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Chaque"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "toile",
           "gloss": "the canvas"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "portait"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "des"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "indices",
           "trailingPunct": " :"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "un"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "nom"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "de"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "rue"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "gravé"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "dans"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "le"
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "cadre",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 13,
           "text": "une"
         },
         {
-          "index": 27,
+          "index": 14,
           "text": "date"
         },
         {
-          "index": 28,
+          "index": 15,
           "text": "minuscule"
         },
         {
-          "index": 29,
+          "index": 16,
           "text": "sous"
         },
         {
-          "index": 30,
+          "index": 17,
           "text": "un"
         },
         {
-          "index": 31,
+          "index": 18,
           "text": "arbre",
           "trailingPunct": ","
         },
         {
-          "index": 32,
+          "index": 19,
           "text": "une"
         },
         {
-          "index": 33,
+          "index": 20,
           "text": "initiale"
         },
         {
-          "index": 34,
+          "index": 21,
           "text": "dans"
         },
         {
-          "index": 35,
+          "index": 22,
           "text": "un"
         },
         {
-          "index": 36,
+          "index": 23,
           "text": "coin"
         },
         {
-          "index": 37,
+          "index": 24,
           "text": "de"
         },
         {
-          "index": 38,
+          "index": 25,
           "text": "ciel",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Emma set out to decipher them. She arranged the canvases in chronological order of the hidden dates. A narrative emerged: a story of exile, a child left behind, a promise of return never kept.",
-      "targetText": "Emma entreprit de les décrypter. Elle disposa les toiles par ordre chronologique des dates cachées. Un récit émergea : une histoire d'exil, un enfant laissé derrière, une promesse de retour jamais tenue.",
+      "index": 6,
+      "sourceText": "Emma set out to decipher them. She arranged the canvases in chronological order of the hidden dates.",
+      "targetText": "Emma entreprit de les décrypter. Elle disposa les toiles par ordre chronologique des dates cachées.",
       "tokens": [
         {
           "index": 0,
@@ -498,80 +519,87 @@
           "index": 14,
           "text": "cachées",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "A narrative emerged: a story of exile, a child left behind, a promise of return never kept.",
+      "targetText": "Un récit émergea : une histoire d'exil, un enfant laissé derrière, une promesse de retour jamais tenue.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Un"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "récit"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "émergea",
           "trailingPunct": " :"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "une"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "histoire"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "exil",
           "leadingPunct": "d'",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "un"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "enfant"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "laissé"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "derrière",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "une"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "promesse"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "de"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "retour"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "jamais"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "tenue",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 8,
       "sourceText": "She understood that her grandmother had never stopped painting the same story: that of her twin brother, lost during the war, whose trace she had never found.",
       "targetText": "Elle comprit que sa grand-mère n'avait jamais cessé de peindre la même histoire : celle de son frère jumeau, perdu pendant la guerre, dont elle n'avait jamais retrouvé la trace.",
       "tokens": [
@@ -700,9 +728,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Why encode her story in paintings instead of simply telling it? Emma spent hours searching for an answer. Then she found a letter in the easel drawer.",
-      "targetText": "Pourquoi coder son histoire dans des tableaux au lieu de la raconter simplement ? Emma passa des heures à chercher une réponse. Puis elle trouva une lettre dans le tiroir du chevalet.",
+      "index": 9,
+      "sourceText": "Why encode her story in paintings instead of simply telling it? Emma spent hours searching for an answer.",
+      "targetText": "Pourquoi coder son histoire dans des tableaux au lieu de la raconter simplement ? Emma passa des heures à chercher une réponse.",
       "tokens": [
         {
           "index": 0,
@@ -790,54 +818,61 @@
           "index": 20,
           "text": "réponse",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "Then she found a letter in the easel drawer.",
+      "targetText": "Puis elle trouva une lettre dans le tiroir du chevalet.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Puis"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "elle"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "trouva"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "une"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "lettre"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "dans"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "le"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "tiroir"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "du"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "chevalet",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The letter, written in 1944, explained everything: Marguerite had promised her brother to tell their story if he never returned. The paintings were her testimony.",
-      "targetText": "La lettre, écrite en 1944, expliquait tout : Marguerite avait promis à son frère de raconter leur histoire s'il ne revenait pas. Les tableaux étaient son témoignage.",
+      "index": 11,
+      "sourceText": "The letter, written in 1944, explained everything: Marguerite had promised her brother to tell their story if he never returned.",
+      "targetText": "La lettre, écrite en 1944, expliquait tout : Marguerite avait promis à son frère de raconter leur histoire s'il ne revenait pas.",
       "tokens": [
         {
           "index": 0,
@@ -927,34 +962,41 @@
           "index": 20,
           "text": "pas",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "The paintings were her testimony.",
+      "targetText": "Les tableaux étaient son témoignage.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Les"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "tableaux"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "étaient"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "son"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "témoignage",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Emma felt the weight of more than eighty years of silence. Her grandmother had never spoken of this story. She had painted it, day after day, canvas after canvas.",
-      "targetText": "Emma se sentit traversée par le poids de ce silence de plus de quatre-vingts ans. Sa grand-mère n'avait jamais parlé de cette histoire. Elle l'avait peinte, jour après jour, toile après toile.",
+      "index": 13,
+      "sourceText": "Emma felt the weight of more than eighty years of silence. Her grandmother had never spoken of this story.",
+      "targetText": "Emma se sentit traversée par le poids de ce silence de plus de quatre-vingts ans. Sa grand-mère n'avait jamais parlé de cette histoire.",
       "tokens": [
         {
           "index": 0,
@@ -1050,45 +1092,52 @@
           "index": 22,
           "text": "histoire",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "She had painted it, day after day, canvas after canvas.",
+      "targetText": "Elle l'avait peinte, jour après jour, toile après toile.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Elle"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "avait",
           "leadingPunct": "l'"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "peinte",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "jour"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "après"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "jour",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "toile",
           "gloss": "the canvas"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "après"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "toile",
           "trailingPunct": ".",
           "gloss": "the canvas"
@@ -1096,9 +1145,9 @@
       ]
     },
     {
-      "index": 8,
-      "sourceText": "She decided to continue her grandmother's work. She organized an exhibition: The Memory Factory. Marguerite's canvases were shown in the order of their secret code.",
-      "targetText": "Elle décida de continuer le travail de sa grand-mère. Elle organisa une exposition : La Fabrique du souvenir. Les toiles de Marguerite y furent montrées dans l'ordre de leur code secret.",
+      "index": 15,
+      "sourceText": "She decided to continue her grandmother's work. She organized an exhibition: The Memory Factory.",
+      "targetText": "Elle décida de continuer le travail de sa grand-mère. Elle organisa une exposition : La Fabrique du souvenir.",
       "tokens": [
         {
           "index": 0,
@@ -1171,67 +1220,74 @@
           "text": "souvenir",
           "trailingPunct": ".",
           "gloss": "the memory"
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "Marguerite's canvases were shown in the order of their secret code.",
+      "targetText": "Les toiles de Marguerite y furent montrées dans l'ordre de leur code secret.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Les"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "toiles"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "de"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "Marguerite"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "y"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "furent"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "montrées"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "dans"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "ordre",
           "leadingPunct": "l'"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "de"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "leur"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "code"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "secret",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Visitors saw landscapes of Montmartre. But Emma, for her part, finally saw the story no one had known how to read. Sometimes, silence is the highest form of memory.",
-      "targetText": "Les visiteurs voyaient des paysages de Montmartre. Mais Emma, elle, voyait enfin l'histoire que personne n'avait su lire. Parfois, le silence est la plus haute forme de mémoire.",
+      "index": 17,
+      "sourceText": "Visitors saw landscapes of Montmartre. But Emma, for her part, finally saw the story no one had known how to read.",
+      "targetText": "Les visiteurs voyaient des paysages de Montmartre. Mais Emma, elle, voyait enfin l'histoire que personne n'avait su lire.",
       "tokens": [
         {
           "index": 0,
@@ -1310,46 +1366,53 @@
           "index": 17,
           "text": "lire",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "Sometimes, silence is the highest form of memory.",
+      "targetText": "Parfois, le silence est la plus haute forme de mémoire.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Parfois",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "le"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "silence"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "est"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "la"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "plus"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "haute"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "forme"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "de"
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "mémoire",
           "trailingPunct": "."
         }

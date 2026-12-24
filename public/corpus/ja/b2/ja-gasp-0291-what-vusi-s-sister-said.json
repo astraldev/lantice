@@ -457,8 +457,8 @@
     },
     {
       "index": 2,
-      "sourceText": "\"What have you done?\" cried Vusi. \"That egg was for a cake. The cake was for my sister's wedding. What will my sister say if there is no wedding cake?\"",
-      "targetText": "「何てことしてくれるんだ！」とブーシーは叫びました。「これはケーキのための卵なんだ。そのケーキは僕のお姉ちゃんの結婚式のためのものなんだ。ウェディングケーキが無かったら、お姉ちゃん何て言うかなぁ……」",
+      "sourceText": "\"What have you done?\" cried Vusi. \"That egg was for a cake. The cake was for my sister's wedding.",
+      "targetText": "「何てことしてくれるんだ！」 とブーシーは叫びました。 「これはケーキのための卵なんだ。 そのケーキは僕のお姉ちゃんの結婚式のためのものなんだ。",
       "tokens": [
         {
           "index": 0,
@@ -613,63 +613,70 @@
           "index": 36,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "What will my sister say if there is no wedding cake?\"",
+      "targetText": "ウェディングケーキが無かったら、お姉ちゃん何て言うかなぁ……」",
+      "tokens": [
         {
-          "index": 37,
+          "index": 0,
           "text": "ウェディング"
         },
         {
-          "index": 38,
+          "index": 1,
           "text": "ケーキ"
         },
         {
-          "index": 39,
+          "index": 2,
           "text": "が"
         },
         {
-          "index": 40,
+          "index": 3,
           "text": "無"
         },
         {
-          "index": 41,
+          "index": 4,
           "text": "かったら",
           "trailingPunct": "、"
         },
         {
-          "index": 42,
+          "index": 5,
           "text": "お"
         },
         {
-          "index": 43,
+          "index": 6,
           "text": "姉ちゃん"
         },
         {
-          "index": 44,
+          "index": 7,
           "text": "何"
         },
         {
-          "index": 45,
+          "index": 8,
           "text": "て"
         },
         {
-          "index": 46,
+          "index": 9,
           "text": "言う"
         },
         {
-          "index": 47,
+          "index": 10,
           "text": "か"
         },
         {
-          "index": 48,
+          "index": 11,
           "text": "なぁ",
           "trailingPunct": "……」"
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "The boys were sorry for teasing Vusi. \"We can't help with the cake, but here is a walking stick for your sister,\" said one. Vusi continued on his journey.",
-      "targetText": "少年たちはブーシーをからかったことを謝り、「僕たちはケーキを作ることはできないけど、代わりにこのステッキを君のお姉さんにやるよ。」と言い、ステッキを渡しました。ブーシーは再び歩き始めました。",
+      "index": 4,
+      "sourceText": "The boys were sorry for teasing Vusi. \"We can't help with the cake, but here is a walking stick for your sister,\" said one.",
+      "targetText": "少年たちはブーシーをからかったことを謝り、「僕たちはケーキを作ることはできないけど、代わりにこのステッキを君のお姉さんにやるよ。」 と言い、ステッキを渡しました。",
       "tokens": [
         {
           "index": 0,
@@ -844,46 +851,53 @@
           "index": 41,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Vusi continued on his journey.",
+      "targetText": "ブーシーは再び歩き始めました。",
+      "tokens": [
         {
-          "index": 42,
+          "index": 0,
           "text": "ブー"
         },
         {
-          "index": 43,
+          "index": 1,
           "text": "シー"
         },
         {
-          "index": 44,
+          "index": 2,
           "text": "は"
         },
         {
-          "index": 45,
+          "index": 3,
           "text": "再び"
         },
         {
-          "index": 46,
+          "index": 4,
           "text": "歩き"
         },
         {
-          "index": 47,
+          "index": 5,
           "text": "始め"
         },
         {
-          "index": 48,
+          "index": 6,
           "text": "ま"
         },
         {
-          "index": 49,
+          "index": 7,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Along the way he met two men building a house. \"Can we use that strong stick?\" asked one. But the stick was not strong enough for building, and it broke.",
-      "targetText": "道の途中、ブーシーは家を建てている二人の男に出会いました。男の人はブーシーに「その丈夫そうな木を使ってもいいかな？」と聞きました。しかしそのステッキは家を建てられるほど十分に強くはなく、折れてしまいました。",
+      "index": 6,
+      "sourceText": "Along the way he met two men building a house. \"Can we use that strong stick?\" asked one.",
+      "targetText": "道の途中、ブーシーは家を建てている二人の男に出会いました。 男の人はブーシーに「その丈夫そうな木を使ってもいいかな？」 と聞きました。",
       "tokens": [
         {
           "index": 0,
@@ -1053,99 +1067,106 @@
           "index": 40,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "But the stick was not strong enough for building, and it broke.",
+      "targetText": "しかしそのステッキは家を建てられるほど十分に強くはなく、折れてしまいました。",
+      "tokens": [
         {
-          "index": 41,
+          "index": 0,
           "text": "しかし"
         },
         {
-          "index": 42,
+          "index": 1,
           "text": "その"
         },
         {
-          "index": 43,
+          "index": 2,
           "text": "ステッキ"
         },
         {
-          "index": 44,
+          "index": 3,
           "text": "は"
         },
         {
-          "index": 45,
+          "index": 4,
           "text": "家"
         },
         {
-          "index": 46,
+          "index": 5,
           "text": "を"
         },
         {
-          "index": 47,
+          "index": 6,
           "text": "建て"
         },
         {
-          "index": 48,
+          "index": 7,
           "text": "られる"
         },
         {
-          "index": 49,
+          "index": 8,
           "text": "ほど"
         },
         {
-          "index": 50,
+          "index": 9,
           "text": "十分"
         },
         {
-          "index": 51,
+          "index": 10,
           "text": "に"
         },
         {
-          "index": 52,
+          "index": 11,
           "text": "強"
         },
         {
-          "index": 53,
+          "index": 12,
           "text": "く"
         },
         {
-          "index": 54,
+          "index": 13,
           "text": "は"
         },
         {
-          "index": 55,
+          "index": 14,
           "text": "なく",
           "trailingPunct": "、"
         },
         {
-          "index": 56,
+          "index": 15,
           "text": "折"
         },
         {
-          "index": 57,
+          "index": 16,
           "text": "れ"
         },
         {
-          "index": 58,
+          "index": 17,
           "text": "て"
         },
         {
-          "index": 59,
+          "index": 18,
           "text": "しま"
         },
         {
-          "index": 60,
+          "index": 19,
           "text": "いま"
         },
         {
-          "index": 61,
+          "index": 20,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "\"What have you done?\" cried Vusi. \"That stick was a gift for my sister. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
-      "targetText": "「何てことしてくれるんだ！」とブーシーは叫びました。「そのステッキはお姉ちゃんへの贈り物なんだ。果物狩りの少年が、ケーキに使う卵を割ったお詫びにくれたんだ。そのケーキはお姉ちゃんのウェディングケーキだったんだ。卵も、ケーキも、それから贈り物も無い。お姉ちゃん何て言うだろう……」",
+      "index": 8,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That stick was a gift for my sister.",
+      "targetText": "「何てことしてくれるんだ！」 とブーシーは叫びました。 「そのステッキはお姉ちゃんへの贈り物なんだ。",
       "tokens": [
         {
           "index": 0,
@@ -1243,188 +1264,202 @@
           "index": 22,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister's wedding.",
+      "targetText": "果物狩りの少年が、ケーキに使う卵を割ったお詫びにくれたんだ。 そのケーキはお姉ちゃんのウェディングケーキだったんだ。",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "果物"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "狩り"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "の"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "少年"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "が",
           "trailingPunct": "、"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "ケーキ"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "に"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "使う"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "卵"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "を"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "割った"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "お詫び"
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "に"
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "く"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "れ"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "たん"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "だ",
           "trailingPunct": "。"
         },
         {
-          "index": 40,
+          "index": 17,
           "text": "その"
         },
         {
-          "index": 41,
+          "index": 18,
           "text": "ケーキ"
         },
         {
-          "index": 42,
+          "index": 19,
           "text": "は"
         },
         {
-          "index": 43,
+          "index": 20,
           "text": "お"
         },
         {
-          "index": 44,
+          "index": 21,
           "text": "姉ちゃん"
         },
         {
-          "index": 45,
+          "index": 22,
           "text": "の"
         },
         {
-          "index": 46,
+          "index": 23,
           "text": "ウェディング"
         },
         {
-          "index": 47,
+          "index": 24,
           "text": "ケーキ"
         },
         {
-          "index": 48,
+          "index": 25,
           "text": "だったん"
         },
         {
-          "index": 49,
+          "index": 26,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "Now there is no egg, no cake, and no gift. What will my sister say?\"",
+      "targetText": "卵も、ケーキも、それから贈り物も無い。 お姉ちゃん何て言うだろう……」",
+      "tokens": [
         {
-          "index": 50,
+          "index": 0,
           "text": "卵"
         },
         {
-          "index": 51,
+          "index": 1,
           "text": "も",
           "trailingPunct": "、"
         },
         {
-          "index": 52,
+          "index": 2,
           "text": "ケーキ"
         },
         {
-          "index": 53,
+          "index": 3,
           "text": "も",
           "trailingPunct": "、"
         },
         {
-          "index": 54,
+          "index": 4,
           "text": "それから"
         },
         {
-          "index": 55,
+          "index": 5,
           "text": "贈り物"
         },
         {
-          "index": 56,
+          "index": 6,
           "text": "も"
         },
         {
-          "index": 57,
+          "index": 7,
           "text": "無い",
           "trailingPunct": "。"
         },
         {
-          "index": 58,
+          "index": 8,
           "text": "お"
         },
         {
-          "index": 59,
+          "index": 9,
           "text": "姉ちゃん"
         },
         {
-          "index": 60,
+          "index": 10,
           "text": "何"
         },
         {
-          "index": 61,
+          "index": 11,
           "text": "て"
         },
         {
-          "index": 62,
+          "index": 12,
           "text": "言う"
         },
         {
-          "index": 63,
+          "index": 13,
           "text": "だ"
         },
         {
-          "index": 64,
+          "index": 14,
           "text": "ろう",
           "trailingPunct": "……」"
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The builders were sorry for breaking the stick. \"We can't help with the cake, but here is some thatch for your sister,\" said one. And so Vusi continued on his journey.",
-      "targetText": "大工は、「僕らはケーキを作れないけど、代わりにお姉さんにこの藁をあげよう。」と言って、ステッキを折ったことを謝りました。そしてブーシーはまた歩き始めました。",
+      "index": 11,
+      "sourceText": "The builders were sorry for breaking the stick. \"We can't help with the cake, but here is some thatch for your sister,\" said one.",
+      "targetText": "大工は、「僕らはケーキを作れないけど、代わりにお姉さんにこの藁をあげよう。」 と言って、ステッキを折ったことを謝りました。",
       "tokens": [
         {
           "index": 0,
@@ -1563,50 +1598,57 @@
           "index": 32,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "And so Vusi continued on his journey.",
+      "targetText": "そしてブーシーはまた歩き始めました。",
+      "tokens": [
         {
-          "index": 33,
+          "index": 0,
           "text": "そして"
         },
         {
-          "index": 34,
+          "index": 1,
           "text": "ブー"
         },
         {
-          "index": 35,
+          "index": 2,
           "text": "シー"
         },
         {
-          "index": 36,
+          "index": 3,
           "text": "は"
         },
         {
-          "index": 37,
+          "index": 4,
           "text": "また"
         },
         {
-          "index": 38,
+          "index": 5,
           "text": "歩き"
         },
         {
-          "index": 39,
+          "index": 6,
           "text": "始め"
         },
         {
-          "index": 40,
+          "index": 7,
           "text": "ま"
         },
         {
-          "index": 41,
+          "index": 8,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Along the way, Vusi met a farmer and a cow. \"What delicious thatch, can I have a nibble?\" asked the cow. But the thatch was so tasty that the cow ate it all!",
-      "targetText": "道の途中、ブーシーは農家のおじさんと牛に出会いました。「何て美味しそうな藁なんだ、少しかじっていいかな？」と牛は尋ねました。しかし藁はとてもおいしく、なんと牛は藁を全部たいらげてしまいました。",
+      "index": 13,
+      "sourceText": "Along the way, Vusi met a farmer and a cow. \"What delicious thatch, can I have a nibble?\" asked the cow.",
+      "targetText": "道の途中、ブーシーは農家のおじさんと牛に出会いました。 「何て美味しそうな藁なんだ、少しかじっていいかな？」 と牛は尋ねました。",
       "tokens": [
         {
           "index": 0,
@@ -1753,91 +1795,98 @@
           "index": 34,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "But the thatch was so tasty that the cow ate it all!",
+      "targetText": "しかし藁はとてもおいしく、なんと牛は藁を全部たいらげてしまいました。",
+      "tokens": [
         {
-          "index": 35,
+          "index": 0,
           "text": "しかし"
         },
         {
-          "index": 36,
+          "index": 1,
           "text": "藁"
         },
         {
-          "index": 37,
+          "index": 2,
           "text": "は"
         },
         {
-          "index": 38,
+          "index": 3,
           "text": "とても"
         },
         {
-          "index": 39,
+          "index": 4,
           "text": "おい"
         },
         {
-          "index": 40,
+          "index": 5,
           "text": "しく",
           "trailingPunct": "、"
         },
         {
-          "index": 41,
+          "index": 6,
           "text": "なんと"
         },
         {
-          "index": 42,
+          "index": 7,
           "text": "牛"
         },
         {
-          "index": 43,
+          "index": 8,
           "text": "は"
         },
         {
-          "index": 44,
+          "index": 9,
           "text": "藁"
         },
         {
-          "index": 45,
+          "index": 10,
           "text": "を"
         },
         {
-          "index": 46,
+          "index": 11,
           "text": "全部"
         },
         {
-          "index": 47,
+          "index": 12,
           "text": "たい"
         },
         {
-          "index": 48,
+          "index": 13,
           "text": "ら"
         },
         {
-          "index": 49,
+          "index": 14,
           "text": "げ"
         },
         {
-          "index": 50,
+          "index": 15,
           "text": "て"
         },
         {
-          "index": 51,
+          "index": 16,
           "text": "しま"
         },
         {
-          "index": 52,
+          "index": 17,
           "text": "いま"
         },
         {
-          "index": 53,
+          "index": 18,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "\"What have you done?\" cried Vusi. \"That thatch was a gift for my sister. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for my sister's cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
-      "targetText": "「何てことしてくれるんだ！」とブーシーは叫びました。「あの藁はお姉ちゃんへの贈り物だったんだ。大工が、果物狩りの少年からもらったステッキを折ったお詫びにくれたんだ。果物狩りの少年は、お姉ちゃんへのケーキに使う卵を割ったお詫びにステッキをくれたんだ。そのケーキは、お姉ちゃんの結婚式のためのものだったんだ。そして今、卵も、ケーキも、そして贈り物も無い。お姉ちゃん何て言うかなぁ……」",
+      "index": 15,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That thatch was a gift for my sister.",
+      "targetText": "「何てことしてくれるんだ！」 とブーシーは叫びました。 「あの藁はお姉ちゃんへの贈り物だったんだ。",
       "tokens": [
         {
           "index": 0,
@@ -1935,306 +1984,327 @@
           "index": 22,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "The builders gave me the thatch because they broke the stick from the fruit pickers.",
+      "targetText": "大工が、果物狩りの少年からもらったステッキを折ったお詫びにくれたんだ。",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "大工"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "が",
           "trailingPunct": "、"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "果物"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "狩り"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "の"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "少年"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "から"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "も"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "らった"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "ステッキ"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "を"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "折った"
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "お詫び"
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "に"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "く"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "れ"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "たん"
         },
         {
-          "index": 40,
+          "index": 17,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "The fruit pickers gave me the stick because they broke the egg for my sister's cake. The cake was for my sister's wedding.",
+      "targetText": "果物狩りの少年は、お姉ちゃんへのケーキに使う卵を割ったお詫びにステッキをくれたんだ。 そのケーキは、お姉ちゃんの結婚式のためのものだったんだ。",
+      "tokens": [
         {
-          "index": 41,
+          "index": 0,
           "text": "果物"
         },
         {
-          "index": 42,
+          "index": 1,
           "text": "狩り"
         },
         {
-          "index": 43,
+          "index": 2,
           "text": "の"
         },
         {
-          "index": 44,
+          "index": 3,
           "text": "少年"
         },
         {
-          "index": 45,
+          "index": 4,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 46,
+          "index": 5,
           "text": "お"
         },
         {
-          "index": 47,
+          "index": 6,
           "text": "姉ちゃん"
         },
         {
-          "index": 48,
+          "index": 7,
           "text": "へ"
         },
         {
-          "index": 49,
+          "index": 8,
           "text": "の"
         },
         {
-          "index": 50,
+          "index": 9,
           "text": "ケーキ"
         },
         {
-          "index": 51,
+          "index": 10,
           "text": "に"
         },
         {
-          "index": 52,
+          "index": 11,
           "text": "使う"
         },
         {
-          "index": 53,
+          "index": 12,
           "text": "卵"
         },
         {
-          "index": 54,
+          "index": 13,
           "text": "を"
         },
         {
-          "index": 55,
+          "index": 14,
           "text": "割った"
         },
         {
-          "index": 56,
+          "index": 15,
           "text": "お詫び"
         },
         {
-          "index": 57,
+          "index": 16,
           "text": "に"
         },
         {
-          "index": 58,
+          "index": 17,
           "text": "ステッキ"
         },
         {
-          "index": 59,
+          "index": 18,
           "text": "を"
         },
         {
-          "index": 60,
+          "index": 19,
           "text": "く"
         },
         {
-          "index": 61,
+          "index": 20,
           "text": "れ"
         },
         {
-          "index": 62,
+          "index": 21,
           "text": "たん"
         },
         {
-          "index": 63,
+          "index": 22,
           "text": "だ",
           "trailingPunct": "。"
         },
         {
-          "index": 64,
+          "index": 23,
           "text": "その"
         },
         {
-          "index": 65,
+          "index": 24,
           "text": "ケーキ"
         },
         {
-          "index": 66,
+          "index": 25,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 67,
+          "index": 26,
           "text": "お"
         },
         {
-          "index": 68,
+          "index": 27,
           "text": "姉ちゃん"
         },
         {
-          "index": 69,
+          "index": 28,
           "text": "の"
         },
         {
-          "index": 70,
+          "index": 29,
           "text": "結婚式"
         },
         {
-          "index": 71,
+          "index": 30,
           "text": "の"
         },
         {
-          "index": 72,
+          "index": 31,
           "text": "ため"
         },
         {
-          "index": 73,
+          "index": 32,
           "text": "の"
         },
         {
-          "index": 74,
+          "index": 33,
           "text": "もの"
         },
         {
-          "index": 75,
+          "index": 34,
           "text": "だったん"
         },
         {
-          "index": 76,
+          "index": 35,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "Now there is no egg, no cake, and no gift. What will my sister say?\"",
+      "targetText": "そして今、卵も、ケーキも、そして贈り物も無い。 お姉ちゃん何て言うかなぁ……」",
+      "tokens": [
         {
-          "index": 77,
+          "index": 0,
           "text": "そして"
         },
         {
-          "index": 78,
+          "index": 1,
           "text": "今",
           "trailingPunct": "、"
         },
         {
-          "index": 79,
+          "index": 2,
           "text": "卵"
         },
         {
-          "index": 80,
+          "index": 3,
           "text": "も",
           "trailingPunct": "、"
         },
         {
-          "index": 81,
+          "index": 4,
           "text": "ケーキ"
         },
         {
-          "index": 82,
+          "index": 5,
           "text": "も",
           "trailingPunct": "、"
         },
         {
-          "index": 83,
+          "index": 6,
           "text": "そして"
         },
         {
-          "index": 84,
+          "index": 7,
           "text": "贈り物"
         },
         {
-          "index": 85,
+          "index": 8,
           "text": "も"
         },
         {
-          "index": 86,
+          "index": 9,
           "text": "無い",
           "trailingPunct": "。"
         },
         {
-          "index": 87,
+          "index": 10,
           "text": "お"
         },
         {
-          "index": 88,
+          "index": 11,
           "text": "姉ちゃん"
         },
         {
-          "index": 89,
+          "index": 12,
           "text": "何"
         },
         {
-          "index": 90,
+          "index": 13,
           "text": "て"
         },
         {
-          "index": 91,
+          "index": 14,
           "text": "言う"
         },
         {
-          "index": 92,
+          "index": 15,
           "text": "か"
         },
         {
-          "index": 93,
+          "index": 16,
           "text": "なぁ",
           "trailingPunct": "……」"
         }
       ]
     },
     {
-      "index": 9,
+      "index": 19,
       "sourceText": "The cow was sorry she was greedy. The farmer agreed that the cow could go with Vusi as a gift for his sister. And so Vusi carried on.",
       "targetText": "牛は食いしん坊を謝りました。農家のおじさんは、牛がお姉さんへの贈り物としてブーシーに付いて行くことに賛成しました。そしてまたブーシーは歩き始めました。",
       "tokens": [
@@ -2405,7 +2475,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 20,
       "sourceText": "But the cow ran back to the farmer at supper time. And Vusi got lost on his journey. He arrived very late for his sister's wedding. The guests were already eating.",
       "targetText": "けれど牛は、夕食の時間になると農家のおじさんのもとへ帰ってしまいました。そしてブーシーは道に迷ってしまいました。ブーシーがお姉さんのところに着いたのはだいぶ遅かったので、とっくにパーティーは始まっていました。",
       "tokens": [
@@ -2641,9 +2711,9 @@
       ]
     },
     {
-      "index": 11,
-      "sourceText": "\"What shall I do?\" cried Vusi. \"The cow that ran away was a gift, in return for the thatch the builders gave me. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding. Now there is no egg, no cake, and no gift.\"",
-      "targetText": "「どうしよう。」ブーシーは叫びました。「贈り物の牛は逃げちゃった。大工は、果物狩りの少年からもらったステッキを折ったお詫びに藁をくれたんだ。果物狩りは、ケーキに使う卵を割ったお詫びにステッキをくれたんだ。そのケーキは結婚式のためのものだったんだ。今、卵も、ケーキも、それから贈り物も無いよ……」",
+      "index": 21,
+      "sourceText": "\"What shall I do?\" cried Vusi. \"The cow that ran away was a gift, in return for the thatch the builders gave me.",
+      "targetText": "「どうしよう。」 ブーシーは叫びました。 「贈り物の牛は逃げちゃった。",
       "tokens": [
         {
           "index": 0,
@@ -2705,248 +2775,269 @@
           "index": 13,
           "text": "ちゃった",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "The builders gave me the thatch because they broke the stick from the fruit pickers.",
+      "targetText": "大工は、果物狩りの少年からもらったステッキを折ったお詫びに藁をくれたんだ。",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "大工"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "果物"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "狩り"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "の"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "少年"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "から"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "も"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "らった"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "ステッキ"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "を"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "折った"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "お詫び"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "に"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "藁"
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "を"
         },
         {
-          "index": 30,
+          "index": 16,
           "text": "く"
         },
         {
-          "index": 31,
+          "index": 17,
           "text": "れ"
         },
         {
-          "index": 32,
+          "index": 18,
           "text": "たん"
         },
         {
-          "index": 33,
+          "index": 19,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "sourceText": "The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding.",
+      "targetText": "果物狩りは、ケーキに使う卵を割ったお詫びにステッキをくれたんだ。 そのケーキは結婚式のためのものだったんだ。",
+      "tokens": [
         {
-          "index": 34,
+          "index": 0,
           "text": "果物"
         },
         {
-          "index": 35,
+          "index": 1,
           "text": "狩り"
         },
         {
-          "index": 36,
+          "index": 2,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 37,
+          "index": 3,
           "text": "ケーキ"
         },
         {
-          "index": 38,
+          "index": 4,
           "text": "に"
         },
         {
-          "index": 39,
+          "index": 5,
           "text": "使う"
         },
         {
-          "index": 40,
+          "index": 6,
           "text": "卵"
         },
         {
-          "index": 41,
+          "index": 7,
           "text": "を"
         },
         {
-          "index": 42,
+          "index": 8,
           "text": "割った"
         },
         {
-          "index": 43,
+          "index": 9,
           "text": "お詫び"
         },
         {
-          "index": 44,
+          "index": 10,
           "text": "に"
         },
         {
-          "index": 45,
+          "index": 11,
           "text": "ステッキ"
         },
         {
-          "index": 46,
+          "index": 12,
           "text": "を"
         },
         {
-          "index": 47,
+          "index": 13,
           "text": "く"
         },
         {
-          "index": 48,
+          "index": 14,
           "text": "れ"
         },
         {
-          "index": 49,
+          "index": 15,
           "text": "たん"
         },
         {
-          "index": 50,
+          "index": 16,
           "text": "だ",
           "trailingPunct": "。"
         },
         {
-          "index": 51,
+          "index": 17,
           "text": "その"
         },
         {
-          "index": 52,
+          "index": 18,
           "text": "ケーキ"
         },
         {
-          "index": 53,
+          "index": 19,
           "text": "は"
         },
         {
-          "index": 54,
+          "index": 20,
           "text": "結婚式"
         },
         {
-          "index": 55,
+          "index": 21,
           "text": "の"
         },
         {
-          "index": 56,
+          "index": 22,
           "text": "ため"
         },
         {
-          "index": 57,
+          "index": 23,
           "text": "の"
         },
         {
-          "index": 58,
+          "index": 24,
           "text": "もの"
         },
         {
-          "index": 59,
+          "index": 25,
           "text": "だったん"
         },
         {
-          "index": 60,
+          "index": 26,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "Now there is no egg, no cake, and no gift.\"",
+      "targetText": "今、卵も、ケーキも、それから贈り物も無いよ……」",
+      "tokens": [
         {
-          "index": 61,
+          "index": 0,
           "text": "今",
           "trailingPunct": "、"
         },
         {
-          "index": 62,
+          "index": 1,
           "text": "卵"
         },
         {
-          "index": 63,
+          "index": 2,
           "text": "も",
           "trailingPunct": "、"
         },
         {
-          "index": 64,
+          "index": 3,
           "text": "ケーキ"
         },
         {
-          "index": 65,
+          "index": 4,
           "text": "も",
           "trailingPunct": "、"
         },
         {
-          "index": 66,
+          "index": 5,
           "text": "それから"
         },
         {
-          "index": 67,
+          "index": 6,
           "text": "贈り物"
         },
         {
-          "index": 68,
+          "index": 7,
           "text": "も"
         },
         {
-          "index": 69,
+          "index": 8,
           "text": "無い"
         },
         {
-          "index": 70,
+          "index": 9,
           "text": "よ",
           "trailingPunct": "……」"
         }
       ]
     },
     {
-      "index": 12,
+      "index": 25,
       "sourceText": "Vusi's sister thought for a while, then she said, \"Vusi my brother, I don't really care about gifts. I don't even care about the cake! We are all here together, I am happy. Now put on your smart clothes and let's celebrate this day!\" And so that's what Vusi did.",
       "targetText": "ブーシーのお姉さんは少しの間考えて、それから言いました。「私の弟、ブーシー。私はほんとに贈り物のことは気にしてないわ。それどころかケーキのことさえ気にしてない！みんなが揃って、私はそれだけで嬉しいわよ。さあ、かっこいい服に着替えて、今日をお祝いしましょう！」そして、ブーシーはその通りにしました。",
       "tokens": [

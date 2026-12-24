@@ -81,8 +81,8 @@
     },
     {
       "index": 1,
-      "sourceText": "Her brother was blasting music and her mother was endlessly chatting on the phone. So she decided to go to the neighborhood library, a haven of silence.",
-      "targetText": "Su hermano escuchaba música a todo volumen y su madre hablaba por teléfono sin parar. Por eso, decidió ir a la biblioteca del barrio, un refugio de silencio.",
+      "sourceText": "Her brother was blasting music and her mother was endlessly chatting on the phone.",
+      "targetText": "Su hermano escuchaba música a todo volumen y su madre hablaba por teléfono sin parar.",
       "tokens": [
         {
           "index": 0,
@@ -144,67 +144,74 @@
           "index": 14,
           "text": "parar",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "So she decided to go to the neighborhood library, a haven of silence.",
+      "targetText": "Por eso, decidió ir a la biblioteca del barrio, un refugio de silencio.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Por"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "eso",
           "trailingPunct": ","
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "decidió"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "ir"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "a"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "la"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "biblioteca"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "del"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "barrio",
           "trailingPunct": ",",
           "gloss": "neighborhood"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "un"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "refugio"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "de"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "silencio",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "When she arrived, she found a table by the window and carefully took out her books. For an hour, she read quietly and took notes.",
       "targetText": "Al llegar, encontró una mesa junto a la ventana y sacó sus libros con cuidado. Durante una hora, leyó en silencio y tomó notas.",
       "tokens": [
@@ -313,7 +320,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "Then an older man sat near her and dropped some papers on the floor. Clara helped him pick them up, smiling kindly.",
       "targetText": "Luego, un señor mayor se sentó cerca de ella y dejó caer unos papeles al suelo. Clara lo ayudó a recogerlos, sonriendo con amabilidad.",
       "tokens": [
@@ -421,7 +428,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "The man smiled and told her he had been a history teacher for thirty years.",
       "targetText": "El hombre sonrió y le dijo que había sido profesor de historia durante treinta años.",
       "tokens": [
@@ -490,7 +497,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "Before leaving, he recommended a fascinating book about ancient travels.",
       "targetText": "Antes de irse, le recomendó un libro fascinante sobre viajes antiguos.",
       "tokens": [
@@ -544,7 +551,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "Clara went home with her notes finished and an intriguing new book for the weekend.",
       "targetText": "Clara volvió a casa con sus apuntes terminados y una nueva lectura intrigante para el fin de semana.",
       "tokens": [

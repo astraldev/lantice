@@ -632,8 +632,8 @@
     },
     {
       "index": 7,
-      "sourceText": "While he wrapped the portions, Hugo and Chloé started chatting. He was an architect; she worked in a bookshop in Old Lyon.",
-      "targetText": "Pendant qu'il emballait les parts, Hugo et Chloé se mirent à discuter. Il était architecte ; elle travaillait dans une librairie du Vieux Lyon.",
+      "sourceText": "While he wrapped the portions, Hugo and Chloé started chatting.",
+      "targetText": "Pendant qu'il emballait les parts, Hugo et Chloé se mirent à discuter.",
       "tokens": [
         {
           "index": 0,
@@ -685,57 +685,64 @@
           "index": 11,
           "text": "discuter",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "He was an architect; she worked in a bookshop in Old Lyon.",
+      "targetText": "Il était architecte ; elle travaillait dans une librairie du Vieux Lyon.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Il"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "était"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "architecte",
           "trailingPunct": " ;"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "elle"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "travaillait"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "dans"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "une"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "librairie"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "du"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "Vieux"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "Lyon",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
+      "index": 9,
       "sourceText": "\"Do you know a good place to taste Comté with a glass of wine?\" asked Hugo. Chloé thought for a second.",
       "targetText": "« Vous connaissez un bon endroit pour déguster du Comté avec un verre de vin ? » demanda Hugo. Chloé réfléchit une seconde.",
       "tokens": [
@@ -826,7 +833,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 10,
       "sourceText": "\"Yes, actually, the bistro at the bottom of my street. If you want, I'll show you.\" Their competition had turned into a date.",
       "targetText": "« Oui, justement, le bistro en bas de ma rue. Si vous voulez, je vous montrerai. » Leur compétition s'était transformée en rendez-vous.",
       "tokens": [

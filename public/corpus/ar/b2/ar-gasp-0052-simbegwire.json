@@ -1799,8 +1799,8 @@
     },
     {
       "index": 10,
-      "sourceText": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, \"Simbegwire, my brother's child!\" The other women stopped washing and helped Simbegwire to climb down from the tree. Her aunt hugged the little girl and tried to comfort her.",
-      "targetText": "رفعت المرأة نظرها إلى أعلى الشجرة، وعندما رأت الفتاة وقطعتَيْ الغطاء الملونتين صاحت: \"سمبقواير ... ابنة أخي!\". توقفت بقية النساء عن غسل الثياب وساعدن سمبقواير على النزول من أعلى الشجرة. عانقت العمة الطفلة الصغيرة وحاولت مواساتها.",
+      "sourceText": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, \"Simbegwire, my brother's child!\"",
+      "targetText": "رفعت المرأة نظرها إلى أعلى الشجرة، وعندما رأت الفتاة وقطعتَيْ الغطاء الملونتين صاحت: \"سمبقواير ... ابنة أخي!\".",
       "tokens": [
         {
           "index": 0,
@@ -1870,89 +1870,96 @@
           "index": 15,
           "text": "أخي",
           "trailingPunct": "!\"."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "The other women stopped washing and helped Simbegwire to climb down from the tree. Her aunt hugged the little girl and tried to comfort her.",
+      "targetText": "توقفت بقية النساء عن غسل الثياب وساعدن سمبقواير على النزول من أعلى الشجرة. عانقت العمة الطفلة الصغيرة وحاولت مواساتها.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "توقفت"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "بقية"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "النساء"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "عن"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "غسل"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "الثياب"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "وساعدن"
         },
         {
-          "index": 23,
+          "index": 7,
           "text": "سمبقواير"
         },
         {
-          "index": 24,
+          "index": 8,
           "text": "على"
         },
         {
-          "index": 25,
+          "index": 9,
           "text": "النزول"
         },
         {
-          "index": 26,
+          "index": 10,
           "text": "من"
         },
         {
-          "index": 27,
+          "index": 11,
           "text": "أعلى"
         },
         {
-          "index": 28,
+          "index": 12,
           "text": "الشجرة",
           "trailingPunct": "."
         },
         {
-          "index": 29,
+          "index": 13,
           "text": "عانقت"
         },
         {
-          "index": 30,
+          "index": 14,
           "text": "العمة"
         },
         {
-          "index": 31,
+          "index": 15,
           "text": "الطفلة"
         },
         {
-          "index": 32,
+          "index": 16,
           "text": "الصغيرة"
         },
         {
-          "index": 33,
+          "index": 17,
           "text": "وحاولت"
         },
         {
-          "index": 34,
+          "index": 18,
           "text": "مواساتها",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 11,
+      "index": 12,
       "sourceText": "Simbegwire's aunt took the child to her own house. She gave Simbegwire warm food, and tucked her in bed with her mother's blanket. That night, Simbegwire cried as she went to sleep. But they were tears of relief. She knew her aunt would look after her.",
       "targetText": "أخذت العمة الصغيرة معها إلى منزلها وقدمت لها طعاما ساخنا ووضعتها في سرير لتنام وغطاء أمها معها. ليلتها بكت سمبقواير قبل أن تنام لكنها كانت دموع فرح وسعادة، إذ أنها أدركت بأن عمتها سوف تعتني بها.",
       "tokens": [
@@ -2106,7 +2113,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 13,
       "sourceText": "When Simbegwire's father returned home, he found her room empty. \"What happened, Anita?\" he asked with a heavy heart. The woman explained that Simbegwire had run away. \"I wanted her to respect me,\" she said. \"But perhaps I was too strict.\" Simbegwire's father left the house and went in the direction of the stream. He continued to his sister's village to find out if she had seen Simbegwire.",
       "targetText": "عندما عاد أب سمبقواير إلى المنزل، وجد غرفتها خالية. انزعج الأب وسأل أنيتا عن ابنته وقلبه مثقل بالحزن: \"أنيتا، ما الذي حصل؟\" أجابت أنيتا بأن سمبقواير قد هربت من المنزل، مضيفة: \"كنت أريدها أن تحترمني: لكن أظن أنني قد قسوت عليها بعض الشيء\". غادر الأب البيت مسرعاً في اتجاه النهر، وواصل طريقه نحو بيت أخته، أملا في أن تكون قد رأت سمبقواير.",
       "tokens": [
@@ -2375,7 +2382,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 14,
       "sourceText": "Simbegwire was playing with her cousins when she saw her father from far away. She was scared he might be angry, so she ran inside the house to hide. But her father went to her and said, \"Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you. I am proud of you and I love you.\" They agreed that Simbegwire would stay with her aunt as long as she wanted to.",
       "targetText": "كانت سمبقواير تلعب مع أبناء عمتها عندما رأت أباها مقبلا من بعيد. أصابها ذعر شديد من أن يكون غاضباً منها فأسرعت بالاختباء داخل المنزل. لكن أباها أسرع إليها قائلا: \"عزيزتي سمبقواير، لقد وجدتِ أماً رائعة لك ... تحبك وتفهمك، أحبك صغيرتي وأنا فخور بك\". اتفق الجميع على أن تظل سمبقواير مع عمتها طالما أرادت ذلك.",
       "tokens": [
@@ -2607,7 +2614,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 15,
       "sourceText": "Her father visited her every day. Eventually, he came with Anita. She reached out for Simbegwire's hand. \"I'm so sorry little one, I was wrong,\" she cried. \"Will you let me try again?\" Simbegwire looked at her father and his worried face. Then she stepped forward slowly and put her arms around Anita.",
       "targetText": "كان أبوها يزورها كل يوم. وأخيرا اصطحب معه أنيتا إلى منزل أخته. أمسكت أنيتا بيد سمبقواير هذه المرة وقالت باكية: \"سامحيني صغيرتي، لقد أخطأت في حقك، هلا منحتني فرصة أخرى؟\" نظرت سمبقواير إلى أبيها فرأت قلقا يعلو وجهه. فتقدمت ببطء نحو أنيتا وأحاطتها بذراعيها.",
       "tokens": [
@@ -2799,7 +2806,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 16,
       "sourceText": "The next week, Anita invited Simbegwire, with her cousins and aunt, to the house for a meal. What a feast! Anita prepared all of Simbegwire's favourite foods, and everyone ate until they were full. Then the children played while the adults talked. Simbegwire felt happy and brave. She decided that soon, very soon, she would return home to live with her father and her stepmother.",
       "targetText": "ومن الغد، دعت أنيتا سمبقواير وعمتها وأبناء عمتها إلى وجبة غذاء بمنزلها. كانت مأدبةً رائعةً، إذ أن أنيتا أعدت كل الأطباق التي تحبها سمبقواير. أكل الجميع حد التخمة وانغمس الأطفال في اللعب بينما انصرف الكبار يتجاذبون أطراف الحديث. شعرت سمبقواير بالفرح وبالشجاعة وقررت أن تعود قريبا جدا للعيش مع أبيها وزوجة أبيها في منزل العائلة",
       "tokens": [

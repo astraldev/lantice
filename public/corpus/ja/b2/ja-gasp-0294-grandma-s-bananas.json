@@ -462,8 +462,8 @@
     },
     {
       "index": 1,
-      "sourceText": "One day I saw a big straw basket placed in the sun outside Grandma's house. When I asked what it was for, the only answer I got was, \"It's my magic basket.\" Next to the basket, there were several banana leaves that Grandma turned from time to time. I was curious. \"What are the leaves for, Grandma?\" I asked. The only answer I got was, \"They are my magic leaves.\"",
-      "targetText": "ある日、大きなわらのカゴがおばあさんの家の外の日なたにおいてあるのを見たの。でも「これは何に使うの？」と聞いても、「これは私の魔法のカゴよ。」というだけ。カゴの横にあばあさんが時々ひっくり返す何枚かのバナナの葉っぱがあったから、すごく気になって「この葉っぱは何のためのもの？」と聞いたけど、やっぱり「魔法の葉っぱよ。」というだけ。",
+      "sourceText": "One day I saw a big straw basket placed in the sun outside Grandma's house.",
+      "targetText": "ある日、大きなわらのカゴがおばあさんの家の外の日なたにおいてあるのを見たの。",
       "tokens": [
         {
           "index": 0,
@@ -558,78 +558,286 @@
           "index": 22,
           "text": "の",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "When I asked what it was for, the only answer I got was, \"It's my magic basket.\"",
+      "targetText": "でも「これは何に使うの？」",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "でも"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "これ",
           "leadingPunct": "「"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "は"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "何"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "に"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "使う"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "の",
           "trailingPunct": "？」"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Next to the basket, there were several banana leaves that Grandma turned from time to time. I was curious.",
+      "targetText": "と聞いても、「これは私の魔法のカゴよ。」 というだけ。",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "と"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "聞"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "い"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "て"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "も",
           "trailingPunct": "、"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "これ",
           "leadingPunct": "「"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "は"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "私"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "の"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "魔法"
+        },
+        {
+          "index": 10,
+          "text": "の"
+        },
+        {
+          "index": 11,
+          "text": "カゴ"
+        },
+        {
+          "index": 12,
+          "text": "よ",
+          "trailingPunct": "。」"
+        },
+        {
+          "index": 13,
+          "text": "という"
+        },
+        {
+          "index": 14,
+          "text": "だけ",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "\"What are the leaves for, Grandma?\" I asked. The only answer I got was, \"They are my magic leaves.\"",
+      "targetText": "カゴの横にあばあさんが時々ひっくり返す何枚かのバナナの葉っぱがあったから、すごく気になって「この葉っぱは何のためのもの？」 と聞いたけど、やっぱり「魔法の葉っぱよ。」 というだけ。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "カゴ"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "横"
+        },
+        {
+          "index": 3,
+          "text": "に"
+        },
+        {
+          "index": 4,
+          "text": "あ"
+        },
+        {
+          "index": 5,
+          "text": "ばあさん"
+        },
+        {
+          "index": 6,
+          "text": "が"
+        },
+        {
+          "index": 7,
+          "text": "時々"
+        },
+        {
+          "index": 8,
+          "text": "ひっくり返す"
+        },
+        {
+          "index": 9,
+          "text": "何"
+        },
+        {
+          "index": 10,
+          "text": "枚"
+        },
+        {
+          "index": 11,
+          "text": "か"
+        },
+        {
+          "index": 12,
+          "text": "の"
+        },
+        {
+          "index": 13,
+          "text": "バナナ"
+        },
+        {
+          "index": 14,
+          "text": "の"
+        },
+        {
+          "index": 15,
+          "text": "葉っぱ"
+        },
+        {
+          "index": 16,
+          "text": "が"
+        },
+        {
+          "index": 17,
+          "text": "あった"
+        },
+        {
+          "index": 18,
+          "text": "から",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 19,
+          "text": "す"
+        },
+        {
+          "index": 20,
+          "text": "ごく"
+        },
+        {
+          "index": 21,
+          "text": "気"
+        },
+        {
+          "index": 22,
+          "text": "に"
+        },
+        {
+          "index": 23,
+          "text": "な"
+        },
+        {
+          "index": 24,
+          "text": "って"
+        },
+        {
+          "index": 25,
+          "text": "この",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 26,
+          "text": "葉っぱ"
+        },
+        {
+          "index": 27,
+          "text": "は"
+        },
+        {
+          "index": 28,
+          "text": "何"
+        },
+        {
+          "index": 29,
+          "text": "の"
+        },
+        {
+          "index": 30,
+          "text": "ため"
+        },
+        {
+          "index": 31,
+          "text": "の"
+        },
+        {
+          "index": 32,
+          "text": "もの",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 33,
+          "text": "と"
+        },
+        {
+          "index": 34,
+          "text": "聞"
+        },
+        {
+          "index": 35,
+          "text": "い"
+        },
+        {
+          "index": 36,
+          "text": "た"
+        },
+        {
+          "index": 37,
+          "text": "けど",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 38,
+          "text": "やっぱり"
+        },
+        {
+          "index": 39,
+          "text": "魔法",
+          "leadingPunct": "「"
         },
         {
           "index": 40,
@@ -637,7 +845,7 @@
         },
         {
           "index": 41,
-          "text": "カゴ"
+          "text": "葉っぱ"
         },
         {
           "index": 42,
@@ -652,198 +860,11 @@
           "index": 44,
           "text": "だけ",
           "trailingPunct": "。"
-        },
-        {
-          "index": 45,
-          "text": "カゴ"
-        },
-        {
-          "index": 46,
-          "text": "の"
-        },
-        {
-          "index": 47,
-          "text": "横"
-        },
-        {
-          "index": 48,
-          "text": "に"
-        },
-        {
-          "index": 49,
-          "text": "あ"
-        },
-        {
-          "index": 50,
-          "text": "ばあさん"
-        },
-        {
-          "index": 51,
-          "text": "が"
-        },
-        {
-          "index": 52,
-          "text": "時々"
-        },
-        {
-          "index": 53,
-          "text": "ひっくり返す"
-        },
-        {
-          "index": 54,
-          "text": "何"
-        },
-        {
-          "index": 55,
-          "text": "枚"
-        },
-        {
-          "index": 56,
-          "text": "か"
-        },
-        {
-          "index": 57,
-          "text": "の"
-        },
-        {
-          "index": 58,
-          "text": "バナナ"
-        },
-        {
-          "index": 59,
-          "text": "の"
-        },
-        {
-          "index": 60,
-          "text": "葉っぱ"
-        },
-        {
-          "index": 61,
-          "text": "が"
-        },
-        {
-          "index": 62,
-          "text": "あった"
-        },
-        {
-          "index": 63,
-          "text": "から",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 64,
-          "text": "す"
-        },
-        {
-          "index": 65,
-          "text": "ごく"
-        },
-        {
-          "index": 66,
-          "text": "気"
-        },
-        {
-          "index": 67,
-          "text": "に"
-        },
-        {
-          "index": 68,
-          "text": "な"
-        },
-        {
-          "index": 69,
-          "text": "って"
-        },
-        {
-          "index": 70,
-          "text": "この",
-          "leadingPunct": "「"
-        },
-        {
-          "index": 71,
-          "text": "葉っぱ"
-        },
-        {
-          "index": 72,
-          "text": "は"
-        },
-        {
-          "index": 73,
-          "text": "何"
-        },
-        {
-          "index": 74,
-          "text": "の"
-        },
-        {
-          "index": 75,
-          "text": "ため"
-        },
-        {
-          "index": 76,
-          "text": "の"
-        },
-        {
-          "index": 77,
-          "text": "もの",
-          "trailingPunct": "？」"
-        },
-        {
-          "index": 78,
-          "text": "と"
-        },
-        {
-          "index": 79,
-          "text": "聞"
-        },
-        {
-          "index": 80,
-          "text": "い"
-        },
-        {
-          "index": 81,
-          "text": "た"
-        },
-        {
-          "index": 82,
-          "text": "けど",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 83,
-          "text": "やっぱり"
-        },
-        {
-          "index": 84,
-          "text": "魔法",
-          "leadingPunct": "「"
-        },
-        {
-          "index": 85,
-          "text": "の"
-        },
-        {
-          "index": 86,
-          "text": "葉っぱ"
-        },
-        {
-          "index": 87,
-          "text": "よ",
-          "trailingPunct": "。」"
-        },
-        {
-          "index": 88,
-          "text": "という"
-        },
-        {
-          "index": 89,
-          "text": "だけ",
-          "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 2,
+      "index": 5,
       "sourceText": "It was so interesting watching Grandma, the bananas, the banana leaves and the big straw basket. But Grandma sent me off to my mother on an errand. \"Grandma, please, let me watch as you prepare...\" \"Don't be stubborn, child, do as you are told,\" she insisted. I took off running.",
       "targetText": "おばあちゃんの行動、バナナとバナナの葉っぱ、大きなわらのカゴを見ることはとても楽しかった。でも、おばあちゃんはいつも私にお母さんのところに行く用事を頼むの。「おばあちゃん、用意をしているところを見せて！」そう言っても「聞き分けが悪くてはだめよ。言うことを聞きなさい。」と言ってどうしても見せてくれなかった。だから、私は走り去ったの。",
       "tokens": [
@@ -1192,7 +1213,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 6,
       "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas. \"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\" It was so disappointing!",
       "targetText": "私がお母さんのところから帰ってきたとき、おばあちゃんはまだ外にすわっていた。でもそこにはかごもバナナもなかったの。「おばあちゃん、かごはどこ？バナナはどこ？それと……」「それらはみんな魔法の場所にあるのよ。」と、いつものようにいうだけ。私はとてもがっかりした。",
       "tokens": [
@@ -1452,7 +1473,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 7,
       "sourceText": "Two days later, Grandma sent me to fetch her walking stick from her bedroom. As soon as I opened the door, I was welcomed by the strong smell of ripening bananas. In the inner room was grandma's big magic straw basket. It was well hidden by an old blanket. I lifted it and sniffed that glorious smell.",
       "targetText": "二日後、おばあちゃんは「杖を取ってきて」と私に頼んだからおばあちゃんの寝る部屋に行ったの。そしたらね、ドアを開けたとたん、熟したバナナの強い香りがいっぱいに広がったの。そして、奥の部屋には古い毛布で上手に隠してある、あの魔法の大きなわらのカゴがあったの。私は毛布をめくり、そのすばらしい香りをくんくん嗅いだわ。",
       "tokens": [
@@ -1811,7 +1832,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 8,
       "sourceText": "Grandma's voice startled me when she called, \"What are you doing? Hurry up and bring me the stick.\" I hurried out with her walking stick. \"What are you smiling about?\" Grandma asked. Her question made me realise that I was still smiling at the discovery of her magic place.",
       "targetText": "「何してるの？早く杖を持ってきてちょうだい。」おばあちゃんにそう呼ばれたとき、私はその声にはっとして急いで杖を持っていった。「なんでそんなに笑っているの？」とおばあちゃんに尋ねられたとき、魔法の場所を見つけた嬉しさのあまりまだ自分が笑っていることに気がついたの。",
       "tokens": [
@@ -2127,9 +2148,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more. There was a bunch of very ripe ones. I picked one and hid it in my dress. After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
-      "targetText": "次の日、おばあちゃんがお母さんのところに来たとき、私はおばあちゃんの家に急いで行って、もう一度バナナを確認した。そこには見事に熟したバナナがあった。私は一つを取って、ワンピースの中に隠した。そして、かごに毛布をかけてから、家の裏に行き、急いでバナナを食べた。そのバナナは今まで食べたバナナで一番甘くて美味しかったわ！",
+      "index": 9,
+      "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more.",
+      "targetText": "次の日、おばあちゃんがお母さんのところに来たとき、私はおばあちゃんの家に急いで行って、もう一度バナナを確認した。",
       "tokens": [
         {
           "index": 0,
@@ -2254,247 +2275,261 @@
           "index": 29,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "There was a bunch of very ripe ones. I picked one and hid it in my dress.",
+      "targetText": "そこには見事に熟したバナナがあった。 私は一つを取って、ワンピースの中に隠した。",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "そこ"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "に"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "は"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "見事"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "に"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "熟"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "した"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "バナナ"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "が"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "あった",
           "trailingPunct": "。"
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "私"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "は"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "一つ"
         },
         {
-          "index": 43,
+          "index": 13,
           "text": "を"
         },
         {
-          "index": 44,
+          "index": 14,
           "text": "取"
         },
         {
-          "index": 45,
+          "index": 15,
           "text": "って",
           "trailingPunct": "、"
         },
         {
-          "index": 46,
+          "index": 16,
           "text": "ワンピース"
         },
         {
-          "index": 47,
+          "index": 17,
           "text": "の"
         },
         {
-          "index": 48,
+          "index": 18,
           "text": "中"
         },
         {
-          "index": 49,
+          "index": 19,
           "text": "に"
         },
         {
-          "index": 50,
+          "index": 20,
           "text": "隠し"
         },
         {
-          "index": 51,
+          "index": 21,
           "text": "た",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
+      "targetText": "そして、かごに毛布をかけてから、家の裏に行き、急いでバナナを食べた。 そのバナナは今まで食べたバナナで一番甘くて美味しかったわ！",
+      "tokens": [
         {
-          "index": 52,
+          "index": 0,
           "text": "そして",
           "trailingPunct": "、"
         },
         {
-          "index": 53,
+          "index": 1,
           "text": "かご"
         },
         {
-          "index": 54,
+          "index": 2,
           "text": "に"
         },
         {
-          "index": 55,
+          "index": 3,
           "text": "毛布"
         },
         {
-          "index": 56,
+          "index": 4,
           "text": "を"
         },
         {
-          "index": 57,
+          "index": 5,
           "text": "かけ"
         },
         {
-          "index": 58,
+          "index": 6,
           "text": "て"
         },
         {
-          "index": 59,
+          "index": 7,
           "text": "から",
           "trailingPunct": "、"
         },
         {
-          "index": 60,
+          "index": 8,
           "text": "家"
         },
         {
-          "index": 61,
+          "index": 9,
           "text": "の"
         },
         {
-          "index": 62,
+          "index": 10,
           "text": "裏"
         },
         {
-          "index": 63,
+          "index": 11,
           "text": "に"
         },
         {
-          "index": 64,
+          "index": 12,
           "text": "行き",
           "trailingPunct": "、"
         },
         {
-          "index": 65,
+          "index": 13,
           "text": "急"
         },
         {
-          "index": 66,
+          "index": 14,
           "text": "い"
         },
         {
-          "index": 67,
+          "index": 15,
           "text": "で"
         },
         {
-          "index": 68,
+          "index": 16,
           "text": "バナナ"
         },
         {
-          "index": 69,
+          "index": 17,
           "text": "を"
         },
         {
-          "index": 70,
+          "index": 18,
           "text": "食"
         },
         {
-          "index": 71,
+          "index": 19,
           "text": "べた",
           "trailingPunct": "。"
         },
         {
-          "index": 72,
+          "index": 20,
           "text": "その"
         },
         {
-          "index": 73,
+          "index": 21,
           "text": "バナナ"
         },
         {
-          "index": 74,
+          "index": 22,
           "text": "は"
         },
         {
-          "index": 75,
+          "index": 23,
           "text": "今まで"
         },
         {
-          "index": 76,
+          "index": 24,
           "text": "食"
         },
         {
-          "index": 77,
+          "index": 25,
           "text": "べた"
         },
         {
-          "index": 78,
+          "index": 26,
           "text": "バナナ"
         },
         {
-          "index": 79,
+          "index": 27,
           "text": "で"
         },
         {
-          "index": 80,
+          "index": 28,
           "text": "一番"
         },
         {
-          "index": 81,
+          "index": 29,
           "text": "甘"
         },
         {
-          "index": 82,
+          "index": 30,
           "text": "く"
         },
         {
-          "index": 83,
+          "index": 31,
           "text": "て"
         },
         {
-          "index": 84,
+          "index": 32,
           "text": "美味"
         },
         {
-          "index": 85,
+          "index": 33,
           "text": "しかった"
         },
         {
-          "index": 86,
+          "index": 34,
           "text": "わ",
           "trailingPunct": "！"
         }
       ]
     },
     {
-      "index": 7,
+      "index": 12,
       "sourceText": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe. I couldn't help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside. I just managed to hide the bananas under my dress and walked past her.",
       "targetText": "次の日、おばあちゃんが庭で野菜を採っている時、私はこっそりとバナナのとこへ行ってよく見ると、ほとんどが熟していた。私は我慢できずにひとふさになった４本のバナナを取ってしまったの。忍び足でドアのほうに歩いていた時、おばあちゃんが外で咳をしたのが聞こえた。私は必死にバナナを服の中に隠して、おばあちゃんに気づかれないようにこっそりそーっとそばを通った。",
       "tokens": [
@@ -2934,7 +2969,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 13,
       "sourceText": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market. I did not hurry to visit her that day. But I could not avoid her for long.",
       "targetText": "次の日は市の日だった。おばあちゃんは早起きして、いつも熟れたバナナとキャッサバをとり、市場に売りに行く。私はその日はおばあちゃんの家に行きたくなかった。でもずっとおばあちゃんから逃げ続けるなんてことはできなかった。",
       "tokens": [
@@ -3155,7 +3190,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 14,
       "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why. That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
       "targetText": "その日の夜、お母さんとお父さん、おばあちゃんに呼ばれた。理由はもちろん分かっていた。その夜寝るとき、盗みは絶対してはいけないと思った。おばあちゃんから、お母さんお父さんから、もちろん誰からも。",
       "tokens": [
