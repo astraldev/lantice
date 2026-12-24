@@ -403,8 +403,8 @@
     },
     {
       "index": 4,
-      "sourceText": "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do. Then he decided that Andiswa could join the team.",
-      "targetText": "Andiswa løp bort til treneren og tryglet om å få lov til å spille. Hva skulle han svare? Han bestemte seg for å la Andiswa få være med på laget.",
+      "sourceText": "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do.",
+      "targetText": "Andiswa løp bort til treneren og tryglet om å få lov til å spille. Hva skulle han svare?",
       "tokens": [
         {
           "index": 0,
@@ -479,60 +479,67 @@
           "index": 17,
           "text": "svare",
           "trailingPunct": "?"
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Then he decided that Andiswa could join the team.",
+      "targetText": "Han bestemte seg for å la Andiswa få være med på laget.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Han"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "bestemte"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "seg"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "for"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "la"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "Andiswa"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "få"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "være"
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "med"
         },
         {
-          "index": 28,
+          "index": 10,
           "text": "på"
         },
         {
-          "index": 29,
+          "index": 11,
           "text": "laget",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "The game was tough. Nobody had scored a goal by half time.",
       "targetText": "Det ble en hard kamp. Ingen hadde skåret mål etter første omgang.",
       "tokens": [
@@ -589,7 +596,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "During the second half of the match one of the boys passed the ball to Andiswa. She moved very fast towards the goal post. She kicked the ball hard and scored a goal.",
       "targetText": "I andre omgang sentret en gutt ballen til Andiswa. Hun løp mot målet, klinte til ballen og skåret.",
       "tokens": [
@@ -671,7 +678,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 8,
       "sourceText": "The crowd went wild with joy. Since that day, girls were also allowed to play soccer at the school.",
       "targetText": "Publikum var fra seg av glede. Siden den dagen fikk jenter også spille fotball på skolen.",
       "tokens": [

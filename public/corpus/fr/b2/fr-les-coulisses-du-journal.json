@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "At the regional newspaper Le Dauphiné, Inès was preparing her first serious investigation piece. For three weeks, she had been cross-referencing documents about a public contract awarded under questionable circumstances.",
-      "targetText": "Au journal régional Le Dauphiné, Inès préparait son premier sujet d'investigation sérieux. Depuis trois semaines, elle recoupait des documents sur un marché public attribué dans des conditions douteuses.",
+      "sourceText": "At the regional newspaper Le Dauphiné, Inès was preparing her first serious investigation piece.",
+      "targetText": "Au journal régional Le Dauphiné, Inès préparait son premier sujet d'investigation sérieux.",
       "tokens": [
         {
           "index": 0,
@@ -69,79 +69,86 @@
           "index": 11,
           "text": "sérieux",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "For three weeks, she had been cross-referencing documents about a public contract awarded under questionable circumstances.",
+      "targetText": "Depuis trois semaines, elle recoupait des documents sur un marché public attribué dans des conditions douteuses.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Depuis"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "trois"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "semaines",
           "trailingPunct": ","
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "elle"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "recoupait"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "des"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "documents"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "sur"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "un"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "marché"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "public"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "attribué"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "dans"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "des"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "conditions"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "douteuses",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "Her editor-in-chief, Paul, had taken her under his wing from day one. He was demanding but fair, and Inès respected his judgment above all else.",
-      "targetText": "Son rédacteur en chef, Paul, l'avait prise sous son aile dès son arrivée. Il était exigeant mais juste, et Inès respectait son jugement plus que tout.",
+      "index": 2,
+      "sourceText": "Her editor-in-chief, Paul, had taken her under his wing from day one.",
+      "targetText": "Son rédacteur en chef, Paul, l'avait prise sous son aile dès son arrivée.",
       "tokens": [
         {
           "index": 0,
@@ -198,65 +205,72 @@
           "index": 12,
           "text": "arrivée",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "He was demanding but fair, and Inès respected his judgment above all else.",
+      "targetText": "Il était exigeant mais juste, et Inès respectait son jugement plus que tout.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Il"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "était"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "exigeant"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "mais"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "juste",
           "trailingPunct": ","
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "et"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "Inès"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "respectait"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "son"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "jugement"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "plus"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "que"
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "tout",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
+      "index": 4,
       "sourceText": "\"Inès, your investigation on public contracts is solid,\" he said, flipping through the pages. \"But there's a problem.\" He paused. \"The main person implicated is a personal friend.\"",
       "targetText": "« Inès, ton enquête sur les marchés publics est solide, » dit-il en feuilletant les pages. « Mais il y a un problème. » Il marqua une pause. « Le principal mis en cause est un ami personnel. »",
       "tokens": [
@@ -405,9 +419,9 @@
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Inès remained silent. She immediately understood the weight of what he had just said. Paul wasn't explicitly asking her to bury the article. But the implication was clear.",
-      "targetText": "Inès resta silencieuse. Elle comprit immédiatement la portée de ce qu'il venait de dire. Paul ne lui demandait pas explicitement d'enterrer l'article. Mais le sous-entendu était clair.",
+      "index": 5,
+      "sourceText": "Inès remained silent. She immediately understood the weight of what he had just said.",
+      "targetText": "Inès resta silencieuse. Elle comprit immédiatement la portée de ce qu'il venait de dire.",
       "tokens": [
         {
           "index": 0,
@@ -467,67 +481,74 @@
           "index": 13,
           "text": "dire",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Paul wasn't explicitly asking her to bury the article. But the implication was clear.",
+      "targetText": "Paul ne lui demandait pas explicitement d'enterrer l'article. Mais le sous-entendu était clair.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Paul"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "ne"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "lui"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "demandait"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "pas"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "explicitement"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "enterrer",
           "leadingPunct": "d'"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "article",
           "leadingPunct": "l'",
           "trailingPunct": "."
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "Mais"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "le"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "sous-entendu"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "était"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "clair",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 7,
       "sourceText": "\"I've checked all my sources,\" she insisted. \"The documents are authentic. If we don't publish, we're betraying journalistic ethics.\"",
       "targetText": "« J'ai vérifié toutes mes sources, » insista-t-elle. « Les documents sont authentiques. Si on ne publie pas, c'est la déontologie qu'on trahit. »",
       "tokens": [
@@ -624,9 +645,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Paul rubbed his temples. \"We can't publish this. Not like this. Not now.\" He added nothing. The silence between them became heavy, charged with everything that couldn't be said.",
-      "targetText": "Paul se frotta les tempes. « On ne peut pas publier ça. Pas comme ça. Pas maintenant. » Il n'ajouta rien. Le silence entre eux devint lourd, chargé de tout ce qui ne pouvait pas être dit.",
+      "index": 8,
+      "sourceText": "Paul rubbed his temples. \"We can't publish this. Not like this. Not now.\" He added nothing.",
+      "targetText": "Paul se frotta les tempes. « On ne peut pas publier ça. Pas comme ça. Pas maintenant. » Il n'ajouta rien.",
       "tokens": [
         {
           "index": 0,
@@ -711,79 +732,86 @@
           "index": 18,
           "text": "rien",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "The silence between them became heavy, charged with everything that couldn't be said.",
+      "targetText": "Le silence entre eux devint lourd, chargé de tout ce qui ne pouvait pas être dit.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Le"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "silence"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "entre"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "eux"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "devint"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "lourd",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "chargé"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "de"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "tout"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "ce"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "qui"
         },
         {
-          "index": 30,
+          "index": 11,
           "text": "ne"
         },
         {
-          "index": 31,
+          "index": 12,
           "text": "pouvait"
         },
         {
-          "index": 32,
+          "index": 13,
           "text": "pas"
         },
         {
-          "index": 33,
+          "index": 14,
           "text": "être"
         },
         {
-          "index": 34,
+          "index": 15,
           "text": "dit",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "That night, Inès didn't sleep. She kept thinking about the faces of the people cited in the investigation, the public's right to know, Paul's career, her own.",
-      "targetText": "Cette nuit-là, Inès ne dormit pas. Elle repensait aux visages des personnes citées dans l'enquête, au droit du public à savoir, à la carrière de Paul, à la sienne.",
+      "index": 10,
+      "sourceText": "That night, Inès didn't sleep.",
+      "targetText": "Cette nuit-là, Inès ne dormit pas.",
       "tokens": [
         {
           "index": 0,
@@ -810,111 +838,118 @@
           "index": 5,
           "text": "pas",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "She kept thinking about the faces of the people cited in the investigation, the public's right to know, Paul's career, her own.",
+      "targetText": "Elle repensait aux visages des personnes citées dans l'enquête, au droit du public à savoir, à la carrière de Paul, à la sienne.",
+      "tokens": [
         {
-          "index": 6,
+          "index": 0,
           "text": "Elle"
         },
         {
-          "index": 7,
+          "index": 1,
           "text": "repensait"
         },
         {
-          "index": 8,
+          "index": 2,
           "text": "aux"
         },
         {
-          "index": 9,
+          "index": 3,
           "text": "visages"
         },
         {
-          "index": 10,
+          "index": 4,
           "text": "des"
         },
         {
-          "index": 11,
+          "index": 5,
           "text": "personnes"
         },
         {
-          "index": 12,
+          "index": 6,
           "text": "citées"
         },
         {
-          "index": 13,
+          "index": 7,
           "text": "dans"
         },
         {
-          "index": 14,
+          "index": 8,
           "text": "enquête",
           "leadingPunct": "l'",
           "trailingPunct": ",",
           "gloss": "the investigation"
         },
         {
-          "index": 15,
+          "index": 9,
           "text": "au"
         },
         {
-          "index": 16,
+          "index": 10,
           "text": "droit"
         },
         {
-          "index": 17,
+          "index": 11,
           "text": "du"
         },
         {
-          "index": 18,
+          "index": 12,
           "text": "public"
         },
         {
-          "index": 19,
+          "index": 13,
           "text": "à"
         },
         {
-          "index": 20,
+          "index": 14,
           "text": "savoir",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 15,
           "text": "à"
         },
         {
-          "index": 22,
+          "index": 16,
           "text": "la"
         },
         {
-          "index": 23,
+          "index": 17,
           "text": "carrière"
         },
         {
-          "index": 24,
+          "index": 18,
           "text": "de"
         },
         {
-          "index": 25,
+          "index": 19,
           "text": "Paul",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 20,
           "text": "à"
         },
         {
-          "index": 27,
+          "index": 21,
           "text": "la"
         },
         {
-          "index": 28,
+          "index": 22,
           "text": "sienne",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "The next day, she made a decision. She proposed entrusting the article to an independent editor and formally disclosing Paul's conflict of interest.",
-      "targetText": "Le lendemain, elle prit une décision. Elle proposa de confier l'article à une rédactrice indépendante et de signaler officiellement le conflit d'intérêts de Paul.",
+      "index": 12,
+      "sourceText": "The next day, she made a decision.",
+      "targetText": "Le lendemain, elle prit une décision.",
       "tokens": [
         {
           "index": 0,
@@ -941,47 +976,79 @@
           "index": 5,
           "text": "décision",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "She proposed entrusting the article to an independent editor and formally disclosing Paul's conflict of interest.",
+      "targetText": "Elle proposa de confier l'article à une rédactrice indépendante et de signaler officiellement le conflit d'intérêts de Paul.",
+      "tokens": [
         {
-          "index": 6,
+          "index": 0,
           "text": "Elle"
         },
         {
-          "index": 7,
+          "index": 1,
           "text": "proposa"
         },
         {
-          "index": 8,
+          "index": 2,
           "text": "de"
         },
         {
-          "index": 9,
+          "index": 3,
           "text": "confier"
         },
         {
-          "index": 10,
+          "index": 4,
           "text": "article",
           "leadingPunct": "l'"
         },
         {
-          "index": 11,
+          "index": 5,
           "text": "à"
         },
         {
-          "index": 12,
+          "index": 6,
           "text": "une"
         },
         {
-          "index": 13,
+          "index": 7,
           "text": "rédactrice"
         },
         {
-          "index": 14,
+          "index": 8,
           "text": "indépendante"
         },
         {
-          "index": 15,
+          "index": 9,
           "text": "et"
+        },
+        {
+          "index": 10,
+          "text": "de"
+        },
+        {
+          "index": 11,
+          "text": "signaler"
+        },
+        {
+          "index": 12,
+          "text": "officiellement"
+        },
+        {
+          "index": 13,
+          "text": "le"
+        },
+        {
+          "index": 14,
+          "text": "conflit"
+        },
+        {
+          "index": 15,
+          "text": "intérêts",
+          "leadingPunct": "d'"
         },
         {
           "index": 16,
@@ -989,38 +1056,13 @@
         },
         {
           "index": 17,
-          "text": "signaler"
-        },
-        {
-          "index": 18,
-          "text": "officiellement"
-        },
-        {
-          "index": 19,
-          "text": "le"
-        },
-        {
-          "index": 20,
-          "text": "conflit"
-        },
-        {
-          "index": 21,
-          "text": "intérêts",
-          "leadingPunct": "d'"
-        },
-        {
-          "index": 22,
-          "text": "de"
-        },
-        {
-          "index": 23,
           "text": "Paul",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
+      "index": 14,
       "sourceText": "Paul read the proposal without saying anything. Then he slowly nodded. “That's the right procedure. I'll step away from the story and inform management.”",
       "targetText": "Paul lut la proposition sans rien dire. Puis il hocha lentement la tête. « C'est la bonne procédure. Je vais me retirer du dossier et prévenir la direction. »",
       "tokens": [
@@ -1140,9 +1182,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "After another round of verification, the article appeared on the front page the following Thursday with the necessary facts and names. The paper received a call from the mayor's office that morning.",
-      "targetText": "Après une nouvelle vérification, l'article parut en une le jeudi suivant avec les faits et les noms nécessaires. Le journal reçut un appel du cabinet du maire dès le matin.",
+      "index": 15,
+      "sourceText": "After another round of verification, the article appeared on the front page the following Thursday with the necessary facts and names.",
+      "targetText": "Après une nouvelle vérification, l'article parut en une le jeudi suivant avec les faits et les noms nécessaires.",
       "tokens": [
         {
           "index": 0,
@@ -1218,61 +1260,68 @@
           "index": 17,
           "text": "nécessaires",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "The paper received a call from the mayor's office that morning.",
+      "targetText": "Le journal reçut un appel du cabinet du maire dès le matin.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Le"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "journal",
           "gloss": "the newspaper"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "reçut"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "un"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "appel"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "du"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "cabinet"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "du"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "maire"
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "dès"
         },
         {
-          "index": 28,
+          "index": 10,
           "text": "le"
         },
         {
-          "index": 29,
+          "index": 11,
           "text": "matin",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
+      "index": 17,
       "sourceText": "Paul never openly congratulated Inès. But as he left the office that evening, he left a note on her keyboard: “You made the right choice. Sometimes this job means knowing when to step aside to protect an investigation.”",
       "targetText": "Paul ne félicita jamais Inès ouvertement. Mais en quittant le bureau ce soir-là, il laissa sur son clavier un mot : « Tu as fait le bon choix. Le métier, parfois, c'est savoir se retirer pour protéger une enquête. »",
       "tokens": [

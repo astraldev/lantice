@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
-      "targetText": "Bestemors kjøkkenhage var full av durra, hirse og maniok. Men best av alt var bananene. Selv om bestemor hadde mange barnebarn, visste jeg i all hemmelighet at jeg var favoritten hennes. Hun inviterte meg ofte hjem til seg. Hun fortalte meg også små hemmeligheter. Men det var én hemmelighet hun ikke delte med meg: hvor hun modnet bananene.",
+      "sourceText": "Grandma's garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas.",
+      "targetText": "Bestemors kjøkkenhage var full av durra, hirse og maniok. Men best av alt var bananene.",
       "tokens": [
         {
           "index": 0,
@@ -80,189 +80,203 @@
           "index": 14,
           "text": "bananene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house.",
+      "targetText": "Selv om bestemor hadde mange barnebarn, visste jeg i all hemmelighet at jeg var favoritten hennes. Hun inviterte meg ofte hjem til seg.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Selv"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "om"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "bestemor"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "hadde"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "mange"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "barnebarn",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "visste"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "jeg"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "i"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "all"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "hemmelighet"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "at"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "jeg"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "var"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "favoritten"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "hennes",
           "trailingPunct": "."
         },
         {
-          "index": 31,
+          "index": 16,
           "text": "Hun"
         },
         {
-          "index": 32,
+          "index": 17,
           "text": "inviterte"
         },
         {
-          "index": 33,
+          "index": 18,
           "text": "meg"
         },
         {
-          "index": 34,
+          "index": 19,
           "text": "ofte"
         },
         {
-          "index": 35,
+          "index": 20,
           "text": "hjem"
         },
         {
-          "index": 36,
+          "index": 21,
           "text": "til"
         },
         {
-          "index": 37,
+          "index": 22,
           "text": "seg",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas.",
+      "targetText": "Hun fortalte meg også små hemmeligheter. Men det var én hemmelighet hun ikke delte med meg: hvor hun modnet bananene.",
+      "tokens": [
         {
-          "index": 38,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 39,
+          "index": 1,
           "text": "fortalte"
         },
         {
-          "index": 40,
+          "index": 2,
           "text": "meg"
         },
         {
-          "index": 41,
+          "index": 3,
           "text": "også"
         },
         {
-          "index": 42,
+          "index": 4,
           "text": "små"
         },
         {
-          "index": 43,
+          "index": 5,
           "text": "hemmeligheter",
           "trailingPunct": "."
         },
         {
-          "index": 44,
+          "index": 6,
           "text": "Men"
         },
         {
-          "index": 45,
+          "index": 7,
           "text": "det"
         },
         {
-          "index": 46,
+          "index": 8,
           "text": "var"
         },
         {
-          "index": 47,
+          "index": 9,
           "text": "én"
         },
         {
-          "index": 48,
+          "index": 10,
           "text": "hemmelighet"
         },
         {
-          "index": 49,
+          "index": 11,
           "text": "hun"
         },
         {
-          "index": 50,
+          "index": 12,
           "text": "ikke"
         },
         {
-          "index": 51,
+          "index": 13,
           "text": "delte"
         },
         {
-          "index": 52,
+          "index": 14,
           "text": "med"
         },
         {
-          "index": 53,
+          "index": 15,
           "text": "meg",
           "trailingPunct": ":"
         },
         {
-          "index": 54,
+          "index": 16,
           "text": "hvor"
         },
         {
-          "index": 55,
+          "index": 17,
           "text": "hun"
         },
         {
-          "index": 56,
+          "index": 18,
           "text": "modnet"
         },
         {
-          "index": 57,
+          "index": 19,
           "text": "bananene",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 3,
       "sourceText": "One day I saw a big straw basket placed in the sun outside Grandma's house. When I asked what it was for, the only answer I got was, \"It's my magic basket.\" Next to the basket, there were several banana leaves that Grandma turned from time to time. I was curious. \"What are the leaves for, Grandma?\" I asked. The only answer I got was, \"They are my magic leaves.\"",
       "targetText": "En dag så jeg en stor stråkurv som stod plassert utenfor huset til bestemor. Da jeg spurte hva den var ment for, fikk jeg svaret: «Det er den magiske kurven min.» Ved siden av kurven var det flere bananblader, som bestemor snudde fra tid til annen. Jeg var nysgjerrig: «Hva bruker du bladene til, bestemor?» spurte jeg. Det eneste svaret jeg fikk, var: «De er de magiske bladene mine.»",
       "tokens": [
@@ -561,9 +575,9 @@
       ]
     },
     {
-      "index": 2,
-      "sourceText": "It was so interesting watching Grandma, the bananas, the banana leaves and the big straw basket. But Grandma sent me off to my mother on an errand. \"Grandma, please, let me watch as you prepare...\" \"Don't be stubborn, child, do as you are told,\" she insisted. I took off running.",
-      "targetText": "Det var så interessant å se på bestemor, bananene, bananbladene og den store stråkurven. Men bestemor sendte meg av gårde til mamma for et ærend. «Bestemor, vær så snill, la meg få se på mens du forbereder ...» «Ikke vær så sta, jenta mi, gjør det du har blitt bedt om», insisterte hun. Jeg sprang av gårde.",
+      "index": 4,
+      "sourceText": "It was so interesting watching Grandma, the bananas, the banana leaves and the big straw basket.",
+      "targetText": "Det var så interessant å se på bestemor, bananene, bananbladene og den store stråkurven.",
       "tokens": [
         {
           "index": 0,
@@ -623,192 +637,206 @@
           "index": 13,
           "text": "stråkurven",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "But Grandma sent me off to my mother on an errand. \"Grandma, please, let me watch as you prepare...\"",
+      "targetText": "Men bestemor sendte meg av gårde til mamma for et ærend. «Bestemor, vær så snill, la meg få se på mens du forbereder ...»",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Men"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "bestemor"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "sendte"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "meg"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "av"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "gårde"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "til"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "mamma"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "for"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "et"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "ærend",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "Bestemor",
           "leadingPunct": "«",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "vær"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "så"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "snill",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "la"
         },
         {
-          "index": 30,
+          "index": 16,
           "text": "meg"
         },
         {
-          "index": 31,
+          "index": 17,
           "text": "få"
         },
         {
-          "index": 32,
+          "index": 18,
           "text": "se"
         },
         {
-          "index": 33,
+          "index": 19,
           "text": "på"
         },
         {
-          "index": 34,
+          "index": 20,
           "text": "mens"
         },
         {
-          "index": 35,
+          "index": 21,
           "text": "du"
         },
         {
-          "index": 36,
+          "index": 22,
           "text": "forbereder",
           "trailingPunct": "...»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "\"Don't be stubborn, child, do as you are told,\" she insisted. I took off running.",
+      "targetText": "«Ikke vær så sta, jenta mi, gjør det du har blitt bedt om», insisterte hun. Jeg sprang av gårde.",
+      "tokens": [
         {
-          "index": 37,
+          "index": 0,
           "text": "Ikke",
           "leadingPunct": "«"
         },
         {
-          "index": 38,
+          "index": 1,
           "text": "vær"
         },
         {
-          "index": 39,
+          "index": 2,
           "text": "så"
         },
         {
-          "index": 40,
+          "index": 3,
           "text": "sta",
           "trailingPunct": ","
         },
         {
-          "index": 41,
+          "index": 4,
           "text": "jenta"
         },
         {
-          "index": 42,
+          "index": 5,
           "text": "mi",
           "trailingPunct": ","
         },
         {
-          "index": 43,
+          "index": 6,
           "text": "gjør"
         },
         {
-          "index": 44,
+          "index": 7,
           "text": "det"
         },
         {
-          "index": 45,
+          "index": 8,
           "text": "du"
         },
         {
-          "index": 46,
+          "index": 9,
           "text": "har"
         },
         {
-          "index": 47,
+          "index": 10,
           "text": "blitt"
         },
         {
-          "index": 48,
+          "index": 11,
           "text": "bedt"
         },
         {
-          "index": 49,
+          "index": 12,
           "text": "om",
           "trailingPunct": "»,"
         },
         {
-          "index": 50,
+          "index": 13,
           "text": "insisterte"
         },
         {
-          "index": 51,
+          "index": 14,
           "text": "hun",
           "trailingPunct": "."
         },
         {
-          "index": 52,
+          "index": 15,
           "text": "Jeg"
         },
         {
-          "index": 53,
+          "index": 16,
           "text": "sprang"
         },
         {
-          "index": 54,
+          "index": 17,
           "text": "av"
         },
         {
-          "index": 55,
+          "index": 18,
           "text": "gårde",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas. \"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\" It was so disappointing!",
-      "targetText": "Da jeg kom tilbake, satt bestemor utenfor, men med verken kurven eller bananene. «Bestemor, hvor er kurven, hvor er bananene, og hvor ...» Men det eneste svaret jeg fikk, var: «De er på det magiske stedet mitt.» Det var så skuffende!",
+      "index": 7,
+      "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas.",
+      "targetText": "Da jeg kom tilbake, satt bestemor utenfor, men med verken kurven eller bananene.",
       "tokens": [
         {
           "index": 0,
@@ -864,131 +892,145 @@
           "index": 12,
           "text": "bananene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "\"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\"",
+      "targetText": "«Bestemor, hvor er kurven, hvor er bananene, og hvor ...» Men det eneste svaret jeg fikk, var: «De er på det magiske stedet mitt.»",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Bestemor",
           "leadingPunct": "«",
           "trailingPunct": ","
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "hvor"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "er"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "kurven",
           "trailingPunct": ","
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "hvor"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "er"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "bananene",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "og"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "hvor",
           "trailingPunct": "...»"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "Men"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "det"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "eneste"
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "svaret"
         },
         {
-          "index": 26,
+          "index": 13,
           "text": "jeg"
         },
         {
-          "index": 27,
+          "index": 14,
           "text": "fikk",
           "trailingPunct": ","
         },
         {
-          "index": 28,
+          "index": 15,
           "text": "var",
           "trailingPunct": ":"
         },
         {
-          "index": 29,
+          "index": 16,
           "text": "De",
           "leadingPunct": "«"
         },
         {
-          "index": 30,
+          "index": 17,
           "text": "er"
         },
         {
-          "index": 31,
+          "index": 18,
           "text": "på"
         },
         {
-          "index": 32,
+          "index": 19,
           "text": "det"
         },
         {
-          "index": 33,
+          "index": 20,
           "text": "magiske"
         },
         {
-          "index": 34,
+          "index": 21,
           "text": "stedet"
         },
         {
-          "index": 35,
+          "index": 22,
           "text": "mitt",
           "trailingPunct": ".»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "It was so disappointing!",
+      "targetText": "Det var så skuffende!",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "Det"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "så"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "skuffende",
           "trailingPunct": "!"
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Two days later, Grandma sent me to fetch her walking stick from her bedroom. As soon as I opened the door, I was welcomed by the strong smell of ripening bananas. In the inner room was grandma's big magic straw basket. It was well hidden by an old blanket. I lifted it and sniffed that glorious smell.",
-      "targetText": "To dager senere ba bestemor meg om å hente stokken hennes fra soverommet. Så snart jeg åpnet døra, ble jeg møtt av den sterke lukten av modne bananer. I det innerste rommet var bestemors store magiske stråkurv. Den var godt gjemt av et gammelt teppe. Jeg løftet det og luktet på den vidunderlige duften.",
+      "index": 10,
+      "sourceText": "Two days later, Grandma sent me to fetch her walking stick from her bedroom.",
+      "targetText": "To dager senere ba bestemor meg om å hente stokken hennes fra soverommet.",
       "tokens": [
         {
           "index": 0,
@@ -1042,182 +1084,203 @@
           "index": 12,
           "text": "soverommet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "As soon as I opened the door, I was welcomed by the strong smell of ripening bananas.",
+      "targetText": "Så snart jeg åpnet døra, ble jeg møtt av den sterke lukten av modne bananer.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Så"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "snart"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "jeg"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "åpnet"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "døra",
           "trailingPunct": ","
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "ble"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "jeg"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "møtt"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "av"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "den"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "sterke"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "lukten"
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "av"
         },
         {
-          "index": 26,
+          "index": 13,
           "text": "modne"
         },
         {
-          "index": 27,
+          "index": 14,
           "text": "bananer",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "In the inner room was grandma's big magic straw basket. It was well hidden by an old blanket.",
+      "targetText": "I det innerste rommet var bestemors store magiske stråkurv. Den var godt gjemt av et gammelt teppe.",
+      "tokens": [
         {
-          "index": 28,
+          "index": 0,
           "text": "I"
         },
         {
-          "index": 29,
+          "index": 1,
           "text": "det"
         },
         {
-          "index": 30,
+          "index": 2,
           "text": "innerste"
         },
         {
-          "index": 31,
+          "index": 3,
           "text": "rommet"
         },
         {
-          "index": 32,
+          "index": 4,
           "text": "var"
         },
         {
-          "index": 33,
+          "index": 5,
           "text": "bestemors"
         },
         {
-          "index": 34,
+          "index": 6,
           "text": "store"
         },
         {
-          "index": 35,
+          "index": 7,
           "text": "magiske"
         },
         {
-          "index": 36,
+          "index": 8,
           "text": "stråkurv",
           "trailingPunct": "."
         },
         {
-          "index": 37,
+          "index": 9,
           "text": "Den"
         },
         {
-          "index": 38,
+          "index": 10,
           "text": "var"
         },
         {
-          "index": 39,
+          "index": 11,
           "text": "godt"
         },
         {
-          "index": 40,
+          "index": 12,
           "text": "gjemt"
         },
         {
-          "index": 41,
+          "index": 13,
           "text": "av"
         },
         {
-          "index": 42,
+          "index": 14,
           "text": "et"
         },
         {
-          "index": 43,
+          "index": 15,
           "text": "gammelt"
         },
         {
-          "index": 44,
+          "index": 16,
           "text": "teppe",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "I lifted it and sniffed that glorious smell.",
+      "targetText": "Jeg løftet det og luktet på den vidunderlige duften.",
+      "tokens": [
         {
-          "index": 45,
+          "index": 0,
           "text": "Jeg"
         },
         {
-          "index": 46,
+          "index": 1,
           "text": "løftet"
         },
         {
-          "index": 47,
+          "index": 2,
           "text": "det"
         },
         {
-          "index": 48,
+          "index": 3,
           "text": "og"
         },
         {
-          "index": 49,
+          "index": 4,
           "text": "luktet"
         },
         {
-          "index": 50,
+          "index": 5,
           "text": "på"
         },
         {
-          "index": 51,
+          "index": 6,
           "text": "den"
         },
         {
-          "index": 52,
+          "index": 7,
           "text": "vidunderlige"
         },
         {
-          "index": 53,
+          "index": 8,
           "text": "duften",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Grandma's voice startled me when she called, \"What are you doing? Hurry up and bring me the stick.\" I hurried out with her walking stick. \"What are you smiling about?\" Grandma asked. Her question made me realise that I was still smiling at the discovery of her magic place.",
-      "targetText": "Bestemors stemme skremte meg da hun ropte: «Hva holder du på med?» «Skynd deg og ta med stokken.» Jeg skyndte meg ut med stokken hennes. «Hva er det du smiler for?» spurte bestemor. Spørsmålet hennes fikk meg til å innse at jeg fortsatt smilte over oppdagelsen av det magiske stedet hennes.",
+      "index": 14,
+      "sourceText": "Grandma's voice startled me when she called, \"What are you doing? Hurry up and bring me the stick.\" I hurried out with her walking stick.",
+      "targetText": "Bestemors stemme skremte meg da hun ropte: «Hva holder du på med?» «Skynd deg og ta med stokken.» Jeg skyndte meg ut med stokken hennes.",
       "tokens": [
         {
           "index": 0,
@@ -1324,121 +1387,135 @@
           "index": 24,
           "text": "hennes",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "\"What are you smiling about?\" Grandma asked.",
+      "targetText": "«Hva er det du smiler for?» spurte bestemor.",
+      "tokens": [
         {
-          "index": 25,
+          "index": 0,
           "text": "Hva",
           "leadingPunct": "«"
         },
         {
-          "index": 26,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 27,
+          "index": 2,
           "text": "det"
         },
         {
-          "index": 28,
+          "index": 3,
           "text": "du"
         },
         {
-          "index": 29,
+          "index": 4,
           "text": "smiler"
         },
         {
-          "index": 30,
+          "index": 5,
           "text": "for",
           "trailingPunct": "?»"
         },
         {
-          "index": 31,
+          "index": 6,
           "text": "spurte"
         },
         {
-          "index": 32,
+          "index": 7,
           "text": "bestemor",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "Her question made me realise that I was still smiling at the discovery of her magic place.",
+      "targetText": "Spørsmålet hennes fikk meg til å innse at jeg fortsatt smilte over oppdagelsen av det magiske stedet hennes.",
+      "tokens": [
         {
-          "index": 33,
+          "index": 0,
           "text": "Spørsmålet"
         },
         {
-          "index": 34,
+          "index": 1,
           "text": "hennes"
         },
         {
-          "index": 35,
+          "index": 2,
           "text": "fikk"
         },
         {
-          "index": 36,
+          "index": 3,
           "text": "meg"
         },
         {
-          "index": 37,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 38,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 39,
+          "index": 6,
           "text": "innse"
         },
         {
-          "index": 40,
+          "index": 7,
           "text": "at"
         },
         {
-          "index": 41,
+          "index": 8,
           "text": "jeg"
         },
         {
-          "index": 42,
+          "index": 9,
           "text": "fortsatt"
         },
         {
-          "index": 43,
+          "index": 10,
           "text": "smilte"
         },
         {
-          "index": 44,
+          "index": 11,
           "text": "over"
         },
         {
-          "index": 45,
+          "index": 12,
           "text": "oppdagelsen"
         },
         {
-          "index": 46,
+          "index": 13,
           "text": "av"
         },
         {
-          "index": 47,
+          "index": 14,
           "text": "det"
         },
         {
-          "index": 48,
+          "index": 15,
           "text": "magiske"
         },
         {
-          "index": 49,
+          "index": 16,
           "text": "stedet"
         },
         {
-          "index": 50,
+          "index": 17,
           "text": "hennes",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more. There was a bunch of very ripe ones. I picked one and hid it in my dress. After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
-      "targetText": "Neste dag, da bestemor kom for å besøke moren min, skyndte jeg meg av gårde til huset hennes for å sjekke bananene en gang til. Det var en klase veldig modne bananer der. Jeg tok én og gjemte den i kjolen min. Etter at jeg hadde dekket kurven, gikk jeg bak huset og spiste den fort. Det var den søteste bananen jeg noensinne hadde smakt.",
+      "index": 17,
+      "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more.",
+      "targetText": "Neste dag, da bestemor kom for å besøke moren min, skyndte jeg meg av gårde til huset hennes for å sjekke bananene en gang til.",
       "tokens": [
         {
           "index": 0,
@@ -1542,178 +1619,192 @@
           "index": 24,
           "text": "til",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "There was a bunch of very ripe ones. I picked one and hid it in my dress.",
+      "targetText": "Det var en klase veldig modne bananer der. Jeg tok én og gjemte den i kjolen min.",
+      "tokens": [
         {
-          "index": 25,
+          "index": 0,
           "text": "Det"
         },
         {
-          "index": 26,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 27,
+          "index": 2,
           "text": "en"
         },
         {
-          "index": 28,
+          "index": 3,
           "text": "klase"
         },
         {
-          "index": 29,
+          "index": 4,
           "text": "veldig"
         },
         {
-          "index": 30,
+          "index": 5,
           "text": "modne"
         },
         {
-          "index": 31,
+          "index": 6,
           "text": "bananer"
         },
         {
-          "index": 32,
+          "index": 7,
           "text": "der",
           "trailingPunct": "."
         },
         {
-          "index": 33,
+          "index": 8,
           "text": "Jeg"
         },
         {
-          "index": 34,
+          "index": 9,
           "text": "tok"
         },
         {
-          "index": 35,
+          "index": 10,
           "text": "én"
         },
         {
-          "index": 36,
+          "index": 11,
           "text": "og"
         },
         {
-          "index": 37,
+          "index": 12,
           "text": "gjemte"
         },
         {
-          "index": 38,
+          "index": 13,
           "text": "den"
         },
         {
-          "index": 39,
+          "index": 14,
           "text": "i"
         },
         {
-          "index": 40,
+          "index": 15,
           "text": "kjolen"
         },
         {
-          "index": 41,
+          "index": 16,
           "text": "min",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
+      "targetText": "Etter at jeg hadde dekket kurven, gikk jeg bak huset og spiste den fort. Det var den søteste bananen jeg noensinne hadde smakt.",
+      "tokens": [
         {
-          "index": 42,
+          "index": 0,
           "text": "Etter"
         },
         {
-          "index": 43,
+          "index": 1,
           "text": "at"
         },
         {
-          "index": 44,
+          "index": 2,
           "text": "jeg"
         },
         {
-          "index": 45,
+          "index": 3,
           "text": "hadde"
         },
         {
-          "index": 46,
+          "index": 4,
           "text": "dekket"
         },
         {
-          "index": 47,
+          "index": 5,
           "text": "kurven",
           "trailingPunct": ","
         },
         {
-          "index": 48,
+          "index": 6,
           "text": "gikk"
         },
         {
-          "index": 49,
+          "index": 7,
           "text": "jeg"
         },
         {
-          "index": 50,
+          "index": 8,
           "text": "bak"
         },
         {
-          "index": 51,
+          "index": 9,
           "text": "huset"
         },
         {
-          "index": 52,
+          "index": 10,
           "text": "og"
         },
         {
-          "index": 53,
+          "index": 11,
           "text": "spiste"
         },
         {
-          "index": 54,
+          "index": 12,
           "text": "den"
         },
         {
-          "index": 55,
+          "index": 13,
           "text": "fort",
           "trailingPunct": "."
         },
         {
-          "index": 56,
+          "index": 14,
           "text": "Det"
         },
         {
-          "index": 57,
+          "index": 15,
           "text": "var"
         },
         {
-          "index": 58,
+          "index": 16,
           "text": "den"
         },
         {
-          "index": 59,
+          "index": 17,
           "text": "søteste"
         },
         {
-          "index": 60,
+          "index": 18,
           "text": "bananen"
         },
         {
-          "index": 61,
+          "index": 19,
           "text": "jeg"
         },
         {
-          "index": 62,
+          "index": 20,
           "text": "noensinne"
         },
         {
-          "index": 63,
+          "index": 21,
           "text": "hadde"
         },
         {
-          "index": 64,
+          "index": 22,
           "text": "smakt",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe. I couldn't help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside. I just managed to hide the bananas under my dress and walked past her.",
-      "targetText": "Neste dag mens bestemor var i kjøkkenhagen og plukket grønnsaker, snek jeg meg inn og tittet på bananene. Nesten alle var modne. Jeg kunne ikke la være å ta en klase med fire. I det jeg listet meg mot døra, hørte jeg bestemor hoste utenfor. Jeg rakk så vidt å gjemme bananene under kjolen og gikk forbi henne.",
+      "index": 20,
+      "sourceText": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe.",
+      "targetText": "Neste dag mens bestemor var i kjøkkenhagen og plukket grønnsaker, snek jeg meg inn og tittet på bananene. Nesten alle var modne.",
       "tokens": [
         {
           "index": 0,
@@ -1805,161 +1896,175 @@
           "index": 21,
           "text": "modne",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sourceText": "I couldn't help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside.",
+      "targetText": "Jeg kunne ikke la være å ta en klase med fire. I det jeg listet meg mot døra, hørte jeg bestemor hoste utenfor.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Jeg"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "kunne"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "la"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "være"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "ta"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "en"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "klase"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "med"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "fire",
           "trailingPunct": "."
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "I"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "det"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "jeg"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "listet"
         },
         {
-          "index": 37,
+          "index": 15,
           "text": "meg"
         },
         {
-          "index": 38,
+          "index": 16,
           "text": "mot"
         },
         {
-          "index": 39,
+          "index": 17,
           "text": "døra",
           "trailingPunct": ","
         },
         {
-          "index": 40,
+          "index": 18,
           "text": "hørte"
         },
         {
-          "index": 41,
+          "index": 19,
           "text": "jeg"
         },
         {
-          "index": 42,
+          "index": 20,
           "text": "bestemor"
         },
         {
-          "index": 43,
+          "index": 21,
           "text": "hoste"
         },
         {
-          "index": 44,
+          "index": 22,
           "text": "utenfor",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "I just managed to hide the bananas under my dress and walked past her.",
+      "targetText": "Jeg rakk så vidt å gjemme bananene under kjolen og gikk forbi henne.",
+      "tokens": [
         {
-          "index": 45,
+          "index": 0,
           "text": "Jeg"
         },
         {
-          "index": 46,
+          "index": 1,
           "text": "rakk"
         },
         {
-          "index": 47,
+          "index": 2,
           "text": "så"
         },
         {
-          "index": 48,
+          "index": 3,
           "text": "vidt"
         },
         {
-          "index": 49,
+          "index": 4,
           "text": "å"
         },
         {
-          "index": 50,
+          "index": 5,
           "text": "gjemme"
         },
         {
-          "index": 51,
+          "index": 6,
           "text": "bananene"
         },
         {
-          "index": 52,
+          "index": 7,
           "text": "under"
         },
         {
-          "index": 53,
+          "index": 8,
           "text": "kjolen"
         },
         {
-          "index": 54,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 55,
+          "index": 10,
           "text": "gikk"
         },
         {
-          "index": 56,
+          "index": 11,
           "text": "forbi"
         },
         {
-          "index": 57,
+          "index": 12,
           "text": "henne",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market. I did not hurry to visit her that day. But I could not avoid her for long.",
-      "targetText": "Neste dag var det markedsdag. Bestemor stod opp tidlig. Hun tok alltid med modne bananer og maniok for å selge på markedet. Jeg skyndte meg ikke for å besøke henne den dagen. Men jeg kunne ikke unnvike henne veldig lenge.",
+      "index": 23,
+      "sourceText": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market.",
+      "targetText": "Neste dag var det markedsdag. Bestemor stod opp tidlig. Hun tok alltid med modne bananer og maniok for å selge på markedet.",
       "tokens": [
         {
           "index": 0,
@@ -2051,87 +2156,94 @@
           "index": 21,
           "text": "markedet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "I did not hurry to visit her that day. But I could not avoid her for long.",
+      "targetText": "Jeg skyndte meg ikke for å besøke henne den dagen. Men jeg kunne ikke unnvike henne veldig lenge.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Jeg"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "skyndte"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "meg"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "ikke"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "for"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "besøke"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "henne"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "den"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "dagen",
           "trailingPunct": "."
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "Men"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "jeg"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "kunne"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "ikke"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "unnvike"
         },
         {
-          "index": 37,
+          "index": 15,
           "text": "henne"
         },
         {
-          "index": 38,
+          "index": 16,
           "text": "veldig"
         },
         {
-          "index": 39,
+          "index": 17,
           "text": "lenge",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why. That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
-      "targetText": "Senere den kvelden sendte mor, far og bestemor bud etter meg. Jeg visste hvorfor. Da jeg la meg til å sove den natten, visste jeg at jeg ikke kunne stjele igjen, ikke fra bestemor, ikke fra foreldrene mine, og definitivt ikke fra noen andre.",
+      "index": 25,
+      "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why.",
+      "targetText": "Senere den kvelden sendte mor, far og bestemor bud etter meg. Jeg visste hvorfor.",
       "tokens": [
         {
           "index": 0,
@@ -2191,129 +2303,136 @@
           "index": 13,
           "text": "hvorfor",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sourceText": "That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
+      "targetText": "Da jeg la meg til å sove den natten, visste jeg at jeg ikke kunne stjele igjen, ikke fra bestemor, ikke fra foreldrene mine, og definitivt ikke fra noen andre.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Da"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "jeg"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "la"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "meg"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "sove"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "den"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "natten",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "visste"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "jeg"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "at"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "jeg"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "ikke"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "kunne"
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "stjele"
         },
         {
-          "index": 30,
+          "index": 16,
           "text": "igjen",
           "trailingPunct": ","
         },
         {
-          "index": 31,
+          "index": 17,
           "text": "ikke"
         },
         {
-          "index": 32,
+          "index": 18,
           "text": "fra"
         },
         {
-          "index": 33,
+          "index": 19,
           "text": "bestemor",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 20,
           "text": "ikke"
         },
         {
-          "index": 35,
+          "index": 21,
           "text": "fra"
         },
         {
-          "index": 36,
+          "index": 22,
           "text": "foreldrene"
         },
         {
-          "index": 37,
+          "index": 23,
           "text": "mine",
           "trailingPunct": ","
         },
         {
-          "index": 38,
+          "index": 24,
           "text": "og"
         },
         {
-          "index": 39,
+          "index": 25,
           "text": "definitivt"
         },
         {
-          "index": 40,
+          "index": 26,
           "text": "ikke"
         },
         {
-          "index": 41,
+          "index": 27,
           "text": "fra"
         },
         {
-          "index": 42,
+          "index": 28,
           "text": "noen"
         },
         {
-          "index": 43,
+          "index": 29,
           "text": "andre",
           "trailingPunct": "."
         }

@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "For weeks Lea has been looking for a new apartment in Munich. The rents are high, and many apartments are already gone before you can even view them.",
-      "targetText": "Seit Wochen sucht Lea eine neue Wohnung in München. Die Mieten sind hoch, und viele Wohnungen sind schon weg, bevor man sie überhaupt anschauen kann.",
+      "sourceText": "For weeks Lea has been looking for a new apartment in Munich.",
+      "targetText": "Seit Wochen sucht Lea eine neue Wohnung in München.",
       "tokens": [
         {
           "index": 0,
@@ -55,78 +55,85 @@
           "index": 8,
           "text": "München",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "The rents are high, and many apartments are already gone before you can even view them.",
+      "targetText": "Die Mieten sind hoch, und viele Wohnungen sind schon weg, bevor man sie überhaupt anschauen kann.",
+      "tokens": [
         {
-          "index": 9,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 10,
+          "index": 1,
           "text": "Mieten"
         },
         {
-          "index": 11,
+          "index": 2,
           "text": "sind"
         },
         {
-          "index": 12,
+          "index": 3,
           "text": "hoch",
           "trailingPunct": ","
         },
         {
-          "index": 13,
+          "index": 4,
           "text": "und"
         },
         {
-          "index": 14,
+          "index": 5,
           "text": "viele"
         },
         {
-          "index": 15,
+          "index": 6,
           "text": "Wohnungen"
         },
         {
-          "index": 16,
+          "index": 7,
           "text": "sind"
         },
         {
-          "index": 17,
+          "index": 8,
           "text": "schon"
         },
         {
-          "index": 18,
+          "index": 9,
           "text": "weg",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 10,
           "text": "bevor"
         },
         {
-          "index": 20,
+          "index": 11,
           "text": "man"
         },
         {
-          "index": 21,
+          "index": 12,
           "text": "sie"
         },
         {
-          "index": 22,
+          "index": 13,
           "text": "überhaupt"
         },
         {
-          "index": 23,
+          "index": 14,
           "text": "anschauen"
         },
         {
-          "index": 24,
+          "index": 15,
           "text": "kann",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "Then finally Lea gets a message: a two-room apartment in Schwabing, balcony, old building. The price is almost fair.",
       "targetText": "Dann endlich bekommt Lea eine Nachricht: eine Zweizimmerwohnung in Schwabing, Balkon, Altbau. Der Preis ist fast fair.",
       "tokens": [
@@ -206,7 +213,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "The apartment looks great in the photos, and Lea is really looking forward to the viewing. \"This could finally be something,\" she thinks.",
       "targetText": "Die Wohnung sieht auf den Fotos toll aus, und Lea freut sich richtig auf die Besichtigung. „Das könnte ja endlich was werden“, denkt sie.",
       "tokens": [
@@ -316,7 +323,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "On Saturday Lea arrives punctually in front of the building. It's a beautiful old building with tall windows and a front garden.",
       "targetText": "Am Samstag steht Lea pünktlich vor dem Haus. Es ist ein wunderschöner Altbau mit hohen Fenstern und einem Vorgarten.",
       "tokens": [
@@ -401,7 +408,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "The landlord opens the door — an older gentleman with a friendly voice. But behind him stands someone else: the current tenant, Mrs. Berger.",
       "targetText": "Der Vermieter öffnet die Tür — ein älterer Herr mit einer freundlichen Stimme. Doch hinter ihm steht noch jemand: die aktuelle Mieterin, Frau Berger.",
       "tokens": [
@@ -506,7 +513,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "The apartment is really beautiful — high ceilings, parquet flooring, a bright bathroom. Lea can hardly believe her luck.",
       "targetText": "Die Wohnung ist wirklich schön — hohe Decken, Parkettboden, ein helles Bad. Lea kann ihr Glück kaum fassen.",
       "tokens": [
@@ -587,7 +594,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "But then Mrs. Berger steps in. \"Actually I don't want to move out at all,\" she says quietly. \"The landlord says his son's family needs the apartment.\"",
       "targetText": "Doch dann mischt sich Frau Berger ein. „Eigentlich möchte ich gar nicht ausziehen“, sagt sie leise. „Der Vermieter sagt, die Familie seines Sohnes braucht die Wohnung.“",
       "tokens": [
@@ -707,7 +714,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 8,
       "sourceText": "Lea is confused. She asks the landlord: \"Is Mrs. Berger being evicted, or is she moving out voluntarily?\" The landlord clears his throat.",
       "targetText": "Lea ist verwirrt. Sie fragt den Vermieter: „Wird Frau Berger gekündigt, oder zieht sie freiwillig aus?“ Der Vermieter räuspert sich.",
       "tokens": [
@@ -802,7 +809,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 9,
       "sourceText": "\"Well, Mrs. Berger has a fixed-term contract. It's expiring, and then we need the apartment ourselves. That's quite normal.\"",
       "targetText": "„Also, Frau Berger hat einen befristeten Vertrag. Der läuft aus, und dann brauchen wir die Wohnung selbst. Das ist doch ganz normal.“",
       "tokens": [
@@ -905,7 +912,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 10,
       "sourceText": "Lea nods, but she feels uncomfortable. The apartment is perfect, yet the situation with Mrs. Berger makes her thoughtful. What if that happens to her too?",
       "targetText": "Lea nickt, aber sie fühlt sich unwohl. Die Wohnung ist perfekt, doch die Situation mit Frau Berger stimmt sie nachdenklich. Was, wenn ihr das auch passiert?",
       "tokens": [
@@ -1023,7 +1030,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 11,
       "sourceText": "On the street Lea calls her friend. \"The apartment is great, but somehow something's off there. Should I take it anyway?\"",
       "targetText": "Auf der Straße ruft Lea ihre Freundin an. „Die Wohnung ist toll, aber irgendwie läuft da was schief. Soll ich die trotzdem nehmen?“",
       "tokens": [
@@ -1128,9 +1135,9 @@
       ]
     },
     {
-      "index": 11,
-      "sourceText": "Her friend thinks briefly. \"If you have a bad feeling, better leave it. In Munich another apartment will come — maybe even one without drama.\"",
-      "targetText": "Ihre Freundin überlegt kurz. „Wenn du ein schlechtes Gefühl hast, lass es lieber. In München kommt noch eine andere Wohnung — vielleicht sogar eine ohne Drama.“",
+      "index": 12,
+      "sourceText": "Her friend thinks briefly. \"If you have a bad feeling, better leave it.",
+      "targetText": "Ihre Freundin überlegt kurz. „Wenn du ein schlechtes Gefühl hast, lass es lieber.",
       "tokens": [
         {
           "index": 0,
@@ -1187,55 +1194,62 @@
           "index": 12,
           "text": "lieber",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "In Munich another apartment will come — maybe even one without drama.\"",
+      "targetText": "In München kommt noch eine andere Wohnung — vielleicht sogar eine ohne Drama.“",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "In"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "München"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "kommt"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "noch"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "eine"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "andere"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "Wohnung",
           "trailingPunct": " —",
           "gloss": "apartment"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "vielleicht"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "sogar"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "eine"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "ohne"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "Drama",
           "trailingPunct": ".“"
         }

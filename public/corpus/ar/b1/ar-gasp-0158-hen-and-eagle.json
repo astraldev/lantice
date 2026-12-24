@@ -392,8 +392,8 @@
     },
     {
       "index": 3,
-      "sourceText": "Eagle was the only one in the village with a needle, so she started sewing first. She made herself a pair of beautiful wings and flew high above Hen. Hen borrowed the needle but she soon got tired of sewing. She left the needle on the cupboard and went into the kitchen to prepare food for her children.",
-      "targetText": "كان النسر هو الوحيد في القرية الذي يملك إبرة، فبدأت بالخياطة أولا. و صنع لنفسه زوجا جميلا من الأجنحة وطار عاليا فوق الدجاجة. اقترضت الدجاجة الإبرة لكنها سرعان ما تعبت من الخياطة. تركت الإبرة على الدولاب وذهبت إلى المطبخ لإعداد الطعام لأطفالها.",
+      "sourceText": "Eagle was the only one in the village with a needle, so she started sewing first.",
+      "targetText": "كان النسر هو الوحيد في القرية الذي يملك إبرة، فبدأت بالخياطة أولا.",
       "tokens": [
         {
           "index": 0,
@@ -444,136 +444,150 @@
           "index": 11,
           "text": "أولا",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "She made herself a pair of beautiful wings and flew high above Hen. Hen borrowed the needle but she soon got tired of sewing.",
+      "targetText": "و صنع لنفسه زوجا جميلا من الأجنحة وطار عاليا فوق الدجاجة. اقترضت الدجاجة الإبرة لكنها سرعان ما تعبت من الخياطة.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "و"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "صنع"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "لنفسه"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "زوجا"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "جميلا"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "من"
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "الأجنحة"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "وطار"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "عاليا"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "فوق"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "الدجاجة",
           "trailingPunct": "."
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "اقترضت"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "الدجاجة"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "الإبرة"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "لكنها"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "سرعان"
         },
         {
-          "index": 28,
+          "index": 16,
           "text": "ما"
         },
         {
-          "index": 29,
+          "index": 17,
           "text": "تعبت"
         },
         {
-          "index": 30,
+          "index": 18,
           "text": "من"
         },
         {
-          "index": 31,
+          "index": 19,
           "text": "الخياطة",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "She left the needle on the cupboard and went into the kitchen to prepare food for her children.",
+      "targetText": "تركت الإبرة على الدولاب وذهبت إلى المطبخ لإعداد الطعام لأطفالها.",
+      "tokens": [
         {
-          "index": 32,
+          "index": 0,
           "text": "تركت"
         },
         {
-          "index": 33,
+          "index": 1,
           "text": "الإبرة"
         },
         {
-          "index": 34,
+          "index": 2,
           "text": "على"
         },
         {
-          "index": 35,
+          "index": 3,
           "text": "الدولاب"
         },
         {
-          "index": 36,
+          "index": 4,
           "text": "وذهبت"
         },
         {
-          "index": 37,
+          "index": 5,
           "text": "إلى"
         },
         {
-          "index": 38,
+          "index": 6,
           "text": "المطبخ"
         },
         {
-          "index": 39,
+          "index": 7,
           "text": "لإعداد"
         },
         {
-          "index": 40,
+          "index": 8,
           "text": "الطعام"
         },
         {
-          "index": 41,
+          "index": 9,
           "text": "لأطفالها",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "But the other birds had seen Eagle flying away. They asked Hen to lend them the needle to make wings for themselves too. Soon there were birds flying all over the sky.",
-      "targetText": "عندما رأت الطيور الأخرى النسر يطير بعيدا. طلبوا من الدجاجة أن تعيرهم الإبرة لصناعة أجنحة لأنفسهم أيضا. بعد ذلك أصبحت هناك طيور تحلق في السماء.",
+      "index": 6,
+      "sourceText": "But the other birds had seen Eagle flying away. They asked Hen to lend them the needle to make wings for themselves too.",
+      "targetText": "عندما رأت الطيور الأخرى النسر يطير بعيدا. طلبوا من الدجاجة أن تعيرهم الإبرة لصناعة أجنحة لأنفسهم أيضا.",
       "tokens": [
         {
           "index": 0,
@@ -644,46 +658,53 @@
           "index": 16,
           "text": "أيضا",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Soon there were birds flying all over the sky.",
+      "targetText": "بعد ذلك أصبحت هناك طيور تحلق في السماء.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "بعد"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "ذلك"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "أصبحت"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "هناك"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "طيور"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "تحلق"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "في"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "السماء",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "When the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it. When they got tired of the game, they left the needle in the sand.",
-      "targetText": "عندما أعاد آخر طائر الإبرة المقترضة، لم تكن هناك الدجاجة. فأخذ أطفال الدجاجة الإبرة وبدأوا في اللعب بها. عندما سئموا من اللعبة، تركوا الإبرة في الرمال.",
+      "index": 8,
+      "sourceText": "When the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it.",
+      "targetText": "عندما أعاد آخر طائر الإبرة المقترضة، لم تكن هناك الدجاجة. فأخذ أطفال الدجاجة الإبرة وبدأوا في اللعب بها.",
       "tokens": [
         {
           "index": 0,
@@ -759,47 +780,54 @@
           "index": 17,
           "text": "بها",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "When they got tired of the game, they left the needle in the sand.",
+      "targetText": "عندما سئموا من اللعبة، تركوا الإبرة في الرمال.",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "عندما"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "سئموا"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "من"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "اللعبة",
           "trailingPunct": "،"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "تركوا"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "الإبرة"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "في"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "الرمال",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "Later that afternoon, Eagle returned. She asked for the needle to fix some feathers that had loosened on her journey. Hen looked on the cupboard. She looked in the kitchen. She looked in the yard. But the needle was nowhere to be found.",
-      "targetText": "في وقت لاحق بعد ظهر ذلك اليوم، عاد النسر. وسأل عن الإبرة لإصلاح بعض الريش الذي تفكك خلال رحلته. بحثت الدجاجة عن الإبرة على الدولاب. وبحثت في المطبخ. وبحثت في الفناء. ولكنها لم تعثر على أي أثر للإبرة.",
+      "index": 10,
+      "sourceText": "Later that afternoon, Eagle returned. She asked for the needle to fix some feathers that had loosened on her journey.",
+      "targetText": "في وقت لاحق بعد ظهر ذلك اليوم، عاد النسر. وسأل عن الإبرة لإصلاح بعض الريش الذي تفكك خلال رحلته.",
       "tokens": [
         {
           "index": 0,
@@ -879,91 +907,98 @@
           "index": 18,
           "text": "رحلته",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "Hen looked on the cupboard. She looked in the kitchen. She looked in the yard. But the needle was nowhere to be found.",
+      "targetText": "بحثت الدجاجة عن الإبرة على الدولاب. وبحثت في المطبخ. وبحثت في الفناء. ولكنها لم تعثر على أي أثر للإبرة.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "بحثت"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "الدجاجة"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "عن"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "الإبرة"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "على"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "الدولاب",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "وبحثت"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "في"
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "المطبخ",
           "trailingPunct": "."
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "وبحثت"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "في"
         },
         {
-          "index": 30,
+          "index": 11,
           "text": "الفناء",
           "trailingPunct": "."
         },
         {
-          "index": 31,
+          "index": 12,
           "text": "ولكنها"
         },
         {
-          "index": 32,
+          "index": 13,
           "text": "لم"
         },
         {
-          "index": 33,
+          "index": 14,
           "text": "تعثر"
         },
         {
-          "index": 34,
+          "index": 15,
           "text": "على"
         },
         {
-          "index": 35,
+          "index": 16,
           "text": "أي"
         },
         {
-          "index": 36,
+          "index": 17,
           "text": "أثر"
         },
         {
-          "index": 37,
+          "index": 18,
           "text": "للإبرة",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
+      "index": 12,
       "sourceText": "\"Just give me a day,\" Hen begged Eagle. \"Then you can fix your wing and fly away to get food again.\" \"Just one more day,\" said Eagle. \"If you can't find the needle, you'll have to give me one of your chicks as payment.\"",
       "targetText": "توسلت الدجاجة للنسر: \"فقط أمهلني يوماً واحداً، ثم سيمكنك إصلاح جناحك و الطيران بعيداً للحصول على الطعام مرة أخرى\". قال النسر \"إذا لم تتمكني من العثور على الإبرة، ستعطيني أحد أطفالك كثمن للإبرة\".",
       "tokens": [
@@ -1109,7 +1144,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 13,
       "sourceText": "When Eagle came the next day, she found Hen scratching in the sand, but no needle. So Eagle flew down very fast and caught one of the chicks. She carried it away. Forever after that, whenever Eagle appears, she finds Hen scratching in the sand for the needle.",
       "targetText": "عندما جاء النسر في اليوم التالي، وجد الدجاجة تبحث في الرمال، ولكن لا أثر للإبرة. فطار النسر إلى أسفل سريعا واختطف أحد أطفال الدجاجة وحمله بعيدا. بعد ذلك، كان كلما يظهر النسر، يجد الدجاجة تبحث في الرمال عن الإبرة.",
       "tokens": [
@@ -1279,7 +1314,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 14,
       "sourceText": "As the shadow of Eagle's wing falls on the ground, Hen warns her chicks. \"Get out of the bare and dry land.\" And they respond: \"We are not fools. We will run.\"",
       "targetText": "كان كلما يظهر ظل جناح النسر على الأرض، تحذر الدجاجة فراخها. \"اخرجوا من الأرض الجرداء فليس فيها مخبأ.\" وكانت الفراخ تجيبها: \"طبعاً سوف نقوم بالهرب، لسنا أغبياء\".",
       "tokens": [

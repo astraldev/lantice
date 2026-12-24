@@ -375,8 +375,8 @@
     },
     {
       "index": 1,
-      "sourceText": "One day, Simbegwire's father came home later than usual. \"Where are you my child?\" he called. Simbegwire ran to her father. She stopped still when she saw that he was holding a woman's hand. \"I want you to meet someone special, my child. This is Anita,\" he said smiling.",
-      "targetText": "ある日のことでした。お父さんがいつもより遅く帰ってきました。「シンベグィレ、どこにいる？」呼ばれてシンベグィレがお父さんに駆けよっていきます。けれども、お父さんが知らない女の人の手を握っているのを見たとたん、ぴたっと立ち止まってしまいました。「シンベグィレに、特別な人を会わせたくて連れてきたんだ。アニータというんだよ」お父さんはにっこりほほえんで言いました。",
+      "sourceText": "One day, Simbegwire's father came home later than usual. \"Where are you my child?\" he called. Simbegwire ran to her father.",
+      "targetText": "ある日のことでした。 お父さんがいつもより遅く帰ってきました。 「シンベグィレ、どこにいる？」 呼ばれてシンベグィレがお父さんに駆けよっていきます。",
       "tokens": [
         {
           "index": 0,
@@ -519,247 +519,261 @@
           "index": 33,
           "text": "ます",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "She stopped still when she saw that he was holding a woman's hand. \"I want you to meet someone special, my child.",
+      "targetText": "けれども、お父さんが知らない女の人の手を握っているのを見たとたん、ぴたっと立ち止まってしまいました。 「シンベグィレに、特別な人を会わせたくて連れてきたんだ。",
+      "tokens": [
         {
-          "index": 34,
+          "index": 0,
           "text": "けれども",
           "trailingPunct": "、"
         },
         {
-          "index": 35,
+          "index": 1,
           "text": "お父さん"
         },
         {
-          "index": 36,
+          "index": 2,
           "text": "が"
         },
         {
-          "index": 37,
+          "index": 3,
           "text": "知"
         },
         {
-          "index": 38,
+          "index": 4,
           "text": "ら"
         },
         {
-          "index": 39,
+          "index": 5,
           "text": "ない"
         },
         {
-          "index": 40,
+          "index": 6,
           "text": "女"
         },
         {
-          "index": 41,
+          "index": 7,
           "text": "の"
         },
         {
-          "index": 42,
+          "index": 8,
           "text": "人"
         },
         {
-          "index": 43,
+          "index": 9,
           "text": "の"
         },
         {
-          "index": 44,
+          "index": 10,
           "text": "手"
         },
         {
-          "index": 45,
+          "index": 11,
           "text": "を"
         },
         {
-          "index": 46,
+          "index": 12,
           "text": "握"
         },
         {
-          "index": 47,
+          "index": 13,
           "text": "って"
         },
         {
-          "index": 48,
+          "index": 14,
           "text": "いる"
         },
         {
-          "index": 49,
+          "index": 15,
           "text": "の"
         },
         {
-          "index": 50,
+          "index": 16,
           "text": "を"
         },
         {
-          "index": 51,
+          "index": 17,
           "text": "見"
         },
         {
-          "index": 52,
+          "index": 18,
           "text": "た"
         },
         {
-          "index": 53,
+          "index": 19,
           "text": "と"
         },
         {
-          "index": 54,
+          "index": 20,
           "text": "たん",
           "trailingPunct": "、"
         },
         {
-          "index": 55,
+          "index": 21,
           "text": "ぴたっと"
         },
         {
-          "index": 56,
+          "index": 22,
           "text": "立ち"
         },
         {
-          "index": 57,
+          "index": 23,
           "text": "止"
         },
         {
-          "index": 58,
+          "index": 24,
           "text": "ま"
         },
         {
-          "index": 59,
+          "index": 25,
           "text": "って"
         },
         {
-          "index": 60,
+          "index": 26,
           "text": "しま"
         },
         {
-          "index": 61,
+          "index": 27,
           "text": "いま"
         },
         {
-          "index": 62,
+          "index": 28,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 63,
+          "index": 29,
           "text": "シンベグィレ",
           "leadingPunct": "「"
         },
         {
-          "index": 64,
+          "index": 30,
           "text": "に",
           "trailingPunct": "、"
         },
         {
-          "index": 65,
+          "index": 31,
           "text": "特別"
         },
         {
-          "index": 66,
+          "index": 32,
           "text": "な"
         },
         {
-          "index": 67,
+          "index": 33,
           "text": "人"
         },
         {
-          "index": 68,
+          "index": 34,
           "text": "を"
         },
         {
-          "index": 69,
+          "index": 35,
           "text": "会"
         },
         {
-          "index": 70,
+          "index": 36,
           "text": "わせ"
         },
         {
-          "index": 71,
+          "index": 37,
           "text": "たく"
         },
         {
-          "index": 72,
+          "index": 38,
           "text": "て"
         },
         {
-          "index": 73,
+          "index": 39,
           "text": "連れ"
         },
         {
-          "index": 74,
+          "index": 40,
           "text": "て"
         },
         {
-          "index": 75,
+          "index": 41,
           "text": "きたん"
         },
         {
-          "index": 76,
+          "index": 42,
           "text": "だ",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "This is Anita,\" he said smiling.",
+      "targetText": "アニータというんだよ」お父さんはにっこりほほえんで言いました。",
+      "tokens": [
         {
-          "index": 77,
+          "index": 0,
           "text": "アニータ"
         },
         {
-          "index": 78,
+          "index": 1,
           "text": "という"
         },
         {
-          "index": 79,
+          "index": 2,
           "text": "ん"
         },
         {
-          "index": 80,
+          "index": 3,
           "text": "だ"
         },
         {
-          "index": 81,
+          "index": 4,
           "text": "よ",
           "trailingPunct": "」"
         },
         {
-          "index": 82,
+          "index": 5,
           "text": "お父さん"
         },
         {
-          "index": 83,
+          "index": 6,
           "text": "は"
         },
         {
-          "index": 84,
+          "index": 7,
           "text": "にっこり"
         },
         {
-          "index": 85,
+          "index": 8,
           "text": "ほほ"
         },
         {
-          "index": 86,
+          "index": 9,
           "text": "え"
         },
         {
-          "index": 87,
+          "index": 10,
           "text": "んで"
         },
         {
-          "index": 88,
+          "index": 11,
           "text": "言"
         },
         {
-          "index": 89,
+          "index": 12,
           "text": "いま"
         },
         {
-          "index": 90,
+          "index": 13,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 2,
+      "index": 4,
       "sourceText": "\"Hello Simbegwire, your father told me a lot about you,\" said Anita. But she did not smile or take the girl's hand. Simbegwire's father was happy and excited. He talked about the three of them living together, and how good their life would be. \"My child, I hope you will accept Anita as your mother,\" he said.",
       "targetText": "「はじめまして、シンベグィレ。お父さんからたくさんあなたのことを聞いてるのよ」そう言ったものの、アニータはにこりともしなければ、シンベグィレの手を取ろうともしません。お父さんはというと、とても嬉しそうにウキウキしながら、これから3人で暮らしたらどんなに素敵な暮らしになるかを話しています。「ねぇ、シンベグィレ、アニータをお母さんだと思ってくれたら嬉しいんだけどな」お父さんは言いました。",
       "tokens": [
@@ -1113,9 +1127,9 @@
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Simbegwire's life changed. She no longer had time to sit with her father in the mornings. Anita gave her so many household chores that she was too tired to do her school work in the evenings. She went straight to bed after dinner. Her only comfort was the colourful blanket her mother gave her. Simbegwire's father did not seem to notice that his daughter was unhappy.",
-      "targetText": "シンベグィレの暮らしは、変わってしまいました。お父さんと朝一緒に同じ椅子に座る時間はありません。アニータがあまりにたくさんの家のお手伝い事を言いつけるので、シンベグィレは夜には疲れて宿題もできません。夜ご飯が終わると、シンベグィレはまっすぐにベッドへ行くようになりました。死んでしまったお母さんがくれたカラフルな毛布だけが、シンベグィレをなぐさめてくれたのです。お父さんは、そんなシンベグィレの悲しい気持ちに気づいていないようでした。",
+      "index": 5,
+      "sourceText": "Simbegwire's life changed. She no longer had time to sit with her father in the mornings.",
+      "targetText": "シンベグィレの暮らしは、変わってしまいました。 お父さんと朝一緒に同じ椅子に座る時間はありません。",
       "tokens": [
         {
           "index": 0,
@@ -1211,343 +1225,357 @@
           "index": 22,
           "text": "せん",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Anita gave her so many household chores that she was too tired to do her school work in the evenings. She went straight to bed after dinner.",
+      "targetText": "アニータがあまりにたくさんの家のお手伝い事を言いつけるので、シンベグィレは夜には疲れて宿題もできません。 夜ご飯が終わると、シンベグィレはまっすぐにベッドへ行くようになりました。",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "アニータ"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "が"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "あまりに"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "たくさん"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "の"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "家"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "の"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "お手伝い"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "事"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "を"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "言いつける"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "ので",
           "trailingPunct": "、"
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "シンベグィレ"
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "は"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "夜"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "に"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "は"
         },
         {
-          "index": 40,
+          "index": 17,
           "text": "疲れ"
         },
         {
-          "index": 41,
+          "index": 18,
           "text": "て"
         },
         {
-          "index": 42,
+          "index": 19,
           "text": "宿題"
         },
         {
-          "index": 43,
+          "index": 20,
           "text": "も"
         },
         {
-          "index": 44,
+          "index": 21,
           "text": "でき"
         },
         {
-          "index": 45,
+          "index": 22,
           "text": "ま"
         },
         {
-          "index": 46,
+          "index": 23,
           "text": "せん",
           "trailingPunct": "。"
         },
         {
-          "index": 47,
+          "index": 24,
           "text": "夜"
         },
         {
-          "index": 48,
+          "index": 25,
           "text": "ご飯"
         },
         {
-          "index": 49,
+          "index": 26,
           "text": "が"
         },
         {
-          "index": 50,
+          "index": 27,
           "text": "終わる"
         },
         {
-          "index": 51,
+          "index": 28,
           "text": "と",
           "trailingPunct": "、"
         },
         {
-          "index": 52,
+          "index": 29,
           "text": "シンベグィレ"
         },
         {
-          "index": 53,
+          "index": 30,
           "text": "は"
         },
         {
-          "index": 54,
+          "index": 31,
           "text": "まっすぐ"
         },
         {
-          "index": 55,
+          "index": 32,
           "text": "に"
         },
         {
-          "index": 56,
+          "index": 33,
           "text": "ベッド"
         },
         {
-          "index": 57,
+          "index": 34,
           "text": "へ"
         },
         {
-          "index": 58,
+          "index": 35,
           "text": "行く"
         },
         {
-          "index": 59,
+          "index": 36,
           "text": "よう"
         },
         {
-          "index": 60,
+          "index": 37,
           "text": "に"
         },
         {
-          "index": 61,
+          "index": 38,
           "text": "なり"
         },
         {
-          "index": 62,
+          "index": 39,
           "text": "ま"
         },
         {
-          "index": 63,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 64,
-          "text": "死"
-        },
-        {
-          "index": 65,
-          "text": "んで"
-        },
-        {
-          "index": 66,
-          "text": "し"
-        },
-        {
-          "index": 67,
-          "text": "まった"
-        },
-        {
-          "index": 68,
-          "text": "お母さん"
-        },
-        {
-          "index": 69,
-          "text": "が"
-        },
-        {
-          "index": 70,
-          "text": "く"
-        },
-        {
-          "index": 71,
-          "text": "れ"
-        },
-        {
-          "index": 72,
-          "text": "た"
-        },
-        {
-          "index": 73,
-          "text": "カラフル"
-        },
-        {
-          "index": 74,
-          "text": "な"
-        },
-        {
-          "index": 75,
-          "text": "毛布"
-        },
-        {
-          "index": 76,
-          "text": "だけ"
-        },
-        {
-          "index": 77,
-          "text": "が",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 78,
-          "text": "シンベグィレ"
-        },
-        {
-          "index": 79,
-          "text": "を"
-        },
-        {
-          "index": 80,
-          "text": "なぐ"
-        },
-        {
-          "index": 81,
-          "text": "さ"
-        },
-        {
-          "index": 82,
-          "text": "め"
-        },
-        {
-          "index": 83,
-          "text": "てく"
-        },
-        {
-          "index": 84,
-          "text": "れ"
-        },
-        {
-          "index": 85,
-          "text": "た"
-        },
-        {
-          "index": 86,
-          "text": "の"
-        },
-        {
-          "index": 87,
-          "text": "です",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 88,
-          "text": "お父さん"
-        },
-        {
-          "index": 89,
-          "text": "は",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 90,
-          "text": "そんな"
-        },
-        {
-          "index": 91,
-          "text": "シンベグィレ"
-        },
-        {
-          "index": 92,
-          "text": "の"
-        },
-        {
-          "index": 93,
-          "text": "悲しい"
-        },
-        {
-          "index": 94,
-          "text": "気持ち"
-        },
-        {
-          "index": 95,
-          "text": "に"
-        },
-        {
-          "index": 96,
-          "text": "気"
-        },
-        {
-          "index": 97,
-          "text": "づ"
-        },
-        {
-          "index": 98,
-          "text": "い"
-        },
-        {
-          "index": 99,
-          "text": "てい"
-        },
-        {
-          "index": 100,
-          "text": "ない"
-        },
-        {
-          "index": 101,
-          "text": "よう"
-        },
-        {
-          "index": 102,
-          "text": "で"
-        },
-        {
-          "index": 103,
+          "index": 40,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 4,
+      "index": 7,
+      "sourceText": "Her only comfort was the colourful blanket her mother gave her. Simbegwire's father did not seem to notice that his daughter was unhappy.",
+      "targetText": "死んでしまったお母さんがくれたカラフルな毛布だけが、シンベグィレをなぐさめてくれたのです。 お父さんは、そんなシンベグィレの悲しい気持ちに気づいていないようでした。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "死"
+        },
+        {
+          "index": 1,
+          "text": "んで"
+        },
+        {
+          "index": 2,
+          "text": "し"
+        },
+        {
+          "index": 3,
+          "text": "まった"
+        },
+        {
+          "index": 4,
+          "text": "お母さん"
+        },
+        {
+          "index": 5,
+          "text": "が"
+        },
+        {
+          "index": 6,
+          "text": "く"
+        },
+        {
+          "index": 7,
+          "text": "れ"
+        },
+        {
+          "index": 8,
+          "text": "た"
+        },
+        {
+          "index": 9,
+          "text": "カラフル"
+        },
+        {
+          "index": 10,
+          "text": "な"
+        },
+        {
+          "index": 11,
+          "text": "毛布"
+        },
+        {
+          "index": 12,
+          "text": "だけ"
+        },
+        {
+          "index": 13,
+          "text": "が",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 14,
+          "text": "シンベグィレ"
+        },
+        {
+          "index": 15,
+          "text": "を"
+        },
+        {
+          "index": 16,
+          "text": "なぐ"
+        },
+        {
+          "index": 17,
+          "text": "さ"
+        },
+        {
+          "index": 18,
+          "text": "め"
+        },
+        {
+          "index": 19,
+          "text": "てく"
+        },
+        {
+          "index": 20,
+          "text": "れ"
+        },
+        {
+          "index": 21,
+          "text": "た"
+        },
+        {
+          "index": 22,
+          "text": "の"
+        },
+        {
+          "index": 23,
+          "text": "です",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 24,
+          "text": "お父さん"
+        },
+        {
+          "index": 25,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 26,
+          "text": "そんな"
+        },
+        {
+          "index": 27,
+          "text": "シンベグィレ"
+        },
+        {
+          "index": 28,
+          "text": "の"
+        },
+        {
+          "index": 29,
+          "text": "悲しい"
+        },
+        {
+          "index": 30,
+          "text": "気持ち"
+        },
+        {
+          "index": 31,
+          "text": "に"
+        },
+        {
+          "index": 32,
+          "text": "気"
+        },
+        {
+          "index": 33,
+          "text": "づ"
+        },
+        {
+          "index": 34,
+          "text": "い"
+        },
+        {
+          "index": 35,
+          "text": "てい"
+        },
+        {
+          "index": 36,
+          "text": "ない"
+        },
+        {
+          "index": 37,
+          "text": "よう"
+        },
+        {
+          "index": 38,
+          "text": "で"
+        },
+        {
+          "index": 39,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 8,
       "sourceText": "After a few months, Simbegwire's father told them that he would be away from home for a while. \"I have to travel for my job,\" he said. \"But I know you will look after each other.\" Simbegwire's face fell, but her father did not notice. Anita did not say anything. She was not happy either.",
       "targetText": "何か月かたって、お父さんはしばらく家を空けると言いました。「出張にいかなくちゃいけないけど、ふたりは一緒にがんばれるよね」シンベグィレの顔が曇ったことに、お父さんは気づきませんでした。アニータはだまっていました。アニータも嬉しくなかったのです。",
       "tokens": [
@@ -1803,9 +1831,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Things got worse for Simbegwire. If she didn't finish her chores, or she complained, Anita hit her. And at dinner, the woman ate most of the food, leaving Simbegwire with only a few scraps. Each night Simbegwire cried herself to sleep, hugging her mother's blanket.",
-      "targetText": "お父さんが出かけたあと、シンベグィレの毎日は前よりもっとつらくなりました。お手伝いを全部しなかったり、弱音をはいたりすると、アニータはシンベグィレをたたくのです。しかも、夜ご飯はアニータがほとんど食べてしまって、シンベグィレにはほんの少しの食べ残ししか回ってきません。毎晩シンベグィレは、お母さんの毛布を抱きしめて、泣きながら寝るのでした。",
+      "index": 9,
+      "sourceText": "Things got worse for Simbegwire. If she didn't finish her chores, or she complained, Anita hit her.",
+      "targetText": "お父さんが出かけたあと、シンベグィレの毎日は前よりもっとつらくなりました。 お手伝いを全部しなかったり、弱音をはいたりすると、アニータはシンベグィレをたたくのです。",
       "tokens": [
         {
           "index": 0,
@@ -1951,189 +1979,203 @@
           "index": 34,
           "text": "です",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "And at dinner, the woman ate most of the food, leaving Simbegwire with only a few scraps.",
+      "targetText": "しかも、夜ご飯はアニータがほとんど食べてしまって、シンベグィレにはほんの少しの食べ残ししか回ってきません。",
+      "tokens": [
         {
-          "index": 35,
+          "index": 0,
           "text": "しかも",
           "trailingPunct": "、"
         },
         {
-          "index": 36,
+          "index": 1,
           "text": "夜"
         },
         {
-          "index": 37,
+          "index": 2,
           "text": "ご飯"
         },
         {
-          "index": 38,
+          "index": 3,
           "text": "は"
         },
         {
-          "index": 39,
+          "index": 4,
           "text": "アニータ"
         },
         {
-          "index": 40,
+          "index": 5,
           "text": "が"
         },
         {
-          "index": 41,
+          "index": 6,
           "text": "ほとんど"
         },
         {
-          "index": 42,
+          "index": 7,
           "text": "食"
         },
         {
-          "index": 43,
+          "index": 8,
           "text": "べ"
         },
         {
-          "index": 44,
+          "index": 9,
           "text": "て"
         },
         {
-          "index": 45,
+          "index": 10,
           "text": "しま"
         },
         {
-          "index": 46,
+          "index": 11,
           "text": "って",
           "trailingPunct": "、"
         },
         {
-          "index": 47,
+          "index": 12,
           "text": "シンベグィレ"
         },
         {
-          "index": 48,
+          "index": 13,
           "text": "に"
         },
         {
-          "index": 49,
+          "index": 14,
           "text": "は"
         },
         {
-          "index": 50,
+          "index": 15,
           "text": "ほんの"
         },
         {
-          "index": 51,
+          "index": 16,
           "text": "少し"
         },
         {
-          "index": 52,
+          "index": 17,
           "text": "の"
         },
         {
-          "index": 53,
+          "index": 18,
           "text": "食"
         },
         {
-          "index": 54,
+          "index": 19,
           "text": "べ"
         },
         {
-          "index": 55,
+          "index": 20,
           "text": "残"
         },
         {
-          "index": 56,
+          "index": 21,
           "text": "し"
         },
         {
-          "index": 57,
+          "index": 22,
           "text": "しか"
         },
         {
-          "index": 58,
+          "index": 23,
           "text": "回"
         },
         {
-          "index": 59,
+          "index": 24,
           "text": "って"
         },
         {
-          "index": 60,
+          "index": 25,
           "text": "き"
         },
         {
-          "index": 61,
+          "index": 26,
           "text": "ま"
         },
         {
-          "index": 62,
+          "index": 27,
           "text": "せん",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "Each night Simbegwire cried herself to sleep, hugging her mother's blanket.",
+      "targetText": "毎晩シンベグィレは、お母さんの毛布を抱きしめて、泣きながら寝るのでした。",
+      "tokens": [
         {
-          "index": 63,
+          "index": 0,
           "text": "毎晩"
         },
         {
-          "index": 64,
+          "index": 1,
           "text": "シンベグィレ"
         },
         {
-          "index": 65,
+          "index": 2,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 66,
+          "index": 3,
           "text": "お母さん"
         },
         {
-          "index": 67,
+          "index": 4,
           "text": "の"
         },
         {
-          "index": 68,
+          "index": 5,
           "text": "毛布"
         },
         {
-          "index": 69,
+          "index": 6,
           "text": "を"
         },
         {
-          "index": 70,
+          "index": 7,
           "text": "抱"
         },
         {
-          "index": 71,
+          "index": 8,
           "text": "き"
         },
         {
-          "index": 72,
+          "index": 9,
           "text": "しめて",
           "trailingPunct": "、"
         },
         {
-          "index": 73,
+          "index": 10,
           "text": "泣き"
         },
         {
-          "index": 74,
+          "index": 11,
           "text": "ながら"
         },
         {
-          "index": 75,
+          "index": 12,
           "text": "寝る"
         },
         {
-          "index": 76,
+          "index": 13,
           "text": "ので"
         },
         {
-          "index": 77,
+          "index": 14,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 6,
+      "index": 12,
       "sourceText": "One morning, Simbegwire was late getting out of bed. \"You lazy girl!\" Anita shouted. She pulled Simbegwire out of bed. The precious blanket caught on a nail, and tore in two.",
       "targetText": "そんなある朝、シンベグィレは寝坊してしまいました。「なんて怠け者なの！」アニータは怒って、シンベグィレを布団から引きずり出しました。大切なお母さんの毛布がくぎにひっかかって、真っ二つにちぎれてしまいました。",
       "tokens": [
@@ -2336,7 +2378,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 13,
       "sourceText": "Simbegwire was very upset. She decided to run away from home. She took the pieces of her mother's blanket, packed some food, and left the house. She followed the road her father had taken.",
       "targetText": "シンベグィレはもうびっくりして悲しくて、とうとう家から逃げ出すことにしたのです。ちぎれた毛布と少しの食べ物をもって家を出ると、お父さんが通った道をたどっていきました。",
       "tokens": [
@@ -2515,7 +2557,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 14,
       "sourceText": "When it came to evening, she climbed a tall tree near a stream and made a bed for herself in the branches. As she went to sleep, she sang: \"Maama, maama, maama, you left me. You left me and never came back. Father doesn't love me anymore. Mother, when are you coming back? You left me.\"",
       "targetText": "夜になって、シンベグィレは川のほとりの高い木にのぼって、枝の間に寝床をつくりました。そして、寝るときにこんな歌をうたいました。「おかあさーん、おかあさーん、おかあさーん、私をおいていっちゃった。私を置いていって、もうかえらない。おとうさんはもう私を愛していないよ。おかあさん、いつかえってくるの？私を置いていっちゃった。」",
       "tokens": [
@@ -2878,7 +2920,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 15,
       "sourceText": "The next morning, Simbegwire sang the song again. When the women came to wash their clothes at the stream, they heard the sad song coming from the tall tree. They thought it was only the wind rustling the leaves, and carried on with their work. But one of the women listened very carefully to the song.",
       "targetText": "翌朝も、シンベグィレはまた同じ歌をうたいました。その悲しい歌は、川へ洗濯に来た女の人たちの耳にも入りましたが、高い木の上から聞こえてくるので、女の人たちは、これはきっと葉っぱが音を立てているのだろうと思って洗濯を続けていました。けれども、その歌をしっかり聴いた人がひとりだけいました。",
       "tokens": [
@@ -3230,7 +3272,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 16,
       "sourceText": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, \"Simbegwire, my brother's child!\" The other women stopped washing and helped Simbegwire to climb down from the tree. Her aunt hugged the little girl and tried to comfort her.",
       "targetText": "その女の人は木を見上げて、女の子とカラフルな毛布を見つけると、思わず声を上げました。「シンベグィレ！弟の子だわ！」ほかの女の人たちは洗濯をやめて、シンベグィレを木から下ろしてくれました。シンベグィレのおばさんは、小さなシンベグィレを抱きしめて、一生懸命になぐさめてくれました。",
       "tokens": [
@@ -3532,7 +3574,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 17,
       "sourceText": "Simbegwire's aunt took the child to her own house. She gave Simbegwire warm food, and tucked her in bed with her mother's blanket. That night, Simbegwire cried as she went to sleep. But they were tears of relief. She knew her aunt would look after her.",
       "targetText": "おばさんはシンベグィレを自分の家に連れて帰り、あたたかいご飯を出してくれたあと、お母さんの毛布をかけた布団にシンベグィレを寝かせてくれました。その夜寝るとき、シンベグィレは泣いてしまったのですが、でもそれはつらくて泣いたのではありません。安心したから泣いてしまったのでした。おばさんならちゃんと面倒をみてくれると、シンベグィレにはわかったのです。",
       "tokens": [
@@ -3896,7 +3938,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 18,
       "sourceText": "When Simbegwire's father returned home, he found her room empty. \"What happened, Anita?\" he asked with a heavy heart. The woman explained that Simbegwire had run away. \"I wanted her to respect me,\" she said. \"But perhaps I was too strict.\" Simbegwire's father left the house and went in the direction of the stream. He continued to his sister's village to find out if she had seen Simbegwire.",
       "targetText": "シンベグィレのお父さんが家に帰ると、シンベグィレがいないことに気づきました。「アニータ、何があったんだ？」お父さんは暗い気持ちで聞きました。アニータはシンベグィレが逃げ出したことを話しました。「シンベグィレにみとめてもらいたかったの。でもきっと、私がきつくあたりすぎたんだわ･･･」お父さんは家を出ると、川のほうへ歩いてから、お姉さんの住む村に向かいました。シンベグィレを見かけていないか、お姉さんに確かめるためでした。",
       "tokens": [
@@ -4315,9 +4357,9 @@
       ]
     },
     {
-      "index": 13,
-      "sourceText": "Simbegwire was playing with her cousins when she saw her father from far away. She was scared he might be angry, so she ran inside the house to hide. But her father went to her and said, \"Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you. I am proud of you and I love you.\" They agreed that Simbegwire would stay with her aunt as long as she wanted to.",
-      "targetText": "シンベグィレがいとこたちと遊んでいるときでした。遠くにお父さんの姿を見つけたシンベグィレは、お父さんが怒っているんじゃないかと怖くなって、おばさんの家の中に急いで隠れてしまいました。けれども、近くまでやってきたお父さんはこう言いました。「シンベグィレ、お母さんにぴったりな人を自分で探し出したんだね。シンベグィレのことが大好きで、しかもわかってくれる人だもんね。僕はそんなすごい娘がいてくれて幸せだし、父さんだってシンベグィレのことが大好きなんだよ」お父さんとはなして、シンベグィレは好きなだけおばさんの家にいられることになりました。",
+      "index": 19,
+      "sourceText": "Simbegwire was playing with her cousins when she saw her father from far away.",
+      "targetText": "シンベグィレがいとこたちと遊んでいるときでした。",
       "tokens": [
         {
           "index": 0,
@@ -4363,501 +4405,522 @@
           "index": 10,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sourceText": "She was scared he might be angry, so she ran inside the house to hide.",
+      "targetText": "遠くにお父さんの姿を見つけたシンベグィレは、お父さんが怒っているんじゃないかと怖くなって、おばさんの家の中に急いで隠れてしまいました。",
+      "tokens": [
         {
-          "index": 11,
+          "index": 0,
           "text": "遠く"
         },
         {
-          "index": 12,
+          "index": 1,
           "text": "に"
         },
         {
-          "index": 13,
+          "index": 2,
           "text": "お父さん"
         },
         {
-          "index": 14,
+          "index": 3,
           "text": "の"
         },
         {
-          "index": 15,
+          "index": 4,
           "text": "姿"
         },
         {
-          "index": 16,
+          "index": 5,
           "text": "を"
         },
         {
-          "index": 17,
+          "index": 6,
           "text": "見"
         },
         {
-          "index": 18,
+          "index": 7,
           "text": "つけ"
         },
         {
-          "index": 19,
+          "index": 8,
           "text": "た"
         },
         {
-          "index": 20,
+          "index": 9,
           "text": "シンベグィレ"
         },
         {
-          "index": 21,
+          "index": 10,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 22,
+          "index": 11,
           "text": "お父さん"
         },
         {
-          "index": 23,
+          "index": 12,
           "text": "が"
         },
         {
-          "index": 24,
+          "index": 13,
           "text": "怒"
         },
         {
-          "index": 25,
+          "index": 14,
           "text": "って"
         },
         {
-          "index": 26,
+          "index": 15,
           "text": "いる"
         },
         {
-          "index": 27,
+          "index": 16,
           "text": "んじゃ"
         },
         {
-          "index": 28,
+          "index": 17,
           "text": "ない"
         },
         {
-          "index": 29,
+          "index": 18,
           "text": "か"
         },
         {
-          "index": 30,
+          "index": 19,
           "text": "と"
         },
         {
-          "index": 31,
+          "index": 20,
           "text": "怖"
         },
         {
-          "index": 32,
+          "index": 21,
           "text": "く"
         },
         {
-          "index": 33,
+          "index": 22,
           "text": "な"
         },
         {
-          "index": 34,
+          "index": 23,
           "text": "って",
           "trailingPunct": "、"
         },
         {
-          "index": 35,
+          "index": 24,
           "text": "おばさん"
         },
         {
-          "index": 36,
+          "index": 25,
           "text": "の"
         },
         {
-          "index": 37,
+          "index": 26,
           "text": "家"
         },
         {
-          "index": 38,
+          "index": 27,
           "text": "の"
         },
         {
-          "index": 39,
+          "index": 28,
           "text": "中"
         },
         {
-          "index": 40,
+          "index": 29,
           "text": "に"
         },
         {
-          "index": 41,
+          "index": 30,
           "text": "急"
         },
         {
-          "index": 42,
+          "index": 31,
           "text": "い"
         },
         {
-          "index": 43,
+          "index": 32,
           "text": "で"
         },
         {
-          "index": 44,
+          "index": 33,
           "text": "隠れ"
         },
         {
-          "index": 45,
+          "index": 34,
           "text": "て"
         },
         {
-          "index": 46,
+          "index": 35,
           "text": "しま"
         },
         {
-          "index": 47,
+          "index": 36,
           "text": "いま"
         },
         {
-          "index": 48,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 49,
-          "text": "けれども",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 50,
-          "text": "近く"
-        },
-        {
-          "index": 51,
-          "text": "まで"
-        },
-        {
-          "index": 52,
-          "text": "や"
-        },
-        {
-          "index": 53,
-          "text": "って"
-        },
-        {
-          "index": 54,
-          "text": "きた"
-        },
-        {
-          "index": 55,
-          "text": "お父さん"
-        },
-        {
-          "index": 56,
-          "text": "は"
-        },
-        {
-          "index": 57,
-          "text": "こう"
-        },
-        {
-          "index": 58,
-          "text": "言"
-        },
-        {
-          "index": 59,
-          "text": "いま"
-        },
-        {
-          "index": 60,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 61,
-          "text": "シンベグィレ",
-          "leadingPunct": "「",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 62,
-          "text": "お母さん"
-        },
-        {
-          "index": 63,
-          "text": "に"
-        },
-        {
-          "index": 64,
-          "text": "ぴったり"
-        },
-        {
-          "index": 65,
-          "text": "な"
-        },
-        {
-          "index": 66,
-          "text": "人"
-        },
-        {
-          "index": 67,
-          "text": "を"
-        },
-        {
-          "index": 68,
-          "text": "自分"
-        },
-        {
-          "index": 69,
-          "text": "で"
-        },
-        {
-          "index": 70,
-          "text": "探"
-        },
-        {
-          "index": 71,
-          "text": "し"
-        },
-        {
-          "index": 72,
-          "text": "出し"
-        },
-        {
-          "index": 73,
-          "text": "たん"
-        },
-        {
-          "index": 74,
-          "text": "だ"
-        },
-        {
-          "index": 75,
-          "text": "ね",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 76,
-          "text": "シンベグィレ"
-        },
-        {
-          "index": 77,
-          "text": "の"
-        },
-        {
-          "index": 78,
-          "text": "こと"
-        },
-        {
-          "index": 79,
-          "text": "が"
-        },
-        {
-          "index": 80,
-          "text": "大好き"
-        },
-        {
-          "index": 81,
-          "text": "で",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 82,
-          "text": "しかも"
-        },
-        {
-          "index": 83,
-          "text": "わか"
-        },
-        {
-          "index": 84,
-          "text": "って"
-        },
-        {
-          "index": 85,
-          "text": "くれる"
-        },
-        {
-          "index": 86,
-          "text": "人"
-        },
-        {
-          "index": 87,
-          "text": "だ"
-        },
-        {
-          "index": 88,
-          "text": "もん"
-        },
-        {
-          "index": 89,
-          "text": "ね",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 90,
-          "text": "僕"
-        },
-        {
-          "index": 91,
-          "text": "は"
-        },
-        {
-          "index": 92,
-          "text": "そんな"
-        },
-        {
-          "index": 93,
-          "text": "すごい"
-        },
-        {
-          "index": 94,
-          "text": "娘"
-        },
-        {
-          "index": 95,
-          "text": "がい"
-        },
-        {
-          "index": 96,
-          "text": "てく"
-        },
-        {
-          "index": 97,
-          "text": "れ"
-        },
-        {
-          "index": 98,
-          "text": "て"
-        },
-        {
-          "index": 99,
-          "text": "幸せ"
-        },
-        {
-          "index": 100,
-          "text": "だし",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 101,
-          "text": "父さん"
-        },
-        {
-          "index": 102,
-          "text": "だって"
-        },
-        {
-          "index": 103,
-          "text": "シンベグィレ"
-        },
-        {
-          "index": 104,
-          "text": "の"
-        },
-        {
-          "index": 105,
-          "text": "こと"
-        },
-        {
-          "index": 106,
-          "text": "が"
-        },
-        {
-          "index": 107,
-          "text": "大好き"
-        },
-        {
-          "index": 108,
-          "text": "なん"
-        },
-        {
-          "index": 109,
-          "text": "だ"
-        },
-        {
-          "index": 110,
-          "text": "よ",
-          "trailingPunct": "」"
-        },
-        {
-          "index": 111,
-          "text": "お父さん"
-        },
-        {
-          "index": 112,
-          "text": "と"
-        },
-        {
-          "index": 113,
-          "text": "はなし"
-        },
-        {
-          "index": 114,
-          "text": "て",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 115,
-          "text": "シンベグィレ"
-        },
-        {
-          "index": 116,
-          "text": "は"
-        },
-        {
-          "index": 117,
-          "text": "好き"
-        },
-        {
-          "index": 118,
-          "text": "な"
-        },
-        {
-          "index": 119,
-          "text": "だけ"
-        },
-        {
-          "index": 120,
-          "text": "おばさん"
-        },
-        {
-          "index": 121,
-          "text": "の"
-        },
-        {
-          "index": 122,
-          "text": "家"
-        },
-        {
-          "index": 123,
-          "text": "に"
-        },
-        {
-          "index": 124,
-          "text": "い"
-        },
-        {
-          "index": 125,
-          "text": "られる"
-        },
-        {
-          "index": 126,
-          "text": "ことに"
-        },
-        {
-          "index": 127,
-          "text": "なり"
-        },
-        {
-          "index": 128,
-          "text": "ま"
-        },
-        {
-          "index": 129,
+          "index": 37,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 14,
+      "index": 21,
+      "sourceText": "But her father went to her and said, \"Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you.",
+      "targetText": "けれども、近くまでやってきたお父さんはこう言いました。 「シンベグィレ、お母さんにぴったりな人を自分で探し出したんだね。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "けれども",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 1,
+          "text": "近く"
+        },
+        {
+          "index": 2,
+          "text": "まで"
+        },
+        {
+          "index": 3,
+          "text": "や"
+        },
+        {
+          "index": 4,
+          "text": "って"
+        },
+        {
+          "index": 5,
+          "text": "きた"
+        },
+        {
+          "index": 6,
+          "text": "お父さん"
+        },
+        {
+          "index": 7,
+          "text": "は"
+        },
+        {
+          "index": 8,
+          "text": "こう"
+        },
+        {
+          "index": 9,
+          "text": "言"
+        },
+        {
+          "index": 10,
+          "text": "いま"
+        },
+        {
+          "index": 11,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 12,
+          "text": "シンベグィレ",
+          "leadingPunct": "「",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 13,
+          "text": "お母さん"
+        },
+        {
+          "index": 14,
+          "text": "に"
+        },
+        {
+          "index": 15,
+          "text": "ぴったり"
+        },
+        {
+          "index": 16,
+          "text": "な"
+        },
+        {
+          "index": 17,
+          "text": "人"
+        },
+        {
+          "index": 18,
+          "text": "を"
+        },
+        {
+          "index": 19,
+          "text": "自分"
+        },
+        {
+          "index": 20,
+          "text": "で"
+        },
+        {
+          "index": 21,
+          "text": "探"
+        },
+        {
+          "index": 22,
+          "text": "し"
+        },
+        {
+          "index": 23,
+          "text": "出し"
+        },
+        {
+          "index": 24,
+          "text": "たん"
+        },
+        {
+          "index": 25,
+          "text": "だ"
+        },
+        {
+          "index": 26,
+          "text": "ね",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "I am proud of you and I love you.\" They agreed that Simbegwire would stay with her aunt as long as she wanted to.",
+      "targetText": "シンベグィレのことが大好きで、しかもわかってくれる人だもんね。 僕はそんなすごい娘がいてくれて幸せだし、父さんだってシンベグィレのことが大好きなんだよ」お父さんとはなして、シンベグィレは好きなだけおばさんの家にいられることになりました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "シンベグィレ"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "こと"
+        },
+        {
+          "index": 3,
+          "text": "が"
+        },
+        {
+          "index": 4,
+          "text": "大好き"
+        },
+        {
+          "index": 5,
+          "text": "で",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 6,
+          "text": "しかも"
+        },
+        {
+          "index": 7,
+          "text": "わか"
+        },
+        {
+          "index": 8,
+          "text": "って"
+        },
+        {
+          "index": 9,
+          "text": "くれる"
+        },
+        {
+          "index": 10,
+          "text": "人"
+        },
+        {
+          "index": 11,
+          "text": "だ"
+        },
+        {
+          "index": 12,
+          "text": "もん"
+        },
+        {
+          "index": 13,
+          "text": "ね",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 14,
+          "text": "僕"
+        },
+        {
+          "index": 15,
+          "text": "は"
+        },
+        {
+          "index": 16,
+          "text": "そんな"
+        },
+        {
+          "index": 17,
+          "text": "すごい"
+        },
+        {
+          "index": 18,
+          "text": "娘"
+        },
+        {
+          "index": 19,
+          "text": "がい"
+        },
+        {
+          "index": 20,
+          "text": "てく"
+        },
+        {
+          "index": 21,
+          "text": "れ"
+        },
+        {
+          "index": 22,
+          "text": "て"
+        },
+        {
+          "index": 23,
+          "text": "幸せ"
+        },
+        {
+          "index": 24,
+          "text": "だし",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 25,
+          "text": "父さん"
+        },
+        {
+          "index": 26,
+          "text": "だって"
+        },
+        {
+          "index": 27,
+          "text": "シンベグィレ"
+        },
+        {
+          "index": 28,
+          "text": "の"
+        },
+        {
+          "index": 29,
+          "text": "こと"
+        },
+        {
+          "index": 30,
+          "text": "が"
+        },
+        {
+          "index": 31,
+          "text": "大好き"
+        },
+        {
+          "index": 32,
+          "text": "なん"
+        },
+        {
+          "index": 33,
+          "text": "だ"
+        },
+        {
+          "index": 34,
+          "text": "よ",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 35,
+          "text": "お父さん"
+        },
+        {
+          "index": 36,
+          "text": "と"
+        },
+        {
+          "index": 37,
+          "text": "はなし"
+        },
+        {
+          "index": 38,
+          "text": "て",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 39,
+          "text": "シンベグィレ"
+        },
+        {
+          "index": 40,
+          "text": "は"
+        },
+        {
+          "index": 41,
+          "text": "好き"
+        },
+        {
+          "index": 42,
+          "text": "な"
+        },
+        {
+          "index": 43,
+          "text": "だけ"
+        },
+        {
+          "index": 44,
+          "text": "おばさん"
+        },
+        {
+          "index": 45,
+          "text": "の"
+        },
+        {
+          "index": 46,
+          "text": "家"
+        },
+        {
+          "index": 47,
+          "text": "に"
+        },
+        {
+          "index": 48,
+          "text": "い"
+        },
+        {
+          "index": 49,
+          "text": "られる"
+        },
+        {
+          "index": 50,
+          "text": "ことに"
+        },
+        {
+          "index": 51,
+          "text": "なり"
+        },
+        {
+          "index": 52,
+          "text": "ま"
+        },
+        {
+          "index": 53,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 23,
       "sourceText": "Her father visited her every day. Eventually, he came with Anita. She reached out for Simbegwire's hand. \"I'm so sorry little one, I was wrong,\" she cried. \"Will you let me try again?\" Simbegwire looked at her father and his worried face. Then she stepped forward slowly and put her arms around Anita.",
       "targetText": "お父さんは毎日シンベグィレに会いに来ました。ある日、アニータが一緒にやってきて、シンベグィレの手を握ろうと手を差し出しました。「本当にごめんなさい。私が悪かったの」こう言って、アニータは泣いていました。「もう一度、私にやりなおさせてもらえるかな？」シンベグィレは心配そうなお父さんの顔を見上げてから、ゆっくりと一歩踏み出すと、アニータに抱きついたのでした。",
       "tokens": [
@@ -5219,7 +5282,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 24,
       "sourceText": "The next week, Anita invited Simbegwire, with her cousins and aunt, to the house for a meal. What a feast! Anita prepared all of Simbegwire's favourite foods, and everyone ate until they were full. Then the children played while the adults talked. Simbegwire felt happy and brave. She decided that soon, very soon, she would return home to live with her father and her stepmother.",
       "targetText": "次の週、アニータはシンベグィレといとことおばさんを家に呼んで、ご飯をふるまいました。すごいごちそうです！アニータはシンベグィレの大好きなものをぜんぶ作っていて、みんなでおなかいっぱいになるまで食べました。食べ終わると、大人たちが話しているあいだ、子どもたちは一緒に遊びました。遊びながら、シンベグィレは嬉しくなって、勇気もわいてきました。だからこう決めたのです。「あと少し、あとほんの少ししたら、うちに帰って、お父さんと新しいお母さんと一緒に暮らそう。」",
       "tokens": [

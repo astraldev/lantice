@@ -128,8 +128,8 @@
     },
     {
       "index": 3,
-      "sourceText": "They came to the edge of a river, and started arguing with each other. Mr Fly said, \"You can't jump over this river!\" \"Yes, I can! It's you who can't!\" replied Mr Big Head.",
-      "targetText": "De kom til en elvebredd og begynte å krangle. Herr Flue sa: «Du kan ikke hoppe over denne elva.» «Jo, jeg kan det! Det er du som ikke kan!» svarte herr Storhode.",
+      "sourceText": "They came to the edge of a river, and started arguing with each other. Mr Fly said, \"You can't jump over this river!\" \"Yes, I can!",
+      "targetText": "De kom til en elvebredd og begynte å krangle. Herr Flue sa: «Du kan ikke hoppe over denne elva.» «Jo, jeg kan det!",
       "tokens": [
         {
           "index": 0,
@@ -229,49 +229,56 @@
           "index": 22,
           "text": "det",
           "trailingPunct": "!"
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "It's you who can't!\" replied Mr Big Head.",
+      "targetText": "Det er du som ikke kan!» svarte herr Storhode.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Det"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "du"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "som"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "ikke"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "kan",
           "trailingPunct": "!»"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "svarte"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "herr"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "Storhode",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "\"You jump!\" said Mr Fly. \"No, you jump first,\" said Mr Big Head. So Mr Fly flew across the river.",
       "targetText": "«Hopp du!» sa herr Flue. «Nei, hopp du først», sa herr Storhode. Så herr Flue fløy over elva.",
       "tokens": [
@@ -358,7 +365,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 6,
       "sourceText": "Then Mr Big Head jumped into the river. But his head was so big that he started to sink.",
       "targetText": "Så hoppet herr Storhode inn i elva. Men hodet hans var så stort at han begynte å synke.",
       "tokens": [
@@ -439,7 +446,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "Mr Fly laughed, \"Hee hee!\" But he laughed so much that his mouth tore in two from one side to the other!",
       "targetText": "Herr Flue lo: «ha, ha, ha!» Men han lo så mye at munnen hans revna fra den ene siden til den andre!",
       "tokens": [

@@ -235,8 +235,8 @@
     },
     {
       "index": 2,
-      "sourceText": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home. She would follow the narrow paths through the fields, crossing rivers as she went.",
-      "targetText": "Hun syntes den beste tiden på dagen var rett etter solnedgang. Når det ble for mørkt til å se plantene, visste hun at det var på tide å gå hjem. Hun gikk langs smale stier på markene og over bekker på sin vei.",
+      "sourceText": "Her favourite time of day was just after sunset.",
+      "targetText": "Hun syntes den beste tiden på dagen var rett etter solnedgang.",
       "tokens": [
         {
           "index": 0,
@@ -282,10 +282,62 @@
           "index": 10,
           "text": "solnedgang",
           "trailingPunct": "."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "When it got too dark to see the plants, Wangari knew it was time to go home.",
+      "targetText": "Når det ble for mørkt til å se plantene, visste hun at det var på tide å gå hjem.",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "Når"
+        },
+        {
+          "index": 1,
+          "text": "det"
+        },
+        {
+          "index": 2,
+          "text": "ble"
+        },
+        {
+          "index": 3,
+          "text": "for"
+        },
+        {
+          "index": 4,
+          "text": "mørkt"
+        },
+        {
+          "index": 5,
+          "text": "til"
+        },
+        {
+          "index": 6,
+          "text": "å"
+        },
+        {
+          "index": 7,
+          "text": "se"
+        },
+        {
+          "index": 8,
+          "text": "plantene",
+          "trailingPunct": ","
+        },
+        {
+          "index": 9,
+          "text": "visste"
+        },
+        {
+          "index": 10,
+          "text": "hun"
         },
         {
           "index": 11,
-          "text": "Når"
+          "text": "at"
         },
         {
           "index": 12,
@@ -293,133 +345,95 @@
         },
         {
           "index": 13,
-          "text": "ble"
-        },
-        {
-          "index": 14,
-          "text": "for"
-        },
-        {
-          "index": 15,
-          "text": "mørkt"
-        },
-        {
-          "index": 16,
-          "text": "til"
-        },
-        {
-          "index": 17,
-          "text": "å"
-        },
-        {
-          "index": 18,
-          "text": "se"
-        },
-        {
-          "index": 19,
-          "text": "plantene",
-          "trailingPunct": ","
-        },
-        {
-          "index": 20,
-          "text": "visste"
-        },
-        {
-          "index": 21,
-          "text": "hun"
-        },
-        {
-          "index": 22,
-          "text": "at"
-        },
-        {
-          "index": 23,
-          "text": "det"
-        },
-        {
-          "index": 24,
           "text": "var"
         },
         {
-          "index": 25,
+          "index": 14,
           "text": "på"
         },
         {
-          "index": 26,
+          "index": 15,
           "text": "tide"
         },
         {
-          "index": 27,
+          "index": 16,
           "text": "å"
         },
         {
-          "index": 28,
+          "index": 17,
           "text": "gå"
         },
         {
-          "index": 29,
+          "index": 18,
           "text": "hjem",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "She would follow the narrow paths through the fields, crossing rivers as she went.",
+      "targetText": "Hun gikk langs smale stier på markene og over bekker på sin vei.",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "gikk"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "langs"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "smale"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "stier"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "på"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "markene"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "og"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "over"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "bekker"
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "på"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "sin"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "vei",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Wangari was a clever child and couldn't wait to go to school. But her mother and father wanted her to stay and help them at home. When she was seven years old, her big brother persuaded her parents to let her go to school.",
-      "targetText": "Wangari var en flink jente og ville gjerne begynne på skolen. Men moren og faren ville at hun skulle være hjemme og hjelpe til. Da hun ble syv år, overtalte storebroren mor og far til å la henne få gå på skolen.",
+      "index": 5,
+      "sourceText": "Wangari was a clever child and couldn't wait to go to school. But her mother and father wanted her to stay and help them at home.",
+      "targetText": "Wangari var en flink jente og ville gjerne begynne på skolen. Men moren og faren ville at hun skulle være hjemme og hjelpe til.",
       "tokens": [
         {
           "index": 0,
@@ -518,87 +532,94 @@
           "index": 23,
           "text": "til",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "When she was seven years old, her big brother persuaded her parents to let her go to school.",
+      "targetText": "Da hun ble syv år, overtalte storebroren mor og far til å la henne få gå på skolen.",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "Da"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "hun"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "ble"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "syv"
         },
         {
-          "index": 28,
+          "index": 4,
           "text": "år",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 5,
           "text": "overtalte"
         },
         {
-          "index": 30,
+          "index": 6,
           "text": "storebroren"
         },
         {
-          "index": 31,
+          "index": 7,
           "text": "mor"
         },
         {
-          "index": 32,
+          "index": 8,
           "text": "og"
         },
         {
-          "index": 33,
+          "index": 9,
           "text": "far"
         },
         {
-          "index": 34,
+          "index": 10,
           "text": "til"
         },
         {
-          "index": 35,
+          "index": 11,
           "text": "å"
         },
         {
-          "index": 36,
+          "index": 12,
           "text": "la"
         },
         {
-          "index": 37,
+          "index": 13,
           "text": "henne"
         },
         {
-          "index": 38,
+          "index": 14,
           "text": "få"
         },
         {
-          "index": 39,
+          "index": 15,
           "text": "gå"
         },
         {
-          "index": 40,
+          "index": 16,
           "text": "på"
         },
         {
-          "index": 41,
+          "index": 17,
           "text": "skolen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "She liked to learn! Wangari learnt more and more with every book she read. She did so well at school that she was invited to study in the United States of America. Wangari was excited! She wanted to know more about the world.",
-      "targetText": "Hun likte å lære! Wangari lærte mer og mer for hver bok hun leste. Hun ble så flink på skolen at hun ble invitert til å studere i USA. Wangari ble så glad! Hun ville lære mer om verden.",
+      "index": 7,
+      "sourceText": "She liked to learn! Wangari learnt more and more with every book she read.",
+      "targetText": "Hun likte å lære! Wangari lærte mer og mer for hver bok hun leste.",
       "tokens": [
         {
           "index": 0,
@@ -657,116 +678,130 @@
           "index": 13,
           "text": "leste",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "She did so well at school that she was invited to study in the United States of America. Wangari was excited!",
+      "targetText": "Hun ble så flink på skolen at hun ble invitert til å studere i USA. Wangari ble så glad!",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "ble"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "så"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "flink"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "på"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "skolen"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "at"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "hun"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "ble"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "invitert"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "til"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "å"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "studere"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "i"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "USA",
           "trailingPunct": "."
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "Wangari"
         },
         {
-          "index": 30,
+          "index": 16,
           "text": "ble"
         },
         {
-          "index": 31,
+          "index": 17,
           "text": "så"
         },
         {
-          "index": 32,
+          "index": 18,
           "text": "glad",
           "trailingPunct": "!"
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "She wanted to know more about the world.",
+      "targetText": "Hun ville lære mer om verden.",
+      "tokens": [
         {
-          "index": 33,
+          "index": 0,
           "text": "Hun"
         },
         {
-          "index": 34,
+          "index": 1,
           "text": "ville"
         },
         {
-          "index": 35,
+          "index": 2,
           "text": "lære"
         },
         {
-          "index": 36,
+          "index": 3,
           "text": "mer"
         },
         {
-          "index": 37,
+          "index": 4,
           "text": "om"
         },
         {
-          "index": 38,
+          "index": 5,
           "text": "verden",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "At the American university Wangari learnt many new things. She studied plants and how they grow. And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.",
-      "targetText": "Wangari lærte mye nytt på det amerikanske universitetet. Hun studerte planter og hvordan de vokser. Og husket hvordan hun hadde vokst opp selv: i leker og spill med brødrene sine i Kenyas vakre skoger.",
+      "index": 10,
+      "sourceText": "At the American university Wangari learnt many new things. She studied plants and how they grow.",
+      "targetText": "Wangari lærte mye nytt på det amerikanske universitetet. Hun studerte planter og hvordan de vokser.",
       "tokens": [
         {
           "index": 0,
@@ -829,91 +864,98 @@
           "index": 14,
           "text": "vokser",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.",
+      "targetText": "Og husket hvordan hun hadde vokst opp selv: i leker og spill med brødrene sine i Kenyas vakre skoger.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Og"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "husket"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "hvordan"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "hun"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "hadde"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "vokst"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "opp"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "selv",
           "trailingPunct": ":"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "i"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "leker"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "og"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "spill"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "med"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "brødrene"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "sine"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "i"
         },
         {
-          "index": 31,
+          "index": 16,
           "text": "Kenyas"
         },
         {
-          "index": 32,
+          "index": 17,
           "text": "vakre"
         },
         {
-          "index": 33,
+          "index": 18,
           "text": "skoger",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free. The more she learnt, the more she remembered her African home.",
-      "targetText": "Hun skjønte hun var glad i folk fra Kenya jo mer hun lærte. Hun ville de skulle være glade og frie. Og jo mer hun lærte, desto mer husket hun hjemmet sitt i Afrika.",
+      "index": 12,
+      "sourceText": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free.",
+      "targetText": "Hun skjønte hun var glad i folk fra Kenya jo mer hun lærte. Hun ville de skulle være glade og frie.",
       "tokens": [
         {
           "index": 0,
@@ -1000,67 +1042,74 @@
           "index": 20,
           "text": "frie",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "The more she learnt, the more she remembered her African home.",
+      "targetText": "Og jo mer hun lærte, desto mer husket hun hjemmet sitt i Afrika.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Og"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "jo"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "mer"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "hun"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "lærte",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "desto"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "mer"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "husket"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "hun"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "hjemmet"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "sitt"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "i"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "Afrika",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "When she had finished her studies, she returned to Kenya. But her country had changed. Huge farms stretched across the land. Women had no wood to make cooking fires. The people were poor and the children were hungry.",
-      "targetText": "Da hun var ferdig med å studere, dro hun tilbake til Kenya. Men landet hennes var forandret. Kjempestore bondegårder strakte seg utover i landet. Kvinnene hadde ikke ved til å tenne bål for å lage mat. Folk var fattige og barn sultet.",
+      "index": 14,
+      "sourceText": "When she had finished her studies, she returned to Kenya. But her country had changed.",
+      "targetText": "Da hun var ferdig med å studere, dro hun tilbake til Kenya. Men landet hennes var forandret.",
       "tokens": [
         {
           "index": 0,
@@ -1132,116 +1181,130 @@
           "index": 16,
           "text": "forandret",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "Huge farms stretched across the land. Women had no wood to make cooking fires.",
+      "targetText": "Kjempestore bondegårder strakte seg utover i landet. Kvinnene hadde ikke ved til å tenne bål for å lage mat.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Kjempestore"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "bondegårder"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "strakte"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "seg"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "utover"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "i"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "landet",
           "trailingPunct": "."
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "Kvinnene"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "hadde"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "ikke"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "ved"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "til"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "å"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "tenne"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "bål"
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "for"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "å"
         },
         {
-          "index": 34,
+          "index": 17,
           "text": "lage"
         },
         {
-          "index": 35,
+          "index": 18,
           "text": "mat",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "The people were poor and the children were hungry.",
+      "targetText": "Folk var fattige og barn sultet.",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "Folk"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "fattige"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "og"
         },
         {
-          "index": 40,
+          "index": 4,
           "text": "barn"
         },
         {
-          "index": 41,
+          "index": 5,
           "text": "sultet",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Wangari knew what to do. She taught the women how to plant trees from seeds. The women sold the trees and used the money to look after their families. The women were very happy. Wangari had helped them to feel powerful and strong.",
-      "targetText": "Wangari visste råd. Hun lærte kvinnene å plante trær ved å så frø i jorda. Kvinnene solgte trærne og brukte pengene til beste for familien sin. De ble veldig glade. Wangari hadde fått dem til å føle seg sterke og mektige.",
+      "index": 17,
+      "sourceText": "Wangari knew what to do. She taught the women how to plant trees from seeds.",
+      "targetText": "Wangari visste råd. Hun lærte kvinnene å plante trær ved å så frø i jorda.",
       "tokens": [
         {
           "index": 0,
@@ -1304,120 +1367,134 @@
           "index": 14,
           "text": "jorda",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "The women sold the trees and used the money to look after their families. The women were very happy.",
+      "targetText": "Kvinnene solgte trærne og brukte pengene til beste for familien sin. De ble veldig glade.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Kvinnene"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "solgte"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "trærne"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "og"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "brukte"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "pengene"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "til"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "beste"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "for"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "familien"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "sin",
           "trailingPunct": "."
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "De"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "ble"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "veldig"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "glade",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "Wangari had helped them to feel powerful and strong.",
+      "targetText": "Wangari hadde fått dem til å føle seg sterke og mektige.",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "Wangari"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "hadde"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "fått"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "dem"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "føle"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "seg"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "sterke"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "mektige",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari's message spread across Africa. Today, millions of trees have grown from Wangari's seeds.",
-      "targetText": "Tiden gikk, og de nye trærne vokste og ble til skog, og det kom vann i elvene igjen. Historien om Wangari spredte seg over hele Afrika. I dag er det millioner av trær som har vokst opp fra Wangaris frø.",
+      "index": 20,
+      "sourceText": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari's message spread across Africa.",
+      "targetText": "Tiden gikk, og de nye trærne vokste og ble til skog, og det kom vann i elvene igjen. Historien om Wangari spredte seg over hele Afrika.",
       "tokens": [
         {
           "index": 0,
@@ -1526,68 +1603,75 @@
           "index": 25,
           "text": "Afrika",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sourceText": "Today, millions of trees have grown from Wangari's seeds.",
+      "targetText": "I dag er det millioner av trær som har vokst opp fra Wangaris frø.",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "I"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "dag"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "er"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "det"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "millioner"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "av"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "trær"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "som"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "har"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "vokst"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "opp"
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "fra"
         },
         {
-          "index": 38,
+          "index": 12,
           "text": "Wangaris"
         },
         {
-          "index": 39,
+          "index": 13,
           "text": "frø",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
+      "index": 22,
       "sourceText": "Wangari had worked hard. People all over the world took notice, and gave her a famous prize. It is called the Nobel Peace Prize, and she was the first African woman ever to receive it.",
       "targetText": "Wangari hadde arbeidet hardt. Folk over hele verden la merke til det, og de ga henne en berømt pris. Den kalles Nobels fredspris. Hun ble den første afrikanske kvinnen som fikk den.",
       "tokens": [
@@ -1727,7 +1811,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 23,
       "sourceText": "Wangari died in 2011, but we can think of her every time we see a beautiful tree.",
       "targetText": "Wangari døde i 2011, men vi kan tenke på henne hver gang vi ser et vakkert tre.",
       "tokens": [

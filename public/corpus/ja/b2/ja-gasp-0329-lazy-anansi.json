@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Once upon a time, there was a spider called Anansi. He was too lazy to cook his own food. Instead, he used to visit his friends and eat the delicious food they had cooked.",
-      "targetText": "アナンシというクモがいました。アナンシはとても怠け者で、自分のご飯を自分で作りません。そのかわりに、アナンシは友達が作ったおいしいご飯を食べに友達のところに行きます。",
+      "sourceText": "Once upon a time, there was a spider called Anansi. He was too lazy to cook his own food.",
+      "targetText": "アナンシというクモがいました。 アナンシはとても怠け者で、自分のご飯を自分で作りません。",
       "tokens": [
         {
           "index": 0,
@@ -108,97 +108,104 @@
           "index": 21,
           "text": "せん",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Instead, he used to visit his friends and eat the delicious food they had cooked.",
+      "targetText": "そのかわりに、アナンシは友達が作ったおいしいご飯を食べに友達のところに行きます。",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "その"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "かわり"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "に",
           "trailingPunct": "、"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "アナン"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "シ"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "は"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "友達"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "が"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "作った"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "おいしい"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "ご飯"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "を"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "食"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "べ"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "に"
         },
         {
-          "index": 37,
+          "index": 15,
           "text": "友達"
         },
         {
-          "index": 38,
+          "index": 16,
           "text": "の"
         },
         {
-          "index": 39,
+          "index": 17,
           "text": "ところ"
         },
         {
-          "index": 40,
+          "index": 18,
           "text": "に"
         },
         {
-          "index": 41,
+          "index": 19,
           "text": "行き"
         },
         {
-          "index": 42,
+          "index": 20,
           "text": "ます",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "One day, he was walking past Rabbit's house when he smelled something cooking. \"Greens!\" he said excitedly. \"They're not quite ready yet,\" said Rabbit. \"You can help me with the washing up in the mean time.\" \"Sorry, I have things to do. I'll come back later,\" said Anansi.",
       "targetText": "ある日、うさぎさんの家の前をアナンシがとおったとき、野菜を作るにおいがしてきました。アナンシはとてもワクワクしていました。うさぎさんはアナンシに言いました。「まだ野菜の準備ができてないんだ。待っているあいだに、洗いものを手伝ってくれない？」アナンシは「ごめんね、やることがあるんだ。またくるよ。」と答えました。",
       "tokens": [
@@ -547,7 +554,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 3,
       "sourceText": "\"How will I call you when they're ready?\" asked Rabbit. Anansi thought for a minute. \"I'll spin a web,\" he said, \"and tie one end around my leg and one end to your pot. When the greens are ready, pull on the web string and I'll come right away.\" So Anansi tied the web to the pot, and walked on.",
       "targetText": "すると、うさぎさんが「野菜ができたら呼ぼうか？」とアナンシに聞きました。そこでアナンシは少し考え、こういいました。「クモの糸を使うよ。クモの糸の片方を僕の足にむすんで、もう片方をきみのおなべにむすぶんだ。野菜ができたら、糸をひっぱって僕に知らせて。そうしたらすぐにくるからさ」。そしてアナンシはクモの糸をおなべにくくりつけ、歩いていきました。",
       "tokens": [
@@ -941,7 +948,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "A short while later he saw Monkey and his wife, cooking some beans in a large pot. \"Come and join us!\" they said. \"The beans are nearly ready.\" \"Sorry, I have things to do,\" said Anansi before they could ask him to help. \"But let me tie one end of this web around my leg and one end to your pot. When the beans are ready, pull on the web string, and I'll come.\"",
       "targetText": "つぎに、アナンシは豆を煮ていたおさるさんたちに会いました。「もうすぐ豆ができるんだ。一緒に食べようよ！」とおさるさんは言いました。アナンシは「ごめんね、やることがあるんだ。クモの糸の片方を僕の足に、もう片方をきみたちのおなべにむすんでもいいかい？豆ができたら、糸をひっぱって僕に知らせてよ。そうしたらくるからさ」。",
       "tokens": [
@@ -1318,7 +1325,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 5,
       "sourceText": "He walked on until he smelled sweet potatoes. \"Anansi,\" called his friend Warthog. \"My pot is full of sweet potatoes and honey! Come and share my food with me. Here's a fork for you to help me stir.\" \"I'll come back later,\" said Anansi quickly. \"But let me tie one end of this web around my leg and one end to your pot. When the sweet potatoes are ready, pull on the web string, and I'll come.\"",
       "targetText": "アナンシがイボイノシシさんの家のそばを通りかかったとき、サツマイモのいいにおいがしてきました。イボイノシシさんはアナンシに言いました。「たくさんのサツマイモと蜂蜜を作ったから、一緒に食べようよ。このフォークでかきまぜるのを手伝ってくれない？」。アナンシは答えました。「あとでもどってくるよ。クモの糸の片方を僕の足に、もう片方をきみのおなべにむすんでもいいかい？サツマイモができたら、糸をひっぱって僕に知らせてよ。そうしたらくるからさ」。",
       "tokens": [
@@ -1768,9 +1775,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "By the time Anansi arrived at the river, each of his eight legs was tied to a different pot of delicious food. Just then, Anansi felt a tug on one of his legs. \"Rabbit's food is ready!\" he said, licking his lips.",
-      "targetText": "アナンシが川につくころには、８本ある足にはそれぞれおいしい食べものがくくりつけられていました。そして、アナンシは１本の足がひっぱられるのを感じました。「うさぎさんのご飯ができたんだ！」と思い、よだれがでてきそうです。",
+      "index": 6,
+      "sourceText": "By the time Anansi arrived at the river, each of his eight legs was tied to a different pot of delicious food.",
+      "targetText": "アナンシが川につくころには、８本ある足にはそれぞれおいしい食べものがくくりつけられていました。",
       "tokens": [
         {
           "index": 0,
@@ -1877,149 +1884,156 @@
           "index": 25,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Just then, Anansi felt a tug on one of his legs. \"Rabbit's food is ready!\" he said, licking his lips.",
+      "targetText": "そして、アナンシは１本の足がひっぱられるのを感じました。 「うさぎさんのご飯ができたんだ！」 と思い、よだれがでてきそうです。",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "そして",
           "trailingPunct": "、"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "アナン"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "シ"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "は"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "１"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "本"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "の"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "足"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "が"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "ひっぱ"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "られる"
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "の"
         },
         {
-          "index": 38,
+          "index": 12,
           "text": "を"
         },
         {
-          "index": 39,
+          "index": 13,
           "text": "感じ"
         },
         {
-          "index": 40,
+          "index": 14,
           "text": "ま"
         },
         {
-          "index": 41,
+          "index": 15,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 42,
+          "index": 16,
           "text": "うさぎ",
           "leadingPunct": "「"
         },
         {
-          "index": 43,
+          "index": 17,
           "text": "さん"
         },
         {
-          "index": 44,
+          "index": 18,
           "text": "の"
         },
         {
-          "index": 45,
+          "index": 19,
           "text": "ご飯"
         },
         {
-          "index": 46,
+          "index": 20,
           "text": "が"
         },
         {
-          "index": 47,
+          "index": 21,
           "text": "でき"
         },
         {
-          "index": 48,
+          "index": 22,
           "text": "たん"
         },
         {
-          "index": 49,
+          "index": 23,
           "text": "だ",
           "trailingPunct": "！」"
         },
         {
-          "index": 50,
+          "index": 24,
           "text": "と"
         },
         {
-          "index": 51,
+          "index": 25,
           "text": "思い",
           "trailingPunct": "、"
         },
         {
-          "index": 52,
+          "index": 26,
           "text": "よ"
         },
         {
-          "index": 53,
+          "index": 27,
           "text": "だれ"
         },
         {
-          "index": 54,
+          "index": 28,
           "text": "が"
         },
         {
-          "index": 55,
+          "index": 29,
           "text": "で"
         },
         {
-          "index": 56,
+          "index": 30,
           "text": "て"
         },
         {
-          "index": 57,
+          "index": 31,
           "text": "きそう"
         },
         {
-          "index": 58,
+          "index": 32,
           "text": "です",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 6,
+      "index": 8,
       "sourceText": "He felt a second tug. And a third. And a fourth, fifth, sixth, seventh, eighth... Everyone was pulling on the web strings at the same time! \"Stop! Stop!\" he cried in pain, as his legs were stretched thinner and thinner. But no one could hear him.",
       "targetText": "アナンシの２本目の足も引っぱられました。すると、３本目、４本目、５本目、６本目、７本目、８本目とひっぱられます。みんなが同時にクモの糸をひっぱっているのです！アナンシの足がのびて細く細くなっていくので、かれは「やめて！やめて！」といたくて泣いてしまいました。でも、アナンシの声はだれにも聞こえません。",
       "tokens": [
@@ -2394,7 +2408,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 9,
       "sourceText": "Finally, the web strings could hold no longer. They snapped one by one. Anansi rolled into the river to soothe his painful legs. But his legs would not return to their normal shape. And he was too embarrassed to go to any of his friends and share their food that day.",
       "targetText": "ついには、それぞれのクモの糸はきれてしまいました。アナンシはいたみをなくすために、足を川の中にいれましたが、かれの足の形はかわってしまい、もとの足にはもどりませんでした。アナンシはとてもはずかしくなって、その日はどの友達にも会いにいくことができなくなってしまいました。",
       "tokens": [

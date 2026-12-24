@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "The dinner begins amiably. In Maria's pre-war apartment in Berlin-Prenzlauer Berg, four old friends sit around a table that barely has room under bowls of lentil stew, roasted pumpkin, and a fragrant sourdough bread. The candles flicker, red wine gleams in the glasses, and at first everything seems as always.",
-      "targetText": "Das Abendessen beginnt freundlich. In Marias Altbauwohnung in Berlin-Prenzlauer Berg sitzen vier alte Freunde um einen Tisch, der unter Schüsseln mit Linseneintopf, geröstetem Kürbis und einem duftenden Sauerteigbrot kaum Platz lässt. Die Kerzen flackern, Rotwein glänzt in den Gläsern, und zunächst scheint alles wie immer.",
+      "sourceText": "The dinner begins amiably.",
+      "targetText": "Das Abendessen beginnt freundlich.",
       "tokens": [
         {
           "index": 0,
@@ -35,181 +35,195 @@
           "index": 3,
           "text": "freundlich",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "In Maria's pre-war apartment in Berlin-Prenzlauer Berg, four old friends sit around a table that barely has room under bowls of lentil stew, roasted pumpkin, and a fragrant sourdough bread.",
+      "targetText": "In Marias Altbauwohnung in Berlin-Prenzlauer Berg sitzen vier alte Freunde um einen Tisch, der unter Schüsseln mit Linseneintopf, geröstetem Kürbis und einem duftenden Sauerteigbrot kaum Platz lässt.",
+      "tokens": [
         {
-          "index": 4,
+          "index": 0,
           "text": "In"
         },
         {
-          "index": 5,
+          "index": 1,
           "text": "Marias"
         },
         {
-          "index": 6,
+          "index": 2,
           "text": "Altbauwohnung"
         },
         {
-          "index": 7,
+          "index": 3,
           "text": "in"
         },
         {
-          "index": 8,
+          "index": 4,
           "text": "Berlin-Prenzlauer"
         },
         {
-          "index": 9,
+          "index": 5,
           "text": "Berg"
         },
         {
-          "index": 10,
+          "index": 6,
           "text": "sitzen"
         },
         {
-          "index": 11,
+          "index": 7,
           "text": "vier"
         },
         {
-          "index": 12,
+          "index": 8,
           "text": "alte"
         },
         {
-          "index": 13,
+          "index": 9,
           "text": "Freunde"
         },
         {
-          "index": 14,
+          "index": 10,
           "text": "um"
         },
         {
-          "index": 15,
+          "index": 11,
           "text": "einen"
         },
         {
-          "index": 16,
+          "index": 12,
           "text": "Tisch",
           "trailingPunct": ","
         },
         {
-          "index": 17,
+          "index": 13,
           "text": "der"
         },
         {
-          "index": 18,
+          "index": 14,
           "text": "unter"
         },
         {
-          "index": 19,
+          "index": 15,
           "text": "Schüsseln"
         },
         {
-          "index": 20,
+          "index": 16,
           "text": "mit"
         },
         {
-          "index": 21,
+          "index": 17,
           "text": "Linseneintopf",
           "trailingPunct": ","
         },
         {
-          "index": 22,
+          "index": 18,
           "text": "geröstetem"
         },
         {
-          "index": 23,
+          "index": 19,
           "text": "Kürbis"
         },
         {
-          "index": 24,
+          "index": 20,
           "text": "und"
         },
         {
-          "index": 25,
+          "index": 21,
           "text": "einem"
         },
         {
-          "index": 26,
+          "index": 22,
           "text": "duftenden"
         },
         {
-          "index": 27,
+          "index": 23,
           "text": "Sauerteigbrot"
         },
         {
-          "index": 28,
+          "index": 24,
           "text": "kaum"
         },
         {
-          "index": 29,
+          "index": 25,
           "text": "Platz"
         },
         {
-          "index": 30,
+          "index": 26,
           "text": "lässt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The candles flicker, red wine gleams in the glasses, and at first everything seems as always.",
+      "targetText": "Die Kerzen flackern, Rotwein glänzt in den Gläsern, und zunächst scheint alles wie immer.",
+      "tokens": [
         {
-          "index": 31,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 32,
+          "index": 1,
           "text": "Kerzen"
         },
         {
-          "index": 33,
+          "index": 2,
           "text": "flackern",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 3,
           "text": "Rotwein"
         },
         {
-          "index": 35,
+          "index": 4,
           "text": "glänzt"
         },
         {
-          "index": 36,
+          "index": 5,
           "text": "in"
         },
         {
-          "index": 37,
+          "index": 6,
           "text": "den"
         },
         {
-          "index": 38,
+          "index": 7,
           "text": "Gläsern",
           "trailingPunct": ","
         },
         {
-          "index": 39,
+          "index": 8,
           "text": "und"
         },
         {
-          "index": 40,
+          "index": 9,
           "text": "zunächst"
         },
         {
-          "index": 41,
+          "index": 10,
           "text": "scheint"
         },
         {
-          "index": 42,
+          "index": 11,
           "text": "alles"
         },
         {
-          "index": 43,
+          "index": 12,
           "text": "wie"
         },
         {
-          "index": 44,
+          "index": 13,
           "text": "immer",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
+      "index": 3,
       "sourceText": "But then, during the second course — a chickpea curry with coconut milk — Thomas, who has been working in Frankfurt for a year and whom the others rarely see, says casually: \"Well, I have to say, this whole vegan thing — I find it has something compulsive about it.\"",
       "targetText": "Doch dann, während des zweiten Gangs — einem Kichererbsen-Curry mit Kokosmilch — sagt Thomas, der seit einem Jahr in Frankfurt arbeitet und den die anderen selten sehen, beiläufig: „Also, ich muss ja sagen, dieses ganze vegane Zeug — ich finde, es hat was Zwanghaftes.“",
       "tokens": [
@@ -392,7 +406,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 4,
       "sourceText": "It is quiet for a moment. Maria, who carefully planned the evening and prepared exclusively vegan dishes — not out of mission, but because she herself has been living vegan for two years — lowers her fork. \"Compulsive?\" she repeats. Her voice is calm, but her jaw muscle tenses.",
       "targetText": "Es ist still für einen Moment. Maria, die den Abend sorgfältig geplant und ausschließlich vegane Gerichte zubereitet hat — nicht aus Mission, sondern weil sie selbst seit zwei Jahren vegan lebt —, lässt die Gabel sinken. „Zwanghaft?“, wiederholt sie. Ihre Stimme ist ruhig, aber ihre Kiefermuskulatur spannt sich an.",
       "tokens": [
@@ -599,9 +613,9 @@
       ]
     },
     {
-      "index": 3,
-      "sourceText": "\"Oh come on, that wasn't meant badly,\" Thomas backtracks, but the damage is done. Anna, who had been silent until now, puts her knife aside. \"Yes, Thomas, explain. What exactly is compulsive about not wanting to eat animals?\"",
-      "targetText": "„Ach komm, das war nicht böse gemeint“, lenkt Thomas ein, aber der Schaden ist angerichtet. Anna, die bisher geschwiegen hat, legt ihr Messer zur Seite. „Doch, Thomas, erklär mal. Was genau ist zwanghaft daran, keine Tiere essen zu wollen?",
+      "index": 5,
+      "sourceText": "\"Oh come on, that wasn't meant badly,\" Thomas backtracks, but the damage is done.",
+      "targetText": "„Ach komm, das war nicht böse gemeint“, lenkt Thomas ein, aber der Schaden ist angerichtet.",
       "tokens": [
         {
           "index": 0,
@@ -667,118 +681,132 @@
           "index": 14,
           "text": "angerichtet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Anna, who had been silent until now, puts her knife aside. \"Yes, Thomas, explain.",
+      "targetText": "Anna, die bisher geschwiegen hat, legt ihr Messer zur Seite. „Doch, Thomas, erklär mal.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Anna",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "die"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "bisher"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "geschwiegen"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "hat",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "legt"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "ihr"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "Messer"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "zur"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "Seite",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "Doch",
           "leadingPunct": "„",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "Thomas",
           "trailingPunct": ","
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "erklär"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "mal",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "What exactly is compulsive about not wanting to eat animals?\"",
+      "targetText": "Was genau ist zwanghaft daran, keine Tiere essen zu wollen?",
+      "tokens": [
         {
-          "index": 29,
+          "index": 0,
           "text": "Was"
         },
         {
-          "index": 30,
+          "index": 1,
           "text": "genau"
         },
         {
-          "index": 31,
+          "index": 2,
           "text": "ist"
         },
         {
-          "index": 32,
+          "index": 3,
           "text": "zwanghaft"
         },
         {
-          "index": 33,
+          "index": 4,
           "text": "daran",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 5,
           "text": "keine"
         },
         {
-          "index": 35,
+          "index": 6,
           "text": "Tiere"
         },
         {
-          "index": 36,
+          "index": 7,
           "text": "essen"
         },
         {
-          "index": 37,
+          "index": 8,
           "text": "zu"
         },
         {
-          "index": 38,
+          "index": 9,
           "text": "wollen",
           "trailingPunct": "?"
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Thomas sighs. \"I'm just trying to say that eating can also be about enjoyment without constantly wielding a moral club. As if every bite were a political decision. We used to just eat whatever we felt like, and nobody had to justify themselves.\"",
-      "targetText": "Thomas seufzt. „Ich will doch nur sagen, dass Essen auch Genuss sein darf, ohne dass man ständig eine moralische Keule schwingt. Als ob jeder Bissen eine politische Entscheidung wäre. Früher haben wir einfach gegessen, worauf wir Lust hatten, und niemand hat sich rechtfertigen müssen.“",
+      "index": 8,
+      "sourceText": "Thomas sighs. \"I'm just trying to say that eating can also be about enjoyment without constantly wielding a moral club.",
+      "targetText": "Thomas seufzt. „Ich will doch nur sagen, dass Essen auch Genuss sein darf, ohne dass man ständig eine moralische Keule schwingt.",
       "tokens": [
         {
           "index": 0,
@@ -868,109 +896,123 @@
           "index": 20,
           "text": "schwingt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "As if every bite were a political decision.",
+      "targetText": "Als ob jeder Bissen eine politische Entscheidung wäre.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Als"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "ob"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "jeder"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "Bissen"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "eine"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "politische"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "Entscheidung"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "wäre",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "We used to just eat whatever we felt like, and nobody had to justify themselves.\"",
+      "targetText": "Früher haben wir einfach gegessen, worauf wir Lust hatten, und niemand hat sich rechtfertigen müssen.“",
+      "tokens": [
         {
-          "index": 29,
+          "index": 0,
           "text": "Früher"
         },
         {
-          "index": 30,
+          "index": 1,
           "text": "haben"
         },
         {
-          "index": 31,
+          "index": 2,
           "text": "wir"
         },
         {
-          "index": 32,
+          "index": 3,
           "text": "einfach"
         },
         {
-          "index": 33,
+          "index": 4,
           "text": "gegessen",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 5,
           "text": "worauf"
         },
         {
-          "index": 35,
+          "index": 6,
           "text": "wir"
         },
         {
-          "index": 36,
+          "index": 7,
           "text": "Lust"
         },
         {
-          "index": 37,
+          "index": 8,
           "text": "hatten",
           "trailingPunct": ","
         },
         {
-          "index": 38,
+          "index": 9,
           "text": "und"
         },
         {
-          "index": 39,
+          "index": 10,
           "text": "niemand"
         },
         {
-          "index": 40,
+          "index": 11,
           "text": "hat"
         },
         {
-          "index": 41,
+          "index": 12,
           "text": "sich"
         },
         {
-          "index": 42,
+          "index": 13,
           "text": "rechtfertigen"
         },
         {
-          "index": 43,
+          "index": 14,
           "text": "müssen",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "\"Back then,\" Maria says quietly. \"Back then we also smoked without thinking. Back then people drove without seatbelts. Back then people threw their plastic bags into the forest. That's not an argument, Thomas.\"",
-      "targetText": "„Früher“, sagt Maria leise. „Früher haben wir auch geraucht, ohne nachzudenken. Früher ist man Auto gefahren, ohne Gurt. Früher hat man seine Plastiktüten in den Wald geworfen. Das ist kein Argument, Thomas.“",
+      "index": 11,
+      "sourceText": "\"Back then,\" Maria says quietly. \"Back then we also smoked without thinking. Back then people drove without seatbelts.",
+      "targetText": "„Früher“, sagt Maria leise. „Früher haben wir auch geraucht, ohne nachzudenken. Früher ist man Auto gefahren, ohne Gurt.",
       "tokens": [
         {
           "index": 0,
@@ -1051,72 +1093,79 @@
           "index": 17,
           "text": "Gurt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "Back then people threw their plastic bags into the forest. That's not an argument, Thomas.\"",
+      "targetText": "Früher hat man seine Plastiktüten in den Wald geworfen. Das ist kein Argument, Thomas.“",
+      "tokens": [
         {
-          "index": 18,
+          "index": 0,
           "text": "Früher"
         },
         {
-          "index": 19,
+          "index": 1,
           "text": "hat"
         },
         {
-          "index": 20,
+          "index": 2,
           "text": "man"
         },
         {
-          "index": 21,
+          "index": 3,
           "text": "seine"
         },
         {
-          "index": 22,
+          "index": 4,
           "text": "Plastiktüten"
         },
         {
-          "index": 23,
+          "index": 5,
           "text": "in"
         },
         {
-          "index": 24,
+          "index": 6,
           "text": "den"
         },
         {
-          "index": 25,
+          "index": 7,
           "text": "Wald"
         },
         {
-          "index": 26,
+          "index": 8,
           "text": "geworfen",
           "trailingPunct": "."
         },
         {
-          "index": 27,
+          "index": 9,
           "text": "Das"
         },
         {
-          "index": 28,
+          "index": 10,
           "text": "ist"
         },
         {
-          "index": 29,
+          "index": 11,
           "text": "kein"
         },
         {
-          "index": 30,
+          "index": 12,
           "text": "Argument",
           "trailingPunct": ","
         },
         {
-          "index": 31,
+          "index": 13,
           "text": "Thomas",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "Felix, the fourth at the table and the only one who has tried so far to save the mood with harmless comments about the weather and the wine, clears his throat. \"Maybe we should just eat while it's still warm? The curry is really excellent, Maria.\"",
-      "targetText": "Felix, der vierte am Tisch und der einzige, der bisher versucht hat, die Stimmung mit harmlosen Kommentaren über das Wetter und den Wein zu retten, räuspert sich. „Vielleicht sollten wir einfach essen, solange es noch warm ist? Das Curry ist wirklich ausgezeichnet, Maria.“",
+      "index": 13,
+      "sourceText": "Felix, the fourth at the table and the only one who has tried so far to save the mood with harmless comments about the weather and the wine, clears his throat.",
+      "targetText": "Felix, der vierte am Tisch und der einzige, der bisher versucht hat, die Stimmung mit harmlosen Kommentaren über das Wetter und den Wein zu retten, räuspert sich.",
       "tokens": [
         {
           "index": 0,
@@ -1230,82 +1279,89 @@
           "index": 26,
           "text": "sich",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "\"Maybe we should just eat while it's still warm? The curry is really excellent, Maria.\"",
+      "targetText": "„Vielleicht sollten wir einfach essen, solange es noch warm ist? Das Curry ist wirklich ausgezeichnet, Maria.“",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "Vielleicht",
           "leadingPunct": "„"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "sollten"
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "wir"
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "einfach"
         },
         {
-          "index": 31,
+          "index": 4,
           "text": "essen",
           "trailingPunct": ","
         },
         {
-          "index": 32,
+          "index": 5,
           "text": "solange"
         },
         {
-          "index": 33,
+          "index": 6,
           "text": "es"
         },
         {
-          "index": 34,
+          "index": 7,
           "text": "noch"
         },
         {
-          "index": 35,
+          "index": 8,
           "text": "warm"
         },
         {
-          "index": 36,
+          "index": 9,
           "text": "ist",
           "trailingPunct": "?"
         },
         {
-          "index": 37,
+          "index": 10,
           "text": "Das"
         },
         {
-          "index": 38,
+          "index": 11,
           "text": "Curry"
         },
         {
-          "index": 39,
+          "index": 12,
           "text": "ist"
         },
         {
-          "index": 40,
+          "index": 13,
           "text": "wirklich"
         },
         {
-          "index": 41,
+          "index": 14,
           "text": "ausgezeichnet",
           "trailingPunct": ","
         },
         {
-          "index": 42,
+          "index": 15,
           "text": "Maria",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "But Thomas isn't finished. \"It's not about smoking or trash. It's about the fact that we used to just understand each other. And now I have to watch what I say at every meeting because someone feels attacked. That's not a friendship anymore, it's a minefield.\"",
-      "targetText": "Aber Thomas ist noch nicht fertig. „Es geht mir nicht ums Rauchen oder um Müll. Es geht mir darum, dass wir uns früher einfach verstanden haben. Und jetzt muss ich bei jedem Treffen aufpassen, was ich sage, weil irgendjemand sich angegriffen fühlt. Das ist doch keine Freundschaft mehr, das ist ein Minenfeld.“",
+      "index": 15,
+      "sourceText": "But Thomas isn't finished. \"It's not about smoking or trash.",
+      "targetText": "Aber Thomas ist noch nicht fertig. „Es geht mir nicht ums Rauchen oder um Müll.",
       "tokens": [
         {
           "index": 0,
@@ -1369,169 +1425,190 @@
           "index": 14,
           "text": "Müll",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "sourceText": "It's about the fact that we used to just understand each other.",
+      "targetText": "Es geht mir darum, dass wir uns früher einfach verstanden haben.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Es"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "geht"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "mir"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "darum",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "dass"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "wir"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "uns"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "früher"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "einfach"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "verstanden"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "haben",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "And now I have to watch what I say at every meeting because someone feels attacked.",
+      "targetText": "Und jetzt muss ich bei jedem Treffen aufpassen, was ich sage, weil irgendjemand sich angegriffen fühlt.",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "Und"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "jetzt"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "muss"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "ich"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "bei"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "jedem"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "Treffen"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "aufpassen",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "was"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "ich"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "sage",
           "trailingPunct": ","
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "weil"
         },
         {
-          "index": 38,
+          "index": 12,
           "text": "irgendjemand"
         },
         {
-          "index": 39,
+          "index": 13,
           "text": "sich"
         },
         {
-          "index": 40,
+          "index": 14,
           "text": "angegriffen"
         },
         {
-          "index": 41,
+          "index": 15,
           "text": "fühlt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "That's not a friendship anymore, it's a minefield.\"",
+      "targetText": "Das ist doch keine Freundschaft mehr, das ist ein Minenfeld.“",
+      "tokens": [
         {
-          "index": 42,
+          "index": 0,
           "text": "Das"
         },
         {
-          "index": 43,
+          "index": 1,
           "text": "ist"
         },
         {
-          "index": 44,
+          "index": 2,
           "text": "doch"
         },
         {
-          "index": 45,
+          "index": 3,
           "text": "keine"
         },
         {
-          "index": 46,
+          "index": 4,
           "text": "Freundschaft",
           "gloss": "friendship"
         },
         {
-          "index": 47,
+          "index": 5,
           "text": "mehr",
           "trailingPunct": ","
         },
         {
-          "index": 48,
+          "index": 6,
           "text": "das"
         },
         {
-          "index": 49,
+          "index": 7,
           "text": "ist"
         },
         {
-          "index": 50,
+          "index": 8,
           "text": "ein"
         },
         {
-          "index": 51,
+          "index": 9,
           "text": "Minenfeld",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Maria takes a deep breath. \"A friendship in which you don't grow is also not a friendship. I'm not the same person I was at twenty. Neither are you. The question is whether we still like each other anyway — or whether we only like the versions of ourselves that no longer exist.\"",
-      "targetText": "Maria atmet tief ein. „Eine Freundschaft, in der man nicht wächst, ist auch keine Freundschaft. Ich bin nicht mehr dieselbe Person wie mit zwanzig. Du auch nicht. Die Frage ist, ob wir uns trotzdem noch mögen — oder ob wir nur noch die Versionen von uns mögen, die es nicht mehr gibt.“",
+      "index": 19,
+      "sourceText": "Maria takes a deep breath. \"A friendship in which you don't grow is also not a friendship.",
+      "targetText": "Maria atmet tief ein. „Eine Freundschaft, in der man nicht wächst, ist auch keine Freundschaft.",
       "tokens": [
         {
           "index": 0,
@@ -1599,163 +1676,177 @@
           "text": "Freundschaft",
           "trailingPunct": ".",
           "gloss": "friendship"
-        },
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sourceText": "I'm not the same person I was at twenty. Neither are you.",
+      "targetText": "Ich bin nicht mehr dieselbe Person wie mit zwanzig. Du auch nicht.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Ich"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "bin"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "nicht"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "mehr"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "dieselbe"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "Person"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "wie"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "mit"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "zwanzig",
           "trailingPunct": "."
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "Du"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "auch"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "nicht",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sourceText": "The question is whether we still like each other anyway — or whether we only like the versions of ourselves that no longer exist.\"",
+      "targetText": "Die Frage ist, ob wir uns trotzdem noch mögen — oder ob wir nur noch die Versionen von uns mögen, die es nicht mehr gibt.“",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "Frage"
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "ist",
           "trailingPunct": ","
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "ob"
         },
         {
-          "index": 31,
+          "index": 4,
           "text": "wir"
         },
         {
-          "index": 32,
+          "index": 5,
           "text": "uns"
         },
         {
-          "index": 33,
+          "index": 6,
           "text": "trotzdem"
         },
         {
-          "index": 34,
+          "index": 7,
           "text": "noch"
         },
         {
-          "index": 35,
+          "index": 8,
           "text": "mögen",
           "trailingPunct": " —"
         },
         {
-          "index": 36,
+          "index": 9,
           "text": "oder"
         },
         {
-          "index": 37,
+          "index": 10,
           "text": "ob"
         },
         {
-          "index": 38,
+          "index": 11,
           "text": "wir"
         },
         {
-          "index": 39,
+          "index": 12,
           "text": "nur"
         },
         {
-          "index": 40,
+          "index": 13,
           "text": "noch"
         },
         {
-          "index": 41,
+          "index": 14,
           "text": "die"
         },
         {
-          "index": 42,
+          "index": 15,
           "text": "Versionen"
         },
         {
-          "index": 43,
+          "index": 16,
           "text": "von"
         },
         {
-          "index": 44,
+          "index": 17,
           "text": "uns"
         },
         {
-          "index": 45,
+          "index": 18,
           "text": "mögen",
           "trailingPunct": ","
         },
         {
-          "index": 46,
+          "index": 19,
           "text": "die"
         },
         {
-          "index": 47,
+          "index": 20,
           "text": "es"
         },
         {
-          "index": 48,
+          "index": 21,
           "text": "nicht"
         },
         {
-          "index": 49,
+          "index": 22,
           "text": "mehr"
         },
         {
-          "index": 50,
+          "index": 23,
           "text": "gibt",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Long silence. Felix looks at his phone. Anna stares into her glass. Thomas fiddles with his napkin. Finally he says: \"You're right. I'm sorry, Maria. That was out of line. The food is fantastic. Really. I'm just — I don't know either — sometimes overwhelmed by everything that's changing.\"",
-      "targetText": "Langes Schweigen. Felix schaut auf sein Handy. Anna starrt in ihr Glas. Thomas spielt mit seiner Serviette. Schließlich sagt er: „Du hast recht. Tut mir leid, Maria. Das war daneben von mir. Das Essen ist fantastisch. Wirklich. Ich bin nur — ich weiß auch nicht — manchmal überfordert mit allem, was sich verändert.“",
+      "index": 22,
+      "sourceText": "Long silence. Felix looks at his phone. Anna stares into her glass. Thomas fiddles with his napkin.",
+      "targetText": "Langes Schweigen. Felix schaut auf sein Handy. Anna starrt in ihr Glas. Thomas spielt mit seiner Serviette.",
       "tokens": [
         {
           "index": 0,
@@ -1828,161 +1919,175 @@
           "index": 16,
           "text": "Serviette",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "sourceText": "Finally he says: \"You're right. I'm sorry, Maria. That was out of line. The food is fantastic. Really.",
+      "targetText": "Schließlich sagt er: „Du hast recht. Tut mir leid, Maria. Das war daneben von mir. Das Essen ist fantastisch. Wirklich.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Schließlich"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "sagt"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "er",
           "trailingPunct": ":"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "Du",
           "leadingPunct": "„"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "hast"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "recht",
           "trailingPunct": "."
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "Tut"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "mir"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "leid",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "Maria",
           "trailingPunct": "."
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "Das"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "war"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "daneben"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "von"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "mir",
           "trailingPunct": "."
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "Das"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "Essen"
         },
         {
-          "index": 34,
+          "index": 17,
           "text": "ist"
         },
         {
-          "index": 35,
+          "index": 18,
           "text": "fantastisch",
           "trailingPunct": "."
         },
         {
-          "index": 36,
+          "index": 19,
           "text": "Wirklich",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "I'm just — I don't know either — sometimes overwhelmed by everything that's changing.\"",
+      "targetText": "Ich bin nur — ich weiß auch nicht — manchmal überfordert mit allem, was sich verändert.“",
+      "tokens": [
         {
-          "index": 37,
+          "index": 0,
           "text": "Ich"
         },
         {
-          "index": 38,
+          "index": 1,
           "text": "bin"
         },
         {
-          "index": 39,
+          "index": 2,
           "text": "nur",
           "trailingPunct": " —"
         },
         {
-          "index": 40,
+          "index": 3,
           "text": "ich"
         },
         {
-          "index": 41,
+          "index": 4,
           "text": "weiß"
         },
         {
-          "index": 42,
+          "index": 5,
           "text": "auch"
         },
         {
-          "index": 43,
+          "index": 6,
           "text": "nicht",
           "trailingPunct": " —"
         },
         {
-          "index": 44,
+          "index": 7,
           "text": "manchmal"
         },
         {
-          "index": 45,
+          "index": 8,
           "text": "überfordert"
         },
         {
-          "index": 46,
+          "index": 9,
           "text": "mit"
         },
         {
-          "index": 47,
+          "index": 10,
           "text": "allem",
           "trailingPunct": ","
         },
         {
-          "index": 48,
+          "index": 11,
           "text": "was"
         },
         {
-          "index": 49,
+          "index": 12,
           "text": "sich"
         },
         {
-          "index": 50,
+          "index": 13,
           "text": "verändert",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "Maria nods slowly. She gets up, fetches a second bottle of red wine from the kitchen, and pours refills. Nobody speaks about veganism or morality. They talk about Felix's new job, about Anna's trip to Japan, about Thomas's dog — cute but completely untrained.",
-      "targetText": "Maria nickt langsam. Sie steht auf, holt eine zweite Flasche Rotwein aus der Küche und schenkt nach. Keiner spricht über Veganismus oder Moral. Sie reden über Felix' neuen Job, über Annas Reise nach Japan, über Thomas' Hund, der süß, aber völlig erzogen ist.",
+      "index": 25,
+      "sourceText": "Maria nods slowly. She gets up, fetches a second bottle of red wine from the kitchen, and pours refills.",
+      "targetText": "Maria nickt langsam. Sie steht auf, holt eine zweite Flasche Rotwein aus der Küche und schenkt nach.",
       "tokens": [
         {
           "index": 0,
@@ -2054,125 +2159,139 @@
           "index": 16,
           "text": "nach",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sourceText": "Nobody speaks about veganism or morality.",
+      "targetText": "Keiner spricht über Veganismus oder Moral.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Keiner"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "spricht"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "über"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "Veganismus"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "oder"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "Moral",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "sourceText": "They talk about Felix's new job, about Anna's trip to Japan, about Thomas's dog — cute but completely untrained.",
+      "targetText": "Sie reden über Felix' neuen Job, über Annas Reise nach Japan, über Thomas' Hund, der süß, aber völlig erzogen ist.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Sie"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "reden"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "über"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "Felix",
           "trailingPunct": "'"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "neuen"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "Job",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "über"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "Annas"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "Reise"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "nach"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "Japan",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "über"
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "Thomas",
           "trailingPunct": "'"
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "Hund",
           "trailingPunct": ","
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "der"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "süß",
           "trailingPunct": ","
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "aber"
         },
         {
-          "index": 40,
+          "index": 17,
           "text": "völlig"
         },
         {
-          "index": 41,
+          "index": 18,
           "text": "erzogen"
         },
         {
-          "index": 42,
+          "index": 19,
           "text": "ist",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 11,
-      "sourceText": "When dessert is served — a vegan chocolate mousse with avocado and dates — Thomas makes a joke: \"Well if this is compulsive, then I'm happy to be compulsive.\" Everyone laughs. It's not the same laughter as before, but it's a beginning.",
-      "targetText": "Als der Nachtisch serviert wird — ein veganes Schokoladenmousse mit Avocado und Datteln —, macht Thomas einen Scherz: „Also wenn das hier zwanghaft ist, dann bin ich gerne zwanghaft.“ Alle lachen. Es ist nicht das gleiche Lachen wie früher, aber es ist ein Anfang.",
+      "index": 28,
+      "sourceText": "When dessert is served — a vegan chocolate mousse with avocado and dates — Thomas makes a joke: \"Well if this is compulsive, then I'm happy to be compulsive.\"",
+      "targetText": "Als der Nachtisch serviert wird — ein veganes Schokoladenmousse mit Avocado und Datteln —, macht Thomas einen Scherz: „Also wenn das hier zwanghaft ist, dann bin ich gerne zwanghaft.",
       "tokens": [
         {
           "index": 0,
@@ -2287,67 +2406,74 @@
           "index": 26,
           "text": "zwanghaft",
           "trailingPunct": ".“"
-        },
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "sourceText": "Everyone laughs. It's not the same laughter as before, but it's a beginning.",
+      "targetText": "“Alle lachen. Es ist nicht das gleiche Lachen wie früher, aber es ist ein Anfang.",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "Alle"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "lachen",
           "trailingPunct": "."
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "Es"
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "ist"
         },
         {
-          "index": 31,
+          "index": 4,
           "text": "nicht"
         },
         {
-          "index": 32,
+          "index": 5,
           "text": "das"
         },
         {
-          "index": 33,
+          "index": 6,
           "text": "gleiche"
         },
         {
-          "index": 34,
+          "index": 7,
           "text": "Lachen"
         },
         {
-          "index": 35,
+          "index": 8,
           "text": "wie"
         },
         {
-          "index": 36,
+          "index": 9,
           "text": "früher",
           "trailingPunct": ","
         },
         {
-          "index": 37,
+          "index": 10,
           "text": "aber"
         },
         {
-          "index": 38,
+          "index": 11,
           "text": "es"
         },
         {
-          "index": 39,
+          "index": 12,
           "text": "ist"
         },
         {
-          "index": 40,
+          "index": 13,
           "text": "ein"
         },
         {
-          "index": 41,
+          "index": 14,
           "text": "Anfang",
           "trailingPunct": "."
         }

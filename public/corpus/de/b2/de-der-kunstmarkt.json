@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "The Berlin art market in September was a sea of colors, voices, and harsh light. Between white fair booths crowded collectors, curators, and tourists looking for the next big thing. In hall three, between a video projection and a giant ceramic sculpture, hung the first solo exhibition of Nora Kessler.",
-      "targetText": "Der Berliner Kunstmarkt im September war ein Meer aus Farben, Stimmen und grellem Licht. Zwischen weißen Messeständen drängten sich Sammler, Kuratoren und Touristen, die nach dem nächsten großen Ding suchten. In Halle drei, zwischen einer Videoprojektion und einer riesigen Keramikskulptur, hing die erste Einzelausstellung von Nora Kessler.",
+      "sourceText": "The Berlin art market in September was a sea of colors, voices, and harsh light.",
+      "targetText": "Der Berliner Kunstmarkt im September war ein Meer aus Farben, Stimmen und grellem Licht.",
       "tokens": [
         {
           "index": 0,
@@ -76,151 +76,165 @@
           "index": 13,
           "text": "Licht",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "Between white fair booths crowded collectors, curators, and tourists looking for the next big thing.",
+      "targetText": "Zwischen weißen Messeständen drängten sich Sammler, Kuratoren und Touristen, die nach dem nächsten großen Ding suchten.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Zwischen"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "weißen"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "Messeständen"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "drängten"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "sich"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "Sammler",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "Kuratoren"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "und"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "Touristen",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "die"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "nach"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "dem"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "nächsten"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "großen"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "Ding"
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "suchten",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "In hall three, between a video projection and a giant ceramic sculpture, hung the first solo exhibition of Nora Kessler.",
+      "targetText": "In Halle drei, zwischen einer Videoprojektion und einer riesigen Keramikskulptur, hing die erste Einzelausstellung von Nora Kessler.",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "In"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "Halle"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "drei",
           "trailingPunct": ","
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "zwischen"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "einer"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "Videoprojektion"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "und"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "einer"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "riesigen"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "Keramikskulptur",
           "trailingPunct": ","
         },
         {
-          "index": 40,
+          "index": 10,
           "text": "hing"
         },
         {
-          "index": 41,
+          "index": 11,
           "text": "die"
         },
         {
-          "index": 42,
+          "index": 12,
           "text": "erste"
         },
         {
-          "index": 43,
+          "index": 13,
           "text": "Einzelausstellung"
         },
         {
-          "index": 44,
+          "index": 14,
           "text": "von"
         },
         {
-          "index": 45,
+          "index": 15,
           "text": "Nora"
         },
         {
-          "index": 46,
+          "index": 16,
           "text": "Kessler",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "Nora's pictures had gone viral on Instagram a week before the fair. Her subjects: everyday objects — a rainy bus shelter, an abandoned conveyor belt, a broken cup — painted in oil with such precision that you could feel the moisture on the asphalt.",
-      "targetText": "Noras Bilder waren eine Woche vor der Messe auf Instagram viral gegangen. Ihre Motive: Alltagsgegenstände — ein verregneter Bushaltestellenhäuschen, ein verlassenes Einkaufsband, eine zerbrochene Tasse — in Öl gemalt mit einer solchen Präzision, dass man die Feuchtigkeit auf dem Asphalt zu spüren glaubte.",
+      "index": 3,
+      "sourceText": "Nora's pictures had gone viral on Instagram a week before the fair.",
+      "targetText": "Noras Bilder waren eine Woche vor der Messe auf Instagram viral gegangen.",
       "tokens": [
         {
           "index": 0,
@@ -270,136 +284,143 @@
           "index": 11,
           "text": "gegangen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "Her subjects: everyday objects — a rainy bus shelter, an abandoned conveyor belt, a broken cup — painted in oil with such precision that you could feel the moisture on the asphalt.",
+      "targetText": "Ihre Motive: Alltagsgegenstände — ein verregneter Bushaltestellenhäuschen, ein verlassenes Einkaufsband, eine zerbrochene Tasse — in Öl gemalt mit einer solchen Präzision, dass man die Feuchtigkeit auf dem Asphalt zu spüren glaubte.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Ihre"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "Motive",
           "trailingPunct": ":"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "Alltagsgegenstände",
           "trailingPunct": " —"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "ein"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "verregneter"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "Bushaltestellenhäuschen",
           "trailingPunct": ","
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "ein"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "verlassenes"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "Einkaufsband",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "eine"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "zerbrochene"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "Tasse",
           "trailingPunct": " —"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "in"
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "Öl"
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "gemalt"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "mit"
         },
         {
-          "index": 28,
+          "index": 16,
           "text": "einer"
         },
         {
-          "index": 29,
+          "index": 17,
           "text": "solchen"
         },
         {
-          "index": 30,
+          "index": 18,
           "text": "Präzision",
           "trailingPunct": ","
         },
         {
-          "index": 31,
+          "index": 19,
           "text": "dass"
         },
         {
-          "index": 32,
+          "index": 20,
           "text": "man"
         },
         {
-          "index": 33,
+          "index": 21,
           "text": "die"
         },
         {
-          "index": 34,
+          "index": 22,
           "text": "Feuchtigkeit"
         },
         {
-          "index": 35,
+          "index": 23,
           "text": "auf"
         },
         {
-          "index": 36,
+          "index": 24,
           "text": "dem"
         },
         {
-          "index": 37,
+          "index": 25,
           "text": "Asphalt"
         },
         {
-          "index": 38,
+          "index": 26,
           "text": "zu"
         },
         {
-          "index": 39,
+          "index": 27,
           "text": "spüren"
         },
         {
-          "index": 40,
+          "index": 28,
           "text": "glaubte",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "The gallery owner, a man in his early sixties with horn-rimmed glasses and a black turtleneck, stood next to her booth and watched the audience. People stopped. They took photos. They discussed. He liked that, but something about the paintings made him uneasy.",
-      "targetText": "Der Galerist, ein Mann Anfang sechzig mit einer hornbrille und einem schwarzen Rollkragenpullover, stand neben ihrem Stand und beobachtete das Publikum. Die Leute blieben stehen. Sie machten Fotos. Sie diskutierten. Das gefiel ihm, aber etwas an den Bildern machte ihn unruhig.",
+      "index": 5,
+      "sourceText": "The gallery owner, a man in his early sixties with horn-rimmed glasses and a black turtleneck, stood next to her booth and watched the audience.",
+      "targetText": "Der Galerist, ein Mann Anfang sechzig mit einer hornbrille und einem schwarzen Rollkragenpullover, stand neben ihrem Stand und beobachtete das Publikum.",
       "tokens": [
         {
           "index": 0,
@@ -488,96 +509,103 @@
           "index": 20,
           "text": "Publikum",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "People stopped. They took photos. They discussed. He liked that, but something about the paintings made him uneasy.",
+      "targetText": "Die Leute blieben stehen. Sie machten Fotos. Sie diskutierten. Das gefiel ihm, aber etwas an den Bildern machte ihn unruhig.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Die"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "Leute"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "blieben"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "stehen",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "Sie"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "machten"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "Fotos",
           "trailingPunct": "."
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "Sie"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "diskutierten",
           "trailingPunct": "."
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "Das"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "gefiel"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "ihm",
           "trailingPunct": ","
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "aber"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "etwas"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "an"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "den"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "Bildern"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "machte"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "ihn"
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "unruhig",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
+      "index": 7,
       "sourceText": "Nora approached him. She was in her mid-twenties, wore loose linen pants, and had a look that wavered between pride and uncertainty. \"What do you say?\" she asked. \"Selling well, right?\"",
       "targetText": "Nora kam auf ihn zu. Sie war Mitte zwanzig, trug eine weite Leinenhose und einen Blick, der zwischen Stolz und Verunsicherung schwankte. „Was sagen Sie?“, fragte sie. „Verkauft sich gut, oder?“",
       "tokens": [
@@ -718,9 +746,9 @@
       ]
     },
     {
-      "index": 4,
-      "sourceText": "The gallery owner nodded slowly. \"Yes, it's selling. The only question is: what are we actually selling here? Art or an algorithm result?\" Nora frowned. \"What do you mean by that? I paint it. By hand. For months.\"",
-      "targetText": "Der Galerist nickte langsam. „Ja, es verkauft sich. Die Frage ist nur: Was verkaufen wir hier eigentlich? Kunst oder ein Algorithmus-Ergebnis?“ Nora runzelte die Stirn. „Was meinen Sie damit? Ich male das. Mit der Hand. Seit Monaten.“",
+      "index": 8,
+      "sourceText": "The gallery owner nodded slowly. \"Yes, it's selling. The only question is: what are we actually selling here?",
+      "targetText": "Der Galerist nickte langsam. „Ja, es verkauft sich. Die Frage ist nur: Was verkaufen wir hier eigentlich?",
       "tokens": [
         {
           "index": 0,
@@ -796,100 +824,107 @@
           "index": 16,
           "text": "eigentlich",
           "trailingPunct": "?"
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "Art or an algorithm result?\" Nora frowned. \"What do you mean by that? I paint it. By hand. For months.\"",
+      "targetText": "Kunst oder ein Algorithmus-Ergebnis? “Nora runzelte die Stirn. „Was meinen Sie damit? Ich male das. Mit der Hand. Seit Monaten.“",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Kunst"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "oder"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "ein"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "Algorithmus-Ergebnis",
           "trailingPunct": "?“"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "Nora"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "runzelte"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "die"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "Stirn",
           "trailingPunct": "."
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "Was",
           "leadingPunct": "„"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "meinen"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "Sie"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "damit",
           "trailingPunct": "?"
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "Ich"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "male"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "das",
           "trailingPunct": "."
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "Mit"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "der"
         },
         {
-          "index": 34,
+          "index": 17,
           "text": "Hand",
           "trailingPunct": "."
         },
         {
-          "index": 35,
+          "index": 18,
           "text": "Seit"
         },
         {
-          "index": 36,
+          "index": 19,
           "text": "Monaten",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "\"I know,\" he said calmly. \"But people buy the painting because they saw it on Instagram, not because they understand it. The market decides the value, not the content. That's a difference. A fundamental one.\"",
-      "targetText": "„Ich weiß“, sagte er ruhig. „Aber die Leute kaufen das Bild, weil sie es auf Instagram gesehen haben, nicht weil sie es verstehen. Der Markt entscheidet über den Wert, nicht der Inhalt. Das ist ein Unterschied. Und zwar ein fundamentaler.“",
+      "index": 10,
+      "sourceText": "\"I know,\" he said calmly. \"But people buy the painting because they saw it on Instagram, not because they understand it.",
+      "targetText": "„Ich weiß“, sagte er ruhig. „Aber die Leute kaufen das Bild, weil sie es auf Instagram gesehen haben, nicht weil sie es verstehen.",
       "tokens": [
         {
           "index": 0,
@@ -989,83 +1024,90 @@
           "index": 22,
           "text": "verstehen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "The market decides the value, not the content. That's a difference. A fundamental one.\"",
+      "targetText": "Der Markt entscheidet über den Wert, nicht der Inhalt. Das ist ein Unterschied. Und zwar ein fundamentaler.“",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Der"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "Markt"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "entscheidet"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "über"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "den"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "Wert",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "nicht"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "der"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "Inhalt",
           "trailingPunct": "."
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "Das"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "ist"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "ein"
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "Unterschied",
           "trailingPunct": "."
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "Und"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "zwar"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "ein"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "fundamentaler",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 6,
+      "index": 12,
       "sourceText": "Nora was silent. She knew he wasn't wrong. The first five paintings had sold within hours — to people she had never met, who didn't know her previous work. \"But where does originality remain?\" the gallery owner continued. \"If the market decides what is good, then who decides what is real?\"",
       "targetText": "Nora schwieg. Sie wusste, dass er nicht unrecht hatte. Die ersten fünf Bilder waren innerhalb von Stunden verkauft worden — an Menschen, die sie nie getroffen hatte, die ihre vorherigen Arbeiten nicht kannten. „Aber wo bleibt die Originalität?“, fuhr der Galerist fort. „Wenn der Markt bestimmt, was gut ist, wer bestimmt dann, was echt ist?“",
       "tokens": [
@@ -1305,9 +1347,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Outside it started to rain. The light in the hall changed, grew softer. Nora looked at her hands — paint residue under her fingernails. She had painted each of these pictures in a small studio in Neukölln, with the window open, while the S-Bahn passed by outside.",
-      "targetText": "Draußen begann es zu regnen. Das Licht in der Halle veränderte sich, wurde weicher. Nora sah auf ihre Hände — Farbreste unter den Fingernägeln. Sie hatte jedes dieser Bilder in einem kleinen Atelier in Neukölln gemalt, bei offenem Fenster, während draußen die S-Bahn vorbeifuhr.",
+      "index": 13,
+      "sourceText": "Outside it started to rain. The light in the hall changed, grew softer.",
+      "targetText": "Draußen begann es zu regnen. Das Licht in der Halle veränderte sich, wurde weicher.",
       "tokens": [
         {
           "index": 0,
@@ -1367,132 +1409,146 @@
           "index": 13,
           "text": "weicher",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "Nora looked at her hands — paint residue under her fingernails.",
+      "targetText": "Nora sah auf ihre Hände — Farbreste unter den Fingernägeln.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Nora"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "sah"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "auf"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "ihre"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "Hände",
           "trailingPunct": " —"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "Farbreste"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "unter"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "den"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "Fingernägeln",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "She had painted each of these pictures in a small studio in Neukölln, with the window open, while the S-Bahn passed by outside.",
+      "targetText": "Sie hatte jedes dieser Bilder in einem kleinen Atelier in Neukölln gemalt, bei offenem Fenster, während draußen die S-Bahn vorbeifuhr.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Sie"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "hatte"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "jedes"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "dieser"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "Bilder"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "in"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "einem"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "kleinen"
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "Atelier"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "in"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "Neukölln"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "gemalt",
           "trailingPunct": ","
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "bei"
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "offenem"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "Fenster",
           "trailingPunct": ","
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "während"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "draußen"
         },
         {
-          "index": 40,
+          "index": 17,
           "text": "die"
         },
         {
-          "index": 41,
+          "index": 18,
           "text": "S-Bahn"
         },
         {
-          "index": 42,
+          "index": 19,
           "text": "vorbeifuhr",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
+      "index": 16,
       "sourceText": "\"Do you know what the difference between you and an AI image generator is?\" the gallery owner asked quietly. Nora looked up. \"That I'm alive,\" she said. He smiled. \"That alone isn't enough. The difference is that you have an attitude. That you make decisions no algorithm can replicate. But the question is: do you show this attitude in your pictures? Or do you only show what goes over well?\"",
       "targetText": "„Weißt du, was der Unterschied zwischen dir und einem KI-Bildgenerator ist?“, fragte der Galerist leise. Nora sah auf. „Dass ich lebe“, sagte sie. Er lächelte. „Das allein reicht nicht. Der Unterschied ist, dass du eine Haltung hast. Dass du Entscheidungen triffst, die kein Algorithmus nachvollziehen kann. Aber die Frage ist: Zeigst du diese Haltung in deinen Bildern? Oder zeigst du nur, was gut ankommt?“",
       "tokens": [
@@ -1775,9 +1831,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Nora took a deep breath. She thought of the abandoned bus stops, of the broken cup in her kitchen, of the night she had painted the picture because she couldn't sleep. \"I paint what I see,\" she said. \"And I paint it the way I feel it. If that goes over well, that's not my problem.\"",
-      "targetText": "Nora atmete tief ein. Sie dachte an die verlassenen Bushaltestellen, an die zerbrochene Tasse in ihrer Küche, an die Nacht, in der sie das Bild gemalt hatte, weil sie nicht schlafen konnte. „Ich male das, was ich sehe“, sagte sie. „Und ich male es so, wie ich es fühle. Wenn das gut ankommt, ist das doch nicht mein Problem.“",
+      "index": 17,
+      "sourceText": "Nora took a deep breath.",
+      "targetText": "Nora atmete tief ein.",
       "tokens": [
         {
           "index": 0,
@@ -1795,14 +1851,38 @@
           "index": 3,
           "text": "ein",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "She thought of the abandoned bus stops, of the broken cup in her kitchen, of the night she had painted the picture because she couldn't sleep.",
+      "targetText": "Sie dachte an die verlassenen Bushaltestellen, an die zerbrochene Tasse in ihrer Küche, an die Nacht, in der sie das Bild gemalt hatte, weil sie nicht schlafen konnte.",
+      "tokens": [
         {
-          "index": 4,
+          "index": 0,
           "text": "Sie"
         },
         {
-          "index": 5,
+          "index": 1,
           "text": "dachte"
+        },
+        {
+          "index": 2,
+          "text": "an"
+        },
+        {
+          "index": 3,
+          "text": "die"
+        },
+        {
+          "index": 4,
+          "text": "verlassenen"
+        },
+        {
+          "index": 5,
+          "text": "Bushaltestellen",
+          "trailingPunct": ","
         },
         {
           "index": 6,
@@ -1814,228 +1894,218 @@
         },
         {
           "index": 8,
-          "text": "verlassenen"
-        },
-        {
-          "index": 9,
-          "text": "Bushaltestellen",
-          "trailingPunct": ","
-        },
-        {
-          "index": 10,
-          "text": "an"
-        },
-        {
-          "index": 11,
-          "text": "die"
-        },
-        {
-          "index": 12,
           "text": "zerbrochene"
         },
         {
-          "index": 13,
+          "index": 9,
           "text": "Tasse"
         },
         {
-          "index": 14,
+          "index": 10,
           "text": "in"
         },
         {
-          "index": 15,
+          "index": 11,
           "text": "ihrer"
         },
         {
-          "index": 16,
+          "index": 12,
           "text": "Küche",
           "trailingPunct": ","
         },
         {
-          "index": 17,
+          "index": 13,
           "text": "an"
         },
         {
-          "index": 18,
+          "index": 14,
           "text": "die"
         },
         {
-          "index": 19,
+          "index": 15,
           "text": "Nacht",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 16,
           "text": "in"
         },
         {
-          "index": 21,
+          "index": 17,
           "text": "der"
         },
         {
-          "index": 22,
+          "index": 18,
           "text": "sie"
         },
         {
-          "index": 23,
+          "index": 19,
           "text": "das"
         },
         {
-          "index": 24,
+          "index": 20,
           "text": "Bild"
         },
         {
-          "index": 25,
+          "index": 21,
           "text": "gemalt"
         },
         {
-          "index": 26,
+          "index": 22,
           "text": "hatte",
           "trailingPunct": ","
         },
         {
-          "index": 27,
+          "index": 23,
           "text": "weil"
         },
         {
-          "index": 28,
+          "index": 24,
           "text": "sie"
         },
         {
-          "index": 29,
+          "index": 25,
           "text": "nicht"
         },
         {
-          "index": 30,
+          "index": 26,
           "text": "schlafen"
         },
         {
-          "index": 31,
+          "index": 27,
           "text": "konnte",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "\"I paint what I see,\" she said. \"And I paint it the way I feel it. If that goes over well, that's not my problem.\"",
+      "targetText": "„Ich male das, was ich sehe“, sagte sie. „Und ich male es so, wie ich es fühle. Wenn das gut ankommt, ist das doch nicht mein Problem.“",
+      "tokens": [
         {
-          "index": 32,
+          "index": 0,
           "text": "Ich",
           "leadingPunct": "„"
         },
         {
-          "index": 33,
+          "index": 1,
           "text": "male"
         },
         {
-          "index": 34,
+          "index": 2,
           "text": "das",
           "trailingPunct": ","
         },
         {
-          "index": 35,
+          "index": 3,
           "text": "was"
         },
         {
-          "index": 36,
+          "index": 4,
           "text": "ich"
         },
         {
-          "index": 37,
+          "index": 5,
           "text": "sehe",
           "trailingPunct": "“,"
         },
         {
-          "index": 38,
+          "index": 6,
           "text": "sagte"
         },
         {
-          "index": 39,
+          "index": 7,
           "text": "sie",
           "trailingPunct": "."
         },
         {
-          "index": 40,
+          "index": 8,
           "text": "Und",
           "leadingPunct": "„"
         },
         {
-          "index": 41,
+          "index": 9,
           "text": "ich"
         },
         {
-          "index": 42,
+          "index": 10,
           "text": "male"
         },
         {
-          "index": 43,
+          "index": 11,
           "text": "es"
         },
         {
-          "index": 44,
+          "index": 12,
           "text": "so",
           "trailingPunct": ","
         },
         {
-          "index": 45,
+          "index": 13,
           "text": "wie"
         },
         {
-          "index": 46,
+          "index": 14,
           "text": "ich"
         },
         {
-          "index": 47,
+          "index": 15,
           "text": "es"
         },
         {
-          "index": 48,
+          "index": 16,
           "text": "fühle",
           "trailingPunct": "."
         },
         {
-          "index": 49,
+          "index": 17,
           "text": "Wenn"
         },
         {
-          "index": 50,
+          "index": 18,
           "text": "das"
         },
         {
-          "index": 51,
+          "index": 19,
           "text": "gut"
         },
         {
-          "index": 52,
+          "index": 20,
           "text": "ankommt",
           "trailingPunct": ","
         },
         {
-          "index": 53,
+          "index": 21,
           "text": "ist"
         },
         {
-          "index": 54,
+          "index": 22,
           "text": "das"
         },
         {
-          "index": 55,
+          "index": 23,
           "text": "doch"
         },
         {
-          "index": 56,
+          "index": 24,
           "text": "nicht"
         },
         {
-          "index": 57,
+          "index": 25,
           "text": "mein"
         },
         {
-          "index": 58,
+          "index": 26,
           "text": "Problem",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "The gallery owner laughed quietly. \"No, that's not your problem. But it is your responsibility.\" He turned and left. At the end of the day all the pictures were sold. Nora was richer than ever before, but the gallery owner's question hung in the air like the smell of oil paint and rain.",
-      "targetText": "Der Galerist lachte leise. „Nein, das ist nicht dein Problem. Aber es ist deine Verantwortung.“ Er drehte sich um und ging. Am Ende des Tages waren alle Bilder verkauft. Nora war reicher als je zuvor, aber die Frage des Galeristen hing in der Luft wie der Geruch von Ölfarbe und Regen.",
+      "index": 20,
+      "sourceText": "The gallery owner laughed quietly. \"No, that's not your problem. But it is your responsibility.\" He turned and left.",
+      "targetText": "Der Galerist lachte leise. „Nein, das ist nicht dein Problem. Aber es ist deine Verantwortung. “Er drehte sich um und ging.",
       "tokens": [
         {
           "index": 0,
@@ -2127,136 +2197,150 @@
           "index": 20,
           "text": "ging",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sourceText": "At the end of the day all the pictures were sold.",
+      "targetText": "Am Ende des Tages waren alle Bilder verkauft.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Am"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "Ende"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "des"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "Tages"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "waren"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "alle"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "Bilder"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "verkauft",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "Nora was richer than ever before, but the gallery owner's question hung in the air like the smell of oil paint and rain.",
+      "targetText": "Nora war reicher als je zuvor, aber die Frage des Galeristen hing in der Luft wie der Geruch von Ölfarbe und Regen.",
+      "tokens": [
         {
-          "index": 29,
+          "index": 0,
           "text": "Nora"
         },
         {
-          "index": 30,
+          "index": 1,
           "text": "war"
         },
         {
-          "index": 31,
+          "index": 2,
           "text": "reicher"
         },
         {
-          "index": 32,
+          "index": 3,
           "text": "als"
         },
         {
-          "index": 33,
+          "index": 4,
           "text": "je"
         },
         {
-          "index": 34,
+          "index": 5,
           "text": "zuvor",
           "trailingPunct": ","
         },
         {
-          "index": 35,
+          "index": 6,
           "text": "aber"
         },
         {
-          "index": 36,
+          "index": 7,
           "text": "die"
         },
         {
-          "index": 37,
+          "index": 8,
           "text": "Frage"
         },
         {
-          "index": 38,
+          "index": 9,
           "text": "des"
         },
         {
-          "index": 39,
+          "index": 10,
           "text": "Galeristen"
         },
         {
-          "index": 40,
+          "index": 11,
           "text": "hing"
         },
         {
-          "index": 41,
+          "index": 12,
           "text": "in"
         },
         {
-          "index": 42,
+          "index": 13,
           "text": "der"
         },
         {
-          "index": 43,
+          "index": 14,
           "text": "Luft"
         },
         {
-          "index": 44,
+          "index": 15,
           "text": "wie"
         },
         {
-          "index": 45,
+          "index": 16,
           "text": "der"
         },
         {
-          "index": 46,
+          "index": 17,
           "text": "Geruch"
         },
         {
-          "index": 47,
+          "index": 18,
           "text": "von"
         },
         {
-          "index": 48,
+          "index": 19,
           "text": "Ölfarbe"
         },
         {
-          "index": 49,
+          "index": 20,
           "text": "und"
         },
         {
-          "index": 50,
+          "index": 21,
           "text": "Regen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 11,
-      "sourceText": "At home, in her studio, Nora set up an empty canvas. She mixed colors she had never used before. And she began to paint something that no one would see on Instagram.",
-      "targetText": "Zu Hause, in ihrem Atelier, stellte Nora eine leere Leinwand auf. Sie mischte Farben, die sie noch nie verwendet hatte. Und sie begann, etwas zu malen, das niemand auf Instagram sehen würde.",
+      "index": 23,
+      "sourceText": "At home, in her studio, Nora set up an empty canvas. She mixed colors she had never used before.",
+      "targetText": "Zu Hause, in ihrem Atelier, stellte Nora eine leere Leinwand auf. Sie mischte Farben, die sie noch nie verwendet hatte.",
       "tokens": [
         {
           "index": 0,
@@ -2342,55 +2426,62 @@
           "index": 19,
           "text": "hatte",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "And she began to paint something that no one would see on Instagram.",
+      "targetText": "Und sie begann, etwas zu malen, das niemand auf Instagram sehen würde.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Und"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "sie"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "begann",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "etwas"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "zu"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "malen",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "das"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "niemand"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "auf"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "Instagram"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "sehen"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "würde",
           "trailingPunct": "."
         }

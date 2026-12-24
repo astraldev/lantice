@@ -644,8 +644,8 @@
     },
     {
       "index": 7,
-      "sourceText": "\"The oranges are still green,\" sighs Khalai. \"I will see you tomorrow orange tree,\" says Khalai. \"Perhaps then you will have a ripe orange for me!\"",
-      "targetText": "«Appelsinene er fortsatt grønne», sukker Khalai. «Vi sees i morgen, appelsintre», sier Khalai. «Kanskje du har en moden appelsin til meg da!»",
+      "sourceText": "\"The oranges are still green,\" sighs Khalai. \"I will see you tomorrow orange tree,\" says Khalai.",
+      "targetText": "«Appelsinene er fortsatt grønne», sukker Khalai. «Vi sees i morgen, appelsintre», sier Khalai.",
       "tokens": [
         {
           "index": 0,
@@ -705,42 +705,49 @@
           "index": 12,
           "text": "Khalai",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "\"Perhaps then you will have a ripe orange for me!\"",
+      "targetText": "«Kanskje du har en moden appelsin til meg da!»",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Kanskje",
           "leadingPunct": "«"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "du"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "har"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "en"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "moden"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "appelsin"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "til"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "meg"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "da",
           "trailingPunct": "!»"
         }

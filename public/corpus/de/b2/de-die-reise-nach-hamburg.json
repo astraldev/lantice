@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "The ICE from Frankfurt was twenty minutes late. That alone wouldn't have been bad, but for Markus it meant he missed his connecting train to Hamburg. It was Monday morning, and at ten o'clock he was supposed to be at a client in the HafenCity.",
-      "targetText": "Der ICE aus Frankfurt hatte zwanzig Minuten Verspätung. Das allein wäre nicht schlimm gewesen, aber für Markus bedeutete es, dass er seinen Anschlusszug nach Hamburg verpasste. Es war Montagmorgen, und um zehn Uhr sollte er bei einem Kunden in der HafenCity sein.",
+      "sourceText": "The ICE from Frankfurt was twenty minutes late.",
+      "targetText": "Der ICE aus Frankfurt hatte zwanzig Minuten Verspätung.",
       "tokens": [
         {
           "index": 0,
@@ -51,155 +51,169 @@
           "text": "Verspätung",
           "trailingPunct": ".",
           "gloss": "delay"
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "That alone wouldn't have been bad, but for Markus it meant he missed his connecting train to Hamburg.",
+      "targetText": "Das allein wäre nicht schlimm gewesen, aber für Markus bedeutete es, dass er seinen Anschlusszug nach Hamburg verpasste.",
+      "tokens": [
         {
-          "index": 8,
+          "index": 0,
           "text": "Das"
         },
         {
-          "index": 9,
+          "index": 1,
           "text": "allein"
         },
         {
-          "index": 10,
+          "index": 2,
           "text": "wäre"
         },
         {
-          "index": 11,
+          "index": 3,
           "text": "nicht"
         },
         {
-          "index": 12,
+          "index": 4,
           "text": "schlimm"
         },
         {
-          "index": 13,
+          "index": 5,
           "text": "gewesen",
           "trailingPunct": ","
         },
         {
-          "index": 14,
+          "index": 6,
           "text": "aber"
         },
         {
-          "index": 15,
+          "index": 7,
           "text": "für"
         },
         {
-          "index": 16,
+          "index": 8,
           "text": "Markus"
         },
         {
-          "index": 17,
+          "index": 9,
           "text": "bedeutete"
         },
         {
-          "index": 18,
+          "index": 10,
           "text": "es",
           "trailingPunct": ","
         },
         {
-          "index": 19,
+          "index": 11,
           "text": "dass"
         },
         {
-          "index": 20,
+          "index": 12,
           "text": "er"
         },
         {
-          "index": 21,
+          "index": 13,
           "text": "seinen"
         },
         {
-          "index": 22,
+          "index": 14,
           "text": "Anschlusszug",
           "gloss": "connecting train"
         },
         {
-          "index": 23,
+          "index": 15,
           "text": "nach"
         },
         {
-          "index": 24,
+          "index": 16,
           "text": "Hamburg"
         },
         {
-          "index": 25,
+          "index": 17,
           "text": "verpasste",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "It was Monday morning, and at ten o'clock he was supposed to be at a client in the HafenCity.",
+      "targetText": "Es war Montagmorgen, und um zehn Uhr sollte er bei einem Kunden in der HafenCity sein.",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "Es"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "war"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "Montagmorgen",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "und"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "um"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "zehn"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "Uhr"
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "sollte"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "er"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "bei"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "einem"
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "Kunden"
         },
         {
-          "index": 38,
+          "index": 12,
           "text": "in"
         },
         {
-          "index": 39,
+          "index": 13,
           "text": "der"
         },
         {
-          "index": 40,
+          "index": 14,
           "text": "HafenCity"
         },
         {
-          "index": 41,
+          "index": 15,
           "text": "sein",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "He stood on the platform in Hanover and stared at the departure board. Next train to Hamburg: in three hours. \"Perfect,\" he muttered. His phone showed a message from the client: \"Looking forward to your arrival. Parking spot is reserved.\" He closed his eyes and took a deep breath.",
-      "targetText": "Er stand am Gleis in Hannover und starrte auf die Abfahrtstafel. Nächster Zug nach Hamburg: in drei Stunden. „Perfekt“, murmelte er. Sein Handy zeigte eine Nachricht vom Kunden: „Freuen uns auf Ihr Kommen. Parkplatz ist reserviert.“ Er schloss die Augen und atmete tief durch.",
+      "index": 3,
+      "sourceText": "He stood on the platform in Hanover and stared at the departure board. Next train to Hamburg: in three hours. \"Perfect,\" he muttered.",
+      "targetText": "Er stand am Gleis in Hannover und starrte auf die Abfahrtstafel. Nächster Zug nach Hamburg: in drei Stunden. „Perfekt“, murmelte er.",
       "tokens": [
         {
           "index": 0,
@@ -290,110 +304,124 @@
           "index": 20,
           "text": "er",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "His phone showed a message from the client: \"Looking forward to your arrival. Parking spot is reserved.\"",
+      "targetText": "Sein Handy zeigte eine Nachricht vom Kunden: „Freuen uns auf Ihr Kommen. Parkplatz ist reserviert.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Sein"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "Handy"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "zeigte"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "eine"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "Nachricht"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "vom"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "Kunden",
           "trailingPunct": ":"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "Freuen",
           "leadingPunct": "„"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "uns"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "auf"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "Ihr"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "Kommen",
           "trailingPunct": "."
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "Parkplatz"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "ist"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "reserviert",
           "trailingPunct": ".“"
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "He closed his eyes and took a deep breath.",
+      "targetText": "“Er schloss die Augen und atmete tief durch.",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "Er"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "schloss"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "die"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "Augen"
         },
         {
-          "index": 40,
+          "index": 4,
           "text": "und"
         },
         {
-          "index": 41,
+          "index": 5,
           "text": "atmete"
         },
         {
-          "index": 42,
+          "index": 6,
           "text": "tief"
         },
         {
-          "index": 43,
+          "index": 7,
           "text": "durch",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "He called the client, explained the situation, and got a new appointment in the afternoon. Then he sat down on a bench and considered what to do with the three hours. In Hanover he didn't know anyone.",
-      "targetText": "Er rief beim Kunden an, erklärte die Situation und bekam einen neuen Termin am Nachmittag. Dann setzte er sich auf eine Bank und überlegte, was er mit den drei Stunden anfangen sollte. In Hannover kannte er niemanden.",
+      "index": 6,
+      "sourceText": "He called the client, explained the situation, and got a new appointment in the afternoon.",
+      "targetText": "Er rief beim Kunden an, erklärte die Situation und bekam einen neuen Termin am Nachmittag.",
       "tokens": [
         {
           "index": 0,
@@ -456,104 +484,111 @@
           "index": 14,
           "text": "Nachmittag",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Then he sat down on a bench and considered what to do with the three hours. In Hanover he didn't know anyone.",
+      "targetText": "Dann setzte er sich auf eine Bank und überlegte, was er mit den drei Stunden anfangen sollte. In Hannover kannte er niemanden.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Dann"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "setzte"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "er"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "sich"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "auf"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "eine"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "Bank"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "und"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "überlegte",
           "trailingPunct": ","
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "was"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "er"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "mit"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "den"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "drei"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "Stunden"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "anfangen"
         },
         {
-          "index": 31,
+          "index": 16,
           "text": "sollte",
           "trailingPunct": "."
         },
         {
-          "index": 32,
+          "index": 17,
           "text": "In"
         },
         {
-          "index": 33,
+          "index": 18,
           "text": "Hannover"
         },
         {
-          "index": 34,
+          "index": 19,
           "text": "kannte"
         },
         {
-          "index": 35,
+          "index": 20,
           "text": "er"
         },
         {
-          "index": 36,
+          "index": 21,
           "text": "niemanden",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Chance helped: an older gentleman sat down next to him and asked if the seat was free. They got to talking. The gentleman, a former train driver, told stories from his time at the railway. \"Most delays come from the switches. They're old. Too old.\"",
-      "targetText": "Der Zufall half: Ein älterer Herr setzte sich neben ihn und fragte, ob der Platz frei sei. Sie kamen ins Gespräch. Der Herr, ein ehemaliger Lokführer, erzählte von seiner Zeit bei der Bahn. „Die meiste Verspätung kommt von den Weichen. Die sind alt. Zu alt.“",
+      "index": 8,
+      "sourceText": "Chance helped: an older gentleman sat down next to him and asked if the seat was free. They got to talking.",
+      "targetText": "Der Zufall half: Ein älterer Herr setzte sich neben ihn und fragte, ob der Platz frei sei. Sie kamen ins Gespräch.",
       "tokens": [
         {
           "index": 0,
@@ -642,117 +677,131 @@
           "index": 20,
           "text": "Gespräch",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "The gentleman, a former train driver, told stories from his time at the railway. \"Most delays come from the switches. They're old.",
+      "targetText": "Der Herr, ein ehemaliger Lokführer, erzählte von seiner Zeit bei der Bahn. „Die meiste Verspätung kommt von den Weichen. Die sind alt.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Der"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "Herr",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "ein"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "ehemaliger"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "Lokführer",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "erzählte"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "von"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "seiner"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "Zeit"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "bei"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "der"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "Bahn",
           "trailingPunct": "."
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "Die",
           "leadingPunct": "„"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "meiste"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "Verspätung",
           "gloss": "delay"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "kommt"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "von"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "den"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "Weichen",
           "trailingPunct": "."
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "Die"
         },
         {
-          "index": 41,
+          "index": 20,
           "text": "sind"
         },
         {
-          "index": 42,
+          "index": 21,
           "text": "alt",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "Too old.\"",
+      "targetText": "Zu alt.“",
+      "tokens": [
         {
-          "index": 43,
+          "index": 0,
           "text": "Zu"
         },
         {
-          "index": 44,
+          "index": 1,
           "text": "alt",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Markus listened. The old man spoke with a calmness that did him good. Normally Markus would have been frantically calling around and looking for detours in such situations, but today — perhaps because the train was already gone — he let himself just listen.",
-      "targetText": "Markus hörte zu. Der alte Mann sprach mit einer Ruhe, die ihm guttat. Normalerweise hätte Markus in solchen Situationen wild telefoniert und Umwege gesucht, aber heute — vielleicht weil der Zug bereits weg war — ließ er sich darauf ein, einfach nur zuzuhören.",
+      "index": 11,
+      "sourceText": "Markus listened. The old man spoke with a calmness that did him good.",
+      "targetText": "Markus hörte zu. Der alte Mann sprach mit einer Ruhe, die ihm guttat.",
       "tokens": [
         {
           "index": 0,
@@ -808,130 +857,137 @@
           "index": 12,
           "text": "guttat",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "Normally Markus would have been frantically calling around and looking for detours in such situations, but today — perhaps because the train was already gone — he let himself just listen.",
+      "targetText": "Normalerweise hätte Markus in solchen Situationen wild telefoniert und Umwege gesucht, aber heute — vielleicht weil der Zug bereits weg war — ließ er sich darauf ein, einfach nur zuzuhören.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Normalerweise"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "hätte"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "Markus"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "in"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "solchen"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "Situationen"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "wild"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "telefoniert"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "und"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "Umwege"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "gesucht",
           "trailingPunct": ","
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "aber"
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "heute",
           "trailingPunct": " —"
         },
         {
-          "index": 26,
+          "index": 13,
           "text": "vielleicht"
         },
         {
-          "index": 27,
+          "index": 14,
           "text": "weil"
         },
         {
-          "index": 28,
+          "index": 15,
           "text": "der"
         },
         {
-          "index": 29,
+          "index": 16,
           "text": "Zug"
         },
         {
-          "index": 30,
+          "index": 17,
           "text": "bereits"
         },
         {
-          "index": 31,
+          "index": 18,
           "text": "weg"
         },
         {
-          "index": 32,
+          "index": 19,
           "text": "war",
           "trailingPunct": " —"
         },
         {
-          "index": 33,
+          "index": 20,
           "text": "ließ"
         },
         {
-          "index": 34,
+          "index": 21,
           "text": "er"
         },
         {
-          "index": 35,
+          "index": 22,
           "text": "sich"
         },
         {
-          "index": 36,
+          "index": 23,
           "text": "darauf"
         },
         {
-          "index": 37,
+          "index": 24,
           "text": "ein",
           "trailingPunct": ","
         },
         {
-          "index": 38,
+          "index": 25,
           "text": "einfach"
         },
         {
-          "index": 39,
+          "index": 26,
           "text": "nur"
         },
         {
-          "index": 40,
+          "index": 27,
           "text": "zuzuhören",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "When the train finally came, the old gentleman said goodbye with a nod. \"Have a good trip. And remember: those who rush miss what truly matters.\" Markus got on and found a compartment. He wasn't exactly sure what the sentence was supposed to mean, but it stuck with him.",
-      "targetText": "Als der Zug endlich kam, verabschiedete sich der alte Herr mit einem Nicken. „Gute Reise. Und denken Sie dran: Wer eilt, versäumt das Eigentliche.“ Markus stieg ein und suchte sich ein Abteil. Er wusste nicht genau, was der Satz bedeuten sollte, aber er blieb hängen.",
+      "index": 13,
+      "sourceText": "When the train finally came, the old gentleman said goodbye with a nod. \"Have a good trip.",
+      "targetText": "Als der Zug endlich kam, verabschiedete sich der alte Herr mit einem Nicken. „Gute Reise.",
       "tokens": [
         {
           "index": 0,
@@ -996,140 +1052,154 @@
           "index": 14,
           "text": "Reise",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "And remember: those who rush miss what truly matters.\" Markus got on and found a compartment.",
+      "targetText": "Und denken Sie dran: Wer eilt, versäumt das Eigentliche. “Markus stieg ein und suchte sich ein Abteil.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Und"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "denken"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "Sie"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "dran",
           "trailingPunct": ":"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "Wer"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "eilt",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "versäumt"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "das"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "Eigentliche",
           "trailingPunct": ".“"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "Markus"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "stieg"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "ein"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "und"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "suchte"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "sich"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "ein"
         },
         {
-          "index": 31,
+          "index": 16,
           "text": "Abteil",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "He wasn't exactly sure what the sentence was supposed to mean, but it stuck with him.",
+      "targetText": "Er wusste nicht genau, was der Satz bedeuten sollte, aber er blieb hängen.",
+      "tokens": [
         {
-          "index": 32,
+          "index": 0,
           "text": "Er"
         },
         {
-          "index": 33,
+          "index": 1,
           "text": "wusste"
         },
         {
-          "index": 34,
+          "index": 2,
           "text": "nicht"
         },
         {
-          "index": 35,
+          "index": 3,
           "text": "genau",
           "trailingPunct": ","
         },
         {
-          "index": 36,
+          "index": 4,
           "text": "was"
         },
         {
-          "index": 37,
+          "index": 5,
           "text": "der"
         },
         {
-          "index": 38,
+          "index": 6,
           "text": "Satz"
         },
         {
-          "index": 39,
+          "index": 7,
           "text": "bedeuten"
         },
         {
-          "index": 40,
+          "index": 8,
           "text": "sollte",
           "trailingPunct": ","
         },
         {
-          "index": 41,
+          "index": 9,
           "text": "aber"
         },
         {
-          "index": 42,
+          "index": 10,
           "text": "er"
         },
         {
-          "index": 43,
+          "index": 11,
           "text": "blieb"
         },
         {
-          "index": 44,
+          "index": 12,
           "text": "hängen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "Arriving in Hamburg, Markus decided not to take a taxi but to walk to the HafenCity. He still had two hours. The path led him along the Elbe, past the Speicherstadt, whose red brick facades reflected in the water.",
-      "targetText": "In Hamburg angekommen, beschloss Markus, nicht mit dem Taxi zu fahren, sondern zu Fuß zur HafenCity zu gehen. Er hatte noch zwei Stunden. Der Weg führte ihn an der Elbe entlang, vorbei an der Speicherstadt, deren rote Backsteinfassaden sich im Wasser spiegelten.",
+      "index": 16,
+      "sourceText": "Arriving in Hamburg, Markus decided not to take a taxi but to walk to the HafenCity. He still had two hours.",
+      "targetText": "In Hamburg angekommen, beschloss Markus, nicht mit dem Taxi zu fahren, sondern zu Fuß zur HafenCity zu gehen. Er hatte noch zwei Stunden.",
       "tokens": [
         {
           "index": 0,
@@ -1227,93 +1297,100 @@
           "index": 22,
           "text": "Stunden",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "The path led him along the Elbe, past the Speicherstadt, whose red brick facades reflected in the water.",
+      "targetText": "Der Weg führte ihn an der Elbe entlang, vorbei an der Speicherstadt, deren rote Backsteinfassaden sich im Wasser spiegelten.",
+      "tokens": [
         {
-          "index": 23,
+          "index": 0,
           "text": "Der"
         },
         {
-          "index": 24,
+          "index": 1,
           "text": "Weg"
         },
         {
-          "index": 25,
+          "index": 2,
           "text": "führte"
         },
         {
-          "index": 26,
+          "index": 3,
           "text": "ihn"
         },
         {
-          "index": 27,
+          "index": 4,
           "text": "an"
         },
         {
-          "index": 28,
+          "index": 5,
           "text": "der"
         },
         {
-          "index": 29,
+          "index": 6,
           "text": "Elbe",
           "gloss": "Elbe river"
         },
         {
-          "index": 30,
+          "index": 7,
           "text": "entlang",
           "trailingPunct": ","
         },
         {
-          "index": 31,
+          "index": 8,
           "text": "vorbei"
         },
         {
-          "index": 32,
+          "index": 9,
           "text": "an"
         },
         {
-          "index": 33,
+          "index": 10,
           "text": "der"
         },
         {
-          "index": 34,
+          "index": 11,
           "text": "Speicherstadt",
           "trailingPunct": ","
         },
         {
-          "index": 35,
+          "index": 12,
           "text": "deren"
         },
         {
-          "index": 36,
+          "index": 13,
           "text": "rote"
         },
         {
-          "index": 37,
+          "index": 14,
           "text": "Backsteinfassaden"
         },
         {
-          "index": 38,
+          "index": 15,
           "text": "sich"
         },
         {
-          "index": 39,
+          "index": 16,
           "text": "im"
         },
         {
-          "index": 40,
+          "index": 17,
           "text": "Wasser"
         },
         {
-          "index": 41,
+          "index": 18,
           "text": "spiegelten",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "He stopped at a bridge and watched the cranes loading containers from giant ships. The air smelled of salt and diesel. Normally he would have found this environment chaotic, but today it felt strangely calming to him.",
-      "targetText": "Er blieb an einer Brücke stehen und sah den Kranichen zu, die Container von riesigen Schiffen luden. Die Luft roch nach Salz und Diesel. Normalerweise hätte er diese Umgebung als chaotisch empfunden, aber heute wirkte sie auf ihn irgendwie beruhigend.",
+      "index": 18,
+      "sourceText": "He stopped at a bridge and watched the cranes loading containers from giant ships. The air smelled of salt and diesel.",
+      "targetText": "Er blieb an einer Brücke stehen und sah den Kranichen zu, die Container von riesigen Schiffen luden. Die Luft roch nach Salz und Diesel.",
       "tokens": [
         {
           "index": 0,
@@ -1413,79 +1490,86 @@
           "index": 23,
           "text": "Diesel",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "Normally he would have found this environment chaotic, but today it felt strangely calming to him.",
+      "targetText": "Normalerweise hätte er diese Umgebung als chaotisch empfunden, aber heute wirkte sie auf ihn irgendwie beruhigend.",
+      "tokens": [
         {
-          "index": 24,
+          "index": 0,
           "text": "Normalerweise"
         },
         {
-          "index": 25,
+          "index": 1,
           "text": "hätte"
         },
         {
-          "index": 26,
+          "index": 2,
           "text": "er"
         },
         {
-          "index": 27,
+          "index": 3,
           "text": "diese"
         },
         {
-          "index": 28,
+          "index": 4,
           "text": "Umgebung"
         },
         {
-          "index": 29,
+          "index": 5,
           "text": "als"
         },
         {
-          "index": 30,
+          "index": 6,
           "text": "chaotisch"
         },
         {
-          "index": 31,
+          "index": 7,
           "text": "empfunden",
           "trailingPunct": ","
         },
         {
-          "index": 32,
+          "index": 8,
           "text": "aber"
         },
         {
-          "index": 33,
+          "index": 9,
           "text": "heute"
         },
         {
-          "index": 34,
+          "index": 10,
           "text": "wirkte"
         },
         {
-          "index": 35,
+          "index": 11,
           "text": "sie"
         },
         {
-          "index": 36,
+          "index": 12,
           "text": "auf"
         },
         {
-          "index": 37,
+          "index": 13,
           "text": "ihn"
         },
         {
-          "index": 38,
+          "index": 14,
           "text": "irgendwie"
         },
         {
-          "index": 39,
+          "index": 15,
           "text": "beruhigend",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "He reached the office building fifteen minutes before the appointment. The client, a man in his mid-forties with a pinstriped suit, received him with surprise. \"I thought you were coming by taxi? You look refreshed — not like someone who was three hours late.\"",
-      "targetText": "Er erreichte das Bürogebäude fünfzehn Minuten vor dem Termin. Der Kunde, ein Mittvierziger mit nadelgestreiftem Anzug, empfing ihn überrascht. „Ich dachte, Sie kommen mit dem Taxi? Sie sehen erholt aus — nicht wie jemand, der drei Stunden Verspätung hatte.“",
+      "index": 20,
+      "sourceText": "He reached the office building fifteen minutes before the appointment.",
+      "targetText": "Er erreichte das Bürogebäude fünfzehn Minuten vor dem Termin.",
       "tokens": [
         {
           "index": 0,
@@ -1523,139 +1607,153 @@
           "index": 8,
           "text": "Termin",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sourceText": "The client, a man in his mid-forties with a pinstriped suit, received him with surprise. \"I thought you were coming by taxi?",
+      "targetText": "Der Kunde, ein Mittvierziger mit nadelgestreiftem Anzug, empfing ihn überrascht. „Ich dachte, Sie kommen mit dem Taxi?",
+      "tokens": [
         {
-          "index": 9,
+          "index": 0,
           "text": "Der"
         },
         {
-          "index": 10,
+          "index": 1,
           "text": "Kunde",
           "trailingPunct": ","
         },
         {
-          "index": 11,
+          "index": 2,
           "text": "ein"
         },
         {
-          "index": 12,
+          "index": 3,
           "text": "Mittvierziger"
         },
         {
-          "index": 13,
+          "index": 4,
           "text": "mit"
         },
         {
-          "index": 14,
+          "index": 5,
           "text": "nadelgestreiftem"
         },
         {
-          "index": 15,
+          "index": 6,
           "text": "Anzug",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 7,
           "text": "empfing"
         },
         {
-          "index": 17,
+          "index": 8,
           "text": "ihn"
         },
         {
-          "index": 18,
+          "index": 9,
           "text": "überrascht",
           "trailingPunct": "."
         },
         {
-          "index": 19,
+          "index": 10,
           "text": "Ich",
           "leadingPunct": "„"
         },
         {
-          "index": 20,
+          "index": 11,
           "text": "dachte",
           "trailingPunct": ","
         },
         {
-          "index": 21,
+          "index": 12,
           "text": "Sie"
         },
         {
-          "index": 22,
+          "index": 13,
           "text": "kommen"
         },
         {
-          "index": 23,
+          "index": 14,
           "text": "mit"
         },
         {
-          "index": 24,
+          "index": 15,
           "text": "dem"
         },
         {
-          "index": 25,
+          "index": 16,
           "text": "Taxi",
           "trailingPunct": "?"
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "You look refreshed — not like someone who was three hours late.\"",
+      "targetText": "Sie sehen erholt aus — nicht wie jemand, der drei Stunden Verspätung hatte.“",
+      "tokens": [
         {
-          "index": 26,
+          "index": 0,
           "text": "Sie"
         },
         {
-          "index": 27,
+          "index": 1,
           "text": "sehen"
         },
         {
-          "index": 28,
+          "index": 2,
           "text": "erholt"
         },
         {
-          "index": 29,
+          "index": 3,
           "text": "aus",
           "trailingPunct": " —"
         },
         {
-          "index": 30,
+          "index": 4,
           "text": "nicht"
         },
         {
-          "index": 31,
+          "index": 5,
           "text": "wie"
         },
         {
-          "index": 32,
+          "index": 6,
           "text": "jemand",
           "trailingPunct": ","
         },
         {
-          "index": 33,
+          "index": 7,
           "text": "der"
         },
         {
-          "index": 34,
+          "index": 8,
           "text": "drei"
         },
         {
-          "index": 35,
+          "index": 9,
           "text": "Stunden"
         },
         {
-          "index": 36,
+          "index": 10,
           "text": "Verspätung",
           "gloss": "delay"
         },
         {
-          "index": 37,
+          "index": 11,
           "text": "hatte",
           "trailingPunct": ".“"
         }
       ]
     },
     {
-      "index": 9,
-      "sourceText": "The meeting went well. Markus presented his analysis, answered questions, and noted follow-up appointments. The client was satisfied. And Markus noticed that he himself was also satisfied — with a day that had gone completely differently than planned.",
-      "targetText": "Das Meeting verlief gut. Markus präsentierte seine Analyse, beantwortete Fragen und notierte Folgetermine. Der Kunde war zufrieden. Und Markus merkte, dass er selbst auch zufrieden war — mit einem Tag, der völlig anders verlaufen war als geplant.",
+      "index": 23,
+      "sourceText": "The meeting went well. Markus presented his analysis, answered questions, and noted follow-up appointments. The client was satisfied.",
+      "targetText": "Das Meeting verlief gut. Markus präsentierte seine Analyse, beantwortete Fragen und notierte Folgetermine. Der Kunde war zufrieden.",
       "tokens": [
         {
           "index": 0,
@@ -1728,93 +1826,100 @@
           "index": 16,
           "text": "zufrieden",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "And Markus noticed that he himself was also satisfied — with a day that had gone completely differently than planned.",
+      "targetText": "Und Markus merkte, dass er selbst auch zufrieden war — mit einem Tag, der völlig anders verlaufen war als geplant.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Und"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "Markus"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "merkte",
           "trailingPunct": ","
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "dass"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "er"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "selbst"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "auch"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "zufrieden"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "war",
           "trailingPunct": " —"
         },
         {
-          "index": 26,
+          "index": 9,
           "text": "mit"
         },
         {
-          "index": 27,
+          "index": 10,
           "text": "einem"
         },
         {
-          "index": 28,
+          "index": 11,
           "text": "Tag",
           "trailingPunct": ","
         },
         {
-          "index": 29,
+          "index": 12,
           "text": "der"
         },
         {
-          "index": 30,
+          "index": 13,
           "text": "völlig"
         },
         {
-          "index": 31,
+          "index": 14,
           "text": "anders"
         },
         {
-          "index": 32,
+          "index": 15,
           "text": "verlaufen"
         },
         {
-          "index": 33,
+          "index": 16,
           "text": "war"
         },
         {
-          "index": 34,
+          "index": 17,
           "text": "als"
         },
         {
-          "index": 35,
+          "index": 18,
           "text": "geplant",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 10,
-      "sourceText": "On the return trip, in the ICE to Frankfurt, Markus did not open his notebook. Instead he looked out the window at the North German landscape passing by: flat meadows, wind turbines, small villages with red tile roofs.",
-      "targetText": "Auf der Rückfahrt, im ICE nach Frankfurt, öffnete Markus sein Notebook nicht. Stattdessen sah er aus dem Fenster, wie die norddeutsche Landschaft vorbeizog: flache Wiesen, Windräder, kleine Dörfer mit roten Ziegeldächern.",
+      "index": 25,
+      "sourceText": "On the return trip, in the ICE to Frankfurt, Markus did not open his notebook.",
+      "targetText": "Auf der Rückfahrt, im ICE nach Frankfurt, öffnete Markus sein Notebook nicht.",
       "tokens": [
         {
           "index": 0,
@@ -1866,94 +1971,101 @@
           "index": 11,
           "text": "nicht",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sourceText": "Instead he looked out the window at the North German landscape passing by: flat meadows, wind turbines, small villages with red tile roofs.",
+      "targetText": "Stattdessen sah er aus dem Fenster, wie die norddeutsche Landschaft vorbeizog: flache Wiesen, Windräder, kleine Dörfer mit roten Ziegeldächern.",
+      "tokens": [
         {
-          "index": 12,
+          "index": 0,
           "text": "Stattdessen"
         },
         {
-          "index": 13,
+          "index": 1,
           "text": "sah"
         },
         {
-          "index": 14,
+          "index": 2,
           "text": "er"
         },
         {
-          "index": 15,
+          "index": 3,
           "text": "aus"
         },
         {
-          "index": 16,
+          "index": 4,
           "text": "dem"
         },
         {
-          "index": 17,
+          "index": 5,
           "text": "Fenster",
           "trailingPunct": ","
         },
         {
-          "index": 18,
+          "index": 6,
           "text": "wie"
         },
         {
-          "index": 19,
+          "index": 7,
           "text": "die"
         },
         {
-          "index": 20,
+          "index": 8,
           "text": "norddeutsche"
         },
         {
-          "index": 21,
+          "index": 9,
           "text": "Landschaft"
         },
         {
-          "index": 22,
+          "index": 10,
           "text": "vorbeizog",
           "trailingPunct": ":"
         },
         {
-          "index": 23,
+          "index": 11,
           "text": "flache"
         },
         {
-          "index": 24,
+          "index": 12,
           "text": "Wiesen",
           "trailingPunct": ","
         },
         {
-          "index": 25,
+          "index": 13,
           "text": "Windräder",
           "trailingPunct": ","
         },
         {
-          "index": 26,
+          "index": 14,
           "text": "kleine"
         },
         {
-          "index": 27,
+          "index": 15,
           "text": "Dörfer"
         },
         {
-          "index": 28,
+          "index": 16,
           "text": "mit"
         },
         {
-          "index": 29,
+          "index": 17,
           "text": "roten"
         },
         {
-          "index": 30,
+          "index": 18,
           "text": "Ziegeldächern",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 11,
-      "sourceText": "He thought about the old train driver's sentence: \"Those who rush miss what truly matters.\" Maybe that meant you sometimes have to let go of the plan in order to see what is really there.",
-      "targetText": "Er dachte an den Satz des alten Lokführers: „Wer eilt, versäumt das Eigentliche.“ Vielleicht bedeutete das, dass man manchmal den Plan loslassen muss, um das zu sehen, was wirklich da ist.",
+      "index": 27,
+      "sourceText": "He thought about the old train driver's sentence: \"Those who rush miss what truly matters.\"",
+      "targetText": "Er dachte an den Satz des alten Lokführers: „Wer eilt, versäumt das Eigentliche.",
       "tokens": [
         {
           "index": 0,
@@ -2010,80 +2122,87 @@
           "index": 12,
           "text": "Eigentliche",
           "trailingPunct": ".“"
-        },
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "sourceText": "Maybe that meant you sometimes have to let go of the plan in order to see what is really there.",
+      "targetText": "“Vielleicht bedeutete das, dass man manchmal den Plan loslassen muss, um das zu sehen, was wirklich da ist.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "Vielleicht"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "bedeutete"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "das",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "dass"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "man"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "manchmal"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "den"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "Plan"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "loslassen"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "muss",
           "trailingPunct": ","
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "um"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "das"
         },
         {
-          "index": 25,
+          "index": 12,
           "text": "zu"
         },
         {
-          "index": 26,
+          "index": 13,
           "text": "sehen",
           "trailingPunct": ","
         },
         {
-          "index": 27,
+          "index": 14,
           "text": "was"
         },
         {
-          "index": 28,
+          "index": 15,
           "text": "wirklich"
         },
         {
-          "index": 29,
+          "index": 16,
           "text": "da"
         },
         {
-          "index": 30,
+          "index": 17,
           "text": "ist",
           "trailingPunct": "."
         }

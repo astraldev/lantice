@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents. They want to make a large cake for your sister's wedding.\"",
-      "targetText": "Tidlig en morgen ropte bestemoren til Vusi på ham: «Vusi, vær snill og ta med dette egget til foreldrene dine. De vil lage en stor kake til bryllupet til søstera di.»",
+      "sourceText": "Early one morning Vusi's granny called him, \"Vusi, please take this egg to your parents.",
+      "targetText": "Tidlig en morgen ropte bestemoren til Vusi på ham: «Vusi, vær snill og ta med dette egget til foreldrene dine.",
       "tokens": [
         {
           "index": 0,
@@ -101,56 +101,63 @@
           "index": 19,
           "text": "dine",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "They want to make a large cake for your sister's wedding.\"",
+      "targetText": "De vil lage en stor kake til bryllupet til søstera di.»",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "De"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "vil"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "lage"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "en"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "stor"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "kake"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "til"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "bryllupet"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "til"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "søstera"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "di",
           "trailingPunct": ".»"
         }
       ]
     },
     {
-      "index": 1,
+      "index": 2,
       "sourceText": "On his way to his parents, Vusi met two boys picking fruit. One boy grabbed the egg from Vusi and shot it at a tree. The egg broke.",
       "targetText": "På vei til foreldrene sine møtte Vusi to gutter som plukket frukt. Én gutt snappet egget fra Vusi og kastet det på et tre. Egget knuste.",
       "tokens": [
@@ -264,9 +271,9 @@
       ]
     },
     {
-      "index": 2,
-      "sourceText": "\"What have you done?\" cried Vusi. \"That egg was for a cake. The cake was for my sister's wedding. What will my sister say if there is no wedding cake?\"",
-      "targetText": "«Hva har du gjort?» ropte Vusi. «Det egget var ment for en kake. Kaka var til bryllupet til søstera mi. Hva kommer søstera mi til å si hvis det ikke blir noen bryllupskake?»",
+      "index": 3,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That egg was for a cake. The cake was for my sister's wedding.",
+      "targetText": "«Hva har du gjort?» ropte Vusi. «Det egget var ment for en kake. Kaka var til bryllupet til søstera mi.",
       "tokens": [
         {
           "index": 0,
@@ -353,66 +360,73 @@
           "index": 19,
           "text": "mi",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "What will my sister say if there is no wedding cake?\"",
+      "targetText": "Hva kommer søstera mi til å si hvis det ikke blir noen bryllupskake?»",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Hva"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "kommer"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "søstera"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "mi"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "til"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "å"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "si"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "hvis"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "det"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "ikke"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "blir"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "noen"
         },
         {
-          "index": 32,
+          "index": 12,
           "text": "bryllupskake",
           "trailingPunct": "?»"
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "The boys were sorry for teasing Vusi. \"We can't help with the cake, but here is a walking stick for your sister,\" said one. Vusi continued on his journey.",
-      "targetText": "Guttene var lei seg for at de ertet Vusi. «Vi kan ikke hjelpe deg med kaka, men her er en kjepp til søstera di», sa den ene. Vusi fortsatte på reisen.",
+      "index": 5,
+      "sourceText": "The boys were sorry for teasing Vusi. \"We can't help with the cake, but here is a walking stick for your sister,\" said one.",
+      "targetText": "Guttene var lei seg for at de ertet Vusi. «Vi kan ikke hjelpe deg med kaka, men her er en kjepp til søstera di», sa den ene.",
       "tokens": [
         {
           "index": 0,
@@ -526,30 +540,37 @@
           "index": 26,
           "text": "ene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Vusi continued on his journey.",
+      "targetText": "Vusi fortsatte på reisen.",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "Vusi"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "fortsatte"
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "på"
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "reisen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Along the way he met two men building a house. \"Can we use that strong stick?\" asked one. But the stick was not strong enough for building, and it broke.",
-      "targetText": "På veien møtte han to menn som bygget et hus. «Kan vi bruke den sterke kjeppen?» spurte den ene. Men kjeppen var ikke sterk nok for bygningen, så den knakk.",
+      "index": 7,
+      "sourceText": "Along the way he met two men building a house. \"Can we use that strong stick?\" asked one.",
+      "targetText": "På veien møtte han to menn som bygget et hus. «Kan vi bruke den sterke kjeppen?» spurte den ene.",
       "tokens": [
         {
           "index": 0,
@@ -630,59 +651,66 @@
           "index": 18,
           "text": "ene",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "But the stick was not strong enough for building, and it broke.",
+      "targetText": "Men kjeppen var ikke sterk nok for bygningen, så den knakk.",
+      "tokens": [
         {
-          "index": 19,
+          "index": 0,
           "text": "Men"
         },
         {
-          "index": 20,
+          "index": 1,
           "text": "kjeppen"
         },
         {
-          "index": 21,
+          "index": 2,
           "text": "var"
         },
         {
-          "index": 22,
+          "index": 3,
           "text": "ikke"
         },
         {
-          "index": 23,
+          "index": 4,
           "text": "sterk"
         },
         {
-          "index": 24,
+          "index": 5,
           "text": "nok"
         },
         {
-          "index": 25,
+          "index": 6,
           "text": "for"
         },
         {
-          "index": 26,
+          "index": 7,
           "text": "bygningen",
           "trailingPunct": ","
         },
         {
-          "index": 27,
+          "index": 8,
           "text": "så"
         },
         {
-          "index": 28,
+          "index": 9,
           "text": "den"
         },
         {
-          "index": 29,
+          "index": 10,
           "text": "knakk",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "\"What have you done?\" cried Vusi. \"That stick was a gift for my sister. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
-      "targetText": "«Hva har du gjort?» ropte Vusi. «Den kjeppen var en gave til søstera mi. Fruktplukkerne ga meg den kjeppen fordi de knuste egget som var ment for kaka. Kaka var ment for bryllupet til søstera mi. Nå er det ikke noe egg, ikke noen kake, og ikke noen gave. Hva kommer søstera mi til å si?»",
+      "index": 9,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That stick was a gift for my sister.",
+      "targetText": "«Hva har du gjort?» ropte Vusi. «Den kjeppen var en gave til søstera mi.",
       "tokens": [
         {
           "index": 0,
@@ -744,187 +772,201 @@
           "index": 13,
           "text": "mi",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister's wedding.",
+      "targetText": "Fruktplukkerne ga meg den kjeppen fordi de knuste egget som var ment for kaka. Kaka var ment for bryllupet til søstera mi.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Fruktplukkerne"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "ga"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "meg"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "den"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "kjeppen"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "fordi"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "de"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "knuste"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "egget"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "som"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "var"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "ment"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "for"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "kaka",
           "trailingPunct": "."
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "Kaka"
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "var"
         },
         {
-          "index": 30,
+          "index": 16,
           "text": "ment"
         },
         {
-          "index": 31,
+          "index": 17,
           "text": "for"
         },
         {
-          "index": 32,
+          "index": 18,
           "text": "bryllupet"
         },
         {
-          "index": 33,
+          "index": 19,
           "text": "til"
         },
         {
-          "index": 34,
+          "index": 20,
           "text": "søstera"
         },
         {
-          "index": 35,
+          "index": 21,
           "text": "mi",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "Now there is no egg, no cake, and no gift. What will my sister say?\"",
+      "targetText": "Nå er det ikke noe egg, ikke noen kake, og ikke noen gave. Hva kommer søstera mi til å si?»",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "Nå"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "det"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "ikke"
         },
         {
-          "index": 40,
+          "index": 4,
           "text": "noe"
         },
         {
-          "index": 41,
+          "index": 5,
           "text": "egg",
           "trailingPunct": ","
         },
         {
-          "index": 42,
+          "index": 6,
           "text": "ikke"
         },
         {
-          "index": 43,
+          "index": 7,
           "text": "noen"
         },
         {
-          "index": 44,
+          "index": 8,
           "text": "kake",
           "trailingPunct": ","
         },
         {
-          "index": 45,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 46,
+          "index": 10,
           "text": "ikke"
         },
         {
-          "index": 47,
+          "index": 11,
           "text": "noen"
         },
         {
-          "index": 48,
+          "index": 12,
           "text": "gave",
           "trailingPunct": "."
         },
         {
-          "index": 49,
+          "index": 13,
           "text": "Hva"
         },
         {
-          "index": 50,
+          "index": 14,
           "text": "kommer"
         },
         {
-          "index": 51,
+          "index": 15,
           "text": "søstera"
         },
         {
-          "index": 52,
+          "index": 16,
           "text": "mi"
         },
         {
-          "index": 53,
+          "index": 17,
           "text": "til"
         },
         {
-          "index": 54,
+          "index": 18,
           "text": "å"
         },
         {
-          "index": 55,
+          "index": 19,
           "text": "si",
           "trailingPunct": "?»"
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The builders were sorry for breaking the stick. \"We can't help with the cake, but here is some thatch for your sister,\" said one. And so Vusi continued on his journey.",
-      "targetText": "Bygningsarbeiderne var lei seg for at de knakk kjeppen. «Vi kan ikke hjelpe deg med kaka, men her er litt halmtekke for huset til søstera di», sa den ene. Og slik fortsatte Vusi på reisen.",
+      "index": 12,
+      "sourceText": "The builders were sorry for breaking the stick.",
+      "targetText": "Bygningsarbeiderne var lei seg for at de knakk kjeppen.",
       "tokens": [
         {
           "index": 0,
@@ -962,122 +1004,129 @@
           "index": 8,
           "text": "kjeppen",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "\"We can't help with the cake, but here is some thatch for your sister,\" said one. And so Vusi continued on his journey.",
+      "targetText": "«Vi kan ikke hjelpe deg med kaka, men her er litt halmtekke for huset til søstera di», sa den ene. Og slik fortsatte Vusi på reisen.",
+      "tokens": [
         {
-          "index": 9,
+          "index": 0,
           "text": "Vi",
           "leadingPunct": "«"
         },
         {
-          "index": 10,
+          "index": 1,
           "text": "kan"
         },
         {
-          "index": 11,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 12,
+          "index": 3,
           "text": "hjelpe"
         },
         {
-          "index": 13,
+          "index": 4,
           "text": "deg"
         },
         {
-          "index": 14,
+          "index": 5,
           "text": "med"
         },
         {
-          "index": 15,
+          "index": 6,
           "text": "kaka",
           "trailingPunct": ","
         },
         {
-          "index": 16,
+          "index": 7,
           "text": "men"
         },
         {
-          "index": 17,
+          "index": 8,
           "text": "her"
         },
         {
-          "index": 18,
+          "index": 9,
           "text": "er"
         },
         {
-          "index": 19,
+          "index": 10,
           "text": "litt"
         },
         {
-          "index": 20,
+          "index": 11,
           "text": "halmtekke"
         },
         {
-          "index": 21,
+          "index": 12,
           "text": "for"
         },
         {
-          "index": 22,
+          "index": 13,
           "text": "huset"
         },
         {
-          "index": 23,
+          "index": 14,
           "text": "til"
         },
         {
-          "index": 24,
+          "index": 15,
           "text": "søstera"
         },
         {
-          "index": 25,
+          "index": 16,
           "text": "di",
           "trailingPunct": "»,"
         },
         {
-          "index": 26,
+          "index": 17,
           "text": "sa"
         },
         {
-          "index": 27,
+          "index": 18,
           "text": "den"
         },
         {
-          "index": 28,
+          "index": 19,
           "text": "ene",
           "trailingPunct": "."
         },
         {
-          "index": 29,
+          "index": 20,
           "text": "Og"
         },
         {
-          "index": 30,
+          "index": 21,
           "text": "slik"
         },
         {
-          "index": 31,
+          "index": 22,
           "text": "fortsatte"
         },
         {
-          "index": 32,
+          "index": 23,
           "text": "Vusi"
         },
         {
-          "index": 33,
+          "index": 24,
           "text": "på"
         },
         {
-          "index": 34,
+          "index": 25,
           "text": "reisen",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Along the way, Vusi met a farmer and a cow. \"What delicious thatch, can I have a nibble?\" asked the cow. But the thatch was so tasty that the cow ate it all!",
-      "targetText": "På veien møtte Vusi en bonde og ei ku. «For noe deilig halm, kan jeg få en smakebit?» spurte kua. Men halmen smakte så godt at kua spiste opp alt!",
+      "index": 14,
+      "sourceText": "Along the way, Vusi met a farmer and a cow. \"What delicious thatch, can I have a nibble?\" asked the cow.",
+      "targetText": "På veien møtte Vusi en bonde og ei ku. «For noe deilig halm, kan jeg få en smakebit?» spurte kua.",
       "tokens": [
         {
           "index": 0,
@@ -1163,54 +1212,61 @@
           "index": 19,
           "text": "kua",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "But the thatch was so tasty that the cow ate it all!",
+      "targetText": "Men halmen smakte så godt at kua spiste opp alt!",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Men"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "halmen"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "smakte"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "så"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "godt"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "at"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "kua"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "spiste"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "opp"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "alt",
           "trailingPunct": "!"
         }
       ]
     },
     {
-      "index": 8,
-      "sourceText": "\"What have you done?\" cried Vusi. \"That thatch was a gift for my sister. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for my sister's cake. The cake was for my sister's wedding. Now there is no egg, no cake, and no gift. What will my sister say?\"",
-      "targetText": "«Hva har du gjort?» ropte Vusi. «Den halmen var en gave til søstera mi. Bygningsarbeiderne ga meg den halmen fordi de knakk kjeppen fra fruktplukkerne. Fruktplukkerne ga meg kjeppen fordi de knuste egget ment for kaka til søstera mi. Kaka var ment for bryllupet til søstera mi. Nå er det ikke noe egg, ikke noen kake, og ikke noen gave. Hva kommer søstera mi til å si?»",
+      "index": 16,
+      "sourceText": "\"What have you done?\" cried Vusi. \"That thatch was a gift for my sister.",
+      "targetText": "«Hva har du gjort?» ropte Vusi. «Den halmen var en gave til søstera mi.",
       "tokens": [
         {
           "index": 0,
@@ -1272,230 +1328,251 @@
           "index": 13,
           "text": "mi",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "The builders gave me the thatch because they broke the stick from the fruit pickers.",
+      "targetText": "Bygningsarbeiderne ga meg den halmen fordi de knakk kjeppen fra fruktplukkerne.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Bygningsarbeiderne"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "ga"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "meg"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "den"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "halmen"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "fordi"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "de"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "knakk"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "kjeppen"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "fra"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "fruktplukkerne",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "The fruit pickers gave me the stick because they broke the egg for my sister's cake. The cake was for my sister's wedding.",
+      "targetText": "Fruktplukkerne ga meg kjeppen fordi de knuste egget ment for kaka til søstera mi. Kaka var ment for bryllupet til søstera mi.",
+      "tokens": [
         {
-          "index": 25,
+          "index": 0,
           "text": "Fruktplukkerne"
         },
         {
-          "index": 26,
+          "index": 1,
           "text": "ga"
         },
         {
-          "index": 27,
+          "index": 2,
           "text": "meg"
         },
         {
-          "index": 28,
+          "index": 3,
           "text": "kjeppen"
         },
         {
-          "index": 29,
+          "index": 4,
           "text": "fordi"
         },
         {
-          "index": 30,
+          "index": 5,
           "text": "de"
         },
         {
-          "index": 31,
+          "index": 6,
           "text": "knuste"
         },
         {
-          "index": 32,
+          "index": 7,
           "text": "egget"
         },
         {
-          "index": 33,
+          "index": 8,
           "text": "ment"
         },
         {
-          "index": 34,
+          "index": 9,
           "text": "for"
         },
         {
-          "index": 35,
+          "index": 10,
           "text": "kaka"
         },
         {
-          "index": 36,
+          "index": 11,
           "text": "til"
         },
         {
-          "index": 37,
+          "index": 12,
           "text": "søstera"
         },
         {
-          "index": 38,
+          "index": 13,
           "text": "mi",
           "trailingPunct": "."
         },
         {
-          "index": 39,
+          "index": 14,
           "text": "Kaka"
         },
         {
-          "index": 40,
+          "index": 15,
           "text": "var"
         },
         {
-          "index": 41,
+          "index": 16,
           "text": "ment"
         },
         {
-          "index": 42,
+          "index": 17,
           "text": "for"
         },
         {
-          "index": 43,
+          "index": 18,
           "text": "bryllupet"
         },
         {
-          "index": 44,
+          "index": 19,
           "text": "til"
         },
         {
-          "index": 45,
+          "index": 20,
           "text": "søstera"
         },
         {
-          "index": 46,
+          "index": 21,
           "text": "mi",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sourceText": "Now there is no egg, no cake, and no gift. What will my sister say?\"",
+      "targetText": "Nå er det ikke noe egg, ikke noen kake, og ikke noen gave. Hva kommer søstera mi til å si?»",
+      "tokens": [
         {
-          "index": 47,
+          "index": 0,
           "text": "Nå"
         },
         {
-          "index": 48,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 49,
+          "index": 2,
           "text": "det"
         },
         {
-          "index": 50,
+          "index": 3,
           "text": "ikke"
         },
         {
-          "index": 51,
+          "index": 4,
           "text": "noe"
         },
         {
-          "index": 52,
+          "index": 5,
           "text": "egg",
           "trailingPunct": ","
         },
         {
-          "index": 53,
+          "index": 6,
           "text": "ikke"
         },
         {
-          "index": 54,
+          "index": 7,
           "text": "noen"
         },
         {
-          "index": 55,
+          "index": 8,
           "text": "kake",
           "trailingPunct": ","
         },
         {
-          "index": 56,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 57,
+          "index": 10,
           "text": "ikke"
         },
         {
-          "index": 58,
+          "index": 11,
           "text": "noen"
         },
         {
-          "index": 59,
+          "index": 12,
           "text": "gave",
           "trailingPunct": "."
         },
         {
-          "index": 60,
+          "index": 13,
           "text": "Hva"
         },
         {
-          "index": 61,
+          "index": 14,
           "text": "kommer"
         },
         {
-          "index": 62,
+          "index": 15,
           "text": "søstera"
         },
         {
-          "index": 63,
+          "index": 16,
           "text": "mi"
         },
         {
-          "index": 64,
+          "index": 17,
           "text": "til"
         },
         {
-          "index": 65,
+          "index": 18,
           "text": "å"
         },
         {
-          "index": 66,
+          "index": 19,
           "text": "si",
           "trailingPunct": "?»"
         }
       ]
     },
     {
-      "index": 9,
+      "index": 20,
       "sourceText": "The cow was sorry she was greedy. The farmer agreed that the cow could go with Vusi as a gift for his sister. And so Vusi carried on.",
       "targetText": "Kua var lei seg for at hun var grådig. Bonden ble enig i at kua skulle følge med Vusi som en gave til søstera hans. Og slik fortsatte Vusi.",
       "tokens": [
@@ -1621,9 +1698,9 @@
       ]
     },
     {
-      "index": 10,
-      "sourceText": "But the cow ran back to the farmer at supper time. And Vusi got lost on his journey. He arrived very late for his sister's wedding. The guests were already eating.",
-      "targetText": "Men kua sprang tilbake til bonden rundt middagstid. Og Vusi gikk seg vill på reisen. Han kom fram veldig sent til bryllupet til søstera si. Gjestene var allerede i gang med å spise.",
+      "index": 21,
+      "sourceText": "But the cow ran back to the farmer at supper time. And Vusi got lost on his journey. He arrived very late for his sister's wedding.",
+      "targetText": "Men kua sprang tilbake til bonden rundt middagstid. Og Vusi gikk seg vill på reisen. Han kom fram veldig sent til bryllupet til søstera si.",
       "tokens": [
         {
           "index": 0,
@@ -1727,46 +1804,53 @@
           "index": 24,
           "text": "si",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "The guests were already eating.",
+      "targetText": "Gjestene var allerede i gang med å spise.",
+      "tokens": [
         {
-          "index": 25,
+          "index": 0,
           "text": "Gjestene"
         },
         {
-          "index": 26,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 27,
+          "index": 2,
           "text": "allerede"
         },
         {
-          "index": 28,
+          "index": 3,
           "text": "i"
         },
         {
-          "index": 29,
+          "index": 4,
           "text": "gang"
         },
         {
-          "index": 30,
+          "index": 5,
           "text": "med"
         },
         {
-          "index": 31,
+          "index": 6,
           "text": "å"
         },
         {
-          "index": 32,
+          "index": 7,
           "text": "spise",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 11,
-      "sourceText": "\"What shall I do?\" cried Vusi. \"The cow that ran away was a gift, in return for the thatch the builders gave me. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding. Now there is no egg, no cake, and no gift.\"",
-      "targetText": "«Hva skal jeg gjøre?» ropte Vusi. «Den kua som sprang bort, var en gave til gjengjeld for halmen som bygningsarbeiderne ga meg. Bygningsarbeiderne ga meg halmen fordi de knakk kjeppen fra fruktplukkerne. Fruktplukkerne ga meg kjeppen fordi de knuste egget som var ment for kaka. Kaka var ment for bryllupet. Nå er det ikke noe egg, ikke noen kake, og ikke noen gave.»",
+      "index": 23,
+      "sourceText": "\"What shall I do?\" cried Vusi. \"The cow that ran away was a gift, in return for the thatch the builders gave me.",
+      "targetText": "«Hva skal jeg gjøre?» ropte Vusi. «Den kua som sprang bort, var en gave til gjengjeld for halmen som bygningsarbeiderne ga meg.",
       "tokens": [
         {
           "index": 0,
@@ -1861,183 +1945,204 @@
           "index": 21,
           "text": "meg",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "sourceText": "The builders gave me the thatch because they broke the stick from the fruit pickers.",
+      "targetText": "Bygningsarbeiderne ga meg halmen fordi de knakk kjeppen fra fruktplukkerne.",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "Bygningsarbeiderne"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "ga"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "meg"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "halmen"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "fordi"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "de"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "knakk"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "kjeppen"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "fra"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "fruktplukkerne",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "sourceText": "The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding.",
+      "targetText": "Fruktplukkerne ga meg kjeppen fordi de knuste egget som var ment for kaka. Kaka var ment for bryllupet.",
+      "tokens": [
         {
-          "index": 32,
+          "index": 0,
           "text": "Fruktplukkerne"
         },
         {
-          "index": 33,
+          "index": 1,
           "text": "ga"
         },
         {
-          "index": 34,
+          "index": 2,
           "text": "meg"
         },
         {
-          "index": 35,
+          "index": 3,
           "text": "kjeppen"
         },
         {
-          "index": 36,
+          "index": 4,
           "text": "fordi"
         },
         {
-          "index": 37,
+          "index": 5,
           "text": "de"
         },
         {
-          "index": 38,
+          "index": 6,
           "text": "knuste"
         },
         {
-          "index": 39,
+          "index": 7,
           "text": "egget"
         },
         {
-          "index": 40,
+          "index": 8,
           "text": "som"
         },
         {
-          "index": 41,
+          "index": 9,
           "text": "var"
         },
         {
-          "index": 42,
+          "index": 10,
           "text": "ment"
         },
         {
-          "index": 43,
+          "index": 11,
           "text": "for"
         },
         {
-          "index": 44,
+          "index": 12,
           "text": "kaka",
           "trailingPunct": "."
         },
         {
-          "index": 45,
+          "index": 13,
           "text": "Kaka"
         },
         {
-          "index": 46,
+          "index": 14,
           "text": "var"
         },
         {
-          "index": 47,
+          "index": 15,
           "text": "ment"
         },
         {
-          "index": 48,
+          "index": 16,
           "text": "for"
         },
         {
-          "index": 49,
+          "index": 17,
           "text": "bryllupet",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sourceText": "Now there is no egg, no cake, and no gift.\"",
+      "targetText": "Nå er det ikke noe egg, ikke noen kake, og ikke noen gave.»",
+      "tokens": [
         {
-          "index": 50,
+          "index": 0,
           "text": "Nå"
         },
         {
-          "index": 51,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 52,
+          "index": 2,
           "text": "det"
         },
         {
-          "index": 53,
+          "index": 3,
           "text": "ikke"
         },
         {
-          "index": 54,
+          "index": 4,
           "text": "noe"
         },
         {
-          "index": 55,
+          "index": 5,
           "text": "egg",
           "trailingPunct": ","
         },
         {
-          "index": 56,
+          "index": 6,
           "text": "ikke"
         },
         {
-          "index": 57,
+          "index": 7,
           "text": "noen"
         },
         {
-          "index": 58,
+          "index": 8,
           "text": "kake",
           "trailingPunct": ","
         },
         {
-          "index": 59,
+          "index": 9,
           "text": "og"
         },
         {
-          "index": 60,
+          "index": 10,
           "text": "ikke"
         },
         {
-          "index": 61,
+          "index": 11,
           "text": "noen"
         },
         {
-          "index": 62,
+          "index": 12,
           "text": "gave",
           "trailingPunct": ".»"
         }
       ]
     },
     {
-      "index": 12,
-      "sourceText": "Vusi's sister thought for a while, then she said, \"Vusi my brother, I don't really care about gifts. I don't even care about the cake! We are all here together, I am happy. Now put on your smart clothes and let's celebrate this day!\" And so that's what Vusi did.",
-      "targetText": "Søstera til Vusi tenkte en stund, så sa hun: «Vusi, kjære bror, jeg bryr meg virkelig ikke om gaver. Jeg bryr meg ikke en gang om kaka! Vi er alle sammen samlet her, så jeg er glad. Så ta på deg noen fine klær, og la oss feire denne dagen!» Så det var det Vusi gjorde.",
+      "index": 27,
+      "sourceText": "Vusi's sister thought for a while, then she said, \"Vusi my brother, I don't really care about gifts. I don't even care about the cake!",
+      "targetText": "Søstera til Vusi tenkte en stund, så sa hun: «Vusi, kjære bror, jeg bryr meg virkelig ikke om gaver. Jeg bryr meg ikke en gang om kaka!",
       "tokens": [
         {
           "index": 0,
@@ -2153,125 +2258,132 @@
           "index": 26,
           "text": "kaka",
           "trailingPunct": "!"
-        },
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "sourceText": "We are all here together, I am happy. Now put on your smart clothes and let's celebrate this day!\" And so that's what Vusi did.",
+      "targetText": "Vi er alle sammen samlet her, så jeg er glad. Så ta på deg noen fine klær, og la oss feire denne dagen!» Så det var det Vusi gjorde.",
+      "tokens": [
         {
-          "index": 27,
+          "index": 0,
           "text": "Vi"
         },
         {
-          "index": 28,
+          "index": 1,
           "text": "er"
         },
         {
-          "index": 29,
+          "index": 2,
           "text": "alle"
         },
         {
-          "index": 30,
+          "index": 3,
           "text": "sammen"
         },
         {
-          "index": 31,
+          "index": 4,
           "text": "samlet"
         },
         {
-          "index": 32,
+          "index": 5,
           "text": "her",
           "trailingPunct": ","
         },
         {
-          "index": 33,
+          "index": 6,
           "text": "så"
         },
         {
-          "index": 34,
+          "index": 7,
           "text": "jeg"
         },
         {
-          "index": 35,
+          "index": 8,
           "text": "er"
         },
         {
-          "index": 36,
+          "index": 9,
           "text": "glad",
           "trailingPunct": "."
         },
         {
-          "index": 37,
+          "index": 10,
           "text": "Så"
         },
         {
-          "index": 38,
+          "index": 11,
           "text": "ta"
         },
         {
-          "index": 39,
+          "index": 12,
           "text": "på"
         },
         {
-          "index": 40,
+          "index": 13,
           "text": "deg"
         },
         {
-          "index": 41,
+          "index": 14,
           "text": "noen"
         },
         {
-          "index": 42,
+          "index": 15,
           "text": "fine"
         },
         {
-          "index": 43,
+          "index": 16,
           "text": "klær",
           "trailingPunct": ","
         },
         {
-          "index": 44,
+          "index": 17,
           "text": "og"
         },
         {
-          "index": 45,
+          "index": 18,
           "text": "la"
         },
         {
-          "index": 46,
+          "index": 19,
           "text": "oss"
         },
         {
-          "index": 47,
+          "index": 20,
           "text": "feire"
         },
         {
-          "index": 48,
+          "index": 21,
           "text": "denne"
         },
         {
-          "index": 49,
+          "index": 22,
           "text": "dagen",
           "trailingPunct": "!»"
         },
         {
-          "index": 50,
+          "index": 23,
           "text": "Så"
         },
         {
-          "index": 51,
+          "index": 24,
           "text": "det"
         },
         {
-          "index": 52,
+          "index": 25,
           "text": "var"
         },
         {
-          "index": 53,
+          "index": 26,
           "text": "det"
         },
         {
-          "index": 54,
+          "index": 27,
           "text": "Vusi"
         },
         {
-          "index": 55,
+          "index": 28,
           "text": "gjorde",
           "trailingPunct": "."
         }

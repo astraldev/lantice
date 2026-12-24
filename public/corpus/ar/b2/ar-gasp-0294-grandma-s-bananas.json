@@ -718,8 +718,8 @@
     },
     {
       "index": 3,
-      "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas. \"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\" It was so disappointing!",
-      "targetText": "ولما رجعت، وجدت جدتي جالسة خارج المنزل ولم يكن هناك لا سلة ولا موز. سألتها: \"جدتي، أين السلة وأين الموز، وأين ...؟\". وكان جوابها الوحيد: \"إنهم في مكاني السحري\". وكم كان ذلك محبطا لي.",
+      "sourceText": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas.",
+      "targetText": "ولما رجعت، وجدت جدتي جالسة خارج المنزل ولم يكن هناك لا سلة ولا موز.",
       "tokens": [
         {
           "index": 0,
@@ -778,96 +778,110 @@
           "index": 13,
           "text": "موز",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "\"Grandma, where is the basket, where are all the bananas, and where...\" But the only answer I got was, \"They are in my magic place.\"",
+      "targetText": "سألتها: \"جدتي، أين السلة وأين الموز، وأين ...؟\". وكان جوابها الوحيد: \"إنهم في مكاني السحري\".",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "سألتها",
           "trailingPunct": ":"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "جدتي",
           "leadingPunct": "\"",
           "trailingPunct": "،"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "أين"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "السلة"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "وأين"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "الموز",
           "trailingPunct": "،"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "وأين",
           "trailingPunct": "...؟\"."
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "وكان"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "جوابها"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "الوحيد",
           "trailingPunct": ":"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "إنهم",
           "leadingPunct": "\""
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "في"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "مكاني"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "السحري",
           "trailingPunct": "\"."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "It was so disappointing!",
+      "targetText": "وكم كان ذلك محبطا لي.",
+      "tokens": [
         {
-          "index": 28,
+          "index": 0,
           "text": "وكم"
         },
         {
-          "index": 29,
+          "index": 1,
           "text": "كان"
         },
         {
-          "index": 30,
+          "index": 2,
           "text": "ذلك"
         },
         {
-          "index": 31,
+          "index": 3,
           "text": "محبطا"
         },
         {
-          "index": 32,
+          "index": 4,
           "text": "لي",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 6,
       "sourceText": "Two days later, Grandma sent me to fetch her walking stick from her bedroom. As soon as I opened the door, I was welcomed by the strong smell of ripening bananas. In the inner room was grandma's big magic straw basket. It was well hidden by an old blanket. I lifted it and sniffed that glorious smell.",
       "targetText": "وبعد يومين، طلبت مني جدتي أن أحضر لها عصا المشي من بيت نومها. وبمجرد أن فتحت الباب، استقبلتني رائحة الموز الناضج. لقد كانت سلة جدتي السحرية في الغرفة الداخلية، مخبأة جيدا تحت غطاء قديم. رفعت الغطاء واستنشقت تلك الرائحة الرائعة.",
       "tokens": [
@@ -1041,7 +1055,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 7,
       "sourceText": "Grandma's voice startled me when she called, \"What are you doing? Hurry up and bring me the stick.\" I hurried out with her walking stick. \"What are you smiling about?\" Grandma asked. Her question made me realise that I was still smiling at the discovery of her magic place.",
       "targetText": "لكن صوت جدتي فاجئني عندما نادتني: \"ماذا تفعلين؟ أسرعي وأحضري لي العصا\". أسرعت بعصا المشي لجدتي، فسألتني: \"لماذا تبتسمين؟\" جعلني سؤالها أتفطن إلى أنني لازلت مبتسمة لاكتشافي مكان موزات جدتي السحري.",
       "tokens": [
@@ -1181,9 +1195,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more. There was a bunch of very ripe ones. I picked one and hid it in my dress. After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
-      "targetText": "وفي اليوم الموالي، عندما ذهبت جدتي لزيارة أمي أسرعت إلى منزلها لتفقد الموز مرة أخرى. وكانت هناك مجموعة من حبات الموز قد اكتمل نضجها. التقطت واحدة وأخفيتها تحت ثيابي. وبعد أن أرجعت غطاء السلة من جديد، ذهبت خلف المنزل والتهمت الموزة بسرعة. كانت تلك ألذ موزة أتذوقها في حياتي.",
+      "index": 8,
+      "sourceText": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more.",
+      "targetText": "وفي اليوم الموالي، عندما ذهبت جدتي لزيارة أمي أسرعت إلى منزلها لتفقد الموز مرة أخرى.",
       "tokens": [
         {
           "index": 0,
@@ -1246,152 +1260,166 @@
           "index": 14,
           "text": "أخرى",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "There was a bunch of very ripe ones. I picked one and hid it in my dress.",
+      "targetText": "وكانت هناك مجموعة من حبات الموز قد اكتمل نضجها. التقطت واحدة وأخفيتها تحت ثيابي.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "وكانت"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "هناك"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "مجموعة"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "من"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "حبات"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "الموز"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "قد"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "اكتمل"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "نضجها",
           "trailingPunct": "."
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "التقطت"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "واحدة"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "وأخفيتها"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "تحت"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "ثيابي",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted.",
+      "targetText": "وبعد أن أرجعت غطاء السلة من جديد، ذهبت خلف المنزل والتهمت الموزة بسرعة. كانت تلك ألذ موزة أتذوقها في حياتي.",
+      "tokens": [
         {
-          "index": 29,
+          "index": 0,
           "text": "وبعد"
         },
         {
-          "index": 30,
+          "index": 1,
           "text": "أن"
         },
         {
-          "index": 31,
+          "index": 2,
           "text": "أرجعت"
         },
         {
-          "index": 32,
+          "index": 3,
           "text": "غطاء"
         },
         {
-          "index": 33,
+          "index": 4,
           "text": "السلة"
         },
         {
-          "index": 34,
+          "index": 5,
           "text": "من"
         },
         {
-          "index": 35,
+          "index": 6,
           "text": "جديد",
           "trailingPunct": "،"
         },
         {
-          "index": 36,
+          "index": 7,
           "text": "ذهبت"
         },
         {
-          "index": 37,
+          "index": 8,
           "text": "خلف"
         },
         {
-          "index": 38,
+          "index": 9,
           "text": "المنزل"
         },
         {
-          "index": 39,
+          "index": 10,
           "text": "والتهمت"
         },
         {
-          "index": 40,
+          "index": 11,
           "text": "الموزة"
         },
         {
-          "index": 41,
+          "index": 12,
           "text": "بسرعة",
           "trailingPunct": "."
         },
         {
-          "index": 42,
+          "index": 13,
           "text": "كانت"
         },
         {
-          "index": 43,
+          "index": 14,
           "text": "تلك"
         },
         {
-          "index": 44,
+          "index": 15,
           "text": "ألذ"
         },
         {
-          "index": 45,
+          "index": 16,
           "text": "موزة"
         },
         {
-          "index": 46,
+          "index": 17,
           "text": "أتذوقها"
         },
         {
-          "index": 47,
+          "index": 18,
           "text": "في"
         },
         {
-          "index": 48,
+          "index": 19,
           "text": "حياتي",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "sourceText": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe. I couldn't help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside. I just managed to hide the bananas under my dress and walked past her.",
       "targetText": "ومن الغد، وبينما كانت جدتي في الحديقة تجمع الخضار، تسللت إلى المنزل واسترقت النظر للموز. كانت كل الموزات تقريبا قد نضجت، ولم أستطع أن أمسك نفسي عن أخذ أربع حبات من الموز. وبينما كنت متجهة نحو الباب على أطراف أصابعي، إذ بي أسمع سعال جدتي بالخارج. وبالكاد نجحت في إخفاء حبات الموز تحت فستاني ثم تجاوزت جدتي في المشي.",
       "tokens": [
@@ -1642,7 +1670,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "sourceText": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market. I did not hurry to visit her that day. But I could not avoid her for long.",
       "targetText": "كان اليوم الموالي هو يوم السوق الأسبوعية. استيقظت جدتي باكرا، فقد كانت دائما تأخذ الموز والكسافا لتبيعها في السوق. لم أسارع يومها لزيارتها كالعادة، لكنني كنت أعرف أنني لن أستطيع تحاشيها طويلا.",
       "tokens": [
@@ -1782,9 +1810,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why. That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
-      "targetText": "وفي ساعة متأخرة من تلك الليلة، دعاني أبي وأمي للحديث معي. كنت أعرف لماذا دعونني. وهكذا، وبينما كنت مستلقية للنوم في تلك الليلة، عرفت أنني لا يجب أن أسرق ثانية أبدا، لا من جدتي ولا من والديَّ ولا من أي إنسان آخر.",
+      "index": 13,
+      "sourceText": "Later that evening I was called by my mother and father, and Grandma. I knew why.",
+      "targetText": "وفي ساعة متأخرة من تلك الليلة، دعاني أبي وأمي للحديث معي. كنت أعرف لماذا دعونني.",
       "tokens": [
         {
           "index": 0,
@@ -1848,116 +1876,123 @@
           "index": 14,
           "text": "دعونني",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "sourceText": "That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else.",
+      "targetText": "وهكذا، وبينما كنت مستلقية للنوم في تلك الليلة، عرفت أنني لا يجب أن أسرق ثانية أبدا، لا من جدتي ولا من والديَّ ولا من أي إنسان آخر.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "وهكذا",
           "trailingPunct": "،"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "وبينما"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "كنت"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "مستلقية"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "للنوم"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "في"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "تلك"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "الليلة",
           "trailingPunct": "،"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "عرفت"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "أنني"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "لا"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "يجب"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "أن"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "أسرق"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "ثانية"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "أبدا",
           "trailingPunct": "،"
         },
         {
-          "index": 31,
+          "index": 16,
           "text": "لا"
         },
         {
-          "index": 32,
+          "index": 17,
           "text": "من"
         },
         {
-          "index": 33,
+          "index": 18,
           "text": "جدتي"
         },
         {
-          "index": 34,
+          "index": 19,
           "text": "ولا"
         },
         {
-          "index": 35,
+          "index": 20,
           "text": "من"
         },
         {
-          "index": 36,
+          "index": 21,
           "text": "والدي"
         },
         {
-          "index": 37,
+          "index": 22,
           "text": "ولا"
         },
         {
-          "index": 38,
+          "index": 23,
           "text": "من"
         },
         {
-          "index": 39,
+          "index": 24,
           "text": "أي"
         },
         {
-          "index": 40,
+          "index": 25,
           "text": "إنسان"
         },
         {
-          "index": 41,
+          "index": 26,
           "text": "آخر",
           "trailingPunct": "."
         }

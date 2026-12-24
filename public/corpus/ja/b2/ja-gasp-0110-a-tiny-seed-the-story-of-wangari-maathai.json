@@ -322,8 +322,8 @@
     },
     {
       "index": 2,
-      "sourceText": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home. She would follow the narrow paths through the fields, crossing rivers as she went.",
-      "targetText": "ワンガリは、一日の中で夕焼け後の時間が一番好きでした。暗くなって、畑の野菜が見えなくなるとおうちに帰る時間です。狭い小道に沿って畑を通り、いくつか川を横切り家路につくのでした。",
+      "sourceText": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home.",
+      "targetText": "ワンガリは、一日の中で夕焼け後の時間が一番好きでした。 暗くなって、畑の野菜が見えなくなるとおうちに帰る時間です。",
       "tokens": [
         {
           "index": 0,
@@ -456,81 +456,88 @@
           "index": 31,
           "text": "です",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "She would follow the narrow paths through the fields, crossing rivers as she went.",
+      "targetText": "狭い小道に沿って畑を通り、いくつか川を横切り家路につくのでした。",
+      "tokens": [
         {
-          "index": 32,
+          "index": 0,
           "text": "狭い"
         },
         {
-          "index": 33,
+          "index": 1,
           "text": "小道"
         },
         {
-          "index": 34,
+          "index": 2,
           "text": "に"
         },
         {
-          "index": 35,
+          "index": 3,
           "text": "沿"
         },
         {
-          "index": 36,
+          "index": 4,
           "text": "って"
         },
         {
-          "index": 37,
+          "index": 5,
           "text": "畑"
         },
         {
-          "index": 38,
+          "index": 6,
           "text": "を"
         },
         {
-          "index": 39,
+          "index": 7,
           "text": "通り",
           "trailingPunct": "、"
         },
         {
-          "index": 40,
+          "index": 8,
           "text": "いくつか"
         },
         {
-          "index": 41,
+          "index": 9,
           "text": "川"
         },
         {
-          "index": 42,
+          "index": 10,
           "text": "を"
         },
         {
-          "index": 43,
+          "index": 11,
           "text": "横"
         },
         {
-          "index": 44,
+          "index": 12,
           "text": "切り"
         },
         {
-          "index": 45,
+          "index": 13,
           "text": "家路"
         },
         {
-          "index": 46,
+          "index": 14,
           "text": "につく"
         },
         {
-          "index": 47,
+          "index": 15,
           "text": "ので"
         },
         {
-          "index": 48,
+          "index": 16,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "Wangari was a clever child and couldn't wait to go to school. But her mother and father wanted her to stay and help them at home. When she was seven years old, her big brother persuaded her parents to let her go to school.",
       "targetText": "ワンガリはかしこかったので、早く学校に行きたくて仕方ありませんでした。しかし、お父さんとお母さんはワンガリに学校に行かせたくありませんでした。ワンガリに、もっとおうちの手伝いをして欲しかったからです。それでも、ワンガリが７歳になった頃、お兄さんがお父さんとお母さんに、ワンガリが学校に行けるよう一生懸命頼んでくれたので、ついに学校に行けることになったのです。",
       "tokens": [
@@ -900,9 +907,9 @@
       ]
     },
     {
-      "index": 4,
-      "sourceText": "She liked to learn! Wangari learnt more and more with every book she read. She did so well at school that she was invited to study in the United States of America. Wangari was excited! She wanted to know more about the world.",
-      "targetText": "ワンガリは学ぶことが大好きでした！ワンガリはたくさんたくさん本を読んで勉強しました。学校で良い成績をおさめていたワンガリは、アメリカの大学に行けることになりました。ワンガリはとても喜びました！もっとたくさん世界のことについて学べるからです。",
+      "index": 5,
+      "sourceText": "She liked to learn! Wangari learnt more and more with every book she read.",
+      "targetText": "ワンガリは学ぶことが大好きでした！ ワンガリはたくさんたくさん本を読んで勉強しました。",
       "tokens": [
         {
           "index": 0,
@@ -989,167 +996,181 @@
           "index": 20,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "She did so well at school that she was invited to study in the United States of America. Wangari was excited!",
+      "targetText": "学校で良い成績をおさめていたワンガリは、アメリカの大学に行けることになりました。 ワンガリはとても喜びました！",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "学校"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "で"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "良い"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "成績"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "を"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "お"
         },
         {
-          "index": 27,
+          "index": 6,
           "text": "さ"
         },
         {
-          "index": 28,
+          "index": 7,
           "text": "め"
         },
         {
-          "index": 29,
+          "index": 8,
           "text": "てい"
         },
         {
-          "index": 30,
+          "index": 9,
           "text": "た"
         },
         {
-          "index": 31,
+          "index": 10,
           "text": "ワン"
         },
         {
-          "index": 32,
+          "index": 11,
           "text": "ガリ"
         },
         {
-          "index": 33,
+          "index": 12,
           "text": "は",
           "trailingPunct": "、"
         },
         {
-          "index": 34,
+          "index": 13,
           "text": "アメリカ"
         },
         {
-          "index": 35,
+          "index": 14,
           "text": "の"
         },
         {
-          "index": 36,
+          "index": 15,
           "text": "大学"
         },
         {
-          "index": 37,
+          "index": 16,
           "text": "に"
         },
         {
-          "index": 38,
+          "index": 17,
           "text": "行ける"
         },
         {
-          "index": 39,
+          "index": 18,
           "text": "ことに"
         },
         {
-          "index": 40,
+          "index": 19,
           "text": "なり"
         },
         {
-          "index": 41,
+          "index": 20,
           "text": "ま"
         },
         {
-          "index": 42,
+          "index": 21,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 43,
+          "index": 22,
           "text": "ワン"
         },
         {
-          "index": 44,
+          "index": 23,
           "text": "ガリ"
         },
         {
-          "index": 45,
+          "index": 24,
           "text": "は"
         },
         {
-          "index": 46,
+          "index": 25,
           "text": "とても"
         },
         {
-          "index": 47,
+          "index": 26,
           "text": "喜び"
         },
         {
-          "index": 48,
+          "index": 27,
           "text": "ま"
         },
         {
-          "index": 49,
+          "index": 28,
           "text": "した",
           "trailingPunct": "！"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "She wanted to know more about the world.",
+      "targetText": "もっとたくさん世界のことについて学べるからです。",
+      "tokens": [
         {
-          "index": 50,
+          "index": 0,
           "text": "もっと"
         },
         {
-          "index": 51,
+          "index": 1,
           "text": "たくさん"
         },
         {
-          "index": 52,
+          "index": 2,
           "text": "世界"
         },
         {
-          "index": 53,
+          "index": 3,
           "text": "の"
         },
         {
-          "index": 54,
+          "index": 4,
           "text": "こと"
         },
         {
-          "index": 55,
+          "index": 5,
           "text": "について"
         },
         {
-          "index": 56,
+          "index": 6,
           "text": "学べる"
         },
         {
-          "index": 57,
+          "index": 7,
           "text": "から"
         },
         {
-          "index": 58,
+          "index": 8,
           "text": "です",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 5,
+      "index": 8,
       "sourceText": "At the American university Wangari learnt many new things. She studied plants and how they grow. And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.",
       "targetText": "アメリカの大学でワンガリは知らなかったことをたくさん学びました。植物についてや、その育て方も学びました。そして彼女は、自分がどうやって育ったかを思い出しました。ケニアのきれいな森にある木々の陰で、お兄ちゃんと遊んでいたことです。",
       "tokens": [
@@ -1395,9 +1416,9 @@
       ]
     },
     {
-      "index": 6,
-      "sourceText": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free. The more she learnt, the more she remembered her African home.",
-      "targetText": "アメリカの大学で学べば学ぶほど、ワンガリはいかに自分がケニアの人々を大切に思っているかを実感しました。ワンガリは、大好きなケニアの人たちに幸せで、自由でいてほしいと思うようになりました。学べば学ぶほど、ほど、アフリカにある自分の家のことを思い出しました。",
+      "index": 9,
+      "sourceText": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free.",
+      "targetText": "アメリカの大学で学べば学ぶほど、ワンガリはいかに自分がケニアの人々を大切に思っているかを実感しました。 ワンガリは、大好きなケニアの人たちに幸せで、自由でいてほしいと思うようになりました。",
       "tokens": [
         {
           "index": 0,
@@ -1611,86 +1632,93 @@
           "index": 51,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "The more she learnt, the more she remembered her African home.",
+      "targetText": "学べば学ぶほど、ほど、アフリカにある自分の家のことを思い出しました。",
+      "tokens": [
         {
-          "index": 52,
+          "index": 0,
           "text": "学"
         },
         {
-          "index": 53,
+          "index": 1,
           "text": "べ"
         },
         {
-          "index": 54,
+          "index": 2,
           "text": "ば"
         },
         {
-          "index": 55,
+          "index": 3,
           "text": "学ぶ"
         },
         {
-          "index": 56,
+          "index": 4,
           "text": "ほど",
           "trailingPunct": "、"
         },
         {
-          "index": 57,
+          "index": 5,
           "text": "ほど",
           "trailingPunct": "、"
         },
         {
-          "index": 58,
+          "index": 6,
           "text": "アフリカ"
         },
         {
-          "index": 59,
+          "index": 7,
           "text": "に"
         },
         {
-          "index": 60,
+          "index": 8,
           "text": "ある"
         },
         {
-          "index": 61,
+          "index": 9,
           "text": "自分"
         },
         {
-          "index": 62,
+          "index": 10,
           "text": "の"
         },
         {
-          "index": 63,
+          "index": 11,
           "text": "家"
         },
         {
-          "index": 64,
+          "index": 12,
           "text": "の"
         },
         {
-          "index": 65,
+          "index": 13,
           "text": "こと"
         },
         {
-          "index": 66,
+          "index": 14,
           "text": "を"
         },
         {
-          "index": 67,
+          "index": 15,
           "text": "思い出"
         },
         {
-          "index": 68,
+          "index": 16,
           "text": "しま"
         },
         {
-          "index": 69,
+          "index": 17,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "sourceText": "When she had finished her studies, she returned to Kenya. But her country had changed. Huge farms stretched across the land. Women had no wood to make cooking fires. The people were poor and the children were hungry.",
       "targetText": "大学での勉強を終わると、ワンガリはケニアに戻って来ました。しかし故郷の環境は大きく変わっていました。巨大な農場があたり一面に広がり、女性たちは料理に使う火をおこすための木さえ手に入れることが出来ず、人々は貧しく子供たちはおなかをすかせていました。",
       "tokens": [
@@ -1983,7 +2011,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "sourceText": "Wangari knew what to do. She taught the women how to plant trees from seeds. The women sold the trees and used the money to look after their families. The women were very happy. Wangari had helped them to feel powerful and strong.",
       "targetText": "ワンガリはどうすればよいのかを知っていました。女性たちに種から木を育てる方法を教え、彼女たちは木を売り家族を養うお金を稼ぐことができました。女の人たちはとても喜びました。ワンガリは人々が自分に自信を持って、強くなれるよう、手助けをしました。",
       "tokens": [
@@ -2281,7 +2309,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 13,
       "sourceText": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari's message spread across Africa. Today, millions of trees have grown from Wangari's seeds.",
       "targetText": "時が過ぎて、種が木になり、新しい木が森に育ち、川の水が再び流れ始めました。ワンガリの教えはアフリカ中に広まり、今日では何百万もの木々がワンガリの種から育ちました。",
       "tokens": [
@@ -2490,7 +2518,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 14,
       "sourceText": "Wangari had worked hard. People all over the world took notice, and gave her a famous prize. It is called the Nobel Peace Prize, and she was the first African woman ever to receive it.",
       "targetText": "ワンガリは一生懸命働きました。世界中の人々が彼女に注目して、彼女に有名な賞を授けました。それは、ノーベル平和賞という賞です。ワンガリは、アフリカの女性で初めてノーベル賞をもらうことができたのです。",
       "tokens": [
@@ -2712,7 +2740,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 15,
       "sourceText": "Wangari died in 2011, but we can think of her every time we see a beautiful tree.",
       "targetText": "ワンガリは、２０１１年に亡くなりました。しかし、美しい木々を見れば、今でも私たちはワンガリのことを思い出すことができます。",
       "tokens": [

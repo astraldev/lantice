@@ -112,8 +112,8 @@
     },
     {
       "index": 2,
-      "sourceText": "Hippo didn't see that Rabbit was there and she accidentally stepped on Rabbit's foot. Rabbit started screaming at Hippo, \"You Hippo! Can't you see that you're stepping on my foot?\"",
-      "targetText": "Flodhest så seg ikke for, så hun var uheldig og tråkket på foten til Kanin. Kanin skrek og begynte å rope til Flodhest: «Hei, Flodhest! Ser du ikke at du tråkker på foten min?»",
+      "sourceText": "Hippo didn't see that Rabbit was there and she accidentally stepped on Rabbit's foot. Rabbit started screaming at Hippo, \"You Hippo!",
+      "targetText": "Flodhest så seg ikke for, så hun var uheldig og tråkket på foten til Kanin. Kanin skrek og begynte å rope til Flodhest: «Hei, Flodhest!",
       "tokens": [
         {
           "index": 0,
@@ -220,48 +220,55 @@
           "index": 24,
           "text": "Flodhest",
           "trailingPunct": "!"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Can't you see that you're stepping on my foot?\"",
+      "targetText": "Ser du ikke at du tråkker på foten min?»",
+      "tokens": [
         {
-          "index": 25,
+          "index": 0,
           "text": "Ser"
         },
         {
-          "index": 26,
+          "index": 1,
           "text": "du"
         },
         {
-          "index": 27,
+          "index": 2,
           "text": "ikke"
         },
         {
-          "index": 28,
+          "index": 3,
           "text": "at"
         },
         {
-          "index": 29,
+          "index": 4,
           "text": "du"
         },
         {
-          "index": 30,
+          "index": 5,
           "text": "tråkker"
         },
         {
-          "index": 31,
+          "index": 6,
           "text": "på"
         },
         {
-          "index": 32,
+          "index": 7,
           "text": "foten"
         },
         {
-          "index": 33,
+          "index": 8,
           "text": "min",
           "trailingPunct": "?»"
         }
       ]
     },
     {
-      "index": 3,
+      "index": 4,
       "sourceText": "Hippo apologised to Rabbit, \"I'm so sorry. I didn't see you. Please forgive me!\" But Rabbit wouldn't listen and he shouted at Hippo, \"You did that on purpose! Someday, you'll see! You're going to pay!\"",
       "targetText": "Flodhest ba om unnskyldning til Kanin: «Jeg er lei meg, vennen min, jeg så deg ikke. Vær så snill å tilgi meg!» Men Kanin ville ikke høre, og han ropte til Flodhest: «Du gjorde det med vilje! En dag kommer du til å få se! Dette kommer til å straffe seg!»",
       "tokens": [
@@ -484,9 +491,9 @@
       ]
     },
     {
-      "index": 4,
-      "sourceText": "Rabbit went to find Fire and said, \"Go, burn Hippo when she comes out of the water to eat grass. She stepped on me!\" Fire answered, \"No problem, Rabbit, my friend. I'll do just what you ask.\"",
-      "targetText": "Da dro Kanin for å finne Ild, og han sa: «Dra og brenn Flodhest når hun kommer ut av vannet for å spise gress. Hun tråkket på meg!» Ild svarte: «Ikke noe problem, Kanin, vennen min. Jeg skal gjøre akkurat det du ba meg om.»",
+      "index": 5,
+      "sourceText": "Rabbit went to find Fire and said, \"Go, burn Hippo when she comes out of the water to eat grass. She stepped on me!\"",
+      "targetText": "Da dro Kanin for å finne Ild, og han sa: «Dra og brenn Flodhest når hun kommer ut av vannet for å spise gress. Hun tråkket på meg!»",
       "tokens": [
         {
           "index": 0,
@@ -604,87 +611,94 @@
           "index": 27,
           "text": "meg",
           "trailingPunct": "!»"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "Fire answered, \"No problem, Rabbit, my friend. I'll do just what you ask.\"",
+      "targetText": "Ild svarte: «Ikke noe problem, Kanin, vennen min. Jeg skal gjøre akkurat det du ba meg om.»",
+      "tokens": [
         {
-          "index": 28,
+          "index": 0,
           "text": "Ild"
         },
         {
-          "index": 29,
+          "index": 1,
           "text": "svarte",
           "trailingPunct": ":"
         },
         {
-          "index": 30,
+          "index": 2,
           "text": "Ikke",
           "leadingPunct": "«"
         },
         {
-          "index": 31,
+          "index": 3,
           "text": "noe"
         },
         {
-          "index": 32,
+          "index": 4,
           "text": "problem",
           "trailingPunct": ","
         },
         {
-          "index": 33,
+          "index": 5,
           "text": "Kanin",
           "trailingPunct": ","
         },
         {
-          "index": 34,
+          "index": 6,
           "text": "vennen"
         },
         {
-          "index": 35,
+          "index": 7,
           "text": "min",
           "trailingPunct": "."
         },
         {
-          "index": 36,
+          "index": 8,
           "text": "Jeg"
         },
         {
-          "index": 37,
+          "index": 9,
           "text": "skal"
         },
         {
-          "index": 38,
+          "index": 10,
           "text": "gjøre"
         },
         {
-          "index": 39,
+          "index": 11,
           "text": "akkurat"
         },
         {
-          "index": 40,
+          "index": 12,
           "text": "det"
         },
         {
-          "index": 41,
+          "index": 13,
           "text": "du"
         },
         {
-          "index": 42,
+          "index": 14,
           "text": "ba"
         },
         {
-          "index": 43,
+          "index": 15,
           "text": "meg"
         },
         {
-          "index": 44,
+          "index": 16,
           "text": "om",
           "trailingPunct": ".»"
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Later, Hippo was eating grass far from the river when, \"Whoosh!\" Fire burst into flame. The flames began to burn Hippo's hair.",
-      "targetText": "Senere spiste Flodhest gress langt fra elvebredden da det plutselig sa «svisj!» Ild ble til flammer. Flammene begynte å brenne håret til Flodhest.",
+      "index": 7,
+      "sourceText": "Later, Hippo was eating grass far from the river when, \"Whoosh!\" Fire burst into flame.",
+      "targetText": "Senere spiste Flodhest gress langt fra elvebredden da det plutselig sa «svisj!» Ild ble til flammer.",
       "tokens": [
         {
           "index": 0,
@@ -752,40 +766,47 @@
           "index": 15,
           "text": "flammer",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "The flames began to burn Hippo's hair.",
+      "targetText": "Flammene begynte å brenne håret til Flodhest.",
+      "tokens": [
         {
-          "index": 16,
+          "index": 0,
           "text": "Flammene"
         },
         {
-          "index": 17,
+          "index": 1,
           "text": "begynte"
         },
         {
-          "index": 18,
+          "index": 2,
           "text": "å"
         },
         {
-          "index": 19,
+          "index": 3,
           "text": "brenne"
         },
         {
-          "index": 20,
+          "index": 4,
           "text": "håret"
         },
         {
-          "index": 21,
+          "index": 5,
           "text": "til"
         },
         {
-          "index": 22,
+          "index": 6,
           "text": "Flodhest",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
+      "index": 9,
       "sourceText": "Hippo started to cry and ran for the water. All her hair was burned off by the fire. Hippo kept crying, \"My hair has burned in the fire! My hair is all gone! My beautiful hair!\"",
       "targetText": "Flodhest begynte å gråte og løp mot vannet. Alt håret hennes brant opp i ilden. Flodhest gråt: «Håret mitt har brent opp i ilden! Du brente alt håret mitt! Håret mitt er borte! Det vakre, vakre håret mitt!»",
       "tokens": [
@@ -953,7 +974,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 10,
       "sourceText": "Rabbit was happy that Hippo's hair was burned. And to this day, for fear of fire, the hippo never goes far from the water.",
       "targetText": "Kanin var glad for at håret til Flodhest brant. Og den dag i dag, av frykt for ilden, går ikke flodhesten langt fra vannet.",
       "tokens": [

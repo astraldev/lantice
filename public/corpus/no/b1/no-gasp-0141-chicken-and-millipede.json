@@ -15,8 +15,8 @@
   "sentences": [
     {
       "index": 0,
-      "sourceText": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
-      "targetText": "Høne og Tusenbein var venner. Men de likte alltid å konkurrere. En dag spilte de fotball for å se hvem som var den beste spilleren.",
+      "sourceText": "Chicken and Millipede were friends. But they were always competing with each other.",
+      "targetText": "Høne og Tusenbein var venner. Men de likte alltid å konkurrere.",
       "tokens": [
         {
           "index": 0,
@@ -63,70 +63,77 @@
           "index": 10,
           "text": "konkurrere",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "sourceText": "One day they decided to play football to see who the best player was.",
+      "targetText": "En dag spilte de fotball for å se hvem som var den beste spilleren.",
+      "tokens": [
         {
-          "index": 11,
+          "index": 0,
           "text": "En"
         },
         {
-          "index": 12,
+          "index": 1,
           "text": "dag"
         },
         {
-          "index": 13,
+          "index": 2,
           "text": "spilte"
         },
         {
-          "index": 14,
+          "index": 3,
           "text": "de"
         },
         {
-          "index": 15,
+          "index": 4,
           "text": "fotball"
         },
         {
-          "index": 16,
+          "index": 5,
           "text": "for"
         },
         {
-          "index": 17,
+          "index": 6,
           "text": "å"
         },
         {
-          "index": 18,
+          "index": 7,
           "text": "se"
         },
         {
-          "index": 19,
+          "index": 8,
           "text": "hvem"
         },
         {
-          "index": 20,
+          "index": 9,
           "text": "som"
         },
         {
-          "index": 21,
+          "index": 10,
           "text": "var"
         },
         {
-          "index": 22,
+          "index": 11,
           "text": "den"
         },
         {
-          "index": 23,
+          "index": 12,
           "text": "beste"
         },
         {
-          "index": 24,
+          "index": 13,
           "text": "spilleren",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 1,
-      "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
-      "targetText": "De dro til fotballbanen og startet kampen. Høne var rask, men Tusenbein var raskere. Høne sparket langt, men Tusenbein sparket lengre. Høne ble surere og surere.",
+      "index": 2,
+      "sourceText": "They went to the football field and started their game. Chicken was fast, but Millipede was faster.",
+      "targetText": "De dro til fotballbanen og startet kampen. Høne var rask, men Tusenbein var raskere.",
       "tokens": [
         {
           "index": 0,
@@ -186,64 +193,71 @@
           "index": 13,
           "text": "raskere",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
+      "targetText": "Høne sparket langt, men Tusenbein sparket lengre. Høne ble surere og surere.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "Høne"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "sparket"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "langt",
           "trailingPunct": ","
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "men"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "Tusenbein"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "sparket"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "lengre",
           "trailingPunct": "."
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "Høne"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "ble"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "surere"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "og"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "surere",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
-      "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken's turn to defend the goal.",
-      "targetText": "De bestemte seg for å ha en straffekonkurranse. Først var Tusenbein keeper. Høne skåret bare ett mål. Så var det Hønes tur til å forsvare målet.",
+      "index": 4,
+      "sourceText": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal.",
+      "targetText": "De bestemte seg for å ha en straffekonkurranse. Først var Tusenbein keeper. Høne skåret bare ett mål.",
       "tokens": [
         {
           "index": 0,
@@ -315,50 +329,57 @@
           "index": 16,
           "text": "mål",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "sourceText": "Then it was the chicken's turn to defend the goal.",
+      "targetText": "Så var det Hønes tur til å forsvare målet.",
+      "tokens": [
         {
-          "index": 17,
+          "index": 0,
           "text": "Så"
         },
         {
-          "index": 18,
+          "index": 1,
           "text": "var"
         },
         {
-          "index": 19,
+          "index": 2,
           "text": "det"
         },
         {
-          "index": 20,
+          "index": 3,
           "text": "Hønes"
         },
         {
-          "index": 21,
+          "index": 4,
           "text": "tur"
         },
         {
-          "index": 22,
+          "index": 5,
           "text": "til"
         },
         {
-          "index": 23,
+          "index": 6,
           "text": "å"
         },
         {
-          "index": 24,
+          "index": 7,
           "text": "forsvare"
         },
         {
-          "index": 25,
+          "index": 8,
           "text": "målet",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals.",
-      "targetText": "Tusenbein sparket ballen og skåret. Tusenbein driblet ballen og skåret. Tusenbein headet ballen og skåret. Fem mål skåret Tusenbein.",
+      "index": 6,
+      "sourceText": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored.",
+      "targetText": "Tusenbein sparket ballen og skåret. Tusenbein driblet ballen og skåret. Tusenbein headet ballen og skåret.",
       "tokens": [
         {
           "index": 0,
@@ -422,28 +443,35 @@
           "index": 14,
           "text": "skåret",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "Millipede scored five goals.",
+      "targetText": "Fem mål skåret Tusenbein.",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "Fem"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "mål"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "skåret"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "Tusenbein",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 4,
+      "index": 8,
       "sourceText": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss.",
       "targetText": "Høne ble sint fordi hun tapte. Hun var en veldig dårlig taper. Tusenbein begynte å le av vennen som lagde så mye oppstyr.",
       "tokens": [
@@ -545,7 +573,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 9,
       "sourceText": "Chicken was so angry that she opened her beak wide and swallowed the millipede.",
       "targetText": "Høne var så sint at hun åpnet nebbet og slukte Tusenbein.",
       "tokens": [
@@ -597,7 +625,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 10,
       "sourceText": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything. Mother Millipede was worried.",
       "targetText": "Da Høne gikk hjemover, møtte hun Mor Tusenbein. «Har du sett barnet mitt?» spurte Mor Tusenbein. Høne sa ikke noe. Mor Tusenbein ble urolig.",
       "tokens": [
@@ -707,7 +735,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "sourceText": "Then Mother Millipede heard a tiny voice. \"Help me mom!\" cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken.",
       "targetText": "Så hørte Mor Tusenbein en svak stemme: «Mamma, hjelp meg!» Mor Tusenbein så seg rundt og lyttet spent. Lyden kom fra inni høna.",
       "tokens": [
@@ -812,9 +840,9 @@
       ]
     },
     {
-      "index": 8,
-      "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.",
-      "targetText": "Mor Tusenbein ropte: «Bruk det trikset du kan, barnet mitt!» Tusenbein kan lage en dårlig lukt og en sånn fæl smak. Høne kjente at hun ble dårlig.",
+      "index": 12,
+      "sourceText": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste.",
+      "targetText": "Mor Tusenbein ropte: «Bruk det trikset du kan, barnet mitt!» Tusenbein kan lage en dårlig lukt og en sånn fæl smak.",
       "tokens": [
         {
           "index": 0,
@@ -904,36 +932,43 @@
           "index": 20,
           "text": "smak",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "Chicken began to feel ill.",
+      "targetText": "Høne kjente at hun ble dårlig.",
+      "tokens": [
         {
-          "index": 21,
+          "index": 0,
           "text": "Høne"
         },
         {
-          "index": 22,
+          "index": 1,
           "text": "kjente"
         },
         {
-          "index": 23,
+          "index": 2,
           "text": "at"
         },
         {
-          "index": 24,
+          "index": 3,
           "text": "hun"
         },
         {
-          "index": 25,
+          "index": 4,
           "text": "ble"
         },
         {
-          "index": 26,
+          "index": 5,
           "text": "dårlig",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 9,
+      "index": 14,
       "sourceText": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!",
       "targetText": "Høne kastet opp. Og svelget og spyttet. Så nøs og hostet hun. Og kastet opp. Tusenbeinet var ufyselig.",
       "tokens": [
@@ -1017,7 +1052,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 15,
       "sourceText": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.",
       "targetText": "Høne hostet til hun kastet opp tusenbeinet som var i magen. Mor Tusenbein og barnet hennes klatret opp i et tre for å gjemme seg.",
       "tokens": [
@@ -1126,7 +1161,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 16,
       "sourceText": "From that time, chickens and millipedes were enemies.",
       "targetText": "Siden den gang har høner og tusenbein vært fiender.",
       "tokens": [

@@ -458,8 +458,8 @@
     },
     {
       "index": 5,
-      "sourceText": "Ana nodded without looking at him. She thought about calling the doctor to let them know about the delay, but her phone indicated a low battery.",
-      "targetText": "Ana asintió sin mirarlo. Pensó en llamar al médico para avisar del retraso, pero el móvil le indicaba batería baja.",
+      "sourceText": "Ana nodded without looking at him.",
+      "targetText": "Ana asintió sin mirarlo.",
       "tokens": [
         {
           "index": 0,
@@ -477,78 +477,85 @@
           "index": 3,
           "text": "mirarlo",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "She thought about calling the doctor to let them know about the delay, but her phone indicated a low battery.",
+      "targetText": "Pensó en llamar al médico para avisar del retraso, pero el móvil le indicaba batería baja.",
+      "tokens": [
         {
-          "index": 4,
+          "index": 0,
           "text": "Pensó"
         },
         {
-          "index": 5,
+          "index": 1,
           "text": "en"
         },
         {
-          "index": 6,
+          "index": 2,
           "text": "llamar"
         },
         {
-          "index": 7,
+          "index": 3,
           "text": "al"
         },
         {
-          "index": 8,
+          "index": 4,
           "text": "médico"
         },
         {
-          "index": 9,
+          "index": 5,
           "text": "para"
         },
         {
-          "index": 10,
+          "index": 6,
           "text": "avisar"
         },
         {
-          "index": 11,
+          "index": 7,
           "text": "del"
         },
         {
-          "index": 12,
+          "index": 8,
           "text": "retraso",
           "trailingPunct": ",",
           "gloss": "delay"
         },
         {
-          "index": 13,
+          "index": 9,
           "text": "pero"
         },
         {
-          "index": 14,
+          "index": 10,
           "text": "el"
         },
         {
-          "index": 15,
+          "index": 11,
           "text": "móvil"
         },
         {
-          "index": 16,
+          "index": 12,
           "text": "le"
         },
         {
-          "index": 17,
+          "index": 13,
           "text": "indicaba"
         },
         {
-          "index": 18,
+          "index": 14,
           "text": "batería"
         },
         {
-          "index": 19,
+          "index": 15,
           "text": "baja",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "A young man with headphones complained loudly that the bank needed more staff, and several people nodded.",
       "targetText": "Un joven con auriculares se quejó en voz alta de que el banco necesitaba más personal, y varias personas asintieron.",
       "tokens": [
@@ -637,7 +644,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 8,
       "sourceText": "Ana was about to leave the line when she heard the elderly lady in front dial a number on her mobile and start speaking quietly.",
       "targetText": "Ana ya iba a salirse de la cola cuando oyó que la señora mayor, que estaba delante, marcó un número en su móvil y empezó a hablar en voz baja.",
       "tokens": [
@@ -768,7 +775,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 9,
       "sourceText": "'Don't worry, dear, I got the money. You don't need to come running,' said the lady with a tired but calm voice.",
       "targetText": "«No te preocupes, hija, ya conseguí el dinero. No hace falta que vengas corriendo», dijo la señora con una voz cansada pero tranquila.",
       "tokens": [
@@ -873,7 +880,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 10,
       "sourceText": "Ana felt a lump in her throat. The lady hung up and Ana, instead of leaving, offered her spot in line.",
       "targetText": "Ana sintió un nudo en la garganta. La señora colgó y Ana, en lugar de salirse, le ofreció su sitio en la cola.",
       "tokens": [

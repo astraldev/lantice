@@ -638,8 +638,8 @@
     },
     {
       "index": 2,
-      "sourceText": "If Magozwe complained or questioned, his uncle beat him. When Magozwe asked if he could go to school, his uncle beat him and said, \"You're too stupid to learn anything.\" After three years of this treatment Magozwe ran away from his uncle. He started living on the street.",
-      "targetText": "マゴズウェが不満や疑問を言うと、おじさんは彼を叩きました。ある時、マゴズウェが学校に行けるか尋ねると、おじさんは彼を殴り「お前は愚か者すぎて何も学べない」と言いました。この仕打ちから3年後、マゴズウェはおじさんの元から逃げ出しました。そして路上で生活を始めたのです。",
+      "sourceText": "If Magozwe complained or questioned, his uncle beat him.",
+      "targetText": "マゴズウェが不満や疑問を言うと、おじさんは彼を叩きました。",
       "tokens": [
         {
           "index": 0,
@@ -702,233 +702,247 @@
           "index": 14,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "When Magozwe asked if he could go to school, his uncle beat him and said, \"You're too stupid to learn anything.\"",
+      "targetText": "ある時、マゴズウェが学校に行けるか尋ねると、おじさんは彼を殴り「お前は愚か者すぎて何も学べない」と言いました。",
+      "tokens": [
         {
-          "index": 15,
+          "index": 0,
           "text": "ある時",
           "trailingPunct": "、"
         },
         {
-          "index": 16,
+          "index": 1,
           "text": "マゴズウェ"
         },
         {
-          "index": 17,
+          "index": 2,
           "text": "が"
         },
         {
-          "index": 18,
+          "index": 3,
           "text": "学校"
         },
         {
-          "index": 19,
+          "index": 4,
           "text": "に"
         },
         {
-          "index": 20,
+          "index": 5,
           "text": "行ける"
         },
         {
-          "index": 21,
+          "index": 6,
           "text": "か"
         },
         {
-          "index": 22,
+          "index": 7,
           "text": "尋ねる"
         },
         {
-          "index": 23,
+          "index": 8,
           "text": "と",
           "trailingPunct": "、"
         },
         {
-          "index": 24,
+          "index": 9,
           "text": "おじさん"
         },
         {
-          "index": 25,
+          "index": 10,
           "text": "は"
         },
         {
-          "index": 26,
+          "index": 11,
           "text": "彼"
         },
         {
-          "index": 27,
+          "index": 12,
           "text": "を"
         },
         {
-          "index": 28,
+          "index": 13,
           "text": "殴"
         },
         {
-          "index": 29,
+          "index": 14,
           "text": "り"
         },
         {
-          "index": 30,
+          "index": 15,
           "text": "お前",
           "leadingPunct": "「"
         },
         {
-          "index": 31,
+          "index": 16,
           "text": "は"
         },
         {
-          "index": 32,
+          "index": 17,
           "text": "愚か者"
         },
         {
-          "index": 33,
+          "index": 18,
           "text": "すぎ"
         },
         {
-          "index": 34,
+          "index": 19,
           "text": "て"
         },
         {
-          "index": 35,
+          "index": 20,
           "text": "何"
         },
         {
-          "index": 36,
+          "index": 21,
           "text": "も"
         },
         {
-          "index": 37,
+          "index": 22,
           "text": "学"
         },
         {
-          "index": 38,
+          "index": 23,
           "text": "べ"
         },
         {
-          "index": 39,
+          "index": 24,
           "text": "ない",
           "trailingPunct": "」"
         },
         {
-          "index": 40,
+          "index": 25,
           "text": "と"
         },
         {
-          "index": 41,
+          "index": 26,
           "text": "言"
         },
         {
-          "index": 42,
+          "index": 27,
           "text": "いま"
         },
         {
-          "index": 43,
+          "index": 28,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "sourceText": "After three years of this treatment Magozwe ran away from his uncle. He started living on the street.",
+      "targetText": "この仕打ちから3年後、マゴズウェはおじさんの元から逃げ出しました。 そして路上で生活を始めたのです。",
+      "tokens": [
         {
-          "index": 44,
+          "index": 0,
           "text": "この"
         },
         {
-          "index": 45,
+          "index": 1,
           "text": "仕打ち"
         },
         {
-          "index": 46,
+          "index": 2,
           "text": "から"
         },
         {
-          "index": 47,
+          "index": 3,
           "text": "3"
         },
         {
-          "index": 48,
+          "index": 4,
           "text": "年後",
           "trailingPunct": "、"
         },
         {
-          "index": 49,
+          "index": 5,
           "text": "マゴズウェ"
         },
         {
-          "index": 50,
+          "index": 6,
           "text": "は"
         },
         {
-          "index": 51,
+          "index": 7,
           "text": "おじさん"
         },
         {
-          "index": 52,
+          "index": 8,
           "text": "の"
         },
         {
-          "index": 53,
+          "index": 9,
           "text": "元"
         },
         {
-          "index": 54,
+          "index": 10,
           "text": "から"
         },
         {
-          "index": 55,
+          "index": 11,
           "text": "逃げ"
         },
         {
-          "index": 56,
+          "index": 12,
           "text": "出"
         },
         {
-          "index": 57,
+          "index": 13,
           "text": "しま"
         },
         {
-          "index": 58,
+          "index": 14,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 59,
+          "index": 15,
           "text": "そして"
         },
         {
-          "index": 60,
+          "index": 16,
           "text": "路上"
         },
         {
-          "index": 61,
+          "index": 17,
           "text": "で"
         },
         {
-          "index": 62,
+          "index": 18,
           "text": "生活"
         },
         {
-          "index": 63,
+          "index": 19,
           "text": "を"
         },
         {
-          "index": 64,
+          "index": 20,
           "text": "始め"
         },
         {
-          "index": 65,
+          "index": 21,
           "text": "た"
         },
         {
-          "index": 66,
+          "index": 22,
           "text": "の"
         },
         {
-          "index": 67,
+          "index": 23,
           "text": "です",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 3,
-      "sourceText": "Street life was difficult and most of the boys struggled daily just to get food. Sometimes they were arrested, sometimes they were beaten. When they were sick, there was no one to help. The group depended on the little money they got from begging, and from selling plastics and other recycling. Life was even more difficult because of fights with rival groups who wanted control of parts of the city.",
-      "targetText": "路上生活は困難で、大多数の少年たちは毎日食べ物を得るだけでもとても苦労していました。彼らは時には逮捕され、時には殴られました。病気になった時、助けてくれる人は誰もいません。彼らは物乞いや、プラスティックや他のリサイクル可能なものを販売して得たわずかなお金に頼っていました。街の地区を支配したいライバルグループとの闘いがあったので、生活はより一層厳しいものでした。",
+      "index": 5,
+      "sourceText": "Street life was difficult and most of the boys struggled daily just to get food. Sometimes they were arrested, sometimes they were beaten.",
+      "targetText": "路上生活は困難で、大多数の少年たちは毎日食べ物を得るだけでもとても苦労していました。 彼らは時には逮捕され、時には殴られました。",
       "tokens": [
         {
           "index": 0,
@@ -1073,263 +1087,284 @@
           "index": 34,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "When they were sick, there was no one to help.",
+      "targetText": "病気になった時、助けてくれる人は誰もいません。",
+      "tokens": [
         {
-          "index": 35,
+          "index": 0,
           "text": "病気"
         },
         {
-          "index": 36,
+          "index": 1,
           "text": "に"
         },
         {
-          "index": 37,
+          "index": 2,
           "text": "なった"
         },
         {
-          "index": 38,
+          "index": 3,
           "text": "時",
           "trailingPunct": "、"
         },
         {
-          "index": 39,
+          "index": 4,
           "text": "助け"
         },
         {
-          "index": 40,
+          "index": 5,
           "text": "て"
         },
         {
-          "index": 41,
+          "index": 6,
           "text": "くれる"
         },
         {
-          "index": 42,
+          "index": 7,
           "text": "人"
         },
         {
-          "index": 43,
+          "index": 8,
           "text": "は"
         },
         {
-          "index": 44,
+          "index": 9,
           "text": "誰"
         },
         {
-          "index": 45,
+          "index": 10,
           "text": "も"
         },
         {
-          "index": 46,
+          "index": 11,
           "text": "いま"
         },
         {
-          "index": 47,
+          "index": 12,
           "text": "せん",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "sourceText": "The group depended on the little money they got from begging, and from selling plastics and other recycling.",
+      "targetText": "彼らは物乞いや、プラスティックや他のリサイクル可能なものを販売して得たわずかなお金に頼っていました。",
+      "tokens": [
         {
-          "index": 48,
+          "index": 0,
           "text": "彼ら"
         },
         {
-          "index": 49,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 50,
+          "index": 2,
           "text": "物乞い"
         },
         {
-          "index": 51,
+          "index": 3,
           "text": "や",
           "trailingPunct": "、"
         },
         {
-          "index": 52,
+          "index": 4,
           "text": "プラスティック"
         },
         {
-          "index": 53,
+          "index": 5,
           "text": "や"
         },
         {
-          "index": 54,
+          "index": 6,
           "text": "他の"
         },
         {
-          "index": 55,
+          "index": 7,
           "text": "リサイクル"
         },
         {
-          "index": 56,
+          "index": 8,
           "text": "可能"
         },
         {
-          "index": 57,
+          "index": 9,
           "text": "な"
         },
         {
-          "index": 58,
+          "index": 10,
           "text": "もの"
         },
         {
-          "index": 59,
+          "index": 11,
           "text": "を"
         },
         {
-          "index": 60,
+          "index": 12,
           "text": "販売"
         },
         {
-          "index": 61,
+          "index": 13,
           "text": "し"
         },
         {
-          "index": 62,
+          "index": 14,
           "text": "て"
         },
         {
-          "index": 63,
+          "index": 15,
           "text": "得"
         },
         {
-          "index": 64,
+          "index": 16,
           "text": "た"
         },
         {
-          "index": 65,
+          "index": 17,
           "text": "わずか"
         },
         {
-          "index": 66,
+          "index": 18,
           "text": "な"
         },
         {
-          "index": 67,
+          "index": 19,
           "text": "お金"
         },
         {
-          "index": 68,
+          "index": 20,
           "text": "に"
         },
         {
-          "index": 69,
+          "index": 21,
           "text": "頼"
         },
         {
-          "index": 70,
+          "index": 22,
           "text": "って"
         },
         {
-          "index": 71,
+          "index": 23,
           "text": "いま"
         },
         {
-          "index": 72,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 73,
-          "text": "街"
-        },
-        {
-          "index": 74,
-          "text": "の"
-        },
-        {
-          "index": 75,
-          "text": "地区"
-        },
-        {
-          "index": 76,
-          "text": "を"
-        },
-        {
-          "index": 77,
-          "text": "支配"
-        },
-        {
-          "index": 78,
-          "text": "した"
-        },
-        {
-          "index": 79,
-          "text": "い"
-        },
-        {
-          "index": 80,
-          "text": "ライバル"
-        },
-        {
-          "index": 81,
-          "text": "グループ"
-        },
-        {
-          "index": 82,
-          "text": "と"
-        },
-        {
-          "index": 83,
-          "text": "の"
-        },
-        {
-          "index": 84,
-          "text": "闘い"
-        },
-        {
-          "index": 85,
-          "text": "が"
-        },
-        {
-          "index": 86,
-          "text": "あった"
-        },
-        {
-          "index": 87,
-          "text": "ので",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 88,
-          "text": "生活"
-        },
-        {
-          "index": 89,
-          "text": "は"
-        },
-        {
-          "index": 90,
-          "text": "より"
-        },
-        {
-          "index": 91,
-          "text": "一層"
-        },
-        {
-          "index": 92,
-          "text": "厳しい"
-        },
-        {
-          "index": 93,
-          "text": "もの"
-        },
-        {
-          "index": 94,
-          "text": "で"
-        },
-        {
-          "index": 95,
+          "index": 24,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 4,
-      "sourceText": "One day while Magozwe was looking through the dustbins, he found an old tattered storybook. He cleaned the dirt from it and put it in his sack. Every day after that he would take out the book and look at the pictures. He did not know how to read the words.",
-      "targetText": "ある日、マゴズウェがごみ箱を漁っていると、古いボロボロの物語本を見つけました。本の汚れを綺麗にし、袋の中に入れました。それから毎日、彼はその本を取り出し、絵を眺めました。彼は文字の読み方を知らなかったのです。",
+      "index": 8,
+      "sourceText": "Life was even more difficult because of fights with rival groups who wanted control of parts of the city.",
+      "targetText": "街の地区を支配したいライバルグループとの闘いがあったので、生活はより一層厳しいものでした。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "街"
+        },
+        {
+          "index": 1,
+          "text": "の"
+        },
+        {
+          "index": 2,
+          "text": "地区"
+        },
+        {
+          "index": 3,
+          "text": "を"
+        },
+        {
+          "index": 4,
+          "text": "支配"
+        },
+        {
+          "index": 5,
+          "text": "した"
+        },
+        {
+          "index": 6,
+          "text": "い"
+        },
+        {
+          "index": 7,
+          "text": "ライバル"
+        },
+        {
+          "index": 8,
+          "text": "グループ"
+        },
+        {
+          "index": 9,
+          "text": "と"
+        },
+        {
+          "index": 10,
+          "text": "の"
+        },
+        {
+          "index": 11,
+          "text": "闘い"
+        },
+        {
+          "index": 12,
+          "text": "が"
+        },
+        {
+          "index": 13,
+          "text": "あった"
+        },
+        {
+          "index": 14,
+          "text": "ので",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 15,
+          "text": "生活"
+        },
+        {
+          "index": 16,
+          "text": "は"
+        },
+        {
+          "index": 17,
+          "text": "より"
+        },
+        {
+          "index": 18,
+          "text": "一層"
+        },
+        {
+          "index": 19,
+          "text": "厳しい"
+        },
+        {
+          "index": 20,
+          "text": "もの"
+        },
+        {
+          "index": 21,
+          "text": "で"
+        },
+        {
+          "index": 22,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "One day while Magozwe was looking through the dustbins, he found an old tattered storybook.",
+      "targetText": "ある日、マゴズウェがごみ箱を漁っていると、古いボロボロの物語本を見つけました。",
       "tokens": [
         {
           "index": 0,
@@ -1413,167 +1448,181 @@
           "index": 19,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "sourceText": "He cleaned the dirt from it and put it in his sack. Every day after that he would take out the book and look at the pictures.",
+      "targetText": "本の汚れを綺麗にし、袋の中に入れました。 それから毎日、彼はその本を取り出し、絵を眺めました。",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "本"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "の"
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "汚れ"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "を"
         },
         {
-          "index": 24,
+          "index": 4,
           "text": "綺麗"
         },
         {
-          "index": 25,
+          "index": 5,
           "text": "にし",
           "trailingPunct": "、"
         },
         {
-          "index": 26,
+          "index": 6,
           "text": "袋"
         },
         {
-          "index": 27,
+          "index": 7,
           "text": "の"
         },
         {
-          "index": 28,
+          "index": 8,
           "text": "中"
         },
         {
-          "index": 29,
+          "index": 9,
           "text": "に"
         },
         {
-          "index": 30,
+          "index": 10,
           "text": "入れ"
         },
         {
-          "index": 31,
+          "index": 11,
           "text": "ま"
         },
         {
-          "index": 32,
+          "index": 12,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 33,
+          "index": 13,
           "text": "それから"
         },
         {
-          "index": 34,
+          "index": 14,
           "text": "毎日",
           "trailingPunct": "、"
         },
         {
-          "index": 35,
+          "index": 15,
           "text": "彼"
         },
         {
-          "index": 36,
+          "index": 16,
           "text": "は"
         },
         {
-          "index": 37,
+          "index": 17,
           "text": "その"
         },
         {
-          "index": 38,
+          "index": 18,
           "text": "本"
         },
         {
-          "index": 39,
+          "index": 19,
           "text": "を"
         },
         {
-          "index": 40,
+          "index": 20,
           "text": "取り出し",
           "trailingPunct": "、"
         },
         {
-          "index": 41,
+          "index": 21,
           "text": "絵"
         },
         {
-          "index": 42,
+          "index": 22,
           "text": "を"
         },
         {
-          "index": 43,
+          "index": 23,
           "text": "眺め"
         },
         {
-          "index": 44,
+          "index": 24,
           "text": "ま"
         },
         {
-          "index": 45,
+          "index": 25,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "sourceText": "He did not know how to read the words.",
+      "targetText": "彼は文字の読み方を知らなかったのです。",
+      "tokens": [
         {
-          "index": 46,
+          "index": 0,
           "text": "彼"
         },
         {
-          "index": 47,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 48,
+          "index": 2,
           "text": "文字"
         },
         {
-          "index": 49,
+          "index": 3,
           "text": "の"
         },
         {
-          "index": 50,
+          "index": 4,
           "text": "読み方"
         },
         {
-          "index": 51,
+          "index": 5,
           "text": "を"
         },
         {
-          "index": 52,
+          "index": 6,
           "text": "知"
         },
         {
-          "index": 53,
+          "index": 7,
           "text": "ら"
         },
         {
-          "index": 54,
+          "index": 8,
           "text": "なかった"
         },
         {
-          "index": 55,
+          "index": 9,
           "text": "の"
         },
         {
-          "index": 56,
+          "index": 10,
           "text": "です",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 5,
-      "sourceText": "The pictures told the story of a boy who grew up to be a pilot. Magozwe would daydream of being a pilot. Sometimes, he imagined that he was the boy in the story.",
-      "targetText": "その本の絵には、大人になってパイロットになる少年の物語が描かれていました。マゴズウェはパイロットになる空想にふけりました。時々、彼はその物語の少年自身だと想像したのでした。",
+      "index": 12,
+      "sourceText": "The pictures told the story of a boy who grew up to be a pilot. Magozwe would daydream of being a pilot.",
+      "targetText": "その本の絵には、大人になってパイロットになる少年の物語が描かれていました。 マゴズウェはパイロットになる空想にふけりました。",
       "tokens": [
         {
           "index": 0,
@@ -1713,71 +1762,78 @@
           "index": 33,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "sourceText": "Sometimes, he imagined that he was the boy in the story.",
+      "targetText": "時々、彼はその物語の少年自身だと想像したのでした。",
+      "tokens": [
         {
-          "index": 34,
+          "index": 0,
           "text": "時々",
           "trailingPunct": "、"
         },
         {
-          "index": 35,
+          "index": 1,
           "text": "彼"
         },
         {
-          "index": 36,
+          "index": 2,
           "text": "は"
         },
         {
-          "index": 37,
+          "index": 3,
           "text": "その"
         },
         {
-          "index": 38,
+          "index": 4,
           "text": "物語"
         },
         {
-          "index": 39,
+          "index": 5,
           "text": "の"
         },
         {
-          "index": 40,
+          "index": 6,
           "text": "少年"
         },
         {
-          "index": 41,
+          "index": 7,
           "text": "自身"
         },
         {
-          "index": 42,
+          "index": 8,
           "text": "だ"
         },
         {
-          "index": 43,
+          "index": 9,
           "text": "と"
         },
         {
-          "index": 44,
+          "index": 10,
           "text": "想像"
         },
         {
-          "index": 45,
+          "index": 11,
           "text": "した"
         },
         {
-          "index": 46,
+          "index": 12,
           "text": "ので"
         },
         {
-          "index": 47,
+          "index": 13,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 6,
-      "sourceText": "It was cold and Magozwe was standing on the road begging. A man walked up to him. \"Hello, I'm Thomas. I work near here, at a place where you can get something to eat,\" said the man. He pointed to a yellow house with a blue roof. \"I hope you will go there to get some food?\" he asked. Magozwe looked at the man, and then at the house. \"Maybe,\" he said, and walked away.",
-      "targetText": "寒さの中、マゴズウェは道に立ち、物乞いをしていました。とある男性が彼のところに歩み寄ってきました。男は「はじめまして、私はトーマスと申します。私はこの近く、あなたが何か食べ物を貰えるところで働いています」と言いました。彼は青い屋根の黄色い家を指さしました。「良ければ、あちらに行って何か食べませんか？」と尋ねました。マゴズウェは男を見、そして家を見ました。そして「そうだなあ」と言い、立ち去りました。",
+      "index": 14,
+      "sourceText": "It was cold and Magozwe was standing on the road begging. A man walked up to him. \"Hello, I'm Thomas.",
+      "targetText": "寒さの中、マゴズウェは道に立ち、物乞いをしていました。 とある男性が彼のところに歩み寄ってきました。 男は「はじめまして、私はトーマスと申します。",
       "tokens": [
         {
           "index": 0,
@@ -1937,323 +1993,337 @@
           "index": 37,
           "text": "ます",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "sourceText": "I work near here, at a place where you can get something to eat,\" said the man. He pointed to a yellow house with a blue roof.",
+      "targetText": "私はこの近く、あなたが何か食べ物を貰えるところで働いています」と言いました。 彼は青い屋根の黄色い家を指さしました。",
+      "tokens": [
         {
-          "index": 38,
+          "index": 0,
           "text": "私"
         },
         {
-          "index": 39,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 40,
+          "index": 2,
           "text": "この"
         },
         {
-          "index": 41,
+          "index": 3,
           "text": "近く",
           "trailingPunct": "、"
         },
         {
-          "index": 42,
+          "index": 4,
           "text": "あなた"
         },
         {
-          "index": 43,
+          "index": 5,
           "text": "が"
         },
         {
-          "index": 44,
+          "index": 6,
           "text": "何"
         },
         {
-          "index": 45,
+          "index": 7,
           "text": "か"
         },
         {
-          "index": 46,
+          "index": 8,
           "text": "食べ物"
         },
         {
-          "index": 47,
+          "index": 9,
           "text": "を"
         },
         {
-          "index": 48,
+          "index": 10,
           "text": "貰える"
         },
         {
-          "index": 49,
+          "index": 11,
           "text": "ところで"
         },
         {
-          "index": 50,
+          "index": 12,
           "text": "働"
         },
         {
-          "index": 51,
+          "index": 13,
           "text": "い"
         },
         {
-          "index": 52,
+          "index": 14,
           "text": "てい"
         },
         {
-          "index": 53,
+          "index": 15,
           "text": "ます",
           "trailingPunct": "」"
         },
         {
-          "index": 54,
+          "index": 16,
           "text": "と"
         },
         {
-          "index": 55,
+          "index": 17,
           "text": "言"
         },
         {
-          "index": 56,
+          "index": 18,
           "text": "いま"
         },
         {
-          "index": 57,
+          "index": 19,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 58,
+          "index": 20,
           "text": "彼"
         },
         {
-          "index": 59,
+          "index": 21,
           "text": "は"
         },
         {
-          "index": 60,
+          "index": 22,
           "text": "青い"
         },
         {
-          "index": 61,
+          "index": 23,
           "text": "屋根"
         },
         {
-          "index": 62,
+          "index": 24,
           "text": "の"
         },
         {
-          "index": 63,
+          "index": 25,
           "text": "黄色い"
         },
         {
-          "index": 64,
+          "index": 26,
           "text": "家"
         },
         {
-          "index": 65,
+          "index": 27,
           "text": "を"
         },
         {
-          "index": 66,
+          "index": 28,
           "text": "指"
         },
         {
-          "index": 67,
+          "index": 29,
           "text": "さ"
         },
         {
-          "index": 68,
+          "index": 30,
           "text": "しま"
         },
         {
-          "index": 69,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 70,
-          "text": "良",
-          "leadingPunct": "「"
-        },
-        {
-          "index": 71,
-          "text": "け"
-        },
-        {
-          "index": 72,
-          "text": "れ"
-        },
-        {
-          "index": 73,
-          "text": "ば",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 74,
-          "text": "あちら"
-        },
-        {
-          "index": 75,
-          "text": "に"
-        },
-        {
-          "index": 76,
-          "text": "行"
-        },
-        {
-          "index": 77,
-          "text": "って"
-        },
-        {
-          "index": 78,
-          "text": "何"
-        },
-        {
-          "index": 79,
-          "text": "か"
-        },
-        {
-          "index": 80,
-          "text": "食"
-        },
-        {
-          "index": 81,
-          "text": "べ"
-        },
-        {
-          "index": 82,
-          "text": "ま"
-        },
-        {
-          "index": 83,
-          "text": "せん"
-        },
-        {
-          "index": 84,
-          "text": "か",
-          "trailingPunct": "？」"
-        },
-        {
-          "index": 85,
-          "text": "と"
-        },
-        {
-          "index": 86,
-          "text": "尋"
-        },
-        {
-          "index": 87,
-          "text": "ね"
-        },
-        {
-          "index": 88,
-          "text": "ま"
-        },
-        {
-          "index": 89,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 90,
-          "text": "マゴズウェ"
-        },
-        {
-          "index": 91,
-          "text": "は"
-        },
-        {
-          "index": 92,
-          "text": "男"
-        },
-        {
-          "index": 93,
-          "text": "を"
-        },
-        {
-          "index": 94,
-          "text": "見",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 95,
-          "text": "そして"
-        },
-        {
-          "index": 96,
-          "text": "家"
-        },
-        {
-          "index": 97,
-          "text": "を"
-        },
-        {
-          "index": 98,
-          "text": "見"
-        },
-        {
-          "index": 99,
-          "text": "ま"
-        },
-        {
-          "index": 100,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 101,
-          "text": "そして"
-        },
-        {
-          "index": 102,
-          "text": "そうだ",
-          "leadingPunct": "「"
-        },
-        {
-          "index": 103,
-          "text": "なあ",
-          "trailingPunct": "」"
-        },
-        {
-          "index": 104,
-          "text": "と"
-        },
-        {
-          "index": 105,
-          "text": "言"
-        },
-        {
-          "index": 106,
-          "text": "い",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 107,
-          "text": "立ち"
-        },
-        {
-          "index": 108,
-          "text": "去"
-        },
-        {
-          "index": 109,
-          "text": "り"
-        },
-        {
-          "index": 110,
-          "text": "ま"
-        },
-        {
-          "index": 111,
+          "index": 31,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Over the months that followed, the homeless boys got used to seeing Thomas around. He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people's lives. He was serious and patient, never rude or disrespectful. Some of the boys started going to the yellow and blue house to get food at midday.",
-      "targetText": "数か月もすると、ホームレスの少年たちはトーマスのそばにいることに慣れてきました。トーマスは人々、とりわけ路上で生活する人々と話をするのが好きでした。トーマスは人々の人生を聴いていました。彼は真剣で、そして我慢強く、決して無礼な態度や人を尊重しないような態度を取りませんでした。少年のうち何人かは、青い屋根の黄色い家へ、お昼にご飯を貰いに行きだしました。",
+      "index": 16,
+      "sourceText": "\"I hope you will go there to get some food?\" he asked. Magozwe looked at the man, and then at the house. \"Maybe,\" he said, and walked away.",
+      "targetText": "「良ければ、あちらに行って何か食べませんか？」 と尋ねました。 マゴズウェは男を見、そして家を見ました。 そして「そうだなあ」と言い、立ち去りました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "良",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 1,
+          "text": "け"
+        },
+        {
+          "index": 2,
+          "text": "れ"
+        },
+        {
+          "index": 3,
+          "text": "ば",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 4,
+          "text": "あちら"
+        },
+        {
+          "index": 5,
+          "text": "に"
+        },
+        {
+          "index": 6,
+          "text": "行"
+        },
+        {
+          "index": 7,
+          "text": "って"
+        },
+        {
+          "index": 8,
+          "text": "何"
+        },
+        {
+          "index": 9,
+          "text": "か"
+        },
+        {
+          "index": 10,
+          "text": "食"
+        },
+        {
+          "index": 11,
+          "text": "べ"
+        },
+        {
+          "index": 12,
+          "text": "ま"
+        },
+        {
+          "index": 13,
+          "text": "せん"
+        },
+        {
+          "index": 14,
+          "text": "か",
+          "trailingPunct": "？」"
+        },
+        {
+          "index": 15,
+          "text": "と"
+        },
+        {
+          "index": 16,
+          "text": "尋"
+        },
+        {
+          "index": 17,
+          "text": "ね"
+        },
+        {
+          "index": 18,
+          "text": "ま"
+        },
+        {
+          "index": 19,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 20,
+          "text": "マゴズウェ"
+        },
+        {
+          "index": 21,
+          "text": "は"
+        },
+        {
+          "index": 22,
+          "text": "男"
+        },
+        {
+          "index": 23,
+          "text": "を"
+        },
+        {
+          "index": 24,
+          "text": "見",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 25,
+          "text": "そして"
+        },
+        {
+          "index": 26,
+          "text": "家"
+        },
+        {
+          "index": 27,
+          "text": "を"
+        },
+        {
+          "index": 28,
+          "text": "見"
+        },
+        {
+          "index": 29,
+          "text": "ま"
+        },
+        {
+          "index": 30,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 31,
+          "text": "そして"
+        },
+        {
+          "index": 32,
+          "text": "そうだ",
+          "leadingPunct": "「"
+        },
+        {
+          "index": 33,
+          "text": "なあ",
+          "trailingPunct": "」"
+        },
+        {
+          "index": 34,
+          "text": "と"
+        },
+        {
+          "index": 35,
+          "text": "言"
+        },
+        {
+          "index": 36,
+          "text": "い",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 37,
+          "text": "立ち"
+        },
+        {
+          "index": 38,
+          "text": "去"
+        },
+        {
+          "index": 39,
+          "text": "り"
+        },
+        {
+          "index": 40,
+          "text": "ま"
+        },
+        {
+          "index": 41,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "sourceText": "Over the months that followed, the homeless boys got used to seeing Thomas around.",
+      "targetText": "数か月もすると、ホームレスの少年たちはトーマスのそばにいることに慣れてきました。",
       "tokens": [
         {
           "index": 0,
@@ -2344,328 +2414,342 @@
           "index": 21,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "sourceText": "He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people's lives.",
+      "targetText": "トーマスは人々、とりわけ路上で生活する人々と話をするのが好きでした。 トーマスは人々の人生を聴いていました。",
+      "tokens": [
         {
-          "index": 22,
+          "index": 0,
           "text": "トーマス"
         },
         {
-          "index": 23,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 24,
+          "index": 2,
           "text": "人々",
           "trailingPunct": "、"
         },
         {
-          "index": 25,
+          "index": 3,
           "text": "とりわけ"
         },
         {
-          "index": 26,
+          "index": 4,
           "text": "路上"
         },
         {
-          "index": 27,
+          "index": 5,
           "text": "で"
         },
         {
-          "index": 28,
+          "index": 6,
           "text": "生活"
         },
         {
-          "index": 29,
+          "index": 7,
           "text": "する"
         },
         {
-          "index": 30,
+          "index": 8,
           "text": "人々"
         },
         {
-          "index": 31,
+          "index": 9,
           "text": "と"
         },
         {
-          "index": 32,
+          "index": 10,
           "text": "話"
         },
         {
-          "index": 33,
+          "index": 11,
           "text": "を"
         },
         {
-          "index": 34,
+          "index": 12,
           "text": "する"
         },
         {
-          "index": 35,
+          "index": 13,
           "text": "の"
         },
         {
-          "index": 36,
+          "index": 14,
           "text": "が"
         },
         {
-          "index": 37,
+          "index": 15,
           "text": "好き"
         },
         {
-          "index": 38,
+          "index": 16,
           "text": "で"
         },
         {
-          "index": 39,
+          "index": 17,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 40,
+          "index": 18,
           "text": "トーマス"
         },
         {
-          "index": 41,
+          "index": 19,
           "text": "は"
         },
         {
-          "index": 42,
+          "index": 20,
           "text": "人々"
         },
         {
-          "index": 43,
+          "index": 21,
           "text": "の"
         },
         {
-          "index": 44,
+          "index": 22,
           "text": "人生"
         },
         {
-          "index": 45,
+          "index": 23,
           "text": "を"
         },
         {
-          "index": 46,
+          "index": 24,
           "text": "聴"
         },
         {
-          "index": 47,
+          "index": 25,
           "text": "い"
         },
         {
-          "index": 48,
+          "index": 26,
           "text": "てい"
         },
         {
-          "index": 49,
+          "index": 27,
           "text": "ま"
         },
         {
-          "index": 50,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 51,
-          "text": "彼"
-        },
-        {
-          "index": 52,
-          "text": "は"
-        },
-        {
-          "index": 53,
-          "text": "真剣"
-        },
-        {
-          "index": 54,
-          "text": "で",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 55,
-          "text": "そして"
-        },
-        {
-          "index": 56,
-          "text": "我慢"
-        },
-        {
-          "index": 57,
-          "text": "強"
-        },
-        {
-          "index": 58,
-          "text": "く",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 59,
-          "text": "決して"
-        },
-        {
-          "index": 60,
-          "text": "無礼"
-        },
-        {
-          "index": 61,
-          "text": "な"
-        },
-        {
-          "index": 62,
-          "text": "態度"
-        },
-        {
-          "index": 63,
-          "text": "や"
-        },
-        {
-          "index": 64,
-          "text": "人"
-        },
-        {
-          "index": 65,
-          "text": "を"
-        },
-        {
-          "index": 66,
-          "text": "尊重"
-        },
-        {
-          "index": 67,
-          "text": "しない"
-        },
-        {
-          "index": 68,
-          "text": "よう"
-        },
-        {
-          "index": 69,
-          "text": "な"
-        },
-        {
-          "index": 70,
-          "text": "態度"
-        },
-        {
-          "index": 71,
-          "text": "を"
-        },
-        {
-          "index": 72,
-          "text": "取り"
-        },
-        {
-          "index": 73,
-          "text": "ま"
-        },
-        {
-          "index": 74,
-          "text": "せん"
-        },
-        {
-          "index": 75,
-          "text": "で"
-        },
-        {
-          "index": 76,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 77,
-          "text": "少年"
-        },
-        {
-          "index": 78,
-          "text": "の"
-        },
-        {
-          "index": 79,
-          "text": "うち"
-        },
-        {
-          "index": 80,
-          "text": "何人"
-        },
-        {
-          "index": 81,
-          "text": "か"
-        },
-        {
-          "index": 82,
-          "text": "は",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 83,
-          "text": "青い"
-        },
-        {
-          "index": 84,
-          "text": "屋根"
-        },
-        {
-          "index": 85,
-          "text": "の"
-        },
-        {
-          "index": 86,
-          "text": "黄色い"
-        },
-        {
-          "index": 87,
-          "text": "家"
-        },
-        {
-          "index": 88,
-          "text": "へ",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 89,
-          "text": "お昼"
-        },
-        {
-          "index": 90,
-          "text": "に"
-        },
-        {
-          "index": 91,
-          "text": "ご飯"
-        },
-        {
-          "index": 92,
-          "text": "を"
-        },
-        {
-          "index": 93,
-          "text": "貰い"
-        },
-        {
-          "index": 94,
-          "text": "に"
-        },
-        {
-          "index": 95,
-          "text": "行き"
-        },
-        {
-          "index": 96,
-          "text": "だ"
-        },
-        {
-          "index": 97,
-          "text": "しま"
-        },
-        {
-          "index": 98,
+          "index": 28,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 8,
+      "index": 19,
+      "sourceText": "He was serious and patient, never rude or disrespectful. Some of the boys started going to the yellow and blue house to get food at midday.",
+      "targetText": "彼は真剣で、そして我慢強く、決して無礼な態度や人を尊重しないような態度を取りませんでした。 少年のうち何人かは、青い屋根の黄色い家へ、お昼にご飯を貰いに行きだしました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "彼"
+        },
+        {
+          "index": 1,
+          "text": "は"
+        },
+        {
+          "index": 2,
+          "text": "真剣"
+        },
+        {
+          "index": 3,
+          "text": "で",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 4,
+          "text": "そして"
+        },
+        {
+          "index": 5,
+          "text": "我慢"
+        },
+        {
+          "index": 6,
+          "text": "強"
+        },
+        {
+          "index": 7,
+          "text": "く",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 8,
+          "text": "決して"
+        },
+        {
+          "index": 9,
+          "text": "無礼"
+        },
+        {
+          "index": 10,
+          "text": "な"
+        },
+        {
+          "index": 11,
+          "text": "態度"
+        },
+        {
+          "index": 12,
+          "text": "や"
+        },
+        {
+          "index": 13,
+          "text": "人"
+        },
+        {
+          "index": 14,
+          "text": "を"
+        },
+        {
+          "index": 15,
+          "text": "尊重"
+        },
+        {
+          "index": 16,
+          "text": "しない"
+        },
+        {
+          "index": 17,
+          "text": "よう"
+        },
+        {
+          "index": 18,
+          "text": "な"
+        },
+        {
+          "index": 19,
+          "text": "態度"
+        },
+        {
+          "index": 20,
+          "text": "を"
+        },
+        {
+          "index": 21,
+          "text": "取り"
+        },
+        {
+          "index": 22,
+          "text": "ま"
+        },
+        {
+          "index": 23,
+          "text": "せん"
+        },
+        {
+          "index": 24,
+          "text": "で"
+        },
+        {
+          "index": 25,
+          "text": "した",
+          "trailingPunct": "。"
+        },
+        {
+          "index": 26,
+          "text": "少年"
+        },
+        {
+          "index": 27,
+          "text": "の"
+        },
+        {
+          "index": 28,
+          "text": "うち"
+        },
+        {
+          "index": 29,
+          "text": "何人"
+        },
+        {
+          "index": 30,
+          "text": "か"
+        },
+        {
+          "index": 31,
+          "text": "は",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 32,
+          "text": "青い"
+        },
+        {
+          "index": 33,
+          "text": "屋根"
+        },
+        {
+          "index": 34,
+          "text": "の"
+        },
+        {
+          "index": 35,
+          "text": "黄色い"
+        },
+        {
+          "index": 36,
+          "text": "家"
+        },
+        {
+          "index": 37,
+          "text": "へ",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 38,
+          "text": "お昼"
+        },
+        {
+          "index": 39,
+          "text": "に"
+        },
+        {
+          "index": 40,
+          "text": "ご飯"
+        },
+        {
+          "index": 41,
+          "text": "を"
+        },
+        {
+          "index": 42,
+          "text": "貰い"
+        },
+        {
+          "index": 43,
+          "text": "に"
+        },
+        {
+          "index": 44,
+          "text": "行き"
+        },
+        {
+          "index": 45,
+          "text": "だ"
+        },
+        {
+          "index": 46,
+          "text": "しま"
+        },
+        {
+          "index": 47,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 20,
       "sourceText": "Magozwe was sitting on the pavement looking at his picture book when Thomas sat down next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a pilot,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"I don't know, I can't read,\" said Magozwe quietly.",
       "targetText": "トーマスがマゴズウェの隣に座ったとき、彼は舗道に座り、絵本を見ていました。トーマスは「何のお話ですか？」と聞きました。「パイロットになった少年のお話だよ」とマゴズウェは答えました。「その少年の名前はなんと言うのですか？」トーマスは聞きました。「分からないよ。僕は読めないんだ」マゴズウェは静かに言いました。",
       "tokens": [
@@ -3004,9 +3088,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "When they met, Magozwe began to tell his own story to Thomas. It was the story of his uncle and why he ran away. Thomas didn't talk a lot, and he didn't tell Magozwe what to do, but he always listened carefully. Sometimes they would talk while they ate at the house with the blue roof.",
-      "targetText": "マゴズウェとトーマスが会っているとき、マゴズウェはトーマスに、自分の人生を語り始めました。おじさんと、なぜ自分は逃げ出したのかというお話でした。トーマスは多くを語らず、マゴズウェに何をすべきかも言わず、いつも注意深く話を聴いていました。時々、青い屋根の家で食事をしながら、彼らは話をしました。",
+      "index": 21,
+      "sourceText": "When they met, Magozwe began to tell his own story to Thomas. It was the story of his uncle and why he ran away.",
+      "targetText": "マゴズウェとトーマスが会っているとき、マゴズウェはトーマスに、自分の人生を語り始めました。 おじさんと、なぜ自分は逃げ出したのかというお話でした。",
       "tokens": [
         {
           "index": 0,
@@ -3148,193 +3232,207 @@
           "index": 33,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "sourceText": "Thomas didn't talk a lot, and he didn't tell Magozwe what to do, but he always listened carefully.",
+      "targetText": "トーマスは多くを語らず、マゴズウェに何をすべきかも言わず、いつも注意深く話を聴いていました。",
+      "tokens": [
         {
-          "index": 34,
+          "index": 0,
           "text": "トーマス"
         },
         {
-          "index": 35,
+          "index": 1,
           "text": "は"
         },
         {
-          "index": 36,
+          "index": 2,
           "text": "多く"
         },
         {
-          "index": 37,
+          "index": 3,
           "text": "を"
         },
         {
-          "index": 38,
+          "index": 4,
           "text": "語"
         },
         {
-          "index": 39,
+          "index": 5,
           "text": "ら"
         },
         {
-          "index": 40,
+          "index": 6,
           "text": "ず",
           "trailingPunct": "、"
         },
         {
-          "index": 41,
+          "index": 7,
           "text": "マゴズウェ"
         },
         {
-          "index": 42,
+          "index": 8,
           "text": "に"
         },
         {
-          "index": 43,
+          "index": 9,
           "text": "何"
         },
         {
-          "index": 44,
+          "index": 10,
           "text": "を"
         },
         {
-          "index": 45,
+          "index": 11,
           "text": "すべ"
         },
         {
-          "index": 46,
+          "index": 12,
           "text": "き"
         },
         {
-          "index": 47,
+          "index": 13,
           "text": "かも"
         },
         {
-          "index": 48,
+          "index": 14,
           "text": "言"
         },
         {
-          "index": 49,
+          "index": 15,
           "text": "わ"
         },
         {
-          "index": 50,
+          "index": 16,
           "text": "ず",
           "trailingPunct": "、"
         },
         {
-          "index": 51,
+          "index": 17,
           "text": "いつも"
         },
         {
-          "index": 52,
+          "index": 18,
           "text": "注意"
         },
         {
-          "index": 53,
+          "index": 19,
           "text": "深"
         },
         {
-          "index": 54,
+          "index": 20,
           "text": "く"
         },
         {
-          "index": 55,
+          "index": 21,
           "text": "話"
         },
         {
-          "index": 56,
+          "index": 22,
           "text": "を"
         },
         {
-          "index": 57,
+          "index": 23,
           "text": "聴"
         },
         {
-          "index": 58,
+          "index": 24,
           "text": "い"
         },
         {
-          "index": 59,
+          "index": 25,
           "text": "てい"
         },
         {
-          "index": 60,
+          "index": 26,
           "text": "ま"
         },
         {
-          "index": 61,
-          "text": "した",
-          "trailingPunct": "。"
-        },
-        {
-          "index": 62,
-          "text": "時々",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 63,
-          "text": "青い"
-        },
-        {
-          "index": 64,
-          "text": "屋根"
-        },
-        {
-          "index": 65,
-          "text": "の"
-        },
-        {
-          "index": 66,
-          "text": "家"
-        },
-        {
-          "index": 67,
-          "text": "で"
-        },
-        {
-          "index": 68,
-          "text": "食事"
-        },
-        {
-          "index": 69,
-          "text": "を"
-        },
-        {
-          "index": 70,
-          "text": "し"
-        },
-        {
-          "index": 71,
-          "text": "ながら",
-          "trailingPunct": "、"
-        },
-        {
-          "index": 72,
-          "text": "彼ら"
-        },
-        {
-          "index": 73,
-          "text": "は"
-        },
-        {
-          "index": 74,
-          "text": "話"
-        },
-        {
-          "index": 75,
-          "text": "を"
-        },
-        {
-          "index": 76,
-          "text": "しま"
-        },
-        {
-          "index": 77,
+          "index": 27,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 10,
+      "index": 23,
+      "sourceText": "Sometimes they would talk while they ate at the house with the blue roof.",
+      "targetText": "時々、青い屋根の家で食事をしながら、彼らは話をしました。",
+      "tokens": [
+        {
+          "index": 0,
+          "text": "時々",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 1,
+          "text": "青い"
+        },
+        {
+          "index": 2,
+          "text": "屋根"
+        },
+        {
+          "index": 3,
+          "text": "の"
+        },
+        {
+          "index": 4,
+          "text": "家"
+        },
+        {
+          "index": 5,
+          "text": "で"
+        },
+        {
+          "index": 6,
+          "text": "食事"
+        },
+        {
+          "index": 7,
+          "text": "を"
+        },
+        {
+          "index": 8,
+          "text": "し"
+        },
+        {
+          "index": 9,
+          "text": "ながら",
+          "trailingPunct": "、"
+        },
+        {
+          "index": 10,
+          "text": "彼ら"
+        },
+        {
+          "index": 11,
+          "text": "は"
+        },
+        {
+          "index": 12,
+          "text": "話"
+        },
+        {
+          "index": 13,
+          "text": "を"
+        },
+        {
+          "index": 14,
+          "text": "しま"
+        },
+        {
+          "index": 15,
+          "text": "した",
+          "trailingPunct": "。"
+        }
+      ]
+    },
+    {
+      "index": 24,
       "sourceText": "Around Magozwe's tenth birthday, Thomas gave him a new storybook. It was a story about a village boy who grew up to be a famous soccer player. Thomas read that story to Magozwe many times, until one day he said, \"I think it's time you went to school and learned to read. What do you think?\" Thomas explained that he knew of a place where children could stay, and go to school.",
       "targetText": "マゴズウェの10歳の誕生日のころ、トーマスは彼に新しい物語の本をあげました。それはある村の少年が有名なサッカー選手になるお話でした。トーマスはマゴズウェに、そのお話を何度も読んであげました。そしてある日、こう伝えました。「そろそろ学校に行って、読み方を習った方がよいと思います。どう思いますか？」トーマスは、子供たちが泊まり、学校に行ける場所を知っていると説明しました。",
       "tokens": [
@@ -3743,9 +3841,9 @@
       ]
     },
     {
-      "index": 11,
-      "sourceText": "Magozwe thought about this new place, and about going to school. What if his uncle was right and he was too stupid to learn anything? What if they beat him at this new place? He was afraid. \"Maybe it is better to stay living on the street,\" he thought.",
-      "targetText": "マゴズウェはその新しい場所や学校に行くことについて考えました。もし彼のおじさんが正しくて、自分が愚か者すぎて何も学べなかったら？もし新しい場所にいる人たちが自分のことを叩いたら？彼は恐ろしかったのです。「きっと路上生活を続けた方がいいんだろうな」と彼は思いました。",
+      "index": 25,
+      "sourceText": "Magozwe thought about this new place, and about going to school. What if his uncle was right and he was too stupid to learn anything?",
+      "targetText": "マゴズウェはその新しい場所や学校に行くことについて考えました。 もし彼のおじさんが正しくて、自分が愚か者すぎて何も学べなかったら？",
       "tokens": [
         {
           "index": 0,
@@ -3873,180 +3971,187 @@
           "index": 30,
           "text": "なかったら",
           "trailingPunct": "？"
-        },
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "sourceText": "What if they beat him at this new place? He was afraid. \"Maybe it is better to stay living on the street,\" he thought.",
+      "targetText": "もし新しい場所にいる人たちが自分のことを叩いたら？ 彼は恐ろしかったのです。 「きっと路上生活を続けた方がいいんだろうな」と彼は思いました。",
+      "tokens": [
         {
-          "index": 31,
+          "index": 0,
           "text": "もし"
         },
         {
-          "index": 32,
+          "index": 1,
           "text": "新しい"
         },
         {
-          "index": 33,
+          "index": 2,
           "text": "場所"
         },
         {
-          "index": 34,
+          "index": 3,
           "text": "に"
         },
         {
-          "index": 35,
+          "index": 4,
           "text": "いる"
         },
         {
-          "index": 36,
+          "index": 5,
           "text": "人"
         },
         {
-          "index": 37,
+          "index": 6,
           "text": "たち"
         },
         {
-          "index": 38,
+          "index": 7,
           "text": "が"
         },
         {
-          "index": 39,
+          "index": 8,
           "text": "自分"
         },
         {
-          "index": 40,
+          "index": 9,
           "text": "の"
         },
         {
-          "index": 41,
+          "index": 10,
           "text": "こと"
         },
         {
-          "index": 42,
+          "index": 11,
           "text": "を"
         },
         {
-          "index": 43,
+          "index": 12,
           "text": "叩"
         },
         {
-          "index": 44,
+          "index": 13,
           "text": "い"
         },
         {
-          "index": 45,
+          "index": 14,
           "text": "たら",
           "trailingPunct": "？"
         },
         {
-          "index": 46,
+          "index": 15,
           "text": "彼"
         },
         {
-          "index": 47,
+          "index": 16,
           "text": "は"
         },
         {
-          "index": 48,
+          "index": 17,
           "text": "恐"
         },
         {
-          "index": 49,
+          "index": 18,
           "text": "ろ"
         },
         {
-          "index": 50,
+          "index": 19,
           "text": "しかった"
         },
         {
-          "index": 51,
+          "index": 20,
           "text": "の"
         },
         {
-          "index": 52,
+          "index": 21,
           "text": "です",
           "trailingPunct": "。"
         },
         {
-          "index": 53,
+          "index": 22,
           "text": "きっと",
           "leadingPunct": "「"
         },
         {
-          "index": 54,
+          "index": 23,
           "text": "路上"
         },
         {
-          "index": 55,
+          "index": 24,
           "text": "生活"
         },
         {
-          "index": 56,
+          "index": 25,
           "text": "を"
         },
         {
-          "index": 57,
+          "index": 26,
           "text": "続"
         },
         {
-          "index": 58,
+          "index": 27,
           "text": "けた"
         },
         {
-          "index": 59,
+          "index": 28,
           "text": "方"
         },
         {
-          "index": 60,
+          "index": 29,
           "text": "が"
         },
         {
-          "index": 61,
+          "index": 30,
           "text": "いい"
         },
         {
-          "index": 62,
+          "index": 31,
           "text": "ん"
         },
         {
-          "index": 63,
+          "index": 32,
           "text": "だ"
         },
         {
-          "index": 64,
+          "index": 33,
           "text": "ろう"
         },
         {
-          "index": 65,
+          "index": 34,
           "text": "な",
           "trailingPunct": "」"
         },
         {
-          "index": 66,
+          "index": 35,
           "text": "と"
         },
         {
-          "index": 67,
+          "index": 36,
           "text": "彼"
         },
         {
-          "index": 68,
+          "index": 37,
           "text": "は"
         },
         {
-          "index": 69,
+          "index": 38,
           "text": "思い"
         },
         {
-          "index": 70,
+          "index": 39,
           "text": "ま"
         },
         {
-          "index": 71,
+          "index": 40,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 12,
+      "index": 27,
       "sourceText": "He shared his fears with Thomas. Over time the man reassured the boy that life could be better at the new place.",
       "targetText": "彼はトーマスに不安を打ち明けました。トーマスは時間をかけて、新しい場所での生活の方がよくなると、マゴズウェを安心させました。",
       "tokens": [
@@ -4189,9 +4294,9 @@
       ]
     },
     {
-      "index": 13,
-      "sourceText": "And so Magozwe moved into a room in a house with a green roof. He shared the room with two other boys. Altogether there were ten children living at that house. Along with Auntie Cissy and her husband, three dogs, a cat, and an old goat.",
-      "targetText": "そしてマゴズウェは緑の屋根の家の一部屋に移り住みました。他の2人の少年たちとルームシェアをしました。その家には全部で10人の子供たちが住んでいました。シシーおばさんとその旦那さん、犬3匹、猫1匹、年老いた山羊1頭も一緒でした。",
+      "index": 28,
+      "sourceText": "And so Magozwe moved into a room in a house with a green roof. He shared the room with two other boys.",
+      "targetText": "そしてマゴズウェは緑の屋根の家の一部屋に移り住みました。 他の2人の少年たちとルームシェアをしました。",
       "tokens": [
         {
           "index": 0,
@@ -4310,172 +4415,179 @@
           "index": 28,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "sourceText": "Altogether there were ten children living at that house. Along with Auntie Cissy and her husband, three dogs, a cat, and an old goat.",
+      "targetText": "その家には全部で10人の子供たちが住んでいました。 シシーおばさんとその旦那さん、犬3匹、猫1匹、年老いた山羊1頭も一緒でした。",
+      "tokens": [
         {
-          "index": 29,
+          "index": 0,
           "text": "その"
         },
         {
-          "index": 30,
+          "index": 1,
           "text": "家"
         },
         {
-          "index": 31,
+          "index": 2,
           "text": "に"
         },
         {
-          "index": 32,
+          "index": 3,
           "text": "は"
         },
         {
-          "index": 33,
+          "index": 4,
           "text": "全部"
         },
         {
-          "index": 34,
+          "index": 5,
           "text": "で"
         },
         {
-          "index": 35,
+          "index": 6,
           "text": "10"
         },
         {
-          "index": 36,
+          "index": 7,
           "text": "人"
         },
         {
-          "index": 37,
+          "index": 8,
           "text": "の"
         },
         {
-          "index": 38,
+          "index": 9,
           "text": "子供"
         },
         {
-          "index": 39,
+          "index": 10,
           "text": "たち"
         },
         {
-          "index": 40,
+          "index": 11,
           "text": "が"
         },
         {
-          "index": 41,
+          "index": 12,
           "text": "住"
         },
         {
-          "index": 42,
+          "index": 13,
           "text": "んで"
         },
         {
-          "index": 43,
+          "index": 14,
           "text": "いま"
         },
         {
-          "index": 44,
+          "index": 15,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 45,
+          "index": 16,
           "text": "シ"
         },
         {
-          "index": 46,
+          "index": 17,
           "text": "シー"
         },
         {
-          "index": 47,
+          "index": 18,
           "text": "おばさん"
         },
         {
-          "index": 48,
+          "index": 19,
           "text": "と"
         },
         {
-          "index": 49,
+          "index": 20,
           "text": "その"
         },
         {
-          "index": 50,
+          "index": 21,
           "text": "旦那"
         },
         {
-          "index": 51,
+          "index": 22,
           "text": "さん",
           "trailingPunct": "、"
         },
         {
-          "index": 52,
+          "index": 23,
           "text": "犬"
         },
         {
-          "index": 53,
+          "index": 24,
           "text": "3"
         },
         {
-          "index": 54,
+          "index": 25,
           "text": "匹",
           "trailingPunct": "、"
         },
         {
-          "index": 55,
+          "index": 26,
           "text": "猫"
         },
         {
-          "index": 56,
+          "index": 27,
           "text": "1"
         },
         {
-          "index": 57,
+          "index": 28,
           "text": "匹",
           "trailingPunct": "、"
         },
         {
-          "index": 58,
+          "index": 29,
           "text": "年"
         },
         {
-          "index": 59,
+          "index": 30,
           "text": "老い"
         },
         {
-          "index": 60,
+          "index": 31,
           "text": "た"
         },
         {
-          "index": 61,
+          "index": 32,
           "text": "山羊"
         },
         {
-          "index": 62,
+          "index": 33,
           "text": "1"
         },
         {
-          "index": 63,
+          "index": 34,
           "text": "頭"
         },
         {
-          "index": 64,
+          "index": 35,
           "text": "も"
         },
         {
-          "index": 65,
+          "index": 36,
           "text": "一緒"
         },
         {
-          "index": 66,
+          "index": 37,
           "text": "で"
         },
         {
-          "index": 67,
+          "index": 38,
           "text": "した",
           "trailingPunct": "。"
         }
       ]
     },
     {
-      "index": 14,
+      "index": 30,
       "sourceText": "Magozwe started school and it was difficult. He had a lot to catch up. Sometimes he wanted to give up. But he thought about the pilot and the soccer player in the storybooks. Like them, he did not give up.",
       "targetText": "マゴズウェは学校に行き始めましたが、難しいものでした。追いつくためにたくさんのことをしました。時折、彼は諦めたくなりましたが、物語の本のパイロットやサッカー選手を考えました。彼らのように、マゴズウェは諦めませんでした。",
       "tokens": [
@@ -4714,9 +4826,9 @@
       ]
     },
     {
-      "index": 15,
-      "sourceText": "Magozwe was sitting in the yard at the house with the green roof, reading a storybook from school. Thomas came up and sat next to him. \"What is the story about?\" asked Thomas. \"It's about a boy who becomes a teacher,\" replied Magozwe. \"What's the boy's name?\" asked Thomas. \"His name is Magozwe,\" said Magozwe with a smile.",
-      "targetText": "マゴズウェは緑の屋根の家の庭に座り、学校から持ってきた物語本を読んでいました。トーマスがやってきて、マゴズウェの隣に座りました。「何のお話ですか？」トーマスは尋ねました。「先生になる少年のお話だよ」マゴズウェは答えました。「その少年の名前は？」トーマスは聞きました。「彼の名前はマゴズウェだよ」マゴズウェは笑顔で言いました。",
+      "index": 31,
+      "sourceText": "Magozwe was sitting in the yard at the house with the green roof, reading a storybook from school. Thomas came up and sat next to him.",
+      "targetText": "マゴズウェは緑の屋根の家の庭に座り、学校から持ってきた物語本を読んでいました。 トーマスがやってきて、マゴズウェの隣に座りました。",
       "tokens": [
         {
           "index": 0,
@@ -4865,212 +4977,226 @@
           "index": 35,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "sourceText": "\"What is the story about?\" asked Thomas. \"It's about a boy who becomes a teacher,\" replied Magozwe. \"What's the boy's name?\" asked Thomas.",
+      "targetText": "「何のお話ですか？」 トーマスは尋ねました。 「先生になる少年のお話だよ」マゴズウェは答えました。 「その少年の名前は？」 トーマスは聞きました。",
+      "tokens": [
         {
-          "index": 36,
+          "index": 0,
           "text": "何",
           "leadingPunct": "「"
         },
         {
-          "index": 37,
+          "index": 1,
           "text": "の"
         },
         {
-          "index": 38,
+          "index": 2,
           "text": "お話"
         },
         {
-          "index": 39,
+          "index": 3,
           "text": "です"
         },
         {
-          "index": 40,
+          "index": 4,
           "text": "か",
           "trailingPunct": "？」"
         },
         {
-          "index": 41,
+          "index": 5,
           "text": "トーマス"
         },
         {
-          "index": 42,
+          "index": 6,
           "text": "は"
         },
         {
-          "index": 43,
+          "index": 7,
           "text": "尋"
         },
         {
-          "index": 44,
+          "index": 8,
           "text": "ね"
         },
         {
-          "index": 45,
+          "index": 9,
           "text": "ま"
         },
         {
-          "index": 46,
+          "index": 10,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 47,
+          "index": 11,
           "text": "先生",
           "leadingPunct": "「"
         },
         {
-          "index": 48,
+          "index": 12,
           "text": "に"
         },
         {
-          "index": 49,
+          "index": 13,
           "text": "なる"
         },
         {
-          "index": 50,
+          "index": 14,
           "text": "少年"
         },
         {
-          "index": 51,
+          "index": 15,
           "text": "の"
         },
         {
-          "index": 52,
+          "index": 16,
           "text": "お話"
         },
         {
-          "index": 53,
+          "index": 17,
           "text": "だ"
         },
         {
-          "index": 54,
+          "index": 18,
           "text": "よ",
           "trailingPunct": "」"
         },
         {
-          "index": 55,
+          "index": 19,
           "text": "マゴズウェ"
         },
         {
-          "index": 56,
+          "index": 20,
           "text": "は"
         },
         {
-          "index": 57,
+          "index": 21,
           "text": "答え"
         },
         {
-          "index": 58,
+          "index": 22,
           "text": "ま"
         },
         {
-          "index": 59,
+          "index": 23,
           "text": "した",
           "trailingPunct": "。"
         },
         {
-          "index": 60,
+          "index": 24,
           "text": "その",
           "leadingPunct": "「"
         },
         {
-          "index": 61,
+          "index": 25,
           "text": "少年"
         },
         {
-          "index": 62,
+          "index": 26,
           "text": "の"
         },
         {
-          "index": 63,
+          "index": 27,
           "text": "名前"
         },
         {
-          "index": 64,
+          "index": 28,
           "text": "は",
           "trailingPunct": "？」"
         },
         {
-          "index": 65,
+          "index": 29,
           "text": "トーマス"
         },
         {
-          "index": 66,
+          "index": 30,
           "text": "は"
         },
         {
-          "index": 67,
+          "index": 31,
           "text": "聞"
         },
         {
-          "index": 68,
+          "index": 32,
           "text": "き"
         },
         {
-          "index": 69,
+          "index": 33,
           "text": "ま"
         },
         {
-          "index": 70,
+          "index": 34,
           "text": "した",
           "trailingPunct": "。"
-        },
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "sourceText": "\"His name is Magozwe,\" said Magozwe with a smile.",
+      "targetText": "「彼の名前はマゴズウェだよ」マゴズウェは笑顔で言いました。",
+      "tokens": [
         {
-          "index": 71,
+          "index": 0,
           "text": "彼",
           "leadingPunct": "「"
         },
         {
-          "index": 72,
+          "index": 1,
           "text": "の"
         },
         {
-          "index": 73,
+          "index": 2,
           "text": "名前"
         },
         {
-          "index": 74,
+          "index": 3,
           "text": "は"
         },
         {
-          "index": 75,
+          "index": 4,
           "text": "マゴズウェ"
         },
         {
-          "index": 76,
+          "index": 5,
           "text": "だ"
         },
         {
-          "index": 77,
+          "index": 6,
           "text": "よ",
           "trailingPunct": "」"
         },
         {
-          "index": 78,
+          "index": 7,
           "text": "マゴズウェ"
         },
         {
-          "index": 79,
+          "index": 8,
           "text": "は"
         },
         {
-          "index": 80,
+          "index": 9,
           "text": "笑顔"
         },
         {
-          "index": 81,
+          "index": 10,
           "text": "で"
         },
         {
-          "index": 82,
+          "index": 11,
           "text": "言"
         },
         {
-          "index": 83,
+          "index": 12,
           "text": "いま"
         },
         {
-          "index": 84,
+          "index": 13,
           "text": "した",
           "trailingPunct": "。"
         }

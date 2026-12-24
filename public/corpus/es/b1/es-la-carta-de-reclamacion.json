@@ -537,8 +537,8 @@
     },
     {
       "index": 5,
-      "sourceText": "Sofia thought about using the conditional: 'We would appreciate it if you would accept a fifteen percent discount on your next order.' It sounded respectful, not submissive.",
-      "targetText": "Sofia pensó en usar el condicional: «Le agradeceríamos que aceptara un descuento del quince por ciento en su próximo pedido». Sonaba respetuoso, no sumiso.",
+      "sourceText": "Sofia thought about using the conditional: 'We would appreciate it if you would accept a fifteen percent discount on your next order.'",
+      "targetText": "Sofia pensó en usar el condicional: «Le agradeceríamos que aceptara un descuento del quince por ciento en su próximo pedido».",
       "tokens": [
         {
           "index": 0,
@@ -624,29 +624,36 @@
           "text": "pedido",
           "trailingPunct": "».",
           "gloss": "order"
-        },
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "sourceText": "It sounded respectful, not submissive.",
+      "targetText": "Sonaba respetuoso, no sumiso.",
+      "tokens": [
         {
-          "index": 20,
+          "index": 0,
           "text": "Sonaba"
         },
         {
-          "index": 21,
+          "index": 1,
           "text": "respetuoso",
           "trailingPunct": ","
         },
         {
-          "index": 22,
+          "index": 2,
           "text": "no"
         },
         {
-          "index": 23,
+          "index": 3,
           "text": "sumiso",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "sourceText": "But the boss wanted something firmer. 'We can't give away discounts every time the warehouse makes a mistake,' he said.",
       "targetText": "Pero el jefe quería algo más firme. «No podemos regalar descuentos cada vez que el almacén se equivoca», dijo.",
       "tokens": [
@@ -733,9 +740,9 @@
       ]
     },
     {
-      "index": 7,
-      "sourceText": "Sofia adjusted the tone. She explained the facts objectively, offered apologies without overdoing it, and proposed a meeting to review the internal process.",
-      "targetText": "Sofia ajustó el tono. Explicó los hechos de forma objetiva, ofreció disculpas sin exagerar y propuso una reunión para revisar el proceso interno.",
+      "index": 8,
+      "sourceText": "Sofia adjusted the tone.",
+      "targetText": "Sofia ajustó el tono.",
       "tokens": [
         {
           "index": 0,
@@ -753,90 +760,97 @@
           "index": 3,
           "text": "tono",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "She explained the facts objectively, offered apologies without overdoing it, and proposed a meeting to review the internal process.",
+      "targetText": "Explicó los hechos de forma objetiva, ofreció disculpas sin exagerar y propuso una reunión para revisar el proceso interno.",
+      "tokens": [
         {
-          "index": 4,
+          "index": 0,
           "text": "Explicó"
         },
         {
-          "index": 5,
+          "index": 1,
           "text": "los"
         },
         {
-          "index": 6,
+          "index": 2,
           "text": "hechos"
         },
         {
-          "index": 7,
+          "index": 3,
           "text": "de"
         },
         {
-          "index": 8,
+          "index": 4,
           "text": "forma"
         },
         {
-          "index": 9,
+          "index": 5,
           "text": "objetiva",
           "trailingPunct": ","
         },
         {
-          "index": 10,
+          "index": 6,
           "text": "ofreció"
         },
         {
-          "index": 11,
+          "index": 7,
           "text": "disculpas",
           "gloss": "apologies"
         },
         {
-          "index": 12,
+          "index": 8,
           "text": "sin"
         },
         {
-          "index": 13,
+          "index": 9,
           "text": "exagerar"
         },
         {
-          "index": 14,
+          "index": 10,
           "text": "y"
         },
         {
-          "index": 15,
+          "index": 11,
           "text": "propuso"
         },
         {
-          "index": 16,
+          "index": 12,
           "text": "una"
         },
         {
-          "index": 17,
+          "index": 13,
           "text": "reunión"
         },
         {
-          "index": 18,
+          "index": 14,
           "text": "para"
         },
         {
-          "index": 19,
+          "index": 15,
           "text": "revisar"
         },
         {
-          "index": 20,
+          "index": 16,
           "text": "el"
         },
         {
-          "index": 21,
+          "index": 17,
           "text": "proceso"
         },
         {
-          "index": 22,
+          "index": 18,
           "text": "interno",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 8,
+      "index": 10,
       "sourceText": "Mr. Gallardo read the letter, nodded, and said: 'Now that's it. Firm, but polite. The client knows we take the problem seriously.'",
       "targetText": "El señor Gallardo leyó la carta, asintió y dijo: «Esto sí. Firmes, pero con educación. El cliente sabe que nos tomamos en serio el problema».",
       "tokens": [
@@ -950,9 +964,9 @@
       ]
     },
     {
-      "index": 9,
-      "sourceText": "Sofia smiled. She hadn't won or lost; she had simply found the right words. Sometimes well-used courtesy is more powerful than pressure.",
-      "targetText": "Sofia sonrió. No había ganado ni perdido; simplemente había encontrado las palabras justas. A veces la cortesía bien usada es más poderosa que la presión.",
+      "index": 11,
+      "sourceText": "Sofia smiled. She hadn't won or lost; she had simply found the right words.",
+      "targetText": "Sofia sonrió. No había ganado ni perdido; simplemente había encontrado las palabras justas.",
       "tokens": [
         {
           "index": 0,
@@ -1008,54 +1022,61 @@
           "index": 12,
           "text": "justas",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "sourceText": "Sometimes well-used courtesy is more powerful than pressure.",
+      "targetText": "A veces la cortesía bien usada es más poderosa que la presión.",
+      "tokens": [
         {
-          "index": 13,
+          "index": 0,
           "text": "A"
         },
         {
-          "index": 14,
+          "index": 1,
           "text": "veces"
         },
         {
-          "index": 15,
+          "index": 2,
           "text": "la"
         },
         {
-          "index": 16,
+          "index": 3,
           "text": "cortesía",
           "gloss": "courtesy / politeness"
         },
         {
-          "index": 17,
+          "index": 4,
           "text": "bien"
         },
         {
-          "index": 18,
+          "index": 5,
           "text": "usada"
         },
         {
-          "index": 19,
+          "index": 6,
           "text": "es"
         },
         {
-          "index": 20,
+          "index": 7,
           "text": "más"
         },
         {
-          "index": 21,
+          "index": 8,
           "text": "poderosa"
         },
         {
-          "index": 22,
+          "index": 9,
           "text": "que"
         },
         {
-          "index": 23,
+          "index": 10,
           "text": "la"
         },
         {
-          "index": 24,
+          "index": 11,
           "text": "presión",
           "trailingPunct": "."
         }

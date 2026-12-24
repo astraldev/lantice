@@ -161,8 +161,8 @@
     },
     {
       "index": 1,
-      "sourceText": "Odongo and Apiyo were excited because it was time to visit their grandmother again. The night before, they packed their bags and got ready for the long journey to her village. They could not sleep and talked the whole night about the holiday.",
-      "targetText": "كان أودنقو وأبيو متحمسين أشد الحماس لأن الوقت قد حان لزيارة جدتهما من جديد. وفي الليلة التي سبقت الزيارة، حزم الصغيران حقائبهما واستعدا للرحلة الطويلة التي ستأخذهما إلى قرية جدتهما. لم يستطيعا ليلتها النوم، ولبثا يتحدثان عن العطلة طوال الليل.",
+      "sourceText": "Odongo and Apiyo were excited because it was time to visit their grandmother again.",
+      "targetText": "كان أودنقو وأبيو متحمسين أشد الحماس لأن الوقت قد حان لزيارة جدتهما من جديد.",
       "tokens": [
         {
           "index": 0,
@@ -220,119 +220,133 @@
           "index": 13,
           "text": "جديد",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "sourceText": "The night before, they packed their bags and got ready for the long journey to her village.",
+      "targetText": "وفي الليلة التي سبقت الزيارة، حزم الصغيران حقائبهما واستعدا للرحلة الطويلة التي ستأخذهما إلى قرية جدتهما.",
+      "tokens": [
         {
-          "index": 14,
+          "index": 0,
           "text": "وفي"
         },
         {
-          "index": 15,
+          "index": 1,
           "text": "الليلة"
         },
         {
-          "index": 16,
+          "index": 2,
           "text": "التي"
         },
         {
-          "index": 17,
+          "index": 3,
           "text": "سبقت"
         },
         {
-          "index": 18,
+          "index": 4,
           "text": "الزيارة",
           "trailingPunct": "،"
         },
         {
-          "index": 19,
+          "index": 5,
           "text": "حزم"
         },
         {
-          "index": 20,
+          "index": 6,
           "text": "الصغيران"
         },
         {
-          "index": 21,
+          "index": 7,
           "text": "حقائبهما"
         },
         {
-          "index": 22,
+          "index": 8,
           "text": "واستعدا"
         },
         {
-          "index": 23,
+          "index": 9,
           "text": "للرحلة"
         },
         {
-          "index": 24,
+          "index": 10,
           "text": "الطويلة"
         },
         {
-          "index": 25,
+          "index": 11,
           "text": "التي"
         },
         {
-          "index": 26,
+          "index": 12,
           "text": "ستأخذهما"
         },
         {
-          "index": 27,
+          "index": 13,
           "text": "إلى"
         },
         {
-          "index": 28,
+          "index": 14,
           "text": "قرية"
         },
         {
-          "index": 29,
+          "index": 15,
           "text": "جدتهما",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "sourceText": "They could not sleep and talked the whole night about the holiday.",
+      "targetText": "لم يستطيعا ليلتها النوم، ولبثا يتحدثان عن العطلة طوال الليل.",
+      "tokens": [
         {
-          "index": 30,
+          "index": 0,
           "text": "لم"
         },
         {
-          "index": 31,
+          "index": 1,
           "text": "يستطيعا"
         },
         {
-          "index": 32,
+          "index": 2,
           "text": "ليلتها"
         },
         {
-          "index": 33,
+          "index": 3,
           "text": "النوم",
           "trailingPunct": "،"
         },
         {
-          "index": 34,
+          "index": 4,
           "text": "ولبثا"
         },
         {
-          "index": 35,
+          "index": 5,
           "text": "يتحدثان"
         },
         {
-          "index": 36,
+          "index": 6,
           "text": "عن"
         },
         {
-          "index": 37,
+          "index": 7,
           "text": "العطلة"
         },
         {
-          "index": 38,
+          "index": 8,
           "text": "طوال"
         },
         {
-          "index": 39,
+          "index": 9,
           "text": "الليل",
           "trailingPunct": "."
         }
       ]
     },
     {
-      "index": 2,
+      "index": 4,
       "sourceText": "Early the next morning, they left for the village in their father's car. They drove past mountains, wild animals and tea plantations. They counted cars and sang songs.",
       "targetText": "وفي صباح اليوم الموالي، امتطى الصغيران سيارة أبيهما وقصدا القرية باكراً. كانت السيارة تشق طريقها عبر الجبال وبين الحيوانات البرية ومزارع الشاي، وكان الصغيران يحصيان عدد السيارات ويغنيان.",
       "tokens": [
@@ -455,7 +469,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 5,
       "sourceText": "After a while, the children were tired and fell asleep.",
       "targetText": "لكن وبعد فترة من الوقت، شعر الصغيران بالتعب وغلبهما النعاس فاستسلما للنوم.",
       "tokens": [
@@ -512,7 +526,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 6,
       "sourceText": "Father woke up Odongo and Apiyo as they arrived in the village. They found Nyar-Kanyada, their grandmother, resting on a mat under a tree. Nyar-Kanyada in Luo, means 'daughter of the people of Kanyada'. She was a strong and beautiful woman.",
       "targetText": "أيقظ الأب الطفلين أودنقور وأبيو لدى وصولهما إلى القرية. وجد الصغيران جدتهما، نيار كنيادا، تستريح على حصير تحت شجرة. كان اسمها بلغة الليو يعني \"ابنة شعب كنيادا\" وكانت امرأةً جميلةً وقويةً.",
       "tokens": [
@@ -650,9 +664,9 @@
       ]
     },
     {
-      "index": 5,
-      "sourceText": "Nyar-Kanyada welcomed them into the house and danced around the room singing with joy. Her grandchildren were excited to give her the presents they brought from the city. \"First open my gift,\" said Odongo. \"No, my gift first!\" said Apiyo.",
-      "targetText": "استقبلتهما الجدة بحفاوة في منزلها ورقصت وغنت من شدة الفرح. كان الحفيدان مغتبطين بإعطاء جدتهما الهدايا التي اشتروها لها من المدينة. قال أودنقو: \"جدتي.. افتحي هديتي أنا أولاً\". وقالت ابيو: \"لا جدتي، هديتي أنا أولاً\"",
+      "index": 7,
+      "sourceText": "Nyar-Kanyada welcomed them into the house and danced around the room singing with joy.",
+      "targetText": "استقبلتهما الجدة بحفاوة في منزلها ورقصت وغنت من شدة الفرح.",
       "tokens": [
         {
           "index": 0,
@@ -694,120 +708,134 @@
           "index": 9,
           "text": "الفرح",
           "trailingPunct": "."
-        },
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "sourceText": "Her grandchildren were excited to give her the presents they brought from the city. \"First open my gift,\" said Odongo. \"No, my gift first!\"",
+      "targetText": "كان الحفيدان مغتبطين بإعطاء جدتهما الهدايا التي اشتروها لها من المدينة. قال أودنقو: \"جدتي.. افتحي هديتي أنا أولاً\".",
+      "tokens": [
         {
-          "index": 10,
+          "index": 0,
           "text": "كان"
         },
         {
-          "index": 11,
+          "index": 1,
           "text": "الحفيدان"
         },
         {
-          "index": 12,
+          "index": 2,
           "text": "مغتبطين"
         },
         {
-          "index": 13,
+          "index": 3,
           "text": "بإعطاء"
         },
         {
-          "index": 14,
+          "index": 4,
           "text": "جدتهما"
         },
         {
-          "index": 15,
+          "index": 5,
           "text": "الهدايا"
         },
         {
-          "index": 16,
+          "index": 6,
           "text": "التي"
         },
         {
-          "index": 17,
+          "index": 7,
           "text": "اشتروها"
         },
         {
-          "index": 18,
+          "index": 8,
           "text": "لها"
         },
         {
-          "index": 19,
+          "index": 9,
           "text": "من"
         },
         {
-          "index": 20,
+          "index": 10,
           "text": "المدينة",
           "trailingPunct": "."
         },
         {
-          "index": 21,
+          "index": 11,
           "text": "قال"
         },
         {
-          "index": 22,
+          "index": 12,
           "text": "أودنقو",
           "trailingPunct": ":"
         },
         {
-          "index": 23,
+          "index": 13,
           "text": "جدتي",
           "leadingPunct": "\"",
           "trailingPunct": ".."
         },
         {
-          "index": 24,
+          "index": 14,
           "text": "افتحي"
         },
         {
-          "index": 25,
+          "index": 15,
           "text": "هديتي"
         },
         {
-          "index": 26,
+          "index": 16,
           "text": "أنا"
         },
         {
-          "index": 27,
+          "index": 17,
           "text": "أولا",
           "trailingPunct": "\"."
-        },
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "sourceText": "said Apiyo.",
+      "targetText": "وقالت ابيو: \"لا جدتي، هديتي أنا أولاً\"",
+      "tokens": [
         {
-          "index": 28,
+          "index": 0,
           "text": "وقالت"
         },
         {
-          "index": 29,
+          "index": 1,
           "text": "ابيو",
           "trailingPunct": ":"
         },
         {
-          "index": 30,
+          "index": 2,
           "text": "لا",
           "leadingPunct": "\""
         },
         {
-          "index": 31,
+          "index": 3,
           "text": "جدتي",
           "trailingPunct": "،"
         },
         {
-          "index": 32,
+          "index": 4,
           "text": "هديتي"
         },
         {
-          "index": 33,
+          "index": 5,
           "text": "أنا"
         },
         {
-          "index": 34,
+          "index": 6,
           "text": "أولا",
           "trailingPunct": "\""
         }
       ]
     },
     {
-      "index": 6,
+      "index": 10,
       "sourceText": "After she opened the presents, Nyar-Kanyada blessed her grandchildren in a traditional way.",
       "targetText": "وبعد أن فتحت نيار كنيادا الهدايا، شكرت حفيديها وباركتهما على الطريقة التقليدية.",
       "tokens": [
@@ -864,7 +892,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "sourceText": "Then Odongo and Apiyo went outside. They chased butterflies and birds.",
       "targetText": "بعد ذلك، خرج اودنقو وابيو إلى الحقول فلاحقا الفراشات والطيور.",
       "tokens": [
@@ -913,7 +941,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "sourceText": "They climbed trees and splashed in the water of the lake.",
       "targetText": "وتسلقا الأشجار واستحما في ماء البحيرة.",
       "tokens": [
@@ -945,7 +973,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 13,
       "sourceText": "When it was dark they returned to the house for dinner. Before they could finish eating, they were falling asleep!",
       "targetText": "ولما أقبل المساء رجعا إلى المنزل ليتناولا العشاء. لكن قبل أن ينهيا طعامهما كان الصغيران قد غلبهما النعاس فناما.",
       "tokens": [
@@ -1030,7 +1058,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 14,
       "sourceText": "The next day, the children's father drove back to the city leaving them with Nyar-Kanyada.",
       "targetText": "وفي اليوم الموالي انطلق الأب بسيارته إلى المدينة وترك الصغيرين صحبة جدتهما نيار كنيادا.",
       "tokens": [
@@ -1094,7 +1122,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 15,
       "sourceText": "Odongo and Apiyo helped their grandmother with household chores. They fetched water and firewood. They collected eggs from the chickens and picked greens from the garden.",
       "targetText": "ساعد أودنقو وأبيو جدتهما في شؤون المنزل، فكانا يحضران الماء والحطب ويجمعان البيض من قن الدجاج ويلتقطان الخضار من الحديقة.",
       "tokens": [
@@ -1183,7 +1211,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 16,
       "sourceText": "Nyar-Kanyada taught her grandchildren to make soft ugali to eat with stew. She showed them how to make coconut rice to eat with roast fish.",
       "targetText": "علمت نيار كنيادا حفيديها كيفية صنع الأوقالي اللين لتناوله مع الحساء، كما علمتهما كيفية صنع رز جوز الهند لتناوله مع السمك المحمر.",
       "tokens": [
@@ -1280,7 +1308,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 17,
       "sourceText": "One morning, Odongo took his grandmother's cows to graze. They ran onto a neighbour's farm. The farmer was angry with Odongo. He threatened to keep the cows for eating his crops. After that day, the boy made sure that the cows did not get into trouble again.",
       "targetText": "وفي صباح أحد الأيام، أخذ أودنقو بقرات جدته إلى المرعى، فأسرعت البقرات بالدخول إلى حقل أحد المزارعين. غضب المزارع من أدنقو وهدد بأن يحتفظ بالبقرات عنده لأنها أكلت محصوله. ومنذ ذلك اليوم، عزم الولد على ألا يترك البقرات تتسبب في أي مشكل جديد.",
       "tokens": [
@@ -1465,7 +1493,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 18,
       "sourceText": "On another day, the children went to the marketplace with Nyar-Kanyada. She had a stall selling vegetables, sugar and soap. Apiyo liked to tell customers the price of items. Odongo would pack the items that customers bought.",
       "targetText": "وفي يوم آخر، ذهب الصغيران مع نيار كنيادا إلى التسوق. كانت الجدة تضع الخضار والسكر والصابون على منصة لبيعها وكانت أبيو تعلم الزبائن بثمن السلع. أما أودنقو فقد كان يلف المشتريات للزبائن.",
       "tokens": [
@@ -1604,7 +1632,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 19,
       "sourceText": "At the end of the day they drank chai tea together. They helped grandmother to count the money she earned.",
       "targetText": "وفي نهاية اليوم شربوا شاي تشاي معا وساعدوا الجدة في حساب المال الذي حصلت عليه.",
       "tokens": [
@@ -1672,7 +1700,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 20,
       "sourceText": "But too soon the holidays were over and the children had to go back to the city. Nyar-Kanyada gave Odongo a cap and Apiyo a sweater. She packed food for their journey.",
       "targetText": "غير أن العطلة انتهت بسرعة، وكان لزاماً على الصغيرين الرجوع إلى المدينة. أهدت نيار كنيادا قبعة لأودنقو وسترة لأبيو، كما أعدت لهم طعاماً من أجل الرحلة.",
       "tokens": [
@@ -1787,7 +1815,7 @@
       ]
     },
     {
-      "index": 17,
+      "index": 21,
       "sourceText": "When their father came to fetch them, they did not want to leave. The children begged Nyar-Kanyada to go with them to the city. She smiled and said, \"I am too old for the city. I will be waiting for you to come to my village again.\"",
       "targetText": "وعندما جاء أبوهما لاصطحابهما معه إلى المنزل، لم يريدا المغادرة، بل رجوا نيار كنيادا أن تذهب معهما إلى المدينة. ابتسمت الجدة وقالت: \"لقد أصبحت عجوزاً، ولن أستطيع الذهاب إلى المدينة. سوف أنتظر حتى تعودا إلى قريتي من جديد\".",
       "tokens": [
@@ -1954,7 +1982,7 @@
       ]
     },
     {
-      "index": 18,
+      "index": 22,
       "sourceText": "Odongo and Apiyo both hugged her tightly and said goodbye.",
       "targetText": "عانق أودنقو وأبيو جدتهما بحرارة وودعاها.",
       "tokens": [
@@ -1986,7 +2014,7 @@
       ]
     },
     {
-      "index": 19,
+      "index": 23,
       "sourceText": "When Odongo and Apiyo went back to school they told their friends about life in the village. Some children felt that life in the city was good. Others felt that the village was better. But most of all, everyone agreed that Odongo and Apiyo had a wonderful grandmother!",
       "targetText": "ولما عاد أودنقو وأبيو إلى المدرسة، حدثا أصدقائهما عن الحياة في القرية. أحس بعض الأطفال أن الحياة في المدينة جميلة بينما أحس البعض الآخر أنها أجمل في القرية. لكنهم اتفقوا جميعا على ان لأدنقو وأبيو جدة رائعة.",
       "tokens": [
