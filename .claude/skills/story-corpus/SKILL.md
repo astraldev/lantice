@@ -27,9 +27,10 @@ and add the source to the credits in `content/legal/terms.md` and `README.md`.
 
 ## Long lines and tokens
 
-- A line over `STORY_LINE_MAX_CHARS` splits at sentence ends, and only when both sides have the same
-  number of sentences. The split runs before the points in `scripts/corpus/points`, so a point's
-  `sentence` counts the parts.
+- A line over `STORY_LINE_MAX_CHARS` splits at sentence ends. Sentences pair up by length and by the
+  names and numbers they share, and one that a side leaves out joins its neighbour. A quote stays
+  in one part. The split runs before the points in `scripts/corpus/points`, so a point's `sentence`
+  counts the parts.
 - Tokens are stored in the story files, so a tokenizer change needs a new build. It can also stop
   the build at a point that no longer matches its words.
 - Add a case to `tests/unit/sentence-tokenizer.test.ts` for every tokenizer rule, and check the

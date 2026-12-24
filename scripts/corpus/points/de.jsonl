@@ -253,19 +253,19 @@
 {"story":"de-die-wohnungssuche","sentence":4,"token":2,"text":"steht","ext":{"alternatives":[{"words":"ist"}]}}
 {"story":"de-die-wohnungssuche","sentence":4,"token":11,"text":"wunderschöner","ext":{"alternatives":[{"words":"herrlicher"}]}}
 {"story":"de-die-wohnungssuche","sentence":5,"token":7,"text":"Herr","ext":{"alternatives":[{"words":"Mann"}]}}
-{"story":"de-die-wohnungssuche","sentence":5,"token":19,"text":"aktuelle","ext":{"alternatives":[{"words":"derzeitige"}]}}
-{"story":"de-die-wohnungssuche","sentence":6,"token":4,"text":"schön","ext":{"alternatives":[{"words":"hübsch"}]}}
-{"story":"de-die-wohnungssuche","sentence":6,"token":16,"text":"fassen","ext":{"alternatives":[{"words":"glauben"}]}}
-{"story":"de-die-wohnungssuche","sentence":7,"token":2,"text":"mischt sich Frau Berger ein","ext":{"alternatives":[{"words":"schaltet sich Frau Berger ein"}]}}
-{"story":"de-die-wohnungssuche","sentence":7,"token":8,"text":"möchte","ext":{"alternatives":[{"words":"will"}]}}
-{"story":"de-die-wohnungssuche","sentence":7,"token":23,"text":"braucht","ext":{"alternatives":[{"words":"benötigt"}]}}
-{"story":"de-die-wohnungssuche","sentence":8,"token":2,"text":"verwirrt","ext":{"alternatives":[{"words":"irritiert"}]}}
-{"story":"de-die-wohnungssuche","sentence":9,"token":8,"text":"läuft aus","ext":{"alternatives":[{"words":"endet"}]}}
-{"story":"de-die-wohnungssuche","sentence":9,"token":12,"text":"brauchen","ext":{"alternatives":[{"words":"benötigen"}]}}
-{"story":"de-die-wohnungssuche","sentence":10,"token":6,"text":"unwohl","ext":{"alternatives":[{"words":"unbehaglich"}]}}
-{"story":"de-die-wohnungssuche","sentence":11,"token":11,"text":"toll","ext":{"alternatives":[{"words":"super"}]}}
-{"story":"de-die-wohnungssuche","sentence":11,"token":21,"text":"trotzdem nehmen","ext":{"alternatives":[{"words":"dennoch nehmen"}]}}
-{"story":"de-die-wohnungssuche","sentence":13,"token":8,"text":"sogar","ext":{"alternatives":[{"words":"auch"}]}}
+{"story":"de-die-wohnungssuche","sentence":6,"token":7,"text":"aktuelle","ext":{"alternatives":[{"words":"derzeitige"}]}}
+{"story":"de-die-wohnungssuche","sentence":7,"token":4,"text":"schön","ext":{"alternatives":[{"words":"hübsch"}]}}
+{"story":"de-die-wohnungssuche","sentence":7,"token":16,"text":"fassen","ext":{"alternatives":[{"words":"glauben"}]}}
+{"story":"de-die-wohnungssuche","sentence":8,"token":2,"text":"mischt sich Frau Berger ein","ext":{"alternatives":[{"words":"schaltet sich Frau Berger ein"}]}}
+{"story":"de-die-wohnungssuche","sentence":8,"token":8,"text":"möchte","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"de-die-wohnungssuche","sentence":9,"token":7,"text":"braucht","ext":{"alternatives":[{"words":"benötigt"}]}}
+{"story":"de-die-wohnungssuche","sentence":10,"token":2,"text":"verwirrt","ext":{"alternatives":[{"words":"irritiert"}]}}
+{"story":"de-die-wohnungssuche","sentence":11,"token":8,"text":"läuft aus","ext":{"alternatives":[{"words":"endet"}]}}
+{"story":"de-die-wohnungssuche","sentence":11,"token":12,"text":"brauchen","ext":{"alternatives":[{"words":"benötigen"}]}}
+{"story":"de-die-wohnungssuche","sentence":12,"token":6,"text":"unwohl","ext":{"alternatives":[{"words":"unbehaglich"}]}}
+{"story":"de-die-wohnungssuche","sentence":14,"token":11,"text":"toll","ext":{"alternatives":[{"words":"super"}]}}
+{"story":"de-die-wohnungssuche","sentence":14,"token":21,"text":"trotzdem nehmen","ext":{"alternatives":[{"words":"dennoch nehmen"}]}}
+{"story":"de-die-wohnungssuche","sentence":16,"token":8,"text":"sogar","ext":{"alternatives":[{"words":"auch"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":0,"token":4,"text":"düsteren","ext":{"alternatives":[{"words":"trüben"},{"words":"grauen"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":0,"token":22,"text":"statt","ext":{"alternatives":[{"words":"anstatt"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":1,"token":2,"text":"imposanten","ext":{"alternatives":[{"words":"beeindruckenden"}]}}
@@ -319,80 +319,80 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":3,"token":25,"text":"beiläufig","ext":{"alternatives":[{"words":"nebenbei"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":3,"token":34,"text":"Zeug","ext":{"alternatives":[{"words":"Ding"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":4,"token":2,"text":"still","ext":{"alternatives":[{"words":"ruhig"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":5,"token":5,"text":"böse","ext":{"alternatives":[{"words":"schlimm"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":6,"token":5,"text":"legt","ext":{"alternatives":[{"words":"schiebt"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":6,"token":12,"text":"erklär","ext":{"alternatives":[{"words":"erzähl"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":8,"token":3,"text":"will","ext":{"alternatives":[{"words":"möchte"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":8,"token":10,"text":"Genuss","ext":{"alternatives":[{"words":"Vergnügen"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":8,"token":12,"text":"darf","ext":{"alternatives":[{"words":"kann"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":9,"token":7,"text":"wäre","ext":{"alternatives":[{"words":"sei"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":0,"text":"Früher","ext":{"alternatives":[{"words":"Damals"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":3,"text":"einfach","ext":{"alternatives":[{"words":"halt"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":0,"text":"Früher","ext":{"alternatives":[{"words":"Damals"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":14,"text":"Auto gefahren","ext":{"alternatives":[{"words":"gefahren"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":7,"token":5,"text":"böse","ext":{"alternatives":[{"words":"schlimm"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":8,"token":5,"text":"legt","ext":{"alternatives":[{"words":"schiebt"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":8,"token":12,"text":"erklär","ext":{"alternatives":[{"words":"erzähl"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":3,"text":"will","ext":{"alternatives":[{"words":"möchte"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":10,"text":"Genuss","ext":{"alternatives":[{"words":"Vergnügen"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":12,"text":"darf","ext":{"alternatives":[{"words":"kann"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":7,"text":"wäre","ext":{"alternatives":[{"words":"sei"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":12,"token":0,"text":"Früher","ext":{"alternatives":[{"words":"Damals"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":4,"text":"Plastiktüten","ext":{"alternatives":[{"words":"Plastikbeutel"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":8,"text":"geworfen","ext":{"alternatives":[{"words":"geschmissen"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":9,"text":"bisher","ext":{"alternatives":[{"words":"bislang"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":16,"text":"Kommentaren","ext":{"alternatives":[{"words":"Bemerkungen"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":0,"text":"Vielleicht sollten wir","ext":{"alternatives":[{"words":"Wir sollten vielleicht"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":14,"text":"ausgezeichnet","ext":{"alternatives":[{"words":"hervorragend"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":14,"text":"Müll","ext":{"alternatives":[{"words":"Abfall"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":6,"text":"Treffen","ext":{"alternatives":[{"words":"Zusammentreffen"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":14,"text":"angegriffen","ext":{"alternatives":[{"words":"attackiert"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":18,"token":2,"text":"doch keine Freundschaft","ext":{"alternatives":[{"words":"keine Freundschaft"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":20,"token":10,"text":"auch nicht","ext":{"alternatives":[{"words":"ebenso wenig"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":6,"text":"trotzdem","ext":{"alternatives":[{"words":"dennoch"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":22,"token":3,"text":"schaut","ext":{"alternatives":[{"words":"guckt"},{"words":"sieht"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":22,"token":6,"text":"Handy","ext":{"alternatives":[{"words":"Telefon"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":23,"token":0,"text":"Schließlich","ext":{"alternatives":[{"words":"Endlich"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":23,"token":6,"text":"Tut mir leid","ext":{"alternatives":[{"words":"Entschuldige"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":23,"token":18,"text":"fantastisch","ext":{"alternatives":[{"words":"großartig"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":24,"token":9,"text":"mit","ext":{"alternatives":[{"words":"von"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":6,"text":"holt","ext":{"alternatives":[{"words":"bringt"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":0,"text":"Keiner","ext":{"alternatives":[{"words":"Niemand"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":1,"text":"spricht","ext":{"alternatives":[{"words":"redet"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":27,"token":1,"text":"reden","ext":{"alternatives":[{"words":"sprechen"},{"words":"unterhalten sich"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":27,"token":16,"text":"aber","ext":{"alternatives":[{"words":"jedoch"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":28,"token":25,"text":"gerne","ext":{"alternatives":[{"words":"gern"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":29,"token":5,"text":"das gleiche Lachen","ext":{"alternatives":[{"words":"dasselbe Lachen"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":3,"text":"einfach","ext":{"alternatives":[{"words":"halt"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":0,"text":"Früher","ext":{"alternatives":[{"words":"Damals"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":14,"text":"Auto gefahren","ext":{"alternatives":[{"words":"gefahren"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":0,"text":"Früher","ext":{"alternatives":[{"words":"Damals"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":4,"text":"Plastiktüten","ext":{"alternatives":[{"words":"Plastikbeutel"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":8,"text":"geworfen","ext":{"alternatives":[{"words":"geschmissen"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":9,"text":"bisher","ext":{"alternatives":[{"words":"bislang"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":16,"text":"Kommentaren","ext":{"alternatives":[{"words":"Bemerkungen"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":0,"text":"Vielleicht sollten wir","ext":{"alternatives":[{"words":"Wir sollten vielleicht"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":14,"text":"ausgezeichnet","ext":{"alternatives":[{"words":"hervorragend"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":14,"text":"Müll","ext":{"alternatives":[{"words":"Abfall"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":6,"text":"Treffen","ext":{"alternatives":[{"words":"Zusammentreffen"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":14,"text":"angegriffen","ext":{"alternatives":[{"words":"attackiert"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":20,"token":2,"text":"doch keine Freundschaft","ext":{"alternatives":[{"words":"keine Freundschaft"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":22,"token":10,"text":"auch nicht","ext":{"alternatives":[{"words":"ebenso wenig"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":23,"token":6,"text":"trotzdem","ext":{"alternatives":[{"words":"dennoch"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":24,"token":3,"text":"schaut","ext":{"alternatives":[{"words":"guckt"},{"words":"sieht"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":24,"token":6,"text":"Handy","ext":{"alternatives":[{"words":"Telefon"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":0,"text":"Schließlich","ext":{"alternatives":[{"words":"Endlich"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":6,"text":"Tut mir leid","ext":{"alternatives":[{"words":"Entschuldige"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":18,"text":"fantastisch","ext":{"alternatives":[{"words":"großartig"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":9,"text":"mit","ext":{"alternatives":[{"words":"von"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":27,"token":6,"text":"holt","ext":{"alternatives":[{"words":"bringt"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":28,"token":0,"text":"Keiner","ext":{"alternatives":[{"words":"Niemand"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":28,"token":1,"text":"spricht","ext":{"alternatives":[{"words":"redet"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":29,"token":1,"text":"reden","ext":{"alternatives":[{"words":"sprechen"},{"words":"unterhalten sich"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":29,"token":16,"text":"aber","ext":{"alternatives":[{"words":"jedoch"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":30,"token":25,"text":"gerne","ext":{"alternatives":[{"words":"gern"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":31,"token":5,"text":"das gleiche Lachen","ext":{"alternatives":[{"words":"dasselbe Lachen"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":0,"text":"Tief im Schwarzwald","ext":{"alternatives":[{"words":"Im tiefen Schwarzwald"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":1,"token":16,"text":"Bewohner","ext":{"alternatives":[{"words":"Einwohner"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":2,"token":10,"text":"gestoßen","ext":{"alternatives":[{"words":"aufmerksam geworden"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":2,"token":34,"text":"angereist","ext":{"alternatives":[{"words":"hingefahren"},{"words":"dorthin gereist"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":3,"token":9,"text":"Bewohnerin","ext":{"alternatives":[{"words":"Einwohnerin"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":3,"token":30,"text":"Gästen","ext":{"alternatives":[{"words":"Besuchern"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":4,"token":7,"text":"anzünden","ext":{"alternatives":[{"words":"entzünden"},{"words":"anmachen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":4,"token":33,"text":"schwieg","ext":{"alternatives":[{"words":"blieb still"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":5,"token":6,"text":"begann","ext":{"alternatives":[{"words":"fing an"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":6,"token":6,"text":"geschah","ext":{"alternatives":[{"words":"passierte"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":6,"token":11,"text":"spricht","ext":{"alternatives":[{"words":"redet"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":7,"token":3,"text":"damals","ext":{"alternatives":[{"words":"einst"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":7,"token":14,"text":"Steine","ext":{"alternatives":[{"words":"Felsen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":8,"token":12,"text":"verbot","ext":{"alternatives":[{"words":"untersagte"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":8,"token":15,"text":"reden","ext":{"alternatives":[{"words":"sprechen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":9,"token":1,"text":"fürchtete","ext":{"alternatives":[{"words":"befürchtete"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":16,"text":"trösten","ext":{"alternatives":[{"words":"beruhigen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":31,"text":"gesperrt","ext":{"alternatives":[{"words":"blockiert"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":3,"text":"fassungslos","ext":{"alternatives":[{"words":"sprachlos"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":12,"text":"anzog","ext":{"alternatives":[{"words":"anlockte"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":22,"text":"vertuschen","ext":{"alternatives":[{"words":"verbergen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":1,"text":"Großvater","ext":{"alternatives":[{"words":"Opa"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":8,"text":"hab's","ext":{"alternatives":[{"words":"habe es"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":14,"token":1,"text":"bedenken","ext":{"alternatives":[{"words":"überlegen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":14,"token":17,"text":"zerbrechen","ext":{"alternatives":[{"words":"auseinanderbrechen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":4,"text":"des Fests","ext":{"alternatives":[{"words":"vom Fest"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":7,"text":"Internet","ext":{"alternatives":[{"words":"Netz"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":11,"text":"Lampions","ext":{"alternatives":[{"words":"Laternen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":17,"token":12,"text":"verbessern","ext":{"alternatives":[{"words":"besser machen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":17,"token":19,"text":"funktionierte","ext":{"alternatives":[{"words":"klappte"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":18,"token":3,"text":"ging er","ext":{"alternatives":[{"words":"lief er"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":19,"token":6,"text":"Verstorbenen","ext":{"alternatives":[{"words":"Toten"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":20,"token":19,"text":"wahren","ext":{"alternatives":[{"words":"halten"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":21,"token":22,"text":"abreiste","ext":{"alternatives":[{"words":"wegfuhr"},{"words":"ging"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":21,"token":29,"text":"schweigen","ext":{"alternatives":[{"words":"still bleiben"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":22,"token":12,"text":"zumindest","ext":{"alternatives":[{"words":"wenigstens"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":22,"token":49,"text":"leuchteten","ext":{"alternatives":[{"words":"glühten"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":4,"token":3,"text":"angereist","ext":{"alternatives":[{"words":"hingefahren"},{"words":"dorthin gereist"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":5,"token":9,"text":"Bewohnerin","ext":{"alternatives":[{"words":"Einwohnerin"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":5,"token":30,"text":"Gästen","ext":{"alternatives":[{"words":"Besuchern"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":7,"token":7,"text":"anzünden","ext":{"alternatives":[{"words":"entzünden"},{"words":"anmachen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":8,"token":19,"text":"schwieg","ext":{"alternatives":[{"words":"blieb still"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":9,"token":6,"text":"begann","ext":{"alternatives":[{"words":"fing an"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":6,"text":"geschah","ext":{"alternatives":[{"words":"passierte"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":11,"text":"spricht","ext":{"alternatives":[{"words":"redet"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":3,"text":"damals","ext":{"alternatives":[{"words":"einst"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":14,"text":"Steine","ext":{"alternatives":[{"words":"Felsen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":12,"text":"verbot","ext":{"alternatives":[{"words":"untersagte"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":15,"text":"reden","ext":{"alternatives":[{"words":"sprechen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":13,"token":1,"text":"fürchtete","ext":{"alternatives":[{"words":"befürchtete"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":11,"text":"trösten","ext":{"alternatives":[{"words":"beruhigen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":26,"text":"gesperrt","ext":{"alternatives":[{"words":"blockiert"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":3,"text":"fassungslos","ext":{"alternatives":[{"words":"sprachlos"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":12,"text":"anzog","ext":{"alternatives":[{"words":"anlockte"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":17,"token":6,"text":"vertuschen","ext":{"alternatives":[{"words":"verbergen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":18,"token":1,"text":"Großvater","ext":{"alternatives":[{"words":"Opa"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":18,"token":8,"text":"hab's","ext":{"alternatives":[{"words":"habe es"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":20,"token":1,"text":"bedenken","ext":{"alternatives":[{"words":"überlegen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":20,"token":17,"text":"zerbrechen","ext":{"alternatives":[{"words":"auseinanderbrechen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":22,"token":4,"text":"des Fests","ext":{"alternatives":[{"words":"vom Fest"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":22,"token":7,"text":"Internet","ext":{"alternatives":[{"words":"Netz"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":22,"token":11,"text":"Lampions","ext":{"alternatives":[{"words":"Laternen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":23,"token":12,"text":"verbessern","ext":{"alternatives":[{"words":"besser machen"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":23,"token":19,"text":"funktionierte","ext":{"alternatives":[{"words":"klappte"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":24,"token":3,"text":"ging er","ext":{"alternatives":[{"words":"lief er"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":25,"token":6,"text":"Verstorbenen","ext":{"alternatives":[{"words":"Toten"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":26,"token":19,"text":"wahren","ext":{"alternatives":[{"words":"halten"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":28,"token":3,"text":"abreiste","ext":{"alternatives":[{"words":"wegfuhr"},{"words":"ging"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":28,"token":10,"text":"schweigen","ext":{"alternatives":[{"words":"still bleiben"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":29,"token":12,"text":"zumindest","ext":{"alternatives":[{"words":"wenigstens"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":31,"token":8,"text":"leuchteten","ext":{"alternatives":[{"words":"glühten"}]}}
 {"story":"de-der-kunstmarkt","sentence":0,"token":12,"text":"grellem","ext":{"alternatives":[{"words":"hartem"}]}}
 {"story":"de-der-kunstmarkt","sentence":1,"token":2,"text":"Messeständen","ext":{"alternatives":[{"words":"Ständen"}]}}
 {"story":"de-der-kunstmarkt","sentence":1,"token":15,"text":"suchten","ext":{"alternatives":[{"words":"Ausschau hielten"}]}}
@@ -403,24 +403,24 @@
 {"story":"de-der-kunstmarkt","sentence":6,"token":1,"text":"Leute","ext":{"alternatives":[{"words":"Menschen"}]}}
 {"story":"de-der-kunstmarkt","sentence":6,"token":19,"text":"unruhig","ext":{"alternatives":[{"words":"unbehaglich"}]}}
 {"story":"de-der-kunstmarkt","sentence":7,"token":15,"text":"Blick","ext":{"alternatives":[{"words":"Gesichtsausdruck"}]}}
-{"story":"de-der-kunstmarkt","sentence":7,"token":27,"text":"Verkauft sich gut","ext":{"alternatives":[{"words":"Läuft gut"}]}}
-{"story":"de-der-kunstmarkt","sentence":8,"token":16,"text":"eigentlich","ext":{"alternatives":[{"words":"wirklich"}]}}
-{"story":"de-der-kunstmarkt","sentence":10,"token":10,"text":"Bild","ext":{"alternatives":[{"words":"Gemälde"}]}}
-{"story":"de-der-kunstmarkt","sentence":11,"token":16,"text":"fundamentaler","ext":{"alternatives":[{"words":"grundlegender"}]}}
-{"story":"de-der-kunstmarkt","sentence":12,"token":28,"text":"vorherigen","ext":{"alternatives":[{"words":"früheren"}]}}
-{"story":"de-der-kunstmarkt","sentence":12,"token":44,"text":"bestimmt","ext":{"alternatives":[{"words":"entscheidet"}]}}
-{"story":"de-der-kunstmarkt","sentence":13,"token":1,"text":"begann es zu regnen","ext":{"alternatives":[{"words":"fing es an zu regnen"}]}}
-{"story":"de-der-kunstmarkt","sentence":15,"token":8,"text":"Atelier","ext":{"alternatives":[{"words":"Studio"}]}}
-{"story":"de-der-kunstmarkt","sentence":16,"token":16,"text":"sah auf","ext":{"alternatives":[{"words":"blickte auf"}]}}
-{"story":"de-der-kunstmarkt","sentence":16,"token":27,"text":"reicht","ext":{"alternatives":[{"words":"genügt"}]}}
-{"story":"de-der-kunstmarkt","sentence":16,"token":62,"text":"gut ankommt","ext":{"alternatives":[{"words":"beliebt ist"}]}}
-{"story":"de-der-kunstmarkt","sentence":18,"token":4,"text":"verlassenen","ext":{"alternatives":[{"words":"leeren"}]}}
-{"story":"de-der-kunstmarkt","sentence":19,"token":16,"text":"fühle","ext":{"alternatives":[{"words":"empfinde"}]}}
-{"story":"de-der-kunstmarkt","sentence":21,"token":4,"text":"waren","ext":{"alternatives":[{"words":"wurden"}]}}
-{"story":"de-der-kunstmarkt","sentence":22,"token":4,"text":"je zuvor","ext":{"alternatives":[{"words":"jemals"}]}}
-{"story":"de-der-kunstmarkt","sentence":23,"token":5,"text":"stellte","ext":{"alternatives":[{"words":"baute"}]}}
-{"story":"de-der-kunstmarkt","sentence":23,"token":18,"text":"verwendet","ext":{"alternatives":[{"words":"benutzt"}]}}
-{"story":"de-der-kunstmarkt","sentence":24,"token":2,"text":"begann","ext":{"alternatives":[{"words":"fing an"}]}}
+{"story":"de-der-kunstmarkt","sentence":8,"token":5,"text":"Verkauft sich gut","ext":{"alternatives":[{"words":"Läuft gut"}]}}
+{"story":"de-der-kunstmarkt","sentence":9,"token":16,"text":"eigentlich","ext":{"alternatives":[{"words":"wirklich"}]}}
+{"story":"de-der-kunstmarkt","sentence":11,"token":10,"text":"Bild","ext":{"alternatives":[{"words":"Gemälde"}]}}
+{"story":"de-der-kunstmarkt","sentence":12,"token":16,"text":"fundamentaler","ext":{"alternatives":[{"words":"grundlegender"}]}}
+{"story":"de-der-kunstmarkt","sentence":14,"token":19,"text":"vorherigen","ext":{"alternatives":[{"words":"früheren"}]}}
+{"story":"de-der-kunstmarkt","sentence":15,"token":12,"text":"bestimmt","ext":{"alternatives":[{"words":"entscheidet"}]}}
+{"story":"de-der-kunstmarkt","sentence":16,"token":1,"text":"begann es zu regnen","ext":{"alternatives":[{"words":"fing es an zu regnen"}]}}
+{"story":"de-der-kunstmarkt","sentence":18,"token":8,"text":"Atelier","ext":{"alternatives":[{"words":"Studio"}]}}
+{"story":"de-der-kunstmarkt","sentence":19,"token":16,"text":"sah auf","ext":{"alternatives":[{"words":"blickte auf"}]}}
+{"story":"de-der-kunstmarkt","sentence":21,"token":2,"text":"reicht","ext":{"alternatives":[{"words":"genügt"}]}}
+{"story":"de-der-kunstmarkt","sentence":21,"token":37,"text":"gut ankommt","ext":{"alternatives":[{"words":"beliebt ist"}]}}
+{"story":"de-der-kunstmarkt","sentence":23,"token":4,"text":"verlassenen","ext":{"alternatives":[{"words":"leeren"}]}}
+{"story":"de-der-kunstmarkt","sentence":24,"token":16,"text":"fühle","ext":{"alternatives":[{"words":"empfinde"}]}}
+{"story":"de-der-kunstmarkt","sentence":26,"token":4,"text":"waren","ext":{"alternatives":[{"words":"wurden"}]}}
+{"story":"de-der-kunstmarkt","sentence":27,"token":4,"text":"je zuvor","ext":{"alternatives":[{"words":"jemals"}]}}
+{"story":"de-der-kunstmarkt","sentence":28,"token":5,"text":"stellte","ext":{"alternatives":[{"words":"baute"}]}}
+{"story":"de-der-kunstmarkt","sentence":28,"token":18,"text":"verwendet","ext":{"alternatives":[{"words":"benutzt"}]}}
+{"story":"de-der-kunstmarkt","sentence":29,"token":2,"text":"begann","ext":{"alternatives":[{"words":"fing an"}]}}
 {"story":"de-der-testtag","sentence":0,"token":10,"text":"herstellt","ext":{"alternatives":[{"words":"produziert"}]}}
 {"story":"de-der-testtag","sentence":1,"token":2,"text":"leitende Qualitätsprüferin","ext":{"alternatives":[{"words":"Leiterin der Qualitätsprüfung"}]}}
 {"story":"de-der-testtag","sentence":1,"token":9,"text":"arbeitet","ext":{"alternatives":[{"words":"kämpft"}]}}
@@ -440,58 +440,58 @@
 {"story":"de-der-testtag","sentence":10,"token":1,"text":"Sicherheitslücke","ext":{"alternatives":[{"words":"Schwachstelle"}]}}
 {"story":"de-der-testtag","sentence":11,"token":1,"text":"geht","ext":{"alternatives":[{"words":"läuft"}]}}
 {"story":"de-der-testtag","sentence":11,"token":13,"text":"ständig","ext":{"alternatives":[{"words":"dauernd"}]}}
-{"story":"de-der-testtag","sentence":12,"token":4,"text":"schaut","ext":{"alternatives":[{"words":"blickt"},{"words":"sieht"}]}}
-{"story":"de-der-testtag","sentence":12,"token":11,"text":"Launch","ext":{"alternatives":[{"words":"Start"}]}}
-{"story":"de-der-testtag","sentence":12,"token":27,"text":"bestimmt","ext":{"alternatives":[{"words":"sicher"}]}}
-{"story":"de-der-testtag","sentence":13,"token":2,"text":"ruhig","ext":{"alternatives":[{"words":"gelassen"}]}}
-{"story":"de-der-testtag","sentence":13,"token":25,"text":"Smartphone","ext":{"alternatives":[{"words":"Handy"}]}}
-{"story":"de-der-testtag","sentence":14,"token":1,"text":"wird blass","ext":{"alternatives":[{"words":"erblasst"}]}}
-{"story":"de-der-testtag","sentence":15,"token":1,"text":"analysieren","ext":{"alternatives":[{"words":"untersuchen"},{"words":"prüfen"}]}}
-{"story":"de-der-testtag","sentence":16,"token":5,"text":"schließlich","ext":{"alternatives":[{"words":"endlich"}]}}
-{"story":"de-der-testtag","sentence":16,"token":15,"text":"massiven","ext":{"alternatives":[{"words":"riesigen"},{"words":"großen"}]}}
-{"story":"de-der-testtag","sentence":17,"token":6,"text":"sofort behoben","ext":{"alternatives":[{"words":"umgehend behoben"}]}}
-{"story":"de-der-testtag","sentence":18,"token":18,"text":"gehört","ext":{"alternatives":[{"words":"schon gehört"}]}}
-{"story":"de-der-testtag","sentence":19,"token":3,"text":"gesamten","ext":{"alternatives":[{"words":"ganzen"}]}}
-{"story":"de-der-testtag","sentence":19,"token":5,"text":"gestoppt","ext":{"alternatives":[{"words":"aufgehalten"}]}}
-{"story":"de-der-testtag","sentence":20,"token":3,"text":"Kommentare","ext":{"alternatives":[{"words":"Bemerkungen"}]}}
-{"story":"de-der-testtag","sentence":23,"token":16,"text":"murren","ext":{"alternatives":[{"words":"meckern"},{"words":"schimpfen"}]}}
-{"story":"de-der-testtag","sentence":24,"token":6,"text":"still gewesen","ext":{"alternatives":[{"words":"ruhig geblieben"}]}}
-{"story":"de-der-testtag","sentence":24,"token":14,"text":"erhalten","ext":{"alternatives":[{"words":"bekommen"}]}}
-{"story":"de-der-testtag","sentence":25,"token":12,"text":"zufrieden","ext":{"alternatives":[{"words":"glücklich"}]}}
+{"story":"de-der-testtag","sentence":13,"token":4,"text":"schaut","ext":{"alternatives":[{"words":"blickt"},{"words":"sieht"}]}}
+{"story":"de-der-testtag","sentence":14,"token":2,"text":"Launch","ext":{"alternatives":[{"words":"Start"}]}}
+{"story":"de-der-testtag","sentence":14,"token":18,"text":"bestimmt","ext":{"alternatives":[{"words":"sicher"}]}}
+{"story":"de-der-testtag","sentence":15,"token":2,"text":"ruhig","ext":{"alternatives":[{"words":"gelassen"}]}}
+{"story":"de-der-testtag","sentence":16,"token":22,"text":"Smartphone","ext":{"alternatives":[{"words":"Handy"}]}}
+{"story":"de-der-testtag","sentence":17,"token":1,"text":"wird blass","ext":{"alternatives":[{"words":"erblasst"}]}}
+{"story":"de-der-testtag","sentence":18,"token":1,"text":"analysieren","ext":{"alternatives":[{"words":"untersuchen"},{"words":"prüfen"}]}}
+{"story":"de-der-testtag","sentence":19,"token":5,"text":"schließlich","ext":{"alternatives":[{"words":"endlich"}]}}
+{"story":"de-der-testtag","sentence":19,"token":15,"text":"massiven","ext":{"alternatives":[{"words":"riesigen"},{"words":"großen"}]}}
+{"story":"de-der-testtag","sentence":20,"token":6,"text":"sofort behoben","ext":{"alternatives":[{"words":"umgehend behoben"}]}}
+{"story":"de-der-testtag","sentence":21,"token":18,"text":"gehört","ext":{"alternatives":[{"words":"schon gehört"}]}}
+{"story":"de-der-testtag","sentence":22,"token":3,"text":"gesamten","ext":{"alternatives":[{"words":"ganzen"}]}}
+{"story":"de-der-testtag","sentence":22,"token":5,"text":"gestoppt","ext":{"alternatives":[{"words":"aufgehalten"}]}}
+{"story":"de-der-testtag","sentence":23,"token":3,"text":"Kommentare","ext":{"alternatives":[{"words":"Bemerkungen"}]}}
+{"story":"de-der-testtag","sentence":26,"token":16,"text":"murren","ext":{"alternatives":[{"words":"meckern"},{"words":"schimpfen"}]}}
+{"story":"de-der-testtag","sentence":27,"token":6,"text":"still gewesen","ext":{"alternatives":[{"words":"ruhig geblieben"}]}}
+{"story":"de-der-testtag","sentence":27,"token":14,"text":"erhalten","ext":{"alternatives":[{"words":"bekommen"}]}}
+{"story":"de-der-testtag","sentence":28,"token":12,"text":"zufrieden","ext":{"alternatives":[{"words":"glücklich"}]}}
 {"story":"de-die-fusion","sentence":0,"token":4,"text":"Stock","ext":{"alternatives":[{"words":"Stockwerk"}]}}
 {"story":"de-die-fusion","sentence":0,"token":9,"text":"Anspannung","ext":{"alternatives":[{"words":"Spannung"}]}}
 {"story":"de-die-fusion","sentence":1,"token":1,"text":"Menschen","ext":{"alternatives":[{"words":"Personen"},{"words":"Leute"}]}}
 {"story":"de-die-fusion","sentence":2,"token":8,"text":"stand","ext":{"alternatives":[{"words":"war"}]}}
 {"story":"de-die-fusion","sentence":3,"token":6,"text":"klar","ext":{"alternatives":[{"words":"deutlich"}]}}
-{"story":"de-die-fusion","sentence":3,"token":15,"text":"Leiterin","ext":{"alternatives":[{"words":"Chefin"}]}}
-{"story":"de-die-fusion","sentence":4,"token":4,"text":"ausliefern","ext":{"alternatives":[{"words":"liefern"}]}}
-{"story":"de-die-fusion","sentence":4,"token":14,"text":"mit Nachdruck","ext":{"alternatives":[{"words":"nachdrücklich"}]}}
-{"story":"de-die-fusion","sentence":5,"token":3,"text":"optionales","ext":{"alternatives":[{"words":"zusätzliches"}]}}
-{"story":"de-die-fusion","sentence":6,"token":10,"text":"binden","ext":{"alternatives":[{"words":"halten"}]}}
-{"story":"de-die-fusion","sentence":6,"token":16,"text":"Funktionen","ext":{"alternatives":[{"words":"Features"}]}}
-{"story":"de-die-fusion","sentence":6,"token":28,"text":"nützt nichts","ext":{"alternatives":[{"words":"bringt nichts"}]}}
-{"story":"de-die-fusion","sentence":6,"token":31,"text":"niemand","ext":{"alternatives":[{"words":"keiner"}]}}
-{"story":"de-die-fusion","sentence":7,"token":42,"text":"definieren","ext":{"alternatives":[{"words":"festlegen"}]}}
-{"story":"de-die-fusion","sentence":8,"token":19,"text":"brauchen","ext":{"alternatives":[{"words":"benötigen"}]}}
-{"story":"de-die-fusion","sentence":8,"token":26,"text":"ergänzte","ext":{"alternatives":[{"words":"fügte hinzu"}]}}
-{"story":"de-die-fusion","sentence":8,"token":37,"text":"Tempo","ext":{"alternatives":[{"words":"Geschwindigkeit"}]}}
-{"story":"de-die-fusion","sentence":9,"token":2,"text":"malte","ext":{"alternatives":[{"words":"zeichnete"}]}}
-{"story":"de-die-fusion","sentence":9,"token":20,"text":"erreichen","ext":{"alternatives":[{"words":"schaffen"}]}}
-{"story":"de-die-fusion","sentence":10,"token":13,"text":"bisher","ext":{"alternatives":[{"words":"bis dahin"}]}}
-{"story":"de-die-fusion","sentence":11,"token":10,"text":"entwickelt","ext":{"alternatives":[{"words":"gebaut"}]}}
-{"story":"de-die-fusion","sentence":11,"token":14,"text":"eigenverantwortlich","ext":{"alternatives":[{"words":"selbstständig"},{"words":"autonom"}]}}
-{"story":"de-die-fusion","sentence":12,"token":0,"text":"Vielleicht liegt","ext":{"alternatives":[{"words":"Womöglich liegt"}]}}
-{"story":"de-die-fusion","sentence":12,"token":6,"text":"Autonomie","ext":{"alternatives":[{"words":"Selbstständigkeit"},{"words":"Eigenständigkeit"}]}}
-{"story":"de-die-fusion","sentence":13,"token":8,"text":"widersprach","ext":{"alternatives":[{"words":"protestierte"}]}}
-{"story":"de-die-fusion","sentence":13,"token":25,"text":"schließlich","ext":{"alternatives":[{"words":"endlich"}]}}
-{"story":"de-die-fusion","sentence":14,"token":16,"text":"befristet","ext":{"alternatives":[{"words":"begrenzt"}]}}
-{"story":"de-die-fusion","sentence":15,"token":7,"text":"zu testen","ext":{"alternatives":[{"words":"auszuprobieren"}]}}
-{"story":"de-die-fusion","sentence":16,"token":2,"text":"notierte","ext":{"alternatives":[{"words":"schrieb"}]}}
-{"story":"de-die-fusion","sentence":16,"token":10,"text":"halten wir fest","ext":{"alternatives":[{"words":"legen wir fest"}]}}
-{"story":"de-die-fusion","sentence":16,"token":18,"text":"Evaluierung","ext":{"alternatives":[{"words":"Auswertung"},{"words":"Bewertung"}]}}
-{"story":"de-die-fusion","sentence":16,"token":34,"text":"ausgeweitet","ext":{"alternatives":[{"words":"erweitert"},{"words":"ausgedehnt"}]}}
-{"story":"de-die-fusion","sentence":17,"token":2,"text":"gingen","ext":{"alternatives":[{"words":"weggingen"},{"words":"aufbrachen"}]}}
-{"story":"de-die-fusion","sentence":17,"token":21,"text":"Beginn","ext":{"alternatives":[{"words":"Anfang"}]}}
+{"story":"de-die-fusion","sentence":4,"token":1,"text":"Leiterin","ext":{"alternatives":[{"words":"Chefin"}]}}
+{"story":"de-die-fusion","sentence":6,"token":4,"text":"ausliefern","ext":{"alternatives":[{"words":"liefern"}]}}
+{"story":"de-die-fusion","sentence":6,"token":14,"text":"mit Nachdruck","ext":{"alternatives":[{"words":"nachdrücklich"}]}}
+{"story":"de-die-fusion","sentence":7,"token":3,"text":"optionales","ext":{"alternatives":[{"words":"zusätzliches"}]}}
+{"story":"de-die-fusion","sentence":9,"token":5,"text":"binden","ext":{"alternatives":[{"words":"halten"}]}}
+{"story":"de-die-fusion","sentence":9,"token":11,"text":"Funktionen","ext":{"alternatives":[{"words":"Features"}]}}
+{"story":"de-die-fusion","sentence":9,"token":23,"text":"nützt nichts","ext":{"alternatives":[{"words":"bringt nichts"}]}}
+{"story":"de-die-fusion","sentence":9,"token":26,"text":"niemand","ext":{"alternatives":[{"words":"keiner"}]}}
+{"story":"de-die-fusion","sentence":11,"token":20,"text":"definieren","ext":{"alternatives":[{"words":"festlegen"}]}}
+{"story":"de-die-fusion","sentence":13,"token":10,"text":"brauchen","ext":{"alternatives":[{"words":"benötigen"}]}}
+{"story":"de-die-fusion","sentence":13,"token":17,"text":"ergänzte","ext":{"alternatives":[{"words":"fügte hinzu"}]}}
+{"story":"de-die-fusion","sentence":13,"token":28,"text":"Tempo","ext":{"alternatives":[{"words":"Geschwindigkeit"}]}}
+{"story":"de-die-fusion","sentence":14,"token":2,"text":"malte","ext":{"alternatives":[{"words":"zeichnete"}]}}
+{"story":"de-die-fusion","sentence":15,"token":5,"text":"erreichen","ext":{"alternatives":[{"words":"schaffen"}]}}
+{"story":"de-die-fusion","sentence":16,"token":13,"text":"bisher","ext":{"alternatives":[{"words":"bis dahin"}]}}
+{"story":"de-die-fusion","sentence":17,"token":10,"text":"entwickelt","ext":{"alternatives":[{"words":"gebaut"}]}}
+{"story":"de-die-fusion","sentence":17,"token":14,"text":"eigenverantwortlich","ext":{"alternatives":[{"words":"selbstständig"},{"words":"autonom"}]}}
+{"story":"de-die-fusion","sentence":18,"token":0,"text":"Vielleicht liegt","ext":{"alternatives":[{"words":"Womöglich liegt"}]}}
+{"story":"de-die-fusion","sentence":18,"token":6,"text":"Autonomie","ext":{"alternatives":[{"words":"Selbstständigkeit"},{"words":"Eigenständigkeit"}]}}
+{"story":"de-die-fusion","sentence":19,"token":8,"text":"widersprach","ext":{"alternatives":[{"words":"protestierte"}]}}
+{"story":"de-die-fusion","sentence":20,"token":7,"text":"schließlich","ext":{"alternatives":[{"words":"endlich"}]}}
+{"story":"de-die-fusion","sentence":21,"token":16,"text":"befristet","ext":{"alternatives":[{"words":"begrenzt"}]}}
+{"story":"de-die-fusion","sentence":22,"token":7,"text":"zu testen","ext":{"alternatives":[{"words":"auszuprobieren"}]}}
+{"story":"de-die-fusion","sentence":23,"token":2,"text":"notierte","ext":{"alternatives":[{"words":"schrieb"}]}}
+{"story":"de-die-fusion","sentence":24,"token":1,"text":"halten wir fest","ext":{"alternatives":[{"words":"legen wir fest"}]}}
+{"story":"de-die-fusion","sentence":24,"token":9,"text":"Evaluierung","ext":{"alternatives":[{"words":"Auswertung"},{"words":"Bewertung"}]}}
+{"story":"de-die-fusion","sentence":24,"token":25,"text":"ausgeweitet","ext":{"alternatives":[{"words":"erweitert"},{"words":"ausgedehnt"}]}}
+{"story":"de-die-fusion","sentence":25,"token":2,"text":"gingen","ext":{"alternatives":[{"words":"weggingen"},{"words":"aufbrachen"}]}}
+{"story":"de-die-fusion","sentence":26,"token":2,"text":"Beginn","ext":{"alternatives":[{"words":"Anfang"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":0,"token":2,"text":"aus","ext":{"alternatives":[{"words":"von"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":0,"token":4,"text":"hatte zwanzig Minuten Verspätung","ext":{"alternatives":[{"words":"war zwanzig Minuten verspätet"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":14,"text":"Anschlusszug","ext":{"alternatives":[{"words":"Anschluss"}]}}
