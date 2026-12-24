@@ -7,22 +7,25 @@ const OPENING_PUNCT = /[\p{Ps}\p{Pi}]+(?=\s*$)/u
 /** Closing quotes and brackets, such as `」` or `»`. */
 const CLOSING_PUNCT = /^[\p{Pe}\p{Pf}]+/u
 
-/**
- * How many English and translated sentences may pair, and what a pairing other than one to one
- * costs. A sentence that one side left out joins its neighbour. From Gale and Church's aligner.
- */
-const PAIRINGS = [
-  { english: 1, target: 1, cost: 0 },
-  { english: 2, target: 1, cost: 2.3 },
-  { english: 1, target: 2, cost: 2.3 },
-  { english: 2, target: 2, cost: 4.4 },
-  { english: 3, target: 1, cost: 4.4 },
-  { english: 1, target: 3, cost: 4.4 },
-] as const
-/** How much the length of a translation varies, from Gale and Church. */
-const LENGTH_VARIANCE = 6.8
-/** Cost of a pairing for each name or number that shows up on one side only. */
-const SHARED_WORD_COST = 4
+/** How sentences of the two languages pair up, after Gale and Church's aligner. */
+const PAIRING = {
+  /**
+   * How many English and translated sentences may pair, and what a pairing other than one to one
+   * costs. A sentence that one side left out joins its neighbour.
+   */
+  shapes: [
+    { english: 1, target: 1, cost: 0 },
+    { english: 2, target: 1, cost: 2.3 },
+    { english: 1, target: 2, cost: 2.3 },
+    { english: 2, target: 2, cost: 4.4 },
+    { english: 3, target: 1, cost: 4.4 },
+    { english: 1, target: 3, cost: 4.4 },
+  ],
+  /** How much the length of a translation varies. */
+  lengthVariance: 6.8,
+  /** Cost of a pairing for each name or number that shows up on one side only. */
+  sharedWordCost: 4,
+} as const
 /** Names and numbers, which a translation keeps as they are. */
 const SHARED_WORD = /\p{Lu}[\p{L}\p{M}]{2,}|\d+/gu
 /** Closing mark of each opening quote, so a quoted passage stays in one sentence. */
@@ -128,20 +131,23 @@ export class SentenceSplitter {
     )
     for (const [e, row] of steps.entries()) {
       for (const [t, step] of row.entries()) {
-        for (const pairing of PAIRINGS) {
+        for (const pairing of PAIRING.shapes) {
           const next = steps[e + pairing.english]?.[t + pairing.target]
           if (!next || step.cost === Infinity) {
             continue
           }
           const englishChars = countChars(english.slice(e, e + pairing.english))
           const gap = countChars(target.slice(t, t + pairing.target)) - englishChars * ratio
-          const spread = gap / Math.sqrt(Math.max(englishChars, 1) * LENGTH_VARIANCE)
+          const spread = gap / Math.sqrt(Math.max(englishChars, 1) * PAIRING.lengthVariance)
           const unmatched = this.countUnmatched(
             readShared(english.slice(e, e + pairing.english)),
             readShared(target.slice(t, t + pairing.target)),
           )
           const cost =
-            step.cost + pairing.cost + (spread * spread) / 2 + unmatched * SHARED_WORD_COST
+            step.cost +
+            pairing.cost +
+            (spread * spread) / 2 +
+            unmatched * PAIRING.sharedWordCost
           if (cost < next.cost) {
             next.cost = cost
             next.from = { english: e, target: t }

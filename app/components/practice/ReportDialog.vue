@@ -27,7 +27,7 @@ const props = defineProps<ReportDialogProps>()
 const { version, commit } = useRuntimeConfig().public
 const { $recentErrors } = useNuxtApp()
 
-const kind = shallowRef<ProblemKind>('answer-should-count')
+const kind = ref<ProblemKind>('answer-should-count')
 const note = ref('')
 /** Sentence of the last report, so it is not sent twice. */
 const sentPlace = ref('')

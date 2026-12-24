@@ -66,7 +66,7 @@ export function useTileMotion(options: TileMotionOptions) {
   }
 
   watch([sentenceIndex, wordIndex], revealActiveTile)
-  // A new sentence brings new boxes, even where its position is the same, as in the home page demo.
+  // Compared by sentence and not by position, since a new sentence can take the old one's position.
   watch([sentence, activeTokens, alternativeSpelling], ([current], [previous]) => {
     if (current === previous) {
       return morphTiles()
