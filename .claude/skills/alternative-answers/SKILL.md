@@ -6,14 +6,15 @@ description: How to draft, proofread and check the alternative answers in script
 # Alternative answers
 
 Each story has one English line per sentence, in US English. Learners who write British or
-Nigerian English, or a different fair wording, get marked wrong. The alternatives in
-`scripts/corpus/points/en.jsonl` fix that. The line format and the build checks are in the
+Nigerian English, or a different fair wording, get marked wrong. The same happens to people who
+type the story's language. The alternatives in `scripts/corpus/points` fix that, with one file
+for each typed language: `en.jsonl` for English and `fr.jsonl` for French. The line format and the build checks are in the
 `token-extensions` skill. This skill covers what goes in the file and how to produce it.
 
 ## What counts as an alternative
 
-Wording a careful translator of the story's own sentence could write, in place of the English
-words at that spot.
+Wording a careful translator of the other side's sentence could write, in place of the words at
+that spot.
 
 - Spelling: `colour` for `color`, `travelled` for `traveled`.
 - Vocabulary: `film` for `movie`, `mum` for `mom`.
@@ -25,6 +26,13 @@ Leave out a looser meaning, a word the source sentence doesn't support, and anyt
 punctuation. An alternative that starts with the same word as the story's wording is rejected
 by the build, because typing that first word could not tell the two apart. Write words in lower
 case except names and `I`. The app capitalizes the first word of a sentence itself.
+
+Two mistakes were common in the first drafts:
+
+- **The word before no longer agrees.** The article stays when only the noun changes, so
+  `im Stoffbeutel` cannot take `Stofftasche`. Replace the article too, or drop the line.
+- **A Japanese word in kana was split.** The tokenizer cuts `こたえた` into single letters. Write
+  the kana spelling of one word without spaces, so a person can type it in one go.
 
 ## Two kinds of line
 
@@ -55,7 +63,8 @@ case except names and `I`. The app capitalizes the first word of a sentence itse
 3. Proofread every line beside its sentence. Drop anything a teacher would mark wrong. The build
    checks shape and placement, never meaning.
 
-4. Join the shared and pinned lines into `en.jsonl`, one compact JSON object per line.
+4. Join the shared and pinned lines into the file of their typed language, one compact JSON
+   object per line.
 
 ## Check it
 
@@ -66,5 +75,5 @@ node scripts/corpus.ts --out /tmp/corpus
 The build stops on the first line whose words don't match the story and names it. Fix or drop
 that line and run it again. A clean run means every pinned line found its words.
 
-For scale, about 3,200 lines gave 246 of 257 stories alternatives and added about 756 KB to the
-story files, about 69 KB compressed. The file is build input only and never reaches the app.
+For scale, about 10,200 lines gave all 257 stories alternatives and added about 115 KB to the
+compressed story files. The files are build input only and never reach the app.
