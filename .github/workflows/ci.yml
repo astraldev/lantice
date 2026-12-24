@@ -1,0 +1,108 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  commits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      # The first push has no earlier commit to compare with, so it checks them all.
+      - run: |
+          git cat-file -e "$BASE" 2>/dev/null || BASE=$(git rev-list --max-parents=0 HEAD)
+          pnpm commitlint --from "$BASE" --to "${{ github.event.pull_request.head.sha || github.sha }}"
+
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+
+  behavior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+        env:
+          NUXT_SITE_URL: ${{ vars.SITE_URL || 'http://localhost:3000' }}
+      - run: pnpm measure:cpu
+      # Both use the Chrome that comes with the runner.
+      - run: pnpm test:behavior
+      - run: |
+          pnpm preview &
+          curl --silent --output /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/
+          pnpm measure:lighthouse
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: behavior-traces
+          path: test-results
+      - uses: actions/upload-artifact@v7
+        if: github.ref == 'refs/heads/main' && vars.SITE_URL
+        with:
+          name: build
+          path: |
+            .output
+            .wrangler/deploy
+          include-hidden-files: true
+          retention-days: 1
+
+  # Publishes the build that was measured and tested, once every other job has passed.
+  deploy:
+    needs: [commits, check, behavior]
+    if: github.ref == 'refs/heads/main' && vars.SITE_URL
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: deploy
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - uses: actions/download-artifact@v8
+        with:
+          name: build
+      - run: pnpm wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

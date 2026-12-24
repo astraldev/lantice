@@ -11,9 +11,22 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
-    include: ['tests/{unit,integration}/**/*.test.ts'],
+    include: ['tests/{unit,integration,measure}/**/*.test.ts'],
     testTimeout: 20_000,
+    provide: {
+      /** CPU time that Cloudflare's free plan gives a request. */
+      cpuLimitMs: 10,
+      /** Requests to average. The app allows 60 lookups a minute. */
+      cpuRequests: 50,
+    },
     // Lets a test load a second copy of the package to act as a second device.
     server: { deps: { inline: [/@trystero-p2p/] } },
   },
 })
+
+declare module 'vitest' {
+  export interface ProvidedContext {
+    cpuLimitMs: number
+    cpuRequests: number
+  }
+}
