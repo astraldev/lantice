@@ -1,4 +1,5 @@
 import { once } from 'node:events'
+import { existsSync } from 'node:fs'
 import { createServer } from 'node:http'
 
 import { afterAll, beforeAll, expect, inject, onTestFinished, test } from 'vitest'
@@ -6,6 +7,8 @@ import { unstable_startWorker } from 'wrangler'
 
 import { CpuProfiler } from '../support/cpu-profiler'
 import { formatDictionaryPage } from '../support/dictionary-page'
+
+const BUILD_CONFIG = '.output/server/wrangler.json'
 
 const limitMs = inject('cpuLimitMs')
 const requestCount = inject('cpuRequests')
@@ -19,6 +22,10 @@ const dictionary = createServer((message, response) => {
 let dictionaryUrl = ''
 
 beforeAll(async () => {
+  if (!existsSync(BUILD_CONFIG)) {
+    throw new Error('There is no build to measure. Run `pnpm build` first.')
+  }
+
   dictionary.listen(0, '127.0.0.1')
   await once(dictionary, 'listening')
   const address = dictionary.address()
@@ -36,7 +43,7 @@ afterAll(() => {
 /** Start the build in `.output` on Cloudflare's own runtime. */
 async function startWorker() {
   const worker = await unstable_startWorker({
-    config: '.output/server/wrangler.json',
+    config: BUILD_CONFIG,
     bindings: {
       NUXT_DICTIONARY_API_URL: { type: 'plain_text', value: dictionaryUrl },
     },
