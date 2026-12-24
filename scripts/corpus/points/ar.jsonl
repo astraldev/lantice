@@ -814,11 +814,11 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":25,"token":2,"text":"قاد","ext":{"alternatives":[{"words":"أرشد"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":25,"token":10,"text":"ليستريح","ext":{"alternatives":[{"words":"ليرتاح"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":25,"token":13,"text":"كبيرة","ext":{"alternatives":[{"words":"ضخمة"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":25,"token":17,"text":"فكر","ext":{"alternatives":[{"words":"ففكر"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":9,"text":"أسرع","ext":{"alternatives":[{"words":"سارع"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":11,"text":"بإشعال","ext":{"alternatives":[{"words":"بإيقاد"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":14,"text":"وبدأ","ext":{"alternatives":[{"words":"وأخذ"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":15,"text":"يتسلق","ext":{"alternatives":[{"words":"يصعد"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":0,"text":"فكر","ext":{"alternatives":[{"words":"ففكر"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":12,"text":"أسرع","ext":{"alternatives":[{"words":"سارع"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":14,"text":"بإشعال","ext":{"alternatives":[{"words":"بإيقاد"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":17,"text":"وبدأ","ext":{"alternatives":[{"words":"وأخذ"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":18,"text":"يتسلق","ext":{"alternatives":[{"words":"يصعد"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":27,"token":4,"text":"قابعا","ext":{"alternatives":[{"words":"جالسا"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":27,"token":5,"text":"يراقب","ext":{"alternatives":[{"words":"يشاهد"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":28,"token":0,"text":"تسلق","ext":{"alternatives":[{"words":"صعد"}]}}
@@ -908,9 +908,9 @@
 {"story":"ar-gasp-0201-donkey-child","sentence":1,"token":7,"text":"شبح امرأة","ext":{"alternatives":[{"words":"امرأة"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":2,"token":0,"text":"تقدمت","ext":{"alternatives":[{"words":"اقتربت"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":2,"token":9,"text":"بكل","ext":{"alternatives":[{"words":"مع"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":2,"token":16,"text":"نحتفظ بهذه المرأة","ext":{"alternatives":[{"words":"نبقي هذه المرأة"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":1,"text":"نقوم بحمايتها","ext":{"alternatives":[{"words":"نحميها"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":4,"text":"وصغيرها","ext":{"alternatives":[{"words":"وطفلها"}]}}
+{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":5,"text":"نحتفظ بهذه المرأة","ext":{"alternatives":[{"words":"نبقي هذه المرأة"}]}}
+{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":10,"text":"نقوم بحمايتها","ext":{"alternatives":[{"words":"نحميها"}]}}
+{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":13,"text":"وصغيرها","ext":{"alternatives":[{"words":"وطفلها"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":4,"token":1,"text":"مدة وجيزة","ext":{"alternatives":[{"words":"وقت قصير"},{"words":"فترة قصيرة"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":4,"token":3,"text":"حان","ext":{"alternatives":[{"words":"جاء"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":4,"token":6,"text":"الصغير","ext":{"alternatives":[{"words":"الطفل"}]}}
@@ -1187,58 +1187,58 @@
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":0,"text":"في صباح باكر من أحد الأيام","ext":{"alternatives":[{"words":"ذات صباح باكر"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":6,"text":"نادت","ext":{"alternatives":[{"words":"دعت"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":17,"text":"لوالديك","ext":{"alternatives":[{"words":"لأبويك"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":0,"text":"يريدان","ext":{"alternatives":[{"words":"إنهما يريدان"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":1,"text":"تحضير","ext":{"alternatives":[{"words":"صنع"},{"words":"إعداد"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":2,"text":"كعكة كبيرة","ext":{"alternatives":[{"words":"قالب حلوى كبير"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":6,"text":"زفاف","ext":{"alternatives":[{"words":"عرس"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":0,"text":"صاح","ext":{"alternatives":[{"words":"صرخ"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":4,"text":"البيضة كانت","ext":{"alternatives":[{"words":"كانت البيضة"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":6,"text":"لصنع","ext":{"alternatives":[{"words":"لعمل"},{"words":"لتحضير"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":20,"text":"العرس","ext":{"alternatives":[{"words":"الزفاف"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":2,"text":"لإزعاجهما","ext":{"alternatives":[{"words":"لمضايقتهما"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":8,"text":"المساعدة","ext":{"alternatives":[{"words":"أن نساعد"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":3,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":2,"text":"التقى","ext":{"alternatives":[{"words":"قابل"},{"words":"صادف"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":5,"text":"يبنيان","ext":{"alternatives":[{"words":"وهما يبنيان"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":9,"text":"هل يمكننا","ext":{"alternatives":[{"words":"أيمكننا"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":15,"text":"الغليظة","ext":{"alternatives":[{"words":"القوية"},{"words":"المتينة"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":2,"text":"كسرت","ext":{"alternatives":[{"words":"انكسرت"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":0,"text":"صاح","ext":{"alternatives":[{"words":"صرخ"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":8,"text":"لأختي","ext":{"alternatives":[{"words":"من أجل أختي"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":10,"text":"أعطاني","ext":{"alternatives":[{"words":"منحني"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":21,"text":"لعمل","ext":{"alternatives":[{"words":"لصنع"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":25,"text":"زواجها","ext":{"alternatives":[{"words":"زفافها"},{"words":"عرسها"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":0,"text":"أسف","ext":{"alternatives":[{"words":"ندم"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":11,"text":"بخصوص","ext":{"alternatives":[{"words":"بشأن"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":16,"text":"القش","ext":{"alternatives":[{"words":"التبن"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":0,"text":"أخذ","ext":{"alternatives":[{"words":"حمل"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":3,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":0,"text":"وبينما","ext":{"alternatives":[{"words":"وفيما"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":6,"text":"اعترضه","ext":{"alternatives":[{"words":"قابله"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":14,"text":"لذيذ","ext":{"alternatives":[{"words":"شهي"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":17,"text":"بقضمه","ext":{"alternatives":[{"words":"بلقمة"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":8,"text":"التهمته كله","ext":{"alternatives":[{"words":"أكلته كله"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":6,"text":"ذاك","ext":{"alternatives":[{"words":"ذلك"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":11,"text":"أعطاني","ext":{"alternatives":[{"words":"منحني"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":24,"text":"هشما","ext":{"alternatives":[{"words":"كسرا"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":28,"text":"سنصنع","ext":{"alternatives":[{"words":"سنعمل"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":43,"text":"ترى","ext":{"alternatives":[{"words":"يا ترى"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":0,"text":"اعتذرت","ext":{"alternatives":[{"words":"أسفت"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":6,"text":"قرر","ext":{"alternatives":[{"words":"وافق على"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":8,"text":"يسلم","ext":{"alternatives":[{"words":"يعطي"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":16,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":4,"text":"فرت","ext":{"alternatives":[{"words":"هربت"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":7,"text":"ورجعت","ext":{"alternatives":[{"words":"وعادت"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":0,"text":"أضاع","ext":{"alternatives":[{"words":"ضل"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":12,"text":"بصدد تناول الطعام","ext":{"alternatives":[{"words":"يأكلون"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":0,"text":"صاح","ext":{"alternatives":[{"words":"صرخ"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":3,"text":"عساي أن","ext":{"alternatives":[{"words":"يمكنني أن"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":8,"text":"هربت","ext":{"alternatives":[{"words":"فرت"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":0,"text":"فكرت","ext":{"alternatives":[{"words":"تأملت"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":3,"text":"قليلا","ext":{"alternatives":[{"words":"لبعض الوقت"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":16,"text":"سعيدة","ext":{"alternatives":[{"words":"مسرورة"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":19,"text":"والبس","ext":{"alternatives":[{"words":"وارتد"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":20,"text":"ثيابك الجميلة","ext":{"alternatives":[{"words":"ملابسك الأنيقة"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":18,"text":"يريدان","ext":{"alternatives":[{"words":"إنهما يريدان"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":19,"text":"تحضير","ext":{"alternatives":[{"words":"صنع"},{"words":"إعداد"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":20,"text":"كعكة كبيرة","ext":{"alternatives":[{"words":"قالب حلوى كبير"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":24,"text":"زفاف","ext":{"alternatives":[{"words":"عرس"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":0,"text":"صاح","ext":{"alternatives":[{"words":"صرخ"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":4,"text":"البيضة كانت","ext":{"alternatives":[{"words":"كانت البيضة"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":6,"text":"لصنع","ext":{"alternatives":[{"words":"لعمل"},{"words":"لتحضير"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":20,"text":"العرس","ext":{"alternatives":[{"words":"الزفاف"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":2,"text":"لإزعاجهما","ext":{"alternatives":[{"words":"لمضايقتهما"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":8,"text":"المساعدة","ext":{"alternatives":[{"words":"أن نساعد"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":3,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":2,"text":"التقى","ext":{"alternatives":[{"words":"قابل"},{"words":"صادف"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":5,"text":"يبنيان","ext":{"alternatives":[{"words":"وهما يبنيان"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":9,"text":"هل يمكننا","ext":{"alternatives":[{"words":"أيمكننا"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":15,"text":"الغليظة","ext":{"alternatives":[{"words":"القوية"},{"words":"المتينة"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":2,"text":"كسرت","ext":{"alternatives":[{"words":"انكسرت"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":0,"text":"صاح","ext":{"alternatives":[{"words":"صرخ"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":8,"text":"لأختي","ext":{"alternatives":[{"words":"من أجل أختي"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":10,"text":"أعطاني","ext":{"alternatives":[{"words":"منحني"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":21,"text":"لعمل","ext":{"alternatives":[{"words":"لصنع"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":25,"text":"زواجها","ext":{"alternatives":[{"words":"زفافها"},{"words":"عرسها"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":0,"text":"أسف","ext":{"alternatives":[{"words":"ندم"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":11,"text":"بخصوص","ext":{"alternatives":[{"words":"بشأن"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":16,"text":"القش","ext":{"alternatives":[{"words":"التبن"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":0,"text":"أخذ","ext":{"alternatives":[{"words":"حمل"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":3,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":0,"text":"وبينما","ext":{"alternatives":[{"words":"وفيما"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":6,"text":"اعترضه","ext":{"alternatives":[{"words":"قابله"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":14,"text":"لذيذ","ext":{"alternatives":[{"words":"شهي"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":17,"text":"بقضمه","ext":{"alternatives":[{"words":"بلقمة"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":8,"text":"التهمته كله","ext":{"alternatives":[{"words":"أكلته كله"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":6,"text":"ذاك","ext":{"alternatives":[{"words":"ذلك"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":11,"text":"أعطاني","ext":{"alternatives":[{"words":"منحني"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":24,"text":"هشما","ext":{"alternatives":[{"words":"كسرا"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":28,"text":"سنصنع","ext":{"alternatives":[{"words":"سنعمل"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":43,"text":"ترى","ext":{"alternatives":[{"words":"يا ترى"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":0,"text":"اعتذرت","ext":{"alternatives":[{"words":"أسفت"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":6,"text":"قرر","ext":{"alternatives":[{"words":"وافق على"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":8,"text":"يسلم","ext":{"alternatives":[{"words":"يعطي"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":16,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":4,"text":"فرت","ext":{"alternatives":[{"words":"هربت"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":7,"text":"ورجعت","ext":{"alternatives":[{"words":"وعادت"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":0,"text":"أضاع","ext":{"alternatives":[{"words":"ضل"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":12,"text":"بصدد تناول الطعام","ext":{"alternatives":[{"words":"يأكلون"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":0,"text":"صاح","ext":{"alternatives":[{"words":"صرخ"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":3,"text":"عساي أن","ext":{"alternatives":[{"words":"يمكنني أن"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":8,"text":"هربت","ext":{"alternatives":[{"words":"فرت"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":0,"text":"فكرت","ext":{"alternatives":[{"words":"تأملت"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":3,"text":"قليلا","ext":{"alternatives":[{"words":"لبعض الوقت"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":16,"text":"سعيدة","ext":{"alternatives":[{"words":"مسرورة"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":19,"text":"والبس","ext":{"alternatives":[{"words":"وارتد"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":20,"text":"ثيابك الجميلة","ext":{"alternatives":[{"words":"ملابسك الأنيقة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":2,"text":"حديقة","ext":{"alternatives":[{"words":"جنينة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":3,"text":"رائعة","ext":{"alternatives":[{"words":"جميلة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":13,"text":"أجمل","ext":{"alternatives":[{"words":"أفضل"}]}}

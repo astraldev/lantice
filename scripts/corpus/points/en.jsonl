@@ -492,11 +492,11 @@
 {"story":"fr-le-debat-en-classe","sentence":2,"token":3,"text":"professor","ext":{"alternatives":[{"words":"teacher"},{"words":"lecturer"}]}}
 {"story":"fr-le-debat-en-classe","sentence":2,"token":4,"text":"watched","ext":{"alternatives":[{"words":"was watching"},{"words":"observed"}]}}
 {"story":"fr-le-debat-en-classe","sentence":3,"token":2,"text":"first","ext":{"alternatives":[{"words":"up first"}]}}
-{"story":"fr-le-debat-en-classe","sentence":3,"token":4,"text":"means","ext":{"alternatives":[{"words":"is"}]}}
-{"story":"fr-le-debat-en-classe","sentence":3,"token":5,"text":"state","ext":{"alternatives":[{"words":"government"}]}}
-{"story":"fr-le-debat-en-classe","sentence":3,"token":7,"text":"Period","ext":{"alternatives":[{"words":"Full stop"}]}}
-{"story":"fr-le-debat-en-classe","sentence":4,"token":1,"text":"symbols","ext":{"alternatives":[{"words":"signs"}]}}
-{"story":"fr-le-debat-en-classe","sentence":4,"token":9,"text":"asserted","ext":{"alternatives":[{"words":"stated"},{"words":"declared"}]}}
+{"story":"fr-le-debat-en-classe","sentence":4,"token":1,"text":"means","ext":{"alternatives":[{"words":"is"}]}}
+{"story":"fr-le-debat-en-classe","sentence":4,"token":2,"text":"state","ext":{"alternatives":[{"words":"government"}]}}
+{"story":"fr-le-debat-en-classe","sentence":4,"token":4,"text":"Period","ext":{"alternatives":[{"words":"Full stop"}]}}
+{"story":"fr-le-debat-en-classe","sentence":4,"token":6,"text":"symbols","ext":{"alternatives":[{"words":"signs"}]}}
+{"story":"fr-le-debat-en-classe","sentence":4,"token":14,"text":"asserted","ext":{"alternatives":[{"words":"stated"},{"words":"declared"}]}}
 {"story":"fr-le-debat-en-classe","sentence":5,"token":7,"text":"tighten","ext":{"alternatives":[{"words":"knot"},{"words":"clench"}]}}
 {"story":"fr-le-debat-en-classe","sentence":6,"token":2,"text":"seem to want","ext":{"alternatives":[{"words":"look like you want"}]}}
 {"story":"fr-le-debat-en-classe","sentence":7,"token":2,"text":"genuine","ext":{"alternatives":[{"words":"real"},{"words":"sincere"}]}}
@@ -1077,7 +1077,7 @@
 {"story":"ja-gasp-0052-simbegwire","sentence":4,"token":4,"text":"came","ext":{"alternatives":[{"words":"returned"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":4,"token":17,"text":"ran","ext":{"alternatives":[{"words":"hurried"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":5,"token":1,"text":"stopped","ext":{"alternatives":[{"words":"stood"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":5,"token":17,"text":"meet","ext":{"alternatives":[{"words":"get to know"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":6,"token":4,"text":"meet","ext":{"alternatives":[{"words":"get to know"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":7,"token":25,"text":"happy","ext":{"alternatives":[{"words":"glad"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":9,"token":6,"text":"accept","ext":{"alternatives":[{"words":"welcome"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":10,"token":4,"text":"no longer had","ext":{"alternatives":[{"words":"did not have any more"}]}}
@@ -1106,11 +1106,11 @@
 {"story":"ja-gasp-0052-simbegwire","sentence":34,"token":13,"text":"strict","ext":{"alternatives":[{"words":"hard"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":37,"token":2,"text":"scared","ext":{"alternatives":[{"words":"afraid"},{"words":"frightened"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":37,"token":6,"text":"angry","ext":{"alternatives":[{"words":"mad"},{"words":"upset"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":39,"token":10,"text":"agreed","ext":{"alternatives":[{"words":"decided"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":40,"token":6,"text":"Eventually","ext":{"alternatives":[{"words":"In the end"},{"words":"Finally"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":41,"token":1,"text":"so sorry","ext":{"alternatives":[{"words":"very sorry"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":44,"token":1,"text":"prepared","ext":{"alternatives":[{"words":"made"},{"words":"cooked"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":44,"token":5,"text":"favourite","ext":{"alternatives":[{"words":"favorite"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":38,"token":34,"text":"agreed","ext":{"alternatives":[{"words":"decided"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":39,"token":6,"text":"Eventually","ext":{"alternatives":[{"words":"In the end"},{"words":"Finally"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":40,"token":1,"text":"so sorry","ext":{"alternatives":[{"words":"very sorry"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":43,"token":1,"text":"prepared","ext":{"alternatives":[{"words":"made"},{"words":"cooked"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":43,"token":5,"text":"favourite","ext":{"alternatives":[{"words":"favorite"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":0,"token":10,"text":"greedy","ext":{"alternatives":[{"words":"selfish"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":4,"text":"carefully","ext":{"alternatives":[{"words":"closely"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":4,"text":"rattled","ext":{"alternatives":[{"words":"chattered"}]}}
@@ -1299,58 +1299,58 @@
 {"story":"ja-gasp-0262-magozwe","sentence":13,"token":3,"text":"dirt","ext":{"alternatives":[{"words":"dust"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":14,"token":6,"text":"read","ext":{"alternatives":[{"words":"make out"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":15,"token":17,"text":"daydream","ext":{"alternatives":[{"words":"dream"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":17,"token":17,"text":"Hello","ext":{"alternatives":[{"words":"Hi"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":18,"token":6,"text":"place","ext":{"alternatives":[{"words":"spot"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":19,"token":22,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":20,"token":8,"text":"got used to","ext":{"alternatives":[{"words":"became used to"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":21,"token":6,"text":"especially","ext":{"alternatives":[{"words":"particularly"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":21,"token":17,"text":"of people's lives","ext":{"alternatives":[{"words":"about people's lives"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":22,"token":25,"text":"midday","ext":{"alternatives":[{"words":"noon"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":22,"token":13,"text":"started going","ext":{"alternatives":[{"words":"began going"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":23,"token":9,"text":"picture book","ext":{"alternatives":[{"words":"storybook"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":24,"token":8,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":26,"token":4,"text":"began","ext":{"alternatives":[{"words":"started"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":27,"token":17,"text":"carefully","ext":{"alternatives":[{"words":"attentively"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":28,"token":6,"text":"ate","ext":{"alternatives":[{"words":"had a meal"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":30,"token":14,"text":"famous","ext":{"alternatives":[{"words":"well-known"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":32,"token":1,"text":"explained","ext":{"alternatives":[{"words":"told him"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":33,"token":2,"text":"about","ext":{"alternatives":[{"words":"over"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":33,"token":21,"text":"stupid","ext":{"alternatives":[{"words":"dumb"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":34,"token":3,"text":"beat","ext":{"alternatives":[{"words":"hit"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":34,"token":11,"text":"afraid","ext":{"alternatives":[{"words":"scared"},{"words":"frightened"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":34,"token":12,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":35,"token":3,"text":"fears","ext":{"alternatives":[{"words":"worries"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":35,"token":6,"text":"Over time","ext":{"alternatives":[{"words":"Little by little"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":37,"token":0,"text":"Altogether","ext":{"alternatives":[{"words":"In total"},{"words":"In all"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":37,"token":9,"text":"Along with","ext":{"alternatives":[{"words":"Together with"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":38,"token":6,"text":"difficult","ext":{"alternatives":[{"words":"hard"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":39,"token":13,"text":"Like them","ext":{"alternatives":[{"words":"Just like them"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":40,"token":5,"text":"yard","ext":{"alternatives":[{"words":"garden"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":40,"token":13,"text":"reading","ext":{"alternatives":[{"words":"and reading"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":41,"token":15,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":18,"token":0,"text":"Hello","ext":{"alternatives":[{"words":"Hi"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":18,"token":9,"text":"place","ext":{"alternatives":[{"words":"spot"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":20,"token":10,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":21,"token":8,"text":"got used to","ext":{"alternatives":[{"words":"became used to"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":22,"token":6,"text":"especially","ext":{"alternatives":[{"words":"particularly"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":22,"token":17,"text":"of people's lives","ext":{"alternatives":[{"words":"about people's lives"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":23,"token":25,"text":"midday","ext":{"alternatives":[{"words":"noon"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":23,"token":13,"text":"started going","ext":{"alternatives":[{"words":"began going"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":24,"token":9,"text":"picture book","ext":{"alternatives":[{"words":"storybook"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":25,"token":8,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":27,"token":4,"text":"began","ext":{"alternatives":[{"words":"started"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":28,"token":17,"text":"carefully","ext":{"alternatives":[{"words":"attentively"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":29,"token":6,"text":"ate","ext":{"alternatives":[{"words":"had a meal"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":31,"token":14,"text":"famous","ext":{"alternatives":[{"words":"well-known"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":33,"token":1,"text":"explained","ext":{"alternatives":[{"words":"told him"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":34,"token":2,"text":"about","ext":{"alternatives":[{"words":"over"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":34,"token":21,"text":"stupid","ext":{"alternatives":[{"words":"dumb"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":35,"token":3,"text":"beat","ext":{"alternatives":[{"words":"hit"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":35,"token":11,"text":"afraid","ext":{"alternatives":[{"words":"scared"},{"words":"frightened"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":35,"token":12,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":36,"token":3,"text":"fears","ext":{"alternatives":[{"words":"worries"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":36,"token":6,"text":"Over time","ext":{"alternatives":[{"words":"Little by little"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":38,"token":0,"text":"Altogether","ext":{"alternatives":[{"words":"In total"},{"words":"In all"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":38,"token":9,"text":"Along with","ext":{"alternatives":[{"words":"Together with"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":39,"token":6,"text":"difficult","ext":{"alternatives":[{"words":"hard"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":40,"token":13,"text":"Like them","ext":{"alternatives":[{"words":"Just like them"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":41,"token":5,"text":"yard","ext":{"alternatives":[{"words":"garden"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":41,"token":13,"text":"reading","ext":{"alternatives":[{"words":"and reading"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":15,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":4,"text":"granny","ext":{"alternatives":[{"words":"grandma"},{"words":"grandmother"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":20,"text":"large","ext":{"alternatives":[{"words":"big"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":14,"text":"grabbed","ext":{"alternatives":[{"words":"snatched"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":20,"text":"shot","ext":{"alternatives":[{"words":"threw"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":7,"text":"is no","ext":{"alternatives":[{"words":"isn't any"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":20,"text":"is no","ext":{"alternatives":[{"words":"isn't any"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":5,"text":"teasing","ext":{"alternatives":[{"words":"making fun of"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":8,"text":"can't","ext":{"alternatives":[{"words":"are unable to"},{"words":"cannot"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":1,"text":"continued on","ext":{"alternatives":[{"words":"went on with"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":14,"text":"strong","ext":{"alternatives":[{"words":"sturdy"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":11,"text":"broke","ext":{"alternatives":[{"words":"snapped"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":1,"text":"fruit pickers","ext":{"alternatives":[{"words":"boys picking fruit"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":18,"text":"thatch","ext":{"alternatives":[{"words":"straw"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":17,"text":"nibble","ext":{"alternatives":[{"words":"bite"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":5,"text":"tasty","ext":{"alternatives":[{"words":"delicious"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":4,"text":"cried","ext":{"alternatives":[{"words":"shouted"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":26,"text":"carried on","ext":{"alternatives":[{"words":"continued on"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":9,"text":"agreed","ext":{"alternatives":[{"words":"consented"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":4,"text":"back","ext":{"alternatives":[{"words":"home"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":9,"text":"supper","ext":{"alternatives":[{"words":"dinner"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":22,"token":1,"text":"shall","ext":{"alternatives":[{"words":"should"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":15,"text":"care about","ext":{"alternatives":[{"words":"mind about"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":37,"text":"smart","ext":{"alternatives":[{"words":"best"},{"words":"nice"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":40,"text":"let's celebrate","ext":{"alternatives":[{"words":"let us celebrate"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":9,"text":"fruit pickers","ext":{"alternatives":[{"words":"boys picking fruit"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":18,"text":"thatch","ext":{"alternatives":[{"words":"straw"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":17,"text":"nibble","ext":{"alternatives":[{"words":"bite"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":5,"text":"tasty","ext":{"alternatives":[{"words":"delicious"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":4,"text":"cried","ext":{"alternatives":[{"words":"shouted"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":26,"text":"carried on","ext":{"alternatives":[{"words":"continued on"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":9,"text":"agreed","ext":{"alternatives":[{"words":"consented"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":4,"text":"back","ext":{"alternatives":[{"words":"home"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":9,"text":"supper","ext":{"alternatives":[{"words":"dinner"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":1,"text":"shall","ext":{"alternatives":[{"words":"should"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":15,"text":"care about","ext":{"alternatives":[{"words":"mind about"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":37,"text":"smart","ext":{"alternatives":[{"words":"best"},{"words":"nice"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":40,"text":"let's celebrate","ext":{"alternatives":[{"words":"let us celebrate"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":0,"token":3,"text":"wonderful","ext":{"alternatives":[{"words":"marvelous"},{"words":"lovely"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":1,"token":12,"text":"favourite","ext":{"alternatives":[{"words":"favorite"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":3,"token":5,"text":"big","ext":{"alternatives":[{"words":"large"}]}}
@@ -1398,8 +1398,8 @@
 {"story":"ja-gasp-0315-sakima-s-song","sentence":14,"token":17,"text":"dismissed","ext":{"alternatives":[{"words":"brushed off"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":16,"token":0,"text":"However","ext":{"alternatives":[{"words":"But"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":16,"token":9,"text":"supported","ext":{"alternatives":[{"words":"backed"}]}}
-{"story":"ja-gasp-0315-sakima-s-song","sentence":16,"token":15,"text":"soothe","ext":{"alternatives":[{"words":"calm"},{"words":"comfort"}]}}
-{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":2,"text":"soothe","ext":{"alternatives":[{"words":"calm"},{"words":"comfort"}]}}
+{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":4,"text":"soothe","ext":{"alternatives":[{"words":"calm"},{"words":"comfort"}]}}
+{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":12,"text":"soothe","ext":{"alternatives":[{"words":"calm"},{"words":"comfort"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":18,"token":9,"text":"lead","ext":{"alternatives":[{"words":"take"},{"words":"guide"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":19,"token":22,"text":"show","ext":{"alternatives":[{"words":"appear"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":20,"token":2,"text":"stopped","ext":{"alternatives":[{"words":"paused"}]}}
@@ -1587,8 +1587,8 @@
 {"story":"ja-gasp-0315-sakima-s-song","sentence":15,"token":0,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":15,"token":4,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":16,"token":2,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"ja-gasp-0315-sakima-s-song","sentence":16,"token":18,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":0,"text":"They will","ext":{"alternatives":[{"words":"they'll"}]}}
+{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":7,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":10,"text":"They will","ext":{"alternatives":[{"words":"they'll"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":21,"token":17,"text":"he will","ext":{"alternatives":[{"words":"he'll"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":24,"token":0,"text":"They had","ext":{"alternatives":[{"words":"they'd"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":3,"token":0,"text":"She would","ext":{"alternatives":[{"words":"she'd"}]}}
@@ -1596,20 +1596,20 @@
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":1,"text":"liked to learn","ext":{"alternatives":[{"words":"enjoyed learning"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":13,"token":1,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":21,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":6,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":19,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":14,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":3,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":1,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":9,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":15,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":1,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":25,"token":1,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":13,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":19,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":25,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":30,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":40,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":27,"token":2,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":31,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":9,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":15,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":47,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":54,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":13,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":19,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":25,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":30,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":40,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":22,"token":2,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":0,"token":1,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":0,"token":3,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":1,"token":8,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
@@ -1639,23 +1639,23 @@
 {"story":"ja-gasp-0262-magozwe","sentence":6,"token":15,"text":"You're","ext":{"alternatives":[{"words":"you are"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":13,"token":16,"text":"he would","ext":{"alternatives":[{"words":"he'd"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":14,"token":1,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":17,"token":18,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":19,"token":2,"text":"you will","ext":{"alternatives":[{"words":"you'll"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":23,"token":18,"text":"What is","ext":{"alternatives":[{"words":"what's"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":24,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":24,"token":10,"text":"What's","ext":{"alternatives":[{"words":"what is"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":25,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":25,"token":4,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":27,"token":1,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":27,"token":7,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":28,"token":1,"text":"they would","ext":{"alternatives":[{"words":"they'd"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":31,"token":15,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":34,"token":13,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":36,"token":3,"text":"moved into","ext":{"alternatives":[{"words":"went to live in"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":39,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":41,"token":0,"text":"What is","ext":{"alternatives":[{"words":"what's"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":41,"token":7,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":41,"token":17,"text":"What's","ext":{"alternatives":[{"words":"what is"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":18,"token":1,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":19,"token":12,"text":"you will","ext":{"alternatives":[{"words":"you'll"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":24,"token":18,"text":"What is","ext":{"alternatives":[{"words":"what's"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":25,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":25,"token":10,"text":"What's","ext":{"alternatives":[{"words":"what is"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":26,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":26,"token":4,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":28,"token":1,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":28,"token":7,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":29,"token":1,"text":"they would","ext":{"alternatives":[{"words":"they'd"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":32,"token":15,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":35,"token":13,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":37,"token":3,"text":"moved into","ext":{"alternatives":[{"words":"went to live in"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":40,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":0,"text":"What is","ext":{"alternatives":[{"words":"what's"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":7,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":17,"text":"What's","ext":{"alternatives":[{"words":"what is"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":2,"token":12,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":4,"token":13,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":6,"token":14,"text":"They are","ext":{"alternatives":[{"words":"they're"}]}}
@@ -1689,9 +1689,9 @@
 {"story":"ja-gasp-0052-simbegwire","sentence":24,"token":21,"text":"doesn't","ext":{"alternatives":[{"words":"does not"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":35,"token":10,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":38,"token":9,"text":"you have","ext":{"alternatives":[{"words":"you've"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":39,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":41,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":45,"token":11,"text":"she would","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":38,"token":24,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":40,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":44,"token":11,"text":"she would","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":21,"text":"What is","ext":{"alternatives":[{"words":"what's"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":7,"token":1,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":14,"token":5,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
@@ -1852,8 +1852,8 @@
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":2,"token":8,"text":"One day","ext":{"alternatives":[{"words":"Once"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":3,"token":4,"text":"edge","ext":{"alternatives":[{"words":"bank"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":3,"token":9,"text":"started arguing","ext":{"alternatives":[{"words":"began to argue"}]}}
-{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":3,"token":23,"text":"Yes","ext":{"alternatives":[{"words":"Oh yes"}]}}
-{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":4,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":0,"text":"Yes","ext":{"alternatives":[{"words":"Oh yes"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":7,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":5,"token":17,"text":"across","ext":{"alternatives":[{"words":"over"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":6,"token":16,"text":"started to sink","ext":{"alternatives":[{"words":"began to sink"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":7,"token":13,"text":"tore","ext":{"alternatives":[{"words":"split"}]}}
@@ -1966,8 +1966,8 @@
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":8,"token":0,"text":"I'm lost","ext":{"alternatives":[{"words":"I am lost"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":9,"token":16,"text":"answered","ext":{"alternatives":[{"words":"replied"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":13,"token":3,"text":"had to","ext":{"alternatives":[{"words":"needed to"}]}}
-{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":13,"token":24,"text":"visit","ext":{"alternatives":[{"words":"see"}]}}
-{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":14,"token":0,"text":"Sweep","ext":{"alternatives":[{"words":"Clean"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":14,"token":11,"text":"visit","ext":{"alternatives":[{"words":"see"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":14,"token":14,"text":"Sweep","ext":{"alternatives":[{"words":"Clean"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":15,"token":10,"text":"hairs","ext":{"alternatives":[{"words":"strands of hair"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":16,"token":15,"text":"kraal","ext":{"alternatives":[{"words":"pen"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":17,"token":6,"text":"looked for","ext":{"alternatives":[{"words":"searched for"}]}}
@@ -1976,7 +1976,7 @@
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":0,"token":7,"text":"riverside","ext":{"alternatives":[{"words":"riverbank"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":1,"token":4,"text":"going for a stroll","ext":{"alternatives":[{"words":"taking a stroll"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":1,"token":7,"text":"stroll","ext":{"alternatives":[{"words":"walk"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":2,"token":16,"text":"screaming","ext":{"alternatives":[{"words":"yelling"}]}}
+{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":2,"text":"screaming","ext":{"alternatives":[{"words":"yelling"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":2,"token":10,"text":"stepped on","ext":{"alternatives":[{"words":"trod on"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":1,"text":"apologised","ext":{"alternatives":[{"words":"apologized"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":5,"token":14,"text":"Someday","ext":{"alternatives":[{"words":"One day"}]}}
@@ -2067,25 +2067,25 @@
 {"story":"no-gasp-0052-simbegwire","sentence":20,"token":1,"text":"precious","ext":{"alternatives":[{"words":"beloved"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":21,"token":3,"text":"upset","ext":{"alternatives":[{"words":"distraught"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":22,"token":16,"text":"followed","ext":{"alternatives":[{"words":"took"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":26,"token":1,"text":"next morning","ext":{"alternatives":[{"words":"following morning"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":28,"token":7,"text":"rustling","ext":{"alternatives":[{"words":"stirring"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":32,"token":1,"text":"aunt","ext":{"alternatives":[{"words":"auntie"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":33,"token":15,"text":"tucked her in bed","ext":{"alternatives":[{"words":"put her to bed"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":35,"token":3,"text":"returned home","ext":{"alternatives":[{"words":"came home"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":36,"token":17,"text":"perhaps","ext":{"alternatives":[{"words":"maybe"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":37,"token":7,"text":"in the direction of","ext":{"alternatives":[{"words":"towards"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":39,"token":12,"text":"far away","ext":{"alternatives":[{"words":"afar"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":39,"token":11,"text":"from far away","ext":{"alternatives":[{"words":"in the distance"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":40,"token":2,"text":"scared","ext":{"alternatives":[{"words":"afraid"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":40,"token":6,"text":"angry","ext":{"alternatives":[{"words":"mad"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":41,"token":13,"text":"perfect","ext":{"alternatives":[{"words":"wonderful"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":44,"token":14,"text":"try again","ext":{"alternatives":[{"words":"have another chance"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":45,"token":6,"text":"put her arms around","ext":{"alternatives":[{"words":"hugged"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":46,"token":16,"text":"meal","ext":{"alternatives":[{"words":"dinner"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":46,"token":19,"text":"feast","ext":{"alternatives":[{"words":"banquet"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":47,"token":20,"text":"adults","ext":{"alternatives":[{"words":"grownups"},{"words":"grown-ups"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":47,"token":13,"text":"full","ext":{"alternatives":[{"words":"stuffed"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":48,"token":13,"text":"return","ext":{"alternatives":[{"words":"go back"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":25,"token":1,"text":"next morning","ext":{"alternatives":[{"words":"following morning"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":27,"token":7,"text":"rustling","ext":{"alternatives":[{"words":"stirring"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":31,"token":1,"text":"aunt","ext":{"alternatives":[{"words":"auntie"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":32,"token":15,"text":"tucked her in bed","ext":{"alternatives":[{"words":"put her to bed"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":34,"token":3,"text":"returned home","ext":{"alternatives":[{"words":"came home"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":35,"token":17,"text":"perhaps","ext":{"alternatives":[{"words":"maybe"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":36,"token":7,"text":"in the direction of","ext":{"alternatives":[{"words":"towards"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":38,"token":12,"text":"far away","ext":{"alternatives":[{"words":"afar"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":38,"token":11,"text":"from far away","ext":{"alternatives":[{"words":"in the distance"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":39,"token":2,"text":"scared","ext":{"alternatives":[{"words":"afraid"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":39,"token":6,"text":"angry","ext":{"alternatives":[{"words":"mad"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":40,"token":13,"text":"perfect","ext":{"alternatives":[{"words":"wonderful"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":43,"token":14,"text":"try again","ext":{"alternatives":[{"words":"have another chance"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":44,"token":6,"text":"put her arms around","ext":{"alternatives":[{"words":"hugged"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":45,"token":16,"text":"meal","ext":{"alternatives":[{"words":"dinner"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":45,"token":19,"text":"feast","ext":{"alternatives":[{"words":"banquet"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":46,"token":20,"text":"adults","ext":{"alternatives":[{"words":"grownups"},{"words":"grown-ups"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":46,"token":13,"text":"full","ext":{"alternatives":[{"words":"stuffed"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":47,"token":13,"text":"return","ext":{"alternatives":[{"words":"go back"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":0,"token":3,"text":"story","ext":{"alternatives":[{"words":"tale"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":5,"text":"searching","ext":{"alternatives":[{"words":"looking"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":4,"token":11,"text":"be sure","ext":{"alternatives":[{"words":"make sure"}]}}
@@ -2222,7 +2222,7 @@
 {"story":"no-gasp-0262-magozwe","sentence":29,"token":3,"text":"talk","ext":{"alternatives":[{"words":"chat"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":31,"token":15,"text":"soccer","ext":{"alternatives":[{"words":"football"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":32,"token":15,"text":"it's time","ext":{"alternatives":[{"words":"it is time"}]}}
-{"story":"no-gasp-0262-magozwe","sentence":33,"token":9,"text":"of","ext":{"alternatives":[{"words":"about"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":33,"token":5,"text":"of","ext":{"alternatives":[{"words":"about"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":35,"token":11,"text":"afraid","ext":{"alternatives":[{"words":"scared"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":36,"token":10,"text":"reassured","ext":{"alternatives":[{"words":"assured"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":38,"token":0,"text":"Altogether","ext":{"alternatives":[{"words":"In total"}]}}
@@ -2231,27 +2231,27 @@
 {"story":"no-gasp-0262-magozwe","sentence":41,"token":5,"text":"yard","ext":{"alternatives":[{"words":"garden"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":42,"token":15,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
 {"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":4,"text":"granny","ext":{"alternatives":[{"words":"grandma"},{"words":"grandmother"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":5,"text":"large","ext":{"alternatives":[{"words":"big"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":14,"text":"grabbed","ext":{"alternatives":[{"words":"snatched"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":4,"text":"cried","ext":{"alternatives":[{"words":"shouted"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":0,"text":"Along the way","ext":{"alternatives":[{"words":"On the way"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":10,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":9,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":4,"text":"for breaking","ext":{"alternatives":[{"words":"they broke"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":19,"text":"continued on","ext":{"alternatives":[{"words":"went on with"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":11,"text":"delicious","ext":{"alternatives":[{"words":"tasty"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":17,"text":"nibble","ext":{"alternatives":[{"words":"bite"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":5,"text":"tasty","ext":{"alternatives":[{"words":"delicious"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":26,"text":"carried on","ext":{"alternatives":[{"words":"continued"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":9,"text":"supper time","ext":{"alternatives":[{"words":"dinnertime"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":13,"text":"got lost","ext":{"alternatives":[{"words":"lost his way"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":19,"text":"arrived","ext":{"alternatives":[{"words":"got there"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":23,"token":1,"text":"shall","ext":{"alternatives":[{"words":"should"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":23,"token":15,"text":"return for","ext":{"alternatives":[{"words":"exchange for"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":27,"token":5,"text":"while","ext":{"alternatives":[{"words":"moment"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":27,"token":17,"text":"gifts","ext":{"alternatives":[{"words":"presents"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":28,"token":12,"text":"smart","ext":{"alternatives":[{"words":"nice"},{"words":"best"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":28,"token":21,"text":"that's what Vusi did","ext":{"alternatives":[{"words":"that is exactly what Vusi did"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":20,"text":"large","ext":{"alternatives":[{"words":"big"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":14,"text":"grabbed","ext":{"alternatives":[{"words":"snatched"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":4,"text":"cried","ext":{"alternatives":[{"words":"shouted"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":0,"text":"Along the way","ext":{"alternatives":[{"words":"On the way"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":4,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":39,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":4,"text":"for breaking","ext":{"alternatives":[{"words":"they broke"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":19,"text":"continued on","ext":{"alternatives":[{"words":"went on with"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":11,"text":"delicious","ext":{"alternatives":[{"words":"tasty"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":17,"text":"nibble","ext":{"alternatives":[{"words":"bite"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":5,"text":"tasty","ext":{"alternatives":[{"words":"delicious"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":26,"text":"carried on","ext":{"alternatives":[{"words":"continued"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":9,"text":"supper time","ext":{"alternatives":[{"words":"dinnertime"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":13,"text":"got lost","ext":{"alternatives":[{"words":"lost his way"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":19,"text":"arrived","ext":{"alternatives":[{"words":"got there"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":1,"text":"shall","ext":{"alternatives":[{"words":"should"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":9,"text":"return for","ext":{"alternatives":[{"words":"exchange for"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":5,"text":"while","ext":{"alternatives":[{"words":"moment"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":17,"text":"gifts","ext":{"alternatives":[{"words":"presents"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":37,"text":"smart","ext":{"alternatives":[{"words":"nice"},{"words":"best"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":22,"token":2,"text":"that's what Vusi did","ext":{"alternatives":[{"words":"that is exactly what Vusi did"}]}}
 {"story":"no-gasp-0294-grandma-s-bananas","sentence":0,"token":3,"text":"wonderful","ext":{"alternatives":[{"words":"lovely"}]}}
 {"story":"no-gasp-0294-grandma-s-bananas","sentence":1,"token":14,"text":"invited","ext":{"alternatives":[{"words":"asked"}]}}
 {"story":"no-gasp-0294-grandma-s-bananas","sentence":9,"token":2,"text":"stubborn","ext":{"alternatives":[{"words":"obstinate"}]}}
@@ -2287,7 +2287,7 @@
 {"story":"no-gasp-0315-sakima-s-song","sentence":12,"token":9,"text":"very quiet","ext":{"alternatives":[{"words":"really quiet"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":13,"token":2,"text":"wrong","ext":{"alternatives":[{"words":"the matter"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":13,"token":15,"text":"missing","ext":{"alternatives":[{"words":"gone"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":16,"token":15,"text":"soothe","ext":{"alternatives":[{"words":"calm"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":17,"token":4,"text":"soothe","ext":{"alternatives":[{"words":"calm"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":18,"token":9,"text":"lead","ext":{"alternatives":[{"words":"take"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":19,"token":2,"text":"below","ext":{"alternatives":[{"words":"under"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":21,"token":3,"text":"what they were doing","ext":{"alternatives":[{"words":"their work"}]}}
@@ -2384,8 +2384,8 @@
 {"story":"no-gasp-0134-if-i-were","sentence":9,"token":5,"text":"I would","ext":{"alternatives":[{"words":"I'd"}]}}
 {"story":"no-gasp-0134-if-i-were","sentence":10,"token":5,"text":"I would","ext":{"alternatives":[{"words":"I'd"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":3,"token":18,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":3,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":3,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":6,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
 {"story":"no-gasp-0004-goat-dog-and-cow","sentence":2,"token":7,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"no-gasp-0004-goat-dog-and-cow","sentence":5,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
 {"story":"no-gasp-0004-goat-dog-and-cow","sentence":6,"token":9,"text":"She is","ext":{"alternatives":[{"words":"she's"}]}}
@@ -2404,8 +2404,8 @@
 {"story":"no-gasp-0234-andiswa-soccer-star","sentence":4,"token":15,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
 {"story":"no-gasp-0141-chicken-and-millipede","sentence":10,"token":18,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":2,"token":1,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":0,"text":"Can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":4,"text":"you're","ext":{"alternatives":[{"words":"you are"}]}}
+{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":7,"text":"Can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":11,"text":"you're","ext":{"alternatives":[{"words":"you are"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":4,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":8,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":5,"token":2,"text":"wouldn't","ext":{"alternatives":[{"words":"would not"}]}}
@@ -2448,11 +2448,11 @@
 {"story":"no-gasp-0315-sakima-s-song","sentence":3,"token":10,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":10,"token":0,"text":"She would","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":13,"token":0,"text":"What is","ext":{"alternatives":[{"words":"what's"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":14,"token":19,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":15,"token":0,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":15,"token":0,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":15,"token":4,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":16,"token":2,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":16,"token":18,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":17,"token":0,"text":"They will","ext":{"alternatives":[{"words":"they'll"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":17,"token":7,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":17,"token":10,"text":"They will","ext":{"alternatives":[{"words":"they'll"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":22,"token":17,"text":"he will","ext":{"alternatives":[{"words":"he'll"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":25,"token":0,"text":"They had","ext":{"alternatives":[{"words":"they'd"}]}}
 {"story":"no-gasp-0243-holidays-with-grandmother","sentence":23,"token":20,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
@@ -2467,21 +2467,21 @@
 {"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":6,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
 {"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":15,"token":1,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":24,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":6,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":8,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":14,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":3,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":1,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":1,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":7,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":1,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":1,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":27,"token":13,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":27,"token":19,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":28,"token":0,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":28,"token":5,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":28,"token":15,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":28,"token":21,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":19,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":8,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":14,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":3,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":31,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":1,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":7,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":47,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":54,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":13,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":19,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":25,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":30,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":40,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":22,"token":2,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":3,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":4,"token":1,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":6,"token":15,"text":"You're","ext":{"alternatives":[{"words":"you are"}]}}
@@ -2525,11 +2525,11 @@
 {"story":"no-gasp-0052-simbegwire","sentence":15,"token":1,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":16,"token":7,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":24,"token":21,"text":"doesn't","ext":{"alternatives":[{"words":"does not"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":38,"token":10,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":41,"token":9,"text":"you have","ext":{"alternatives":[{"words":"you've"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":42,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":44,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":48,"token":11,"text":"she would","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":37,"token":10,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":40,"token":9,"text":"you have","ext":{"alternatives":[{"words":"you've"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":40,"token":24,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":43,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":47,"token":11,"text":"she would","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":21,"text":"What is","ext":{"alternatives":[{"words":"what's"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":7,"token":1,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":14,"token":5,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
@@ -2782,19 +2782,19 @@
 {"story":"es-el-puente-de-septiembre","sentence":4,"token":2,"text":"elderly","ext":{"alternatives":[{"words":"old"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":4,"token":20,"text":"truly","ext":{"alternatives":[{"words":"really"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":4,"token":26,"text":"Cove","ext":{"alternatives":[{"words":"bay"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":6,"token":3,"text":"looked at each other","ext":{"alternatives":[{"words":"exchanged looks"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":7,"token":1,"text":"could","ext":{"alternatives":[{"words":"might"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":7,"token":5,"text":"shrugging","ext":{"alternatives":[{"words":"with a shrug"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":8,"token":1,"text":"went back","ext":{"alternatives":[{"words":"returned"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":8,"token":13,"text":"there","ext":{"alternatives":[{"words":"to it"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":9,"token":1,"text":"trail","ext":{"alternatives":[{"words":"path"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":10,"token":4,"text":"hold onto","ext":{"alternatives":[{"words":"hang on to"},{"words":"grab"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":10,"token":16,"text":"stunning","ext":{"alternatives":[{"words":"impressive"},{"words":"breathtaking"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":11,"token":2,"text":"reached","ext":{"alternatives":[{"words":"got to"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":11,"token":11,"text":"broke through","ext":{"alternatives":[{"words":"came through"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":12,"token":10,"text":"pool","ext":{"alternatives":[{"words":"swimming pool"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":13,"token":0,"text":"Good thing","ext":{"alternatives":[{"words":"It's a good thing"},{"words":"Luckily"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":13,"token":14,"text":"failed","ext":{"alternatives":[{"words":"thwarted"},{"words":"ruined"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":5,"token":3,"text":"looked at each other","ext":{"alternatives":[{"words":"exchanged looks"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":6,"token":1,"text":"could","ext":{"alternatives":[{"words":"might"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":6,"token":5,"text":"shrugging","ext":{"alternatives":[{"words":"with a shrug"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":7,"token":1,"text":"went back","ext":{"alternatives":[{"words":"returned"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":7,"token":13,"text":"there","ext":{"alternatives":[{"words":"to it"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":8,"token":1,"text":"trail","ext":{"alternatives":[{"words":"path"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":9,"token":4,"text":"hold onto","ext":{"alternatives":[{"words":"hang on to"},{"words":"grab"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":9,"token":16,"text":"stunning","ext":{"alternatives":[{"words":"impressive"},{"words":"breathtaking"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":10,"token":2,"text":"reached","ext":{"alternatives":[{"words":"got to"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":10,"token":11,"text":"broke through","ext":{"alternatives":[{"words":"came through"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":11,"token":10,"text":"pool","ext":{"alternatives":[{"words":"swimming pool"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":12,"token":0,"text":"Good thing","ext":{"alternatives":[{"words":"It's a good thing"},{"words":"Luckily"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":12,"token":14,"text":"failed","ext":{"alternatives":[{"words":"thwarted"},{"words":"ruined"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":0,"token":4,"text":"walked into","ext":{"alternatives":[{"words":"went into"},{"words":"entered"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":0,"token":11,"text":"window display","ext":{"alternatives":[{"words":"shop window"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":0,"token":13,"text":"gleamed","ext":{"alternatives":[{"words":"shone"}]}}
@@ -2897,10 +2897,10 @@
 {"story":"es-el-ascensor-que-no-llega","sentence":11,"token":12,"text":"everywhere","ext":{"alternatives":[{"words":"all over the place"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":13,"token":15,"text":"thinking","ext":{"alternatives":[{"words":"a thought"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":16,"token":4,"text":"apartment door","ext":{"alternatives":[{"words":"flat door"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":17,"token":0,"text":"That way","ext":{"alternatives":[{"words":"So"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":20,"token":5,"text":"returned","ext":{"alternatives":[{"words":"got back"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":20,"token":15,"text":"lobby bench","ext":{"alternatives":[{"words":"bench in the lobby"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":22,"token":17,"text":"field","ext":{"alternatives":[{"words":"area"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":16,"token":26,"text":"That way","ext":{"alternatives":[{"words":"So"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":19,"token":5,"text":"returned","ext":{"alternatives":[{"words":"got back"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":19,"token":15,"text":"lobby bench","ext":{"alternatives":[{"words":"bench in the lobby"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":21,"token":17,"text":"field","ext":{"alternatives":[{"words":"area"}]}}
 {"story":"es-el-juicio","sentence":0,"token":2,"text":"smelled of","ext":{"alternatives":[{"words":"smelt of"}]}}
 {"story":"es-el-juicio","sentence":1,"token":3,"text":"read","ext":{"alternatives":[{"words":"showed"}]}}
 {"story":"es-el-juicio","sentence":1,"token":10,"text":"malfunctioning","ext":{"alternatives":[{"words":"not working properly"}]}}
@@ -2912,19 +2912,19 @@
 {"story":"es-el-juicio","sentence":6,"token":17,"text":"encroached on","ext":{"alternatives":[{"words":"invaded"}]}}
 {"story":"es-el-juicio","sentence":7,"token":5,"text":"replied","ext":{"alternatives":[{"words":"answered"}]}}
 {"story":"es-el-juicio","sentence":7,"token":11,"text":"acted","ext":{"alternatives":[{"words":"had acted"}]}}
-{"story":"es-el-juicio","sentence":9,"token":3,"text":"called","ext":{"alternatives":[{"words":"summoned"}]}}
-{"story":"es-el-juicio","sentence":9,"token":19,"text":"over","ext":{"alternatives":[{"words":"more than"}]}}
-{"story":"es-el-juicio","sentence":10,"token":2,"text":"testified","ext":{"alternatives":[{"words":"stated"},{"words":"declared"}]}}
-{"story":"es-el-juicio","sentence":10,"token":18,"text":"land","ext":{"alternatives":[{"words":"plot"}]}}
-{"story":"es-el-juicio","sentence":12,"token":14,"text":"file","ext":{"alternatives":[{"words":"case file"}]}}
-{"story":"es-el-juicio","sentence":13,"token":1,"text":"estate","ext":{"alternatives":[{"words":"property"}]}}
-{"story":"es-el-juicio","sentence":14,"token":5,"text":"beneath","ext":{"alternatives":[{"words":"under"}]}}
-{"story":"es-el-juicio","sentence":15,"token":7,"text":"staring fixedly at","ext":{"alternatives":[{"words":"gazing fixedly at"}]}}
-{"story":"es-el-juicio","sentence":16,"token":6,"text":"hallway","ext":{"alternatives":[{"words":"corridor"}]}}
-{"story":"es-el-juicio","sentence":19,"token":14,"text":"delicate","ext":{"alternatives":[{"words":"sensitive"}]}}
-{"story":"es-el-juicio","sentence":21,"token":4,"text":"argue","ext":{"alternatives":[{"words":"dispute"}]}}
-{"story":"es-el-juicio","sentence":22,"token":8,"text":"glasses","ext":{"alternatives":[{"words":"spectacles"}]}}
-{"story":"es-el-juicio","sentence":23,"token":11,"text":"sides","ext":{"alternatives":[{"words":"parties"}]}}
+{"story":"es-el-juicio","sentence":8,"token":3,"text":"called","ext":{"alternatives":[{"words":"summoned"}]}}
+{"story":"es-el-juicio","sentence":8,"token":19,"text":"over","ext":{"alternatives":[{"words":"more than"}]}}
+{"story":"es-el-juicio","sentence":9,"token":2,"text":"testified","ext":{"alternatives":[{"words":"stated"},{"words":"declared"}]}}
+{"story":"es-el-juicio","sentence":9,"token":18,"text":"land","ext":{"alternatives":[{"words":"plot"}]}}
+{"story":"es-el-juicio","sentence":11,"token":14,"text":"file","ext":{"alternatives":[{"words":"case file"}]}}
+{"story":"es-el-juicio","sentence":11,"token":22,"text":"estate","ext":{"alternatives":[{"words":"property"}]}}
+{"story":"es-el-juicio","sentence":12,"token":5,"text":"beneath","ext":{"alternatives":[{"words":"under"}]}}
+{"story":"es-el-juicio","sentence":13,"token":7,"text":"staring fixedly at","ext":{"alternatives":[{"words":"gazing fixedly at"}]}}
+{"story":"es-el-juicio","sentence":15,"token":2,"text":"hallway","ext":{"alternatives":[{"words":"corridor"}]}}
+{"story":"es-el-juicio","sentence":17,"token":14,"text":"delicate","ext":{"alternatives":[{"words":"sensitive"}]}}
+{"story":"es-el-juicio","sentence":19,"token":4,"text":"argue","ext":{"alternatives":[{"words":"dispute"}]}}
+{"story":"es-el-juicio","sentence":20,"token":8,"text":"glasses","ext":{"alternatives":[{"words":"spectacles"}]}}
+{"story":"es-el-juicio","sentence":21,"token":11,"text":"sides","ext":{"alternatives":[{"words":"parties"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":0,"token":4,"text":"buzzes","ext":{"alternatives":[{"words":"is buzzing"},{"words":"bustles"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":1,"token":6,"text":"through","ext":{"alternatives":[{"words":"among"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":1,"token":15,"text":"knew","ext":{"alternatives":[{"words":"was familiar with"}]}}
@@ -2943,12 +2943,12 @@
 {"story":"es-el-mercado-de-artesanos","sentence":12,"token":1,"text":"sensed","ext":{"alternatives":[{"words":"felt"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":14,"token":3,"text":"her in the eyes","ext":{"alternatives":[{"words":"into her eyes"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":15,"token":13,"text":"half-understood","ext":{"alternatives":[{"words":"partly understood"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":17,"token":3,"text":"holds","ext":{"alternatives":[{"words":"keeps"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":17,"token":26,"text":"a big deal","ext":{"alternatives":[{"words":"important"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":17,"token":17,"text":"holds","ext":{"alternatives":[{"words":"keeps"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":17,"token":40,"text":"a big deal","ext":{"alternatives":[{"words":"important"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":18,"token":1,"text":"put the piece away","ext":{"alternatives":[{"words":"stored the piece"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":19,"token":9,"text":"testimony","ext":{"alternatives":[{"words":"testament"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":20,"token":0,"text":"Upon leaving","ext":{"alternatives":[{"words":"On leaving"},{"words":"As she left"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":21,"token":0,"text":"Some","ext":{"alternatives":[{"words":"Certain"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":20,"token":16,"text":"Some","ext":{"alternatives":[{"words":"Certain"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":0,"token":1,"text":"reached","ext":{"alternatives":[{"words":"got to"},{"words":"arrived at"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":1,"token":4,"text":"app","ext":{"alternatives":[{"words":"application"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":1,"token":15,"text":"because of","ext":{"alternatives":[{"words":"due to"}]}}
@@ -2965,22 +2965,22 @@
 {"story":"es-la-entrevista-final","sentence":1,"token":7,"text":"HR","ext":{"alternatives":[{"words":"human resources"}]}}
 {"story":"es-la-entrevista-final","sentence":2,"token":8,"text":"started","ext":{"alternatives":[{"words":"began"}]}}
 {"story":"es-la-entrevista-final","sentence":2,"token":17,"text":"leading","ext":{"alternatives":[{"words":"managing"}]}}
-{"story":"es-la-entrevista-final","sentence":4,"token":1,"text":"answered","ext":{"alternatives":[{"words":"replied"}]}}
-{"story":"es-la-entrevista-final","sentence":5,"token":2,"text":"rehearsed","ext":{"alternatives":[{"words":"practiced"}]}}
-{"story":"es-la-entrevista-final","sentence":6,"token":5,"text":"looking at","ext":{"alternatives":[{"words":"watching"}]}}
-{"story":"es-la-entrevista-final","sentence":8,"token":1,"text":"raised","ext":{"alternatives":[{"words":"lifted"}]}}
-{"story":"es-la-entrevista-final","sentence":9,"token":7,"text":"Suddenly","ext":{"alternatives":[{"words":"All of a sudden"}]}}
-{"story":"es-la-entrevista-final","sentence":9,"token":13,"text":"useless","ext":{"alternatives":[{"words":"worthless"}]}}
-{"story":"es-la-entrevista-final","sentence":10,"token":4,"text":"invent","ext":{"alternatives":[{"words":"make up"}]}}
-{"story":"es-la-entrevista-final","sentence":10,"token":6,"text":"minor","ext":{"alternatives":[{"words":"small"}]}}
-{"story":"es-la-entrevista-final","sentence":10,"token":20,"text":"detect","ext":{"alternatives":[{"words":"spot"}]}}
-{"story":"es-la-entrevista-final","sentence":11,"token":11,"text":"led","ext":{"alternatives":[{"words":"headed"}]}}
-{"story":"es-la-entrevista-final","sentence":12,"token":19,"text":"quit","ext":{"alternatives":[{"words":"resigned"}]}}
-{"story":"es-la-entrevista-final","sentence":14,"token":10,"text":"genuine","ext":{"alternatives":[{"words":"real"}]}}
-{"story":"es-la-entrevista-final","sentence":16,"token":5,"text":"earned","ext":{"alternatives":[{"words":"gained"}]}}
-{"story":"es-la-entrevista-final","sentence":20,"token":10,"text":"position","ext":{"alternatives":[{"words":"job"}]}}
-{"story":"es-la-entrevista-final","sentence":21,"token":13,"text":"elevator","ext":{"alternatives":[{"words":"lift"}]}}
-{"story":"es-la-entrevista-final","sentence":23,"token":6,"text":"answer","ext":{"alternatives":[{"words":"reply"}]}}
+{"story":"es-la-entrevista-final","sentence":3,"token":1,"text":"answered","ext":{"alternatives":[{"words":"replied"}]}}
+{"story":"es-la-entrevista-final","sentence":4,"token":2,"text":"rehearsed","ext":{"alternatives":[{"words":"practiced"}]}}
+{"story":"es-la-entrevista-final","sentence":5,"token":5,"text":"looking at","ext":{"alternatives":[{"words":"watching"}]}}
+{"story":"es-la-entrevista-final","sentence":7,"token":1,"text":"raised","ext":{"alternatives":[{"words":"lifted"}]}}
+{"story":"es-la-entrevista-final","sentence":8,"token":7,"text":"Suddenly","ext":{"alternatives":[{"words":"All of a sudden"}]}}
+{"story":"es-la-entrevista-final","sentence":8,"token":13,"text":"useless","ext":{"alternatives":[{"words":"worthless"}]}}
+{"story":"es-la-entrevista-final","sentence":9,"token":4,"text":"invent","ext":{"alternatives":[{"words":"make up"}]}}
+{"story":"es-la-entrevista-final","sentence":9,"token":6,"text":"minor","ext":{"alternatives":[{"words":"small"}]}}
+{"story":"es-la-entrevista-final","sentence":9,"token":20,"text":"detect","ext":{"alternatives":[{"words":"spot"}]}}
+{"story":"es-la-entrevista-final","sentence":10,"token":11,"text":"led","ext":{"alternatives":[{"words":"headed"}]}}
+{"story":"es-la-entrevista-final","sentence":10,"token":43,"text":"quit","ext":{"alternatives":[{"words":"resigned"}]}}
+{"story":"es-la-entrevista-final","sentence":12,"token":10,"text":"genuine","ext":{"alternatives":[{"words":"real"}]}}
+{"story":"es-la-entrevista-final","sentence":13,"token":35,"text":"earned","ext":{"alternatives":[{"words":"gained"}]}}
+{"story":"es-la-entrevista-final","sentence":17,"token":10,"text":"position","ext":{"alternatives":[{"words":"job"}]}}
+{"story":"es-la-entrevista-final","sentence":18,"token":13,"text":"elevator","ext":{"alternatives":[{"words":"lift"}]}}
+{"story":"es-la-entrevista-final","sentence":20,"token":6,"text":"answer","ext":{"alternatives":[{"words":"reply"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":0,"token":6,"text":"stepped into","ext":{"alternatives":[{"words":"walked into"},{"words":"entered"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":1,"token":12,"text":"harsher","ext":{"alternatives":[{"words":"tougher"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":2,"token":16,"text":"next room","ext":{"alternatives":[{"words":"adjoining room"}]}}
@@ -3050,54 +3050,54 @@
 {"story":"es-la-bandeja-equivocada","sentence":8,"token":19,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":0,"token":0,"text":"They had","ext":{"alternatives":[{"words":"they'd"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":2,"token":10,"text":"doesn't","ext":{"alternatives":[{"words":"does not"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":5,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":5,"token":3,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":6,"token":8,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":6,"token":8,"text":"didn't have a","ext":{"alternatives":[{"words":"had no"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":6,"token":16,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"es-el-puente-de-septiembre","sentence":13,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":4,"token":27,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":4,"token":30,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":5,"token":8,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":5,"token":8,"text":"didn't have a","ext":{"alternatives":[{"words":"had no"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":5,"token":16,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":12,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":9,"token":9,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":9,"token":12,"text":"I'll","ext":{"alternatives":[{"words":"I will"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":6,"token":11,"text":"she would","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"es-el-juicio","sentence":5,"token":3,"text":"you'll","ext":{"alternatives":[{"words":"you will"}]}}
 {"story":"es-el-juicio","sentence":5,"token":8,"text":"I would","ext":{"alternatives":[{"words":"I'd"}]}}
-{"story":"es-el-juicio","sentence":12,"token":11,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
-{"story":"es-el-juicio","sentence":19,"token":22,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"es-el-juicio","sentence":21,"token":0,"text":"She would","ext":{"alternatives":[{"words":"she'd"}]}}
-{"story":"es-el-juicio","sentence":21,"token":7,"text":"she would","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"es-el-juicio","sentence":11,"token":11,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
+{"story":"es-el-juicio","sentence":17,"token":22,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"es-el-juicio","sentence":19,"token":0,"text":"She would","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"es-el-juicio","sentence":19,"token":7,"text":"she would","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":6,"token":11,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":7,"token":1,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":8,"token":16,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":9,"token":18,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":10,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":11,"token":8,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":17,"token":14,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":17,"token":21,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":17,"token":28,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":17,"token":35,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":19,"token":1,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":20,"token":9,"text":"prefer not having","ext":{"alternatives":[{"words":"would rather not have"}]}}
 {"story":"es-la-entrevista-final","sentence":1,"token":23,"text":"had not","ext":{"alternatives":[{"words":"hadn't"}]}}
-{"story":"es-la-entrevista-final","sentence":5,"token":0,"text":"She had","ext":{"alternatives":[{"words":"she'd"}]}}
-{"story":"es-la-entrevista-final","sentence":8,"token":7,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
-{"story":"es-la-entrevista-final","sentence":11,"token":18,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"es-la-entrevista-final","sentence":14,"token":1,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
-{"story":"es-la-entrevista-final","sentence":15,"token":6,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
-{"story":"es-la-entrevista-final","sentence":15,"token":24,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
-{"story":"es-la-entrevista-final","sentence":17,"token":9,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"es-la-entrevista-final","sentence":4,"token":0,"text":"She had","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"es-la-entrevista-final","sentence":7,"token":7,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"es-la-entrevista-final","sentence":10,"token":18,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"es-la-entrevista-final","sentence":12,"token":1,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"es-la-entrevista-final","sentence":13,"token":6,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
+{"story":"es-la-entrevista-final","sentence":13,"token":24,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
+{"story":"es-la-entrevista-final","sentence":15,"token":2,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"es-la-entrevista-final","sentence":17,"token":1,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"es-la-entrevista-final","sentence":17,"token":5,"text":"they would","ext":{"alternatives":[{"words":"they'd"}]}}
+{"story":"es-la-entrevista-final","sentence":17,"token":17,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"es-la-entrevista-final","sentence":17,"token":31,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"es-la-entrevista-final","sentence":20,"token":1,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"es-la-entrevista-final","sentence":20,"token":5,"text":"they would","ext":{"alternatives":[{"words":"they'd"}]}}
-{"story":"es-la-entrevista-final","sentence":20,"token":17,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
-{"story":"es-la-entrevista-final","sentence":20,"token":31,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"es-la-entrevista-final","sentence":23,"token":1,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":6,"token":18,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":8,"token":17,"text":"I've","ext":{"alternatives":[{"words":"I have"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":13,"token":7,"text":"hadn't","ext":{"alternatives":[{"words":"had not"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":14,"token":7,"text":"he had","ext":{"alternatives":[{"words":"he'd"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":16,"token":15,"text":"isn't","ext":{"alternatives":[{"words":"is not"}]}}
 {"story":"es-el-ascensor-que-no-llega","sentence":16,"token":18,"text":"I'll","ext":{"alternatives":[{"words":"I will"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":17,"token":3,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":19,"token":1,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":21,"token":10,"text":"haven't","ext":{"alternatives":[{"words":"have not"}]}}
-{"story":"es-el-ascensor-que-no-llega","sentence":23,"token":9,"text":"I'll","ext":{"alternatives":[{"words":"I will"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":16,"token":29,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":18,"token":1,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":20,"token":10,"text":"haven't","ext":{"alternatives":[{"words":"have not"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":22,"token":9,"text":"I'll","ext":{"alternatives":[{"words":"I will"}]}}
 {"story":"de-gasp-0002-look-at-the-animals","sentence":1,"token":2,"text":"says","ext":{"alternatives":[{"words":"goes"}]}}
 {"story":"de-gasp-0002-look-at-the-animals","sentence":2,"token":2,"text":"says","ext":{"alternatives":[{"words":"goes"}]}}
 {"story":"de-gasp-0002-look-at-the-animals","sentence":3,"token":2,"text":"says","ext":{"alternatives":[{"words":"goes"}]}}
@@ -3497,8 +3497,8 @@
 {"story":"de-die-wohnungssuche","sentence":14,"token":4,"text":"calls","ext":{"alternatives":[{"words":"phones"},{"words":"is calling"}]}}
 {"story":"de-die-wohnungssuche","sentence":14,"token":12,"text":"somehow","ext":{"alternatives":[{"words":"in some way"}]}}
 {"story":"de-die-wohnungssuche","sentence":15,"token":3,"text":"briefly","ext":{"alternatives":[{"words":"for a moment"}]}}
-{"story":"de-die-wohnungssuche","sentence":15,"token":10,"text":"better leave it","ext":{"alternatives":[{"words":"you'd better leave it"}]}}
-{"story":"de-die-wohnungssuche","sentence":16,"token":3,"text":"apartment will come","ext":{"alternatives":[{"words":"flat will come"}]}}
+{"story":"de-die-wohnungssuche","sentence":16,"token":6,"text":"better leave it","ext":{"alternatives":[{"words":"you'd better leave it"}]}}
+{"story":"de-die-wohnungssuche","sentence":16,"token":12,"text":"apartment will come","ext":{"alternatives":[{"words":"flat will come"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":0,"token":1,"text":"entered","ext":{"alternatives":[{"words":"went into"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":0,"token":7,"text":"gloomy","ext":{"alternatives":[{"words":"dreary"},{"words":"dull"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":0,"token":25,"text":"rather than","ext":{"alternatives":[{"words":"instead of"}]}}
@@ -3599,49 +3599,49 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":7,"token":3,"text":"that wasn't meant badly","ext":{"alternatives":[{"words":"I didn't mean it badly"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":8,"token":7,"text":"puts","ext":{"alternatives":[{"words":"lays"},{"words":"sets"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":8,"token":10,"text":"aside","ext":{"alternatives":[{"words":"down"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":9,"token":1,"text":"exactly","ext":{"alternatives":[{"words":"precisely"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":9,"token":6,"text":"wanting","ext":{"alternatives":[{"words":"wishing"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":4,"text":"trying to say","ext":{"alternatives":[{"words":"saying"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":13,"text":"enjoyment","ext":{"alternatives":[{"words":"pleasure"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":15,"text":"constantly wielding","ext":{"alternatives":[{"words":"always wielding"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":3,"text":"bite","ext":{"alternatives":[{"words":"mouthful"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":6,"text":"political","ext":{"alternatives":[{"words":"politically motivated"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":3,"text":"just eat","ext":{"alternatives":[{"words":"simply eat"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":10,"text":"nobody","ext":{"alternatives":[{"words":"no one"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":13,"text":"justify themselves","ext":{"alternatives":[{"words":"explain themselves"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":0,"text":"Back then","ext":{"alternatives":[{"words":"In those days"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":14,"text":"people drove","ext":{"alternatives":[{"words":"one drove"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":3,"text":"threw","ext":{"alternatives":[{"words":"tossed"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":9,"text":"forest","ext":{"alternatives":[{"words":"woods"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":12,"text":"tried","ext":{"alternatives":[{"words":"attempted"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":16,"text":"save","ext":{"alternatives":[{"words":"rescue"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":21,"text":"comments","ext":{"alternatives":[{"words":"remarks"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":0,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":13,"text":"excellent","ext":{"alternatives":[{"words":"delicious"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":3,"text":"finished","ext":{"alternatives":[{"words":"done"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":9,"text":"trash","ext":{"alternatives":[{"words":"garbage"},{"words":"rubbish"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":18,"token":9,"text":"understand each other","ext":{"alternatives":[{"words":"get along"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":13,"text":"someone","ext":{"alternatives":[{"words":"somebody"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":20,"token":4,"text":"anymore","ext":{"alternatives":[{"words":"any longer"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":11,"text":"grow","ext":{"alternatives":[{"words":"develop"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":22,"token":9,"text":"Neither are you","ext":{"alternatives":[{"words":"You aren't either"},{"words":"Nor are you"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":23,"token":9,"text":"anyway","ext":{"alternatives":[{"words":"regardless"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":24,"token":8,"text":"stares into","ext":{"alternatives":[{"words":"gazes into"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":24,"token":13,"text":"fiddles","ext":{"alternatives":[{"words":"plays"},{"words":"is fiddling"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":0,"text":"Finally","ext":{"alternatives":[{"words":"At last"},{"words":"Eventually"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":5,"text":"I'm sorry","ext":{"alternatives":[{"words":"I apologize"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":16,"text":"fantastic","ext":{"alternatives":[{"words":"great"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":8,"text":"by","ext":{"alternatives":[{"words":"with"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":27,"token":6,"text":"fetches","ext":{"alternatives":[{"words":"gets"},{"words":"brings"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":27,"token":17,"text":"pours refills","ext":{"alternatives":[{"words":"tops up"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":28,"token":0,"text":"Nobody","ext":{"alternatives":[{"words":"No one"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":28,"token":1,"text":"speaks","ext":{"alternatives":[{"words":"talks"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":29,"token":1,"text":"talk","ext":{"alternatives":[{"words":"chat"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":30,"token":0,"text":"When","ext":{"alternatives":[{"words":"As"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":30,"token":3,"text":"served","ext":{"alternatives":[{"words":"brought out"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":30,"token":23,"text":"happy","ext":{"alternatives":[{"words":"glad"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":31,"token":0,"text":"Everyone","ext":{"alternatives":[{"words":"Everybody"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":31,"token":6,"text":"laughter","ext":{"alternatives":[{"words":"laugh"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":9,"token":4,"text":"exactly","ext":{"alternatives":[{"words":"precisely"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":9,"token":9,"text":"wanting","ext":{"alternatives":[{"words":"wishing"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":2,"text":"trying to say","ext":{"alternatives":[{"words":"saying"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":11,"text":"enjoyment","ext":{"alternatives":[{"words":"pleasure"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":13,"text":"constantly wielding","ext":{"alternatives":[{"words":"always wielding"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":21,"text":"bite","ext":{"alternatives":[{"words":"mouthful"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":24,"text":"political","ext":{"alternatives":[{"words":"politically motivated"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":29,"text":"just eat","ext":{"alternatives":[{"words":"simply eat"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":36,"text":"nobody","ext":{"alternatives":[{"words":"no one"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":39,"text":"justify themselves","ext":{"alternatives":[{"words":"explain themselves"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":0,"text":"Back then","ext":{"alternatives":[{"words":"In those days"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":9,"text":"people drove","ext":{"alternatives":[{"words":"one drove"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":16,"text":"threw","ext":{"alternatives":[{"words":"tossed"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":22,"text":"forest","ext":{"alternatives":[{"words":"woods"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":12,"text":"tried","ext":{"alternatives":[{"words":"attempted"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":16,"text":"save","ext":{"alternatives":[{"words":"rescue"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":21,"text":"comments","ext":{"alternatives":[{"words":"remarks"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":0,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":13,"text":"excellent","ext":{"alternatives":[{"words":"delicious"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":3,"text":"finished","ext":{"alternatives":[{"words":"done"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":5,"text":"trash","ext":{"alternatives":[{"words":"garbage"},{"words":"rubbish"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":15,"text":"understand each other","ext":{"alternatives":[{"words":"get along"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":31,"text":"someone","ext":{"alternatives":[{"words":"somebody"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":38,"text":"anymore","ext":{"alternatives":[{"words":"any longer"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":6,"text":"grow","ext":{"alternatives":[{"words":"develop"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":21,"text":"Neither are you","ext":{"alternatives":[{"words":"You aren't either"},{"words":"Nor are you"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":33,"text":"anyway","ext":{"alternatives":[{"words":"regardless"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":20,"token":8,"text":"stares into","ext":{"alternatives":[{"words":"gazes into"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":20,"token":13,"text":"fiddles","ext":{"alternatives":[{"words":"plays"},{"words":"is fiddling"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":0,"text":"Finally","ext":{"alternatives":[{"words":"At last"},{"words":"Eventually"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":5,"text":"I'm sorry","ext":{"alternatives":[{"words":"I apologize"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":16,"text":"fantastic","ext":{"alternatives":[{"words":"great"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":26,"text":"by","ext":{"alternatives":[{"words":"with"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":22,"token":6,"text":"fetches","ext":{"alternatives":[{"words":"gets"},{"words":"brings"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":22,"token":17,"text":"pours refills","ext":{"alternatives":[{"words":"tops up"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":23,"token":0,"text":"Nobody","ext":{"alternatives":[{"words":"No one"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":23,"token":1,"text":"speaks","ext":{"alternatives":[{"words":"talks"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":24,"token":1,"text":"talk","ext":{"alternatives":[{"words":"chat"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":0,"text":"When","ext":{"alternatives":[{"words":"As"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":3,"text":"served","ext":{"alternatives":[{"words":"brought out"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":23,"text":"happy","ext":{"alternatives":[{"words":"glad"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":27,"text":"Everyone","ext":{"alternatives":[{"words":"Everybody"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":4,"text":"laughter","ext":{"alternatives":[{"words":"laugh"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":8,"text":"stand","ext":{"alternatives":[{"words":"grow"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":10,"text":"dense","ext":{"alternatives":[{"words":"thick"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":18,"text":"reaches","ext":{"alternatives":[{"words":"hits"}]}}
@@ -3661,31 +3661,31 @@
 {"story":"de-das-dorf-im-schwarzwald","sentence":9,"token":9,"text":"tell","ext":{"alternatives":[{"words":"narrate"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":9,"text":"happened","ext":{"alternatives":[{"words":"occurred"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":13,"text":"talk","ext":{"alternatives":[{"words":"speak"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":4,"text":"buried","ext":{"alternatives":[{"words":"covered"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":17,"text":"An entire","ext":{"alternatives":[{"words":"A whole"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":14,"text":"forbade","ext":{"alternatives":[{"words":"banned"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":13,"token":1,"text":"feared","ext":{"alternatives":[{"words":"was afraid"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":13,"token":4,"text":"leave","ext":{"alternatives":[{"words":"abandon"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":8,"text":"comfort","ext":{"alternatives":[{"words":"console"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":29,"text":"blocked","ext":{"alternatives":[{"words":"closed"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":3,"text":"stunned","ext":{"alternatives":[{"words":"dumbfounded"},{"words":"speechless"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":8,"text":"attracted","ext":{"alternatives":[{"words":"drew"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":17,"token":3,"text":"conceal","ext":{"alternatives":[{"words":"hide"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":18,"token":1,"text":"grandfather","ext":{"alternatives":[{"words":"grandpa"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":19,"token":6,"text":"with me","ext":{"alternatives":[{"words":"along with me"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":20,"token":5,"text":"learn","ext":{"alternatives":[{"words":"find out"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":20,"token":16,"text":"break apart","ext":{"alternatives":[{"words":"fall apart"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":21,"token":8,"text":"guesthouse","ext":{"alternatives":[{"words":"inn"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":21,"token":10,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":22,"token":8,"text":"colorful","ext":{"alternatives":[{"words":"colored"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":23,"token":0,"text":"An entire","ext":{"alternatives":[{"words":"a whole"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":24,"token":4,"text":"went","ext":{"alternatives":[{"words":"walked"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":24,"token":8,"text":"cemetery","ext":{"alternatives":[{"words":"graveyard"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":25,"token":7,"text":"deceased","ext":{"alternatives":[{"words":"dead"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":28,"token":3,"text":"left","ext":{"alternatives":[{"words":"departed"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":28,"token":10,"text":"remain silent","ext":{"alternatives":[{"words":"keep quiet"},{"words":"stay silent"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":29,"token":17,"text":"thing","ext":{"alternatives":[{"words":"choice"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":30,"token":21,"text":"beginning","ext":{"alternatives":[{"words":"starting"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":19,"text":"buried","ext":{"alternatives":[{"words":"covered"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":32,"text":"An entire","ext":{"alternatives":[{"words":"A whole"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":50,"text":"forbade","ext":{"alternatives":[{"words":"banned"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":55,"text":"feared","ext":{"alternatives":[{"words":"was afraid"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":58,"text":"leave","ext":{"alternatives":[{"words":"abandon"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":8,"text":"comfort","ext":{"alternatives":[{"words":"console"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":29,"text":"blocked","ext":{"alternatives":[{"words":"closed"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":13,"token":3,"text":"stunned","ext":{"alternatives":[{"words":"dumbfounded"},{"words":"speechless"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":13,"token":8,"text":"attracted","ext":{"alternatives":[{"words":"drew"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":14,"token":3,"text":"conceal","ext":{"alternatives":[{"words":"hide"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":1,"text":"grandfather","ext":{"alternatives":[{"words":"grandpa"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":24,"text":"with me","ext":{"alternatives":[{"words":"along with me"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":36,"text":"learn","ext":{"alternatives":[{"words":"find out"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":47,"text":"break apart","ext":{"alternatives":[{"words":"fall apart"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":8,"text":"guesthouse","ext":{"alternatives":[{"words":"inn"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":10,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":17,"token":8,"text":"colorful","ext":{"alternatives":[{"words":"colored"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":18,"token":0,"text":"An entire","ext":{"alternatives":[{"words":"a whole"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":19,"token":4,"text":"went","ext":{"alternatives":[{"words":"walked"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":19,"token":8,"text":"cemetery","ext":{"alternatives":[{"words":"graveyard"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":20,"token":7,"text":"deceased","ext":{"alternatives":[{"words":"dead"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":23,"token":3,"text":"left","ext":{"alternatives":[{"words":"departed"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":23,"token":10,"text":"remain silent","ext":{"alternatives":[{"words":"keep quiet"},{"words":"stay silent"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":24,"token":17,"text":"thing","ext":{"alternatives":[{"words":"choice"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":25,"token":21,"text":"beginning","ext":{"alternatives":[{"words":"starting"}]}}
 {"story":"de-der-kunstmarkt","sentence":0,"token":13,"text":"harsh","ext":{"alternatives":[{"words":"glaring"}]}}
 {"story":"de-der-kunstmarkt","sentence":1,"token":3,"text":"booths","ext":{"alternatives":[{"words":"stands"},{"words":"stalls"}]}}
 {"story":"de-der-kunstmarkt","sentence":1,"token":9,"text":"looking for","ext":{"alternatives":[{"words":"searching for"}]}}
@@ -3705,28 +3705,28 @@
 {"story":"de-der-kunstmarkt","sentence":6,"token":17,"text":"uneasy","ext":{"alternatives":[{"words":"uncomfortable"}]}}
 {"story":"de-der-kunstmarkt","sentence":7,"token":1,"text":"approached","ext":{"alternatives":[{"words":"came up to"}]}}
 {"story":"de-der-kunstmarkt","sentence":7,"token":11,"text":"pants","ext":{"alternatives":[{"words":"trousers"}]}}
-{"story":"de-der-kunstmarkt","sentence":10,"token":6,"text":"frowned","ext":{"alternatives":[{"words":"furrowed her brow"}]}}
-{"story":"de-der-kunstmarkt","sentence":11,"token":7,"text":"buy","ext":{"alternatives":[{"words":"are buying"}]}}
-{"story":"de-der-kunstmarkt","sentence":11,"token":9,"text":"painting","ext":{"alternatives":[{"words":"picture"}]}}
-{"story":"de-der-kunstmarkt","sentence":12,"token":12,"text":"fundamental","ext":{"alternatives":[{"words":"basic"}]}}
-{"story":"de-der-kunstmarkt","sentence":13,"token":1,"text":"was silent","ext":{"alternatives":[{"words":"said nothing"},{"words":"kept quiet"}]}}
-{"story":"de-der-kunstmarkt","sentence":14,"token":5,"text":"sold","ext":{"alternatives":[{"words":"been sold"}]}}
-{"story":"de-der-kunstmarkt","sentence":14,"token":18,"text":"previous","ext":{"alternatives":[{"words":"earlier"}]}}
-{"story":"de-der-kunstmarkt","sentence":16,"token":11,"text":"grew","ext":{"alternatives":[{"words":"became"}]}}
-{"story":"de-der-kunstmarkt","sentence":18,"token":20,"text":"passed by","ext":{"alternatives":[{"words":"went by"}]}}
-{"story":"de-der-kunstmarkt","sentence":19,"token":17,"text":"asked quietly","ext":{"alternatives":[{"words":"quietly asked"}]}}
-{"story":"de-der-kunstmarkt","sentence":21,"token":10,"text":"an attitude","ext":{"alternatives":[{"words":"a point of view"}]}}
-{"story":"de-der-kunstmarkt","sentence":21,"token":19,"text":"replicate","ext":{"alternatives":[{"words":"imitate"}]}}
-{"story":"de-der-kunstmarkt","sentence":21,"token":38,"text":"goes over well","ext":{"alternatives":[{"words":"is well received"}]}}
-{"story":"de-der-kunstmarkt","sentence":23,"token":2,"text":"of","ext":{"alternatives":[{"words":"about"}]}}
-{"story":"de-der-kunstmarkt","sentence":23,"token":4,"text":"abandoned","ext":{"alternatives":[{"words":"deserted"}]}}
-{"story":"de-der-kunstmarkt","sentence":24,"token":18,"text":"goes over well","ext":{"alternatives":[{"words":"is well received"}]}}
-{"story":"de-der-kunstmarkt","sentence":25,"token":4,"text":"quietly","ext":{"alternatives":[{"words":"softly"}]}}
-{"story":"de-der-kunstmarkt","sentence":25,"token":17,"text":"and left","ext":{"alternatives":[{"words":"around and went"}]}}
-{"story":"de-der-kunstmarkt","sentence":26,"token":9,"text":"were sold","ext":{"alternatives":[{"words":"had been sold"}]}}
-{"story":"de-der-kunstmarkt","sentence":28,"token":6,"text":"set up","ext":{"alternatives":[{"words":"put up"}]}}
-{"story":"de-der-kunstmarkt","sentence":28,"token":8,"text":"an empty","ext":{"alternatives":[{"words":"a blank"}]}}
-{"story":"de-der-kunstmarkt","sentence":29,"token":2,"text":"began to paint","ext":{"alternatives":[{"words":"started painting"}]}}
+{"story":"de-der-kunstmarkt","sentence":10,"token":19,"text":"frowned","ext":{"alternatives":[{"words":"furrowed her brow"}]}}
+{"story":"de-der-kunstmarkt","sentence":13,"token":2,"text":"buy","ext":{"alternatives":[{"words":"are buying"}]}}
+{"story":"de-der-kunstmarkt","sentence":13,"token":4,"text":"painting","ext":{"alternatives":[{"words":"picture"}]}}
+{"story":"de-der-kunstmarkt","sentence":13,"token":28,"text":"fundamental","ext":{"alternatives":[{"words":"basic"}]}}
+{"story":"de-der-kunstmarkt","sentence":14,"token":1,"text":"was silent","ext":{"alternatives":[{"words":"said nothing"},{"words":"kept quiet"}]}}
+{"story":"de-der-kunstmarkt","sentence":15,"token":5,"text":"sold","ext":{"alternatives":[{"words":"been sold"}]}}
+{"story":"de-der-kunstmarkt","sentence":15,"token":18,"text":"previous","ext":{"alternatives":[{"words":"earlier"}]}}
+{"story":"de-der-kunstmarkt","sentence":17,"token":11,"text":"grew","ext":{"alternatives":[{"words":"became"}]}}
+{"story":"de-der-kunstmarkt","sentence":19,"token":20,"text":"passed by","ext":{"alternatives":[{"words":"went by"}]}}
+{"story":"de-der-kunstmarkt","sentence":20,"token":17,"text":"asked quietly","ext":{"alternatives":[{"words":"quietly asked"}]}}
+{"story":"de-der-kunstmarkt","sentence":22,"token":10,"text":"an attitude","ext":{"alternatives":[{"words":"a point of view"}]}}
+{"story":"de-der-kunstmarkt","sentence":22,"token":19,"text":"replicate","ext":{"alternatives":[{"words":"imitate"}]}}
+{"story":"de-der-kunstmarkt","sentence":22,"token":38,"text":"goes over well","ext":{"alternatives":[{"words":"is well received"}]}}
+{"story":"de-der-kunstmarkt","sentence":24,"token":2,"text":"of","ext":{"alternatives":[{"words":"about"}]}}
+{"story":"de-der-kunstmarkt","sentence":24,"token":4,"text":"abandoned","ext":{"alternatives":[{"words":"deserted"}]}}
+{"story":"de-der-kunstmarkt","sentence":25,"token":18,"text":"goes over well","ext":{"alternatives":[{"words":"is well received"}]}}
+{"story":"de-der-kunstmarkt","sentence":26,"token":4,"text":"quietly","ext":{"alternatives":[{"words":"softly"}]}}
+{"story":"de-der-kunstmarkt","sentence":26,"token":17,"text":"and left","ext":{"alternatives":[{"words":"around and went"}]}}
+{"story":"de-der-kunstmarkt","sentence":27,"token":9,"text":"were sold","ext":{"alternatives":[{"words":"had been sold"}]}}
+{"story":"de-der-kunstmarkt","sentence":29,"token":6,"text":"set up","ext":{"alternatives":[{"words":"put up"}]}}
+{"story":"de-der-kunstmarkt","sentence":29,"token":8,"text":"an empty","ext":{"alternatives":[{"words":"a blank"}]}}
+{"story":"de-der-kunstmarkt","sentence":30,"token":2,"text":"began to paint","ext":{"alternatives":[{"words":"started painting"}]}}
 {"story":"de-der-testtag","sentence":0,"token":9,"text":"manufactures","ext":{"alternatives":[{"words":"makes"},{"words":"produces"}]}}
 {"story":"de-der-testtag","sentence":0,"token":10,"text":"smart","ext":{"alternatives":[{"words":"intelligent"}]}}
 {"story":"de-der-testtag","sentence":1,"token":12,"text":"works through","ext":{"alternatives":[{"words":"is working through"},{"words":"goes through"}]}}
@@ -3738,9 +3738,9 @@
 {"story":"de-der-testtag","sentence":4,"token":0,"text":"That's probably it","ext":{"alternatives":[{"words":"That is probably all"}]}}
 {"story":"de-der-testtag","sentence":4,"token":6,"text":"thinks","ext":{"alternatives":[{"words":"muses"}]}}
 {"story":"de-der-testtag","sentence":5,"token":6,"text":"strange","ext":{"alternatives":[{"words":"weird"},{"words":"odd"}]}}
-{"story":"de-der-testtag","sentence":5,"token":9,"text":"sends","ext":{"alternatives":[{"words":"is sending"}]}}
-{"story":"de-der-testtag","sentence":6,"token":1,"text":"walks","ext":{"alternatives":[{"words":"goes"}]}}
-{"story":"de-der-testtag","sentence":6,"token":8,"text":"handle","ext":{"alternatives":[{"words":"door handle"}]}}
+{"story":"de-der-testtag","sentence":6,"token":1,"text":"sends","ext":{"alternatives":[{"words":"is sending"}]}}
+{"story":"de-der-testtag","sentence":6,"token":13,"text":"walks","ext":{"alternatives":[{"words":"goes"}]}}
+{"story":"de-der-testtag","sentence":6,"token":20,"text":"handle","ext":{"alternatives":[{"words":"door handle"}]}}
 {"story":"de-der-testtag","sentence":7,"token":2,"text":"rises","ext":{"alternatives":[{"words":"quickens"},{"words":"goes up"}]}}
 {"story":"de-der-testtag","sentence":7,"token":15,"text":"down","ext":{"alternatives":[{"words":"pushed down"}]}}
 {"story":"de-der-testtag","sentence":8,"token":2,"text":"is reproducible","ext":{"alternatives":[{"words":"can be reproduced"}]}}
@@ -3761,26 +3761,26 @@
 {"story":"de-der-testtag","sentence":18,"token":2,"text":"analyze","ext":{"alternatives":[{"words":"examine"},{"words":"go through"}]}}
 {"story":"de-der-testtag","sentence":18,"token":9,"text":"is silent","ext":{"alternatives":[{"words":"says nothing"},{"words":"stays silent"}]}}
 {"story":"de-der-testtag","sentence":19,"token":4,"text":"finally","ext":{"alternatives":[{"words":"at last"},{"words":"eventually"}]}}
-{"story":"de-der-testtag","sentence":19,"token":17,"text":"massive","ext":{"alternatives":[{"words":"huge"}]}}
-{"story":"de-der-testtag","sentence":20,"token":9,"text":"fixed immediately","ext":{"alternatives":[{"words":"corrected immediately"}]}}
+{"story":"de-der-testtag","sentence":20,"token":12,"text":"massive","ext":{"alternatives":[{"words":"huge"}]}}
+{"story":"de-der-testtag","sentence":20,"token":23,"text":"fixed immediately","ext":{"alternatives":[{"words":"corrected immediately"}]}}
 {"story":"de-der-testtag","sentence":21,"token":3,"text":"postponed","ext":{"alternatives":[{"words":"delayed"},{"words":"pushed back"}]}}
-{"story":"de-der-testtag","sentence":21,"token":9,"text":"company","ext":{"alternatives":[{"words":"firm"}]}}
-{"story":"de-der-testtag","sentence":22,"token":3,"text":"entire","ext":{"alternatives":[{"words":"whole"}]}}
-{"story":"de-der-testtag","sentence":22,"token":11,"text":"respond","ext":{"alternatives":[{"words":"react"}]}}
+{"story":"de-der-testtag","sentence":22,"token":2,"text":"company","ext":{"alternatives":[{"words":"firm"}]}}
+{"story":"de-der-testtag","sentence":22,"token":15,"text":"entire","ext":{"alternatives":[{"words":"whole"}]}}
+{"story":"de-der-testtag","sentence":22,"token":23,"text":"respond","ext":{"alternatives":[{"words":"react"}]}}
 {"story":"de-der-testtag","sentence":23,"token":3,"text":"comments","ext":{"alternatives":[{"words":"remarks"}]}}
 {"story":"de-der-testtag","sentence":23,"token":10,"text":"deterred","ext":{"alternatives":[{"words":"put off"},{"words":"discouraged"}]}}
 {"story":"de-der-testtag","sentence":24,"token":9,"text":"answered","ext":{"alternatives":[{"words":"replied to"}]}}
 {"story":"de-der-testtag","sentence":24,"token":17,"text":"Keep it up","ext":{"alternatives":[{"words":"Carry on like this"}]}}
-{"story":"de-der-testtag","sentence":25,"token":3,"text":"an accident","ext":{"alternatives":[{"words":"a coincidence"}]}}
-{"story":"de-der-testtag","sentence":25,"token":9,"text":"attitude","ext":{"alternatives":[{"words":"mindset"}]}}
-{"story":"de-der-testtag","sentence":26,"token":3,"text":"glad","ext":{"alternatives":[{"words":"happy"}]}}
-{"story":"de-der-testtag","sentence":26,"token":7,"text":"gives","ext":{"alternatives":[{"words":"is giving"}]}}
-{"story":"de-der-testtag","sentence":26,"token":16,"text":"continue grumbling","ext":{"alternatives":[{"words":"keep grumbling"},{"words":"keep complaining"}]}}
-{"story":"de-der-testtag","sentence":27,"token":4,"text":"certain","ext":{"alternatives":[{"words":"sure"}]}}
-{"story":"de-der-testtag","sentence":27,"token":8,"text":"stayed quiet","ext":{"alternatives":[{"words":"kept silent"}]}}
-{"story":"de-der-testtag","sentence":27,"token":15,"text":"received","ext":{"alternatives":[{"words":"got"}]}}
-{"story":"de-der-testtag","sentence":28,"token":8,"text":"tired","ext":{"alternatives":[{"words":"exhausted"}]}}
-{"story":"de-der-testtag","sentence":28,"token":10,"text":"satisfied","ext":{"alternatives":[{"words":"content"}]}}
+{"story":"de-der-testtag","sentence":24,"token":23,"text":"an accident","ext":{"alternatives":[{"words":"a coincidence"}]}}
+{"story":"de-der-testtag","sentence":24,"token":29,"text":"attitude","ext":{"alternatives":[{"words":"mindset"}]}}
+{"story":"de-der-testtag","sentence":25,"token":3,"text":"glad","ext":{"alternatives":[{"words":"happy"}]}}
+{"story":"de-der-testtag","sentence":25,"token":7,"text":"gives","ext":{"alternatives":[{"words":"is giving"}]}}
+{"story":"de-der-testtag","sentence":25,"token":16,"text":"continue grumbling","ext":{"alternatives":[{"words":"keep grumbling"},{"words":"keep complaining"}]}}
+{"story":"de-der-testtag","sentence":26,"token":4,"text":"certain","ext":{"alternatives":[{"words":"sure"}]}}
+{"story":"de-der-testtag","sentence":26,"token":8,"text":"stayed quiet","ext":{"alternatives":[{"words":"kept silent"}]}}
+{"story":"de-der-testtag","sentence":26,"token":15,"text":"received","ext":{"alternatives":[{"words":"got"}]}}
+{"story":"de-der-testtag","sentence":27,"token":8,"text":"tired","ext":{"alternatives":[{"words":"exhausted"}]}}
+{"story":"de-der-testtag","sentence":27,"token":10,"text":"satisfied","ext":{"alternatives":[{"words":"content"}]}}
 {"story":"de-die-fusion","sentence":0,"token":7,"text":"smelled of","ext":{"alternatives":[{"words":"smelt of"}]}}
 {"story":"de-die-fusion","sentence":1,"token":1,"text":"people","ext":{"alternatives":[{"words":"persons"}]}}
 {"story":"de-die-fusion","sentence":2,"token":11,"text":"close to completion","ext":{"alternatives":[{"words":"almost complete"},{"words":"nearly finished"}]}}
@@ -3811,18 +3811,18 @@
 {"story":"de-die-fusion","sentence":16,"token":13,"text":"held back","ext":{"alternatives":[{"words":"kept quiet"}]}}
 {"story":"de-die-fusion","sentence":17,"token":3,"text":"developed","ext":{"alternatives":[{"words":"built"}]}}
 {"story":"de-die-fusion","sentence":17,"token":16,"text":"autonomously","ext":{"alternatives":[{"words":"independently"}]}}
-{"story":"de-die-fusion","sentence":18,"token":0,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
-{"story":"de-die-fusion","sentence":18,"token":6,"text":"autonomy","ext":{"alternatives":[{"words":"independence"}]}}
-{"story":"de-die-fusion","sentence":19,"token":6,"text":"contradict","ext":{"alternatives":[{"words":"object"},{"words":"disagree"}]}}
-{"story":"de-die-fusion","sentence":20,"token":7,"text":"finally","ext":{"alternatives":[{"words":"at last"},{"words":"eventually"}]}}
-{"story":"de-die-fusion","sentence":21,"token":7,"text":"team","ext":{"alternatives":[{"words":"group"}]}}
-{"story":"de-die-fusion","sentence":21,"token":13,"text":"joint","ext":{"alternatives":[{"words":"shared"},{"words":"common"}]}}
-{"story":"de-die-fusion","sentence":21,"token":26,"text":"criteria","ext":{"alternatives":[{"words":"standards"}]}}
-{"story":"de-die-fusion","sentence":23,"token":2,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
-{"story":"de-die-fusion","sentence":24,"token":9,"text":"Evaluation","ext":{"alternatives":[{"words":"Assessment"},{"words":"Review"}]}}
-{"story":"de-die-fusion","sentence":24,"token":22,"text":"extended","ext":{"alternatives":[{"words":"expanded"}]}}
-{"story":"de-die-fusion","sentence":25,"token":2,"text":"left","ext":{"alternatives":[{"words":"went"}]}}
-{"story":"de-die-fusion","sentence":26,"token":0,"text":"Perhaps","ext":{"alternatives":[{"words":"Maybe"}]}}
+{"story":"de-die-fusion","sentence":17,"token":20,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
+{"story":"de-die-fusion","sentence":17,"token":26,"text":"autonomy","ext":{"alternatives":[{"words":"independence"}]}}
+{"story":"de-die-fusion","sentence":18,"token":6,"text":"contradict","ext":{"alternatives":[{"words":"object"},{"words":"disagree"}]}}
+{"story":"de-die-fusion","sentence":19,"token":7,"text":"finally","ext":{"alternatives":[{"words":"at last"},{"words":"eventually"}]}}
+{"story":"de-die-fusion","sentence":20,"token":7,"text":"team","ext":{"alternatives":[{"words":"group"}]}}
+{"story":"de-die-fusion","sentence":20,"token":13,"text":"joint","ext":{"alternatives":[{"words":"shared"},{"words":"common"}]}}
+{"story":"de-die-fusion","sentence":20,"token":26,"text":"criteria","ext":{"alternatives":[{"words":"standards"}]}}
+{"story":"de-die-fusion","sentence":22,"token":2,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
+{"story":"de-die-fusion","sentence":23,"token":9,"text":"Evaluation","ext":{"alternatives":[{"words":"Assessment"},{"words":"Review"}]}}
+{"story":"de-die-fusion","sentence":23,"token":22,"text":"extended","ext":{"alternatives":[{"words":"expanded"}]}}
+{"story":"de-die-fusion","sentence":24,"token":2,"text":"left","ext":{"alternatives":[{"words":"went"}]}}
+{"story":"de-die-fusion","sentence":25,"token":0,"text":"Perhaps","ext":{"alternatives":[{"words":"Maybe"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":0,"token":4,"text":"was twenty minutes late","ext":{"alternatives":[{"words":"had a twenty minute delay"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":11,"text":"he","ext":{"alternatives":[{"words":"that he"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":12,"text":"missed","ext":{"alternatives":[{"words":"would miss"}]}}
@@ -3833,54 +3833,54 @@
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":1,"text":"phone","ext":{"alternatives":[{"words":"cellphone"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":8,"text":"Looking forward to","ext":{"alternatives":[{"words":"We are looking forward to"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":14,"text":"spot","ext":{"alternatives":[{"words":"space"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":5,"token":5,"text":"took a deep breath","ext":{"alternatives":[{"words":"breathed deeply"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":6,"token":3,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":6,"token":8,"text":"got","ext":{"alternatives":[{"words":"received"},{"words":"was given"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":8,"text":"considered","ext":{"alternatives":[{"words":"wondered"},{"words":"thought about"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":0,"text":"Chance helped","ext":{"alternatives":[{"words":"Luck helped"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":3,"text":"older","ext":{"alternatives":[{"words":"elderly"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":4,"text":"gentleman","ext":{"alternatives":[{"words":"man"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":14,"text":"seat","ext":{"alternatives":[{"words":"place"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":19,"text":"to talking","ext":{"alternatives":[{"words":"into conversation"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":8,"text":"from","ext":{"alternatives":[{"words":"about"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":13,"text":"railway","ext":{"alternatives":[{"words":"railroad"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":16,"text":"come from","ext":{"alternatives":[{"words":"are caused by"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":19,"text":"switches","ext":{"alternatives":[{"words":"points"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":11,"token":1,"text":"listened","ext":{"alternatives":[{"words":"was listening"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":11,"token":4,"text":"man","ext":{"alternatives":[{"words":"gentleman"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":12,"token":0,"text":"Normally","ext":{"alternatives":[{"words":"Usually"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":12,"token":17,"text":"perhaps","ext":{"alternatives":[{"words":"maybe"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":13,"token":4,"text":"came","ext":{"alternatives":[{"words":"arrived"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":13,"token":8,"text":"said goodbye","ext":{"alternatives":[{"words":"took his leave"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":14,"token":1,"text":"remember","ext":{"alternatives":[{"words":"keep in mind"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":14,"token":7,"text":"truly","ext":{"alternatives":[{"words":"really"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":15,"token":2,"text":"exactly","ext":{"alternatives":[{"words":"entirely"},{"words":"quite"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":15,"token":13,"text":"stuck with him","ext":{"alternatives":[{"words":"stayed with him"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":16,"token":4,"text":"decided","ext":{"alternatives":[{"words":"chose"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":16,"token":12,"text":"walk","ext":{"alternatives":[{"words":"go on foot"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":17,"token":1,"text":"path","ext":{"alternatives":[{"words":"way"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":17,"token":10,"text":"whose","ext":{"alternatives":[{"words":"with its"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":18,"token":6,"text":"watched","ext":{"alternatives":[{"words":"observed"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":18,"token":12,"text":"giant","ext":{"alternatives":[{"words":"huge"},{"words":"enormous"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":19,"token":13,"text":"calming","ext":{"alternatives":[{"words":"soothing"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":20,"token":1,"text":"reached","ext":{"alternatives":[{"words":"arrived at"},{"words":"got to"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":20,"token":9,"text":"appointment","ext":{"alternatives":[{"words":"meeting"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":21,"token":1,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":21,"token":11,"text":"received","ext":{"alternatives":[{"words":"greeted"},{"words":"welcomed"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":22,"token":2,"text":"refreshed","ext":{"alternatives":[{"words":"rested"},{"words":"relaxed"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":22,"token":5,"text":"someone","ext":{"alternatives":[{"words":"somebody"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":23,"token":11,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":23,"token":17,"text":"satisfied","ext":{"alternatives":[{"words":"pleased"},{"words":"happy"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":24,"token":2,"text":"noticed","ext":{"alternatives":[{"words":"realized"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":24,"token":14,"text":"gone","ext":{"alternatives":[{"words":"turned out"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":25,"token":3,"text":"trip","ext":{"alternatives":[{"words":"journey"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":25,"token":14,"text":"notebook","ext":{"alternatives":[{"words":"laptop"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":16,"text":"turbines","ext":{"alternatives":[{"words":"farms"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":21,"text":"tile","ext":{"alternatives":[{"words":"tiled"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":27,"token":1,"text":"thought about","ext":{"alternatives":[{"words":"remembered"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":27,"token":7,"text":"sentence","ext":{"alternatives":[{"words":"words"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":28,"token":0,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":28,"token":18,"text":"really","ext":{"alternatives":[{"words":"truly"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":4,"token":22,"text":"took a deep breath","ext":{"alternatives":[{"words":"breathed deeply"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":5,"token":3,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":5,"token":8,"text":"got","ext":{"alternatives":[{"words":"received"},{"words":"was given"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":6,"token":8,"text":"considered","ext":{"alternatives":[{"words":"wondered"},{"words":"thought about"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":0,"text":"Chance helped","ext":{"alternatives":[{"words":"Luck helped"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":3,"text":"older","ext":{"alternatives":[{"words":"elderly"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":4,"text":"gentleman","ext":{"alternatives":[{"words":"man"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":14,"text":"seat","ext":{"alternatives":[{"words":"place"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":19,"text":"to talking","ext":{"alternatives":[{"words":"into conversation"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":8,"text":"from","ext":{"alternatives":[{"words":"about"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":13,"text":"railway","ext":{"alternatives":[{"words":"railroad"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":9,"token":2,"text":"come from","ext":{"alternatives":[{"words":"are caused by"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":9,"token":5,"text":"switches","ext":{"alternatives":[{"words":"points"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":10,"token":1,"text":"listened","ext":{"alternatives":[{"words":"was listening"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":10,"token":4,"text":"man","ext":{"alternatives":[{"words":"gentleman"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":11,"token":0,"text":"Normally","ext":{"alternatives":[{"words":"Usually"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":11,"token":17,"text":"perhaps","ext":{"alternatives":[{"words":"maybe"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":12,"token":4,"text":"came","ext":{"alternatives":[{"words":"arrived"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":12,"token":8,"text":"said goodbye","ext":{"alternatives":[{"words":"took his leave"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":13,"token":5,"text":"remember","ext":{"alternatives":[{"words":"keep in mind"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":13,"token":11,"text":"truly","ext":{"alternatives":[{"words":"really"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":2,"text":"exactly","ext":{"alternatives":[{"words":"entirely"},{"words":"quite"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":13,"text":"stuck with him","ext":{"alternatives":[{"words":"stayed with him"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":15,"token":4,"text":"decided","ext":{"alternatives":[{"words":"chose"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":15,"token":12,"text":"walk","ext":{"alternatives":[{"words":"go on foot"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":16,"token":1,"text":"path","ext":{"alternatives":[{"words":"way"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":16,"token":10,"text":"whose","ext":{"alternatives":[{"words":"with its"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":17,"token":6,"text":"watched","ext":{"alternatives":[{"words":"observed"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":17,"token":12,"text":"giant","ext":{"alternatives":[{"words":"huge"},{"words":"enormous"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":18,"token":13,"text":"calming","ext":{"alternatives":[{"words":"soothing"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":19,"token":1,"text":"reached","ext":{"alternatives":[{"words":"arrived at"},{"words":"got to"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":19,"token":9,"text":"appointment","ext":{"alternatives":[{"words":"meeting"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":20,"token":1,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":20,"token":11,"text":"received","ext":{"alternatives":[{"words":"greeted"},{"words":"welcomed"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":21,"token":9,"text":"refreshed","ext":{"alternatives":[{"words":"rested"},{"words":"relaxed"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":21,"token":12,"text":"someone","ext":{"alternatives":[{"words":"somebody"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":22,"token":11,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":22,"token":17,"text":"satisfied","ext":{"alternatives":[{"words":"pleased"},{"words":"happy"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":23,"token":2,"text":"noticed","ext":{"alternatives":[{"words":"realized"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":23,"token":14,"text":"gone","ext":{"alternatives":[{"words":"turned out"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":24,"token":3,"text":"trip","ext":{"alternatives":[{"words":"journey"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":24,"token":14,"text":"notebook","ext":{"alternatives":[{"words":"laptop"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":25,"token":16,"text":"turbines","ext":{"alternatives":[{"words":"farms"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":25,"token":21,"text":"tile","ext":{"alternatives":[{"words":"tiled"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":1,"text":"thought about","ext":{"alternatives":[{"words":"remembered"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":7,"text":"sentence","ext":{"alternatives":[{"words":"words"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":15,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":33,"text":"really","ext":{"alternatives":[{"words":"truly"}]}}
 {"story":"de-gasp-0008-what-are-you-doing","sentence":0,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
 {"story":"de-gasp-0008-what-are-you-doing","sentence":1,"token":0,"text":"She is","ext":{"alternatives":[{"words":"she's"}]}}
 {"story":"de-gasp-0008-what-are-you-doing","sentence":2,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
@@ -3931,10 +3931,10 @@
 {"story":"de-der-testtag","sentence":14,"token":15,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
 {"story":"de-der-testtag","sentence":16,"token":3,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
 {"story":"de-der-testtag","sentence":19,"token":0,"text":"She's","ext":{"alternatives":[{"words":"she is"}]}}
-{"story":"de-der-testtag","sentence":22,"token":10,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"de-der-testtag","sentence":22,"token":22,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
 {"story":"de-der-testtag","sentence":23,"token":6,"text":"doesn't","ext":{"alternatives":[{"words":"does not"}]}}
-{"story":"de-der-testtag","sentence":25,"token":1,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
-{"story":"de-der-testtag","sentence":28,"token":6,"text":"she is","ext":{"alternatives":[{"words":"she's"}]}}
+{"story":"de-der-testtag","sentence":24,"token":21,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
+{"story":"de-der-testtag","sentence":27,"token":6,"text":"she is","ext":{"alternatives":[{"words":"she's"}]}}
 {"story":"de-die-fusion","sentence":6,"token":5,"text":"aren't","ext":{"alternatives":[{"words":"are not"}]}}
 {"story":"de-die-fusion","sentence":7,"token":1,"text":"is not","ext":{"alternatives":[{"words":"isn't"}]}}
 {"story":"de-die-fusion","sentence":7,"token":6,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
@@ -3943,61 +3943,61 @@
 {"story":"de-die-fusion","sentence":9,"token":12,"text":"we've","ext":{"alternatives":[{"words":"we have"}]}}
 {"story":"de-die-fusion","sentence":11,"token":4,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
 {"story":"de-die-fusion","sentence":11,"token":11,"text":"Let's","ext":{"alternatives":[{"words":"let us"}]}}
-{"story":"de-die-fusion","sentence":19,"token":5,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"de-die-fusion","sentence":24,"token":1,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
-{"story":"de-die-fusion","sentence":25,"token":10,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
+{"story":"de-die-fusion","sentence":18,"token":5,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"de-die-fusion","sentence":23,"token":1,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
+{"story":"de-die-fusion","sentence":24,"token":10,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":2,"text":"wouldn't","ext":{"alternatives":[{"words":"would not"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":19,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":20,"text":"They're","ext":{"alternatives":[{"words":"they are"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":15,"token":1,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":19,"token":1,"text":"he would","ext":{"alternatives":[{"words":"he'd"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":25,"token":10,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":28,"token":16,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":6,"token":19,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":9,"token":6,"text":"They're","ext":{"alternatives":[{"words":"they are"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":1,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":18,"token":1,"text":"he would","ext":{"alternatives":[{"words":"he'd"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":24,"token":10,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":31,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":4,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":7,"token":4,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":10,"token":2,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":14,"token":10,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":6,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":2,"text":"isn't","ext":{"alternatives":[{"words":"is not"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":4,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":18,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":20,"token":0,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":20,"token":5,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":22,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":3,"text":"You're","ext":{"alternatives":[{"words":"you are"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":5,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":3,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":10,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":30,"token":22,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":31,"token":2,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":31,"token":10,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-der-kunstmarkt","sentence":9,"token":6,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-der-kunstmarkt","sentence":12,"token":8,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
-{"story":"de-der-kunstmarkt","sentence":13,"token":6,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
-{"story":"de-der-kunstmarkt","sentence":14,"token":10,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
-{"story":"de-der-kunstmarkt","sentence":14,"token":15,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"de-der-kunstmarkt","sentence":15,"token":13,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
-{"story":"de-der-kunstmarkt","sentence":15,"token":19,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
-{"story":"de-der-kunstmarkt","sentence":18,"token":0,"text":"She had","ext":{"alternatives":[{"words":"she'd"}]}}
-{"story":"de-der-kunstmarkt","sentence":20,"token":1,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-der-kunstmarkt","sentence":21,"token":2,"text":"isn't","ext":{"alternatives":[{"words":"is not"}]}}
-{"story":"de-der-kunstmarkt","sentence":23,"token":17,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
-{"story":"de-der-kunstmarkt","sentence":23,"token":24,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
-{"story":"de-der-kunstmarkt","sentence":24,"token":21,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
-{"story":"de-der-kunstmarkt","sentence":25,"token":6,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
-{"story":"de-der-kunstmarkt","sentence":25,"token":11,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
-{"story":"de-der-kunstmarkt","sentence":28,"token":14,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":11,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":13,"token":23,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":15,"token":6,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":2,"text":"isn't","ext":{"alternatives":[{"words":"is not"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":6,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":34,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":17,"token":39,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":5,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":19,"token":12,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":3,"text":"You're","ext":{"alternatives":[{"words":"you are"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":5,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":18,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":21,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":21,"token":28,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":22,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":8,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-der-kunstmarkt","sentence":10,"token":1,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-der-kunstmarkt","sentence":13,"token":24,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"de-der-kunstmarkt","sentence":14,"token":6,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
+{"story":"de-der-kunstmarkt","sentence":15,"token":10,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"de-der-kunstmarkt","sentence":15,"token":15,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"de-der-kunstmarkt","sentence":16,"token":13,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
+{"story":"de-der-kunstmarkt","sentence":16,"token":19,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
+{"story":"de-der-kunstmarkt","sentence":19,"token":0,"text":"She had","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"de-der-kunstmarkt","sentence":21,"token":1,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"de-der-kunstmarkt","sentence":22,"token":2,"text":"isn't","ext":{"alternatives":[{"words":"is not"}]}}
+{"story":"de-der-kunstmarkt","sentence":24,"token":17,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
+{"story":"de-der-kunstmarkt","sentence":24,"token":24,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
+{"story":"de-der-kunstmarkt","sentence":25,"token":21,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"de-der-kunstmarkt","sentence":26,"token":6,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"de-der-kunstmarkt","sentence":26,"token":11,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-der-kunstmarkt","sentence":29,"token":14,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":4,"token":1,"text":"he had","ext":{"alternatives":[{"words":"he'd"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":8,"token":4,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":8,"token":9,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":10,"token":12,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":18,"token":6,"text":"haven't","ext":{"alternatives":[{"words":"have not"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":18,"token":14,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":28,"token":8,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":28,"token":16,"text":"isn't","ext":{"alternatives":[{"words":"is not"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":29,"token":5,"text":"he had","ext":{"alternatives":[{"words":"he'd"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":6,"text":"haven't","ext":{"alternatives":[{"words":"have not"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":14,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":23,"token":8,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":23,"token":16,"text":"isn't","ext":{"alternatives":[{"words":"is not"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":24,"token":5,"text":"he had","ext":{"alternatives":[{"words":"he'd"}]}}
 {"story":"ar-gasp-0002-look-at-the-animals","sentence":0,"token":0,"text":"Look at","ext":{"alternatives":[{"words":"watch"}]}}
 {"story":"ar-gasp-0002-look-at-the-animals","sentence":1,"token":2,"text":"says","ext":{"alternatives":[{"words":"goes"}]}}
 {"story":"ar-gasp-0002-look-at-the-animals","sentence":2,"token":2,"text":"says","ext":{"alternatives":[{"words":"goes"},{"words":"bleats"}]}}
@@ -4422,10 +4422,10 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":25,"token":3,"text":"along","ext":{"alternatives":[{"words":"down"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":25,"token":10,"text":"stopped","ext":{"alternatives":[{"words":"paused"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":25,"token":15,"text":"great","ext":{"alternatives":[{"words":"big"},{"words":"large"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":1,"text":"hive","ext":{"alternatives":[{"words":"beehive"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":8,"text":"quickly","ext":{"alternatives":[{"words":"hurriedly"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":14,"text":"began","ext":{"alternatives":[{"words":"started"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":19,"text":"branch","ext":{"alternatives":[{"words":"stick"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":4,"text":"hive","ext":{"alternatives":[{"words":"beehive"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":11,"text":"quickly","ext":{"alternatives":[{"words":"hurriedly"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":17,"text":"began","ext":{"alternatives":[{"words":"started"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":26,"token":22,"text":"branch","ext":{"alternatives":[{"words":"stick"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":27,"token":3,"text":"watched","ext":{"alternatives":[{"words":"looked on"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":28,"token":2,"text":"wondering","ext":{"alternatives":[{"words":"and wondered"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":28,"token":8,"text":"usual","ext":{"alternatives":[{"words":"normal"}]}}
@@ -4476,7 +4476,7 @@
 {"story":"ar-gasp-0201-donkey-child","sentence":1,"token":3,"text":"moved","ext":{"alternatives":[{"words":"came"},{"words":"got"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":2,"token":6,"text":"moved","ext":{"alternatives":[{"words":"stepped"},{"words":"went"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":2,"token":7,"text":"nearer","ext":{"alternatives":[{"words":"closer"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":2,"token":20,"text":"people","ext":{"alternatives":[{"words":"family"}]}}
+{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":9,"text":"people","ext":{"alternatives":[{"words":"family"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":4,"token":4,"text":"on its way","ext":{"alternatives":[{"words":"coming"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":4,"token":9,"text":"blankets","ext":{"alternatives":[{"words":"the blankets"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":5,"token":7,"text":"jumped","ext":{"alternatives":[{"words":"leapt"}]}}
@@ -4533,7 +4533,7 @@
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":10,"token":8,"text":"presents","ext":{"alternatives":[{"words":"gifts"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":10,"token":10,"text":"brought","ext":{"alternatives":[{"words":"had brought"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":10,"token":17,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":10,"token":22,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":11,"token":2,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":12,"token":4,"text":"presents","ext":{"alternatives":[{"words":"gifts"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":12,"token":11,"text":"traditional","ext":{"alternatives":[{"words":"customary"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":13,"token":5,"text":"outside","ext":{"alternatives":[{"words":"out"}]}}
@@ -4623,32 +4623,32 @@
 {"story":"ar-gasp-0262-magozwe","sentence":43,"token":10,"text":"smile","ext":{"alternatives":[{"words":"grin"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":4,"text":"granny","ext":{"alternatives":[{"words":"grandma"},{"words":"grandmother"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":14,"text":"parents","ext":{"alternatives":[{"words":"mom and dad"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":5,"text":"large","ext":{"alternatives":[{"words":"big"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":10,"text":"picking","ext":{"alternatives":[{"words":"who were picking"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":14,"text":"grabbed","ext":{"alternatives":[{"words":"took"},{"words":"snatched"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":20,"text":"shot","ext":{"alternatives":[{"words":"threw"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":4,"text":"cried","ext":{"alternatives":[{"words":"shouted"},{"words":"exclaimed"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":5,"text":"teasing","ext":{"alternatives":[{"words":"annoying"},{"words":"bothering"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":2,"text":"on","ext":{"alternatives":[{"words":"with"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":7,"text":"building","ext":{"alternatives":[{"words":"who were building"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":12,"text":"use","ext":{"alternatives":[{"words":"borrow"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":10,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":15,"text":"fruit pickers","ext":{"alternatives":[{"words":"people picking fruit"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":45,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":18,"text":"thatch","ext":{"alternatives":[{"words":"straw"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":4,"text":"on","ext":{"alternatives":[{"words":"with"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":11,"text":"delicious","ext":{"alternatives":[{"words":"tasty"},{"words":"yummy"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":17,"text":"nibble","ext":{"alternatives":[{"words":"bite"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":10,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":61,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":6,"text":"greedy","ext":{"alternatives":[{"words":"so greedy"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":9,"text":"agreed","ext":{"alternatives":[{"words":"decided"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":9,"text":"supper","ext":{"alternatives":[{"words":"dinner"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":1,"text":"arrived","ext":{"alternatives":[{"words":"got there"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":1,"text":"shall","ext":{"alternatives":[{"words":"should"},{"words":"will"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":13,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":2,"text":"thought","ext":{"alternatives":[{"words":"was thinking"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":37,"text":"smart","ext":{"alternatives":[{"words":"nice"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":20,"text":"large","ext":{"alternatives":[{"words":"big"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":10,"text":"picking","ext":{"alternatives":[{"words":"who were picking"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":14,"text":"grabbed","ext":{"alternatives":[{"words":"took"},{"words":"snatched"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":20,"text":"shot","ext":{"alternatives":[{"words":"threw"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":4,"text":"cried","ext":{"alternatives":[{"words":"shouted"},{"words":"exclaimed"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":5,"text":"teasing","ext":{"alternatives":[{"words":"annoying"},{"words":"bothering"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":2,"text":"on","ext":{"alternatives":[{"words":"with"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":7,"text":"building","ext":{"alternatives":[{"words":"who were building"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":12,"text":"use","ext":{"alternatives":[{"words":"borrow"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":10,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":15,"text":"fruit pickers","ext":{"alternatives":[{"words":"people picking fruit"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":45,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":18,"text":"thatch","ext":{"alternatives":[{"words":"straw"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":4,"text":"on","ext":{"alternatives":[{"words":"with"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":11,"text":"delicious","ext":{"alternatives":[{"words":"tasty"},{"words":"yummy"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":17,"text":"nibble","ext":{"alternatives":[{"words":"bite"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":10,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":61,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":6,"text":"greedy","ext":{"alternatives":[{"words":"so greedy"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":9,"text":"agreed","ext":{"alternatives":[{"words":"decided"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":9,"text":"supper","ext":{"alternatives":[{"words":"dinner"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":1,"text":"arrived","ext":{"alternatives":[{"words":"got there"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":1,"text":"shall","ext":{"alternatives":[{"words":"should"},{"words":"will"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":13,"text":"gift","ext":{"alternatives":[{"words":"present"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":2,"text":"thought","ext":{"alternatives":[{"words":"was thinking"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":37,"text":"smart","ext":{"alternatives":[{"words":"nice"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":3,"text":"wonderful","ext":{"alternatives":[{"words":"lovely"},{"words":"amazing"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":2,"token":3,"text":"often","ext":{"alternatives":[{"words":"frequently"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":3,"token":5,"text":"big","ext":{"alternatives":[{"words":"large"}]}}
@@ -4896,7 +4896,7 @@
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":12,"token":15,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":16,"token":16,"text":"I would","ext":{"alternatives":[{"words":"I'd"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":22,"token":8,"text":"it would","ext":{"alternatives":[{"words":"it'd"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":0,"text":"We'll","ext":{"alternatives":[{"words":"we will"}]}}
+{"story":"ar-gasp-0201-donkey-child","sentence":3,"token":11,"text":"We'll","ext":{"alternatives":[{"words":"we will"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":7,"token":2,"text":"we would","ext":{"alternatives":[{"words":"we'd"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":7,"token":10,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":7,"token":12,"text":"we'll","ext":{"alternatives":[{"words":"we will"}]}}
@@ -4926,21 +4926,21 @@
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":4,"token":6,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":13,"token":1,"text":"she had","ext":{"alternatives":[{"words":"she'd"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":18,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":25,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":8,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":14,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":3,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":37,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":9,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":15,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":53,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":60,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":13,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":19,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":25,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":30,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":40,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":2,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":25,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":8,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":14,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":3,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":37,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":9,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":15,"text":"here is","ext":{"alternatives":[{"words":"here's"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":53,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":60,"text":"there is","ext":{"alternatives":[{"words":"there's"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":13,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":19,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":25,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":30,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":40,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":2,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":7,"token":14,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":9,"token":4,"text":"you will","ext":{"alternatives":[{"words":"you'll"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":13,"token":2,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}

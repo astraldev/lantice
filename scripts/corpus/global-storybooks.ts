@@ -42,7 +42,7 @@ export function parseGlobalStorybookPair(options: GlobalStorybookPairOptions): S
   const pairs = target
     .slice(1, -1)
     .map((page, index) => ({
-      targetText: cleanPage(page),
+      targetText: moveLeadingMark(cleanPage(page)),
       sourceText: cleanPage(english[index + 1] ?? ''),
     }))
     .filter((pair) => pair.targetText && pair.sourceText)
@@ -84,8 +84,13 @@ function cleanPage(section: string): string {
   return section.replaceAll('*', '').replace(/\s+/g, ' ').trim()
 }
 
+/** Move a final `!` that was typed in front of the text to its end, as some Arabic pages have it. */
+function moveLeadingMark(text: string): string {
+  return text.replace(/^(!+)\s*(.+)$/, '$2$1')
+}
+
 function readTitle(cover = ''): string {
-  return cleanPage((cover.split('\n')[0] ?? '').replace(/^#+\s*/, ''))
+  return moveLeadingMark(cleanPage((cover.split('\n')[0] ?? '').replace(/^#+\s*/, '')))
 }
 
 function readLicense(details: string, storyId: string): string {

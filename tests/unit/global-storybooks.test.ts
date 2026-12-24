@@ -26,6 +26,15 @@ describe('parseGlobalStorybookPair', () => {
     })
   })
 
+  it('moves an exclamation mark typed in front of Arabic text to its end', () => {
+    const targetMarkdown = book.targetMarkdown
+      .replace('كان معوله', '!كان معوله')
+      .replace('الرجل', '!الرجل')
+    const story = parseGlobalStorybookPair({ ...book, targetMarkdown })
+    expect(story?.title).toBe('الرجل الطويل!')
+    expect(story?.sentences[0]?.targetText).toBe('كان معوله قصيرا جدا!')
+  })
+
   it('files a book with only a few words per page under the starter level', () => {
     expect(parseGlobalStorybookPair(book)?.level).toBe('A0')
   })

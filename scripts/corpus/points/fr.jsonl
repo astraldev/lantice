@@ -336,8 +336,8 @@
 {"story":"fr-le-debat-en-classe","sentence":1,"token":17,"text":"mais","ext":{"alternatives":[{"words":"cependant"}]}}
 {"story":"fr-le-debat-en-classe","sentence":2,"token":1,"text":"professeur","ext":{"alternatives":[{"words":"prof"}]}}
 {"story":"fr-le-debat-en-classe","sentence":3,"token":1,"text":"prit la parole le premier","ext":{"alternatives":[{"words":"parla le premier"}]}}
-{"story":"fr-le-debat-en-classe","sentence":4,"token":1,"text":"signes","ext":{"alternatives":[{"words":"symboles"}]}}
-{"story":"fr-le-debat-en-classe","sentence":4,"token":11,"text":"affirma-t-il","ext":{"alternatives":[{"words":"déclara-t-il"},{"words":"dit-il"}]}}
+{"story":"fr-le-debat-en-classe","sentence":4,"token":9,"text":"signes","ext":{"alternatives":[{"words":"symboles"}]}}
+{"story":"fr-le-debat-en-classe","sentence":4,"token":19,"text":"affirma-t-il","ext":{"alternatives":[{"words":"déclara-t-il"},{"words":"dit-il"}]}}
 {"story":"fr-le-debat-en-classe","sentence":5,"token":2,"text":"opinèrent","ext":{"alternatives":[{"words":"acquiescèrent"}]}}
 {"story":"fr-le-debat-en-classe","sentence":5,"token":17,"text":"professeur","ext":{"alternatives":[{"words":"prof"}]}}
 {"story":"fr-le-debat-en-classe","sentence":6,"token":2,"text":"semblez","ext":{"alternatives":[{"words":"paraissez"}]}}

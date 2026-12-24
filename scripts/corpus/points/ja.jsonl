@@ -541,8 +541,8 @@
 {"story":"ja-gasp-0158-hen-and-eagle","sentence":11,"token":2,"text":"飽きる","ext":{"alternatives":[{"words":"あきる"}]}}
 {"story":"ja-gasp-0158-hen-and-eagle","sentence":12,"token":21,"text":"直し","ext":{"alternatives":[{"words":"なおし"}]}}
 {"story":"ja-gasp-0158-hen-and-eagle","sentence":14,"token":6,"text":"一日","ext":{"alternatives":[{"words":"1 日"}]}}
-{"story":"ja-gasp-0158-hen-and-eagle","sentence":14,"token":37,"text":"一日 だけ だ","ext":{"alternatives":[{"words":"あと 一日 だけ"}]}}
-{"story":"ja-gasp-0158-hen-and-eagle","sentence":15,"token":6,"text":"その 代わり に","ext":{"alternatives":[{"words":"代わり に"}]}}
+{"story":"ja-gasp-0158-hen-and-eagle","sentence":15,"token":0,"text":"一日 だけ だ","ext":{"alternatives":[{"words":"あと 一日 だけ"}]}}
+{"story":"ja-gasp-0158-hen-and-eagle","sentence":15,"token":9,"text":"その 代わり に","ext":{"alternatives":[{"words":"代わり に"}]}}
 {"story":"ja-gasp-0158-hen-and-eagle","sentence":17,"token":3,"text":"素 早く","ext":{"alternatives":[{"words":"す ば やく"}]}}
 {"story":"ja-gasp-0158-hen-and-eagle","sentence":19,"token":15,"text":"雛","ext":{"alternatives":[{"words":"ヒナ"}]}}
 {"story":"ja-gasp-0158-hen-and-eagle","sentence":20,"token":0,"text":"ぼく","ext":{"alternatives":[{"words":"わたし"},{"words":"私"}]}}
@@ -553,8 +553,8 @@
 {"story":"ja-gasp-0052-simbegwire","sentence":4,"token":10,"text":"遅 く","ext":{"alternatives":[{"words":"お そく"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":5,"token":0,"text":"けれども","ext":{"alternatives":[{"words":"しかし"},{"words":"でも"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":5,"token":6,"text":"女 の 人","ext":{"alternatives":[{"words":"女性"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":6,"token":3,"text":"だ よ","ext":{"alternatives":[{"words":"です"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":6,"token":7,"text":"にっこり ほほ え んで","ext":{"alternatives":[{"words":"笑い ながら"},{"words":"微笑 んで"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":6,"token":17,"text":"だ よ","ext":{"alternatives":[{"words":"です"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":6,"token":21,"text":"にっこり ほほ え んで","ext":{"alternatives":[{"words":"笑い ながら"},{"words":"微笑 んで"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":7,"token":0,"text":"はじめまして","ext":{"alternatives":[{"words":"こんにちは"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":7,"token":4,"text":"たくさん","ext":{"alternatives":[{"words":"いろいろ"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":8,"token":5,"text":"嬉 しそう","ext":{"alternatives":[{"words":"う れ しそう"}]}}
@@ -593,10 +593,10 @@
 {"story":"ja-gasp-0052-simbegwire","sentence":37,"token":13,"text":"怒 って","ext":{"alternatives":[{"words":"おこ って"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":37,"token":20,"text":"怖 く","ext":{"alternatives":[{"words":"こわく"},{"words":"恐ろしく"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":38,"token":15,"text":"ぴったり","ext":{"alternatives":[{"words":"ぴったし"},{"words":"最高"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":39,"token":4,"text":"大好き","ext":{"alternatives":[{"words":"だいすき"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":41,"token":0,"text":"本当に","ext":{"alternatives":[{"words":"ほんとうに"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":41,"token":1,"text":"ごめんなさい","ext":{"alternatives":[{"words":"ごめんね"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":43,"token":21,"text":"すごい","ext":{"alternatives":[{"words":"素晴らしい"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":38,"token":31,"text":"大好き","ext":{"alternatives":[{"words":"だいすき"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":40,"token":0,"text":"本当に","ext":{"alternatives":[{"words":"ほんとうに"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":40,"token":1,"text":"ごめんなさい","ext":{"alternatives":[{"words":"ごめんね"}]}}
+{"story":"ja-gasp-0052-simbegwire","sentence":42,"token":21,"text":"すごい","ext":{"alternatives":[{"words":"素晴らしい"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":0,"token":15,"text":"若者","ext":{"alternatives":[{"words":"青年"},{"words":"若い 男"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":0,"token":17,"text":"話","ext":{"alternatives":[{"words":"お話"},{"words":"物語"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":1,"token":19,"text":"ハチミツ","ext":{"alternatives":[{"words":"はちみつ"},{"words":"蜂蜜"}]}}
@@ -795,83 +795,83 @@
 {"story":"ja-gasp-0262-magozwe","sentence":15,"token":6,"text":"大人","ext":{"alternatives":[{"words":"おとな"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":16,"token":0,"text":"時々","ext":{"alternatives":[{"words":"ときどき"},{"words":"時には"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":17,"token":16,"text":"男性","ext":{"alternatives":[{"words":"男 の 人"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":17,"token":30,"text":"はじめまして","ext":{"alternatives":[{"words":"こんにちは"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":18,"token":14,"text":"てい ます","ext":{"alternatives":[{"words":"て いる ん です"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":18,"token":22,"text":"青い","ext":{"alternatives":[{"words":"あおい"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":20,"token":1,"text":"か 月","ext":{"alternatives":[{"words":"ヶ月"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":21,"token":3,"text":"とりわけ","ext":{"alternatives":[{"words":"特に"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":22,"token":38,"text":"お昼","ext":{"alternatives":[{"words":"昼"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":23,"token":4,"text":"隣","ext":{"alternatives":[{"words":"となり"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":23,"token":21,"text":"何 の お話","ext":{"alternatives":[{"words":"どんな 話"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":26,"token":14,"text":"人生","ext":{"alternatives":[{"words":"身の上"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":26,"token":22,"text":"なぜ","ext":{"alternatives":[{"words":"どうして"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":27,"token":2,"text":"多く","ext":{"alternatives":[{"words":"あまり 多く"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":27,"token":18,"text":"注意 深 く","ext":{"alternatives":[{"words":"しっかり"},{"words":"熱心 に"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":28,"token":0,"text":"時々","ext":{"alternatives":[{"words":"ときどき"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":28,"token":6,"text":"食事","ext":{"alternatives":[{"words":"ご飯"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":29,"token":3,"text":"歳","ext":{"alternatives":[{"words":"才"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":30,"token":7,"text":"有名","ext":{"alternatives":[{"words":"ゆうめい"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":31,"token":23,"text":"そろそろ","ext":{"alternatives":[{"words":"もうそろそろ"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":32,"token":2,"text":"子供","ext":{"alternatives":[{"words":"子ども"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":33,"token":17,"text":"おじさん","ext":{"alternatives":[{"words":"叔父さん"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":33,"token":23,"text":"愚か者","ext":{"alternatives":[{"words":"ばか"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":35,"token":4,"text":"不安","ext":{"alternatives":[{"words":"心配"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":36,"token":5,"text":"屋根","ext":{"alternatives":[{"words":"やね"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":36,"token":18,"text":"2 人","ext":{"alternatives":[{"words":"二人"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":37,"token":4,"text":"全部","ext":{"alternatives":[{"words":"全員"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":37,"token":32,"text":"山羊","ext":{"alternatives":[{"words":"やぎ"},{"words":"ヤギ"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":38,"token":9,"text":"難しい","ext":{"alternatives":[{"words":"むずかしい"},{"words":"大変 な"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":39,"token":0,"text":"時折","ext":{"alternatives":[{"words":"時々"},{"words":"ときどき"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":40,"token":8,"text":"庭","ext":{"alternatives":[{"words":"にわ"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":40,"token":31,"text":"隣","ext":{"alternatives":[{"words":"となり"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":41,"token":11,"text":"先生","ext":{"alternatives":[{"words":"せんせい"},{"words":"教師"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":42,"token":9,"text":"笑顔","ext":{"alternatives":[{"words":"えがお"},{"words":"微笑 み"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":18,"token":2,"text":"はじめまして","ext":{"alternatives":[{"words":"こんにちは"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":18,"token":24,"text":"てい ます","ext":{"alternatives":[{"words":"て いる ん です"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":19,"token":2,"text":"青い","ext":{"alternatives":[{"words":"あおい"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":21,"token":1,"text":"か 月","ext":{"alternatives":[{"words":"ヶ月"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":22,"token":3,"text":"とりわけ","ext":{"alternatives":[{"words":"特に"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":23,"token":38,"text":"お昼","ext":{"alternatives":[{"words":"昼"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":24,"token":4,"text":"隣","ext":{"alternatives":[{"words":"となり"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":24,"token":21,"text":"何 の お話","ext":{"alternatives":[{"words":"どんな 話"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":27,"token":14,"text":"人生","ext":{"alternatives":[{"words":"身の上"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":27,"token":22,"text":"なぜ","ext":{"alternatives":[{"words":"どうして"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":28,"token":2,"text":"多く","ext":{"alternatives":[{"words":"あまり 多く"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":28,"token":18,"text":"注意 深 く","ext":{"alternatives":[{"words":"しっかり"},{"words":"熱心 に"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":29,"token":0,"text":"時々","ext":{"alternatives":[{"words":"ときどき"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":29,"token":6,"text":"食事","ext":{"alternatives":[{"words":"ご飯"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":30,"token":3,"text":"歳","ext":{"alternatives":[{"words":"才"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":31,"token":7,"text":"有名","ext":{"alternatives":[{"words":"ゆうめい"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":32,"token":23,"text":"そろそろ","ext":{"alternatives":[{"words":"もうそろそろ"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":33,"token":2,"text":"子供","ext":{"alternatives":[{"words":"子ども"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":34,"token":17,"text":"おじさん","ext":{"alternatives":[{"words":"叔父さん"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":34,"token":23,"text":"愚か者","ext":{"alternatives":[{"words":"ばか"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":36,"token":4,"text":"不安","ext":{"alternatives":[{"words":"心配"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":37,"token":5,"text":"屋根","ext":{"alternatives":[{"words":"やね"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":37,"token":18,"text":"2 人","ext":{"alternatives":[{"words":"二人"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":38,"token":4,"text":"全部","ext":{"alternatives":[{"words":"全員"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":38,"token":32,"text":"山羊","ext":{"alternatives":[{"words":"やぎ"},{"words":"ヤギ"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":39,"token":9,"text":"難しい","ext":{"alternatives":[{"words":"むずかしい"},{"words":"大変 な"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":40,"token":0,"text":"時折","ext":{"alternatives":[{"words":"時々"},{"words":"ときどき"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":41,"token":8,"text":"庭","ext":{"alternatives":[{"words":"にわ"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":41,"token":31,"text":"隣","ext":{"alternatives":[{"words":"となり"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":11,"text":"先生","ext":{"alternatives":[{"words":"せんせい"},{"words":"教師"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":43,"token":9,"text":"笑顔","ext":{"alternatives":[{"words":"えがお"},{"words":"微笑 み"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":9,"text":"ばあちゃん","ext":{"alternatives":[{"words":"婆ちゃん"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":23,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":45,"text":"大きな","ext":{"alternatives":[{"words":"大きい"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":31,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":34,"text":"木","ext":{"alternatives":[{"words":"き"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":19,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":27,"text":"お 姉ちゃん","ext":{"alternatives":[{"words":"姉"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":30,"text":"結婚式","ext":{"alternatives":[{"words":"けっこんしき"},{"words":"結婚 の お祝い"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":0,"text":"ウェディング ケーキ","ext":{"alternatives":[{"words":"結婚式 の ケーキ"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":3,"text":"無 かったら","ext":{"alternatives":[{"words":"なかったら"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":6,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":14,"text":"お 姉ちゃん","ext":{"alternatives":[{"words":"姉"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":17,"text":"結婚式","ext":{"alternatives":[{"words":"けっこんしき"},{"words":"結婚 の お祝い"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":24,"text":"ウェディング ケーキ","ext":{"alternatives":[{"words":"結婚式 の ケーキ"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":27,"text":"無 かったら","ext":{"alternatives":[{"words":"なかったら"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":6,"text":"から かった","ext":{"alternatives":[{"words":"困 ら せ た"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":32,"text":"やる","ext":{"alternatives":[{"words":"あげる"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":3,"text":"再び","ext":{"alternatives":[{"words":"また"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":26,"text":"丈夫","ext":{"alternatives":[{"words":"じょうぶ"}]}}
 {"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":0,"text":"しかし","ext":{"alternatives":[{"words":"でも"},{"words":"けれど"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":20,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":0,"text":"果物","ext":{"alternatives":[{"words":"くだもの"},{"words":"フルーツ"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":0,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":5,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":16,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":20,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":24,"text":"かじ って","ext":{"alternatives":[{"words":"食 べ て"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":1,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":4,"text":"おい しく","ext":{"alternatives":[{"words":"美味 しく"},{"words":"旨 く"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":14,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":20,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":2,"text":"果物","ext":{"alternatives":[{"words":"くだもの"},{"words":"フルーツ"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":12,"text":"お詫び","ext":{"alternatives":[{"words":"おわび"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":12,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":29,"text":"結婚式","ext":{"alternatives":[{"words":"けっこんしき"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":2,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":7,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":2,"text":"食いしん坊","ext":{"alternatives":[{"words":"くいしんぼう"},{"words":"欲張り"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":3,"text":"夕食","ext":{"alternatives":[{"words":"晩 ご飯"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":16,"text":"とっくに","ext":{"alternatives":[{"words":"もう"},{"words":"すでに"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":22,"token":10,"text":"牛","ext":{"alternatives":[{"words":"雌牛"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":22,"token":12,"text":"逃げ","ext":{"alternatives":[{"words":"にげ"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":23,"token":2,"text":"果物","ext":{"alternatives":[{"words":"くだもの"},{"words":"フルーツ"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":23,"token":14,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":24,"token":6,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":24,"token":20,"text":"結婚式","ext":{"alternatives":[{"words":"けっこんしき"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":25,"token":1,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":25,"token":6,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":23,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":49,"text":"嬉しい","ext":{"alternatives":[{"words":"うれしい"}]}}
-{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":26,"token":54,"text":"服","ext":{"alternatives":[{"words":"ふく"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":7,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":10,"text":"果物","ext":{"alternatives":[{"words":"くだもの"},{"words":"フルーツ"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":37,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":42,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":16,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":20,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":24,"text":"かじ って","ext":{"alternatives":[{"words":"食 べ て"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":1,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":13,"token":4,"text":"おい しく","ext":{"alternatives":[{"words":"美味 しく"},{"words":"旨 く"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":1,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":7,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":12,"text":"果物","ext":{"alternatives":[{"words":"くだもの"},{"words":"フルーツ"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":22,"text":"お詫び","ext":{"alternatives":[{"words":"おわび"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":40,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":57,"text":"結婚式","ext":{"alternatives":[{"words":"けっこんしき"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":66,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":71,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":16,"token":2,"text":"食いしん坊","ext":{"alternatives":[{"words":"くいしんぼう"},{"words":"欲張り"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":3,"text":"夕食","ext":{"alternatives":[{"words":"晩 ご飯"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":18,"token":16,"text":"とっくに","ext":{"alternatives":[{"words":"もう"},{"words":"すでに"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":2,"text":"牛","ext":{"alternatives":[{"words":"雌牛"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":4,"text":"逃げ","ext":{"alternatives":[{"words":"にげ"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":8,"text":"果物","ext":{"alternatives":[{"words":"くだもの"},{"words":"フルーツ"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":20,"text":"藁","ext":{"alternatives":[{"words":"わら"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":32,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":46,"text":"結婚式","ext":{"alternatives":[{"words":"けっこんしき"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":54,"text":"卵","ext":{"alternatives":[{"words":"たまご"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":59,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":23,"text":"贈り物","ext":{"alternatives":[{"words":"プレゼント"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":49,"text":"嬉しい","ext":{"alternatives":[{"words":"うれしい"}]}}
+{"story":"ja-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":54,"text":"服","ext":{"alternatives":[{"words":"ふく"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":0,"token":5,"text":"とても","ext":{"alternatives":[{"words":"すごく"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":0,"token":6,"text":"素敵","ext":{"alternatives":[{"words":"すてき"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":0,"token":23,"text":"最高","ext":{"alternatives":[{"words":"一番"}]}}
@@ -926,7 +926,7 @@
 {"story":"ja-gasp-0315-sakima-s-song","sentence":15,"token":9,"text":"目 の 見え ない","ext":{"alternatives":[{"words":"盲目 の"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":16,"token":0,"text":"しかしながら","ext":{"alternatives":[{"words":"しかし"},{"words":"でも"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":16,"token":3,"text":"諦 め","ext":{"alternatives":[{"words":"あきらめ"}]}}
-{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":0,"text":"歌","ext":{"alternatives":[{"words":"兄 の 歌"}]}}
+{"story":"ja-gasp-0315-sakima-s-song","sentence":17,"token":24,"text":"歌","ext":{"alternatives":[{"words":"兄 の 歌"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":18,"token":17,"text":"案内","ext":{"alternatives":[{"words":"あんない"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":19,"token":3,"text":"窓","ext":{"alternatives":[{"words":"まど"}]}}
 {"story":"ja-gasp-0315-sakima-s-song","sentence":19,"token":9,"text":"お気に入り の","ext":{"alternatives":[{"words":"大好き な"}]}}

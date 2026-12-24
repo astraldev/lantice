@@ -231,7 +231,7 @@
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":2,"token":9,"text":"gikk de en tur","ext":{"alternatives":[{"words":"tok de en tur"},{"words":"dro de på tur"},{"words":"spaserte de"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":3,"token":6,"text":"begynte å krangle","ext":{"alternatives":[{"words":"ga seg til å krangle"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":3,"token":18,"text":"elva","ext":{"alternatives":[{"words":"elven"}]}}
-{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":6,"text":"svarte","ext":{"alternatives":[{"words":"repliserte"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":10,"text":"svarte","ext":{"alternatives":[{"words":"repliserte"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":5,"token":16,"text":"over","ext":{"alternatives":[{"words":"tvers over"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":5,"token":17,"text":"elva","ext":{"alternatives":[{"words":"elven"}]}}
 {"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":6,"token":1,"text":"hoppet","ext":{"alternatives":[{"words":"hoppa"}]}}
@@ -401,7 +401,7 @@
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":10,"token":2,"text":"lagde","ext":{"alternatives":[{"words":"laget"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":11,"token":4,"text":"opp sengen","ext":{"alternatives":[{"words":"sengen"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":13,"token":9,"text":"gjøre rent for","ext":{"alternatives":[{"words":"vaske for"}]}}
-{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":14,"token":5,"text":"gjør rent","ext":{"alternatives":[{"words":"vask tingene mine"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":14,"token":18,"text":"gjør rent","ext":{"alternatives":[{"words":"vask tingene mine"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":15,"token":4,"text":"dratt","ext":{"alternatives":[{"words":"gått"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":16,"token":8,"text":"døra","ext":{"alternatives":[{"words":"døren"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":16,"token":20,"text":"orket","ext":{"alternatives":[{"words":"kunne"}]}}
@@ -413,7 +413,7 @@
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":20,"token":8,"text":"kjepper","ext":{"alternatives":[{"words":"stokker"},{"words":"pinner"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":20,"token":13,"text":"løp bort","ext":{"alternatives":[{"words":"stakk av"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":0,"token":5,"text":"elvebredden","ext":{"alternatives":[{"words":"elva"},{"words":"elven"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":0,"text":"Ser du ikke","ext":{"alternatives":[{"words":"Kan du ikke se"}]}}
+{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":10,"text":"Ser du ikke","ext":{"alternatives":[{"words":"Kan du ikke se"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":8,"text":"lei meg","ext":{"alternatives":[{"words":"så lei meg"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":20,"text":"tilgi","ext":{"alternatives":[{"words":"unnskylde"}]}}
 {"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":10,"text":"Dra og brenn","ext":{"alternatives":[{"words":"Gå og brenn"}]}}
@@ -497,7 +497,7 @@
 {"story":"no-gasp-0052-simbegwire","sentence":3,"token":17,"text":"løp","ext":{"alternatives":[{"words":"sprang"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":4,"token":1,"text":"stoppet","ext":{"alternatives":[{"words":"stanset"},{"words":"bråstoppet"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":4,"token":10,"text":"dame","ext":{"alternatives":[{"words":"kvinne"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":4,"token":22,"text":"jenta mi","ext":{"alternatives":[{"words":"barnet mitt"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":5,"token":9,"text":"jenta mi","ext":{"alternatives":[{"words":"barnet mitt"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":7,"token":3,"text":"glad","ext":{"alternatives":[{"words":"lykkelig"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":7,"token":5,"text":"begeistret","ext":{"alternatives":[{"words":"spent"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":8,"token":6,"text":"akseptere","ext":{"alternatives":[{"words":"godta"}]}}
@@ -521,31 +521,31 @@
 {"story":"no-gasp-0052-simbegwire","sentence":23,"token":19,"text":"grenene","ext":{"alternatives":[{"words":"greinene"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":24,"token":2,"text":"gikk og la seg","ext":{"alternatives":[{"words":"la seg til å sove"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":24,"token":21,"text":"Pappa","ext":{"alternatives":[{"words":"Far"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":25,"token":0,"text":"Mamma","ext":{"alternatives":[{"words":"Mor"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":28,"token":8,"text":"med","ext":{"alternatives":[{"words":"i"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":29,"token":6,"text":"nøye","ext":{"alternatives":[{"words":"godt"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":31,"token":3,"text":"stoppet","ext":{"alternatives":[{"words":"sluttet"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":32,"token":0,"text":"Tanta","ext":{"alternatives":[{"words":"Tanten"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":33,"token":1,"text":"tante","ext":{"alternatives":[{"words":"faster"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":34,"token":6,"text":"sovnet","ext":{"alternatives":[{"words":"gikk og la seg"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":34,"token":18,"text":"tanta","ext":{"alternatives":[{"words":"fasteren"},{"words":"tanten"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":35,"token":18,"text":"bekymret","ext":{"alternatives":[{"words":"med tungt hjerte"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":36,"token":0,"text":"Kvinnen","ext":{"alternatives":[{"words":"Kvinna"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":36,"token":5,"text":"stukket av","ext":{"alternatives":[{"words":"rømt"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":38,"token":5,"text":"søstera si","ext":{"alternatives":[{"words":"søsteren sin"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":39,"token":3,"text":"fetterne og kusinene sine","ext":{"alternatives":[{"words":"søskenbarna sine"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":40,"token":6,"text":"sint","ext":{"alternatives":[{"words":"sur"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":42,"token":2,"text":"stolt av","ext":{"alternatives":[{"words":"kry av"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":42,"token":16,"text":"bli boende","ext":{"alternatives":[{"words":"fortsette å bo"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":42,"token":19,"text":"tanta","ext":{"alternatives":[{"words":"fasteren"},{"words":"tanten"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":43,"token":6,"text":"Etter hvert","ext":{"alternatives":[{"words":"Til slutt"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":43,"token":7,"text":"hvert","ext":{"alternatives":[{"words":"en stund"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":43,"token":13,"text":"rakte","ext":{"alternatives":[{"words":"strakte"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":44,"token":23,"text":"den bekymrede minen","ext":{"alternatives":[{"words":"det bekymrede ansiktet"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":46,"token":15,"text":"et måltid","ext":{"alternatives":[{"words":"en middag"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":47,"token":1,"text":"lagde","ext":{"alternatives":[{"words":"laget"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":48,"token":5,"text":"modig","ext":{"alternatives":[{"words":"tapper"}]}}
-{"story":"no-gasp-0052-simbegwire","sentence":48,"token":16,"text":"flytte hjem","ext":{"alternatives":[{"words":"dra hjem"},{"words":"vende hjem"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":24,"token":28,"text":"Mamma","ext":{"alternatives":[{"words":"Mor"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":27,"token":8,"text":"med","ext":{"alternatives":[{"words":"i"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":28,"token":6,"text":"nøye","ext":{"alternatives":[{"words":"godt"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":30,"token":3,"text":"stoppet","ext":{"alternatives":[{"words":"sluttet"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":31,"token":0,"text":"Tanta","ext":{"alternatives":[{"words":"Tanten"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":32,"token":1,"text":"tante","ext":{"alternatives":[{"words":"faster"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":33,"token":6,"text":"sovnet","ext":{"alternatives":[{"words":"gikk og la seg"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":33,"token":18,"text":"tanta","ext":{"alternatives":[{"words":"fasteren"},{"words":"tanten"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":34,"token":18,"text":"bekymret","ext":{"alternatives":[{"words":"med tungt hjerte"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":35,"token":0,"text":"Kvinnen","ext":{"alternatives":[{"words":"Kvinna"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":35,"token":5,"text":"stukket av","ext":{"alternatives":[{"words":"rømt"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":37,"token":5,"text":"søstera si","ext":{"alternatives":[{"words":"søsteren sin"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":38,"token":3,"text":"fetterne og kusinene sine","ext":{"alternatives":[{"words":"søskenbarna sine"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":39,"token":6,"text":"sint","ext":{"alternatives":[{"words":"sur"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":40,"token":28,"text":"stolt av","ext":{"alternatives":[{"words":"kry av"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":41,"token":7,"text":"bli boende","ext":{"alternatives":[{"words":"fortsette å bo"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":41,"token":10,"text":"tanta","ext":{"alternatives":[{"words":"fasteren"},{"words":"tanten"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":42,"token":6,"text":"Etter hvert","ext":{"alternatives":[{"words":"Til slutt"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":42,"token":7,"text":"hvert","ext":{"alternatives":[{"words":"en stund"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":42,"token":13,"text":"rakte","ext":{"alternatives":[{"words":"strakte"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":43,"token":23,"text":"den bekymrede minen","ext":{"alternatives":[{"words":"det bekymrede ansiktet"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":45,"token":15,"text":"et måltid","ext":{"alternatives":[{"words":"en middag"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":46,"token":1,"text":"lagde","ext":{"alternatives":[{"words":"laget"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":47,"token":5,"text":"modig","ext":{"alternatives":[{"words":"tapper"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":47,"token":16,"text":"flytte hjem","ext":{"alternatives":[{"words":"dra hjem"},{"words":"vende hjem"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":0,"token":2,"text":"historien","ext":{"alternatives":[{"words":"fortellingen"},{"words":"eventyret"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":3,"text":"lyttet oppmerksomt","ext":{"alternatives":[{"words":"hørte nøye etter"}]}}
 {"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":3,"text":"kvitret","ext":{"alternatives":[{"words":"skravlet"},{"words":"sang"}]}}
@@ -693,28 +693,28 @@
 {"story":"no-gasp-0262-magozwe","sentence":39,"token":14,"text":"Av og til","ext":{"alternatives":[{"words":"Noen ganger"},{"words":"Iblant"}]}}
 {"story":"no-gasp-0262-magozwe","sentence":41,"token":3,"text":"tunet","ext":{"alternatives":[{"words":"gårdsplassen"}]}}
 {"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":4,"text":"bestemoren til Vusi på ham","ext":{"alternatives":[{"words":"bestemora til Vusi på ham"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":2,"text":"lage en stor kake","ext":{"alternatives":[{"words":"bake en stor kake"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":9,"text":"søstera di","ext":{"alternatives":[{"words":"søsteren din"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":10,"text":"plukket","ext":{"alternatives":[{"words":"sanket"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":12,"text":"Én gutt","ext":{"alternatives":[{"words":"En av guttene"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":14,"text":"snappet","ext":{"alternatives":[{"words":"rappet"},{"words":"nappet"},{"words":"tok"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":25,"text":"knuste","ext":{"alternatives":[{"words":"gikk i stykker"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":9,"text":"ment for","ext":{"alternatives":[{"words":"til"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":7,"text":"ertet","ext":{"alternatives":[{"words":"plaget"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":20,"text":"kjepp","ext":{"alternatives":[{"words":"stokk"},{"words":"spaserstokk"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":2,"text":"på reisen","ext":{"alternatives":[{"words":"ferden"},{"words":"turen"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":7,"text":"bygget","ext":{"alternatives":[{"words":"bygde"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":15,"text":"kjeppen","ext":{"alternatives":[{"words":"stokken"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":1,"text":"kjeppen","ext":{"alternatives":[{"words":"stokken"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":10,"text":"knakk","ext":{"alternatives":[{"words":"brakk"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":7,"text":"kjeppen","ext":{"alternatives":[{"words":"stokken"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":0,"text":"Bygningsarbeiderne","ext":{"alternatives":[{"words":"Byggmennene"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":11,"text":"deilig","ext":{"alternatives":[{"words":"herlig"},{"words":"god"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":17,"text":"smakebit","ext":{"alternatives":[{"words":"bit"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":0,"text":"Bygningsarbeiderne","ext":{"alternatives":[{"words":"Byggmennene"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":2,"text":"sprang","ext":{"alternatives":[{"words":"løp"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":23,"token":9,"text":"sprang bort","ext":{"alternatives":[{"words":"løp vekk"},{"words":"stakk av"}]}}
-{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":27,"token":15,"text":"virkelig ikke","ext":{"alternatives":[{"words":"egentlig ikke"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":22,"text":"lage en stor kake","ext":{"alternatives":[{"words":"bake en stor kake"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":29,"text":"søstera di","ext":{"alternatives":[{"words":"søsteren din"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":10,"text":"plukket","ext":{"alternatives":[{"words":"sanket"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":12,"text":"Én gutt","ext":{"alternatives":[{"words":"En av guttene"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":14,"text":"snappet","ext":{"alternatives":[{"words":"rappet"},{"words":"nappet"},{"words":"tok"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":25,"text":"knuste","ext":{"alternatives":[{"words":"gikk i stykker"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":3,"text":"ment for","ext":{"alternatives":[{"words":"til"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":7,"text":"ertet","ext":{"alternatives":[{"words":"plaget"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":20,"text":"kjepp","ext":{"alternatives":[{"words":"stokk"},{"words":"spaserstokk"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":5,"token":2,"text":"på reisen","ext":{"alternatives":[{"words":"ferden"},{"words":"turen"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":7,"text":"bygget","ext":{"alternatives":[{"words":"bygde"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":15,"text":"kjeppen","ext":{"alternatives":[{"words":"stokken"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":1,"text":"kjeppen","ext":{"alternatives":[{"words":"stokken"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":7,"token":10,"text":"knakk","ext":{"alternatives":[{"words":"brakk"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":1,"text":"kjeppen","ext":{"alternatives":[{"words":"stokken"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":10,"token":0,"text":"Bygningsarbeiderne","ext":{"alternatives":[{"words":"Byggmennene"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":11,"text":"deilig","ext":{"alternatives":[{"words":"herlig"},{"words":"god"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":17,"text":"smakebit","ext":{"alternatives":[{"words":"bit"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":15,"token":8,"text":"Bygningsarbeiderne","ext":{"alternatives":[{"words":"Byggmennene"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":17,"token":2,"text":"sprang","ext":{"alternatives":[{"words":"løp"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":20,"token":3,"text":"sprang bort","ext":{"alternatives":[{"words":"løp vekk"},{"words":"stakk av"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":21,"token":15,"text":"virkelig ikke","ext":{"alternatives":[{"words":"egentlig ikke"}]}}
 {"story":"no-gasp-0294-grandma-s-bananas","sentence":0,"token":1,"text":"kjøkkenhage","ext":{"alternatives":[{"words":"hage"}]}}
 {"story":"no-gasp-0294-grandma-s-bananas","sentence":1,"token":9,"text":"all hemmelighet","ext":{"alternatives":[{"words":"hemmelighet"}]}}
 {"story":"no-gasp-0294-grandma-s-bananas","sentence":3,"token":5,"text":"stor","ext":{"alternatives":[{"words":"svær"}]}}
@@ -752,9 +752,9 @@
 {"story":"no-gasp-0315-sakima-s-song","sentence":13,"token":4,"text":"mamma","ext":{"alternatives":[{"words":"mor"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":13,"token":5,"text":"pappa","ext":{"alternatives":[{"words":"far"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":14,"token":18,"text":"avfeide ham","ext":{"alternatives":[{"words":"avviste ham"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":15,"token":14,"text":"ham","ext":{"alternatives":[{"words":"han"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":16,"token":14,"text":"lindrende","ext":{"alternatives":[{"words":"beroligende"}]}}
-{"story":"no-gasp-0315-sakima-s-song","sentence":17,"token":4,"text":"virke lindrende på","ext":{"alternatives":[{"words":"berolige"},{"words":"trøste"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":15,"token":18,"text":"ham","ext":{"alternatives":[{"words":"han"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":17,"token":5,"text":"lindrende","ext":{"alternatives":[{"words":"beroligende"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":17,"token":14,"text":"virke lindrende på","ext":{"alternatives":[{"words":"berolige"},{"words":"trøste"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":18,"token":8,"text":"føre","ext":{"alternatives":[{"words":"leie"},{"words":"ta med"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":19,"token":2,"text":"nedenfor","ext":{"alternatives":[{"words":"under"}]}}
 {"story":"no-gasp-0315-sakima-s-song","sentence":21,"token":8,"text":"hørte på","ext":{"alternatives":[{"words":"lyttet til"}]}}
