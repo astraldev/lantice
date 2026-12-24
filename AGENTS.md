@@ -43,9 +43,13 @@ teaching: say "practice" in copy, not "learn".
 
 - Load the `code-writing` skill before code and the `writing` skill before prose. They come from
   GitHub (`skills-lock.json`), so never edit them here.
+- Load the `design-and-theming` skill before changing anything a person sees. When the owner
+  settles a new visual rule, add it there in the same change.
 - Propose first for a redesign. For a clear fix, just do it.
 - One complaint usually means a pattern. Fix every instance at its shared source.
 - Look for a maintained package before writing something by hand.
 - Before handing back, run typecheck, lint and tests, and behavior tests for anything visible.
   Say what you did not run.
 - Commit only when asked, straight to `main`.
+- The last commit before a push raises `version` in `package.json`, as `chore(release): 1.1.0`. A
+  feature raises the middle number and a fix the last one. A push to `main` deploys.

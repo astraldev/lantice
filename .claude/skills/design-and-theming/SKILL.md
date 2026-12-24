@@ -12,6 +12,8 @@ rules are in [`code-writing/references/css-and-html.md`](../code-writing/referen
 
 - Every color is a role in `app/assets/css/theme.css`. Components use `text-(--ink-secondary)`,
   `bg-(--surface-subtle)` and so on.
+- Tailwind's own colors are switched off in `main.css`, so `bg-blue-500` does nothing. Only
+  `white` and `black` stay, for the switch thumb and the dim layer behind a dialog.
 - One accent, set by `--accent-hue`. Green (`--correct`) means correct or finished. No blue,
   teal, purple or pink.
 - Dark mode is neutral charcoal with a slight cool tint and off-white text. No brown or red
@@ -25,6 +27,9 @@ rules are in [`code-writing/references/css-and-html.md`](../code-writing/referen
   button), `field` (inputs and selects).
 - Use `ui/` components first: `UiButton`, `UiSwitch`, `UiSelect`, `UiDialog`, `UiChoiceCard`,
   `UiStatList`, `UiSkeleton`, `UiDither`, `UiKeyHint`.
+- Corners: controls and fields are `rounded-2xl`, sheets and blocks 1.5rem through `panel`,
+  `stage` and `tile`, and discs `rounded-full`.
+- Only things that float above the page have a shadow, such as `SiteUpdateToast`.
 - One layout grid: `app/layouts/default.vue` sets the width and padding, and
   `SitePageHeader` places the title. Do not add page-level padding of your own.
 - Nothing squeezed. A title gets its own line, with a back button above or below it. Space
@@ -33,6 +38,38 @@ rules are in [`code-writing/references/css-and-html.md`](../code-writing/referen
 - Select arrows sit away from the edge. Buttons show a pointer cursor.
 - Headings are semibold, labels medium, everything else regular. Secondary lines such as
   "Last updated" are smaller and quieter than the text around them.
+
+## Text sizes
+
+| Text                             | Classes                                  |
+| -------------------------------- | ---------------------------------------- |
+| Page title                       | `SitePageHeader`, `text-3xl sm:text-4xl` |
+| Section title                    | `text-2xl font-semibold tracking-tight`  |
+| Body and controls                | `text-base`, the default                 |
+| Quiet lines, such as the version | `text-sm text-(--ink-secondary)`         |
+
+Larger text is only for the home page and the praise after a story. `text-xs` is only for the
+line under the logo.
+
+## Choosing a control
+
+- `primary` is the one main action on a screen. Everything beside it is `secondary`, and so is a
+  button in a toast, which must not compete with the page.
+- `danger` removes something, and always asks first in a `UiDialog`.
+- `icon` buttons need an `aria-label`.
+- A dialog is for something the person opened. The app itself never opens one.
+- A toast is for news from the app that needs an answer, such as a new version. It never shows
+  during a story, never acts by itself, and can be closed.
+- A lasting state, such as being offline, is a quiet icon and word in the header. On phones only
+  the icon shows, and the word stays for screen readers.
+- Something a browser may not support is a row in Settings that shows only where it works.
+
+## Phones
+
+- Check at 375px. Short lines, such as a toast, a header or the version, stay on one line. Shorten
+  the words before making the text smaller.
+- A tall dialog puts the picture first and its options below, aligned left.
+- Text below a card is indented a little, so it lines up with the text in the card.
 
 ## Copy
 
@@ -64,6 +101,12 @@ with color and a little confetti, not a sentence. Wording follows the
   `UiIllustration`. They take the `--art-*` roles: outlines on light, muted fills on dark.
 - Dither always takes the accent (`UiDither`). Use it sparingly, and keep the footer band.
 - Icons are `<Icon name="lucide:...">`.
+
+## Shared pictures
+
+A theme is one entry in `app/utils/share-themes.ts`, and its background is a file in
+`public/share/backgrounds`. Themes have no icon unless the owner asks for one, and a card has at
+most two accents.
 
 ## Before handing back
 

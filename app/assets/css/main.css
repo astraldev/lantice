@@ -2,6 +2,11 @@
 @import './theme.css';
 
 @theme {
+  /* Colors come from the roles in `theme.css`. */
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+
   --font-sans: 'Geom', system-ui, sans-serif;
   --animate-typo-shake: typo-shake 180ms ease-in-out;
   --animate-appear: appear 160ms ease-out;
