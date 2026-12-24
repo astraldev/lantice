@@ -3,6 +3,6 @@ updates:
   - package-ecosystem: github-actions
     directories: [/, /.github/actions/setup]
     schedule:
-      interval: weekly
+      interval: quarterly
     commit-message:
       prefix: ci
