@@ -1,16 +1,15 @@
-/** Normalized RGBA color channels in the `[0, 1]` range for WebGL uniforms. */
+/** Red, green, blue and alpha from 0 to 1, as WebGL expects them. */
 type RgbaTuple = [number, number, number, number]
 
-/** Resolved background and foreground RGBA colors read from a DOM element. */
+/** Colors of an element. */
 interface ElementColorPair {
-  /** Computed CSS `background-color` as normalized RGBA. */
+  /** Its `background-color`. */
   back: RgbaTuple
-  /** Computed CSS `color` as normalized RGBA. */
+  /** Its `color`. */
   front: RgbaTuple
 }
 
-// Rasterize any CSS color string (including oklch) into normalized sRGB RGBA via a 1x1 canvas.
-/** Convert a CSS color value into a normalized RGBA tuple for WebGL shader uniforms. */
+/** Read any CSS color, `oklch` included, by drawing one pixel with it. */
 function resolveCssColorToRgba(cssColor: string): RgbaTuple {
   const probe = document.createElement('canvas')
   probe.width = 1
@@ -30,7 +29,7 @@ function resolveCssColorToRgba(cssColor: string): RgbaTuple {
   ]
 }
 
-/** Read an element's computed background and text colors as normalized RGBA tuples. */
+/** Read the background and text color of an element. */
 export function readElementColors(element: HTMLElement): ElementColorPair {
   const styles = getComputedStyle(element)
   return {
@@ -39,7 +38,7 @@ export function readElementColors(element: HTMLElement): ElementColorPair {
   }
 }
 
-/** Resolve a color token such as `--accent` inside an element to `#rrggbb`. */
+/** Read a color token such as `--accent` as `#rrggbb`. */
 export function readHexColor(element: HTMLElement, token: string): string {
   const probe = document.createElement('span')
   probe.style.color = `var(${token})`

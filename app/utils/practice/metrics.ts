@@ -1,18 +1,18 @@
 import { millisecondsInMinute } from 'date-fns/constants'
 
-/** Inputs for computing words per minute over an active practice session. */
+/** What the words per minute are counted from. */
 interface WordsPerMinuteOptions {
   /** Finished words, without the skipped ones. */
   wordCount: number
-  /** Active elapsed duration in milliseconds, excluding pauses. */
+  /** Practice time in milliseconds, without pauses. */
   activeDurationMs: number
 }
 
-/** Inputs for computing character typing accuracy. */
+/** What the accuracy is counted from. */
 interface AccuracyPercentOptions {
-  /** Number of correctly matched characters typed so far. */
+  /** Characters typed correctly. */
   correctChars: number
-  /** Total keystrokes evaluated, including typos. */
+  /** All keystrokes, typos included. */
   totalTypedChars: number
 }
 

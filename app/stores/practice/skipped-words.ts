@@ -11,7 +11,7 @@ type SkippedWordDetails = Pick<
   'language' | 'word' | 'gloss' | 'sourceSentence'
 >
 
-/** Words skipped in stories, saved for review. */
+/** Words skipped in stories, saved to practice later. */
 export const useSkippedWordsStore = defineStore('skippedWords', () => {
   const accountStore = useAccountStore()
   const {

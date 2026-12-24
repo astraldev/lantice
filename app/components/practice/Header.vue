@@ -4,7 +4,7 @@ export interface HeaderProps {
   title: string
   /** Language and level, such as `French A1`. */
   levelLabel: string
-  /** Formatted active elapsed duration, such as `0:42`. */
+  /** Practice time without pauses, such as `0:42`. */
   formattedDuration: string
   /** Share of the story translated so far, from 0 to 100. */
   progressPercent: number

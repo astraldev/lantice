@@ -1,8 +1,8 @@
 <script setup lang="ts">
 export interface AccentBarProps {
-  /** Special characters available for quick insertion. */
+  /** Special characters to insert. */
   characters: string[]
-  /** Accessible group label describing the character set. */
+  /** Name of the group for screen readers. */
   label: string
 }
 

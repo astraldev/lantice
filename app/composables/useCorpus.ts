@@ -26,7 +26,7 @@ interface StoryOptions extends CorpusLevelOptions {
 
 // Hosts serve `public/` in front of the app server, so stories are fetched in the browser only.
 
-/** Load story counts and sources. Rendered on the server, since they are the same for everyone. */
+/** Load story counts and sources. Part of the static pages, since they are the same for everyone. */
 export function useCorpusManifest() {
   return useAsyncData<CorpusManifest>('corpus-manifest', () => $fetch('/api/corpus'), {
     default: () => ({ sources: [], languages: [] }),

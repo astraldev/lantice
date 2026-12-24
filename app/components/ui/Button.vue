@@ -30,15 +30,15 @@ const buttonVariants = cva(
 type ButtonVariant = NonNullable<VariantProps<typeof buttonVariants>['variant']>
 
 export interface ButtonProps {
-  /** Visual hierarchy of the control. @default 'secondary' */
+  /** How much the control stands out. @default 'secondary' */
   variant?: ButtonVariant
-  /** Optional route path; renders `<NuxtLink>` when provided. @default undefined */
+  /** Route to open. The control is then a `<NuxtLink>`. @default undefined */
   to?: string
-  /** Native HTML button type when rendered as `<button>`. @default 'button' */
+  /** Type of the `<button>`. @default 'button' */
   type?: 'button' | 'submit' | 'reset'
-  /** Disables interaction on button controls. @default false */
+  /** Take the button out of use. @default false */
   disabled?: boolean
-  /** Extra classes merged onto the rendered control. @default '' */
+  /** Extra classes for the control. @default '' */
   buttonClass?: string
 }
 

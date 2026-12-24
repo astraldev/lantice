@@ -43,7 +43,7 @@ export const useAccountStore = defineStore('account', () => {
   const accountId = computed(() => account.value?.id ?? null)
   const preferences = computed(() => account.value?.preferences ?? DEFAULT_PREFERENCES)
 
-  /** Saved data waits for this, so it never changes a page that is still matching the server's HTML. */
+  /** Saved data waits for this, so it never changes a page that Vue is still hydrating. */
   const pageReady = new Promise<void>((resolve) => {
     onNuxtReady(resolve)
   })
