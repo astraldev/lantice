@@ -1,13 +1,15 @@
 <script setup lang="ts">
-import { useFocus } from '@vueuse/core'
-import { computed, nextTick, useId, useTemplateRef, watch } from 'vue'
-import type { TargetWordToken, TextDirection } from '~~/shared/types/corpus'
+import { useFocus, useWindowSize } from '@vueuse/core'
+import { computed, nextTick, shallowRef, useId, useTemplateRef, watch } from 'vue'
+import type { TextDirection } from '~~/shared/types/corpus'
 import { formatWordKey } from '~~/shared/utils/word-key'
 
 import type { WordTileState } from '~/components/practice/WordTile.vue'
 import { useDictionary } from '~/composables/useDictionary'
+import { useTileMorph } from '~/composables/useTileMorph'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { useTypingInput } from '~/composables/useTypingInput'
+import { readWordWindow } from '~/utils/practice/word-window'
 
 export interface TranslationCanvasProps {
   /** Session to show. */
@@ -48,26 +50,36 @@ const inputId = useId()
 const inputRef = useTemplateRef('typingInput')
 const tilesRef = useTemplateRef('tiles')
 const { focused } = useFocus(inputRef)
+const { height: windowHeight } = useWindowSize()
+useTileMorph({
+  container: tilesRef,
+  source: () => [props.session.activeTokens, props.session.activeSpelling],
+})
 const typing = useTypingInput({
   input: inputRef,
+  readText: () => props.session.currentInput,
   onType: (char) => emit('typed', char),
+  onErase: props.session.backspace,
   onLoneAlt: () => emit('peeked'),
   readActions: (event) => ({
     Escape: () => emit('paused'),
-    Backspace: props.session.backspace,
     Enter: () => emit('typed', ' '),
     ...(props.capturesTab && !event.shiftKey && { Tab: () => emit('skipped') }),
   }),
 })
 const { composingText } = typing
+/** Sentence whose earlier words the person asked to see. */
+const earlierSentence = shallowRef<number>()
 
 const tiles = computed(() => {
   const { session } = props
   const skippedKeys = new Set(session.skippedKeys)
 
-  return (session.activeSentence?.tokens ?? []).map((token) => {
-    const key = formatWordKey(session.sentenceIndex, token.index)
-    const state = readState(token, skippedKeys.has(key))
+  return session.activeTokens.map((token, position) => {
+    const key = formatWordKey(session.sentenceIndex, token.key)
+    const state = readState(position, skippedKeys.has(key))
+    // The slots follow the spelling being typed, such as British `colour` for `color`.
+    const shown = state === 'active' ? { ...token, text: session.activeSpelling } : token
     const typed = {
       typedText: session.currentInput,
       composingText: composingText.value,
@@ -76,19 +88,42 @@ const tiles = computed(() => {
       hasCaret: focused.value && !props.isPaused,
     }
     // The state is part of the key, so a finished word appears as a new tile.
-    return { key: `${key}:${state}`, token, state, ...(state === 'active' && typed) }
+    return {
+      key: `${key}:${state}`,
+      'data-word-key': key,
+      token: shown,
+      state,
+      ...(state === 'active' && typed),
+    }
   })
 })
+const shownRange = computed(() => {
+  const { session } = props
+  const length = tiles.value.length
+  if (session.isCompleted) {
+    return { start: 0, end: length }
+  }
+  const showsEarlier = earlierSentence.value === session.sentenceIndex
+  return readWordWindow({ active: session.wordIndex, length, showsEarlier })
+})
+const shownTiles = computed(() =>
+  tiles.value.slice(shownRange.value.start, shownRange.value.end),
+)
+const wordsLeft = computed(() => tiles.value.length - shownRange.value.end)
 const inputLabel = computed(() => `Type your ${props.languageLabel} translation`)
 
-function readState(token: TargetWordToken, isSkipped: boolean): WordTileState {
+function readState(position: number, isSkipped: boolean): WordTileState {
   if (isSkipped) {
     return 'skipped'
   }
-  if (props.session.isCompleted || token.index < props.session.wordIndex) {
+  if (props.session.isCompleted || position < props.session.wordIndex) {
     return 'completed'
   }
-  return token.index === props.session.wordIndex ? 'active' : 'pending'
+  return position === props.session.wordIndex ? 'active' : 'pending'
+}
+
+function showEarlier() {
+  earlierSentence.value = props.session.sentenceIndex
 }
 
 function lookUp(word: string) {
@@ -101,22 +136,46 @@ function focusInput() {
   }
 }
 
+async function revealActiveTile() {
+  await nextTick()
+  const activeTile = tilesRef.value?.querySelector<HTMLElement>('[data-active]')
+  const frame = tilesRef.value?.parentElement
+  if (!activeTile || !frame) {
+    return
+  }
+  if (getComputedStyle(frame).overflowY === 'visible') {
+    activeTile.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+    return
+  }
+  // On a phone only the words' own frame scrolls, never the page, and only as far as the word
+  // needs, so See previous stays in view when it fits. The frame is the tile's offset parent.
+  // Scrolling even when the word is in view stops an earlier scroll that would carry it out.
+  const top = activeTile.offsetTop
+  const bottom = top + activeTile.offsetHeight
+  const lowest = Math.max(frame.scrollTop, bottom - frame.clientHeight)
+  frame.scrollTo({ top: Math.min(top, lowest), behavior: 'smooth' })
+}
+
 watch(() => props.isPaused, focusInput, { flush: 'post' })
 
-watch(
-  () => [props.session.sentenceIndex, props.session.wordIndex],
-  async () => {
-    await nextTick()
-    const activeTile = tilesRef.value?.querySelector('[data-active]')
-    activeTile?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
-  },
-)
+watch(() => [props.session.sentenceIndex, props.session.wordIndex], revealActiveTile)
+// A phone keyboard that opens makes the page shorter and can cover the word.
+watch([windowHeight, focused], () => {
+  if (focused.value) {
+    void revealActiveTile()
+  }
+})
 
 defineExpose({ focusInput })
 </script>
 
 <template>
-  <label :for="inputId" class="relative block cursor-text">
+  <!-- On a phone the words scroll on their own, so the page and the story stay put. -->
+  <label
+    :for="inputId"
+    class="relative block cursor-text max-sm:min-h-12 max-sm:flex-1 max-sm:shrink-0 max-sm:overflow-y-auto"
+  >
+    <!-- Fixed to the window, so a phone never scrolls the page to show its caret. -->
     <input
       ref="typingInput"
       data-action="type-word"
@@ -127,8 +186,9 @@ defineExpose({ focusInput })
       autocorrect="off"
       autocapitalize="off"
       spellcheck="false"
+      enterkeyhint="next"
       :aria-label="inputLabel"
-      class="peer absolute bottom-0 left-0 size-px opacity-0"
+      class="peer fixed top-0 left-0 size-px opacity-0"
       @compositionstart="typing.onCompositionStart"
       @compositionupdate="typing.onCompositionUpdate"
       @compositionend="typing.onCompositionEnd"
@@ -140,17 +200,36 @@ defineExpose({ focusInput })
     <div
       ref="tiles"
       data-view="typed-sentence"
-      class="flex flex-wrap gap-2"
+      class="flex flex-wrap gap-1.5 sm:gap-2"
       :lang="languageCode"
       :dir="dir"
     >
+      <button
+        v-if="shownRange.start > 0"
+        data-action="show-earlier"
+        type="button"
+        class="inline-flex min-h-10 items-center rounded-2xl bg-(--surface-subtle) px-3 text-sm text-(--ink-secondary) transition hover:text-(--ink-primary) sm:min-h-12"
+        @mousedown.prevent
+        @click="showEarlier"
+      >
+        See previous
+      </button>
       <PracticeWordTile
-        v-for="{ key, ...tile } in tiles"
+        v-for="{ key, ...tile } in shownTiles"
         :key="key"
         v-bind="tile"
         :show-word-slots="showWordSlots"
         @picked="lookUp"
       />
+      <span
+        v-if="wordsLeft > 0"
+        data-view="words-left"
+        dir="ltr"
+        :data-amount="wordsLeft"
+        class="inline-flex min-h-10 items-center rounded-2xl border border-dashed border-(--border-subtle) px-3 text-sm text-(--ink-secondary) sm:min-h-12"
+      >
+        +{{ wordsLeft }}<span class="sr-only"> more words</span>
+      </span>
     </div>
 
     <span v-if="hasHint" class="mt-4 block text-(--ink-secondary) peer-focus:invisible">

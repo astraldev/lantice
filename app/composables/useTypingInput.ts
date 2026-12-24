@@ -1,13 +1,20 @@
-import { ref, shallowRef } from 'vue'
+import { ref, shallowRef, watch } from 'vue'
 import type { ShallowRef } from 'vue'
 
 const SAFARI_COMPOSITION_KEY_CODE = 229
 
 interface TypingInputOptions {
-  /** Field that receives the keys. It stays empty. */
+  /** Field that receives the keys. */
   input: Readonly<ShallowRef<HTMLInputElement | null>>
+  /**
+   * Letters accepted so far in the current word. The field holds exactly these, so a phone
+   * keyboard suggests from them and never from letters that were rejected.
+   */
+  readText: () => string
   /** Called with each typed character. */
   onType: (char: string) => void
+  /** Called for each character that was deleted. */
+  onErase: () => void
   /** Called when Alt is pressed on its own. */
   onLoneAlt: () => void
   /** Actions by `KeyboardEvent.key`. Other keys keep their normal meaning. */
@@ -21,13 +28,28 @@ export function useTypingInput(options: TypingInputOptions) {
   /** Text still being composed. */
   const composingText = ref('')
 
-  function typeText(text: string) {
-    for (const char of text) {
+  function syncField() {
+    const field = options.input.value
+    if (field && !isComposing.value) {
+      field.value = options.readText()
+    }
+  }
+
+  /** Compare the field with the accepted letters, then erase and type the difference. */
+  function readChange() {
+    const typed = options.input.value?.value ?? ''
+    const accepted = options.readText()
+    let shared = 0
+    while (shared < accepted.length && accepted[shared] === typed[shared]) {
+      shared += 1
+    }
+    for (let count = shared; count < accepted.length; count += 1) {
+      options.onErase()
+    }
+    for (const char of typed.slice(shared)) {
       options.onType(char)
     }
-    if (options.input.value) {
-      options.input.value.value = ''
-    }
+    syncField()
   }
 
   function onCompositionStart() {
@@ -38,15 +60,15 @@ export function useTypingInput(options: TypingInputOptions) {
     composingText.value = event.data
   }
 
-  function onCompositionEnd(event: CompositionEvent) {
+  function onCompositionEnd() {
     isComposing.value = false
     composingText.value = ''
-    typeText(event.data)
+    readChange()
   }
 
   function onInput() {
     if (!isComposing.value) {
-      typeText(options.input.value?.value ?? '')
+      readChange()
     }
   }
 
@@ -74,6 +96,9 @@ export function useTypingInput(options: TypingInputOptions) {
       options.onLoneAlt()
     }
   }
+
+  // A skipped word, a shown letter or the next word changes the letters without a key.
+  watch(options.readText, syncField, { flush: 'post' })
 
   return {
     composingText,

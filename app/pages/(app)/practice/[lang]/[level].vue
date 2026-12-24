@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, nextTick, useTemplateRef, watch } from 'vue'
+import { defaultWindow, useEventListener } from '@vueuse/core'
+import { computed, nextTick, shallowRef, useTemplateRef, watch } from 'vue'
 import { CEFR_LEVELS, ENGLISH } from '~~/shared/data/languages'
 
 import { useStory } from '~/composables/useCorpus'
@@ -50,6 +51,8 @@ const { stories, details, story, hasFailed } = useStory({
 const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun(story)
 
 const canvasRef = useTemplateRef('canvas')
+/** Height of a phone keyboard that covers the page instead of shortening it, as on an iPhone. */
+const keyboardInset = shallowRef(0)
 
 const languageName = computed(() => language.value?.name ?? '')
 const typedName = computed(() =>
@@ -79,6 +82,13 @@ const progressPercent = computed(() => {
 })
 
 const canPause = computed(() => story.value !== null && !session.isCompleted)
+const toolsStyle = computed(() =>
+  keyboardInset.value > 0 ? { bottom: `calc(${keyboardInset.value}px + 0.75rem)` } : undefined,
+)
+/** On a phone the page fits the screen, and a keyboard that covers part of it makes it shorter. */
+const pageStyle = computed(() =>
+  keyboardInset.value > 0 ? { height: `calc(100dvh - ${keyboardInset.value}px)` } : undefined,
+)
 
 const nextStoryPath = computed(() => {
   const position = stories.value.findIndex((item) => item.id === details.value?.id)
@@ -103,10 +113,23 @@ const isLevelFinished = computed(() =>
   ),
 )
 
+function measureKeyboard() {
+  const viewport = defaultWindow?.visualViewport
+  // A zoomed page shrinks the visible area too, and that is not a keyboard.
+  if (!viewport || viewport.scale !== 1) {
+    keyboardInset.value = 0
+    return
+  }
+  const covered = window.innerHeight - viewport.height - viewport.offsetTop
+  keyboardInset.value = Math.max(0, Math.round(covered))
+}
+
 function insertAccent(char: string) {
   type(char)
   canvasRef.value?.focusInput()
 }
+
+useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], measureKeyboard)
 
 watch([isReady, () => session.isCompleted, dictionary.isOpen], async () => {
   await nextTick()
@@ -124,7 +147,7 @@ usePageSeo({
 </script>
 
 <template>
-  <div class="flex flex-1 flex-col">
+  <div class="flex flex-1 flex-col max-sm:h-dvh max-sm:flex-none" :style="pageStyle">
     <PracticeHeader
       :title="storyTitle"
       :level-label="levelLabel"
@@ -137,7 +160,7 @@ usePageSeo({
 
     <main
       id="main-content"
-      class="mx-auto flex w-full max-w-5xl flex-1 flex-col px-5 py-8 sm:px-8"
+      class="mx-auto flex min-h-0 w-full max-w-5xl flex-1 flex-col px-5 pt-4 pb-3 sm:px-8 sm:py-8"
     >
       <section
         v-if="hasFailed"
@@ -168,7 +191,9 @@ usePageSeo({
       />
 
       <template v-else>
-        <div class="my-auto flex flex-col gap-8 pb-8">
+        <div
+          class="flex min-h-0 flex-1 flex-col gap-3 sm:my-auto sm:flex-none sm:gap-8 sm:pb-8"
+        >
           <PracticeSourceStoryPane
             :story="story"
             :active-sentence-index="session.sentenceIndex"
@@ -186,23 +211,39 @@ usePageSeo({
             @peeked="peek"
             @paused="timer.pause"
           />
+        </div>
+
+        <div
+          data-view="typing-tools"
+          class="z-10 mt-3 flex shrink-0 flex-col gap-2 panel border border-(--border-subtle) p-2 text-sm shadow-lg sm:sticky sm:bottom-3 sm:mt-0 sm:text-base"
+          :style="toolsStyle"
+        >
           <PracticeAccentBar
             v-if="showsAccentBar"
             :characters="accents"
             :label="`${languageName} special characters`"
             @inserted="insertAccent"
           />
-        </div>
-
-        <div class="flex justify-between gap-3">
-          <UiButton data-action="skip-word" @mousedown.prevent @click="skip">
-            <span>Skip word</span>
-            <UiKeyHint name="Tab" />
-          </UiButton>
-          <UiButton data-action="show-letter" @mousedown.prevent @click="peek">
-            <span>Show letter</span>
-            <UiKeyHint name="Alt" />
-          </UiButton>
+          <div class="flex justify-between gap-2">
+            <UiButton
+              data-action="skip-word"
+              button-class="flex-1"
+              @mousedown.prevent
+              @click="skip"
+            >
+              <span>Skip word</span>
+              <UiKeyHint name="Tab" />
+            </UiButton>
+            <UiButton
+              data-action="show-letter"
+              button-class="flex-1"
+              @mousedown.prevent
+              @click="peek"
+            >
+              <span>Show letter</span>
+              <UiKeyHint name="Alt" />
+            </UiButton>
+          </div>
         </div>
       </template>
     </main>

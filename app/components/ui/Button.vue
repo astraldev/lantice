@@ -7,18 +7,20 @@ import { computed } from 'vue'
 defineOptions({ inheritAttrs: false })
 
 const buttonVariants = cva(
-  'inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl text-base transition disabled:cursor-not-allowed disabled:opacity-45',
+  // Sized in em, so a parent's font size scales the whole button.
+  'inline-flex min-h-[2.75em] items-center justify-center gap-[0.5em] rounded-2xl transition disabled:cursor-not-allowed disabled:opacity-45',
   {
     variants: {
       variant: {
         primary:
-          'raised bg-(--accent-fill) px-6 font-semibold text-(--accent-ink) hover:bg-(--accent-fill-hover)',
+          'raised bg-(--accent-fill) px-[1.5em] font-semibold text-(--accent-ink) hover:bg-(--accent-fill-hover)',
         secondary:
-          'raised border border-(--border-subtle) bg-(--surface-subtle) px-5 text-(--ink-primary) hover:border-(--border-strong)',
-        ghost: 'px-3 text-[0.9375rem] text-(--ink-secondary) hover:text-(--ink-primary)',
+          'raised border border-(--border-subtle) bg-(--surface-subtle) px-[1.25em] text-(--ink-primary) hover:border-(--border-strong)',
+        ghost:
+          'min-h-11 px-3 text-[0.9375rem] text-(--ink-secondary) hover:text-(--ink-primary)',
         icon: 'min-h-9 min-w-9 press rounded-full text-(--ink-muted) hover:bg-(--hover-tint) hover:text-(--ink-primary) pointer-coarse:min-h-11 pointer-coarse:min-w-11',
         danger:
-          'raised border border-(--border-subtle) bg-(--surface-subtle) px-5 text-(--error) hover:border-(--error)',
+          'raised border border-(--border-subtle) bg-(--surface-subtle) px-[1.25em] text-(--error) hover:border-(--error)',
       },
     },
     defaultVariants: {

@@ -31,6 +31,12 @@ rules are in [`code-writing/references/css-and-html.md`](../code-writing/referen
   `stage` and `tile`, and discs `rounded-full`.
 - Sizes come from Tailwind's scale: `w-140`, not `w-[560px]`.
 - Only things that float above the page have a shadow, such as `SiteUpdateToast`.
+- On a phone the typing screen fits the screen and the page never scrolls, so the keyboard can't
+  push anything away. The header folds to a progress ring that opens the details, the story
+  scrolls in its own box, the words scroll in theirs, and the typing tools sit in a `panel` bar
+  at the bottom. On wider screens that bar is `sticky` at the bottom of the page.
+- Nothing on the typing screen jumps. Tiles that move or change size slide and resize, and a
+  new tile appears in place without an animation of its own.
 - One layout grid: `app/layouts/default.vue` sets the width and padding, and
   `SitePageHeader` places the title. Do not add page-level padding of your own.
 - Nothing squeezed. A title gets its own line, with a back button above or below it. Space
