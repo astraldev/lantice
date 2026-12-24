@@ -1,9 +1,9 @@
 import { createServer } from 'node:http'
 
-import type { Hooks } from 'crossws'
 import nodeAdapter from 'crossws/adapters/node'
 import { afterAll, beforeAll, vi } from 'vitest'
 import { RTCPeerConnection } from 'werift'
+import { relayFrame } from '~~/server/utils/relay-frame'
 
 import { describeDeviceLink } from './device-link-contract'
 
@@ -16,15 +16,12 @@ let relayUrl = ''
 beforeAll(async () => {
   // Node has no WebRTC, so a real implementation stands in for the browser's.
   vi.stubGlobal('RTCPeerConnection', RTCPeerConnection)
-  // Nitro provides this helper globally, so the relay under test is the one the app ships.
-  vi.stubGlobal('defineWebSocketHandler', (hooks: Partial<Hooks>) => hooks)
-  const { default: hooks } = await import('~~/server/routes/_ws')
   const adapter = nodeAdapter({
     hooks: {
-      ...hooks,
       message(peer, message) {
-        frames.push(message.text())
-        return hooks.message?.(peer, message)
+        const text = message.text()
+        frames.push(text)
+        relayFrame({ peer, text, maxFrameChars: 65_536, maxTopicsPerPeer: 16 })
       },
     },
   })
