@@ -47,10 +47,10 @@ export class PeerLink implements DeviceLink {
   reads, `safeParse` with a "changed shape" error, private helpers.
 - `cached-dictionary.ts`: the `CachedDictionary` class. It wraps any provider and remembers its pages.
 - `server/utils/dictionary/dictionary.ts`: the only place that picks the implementation, from
-  `useRuntimeConfig`. The service refuses requests after about 180 in a short time, so never call it
-  without the cache.
-- `WordLookup` in `server/utils/dictionary/word-lookup.ts` takes any provider, so `tests/unit/dictionary.test.ts` can
-  pass a small one.
+  `useRuntimeConfig`. The service allows 1,000 requests an hour, and refused some after about 180
+  in a short time, so never call it without the cache.
+- `WordLookup` in `server/utils/dictionary/word-lookup.ts` takes any provider, so
+  `tests/unit/dictionary.test.ts` can pass a small one.
 
 ## Rules
 

@@ -18,7 +18,7 @@ to compare before replacing the real folder.
 
 ## Layout
 
-- `manifest.json`: languages, counts and credits. Served by `server/api/corpus.get.ts`.
+- `manifest.json`: languages, counts and credits. `server/api/corpus.get.ts` reads it while the pages are built.
 - `<lang>/<level>/index.json` and one JSON file per story, easiest first.
 - `<lang>/words.json`: the dictionary's word list.
 
@@ -28,8 +28,8 @@ English length (`classifyLevel` in `scripts/corpus/global-storybooks.ts`).
 ## Add stories or a source
 
 Only openly licensed text (CC BY, CC BY-NC, CC0). The parsers reject other licenses. Keep
-attribution on each story and in the manifest, and update `content/legal/terms.md` for a new
-source. A new source gets its own parser in `scripts/corpus/` that returns stories through
+attribution on each story and in the manifest, and update the credits in
+`content/legal/terms.md` and `README.md` for a new source. A new source gets its own parser in `scripts/corpus/` that returns stories through
 `buildStory`.
 
 ## Add a language

@@ -16,8 +16,8 @@ You can practice:
 - Norwegian
 - Arabic
 
-Every language has stories in five levels, from A0 for beginners to B2. You can also turn a story
-around, so that it shows the other language and you type English.
+Every language has stories in five levels, from A0 for first words to B2 for upper intermediate.
+You can also turn a story around, so that it shows the other language and you type English.
 
 You do not need an account. Your progress stays in your browser. If you use two devices, you can
 connect them, and they copy your progress directly to each other.
@@ -29,10 +29,10 @@ connect them, and they copy your progress directly to each other.
 | Stories        | [MeloLingua][melolingua]          | CC BY-NC 4.0              |
 | Stories        | [Global Storybooks][storybooks]   | CC BY 4.0 or CC BY-NC 4.0 |
 | Word meanings  | [Wiktionary][wiktionary]          | CC BY-SA 4.0              |
-| Word lookups   | [Free Dictionary API][dictionary] |                           |
+| Word lookups   | [Free Dictionary API][dictionary] | CC BY-SA 4.0              |
 | Illustrations  | [Open Doodles][doodles]           | CC0 1.0                   |
 | Icons and logo | [Lucide][lucide]                  | ISC                       |
-| Font           | [Geom][geom]                      |                           |
+| Font           | [Geom][geom]                      | SIL OFL 1.1               |
 
 The CC BY-NC stories do not allow commercial use, so you cannot sell them or charge for access to
 them.
@@ -97,12 +97,12 @@ pnpm dev
 
 ### Measure a build
 
-GitHub measures every pull request, and refuses a build that misses one of these limits:
+GitHub measures every pull request, and the check fails when a build misses one of these limits:
 
 | Command                   | Limit                                                                                         |
 | ------------------------- | --------------------------------------------------------------------------------------------- |
 | `pnpm measure:cpu`        | 10 ms of CPU time for each request, as on Cloudflare's free plan, and 20 ms for the first one |
-| `pnpm measure:lighthouse` | A Lighthouse score of 85 for each page, in every category                                     |
+| `pnpm measure:lighthouse` | A Lighthouse score of at least 85 for each page, in every category                            |
 
 To run them yourself, build the app first:
 
@@ -121,7 +121,7 @@ pnpm preview
 GitHub publishes every push to `main` that passes the checks. It publishes the same build that it
 measured, so a build over the limit never goes live.
 
-Add these to the repository's settings on GitHub, under Secrets and variables → Actions:
+Add these to the repository on GitHub, under Settings → Secrets and variables → Actions:
 
 | Name                    | Kind     | Value                                              |
 | ----------------------- | -------- | -------------------------------------------------- |

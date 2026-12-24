@@ -65,5 +65,5 @@ with color and a little confetti, not a sentence. Wording follows the
 
 ## Before handing back
 
-Take screenshots in light and dark, at desktop and phone width. Check that nothing is clipped or flashes on reload,
-and look for the same fault across the whole site.
+Take screenshots in light and dark, at desktop and phone width. Check that nothing is clipped or
+flashes on reload, and look for the same fault across the whole site.

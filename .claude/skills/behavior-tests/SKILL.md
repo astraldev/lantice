@@ -55,12 +55,12 @@ test('an unfinished story can be continued from the profile', async ({ app }) =>
 ## Run
 
 ```sh
-pnpm test:behavior --project=chromium
-pnpm test:behavior --project=chromium tests/behavior/profile.test.ts
+pnpm test:behavior
+pnpm test:behavior tests/behavior/profile.test.ts
 ```
 
 It uses the server on port 3000 and never needs you to stop it. Set `BASE_URL` to use another.
-Only Chrome is installed, so keep `--project=chromium`.
+The tests run only in Chrome.
 
 What earns a test, mocks and test style follow
 [`code-writing/references/tests.md`](../code-writing/references/tests.md). Unit tests are in
