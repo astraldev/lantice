@@ -20,5 +20,13 @@ export default defineConfig({
       plugins: ['vitest'],
     },
   ],
-  ignorePatterns: ['.nuxt', '.output', '.nitro', 'dist', 'node_modules', 'public/corpus'],
+  ignorePatterns: [
+    '.nuxt',
+    '.output',
+    '.nitro',
+    'dist',
+    'node_modules',
+    'public/corpus',
+    '.claude/skills/code-writing',
+  ],
 })

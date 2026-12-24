@@ -1,8 +1,8 @@
 {
   "skills": {
     "code-writing": {
-      "commit": "895668f17516147784fea91c5d8b0a6e3186bddc",
-      "computedHash": "7af75c5007f9894b4c0dc12ec332b61e08619d712eb682eee885c9cabcdeed23",
+      "commit": "6ec87fbb0bdee90b2f43e6898fb5fb1df877fd67",
+      "computedHash": "12b0fb5f7896c8e6e80e4df56ede4aa13f92e8466aed20f50b793deef21790ff",
       "installMode": "copy",
       "skillPath": "skills/code-writing/SKILL.md",
       "source": "astraldev/code-writing",

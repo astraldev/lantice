@@ -7,7 +7,7 @@ description: How to add, replace or wrap an outside package or service so the ap
 
 The app owns an interface, and a package or service is one implementation of it, so a swap changes
 one place. General rules are in
-[`code-writing/references/components.md`](../code-writing/references/components.md) (Wrapping a
+[`code-writing/references/ui.md`](../code-writing/references/ui.md) (Wrapping a
 library).
 
 1. Write the interface in the app's words, with no package types in it.
