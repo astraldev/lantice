@@ -54,6 +54,7 @@ export default defineNuxtConfig({
       apiUrl: 'https://freedictionaryapi.com/api/v1',
       timeoutMs: secondsToMilliseconds(5),
       maxDefinitions: 4,
+      cachePages: 1000,
       cacheSeconds: secondsInWeek,
     },
     relay: {
@@ -135,7 +136,6 @@ export default defineNuxtConfig({
     cloudflare: { deployConfig: true },
     prerender: { routes: ['/404.html', '/robots.txt'] },
     serverAssets: [{ baseName: 'legal', dir: '../content/legal' }],
-    storage: { cache: { driver: 'lru-cache', max: 1000 } },
     experimental: {
       websocket: true,
     },

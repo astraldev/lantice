@@ -1,4 +1,8 @@
-import type { BaseForm, DictionaryProvider } from '~~/server/providers/dictionary-provider'
+import type {
+  BaseForm,
+  DictionaryPage,
+  DictionaryProvider,
+} from '~~/server/providers/dictionary-provider'
 
 import type { DictionaryEntry } from '#shared/types/dictionary'
 
@@ -11,6 +15,8 @@ const MAX_BASE_STEPS = 2
 export class WordLookup {
   private readonly provider: DictionaryProvider
   private readonly language: string
+  /** Several forms can lead to the same word, which is asked for once. */
+  private readonly pages = new Map<string, Promise<DictionaryPage>>()
 
   constructor(provider: DictionaryProvider, language: string) {
     this.provider = provider
@@ -33,7 +39,7 @@ export class WordLookup {
   }
 
   private async readEntries(spelling: string, stepsLeft: number): Promise<DictionaryEntry[]> {
-    const page = await this.provider.find(spelling, this.language)
+    const page = await this.findPage(spelling)
     if (stepsLeft === 0) {
       return page.entries
     }
@@ -41,6 +47,12 @@ export class WordLookup {
       page.baseForms.map((form) => this.readBaseForm(form, stepsLeft - 1)),
     )
     return [...baseEntries.flat(), ...page.entries]
+  }
+
+  private findPage(spelling: string): Promise<DictionaryPage> {
+    const page = this.pages.get(spelling) ?? this.provider.find(spelling, this.language)
+    this.pages.set(spelling, page)
+    return page
   }
 
   /** `suis` is a verb, so it takes the verb `être` and leaves out the noun, unless there is no verb. */

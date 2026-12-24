@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
+import { CachedDictionary } from '~~/server/providers/cached-dictionary'
 import { FreeDictionary } from '~~/server/providers/free-dictionary'
 import { listSpellings } from '~~/server/utils/dictionary/spelling'
 import { WordLookup } from '~~/server/utils/dictionary/word-lookup'
@@ -146,6 +147,21 @@ describe('WordLookup', () => {
     await expect(new WordLookup(provider, 'fr').explain('chat')).rejects.toThrow(
       'changed shape',
     )
+  })
+})
+
+describe('CachedDictionary', () => {
+  it('asks once for a page, and asks again after a failure', async () => {
+    const fetchPage = stubPages({
+      chat: [{ partOfSpeech: 'noun', senses: [createSense('cat')] }],
+    })
+    fetchPage.mockRejectedValueOnce(new Error('offline'))
+    const dictionary = new CachedDictionary(provider, { cachePages: 10, cacheSeconds: 60 })
+
+    await expect(dictionary.find('chat', 'fr')).rejects.toThrow('offline')
+    const page = await dictionary.find('chat', 'fr')
+    expect(await dictionary.find('chat', 'fr')).toEqual(page)
+    expect(fetchPage).toHaveBeenCalledTimes(2)
   })
 })
 
