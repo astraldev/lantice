@@ -9,6 +9,8 @@ import type { ShareTheme } from '~/utils/share-themes'
 export interface ShareProgress {
   /** Story title, or what the numbers are about. */
   title: string
+  /** ISO 639-1 language code of the title. */
+  language: string
   /** Line under the title, in the words of the person who shares it. */
   meta: string
   /** Measures in reading order. */
@@ -61,12 +63,13 @@ const shownStats = computed(() =>
         aria-hidden="true"
       />
 
-      <UiIllustration :name="illustration" alt="" figure-class="w-[66%]" />
+      <UiIllustration :name="illustration" alt="" figure-class="w-[60%]" />
 
       <div class="flex flex-col gap-[0.35em]">
         <p
           dir="auto"
-          class="line-clamp-2 text-[1.25em] leading-[1.2] font-semibold tracking-tight text-balance"
+          :lang="language"
+          class="line-clamp-3 text-left text-[1.25em] leading-[1.2] font-semibold tracking-tight text-balance [word-break:auto-phrase]"
         >
           {{ title }}
         </p>

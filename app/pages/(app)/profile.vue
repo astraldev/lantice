@@ -79,6 +79,7 @@ useSeoMeta({
       <div v-if="isReady && finishedKeys.size > 0" class="animate-appear">
         <ShareDialog
           title="My progress"
+          language="en"
           :meta="shareMeta"
           :stats="stats"
           illustration="reading-side"

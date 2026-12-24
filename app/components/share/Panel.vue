@@ -19,8 +19,8 @@ const { isReady, hasFailed, canShare, draw, share, save } = useShareImage(
 
 <template>
   <div class="flex flex-col gap-6">
-    <div class="flex items-center gap-3">
-      <div class="min-w-0 flex-1 overflow-hidden rounded-2xl">
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+      <div class="min-w-0 overflow-hidden rounded-2xl sm:flex-1">
         <div ref="picture" data-view="share-picture">
           <ShareCard v-bind="props" :theme="theme" />
         </div>

@@ -117,6 +117,7 @@ onMounted(() => {
             <UiButton data-action="play-again" @click="emit('restarted')">Play again</UiButton>
             <ShareDialog
               :title="story.title"
+              :language="story.language"
               :meta="shareMeta"
               :stats="stats"
               illustration="reading"

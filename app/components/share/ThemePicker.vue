@@ -15,7 +15,7 @@ const options = SHARE_THEMES.map((item: ShareTheme) => ({
 </script>
 
 <template>
-  <fieldset class="flex flex-col">
+  <fieldset class="flex max-sm:-ml-1.5 sm:flex-col">
     <legend class="sr-only">Theme</legend>
     <label
       v-for="{ item, style } in options"
