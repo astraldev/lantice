@@ -2,6 +2,7 @@
 import { computed, ref, shallowRef } from 'vue'
 
 import { usePageQuery } from '~/composables/usePageQuery'
+import { usePageSeo } from '~/composables/usePageSeo'
 import { useCourseStore } from '~/stores/practice/course'
 import { useAccountStore } from '~/stores/profile/account'
 import { formatPracticePath } from '~/utils/practice/route'
@@ -93,7 +94,7 @@ async function submitStep() {
   }
 }
 
-useSeoMeta({
+usePageSeo({
   title: 'Get started',
   description: 'Choose a language and level, then start reading.',
 })

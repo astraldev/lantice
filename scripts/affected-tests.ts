@@ -41,7 +41,13 @@ const COVERAGE = {
     'app/utils/share-themes.ts',
     'public/share/',
   ],
-  site: ['app/pages/(legal)/', 'app/pages/(marketing)/', 'content/', 'server/api/legal/'],
+  site: [
+    'app/components/OgImage/',
+    'app/pages/(legal)/',
+    'app/pages/(marketing)/',
+    'content/',
+    'server/api/legal/',
+  ],
 }
 
 /** Files that cannot change how the app behaves. New packages also change the lockfile. */

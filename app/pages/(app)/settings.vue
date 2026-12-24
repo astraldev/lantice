@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 
+import { usePageSeo } from '~/composables/usePageSeo'
 import { useAccountStore } from '~/stores/profile/account'
 import { useEffectsStore } from '~/stores/profile/effects'
 import { usePairedDevicesStore } from '~/stores/profile/paired-devices'
@@ -53,7 +54,7 @@ watch(
   { immediate: true },
 )
 
-useSeoMeta({
+usePageSeo({
   title: 'Settings',
   description: 'Your details, preferences, and device sync.',
 })

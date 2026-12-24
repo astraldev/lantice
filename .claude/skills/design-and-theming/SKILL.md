@@ -29,6 +29,7 @@ rules are in [`code-writing/references/css-and-html.md`](../code-writing/referen
   `UiStatList`, `UiSkeleton`, `UiDither`, `UiKeyHint`.
 - Corners: controls and fields are `rounded-2xl`, sheets and blocks 1.5rem through `panel`,
   `stage` and `tile`, and discs `rounded-full`.
+- Sizes come from Tailwind's scale: `w-140`, not `w-[560px]`.
 - Only things that float above the page have a shadow, such as `SiteUpdateToast`.
 - One layout grid: `app/layouts/default.vue` sets the width and padding, and
   `SitePageHeader` places the title. Do not add page-level padding of your own.
@@ -107,6 +108,9 @@ with color and a little confetti, not a sentence. Wording follows the
 A theme is one entry in `app/utils/share-themes.ts`, and its background is a file in
 `public/share/backgrounds`. Themes have no icon unless the owner asks for one, and a card has at
 most two accents.
+
+The picture that shows when a page is shared as a link is `app/components/OgImage/Page.takumi.vue`.
+It follows the red share theme, and the build draws one for each page that calls `usePageSeo`.
 
 ## Before handing back
 

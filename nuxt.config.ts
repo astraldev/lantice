@@ -50,7 +50,9 @@ export default defineNuxtConfig({
   },
 
   fonts: {
-    families: [{ name: 'Geom', provider: 'google', weights: ['400 900'], preload: true }],
+    families: [
+      { name: 'Geom', provider: 'google', weights: ['400 900'], preload: true, global: true },
+    ],
   },
 
   // Nuxt would reload the page on the next click after a deploy. `SiteUpdateToast` asks instead.
@@ -80,6 +82,10 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/**': { prerender: true },
+    // Empty for anyone who arrives from a search.
+    '/onboarding': { robots: false },
+    '/profile': { robots: false },
+    '/settings': { robots: false },
     '/api/dictionary/**': {
       security: {
         rateLimiter: {
@@ -118,7 +124,7 @@ export default defineNuxtConfig({
   },
 
   aiReady: { zeroRuntimeMarkdown: true },
-  ogImage: { zeroRuntime: true },
+  ogImage: { zeroRuntime: true, defaults: { height: 630 } },
   sitemap: { zeroRuntime: true },
   skewProtection: { enabled: false },
 
@@ -140,7 +146,7 @@ export default defineNuxtConfig({
     buildSW: {
       swSrc: '~/service-worker.ts',
       globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-      globIgnores: ['404.html', 'icons/**'],
+      globIgnores: ['404.html', '_og/**', 'icons/**'],
     },
     manifest: {
       id: '/',

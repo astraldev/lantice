@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, useId } from 'vue'
 
+import { usePageSeo } from '~/composables/usePageSeo'
 import { useWordBrowser } from '~/composables/useWordBrowser'
 import { LANGUAGE_OPTIONS } from '~/utils/practice/language-options'
 
@@ -26,9 +27,9 @@ const languageId = useId()
 const wordId = useId()
 const languageClass = computed(() => (isLanguageKnown.value ? '' : 'invisible'))
 
-useSeoMeta({
+usePageSeo({
   title: 'Dictionary',
-  description: 'Browse story words from A to Z and read what they mean in English.',
+  description: 'Look up any word from the stories, and read what it means in English.',
 })
 </script>
 

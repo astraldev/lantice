@@ -4,6 +4,7 @@ import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 import type { LanguageCode } from '~~/shared/types/corpus'
 
 import { useCorpusManifest } from '~/composables/useCorpus'
+import { usePageSeo } from '~/composables/usePageSeo'
 import { useCourseStore } from '~/stores/practice/course'
 
 const courseStore = useCourseStore()
@@ -24,9 +25,10 @@ function pick(code: LanguageCode) {
   courseStore.course.language = code
 }
 
-useSeoMeta({
+usePageSeo({
   title: 'Languages',
-  description: 'Pick a language and start a story.',
+  description:
+    'Practice French, Japanese, Norwegian, Spanish, German or Arabic with short stories.',
 })
 </script>
 

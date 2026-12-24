@@ -2,6 +2,7 @@
 import { storeToRefs } from 'pinia'
 import { computed, shallowRef } from 'vue'
 
+import { usePageSeo } from '~/composables/usePageSeo'
 import { useCourseStore } from '~/stores/practice/course'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
@@ -67,7 +68,7 @@ function sumOf(read: (item: PracticeSessionRecord) => number) {
   return sessions.value.reduce((sum, item) => sum + read(item), 0)
 }
 
-useSeoMeta({
+usePageSeo({
   title: 'Profile',
   description: 'Your finished stories and skipped words.',
 })

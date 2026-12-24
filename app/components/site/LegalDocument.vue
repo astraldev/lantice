@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { usePageSeo } from '~/composables/usePageSeo'
+
 export interface LegalDocumentProps {
   /** File in `content/legal`, without its extension. */
   name: 'privacy' | 'terms'
@@ -8,9 +10,9 @@ const props = defineProps<LegalDocumentProps>()
 
 const { data: legal } = await useFetch(() => `/api/legal/${props.name}`)
 
-useSeoMeta({
-  title: () => legal.value?.title,
-  description: () => legal.value?.description,
+usePageSeo({
+  title: legal.value?.title ?? '',
+  description: legal.value?.description ?? '',
 })
 </script>
 

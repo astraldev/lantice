@@ -91,3 +91,19 @@ test('a page left open for hours does not reload by itself after a deploy', asyn
   await expect(app.action('search-word')).toBeVisible()
   await expect(app.page.locator('body[data-same-page]')).toHaveCount(1)
 })
+
+test('every page has its own picture and description for a shared link', async ({ page }) => {
+  const descriptions = new Set<string>()
+  const paths = [...PAGES, '/practice/ja/b2']
+
+  for (const path of paths) {
+    const html = await (await page.request.get(path)).text()
+    const image = /property="og:image" content="([^"]+)"/.exec(html)?.[1] ?? ''
+    const picture = await page.request.get(new URL(image).pathname)
+
+    expect(picture.headers()['content-type'], path).toBe('image/png')
+    descriptions.add(/name="description" content="([^"]+)"/.exec(html)?.[1] ?? '')
+  }
+
+  expect(descriptions.size).toBe(paths.length)
+})

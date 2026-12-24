@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 
+import { usePageSeo } from '~/composables/usePageSeo'
+
 const LANGUAGE_NAMES = new Intl.ListFormat('en-GB', { type: 'disjunction' }).format(
   SUPPORTED_LANGUAGES.map((entry) => entry.name),
 )
@@ -25,9 +27,10 @@ const STEPS = [
 ]
 
 useHead({ titleTemplate: '%s' })
-useSeoMeta({
+usePageSeo({
   title: 'Lantice: language practice',
-  description: 'Read a story in English and retype it in a new language, word by word.',
+  imageTitle: 'Language practice',
+  description: 'Read a story in English and retype it in a new language, one word at a time.',
 })
 </script>
 

@@ -5,6 +5,7 @@ import { CEFR_LEVELS, ENGLISH } from '~~/shared/data/languages'
 import { useStory } from '~/composables/useCorpus'
 import { useDictionary } from '~/composables/useDictionary'
 import { usePageQuery } from '~/composables/usePageQuery'
+import { usePageSeo } from '~/composables/usePageSeo'
 import { usePracticeRun } from '~/composables/usePracticeRun'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useAccountStore } from '~/stores/profile/account'
@@ -63,6 +64,7 @@ const showsAccentBar = computed(
 )
 
 const storyTitle = computed(() => details.value?.title ?? '')
+const levelSummary = CEFR_LEVELS.find(({ code }) => code === level.value)?.summary ?? ''
 const levelLabel = computed(() => `${languageName.value} ${level.value}`)
 
 const sentenceCount = computed(() => story.value?.sentences.length ?? 0)
@@ -115,10 +117,9 @@ watch([isReady, () => session.isCompleted, dictionary.isOpen], async () => {
   }
 })
 
-useSeoMeta({
-  title: () => storyTitle.value || `Practice ${levelLabel.value}`,
-  description: () =>
-    details.value?.summary || `Translate ${levelLabel.value} stories word by word.`,
+usePageSeo({
+  title: `${levelLabel.value} stories`,
+  description: `Translate short ${languageName.value} stories word by word. ${levelSummary}`,
 })
 </script>
 

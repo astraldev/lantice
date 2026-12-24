@@ -16,5 +16,7 @@ export default defineUnlighthouseConfig({
     '/terms',
   ],
   scanner: { perfConcurrency: 'serial' },
+  // Three pages stay out of search on purpose.
+  lighthouseOptions: { skipAudits: ['is-crawlable'] },
   ci: { budget: 85 },
 })
