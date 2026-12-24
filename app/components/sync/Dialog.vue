@@ -55,7 +55,7 @@ onMounted(() => {
   <UiDialog
     v-model:open="isOpen"
     :title="title"
-    description="Copy your progress between devices."
+    description="Move your progress to another device, or bring it in from one."
     hides-description
     content-class="max-w-2xl"
   >

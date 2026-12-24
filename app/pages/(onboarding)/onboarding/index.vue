@@ -122,7 +122,6 @@ usePageSeo({
 
     <div :key="step" :class="stepClass">
       <div v-if="step === 'details'" class="flex flex-col gap-5 sm:max-w-md">
-        <p class="text-(--ink-secondary)">All optional, and saved only on this device.</p>
         <ProfileDetailFields
           v-model:name="name"
           v-model:place="place"

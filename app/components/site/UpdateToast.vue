@@ -11,7 +11,7 @@ const { hasUpdate, update, postponeUpdate } = useAppVersion()
       data-view="update-toast"
       class="flex animate-appear items-center gap-2 panel border border-(--border-subtle) py-3 pr-3 pl-5 shadow-lg"
     >
-      <p class="mr-auto">New version ready</p>
+      <p class="mr-auto">A new version of Lantice is ready</p>
       <UiButton data-action="reload-app" @click="update">Reload</UiButton>
       <UiButton
         data-action="postpone-update"

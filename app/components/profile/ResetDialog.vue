@@ -10,7 +10,7 @@ const emit = defineEmits<{
   <UiDialog
     role="alertdialog"
     title="Reset your progress?"
-    description="Your progress and skipped words are removed from this device and your paired devices. Your details and preferences stay. This cannot be undone."
+    description="Your progress and skipped words will be removed from this device and the devices synced to it. Your name and preferences stay. You can't undo this."
   >
     <template #trigger>
       <UiButton data-action="reset-progress">Reset progress</UiButton>

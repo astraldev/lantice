@@ -7,7 +7,7 @@ const props = defineProps<ShareProgress>()
 <template>
   <UiDialog
     title="Share progress"
-    description="A picture of your progress, made on this device."
+    description="Share a picture of your progress."
     hides-description
   >
     <template #trigger>
