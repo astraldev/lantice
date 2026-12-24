@@ -20,36 +20,6 @@
     "sentenceCount": 4
   },
   {
-    "id": "ja-gasp-0003-school-clothes",
-    "language": "ja",
-    "level": "A0",
-    "title": "学校の制服",
-    "summary": "This dress is long.",
-    "dir": "ltr",
-    "wordCount": 31,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0231-weather-book",
-    "language": "ja",
-    "level": "A0",
-    "title": "お天気の本",
-    "summary": "It is dry.",
-    "dir": "ltr",
-    "wordCount": 37,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0112-my-body",
-    "language": "ja",
-    "level": "A0",
-    "title": "僕の体",
-    "summary": "I can run with it.",
-    "dir": "ltr",
-    "wordCount": 47,
-    "sentenceCount": 8
-  },
-  {
     "id": "ja-gasp-0009-where-is-my-cat",
     "language": "ja",
     "level": "A0",
@@ -60,16 +30,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "ja-gasp-0008-what-are-you-doing",
-    "language": "ja",
-    "level": "A0",
-    "title": "なにしてるの？",
-    "summary": "I am singing.",
-    "dir": "ltr",
-    "wordCount": 50,
-    "sentenceCount": 8
-  },
-  {
     "id": "ja-gasp-0302-fire",
     "language": "ja",
     "level": "A0",
@@ -77,16 +37,6 @@
     "summary": "Look, fire!",
     "dir": "ltr",
     "wordCount": 53,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ja-gasp-0067-cooking",
-    "language": "ja",
-    "level": "A0",
-    "title": "料理",
-    "summary": "I peel the potatoes.",
-    "dir": "ltr",
-    "wordCount": 56,
     "sentenceCount": 8
   },
   {

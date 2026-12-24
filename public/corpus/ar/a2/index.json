@@ -1,25 +1,5 @@
 [
   {
-    "id": "ar-gasp-0210-tingi-and-the-cows",
-    "language": "ar",
-    "level": "A2",
-    "title": "تينغي و البقر",
-    "summary": "Tingi lived with his grandmother.",
-    "dir": "rtl",
-    "wordCount": 57,
-    "sentenceCount": 11
-  },
-  {
-    "id": "ar-gasp-0001-a-very-tall-man",
-    "language": "ar",
-    "level": "A2",
-    "title": "الرجل ذو القامة الطويلة",
-    "summary": "His hoe was too short.",
-    "dir": "rtl",
-    "wordCount": 64,
-    "sentenceCount": 11
-  },
-  {
     "id": "ar-gasp-0327-counting-animals",
     "language": "ar",
     "level": "A2",
@@ -30,16 +10,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "ar-gasp-0342-punishment",
-    "language": "ar",
-    "level": "A2",
-    "title": "العقاب",
-    "summary": "One day, mama got a lot of fruit.",
-    "dir": "rtl",
-    "wordCount": 96,
-    "sentenceCount": 12
-  },
-  {
     "id": "ar-gasp-0296-tom-the-banana-seller",
     "language": "ar",
     "level": "A2",
@@ -48,45 +18,5 @@
     "dir": "rtl",
     "wordCount": 102,
     "sentenceCount": 12
-  },
-  {
-    "id": "ar-gasp-0095-zama-is-great",
-    "language": "ar",
-    "level": "A2",
-    "title": "زاما المميز!",
-    "summary": "My little brother sleeps very late. I wake early, because I am great!",
-    "dir": "rtl",
-    "wordCount": 105,
-    "sentenceCount": 12
-  },
-  {
-    "id": "ar-gasp-0337-children-of-wax",
-    "language": "ar",
-    "level": "A2",
-    "title": "أطفال الشمع",
-    "summary": "Once upon a time, there lived a happy family.",
-    "dir": "rtl",
-    "wordCount": 111,
-    "sentenceCount": 11
-  },
-  {
-    "id": "ar-gasp-0004-goat-dog-and-cow",
-    "language": "ar",
-    "level": "A2",
-    "title": "الماعز و الكلب و البقرة",
-    "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
-    "dir": "rtl",
-    "wordCount": 121,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0089-khalai-talks-to-plants",
-    "language": "ar",
-    "level": "A2",
-    "title": "خلاي تتحدث إلى النباتات",
-    "summary": "This is Khalai. She is seven years old. Her name means 'the good one' in her language, Lubukusu.",
-    "dir": "rtl",
-    "wordCount": 129,
-    "sentenceCount": 8
   }
 ]

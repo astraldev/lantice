@@ -20,16 +20,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "fr-gasp-0003-school-clothes",
-    "language": "fr",
-    "level": "A0",
-    "title": "Les vêtements d'école",
-    "summary": "This dress is long.",
-    "dir": "ltr",
-    "wordCount": 31,
-    "sentenceCount": 8
-  },
-  {
     "id": "fr-gasp-0302-fire",
     "language": "fr",
     "level": "A0",
@@ -70,16 +60,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "fr-gasp-0112-my-body",
-    "language": "fr",
-    "level": "A0",
-    "title": "Mon corps",
-    "summary": "I can run with it.",
-    "dir": "ltr",
-    "wordCount": 43,
-    "sentenceCount": 8
-  },
-  {
     "id": "fr-gasp-0009-where-is-my-cat",
     "language": "fr",
     "level": "A0",
@@ -88,15 +68,5 @@
     "dir": "ltr",
     "wordCount": 46,
     "sentenceCount": 8
-  },
-  {
-    "id": "fr-gasp-0271-two",
-    "language": "fr",
-    "level": "A0",
-    "title": "Deux",
-    "summary": "Two little hands to hold.",
-    "dir": "ltr",
-    "wordCount": 39,
-    "sentenceCount": 5
   }
 ]

@@ -8,10 +8,6 @@
 {"story":"de-gasp-0002-look-at-the-animals","sentence":7,"token":2,"text":"sagt","ext":{"alternatives":[{"words":"macht"}]}}
 {"story":"de-gasp-0003-school-clothes","sentence":2,"token":0,"text":"Diese Tasche","ext":{"alternatives":[{"words":"dieser Beutel"}]}}
 {"story":"de-gasp-0003-school-clothes","sentence":7,"token":2,"text":"gut","ext":{"alternatives":[{"words":"prima"}]}}
-{"story":"de-gasp-0008-what-are-you-doing","sentence":3,"token":1,"text":"streckt sich","ext":{"alternatives":[{"words":"dehnt sich"}]}}
-{"story":"de-gasp-0008-what-are-you-doing","sentence":4,"token":1,"text":"ruft","ext":{"alternatives":[{"words":"telefoniert"}]}}
-{"story":"de-gasp-0008-what-are-you-doing","sentence":5,"token":1,"text":"beantworte","ext":{"alternatives":[{"words":"antworte"}]}}
-{"story":"de-gasp-0008-what-are-you-doing","sentence":7,"token":1,"text":"tust","ext":{"alternatives":[{"words":"machst"}]}}
 {"story":"de-gasp-0009-where-is-my-cat","sentence":2,"token":4,"text":"Schrank","ext":{"alternatives":[{"words":"Küchenschrank"}]}}
 {"story":"de-gasp-0009-where-is-my-cat","sentence":4,"token":4,"text":"Mülleimer","ext":{"alternatives":[{"words":"Abfalleimer"}]}}
 {"story":"de-gasp-0009-where-is-my-cat","sentence":5,"token":2,"text":"im","ext":{"alternatives":[{"words":"in dem"}]}}
@@ -136,23 +132,6 @@
 {"story":"de-gasp-0030-feelings","sentence":2,"token":3,"text":"albern","ext":{"alternatives":[{"words":"blöd"}]}}
 {"story":"de-gasp-0030-feelings","sentence":3,"token":6,"text":"Papa","ext":{"alternatives":[{"words":"Vater"},{"words":"Vati"}]}}
 {"story":"de-gasp-0030-feelings","sentence":4,"token":6,"text":"Mama","ext":{"alternatives":[{"words":"Mutter"},{"words":"Mutti"}]}}
-{"story":"de-gasp-0087-i-like-to-read","sentence":0,"token":2,"text":"gerne","ext":{"alternatives":[{"words":"gern"}]}}
-{"story":"de-gasp-0087-i-like-to-read","sentence":1,"token":3,"text":"vor","ext":{"alternatives":[{"words":"laut vor"}]}}
-{"story":"de-gasp-0087-i-like-to-read","sentence":4,"token":1,"text":"Mutter","ext":{"alternatives":[{"words":"Mama"}]}}
-{"story":"de-gasp-0087-i-like-to-read","sentence":4,"token":3,"text":"Oma","ext":{"alternatives":[{"words":"Großmutter"}]}}
-{"story":"de-gasp-0087-i-like-to-read","sentence":6,"token":1,"text":"Vater","ext":{"alternatives":[{"words":"Papa"}]}}
-{"story":"de-gasp-0087-i-like-to-read","sentence":6,"token":3,"text":"Opa","ext":{"alternatives":[{"words":"Großvater"}]}}
-{"story":"de-gasp-0087-i-like-to-read","sentence":7,"token":5,"text":"lese mir selbst vor","ext":{"alternatives":[{"words":"kann mir selbst vorlesen"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":0,"token":1,"text":"wache auf","ext":{"alternatives":[{"words":"stehe auf"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":0,"token":5,"text":"Feuer","ext":{"alternatives":[{"words":"ein Feuer"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":1,"token":1,"text":"koche","ext":{"alternatives":[{"words":"erhitze"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":1,"token":3,"text":"wenig","ext":{"alternatives":[{"words":"bisschen"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":2,"token":3,"text":"Brennholz","ext":{"alternatives":[{"words":"Feuerholz"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":3,"token":2,"text":"um","ext":{"alternatives":[{"words":"den Topf um"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":4,"token":1,"text":"wasche","ext":{"alternatives":[{"words":"fege"},{"words":"kehre"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":5,"token":1,"text":"spüle","ext":{"alternatives":[{"words":"wasche"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":6,"token":4,"text":"viel","ext":{"alternatives":[{"words":"hart"},{"words":"schwer"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":6,"token":5,"text":"während","ext":{"alternatives":[{"words":"wenn"}]}}
 {"story":"de-gasp-0156-the-hungry-crocodile","sentence":0,"token":1,"text":"war einmal ein sehr hungriges Krokodil","ext":{"alternatives":[{"words":"gab einmal ein sehr hungriges Krokodil"}]}}
 {"story":"de-gasp-0156-the-hungry-crocodile","sentence":1,"token":6,"text":"Fressen","ext":{"alternatives":[{"words":"Futter"},{"words":"Essen"}]}}
 {"story":"de-gasp-0156-the-hungry-crocodile","sentence":2,"token":3,"text":"schlägt zu","ext":{"alternatives":[{"words":"greift an"}]}}

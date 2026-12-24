@@ -10,16 +10,6 @@
     "sentenceCount": 7
   },
   {
-    "id": "ja-gasp-0087-i-like-to-read",
-    "language": "ja",
-    "level": "A1",
-    "title": "本を読むのが好き！",
-    "summary": "I like to read.",
-    "dir": "ltr",
-    "wordCount": 66,
-    "sentenceCount": 8
-  },
-  {
     "id": "ja-gasp-0156-the-hungry-crocodile",
     "language": "ja",
     "level": "A1",
@@ -27,16 +17,6 @@
     "summary": "Once there was a very hungry crocodile.",
     "dir": "ltr",
     "wordCount": 50,
-    "sentenceCount": 5
-  },
-  {
-    "id": "ja-gasp-0030-feelings",
-    "language": "ja",
-    "level": "A1",
-    "title": "いろんな気持ち",
-    "summary": "My heart feels a lot of things.",
-    "dir": "ltr",
-    "wordCount": 74,
     "sentenceCount": 5
   }
 ]

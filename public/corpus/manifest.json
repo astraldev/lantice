@@ -19,11 +19,11 @@
   "languages": [
     {
       "code": "fr",
-      "storyCount": 38,
+      "storyCount": 35,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 10
+          "storyCount": 7
         },
         {
           "level": "A1",
@@ -45,37 +45,37 @@
     },
     {
       "code": "ja",
-      "storyCount": 44,
+      "storyCount": 21,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 12
-        },
-        {
-          "level": "A1",
-          "storyCount": 4
-        },
-        {
-          "level": "A2",
-          "storyCount": 9
-        },
-        {
-          "level": "B1",
           "storyCount": 7
         },
         {
+          "level": "A1",
+          "storyCount": 2
+        },
+        {
+          "level": "A2",
+          "storyCount": 4
+        },
+        {
+          "level": "B1",
+          "storyCount": 4
+        },
+        {
           "level": "B2",
-          "storyCount": 12
+          "storyCount": 4
         }
       ]
     },
     {
       "code": "no",
-      "storyCount": 49,
+      "storyCount": 41,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 15
+          "storyCount": 14
         },
         {
           "level": "A1",
@@ -87,25 +87,25 @@
         },
         {
           "level": "B1",
-          "storyCount": 8
+          "storyCount": 3
         },
         {
           "level": "B2",
-          "storyCount": 10
+          "storyCount": 8
         }
       ]
     },
     {
       "code": "es",
-      "storyCount": 44,
+      "storyCount": 39,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 15
+          "storyCount": 12
         },
         {
           "level": "A1",
-          "storyCount": 12
+          "storyCount": 10
         },
         {
           "level": "A2",
@@ -123,15 +123,15 @@
     },
     {
       "code": "de",
-      "storyCount": 41,
+      "storyCount": 38,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 12
+          "storyCount": 11
         },
         {
           "level": "A1",
-          "storyCount": 10
+          "storyCount": 8
         },
         {
           "level": "A2",
@@ -149,27 +149,27 @@
     },
     {
       "code": "ar",
-      "storyCount": 41,
+      "storyCount": 14,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 11
+          "storyCount": 5
         },
         {
           "level": "A1",
-          "storyCount": 4
+          "storyCount": 2
         },
         {
           "level": "A2",
-          "storyCount": 9
+          "storyCount": 2
         },
         {
           "level": "B1",
-          "storyCount": 7
+          "storyCount": 3
         },
         {
           "level": "B2",
-          "storyCount": 10
+          "storyCount": 2
         }
       ]
     }

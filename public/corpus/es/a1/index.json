@@ -30,16 +30,6 @@
     "sentenceCount": 5
   },
   {
-    "id": "es-gasp-0030-feelings",
-    "language": "es",
-    "level": "A1",
-    "title": "Sentimientos",
-    "summary": "My heart feels a lot of things.",
-    "dir": "ltr",
-    "wordCount": 47,
-    "sentenceCount": 5
-  },
-  {
     "id": "es-mi-nuevo-vecino",
     "language": "es",
     "level": "A1",
@@ -108,15 +98,5 @@
     "dir": "ltr",
     "wordCount": 94,
     "sentenceCount": 6
-  },
-  {
-    "id": "es-gasp-0341-antoni-ke-bo-mang-bale",
-    "language": "es",
-    "level": "A1",
-    "title": "Antoni ke bo mang bale",
-    "summary": "Antoni, who is that? Antoni, that's Lettia Antoni, what is she doing? Antoni, she is skipping. One! Mamlenze mamlenze Two! Mamlenze mamleze Three! You're out!",
-    "dir": "ltr",
-    "wordCount": 25,
-    "sentenceCount": 2
   }
 ]

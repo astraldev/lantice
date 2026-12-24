@@ -10,16 +10,6 @@
     "sentenceCount": 4
   },
   {
-    "id": "ar-gasp-0008-what-are-you-doing",
-    "language": "ar",
-    "level": "A0",
-    "title": "ماذا تفعل؟",
-    "summary": "I am singing.",
-    "dir": "rtl",
-    "wordCount": 17,
-    "sentenceCount": 8
-  },
-  {
     "id": "ar-gasp-0231-weather-book",
     "language": "ar",
     "level": "A0",
@@ -27,46 +17,6 @@
     "summary": "It is dry.",
     "dir": "rtl",
     "wordCount": 18,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0002-look-at-the-animals",
-    "language": "ar",
-    "level": "A0",
-    "title": "انظر إلى الحيونات",
-    "summary": "Look at the animals.",
-    "dir": "rtl",
-    "wordCount": 20,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0302-fire",
-    "language": "ar",
-    "level": "A0",
-    "title": "النار",
-    "summary": "Look, fire!",
-    "dir": "rtl",
-    "wordCount": 23,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0003-school-clothes",
-    "language": "ar",
-    "level": "A0",
-    "title": "ملابس المدرسة",
-    "summary": "This dress is long.",
-    "dir": "rtl",
-    "wordCount": 25,
-    "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0067-cooking",
-    "language": "ar",
-    "level": "A0",
-    "title": "الطبخ",
-    "summary": "I peel the potatoes.",
-    "dir": "rtl",
-    "wordCount": 26,
     "sentenceCount": 8
   },
   {
@@ -98,15 +48,5 @@
     "dir": "rtl",
     "wordCount": 33,
     "sentenceCount": 8
-  },
-  {
-    "id": "ar-gasp-0271-two",
-    "language": "ar",
-    "level": "A0",
-    "title": "اثنان",
-    "summary": "Two little hands to hold.",
-    "dir": "rtl",
-    "wordCount": 21,
-    "sentenceCount": 5
   }
 ]

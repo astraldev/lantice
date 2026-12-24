@@ -1,25 +1,5 @@
 [
   {
-    "id": "ar-gasp-0027-decision",
-    "language": "ar",
-    "level": "B1",
-    "title": "القرار",
-    "summary": "My village had many problems. We made a long line to fetch water from one tap.",
-    "dir": "rtl",
-    "wordCount": 139,
-    "sentenceCount": 16
-  },
-  {
-    "id": "ar-gasp-0234-andiswa-soccer-star",
-    "language": "ar",
-    "level": "B1",
-    "title": "أنديسوا نجمة كرة القدم",
-    "summary": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
-    "dir": "rtl",
-    "wordCount": 134,
-    "sentenceCount": 8
-  },
-  {
     "id": "ar-gasp-0141-chicken-and-millipede",
     "language": "ar",
     "level": "B1",
@@ -28,26 +8,6 @@
     "dir": "rtl",
     "wordCount": 243,
     "sentenceCount": 19
-  },
-  {
-    "id": "ar-gasp-0111-why-hippos-have-no-hair",
-    "language": "ar",
-    "level": "B1",
-    "title": "لماذا لاتملك أفراس النهرشعرا",
-    "summary": "One day, Rabbit was walking by the riverside.",
-    "dir": "rtl",
-    "wordCount": 167,
-    "sentenceCount": 10
-  },
-  {
-    "id": "ar-gasp-0066-nozibele-and-the-three-hairs",
-    "language": "ar",
-    "level": "B1",
-    "title": "نوزيبال والشعرات الثلاث",
-    "summary": "A long time ago, three girls went out to collect wood.",
-    "dir": "rtl",
-    "wordCount": 322,
-    "sentenceCount": 21
   },
   {
     "id": "ar-gasp-0158-hen-and-eagle",

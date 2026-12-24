@@ -8,10 +8,6 @@
 {"story":"es-gasp-0003-school-clothes","sentence":5,"token":0,"text":"Los calcetines son cortos","ext":{"alternatives":[{"words":"Las medias son cortas"}]}}
 {"story":"es-gasp-0003-school-clothes","sentence":6,"token":2,"text":"zapatos","ext":{"alternatives":[{"words":"tenis"}]}}
 {"story":"es-gasp-0003-school-clothes","sentence":7,"token":0,"text":"Me quedan bien","ext":{"alternatives":[{"words":"Quedan bien"}]}}
-{"story":"es-gasp-0007-looking-for-water","sentence":0,"token":1,"text":"encontraré","ext":{"alternatives":[{"words":"puedo encontrar"},{"words":"puedo conseguir"},{"words":"consigo"}]}}
-{"story":"es-gasp-0007-looking-for-water","sentence":1,"token":1,"text":"un poco","ext":{"alternatives":[{"words":"algo de agua"}]}}
-{"story":"es-gasp-0007-looking-for-water","sentence":1,"token":5,"text":"olla","ext":{"alternatives":[{"words":"cazuela"},{"words":"cacerola"}]}}
-{"story":"es-gasp-0007-looking-for-water","sentence":3,"token":0,"text":"Estará","ext":{"alternatives":[{"words":"Puede estar"}]}}
 {"story":"es-gasp-0008-what-are-you-doing","sentence":1,"token":0,"text":"Está despidiéndose","ext":{"alternatives":[{"words":"Se está despidiendo"}]}}
 {"story":"es-gasp-0008-what-are-you-doing","sentence":1,"token":1,"text":"despidiéndose","ext":{"alternatives":[{"words":"saludando"}]}}
 {"story":"es-gasp-0008-what-are-you-doing","sentence":3,"token":0,"text":"Está estirándose","ext":{"alternatives":[{"words":"Se está estirando"}]}}
@@ -75,22 +71,6 @@
 {"story":"es-gasp-0127-different-plays","sentence":0,"token":2,"text":"cuerda","ext":{"alternatives":[{"words":"soga"}]}}
 {"story":"es-gasp-0127-different-plays","sentence":2,"token":0,"text":"Dar una patada a la pelota","ext":{"alternatives":[{"words":"Patear la pelota"},{"words":"Patear el balón"},{"words":"Chutar la pelota"}]}}
 {"story":"es-gasp-0127-different-plays","sentence":3,"token":0,"text":"Saltar","ext":{"alternatives":[{"words":"Brincar"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":0,"token":0,"text":"La abuela","ext":{"alternatives":[{"words":"Abuela"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":0,"token":1,"text":"abuela","ext":{"alternatives":[{"words":"abuelita"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":1,"token":1,"text":"para ver","ext":{"alternatives":[{"words":"a ver"},{"words":"a mirar"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":1,"token":2,"text":"ver","ext":{"alternatives":[{"words":"mirar"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":1,"token":0,"text":"Corrimos","ext":{"alternatives":[{"words":"Fuimos corriendo"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":2,"token":0,"text":"Me alcancé a ella","ext":{"alternatives":[{"words":"La alcancé"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":3,"token":0,"text":"Me huí de ella","ext":{"alternatives":[{"words":"Huí de ella"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":3,"token":1,"text":"huí de ella","ext":{"alternatives":[{"words":"escapé de ella"}]}}
-{"story":"es-gasp-0130-my-grandma","sentence":4,"token":2,"text":"se cansó","ext":{"alternatives":[{"words":"quedó muy cansada"}]}}
-{"story":"es-gasp-0231-weather-book","sentence":1,"token":2,"text":"es caliente","ext":{"alternatives":[{"words":"calienta"}]}}
-{"story":"es-gasp-0231-weather-book","sentence":1,"token":3,"text":"caliente","ext":{"alternatives":[{"words":"cálido"}]}}
-{"story":"es-gasp-0231-weather-book","sentence":2,"token":0,"text":"Hay viento","ext":{"alternatives":[{"words":"Hace viento"},{"words":"Está ventoso"}]}}
-{"story":"es-gasp-0231-weather-book","sentence":3,"token":0,"text":"Está nublado","ext":{"alternatives":[{"words":"El cielo está nublado"}]}}
-{"story":"es-gasp-0231-weather-book","sentence":5,"token":0,"text":"Está lloviendo","ext":{"alternatives":[{"words":"Llueve"}]}}
-{"story":"es-gasp-0231-weather-book","sentence":6,"token":0,"text":"Hay truenos","ext":{"alternatives":[{"words":"Está tronando"},{"words":"Truena"}]}}
-{"story":"es-gasp-0231-weather-book","sentence":7,"token":2,"text":"arco iris","ext":{"alternatives":[{"words":"arcoíris"},{"words":"arcoiris"}]}}
 {"story":"es-gasp-0253-my-picture-book","sentence":0,"token":1,"text":"chica","ext":{"alternatives":[{"words":"niña"},{"words":"muchacha"}]}}
 {"story":"es-gasp-0253-my-picture-book","sentence":1,"token":1,"text":"ave","ext":{"alternatives":[{"words":"pájaro"}]}}
 {"story":"es-gasp-0253-my-picture-book","sentence":3,"token":1,"text":"gato","ext":{"alternatives":[{"words":"minino"}]}}
@@ -177,20 +157,6 @@
 {"story":"es-el-puesto-de-churros","sentence":4,"token":1,"text":"entrega","ext":{"alternatives":[{"words":"da"}]}}
 {"story":"es-el-puesto-de-churros","sentence":4,"token":9,"text":"junto al","ext":{"alternatives":[{"words":"al lado del"}]}}
 {"story":"es-el-puesto-de-churros","sentence":5,"token":13,"text":"merienda favorita","ext":{"alternatives":[{"words":"tentempié favorito"}]}}
-{"story":"es-gasp-0030-feelings","sentence":0,"token":3,"text":"muchas cosas","ext":{"alternatives":[{"words":"un montón de cosas"}]}}
-{"story":"es-gasp-0030-feelings","sentence":1,"token":2,"text":"feliz","ext":{"alternatives":[{"words":"contenta"},{"words":"contento"},{"words":"alegre"}]}}
-{"story":"es-gasp-0030-feelings","sentence":1,"token":5,"text":"abuelita","ext":{"alternatives":[{"words":"abuela"}]}}
-{"story":"es-gasp-0030-feelings","sentence":1,"token":8,"text":"cuentos","ext":{"alternatives":[{"words":"historias"}]}}
-{"story":"es-gasp-0030-feelings","sentence":1,"token":9,"text":"en las tardes","ext":{"alternatives":[{"words":"por la tarde"},{"words":"por las tardes"}]}}
-{"story":"es-gasp-0030-feelings","sentence":1,"token":10,"text":"las tardes","ext":{"alternatives":[{"words":"la tarde"}]}}
-{"story":"es-gasp-0030-feelings","sentence":2,"token":2,"text":"chistosa","ext":{"alternatives":[{"words":"tonta"},{"words":"tonto"},{"words":"chistoso"},{"words":"graciosa"}]}}
-{"story":"es-gasp-0030-feelings","sentence":2,"token":6,"text":"mis amigos","ext":{"alternatives":[{"words":"mi amigo"}]}}
-{"story":"es-gasp-0030-feelings","sentence":2,"token":7,"text":"amigos","ext":{"alternatives":[{"words":"amigas"}]}}
-{"story":"es-gasp-0030-feelings","sentence":3,"token":2,"text":"mal","ext":{"alternatives":[{"words":"triste"}]}}
-{"story":"es-gasp-0030-feelings","sentence":3,"token":5,"text":"papá","ext":{"alternatives":[{"words":"padre"}]}}
-{"story":"es-gasp-0030-feelings","sentence":3,"token":6,"text":"me dice que","ext":{"alternatives":[{"words":"dice que"}]}}
-{"story":"es-gasp-0030-feelings","sentence":4,"token":2,"text":"querida","ext":{"alternatives":[{"words":"querido"},{"words":"amada"},{"words":"amado"}]}}
-{"story":"es-gasp-0030-feelings","sentence":4,"token":5,"text":"mamá","ext":{"alternatives":[{"words":"madre"}]}}
 {"story":"es-gasp-0087-i-like-to-read","sentence":1,"token":0,"text":"Para quién puedo leer","ext":{"alternatives":[{"words":"A quién puedo leerle"},{"words":"A quién le puedo leer"}]}}
 {"story":"es-gasp-0087-i-like-to-read","sentence":2,"token":3,"text":"durmiendo","ext":{"alternatives":[{"words":"dormida"}]}}
 {"story":"es-gasp-0087-i-like-to-read","sentence":2,"token":2,"text":"está durmiendo","ext":{"alternatives":[{"words":"duerme"}]}}
@@ -220,11 +186,6 @@
 {"story":"es-gasp-0156-the-hungry-crocodile","sentence":3,"token":10,"text":"contento","ext":{"alternatives":[{"words":"feliz"}]}}
 {"story":"es-gasp-0156-the-hungry-crocodile","sentence":4,"token":2,"text":"le vuelve a dar hambre otra vez","ext":{"alternatives":[{"words":"vuelve a tener hambre"}]}}
 {"story":"es-gasp-0156-the-hungry-crocodile","sentence":4,"token":3,"text":"vuelve a dar hambre otra vez","ext":{"alternatives":[{"words":"da hambre de nuevo"}]}}
-{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":8,"text":"hace ella","ext":{"alternatives":[{"words":"está haciendo"}]}}
-{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":14,"text":"la cuerda","ext":{"alternatives":[{"words":"a la comba"}]}}
-{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":0,"token":15,"text":"cuerda","ext":{"alternatives":[{"words":"soga"}]}}
-{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":1,"token":4,"text":"eliminado","ext":{"alternatives":[{"words":"eliminada"}]}}
-{"story":"es-gasp-0341-antoni-ke-bo-mang-bale","sentence":1,"token":3,"text":"Quedas eliminado","ext":{"alternatives":[{"words":"Estás fuera"},{"words":"Estás eliminado"}]}}
 {"story":"es-la-cena","sentence":0,"token":0,"text":"Esta noche","ext":{"alternatives":[{"words":"Hoy por la noche"}]}}
 {"story":"es-la-cena","sentence":0,"token":5,"text":"prepara","ext":{"alternatives":[{"words":"está preparando"}]}}
 {"story":"es-la-cena","sentence":0,"token":15,"text":"llena de","ext":{"alternatives":[{"words":"repleta de"},{"words":"rebosante de"}]}}

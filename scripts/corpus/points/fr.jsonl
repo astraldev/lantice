@@ -5,11 +5,6 @@
 {"story":"fr-gasp-0002-look-at-the-animals","sentence":4,"token":2,"text":"dit","ext":{"alternatives":[{"words":"fait"}]}}
 {"story":"fr-gasp-0002-look-at-the-animals","sentence":5,"token":2,"text":"dit","ext":{"alternatives":[{"words":"fait"}]}}
 {"story":"fr-gasp-0002-look-at-the-animals","sentence":6,"token":2,"text":"dit","ext":{"alternatives":[{"words":"fait"}]}}
-{"story":"fr-gasp-0003-school-clothes","sentence":1,"token":1,"text":"pull","ext":{"alternatives":[{"words":"chandail"}]}}
-{"story":"fr-gasp-0003-school-clothes","sentence":2,"token":3,"text":"grand","ext":{"alternatives":[{"words":"gros"}]}}
-{"story":"fr-gasp-0003-school-clothes","sentence":6,"token":2,"text":"souliers sont neufs","ext":{"alternatives":[{"words":"chaussures sont neuves"}]}}
-{"story":"fr-gasp-0003-school-clothes","sentence":6,"token":4,"text":"neufs","ext":{"alternatives":[{"words":"nouveaux"}]}}
-{"story":"fr-gasp-0003-school-clothes","sentence":7,"token":1,"text":"font bien","ext":{"alternatives":[{"words":"vont bien"}]}}
 {"story":"fr-gasp-0008-what-are-you-doing","sentence":1,"token":1,"text":"fait un signe de la main","ext":{"alternatives":[{"words":"salue de la main"}]}}
 {"story":"fr-gasp-0009-where-is-my-cat","sentence":3,"token":5,"text":"canapé","ext":{"alternatives":[{"words":"sofa"}]}}
 {"story":"fr-gasp-0009-where-is-my-cat","sentence":4,"token":3,"text":"à côté de","ext":{"alternatives":[{"words":"près de"}]}}
@@ -19,17 +14,11 @@
 {"story":"fr-gasp-0067-cooking","sentence":6,"token":0,"text":"Ma mère","ext":{"alternatives":[{"words":"maman"}]}}
 {"story":"fr-gasp-0067-cooking","sentence":6,"token":2,"text":"hache","ext":{"alternatives":[{"words":"coupe"},{"words":"émince"}]}}
 {"story":"fr-gasp-0067-cooking","sentence":7,"token":8,"text":"hachés","ext":{"alternatives":[{"words":"coupés"}]}}
-{"story":"fr-gasp-0112-my-body","sentence":6,"token":2,"text":"échapper","ext":{"alternatives":[{"words":"enfuir"}]}}
 {"story":"fr-gasp-0120-hair","sentence":0,"token":2,"text":"des","ext":{"alternatives":[{"words":"les"}]}}
 {"story":"fr-gasp-0120-hair","sentence":1,"token":2,"text":"des","ext":{"alternatives":[{"words":"les"}]}}
 {"story":"fr-gasp-0231-weather-book","sentence":0,"token":0,"text":"Il fait sec","ext":{"alternatives":[{"words":"le temps est sec"}]}}
 {"story":"fr-gasp-0231-weather-book","sentence":3,"token":0,"text":"Il y a des nuages","ext":{"alternatives":[{"words":"le temps est nuageux"}]}}
 {"story":"fr-gasp-0231-weather-book","sentence":4,"token":0,"text":"Il fait froid","ext":{"alternatives":[{"words":"le temps est froid"}]}}
-{"story":"fr-gasp-0271-two","sentence":0,"token":4,"text":"tenir","ext":{"alternatives":[{"words":"attraper"},{"words":"saisir"}]}}
-{"story":"fr-gasp-0271-two","sentence":1,"token":4,"text":"taper dans un ballon","ext":{"alternatives":[{"words":"donner des coups de pied"}]}}
-{"story":"fr-gasp-0271-two","sentence":3,"token":4,"text":"écouter","ext":{"alternatives":[{"words":"entendre"}]}}
-{"story":"fr-gasp-0271-two","sentence":4,"token":3,"text":"tendres","ext":{"alternatives":[{"words":"affectueux"},{"words":"aimants"}]}}
-{"story":"fr-gasp-0271-two","sentence":4,"token":5,"text":"faire des câlins","ext":{"alternatives":[{"words":"câliner"}]}}
 {"story":"fr-gasp-0302-fire","sentence":0,"token":0,"text":"Regardez","ext":{"alternatives":[{"words":"regarde"}]}}
 {"story":"fr-gasp-0302-fire","sentence":3,"token":2,"text":"donne","ext":{"alternatives":[{"words":"apporte"},{"words":"produit"}]}}
 {"story":"fr-gasp-0302-fire","sentence":4,"token":2,"text":"donne","ext":{"alternatives":[{"words":"apporte"},{"words":"produit"}]}}

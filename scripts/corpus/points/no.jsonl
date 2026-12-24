@@ -9,9 +9,6 @@
 {"story":"no-gasp-0003-school-clothes","sentence":2,"token":1,"text":"veska","ext":{"alternatives":[{"words":"vesken"},{"words":"bagen"},{"words":"sekken"}]}}
 {"story":"no-gasp-0003-school-clothes","sentence":5,"token":0,"text":"Sokkene","ext":{"alternatives":[{"words":"Strømpene"}]}}
 {"story":"no-gasp-0003-school-clothes","sentence":7,"token":1,"text":"passer godt","ext":{"alternatives":[{"words":"sitter godt"}]}}
-{"story":"no-gasp-0007-looking-for-water","sentence":0,"token":3,"text":"finne","ext":{"alternatives":[{"words":"få"},{"words":"hente"}]}}
-{"story":"no-gasp-0007-looking-for-water","sentence":1,"token":4,"text":"kjelen","ext":{"alternatives":[{"words":"gryta"},{"words":"gryten"}]}}
-{"story":"no-gasp-0007-looking-for-water","sentence":3,"token":0,"text":"Mon tro dette vannet er","ext":{"alternatives":[{"words":"Kan dette vannet være"}]}}
 {"story":"no-gasp-0008-what-are-you-doing","sentence":2,"token":1,"text":"klapper","ext":{"alternatives":[{"words":"applauderer"}]}}
 {"story":"no-gasp-0008-what-are-you-doing","sentence":3,"token":1,"text":"strekker seg","ext":{"alternatives":[{"words":"tøyer seg"}]}}
 {"story":"no-gasp-0008-what-are-you-doing","sentence":4,"token":1,"text":"roper","ext":{"alternatives":[{"words":"ringer"}]}}
@@ -321,39 +318,6 @@
 {"story":"no-gasp-0360-counting-cats","sentence":9,"token":15,"text":"redde","ext":{"alternatives":[{"words":"berge"}]}}
 {"story":"no-gasp-0360-counting-cats","sentence":9,"token":8,"text":"sitter fast i","ext":{"alternatives":[{"words":"har satt seg fast i"}]}}
 {"story":"no-gasp-0360-counting-cats","sentence":10,"token":4,"text":"ham","ext":{"alternatives":[{"words":"han"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":0,"token":7,"text":"noen ting","ext":{"alternatives":[{"words":"noe"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":0,"token":5,"text":"ikke folk noen ting","ext":{"alternatives":[{"words":"folk ingenting"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":1,"token":6,"text":"jorda","ext":{"alternatives":[{"words":"avlinger"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":1,"token":5,"text":"dyrket jorda","ext":{"alternatives":[{"words":"plantet avlinger"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":1,"token":11,"text":"tøy","ext":{"alternatives":[{"words":"klær"},{"words":"stoff"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":1,"token":14,"text":"redskaper","ext":{"alternatives":[{"words":"verktøy"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":2,"token":13,"text":"gjemte den","ext":{"alternatives":[{"words":"oppbevarte den"},{"words":"passet på den"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":2,"token":17,"text":"leirkrukke","ext":{"alternatives":[{"words":"krukke av leire"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":3,"token":8,"text":"krukka","ext":{"alternatives":[{"words":"krukken"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":3,"token":16,"text":"så i","ext":{"alternatives":[{"words":"kikket i"},{"words":"tittet i"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":4,"token":2,"text":"spennende","ext":{"alternatives":[{"words":"så gøy"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":5,"token":4,"text":"gjemmer","ext":{"alternatives":[{"words":"skal gjemme"},{"words":"oppbevarer"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":5,"token":5,"text":"krukka","ext":{"alternatives":[{"words":"krukken"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":5,"token":12,"text":"Sånn","ext":{"alternatives":[{"words":"Da"},{"words":"Slik"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":6,"token":5,"text":"bandt","ext":{"alternatives":[{"words":"knyttet"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":6,"token":12,"text":"om livet","ext":{"alternatives":[{"words":"rundt magen"},{"words":"til magen"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":6,"token":8,"text":"leirkrukka","ext":{"alternatives":[{"words":"leirkrukken"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":7,"token":3,"text":"vanskelig","ext":{"alternatives":[{"words":"tungt"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":7,"token":9,"text":"krukka","ext":{"alternatives":[{"words":"krukken"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":7,"token":11,"text":"slo borti","ext":{"alternatives":[{"words":"dunket mot"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":7,"token":12,"text":"borti","ext":{"alternatives":[{"words":"mot"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":9,"token":4,"text":"lettere","ext":{"alternatives":[{"words":"enklere"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":9,"token":11,"text":"i stedet","ext":{"alternatives":[{"words":"isteden"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":11,"token":0,"text":"Snart","ext":{"alternatives":[{"words":"På et blunk"},{"words":"På kort tid"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":12,"token":21,"text":"lurere","ext":{"alternatives":[{"words":"smartere"},{"words":"klokere"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":12,"token":2,"text":"stusset","ext":{"alternatives":[{"words":"stoppet"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":13,"token":3,"text":"sint","ext":{"alternatives":[{"words":"sur"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":13,"token":7,"text":"krukka","ext":{"alternatives":[{"words":"krukken"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":14,"token":1,"text":"gikk i tusen knas","ext":{"alternatives":[{"words":"knuste i tusen biter"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":14,"token":3,"text":"tusen knas","ext":{"alternatives":[{"words":"biter"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":14,"token":6,"text":"bakken","ext":{"alternatives":[{"words":"jorda"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":15,"token":1,"text":"slik","ext":{"alternatives":[{"words":"sånn"}]}}
-{"story":"no-gasp-0006-anansi-and-wisdom","sentence":15,"token":6,"text":"jorda","ext":{"alternatives":[{"words":"jorden"}]}}
 {"story":"no-gasp-0027-decision","sentence":0,"token":14,"text":"hente","ext":{"alternatives":[{"words":"få"}]}}
 {"story":"no-gasp-0027-decision","sentence":0,"token":18,"text":"pumpe","ext":{"alternatives":[{"words":"kran"}]}}
 {"story":"no-gasp-0027-decision","sentence":0,"token":11,"text":"rekke","ext":{"alternatives":[{"words":"kø"}]}}
@@ -412,45 +376,6 @@
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":19,"token":6,"text":"lurt","ext":{"alternatives":[{"words":"narret"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":20,"token":8,"text":"kjepper","ext":{"alternatives":[{"words":"stokker"},{"words":"pinner"}]}}
 {"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":20,"token":13,"text":"løp bort","ext":{"alternatives":[{"words":"stakk av"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":0,"token":5,"text":"elvebredden","ext":{"alternatives":[{"words":"elva"},{"words":"elven"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":3,"token":10,"text":"Ser du ikke","ext":{"alternatives":[{"words":"Kan du ikke se"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":8,"text":"lei meg","ext":{"alternatives":[{"words":"så lei meg"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":20,"text":"tilgi","ext":{"alternatives":[{"words":"unnskylde"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":10,"text":"Dra og brenn","ext":{"alternatives":[{"words":"Gå og brenn"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":7,"token":14,"text":"ba meg om","ext":{"alternatives":[{"words":"ber om"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":8,"token":0,"text":"Senere","ext":{"alternatives":[{"words":"Seinere"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":11,"token":19,"text":"vakre","ext":{"alternatives":[{"words":"fine"}]}}
-{"story":"no-gasp-0111-why-hippos-have-no-hair","sentence":12,"token":2,"text":"glad for","ext":{"alternatives":[{"words":"fornøyd med"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":0,"token":7,"text":"likte alltid å konkurrere","ext":{"alternatives":[{"words":"konkurrerte alltid"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":1,"token":4,"text":"fotball","ext":{"alternatives":[{"words":"en fotballkamp"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":2,"token":9,"text":"rask","ext":{"alternatives":[{"words":"kjapp"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":2,"token":13,"text":"raskere","ext":{"alternatives":[{"words":"kjappere"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":2,"token":5,"text":"startet","ext":{"alternatives":[{"words":"begynte"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":3,"token":6,"text":"lengre","ext":{"alternatives":[{"words":"lenger"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":3,"token":9,"text":"surere og surere","ext":{"alternatives":[{"words":"gretten"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":4,"token":11,"text":"keeper","ext":{"alternatives":[{"words":"målvakt"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":4,"token":13,"text":"skåret","ext":{"alternatives":[{"words":"scoret"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":5,"token":7,"text":"forsvare","ext":{"alternatives":[{"words":"stå i"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":6,"token":4,"text":"skåret","ext":{"alternatives":[{"words":"scoret"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":7,"token":0,"text":"Fem mål skåret Tusenbein","ext":{"alternatives":[{"words":"Tusenbein skåret fem mål"},{"words":"Tusenbein scoret fem mål"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":8,"token":1,"text":"ble sint","ext":{"alternatives":[{"words":"var rasende"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":8,"token":2,"text":"sint","ext":{"alternatives":[{"words":"rasende"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":8,"token":22,"text":"oppstyr","ext":{"alternatives":[{"words":"styr"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":11,"token":3,"text":"urolig","ext":{"alternatives":[{"words":"bekymret"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":12,"token":5,"text":"svak","ext":{"alternatives":[{"words":"liten"},{"words":"bitteliten"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":13,"token":2,"text":"fra inni","ext":{"alternatives":[{"words":"innenfra"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":14,"token":19,"text":"fæl","ext":{"alternatives":[{"words":"ekkel"},{"words":"vond"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":15,"token":5,"text":"dårlig","ext":{"alternatives":[{"words":"syk"},{"words":"uvel"},{"words":"kvalm"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":16,"token":1,"text":"kastet opp","ext":{"alternatives":[{"words":"rapet"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":18,"token":0,"text":"Siden den gang","ext":{"alternatives":[{"words":"Fra den gang"}]}}
-{"story":"no-gasp-0141-chicken-and-millipede","sentence":18,"token":1,"text":"den gang","ext":{"alternatives":[{"words":"da"}]}}
-{"story":"no-gasp-0158-hen-and-eagle","sentence":14,"token":11,"text":"reparere","ext":{"alternatives":[{"words":"fikse"}]}}
-{"story":"no-gasp-0158-hen-and-eagle","sentence":15,"token":0,"text":"Finner du ikke nålen","ext":{"alternatives":[{"words":"Hvis du ikke finner nålen"}]}}
-{"story":"no-gasp-0158-hen-and-eagle","sentence":15,"token":10,"text":"kyllingene","ext":{"alternatives":[{"words":"ungene"}]}}
-{"story":"no-gasp-0158-hen-and-eagle","sentence":16,"token":10,"text":"rotet","ext":{"alternatives":[{"words":"skrapte"},{"words":"grov"}]}}
-{"story":"no-gasp-0158-hen-and-eagle","sentence":17,"token":3,"text":"lynraskt","ext":{"alternatives":[{"words":"veldig fort"}]}}
-{"story":"no-gasp-0158-hen-and-eagle","sentence":19,"token":8,"text":"varsler","ext":{"alternatives":[{"words":"advarer"}]}}
-{"story":"no-gasp-0158-hen-and-eagle","sentence":19,"token":14,"text":"vekk","ext":{"alternatives":[{"words":"bort"}]}}
 {"story":"no-gasp-0204-akatope","sentence":0,"token":5,"text":"gammel dame","ext":{"alternatives":[{"words":"eldre kvinne"}]}}
 {"story":"no-gasp-0204-akatope","sentence":0,"token":6,"text":"dame","ext":{"alternatives":[{"words":"kone"}]}}
 {"story":"no-gasp-0204-akatope","sentence":0,"token":9,"text":"hadde ønsket seg","ext":{"alternatives":[{"words":"ville ha"}]}}
@@ -475,18 +400,6 @@
 {"story":"no-gasp-0204-akatope","sentence":14,"token":4,"text":"undret","ext":{"alternatives":[{"words":"lurte"},{"words":"tenkte"}]}}
 {"story":"no-gasp-0204-akatope","sentence":15,"token":7,"text":"trøtt","ext":{"alternatives":[{"words":"sliten"}]}}
 {"story":"no-gasp-0204-akatope","sentence":16,"token":6,"text":"eide","ext":{"alternatives":[{"words":"hadde"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":0,"token":3,"text":"at","ext":{"alternatives":[{"words":"mens"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":0,"token":20,"text":"trene sammen med","ext":{"alternatives":[{"words":"øve sammen med"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":0,"token":21,"text":"sammen med","ext":{"alternatives":[{"words":"med"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":1,"token":4,"text":"siden","ext":{"alternatives":[{"words":"hoftene"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":2,"token":23,"text":"sint","ext":{"alternatives":[{"words":"lei seg"},{"words":"opprørt"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":3,"token":11,"text":"bekymret","ext":{"alternatives":[{"words":"urolig"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":3,"token":0,"text":"Dagen etter","ext":{"alternatives":[{"words":"Neste dag"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":4,"token":6,"text":"tryglet","ext":{"alternatives":[{"words":"ba"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":6,"token":7,"text":"skåret","ext":{"alternatives":[{"words":"scoret"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":6,"token":3,"text":"hard","ext":{"alternatives":[{"words":"tøff"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":7,"token":3,"text":"sentret","ext":{"alternatives":[{"words":"passet"},{"words":"sendte"}]}}
-{"story":"no-gasp-0234-andiswa-soccer-star","sentence":8,"token":8,"text":"skåret","ext":{"alternatives":[{"words":"scoret"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":0,"token":7,"text":"lei seg","ext":{"alternatives":[{"words":"trist"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":0,"token":17,"text":"hånd om","ext":{"alternatives":[{"words":"seg av"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":0,"token":16,"text":"ta hånd om","ext":{"alternatives":[{"words":"passe på"}]}}
@@ -546,60 +459,6 @@
 {"story":"no-gasp-0052-simbegwire","sentence":46,"token":1,"text":"lagde","ext":{"alternatives":[{"words":"laget"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":47,"token":5,"text":"modig","ext":{"alternatives":[{"words":"tapper"}]}}
 {"story":"no-gasp-0052-simbegwire","sentence":47,"token":16,"text":"flytte hjem","ext":{"alternatives":[{"words":"dra hjem"},{"words":"vende hjem"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":0,"token":2,"text":"historien","ext":{"alternatives":[{"words":"fortellingen"},{"words":"eventyret"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":3,"text":"lyttet oppmerksomt","ext":{"alternatives":[{"words":"hørte nøye etter"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":3,"text":"kvitret","ext":{"alternatives":[{"words":"skravlet"},{"words":"sang"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":4,"token":10,"text":"forsikre seg om","ext":{"alternatives":[{"words":"være sikker på"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":6,"text":"gren","ext":{"alternatives":[{"words":"grein"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":9,"token":9,"text":"kjepp","ext":{"alternatives":[{"words":"pinne"},{"words":"stokk"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":11,"token":11,"text":"kjeppen","ext":{"alternatives":[{"words":"pinnen"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":12,"token":19,"text":"bolet","ext":{"alternatives":[{"words":"kuben"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":13,"token":3,"text":"bolet","ext":{"alternatives":[{"words":"kuben"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":15,"token":10,"text":"bolet","ext":{"alternatives":[{"words":"reiret"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":16,"token":16,"text":"feite","ext":{"alternatives":[{"words":"tjukke"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":17,"token":5,"text":"veska","ext":{"alternatives":[{"words":"vesken"},{"words":"posen"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":19,"token":6,"text":"legge igjen","ext":{"alternatives":[{"words":"etterlate"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":21,"token":5,"text":"nær","ext":{"alternatives":[{"words":"i nærheten av"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":22,"token":2,"text":"slukket","ext":{"alternatives":[{"words":"slokket"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":22,"token":12,"text":"overså","ext":{"alternatives":[{"words":"ignorerte"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":27,"token":10,"text":"nok en gang","ext":{"alternatives":[{"words":"enda en gang"},{"words":"igjen"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":29,"token":8,"text":"raskt","ext":{"alternatives":[{"words":"fort"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":31,"token":10,"text":"sedvanlige","ext":{"alternatives":[{"words":"vanlige"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":32,"token":13,"text":"dro","ext":{"alternatives":[{"words":"trakk"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":33,"token":16,"text":"sint","ext":{"alternatives":[{"words":"sur"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":34,"token":9,"text":"vise","ext":{"alternatives":[{"words":"avsløre"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":35,"token":7,"text":"skyndte","ext":{"alternatives":[{"words":"skyndet"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":36,"token":19,"text":"hinket","ext":{"alternatives":[{"words":"haltet"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":37,"token":2,"text":"ham","ext":{"alternatives":[{"words":"han"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":38,"token":6,"text":"lærepenge","ext":{"alternatives":[{"words":"lekse"}]}}
-{"story":"no-gasp-0072-the-honeyguide-s-revenge","sentence":40,"token":3,"text":"sanker","ext":{"alternatives":[{"words":"høster"},{"words":"samler"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":0,"token":10,"text":"arbeidet","ext":{"alternatives":[{"words":"jobbet"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":0,"token":4,"text":"foten","ext":{"alternatives":[{"words":"skråningene"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":0,"token":20,"text":"Wangari het hun","ext":{"alternatives":[{"words":"Hun het Wangari"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":2,"token":8,"text":"jorda","ext":{"alternatives":[{"words":"jorden"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":3,"token":8,"text":"rett","ext":{"alternatives":[{"words":"like"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":4,"token":17,"text":"gå hjem","ext":{"alternatives":[{"words":"dra hjem"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":5,"token":3,"text":"smale","ext":{"alternatives":[{"words":"trange"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":3,"text":"flink","ext":{"alternatives":[{"words":"klok"},{"words":"smart"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":8,"text":"begynne på","ext":{"alternatives":[{"words":"gå på"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":23,"text":"til","ext":{"alternatives":[{"words":"dem"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":7,"token":3,"text":"syv","ext":{"alternatives":[{"words":"sju"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":1,"text":"ble så flink","ext":{"alternatives":[{"words":"gjorde det så bra"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":17,"text":"så glad","ext":{"alternatives":[{"words":"begeistret"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":11,"token":2,"text":"mye nytt","ext":{"alternatives":[{"words":"mange nye ting"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":12,"token":4,"text":"hadde vokst opp","ext":{"alternatives":[{"words":"vokste opp"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":13,"token":1,"text":"skjønte","ext":{"alternatives":[{"words":"forsto"},{"words":"innså"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":14,"token":5,"text":"desto","ext":{"alternatives":[{"words":"dess"},{"words":"jo"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":15,"token":7,"text":"dro hun tilbake","ext":{"alternatives":[{"words":"vendte hun tilbake"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":15,"token":16,"text":"forandret","ext":{"alternatives":[{"words":"endret"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":16,"token":1,"text":"bondegårder","ext":{"alternatives":[{"words":"gårder"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":17,"token":5,"text":"sultet","ext":{"alternatives":[{"words":"var sultne"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":18,"token":2,"text":"råd","ext":{"alternatives":[{"words":"hva hun skulle gjøre"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":19,"token":13,"text":"veldig glade","ext":{"alternatives":[{"words":"svært glade"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":22,"token":2,"text":"er det millioner av trær som har vokst","ext":{"alternatives":[{"words":"har millioner av trær vokst"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":23,"token":2,"text":"arbeidet","ext":{"alternatives":[{"words":"jobbet"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":23,"token":17,"text":"berømt","ext":{"alternatives":[{"words":"kjent"}]}}
-{"story":"no-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":25,"token":15,"text":"vakkert","ext":{"alternatives":[{"words":"fint"},{"words":"nydelig"}]}}
 {"story":"no-gasp-0201-donkey-child","sentence":0,"token":3,"text":"lita","ext":{"alternatives":[{"words":"liten"}]}}
 {"story":"no-gasp-0201-donkey-child","sentence":0,"token":10,"text":"skikkelsen","ext":{"alternatives":[{"words":"formen"},{"words":"figuren"}]}}
 {"story":"no-gasp-0201-donkey-child","sentence":1,"token":0,"text":"Etter hvert som","ext":{"alternatives":[{"words":"Da"},{"words":"Ettersom"}]}}

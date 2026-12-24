@@ -20,16 +20,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "es-gasp-0231-weather-book",
-    "language": "es",
-    "level": "A0",
-    "title": "El libro del clima",
-    "summary": "It is dry.",
-    "dir": "ltr",
-    "wordCount": 20,
-    "sentenceCount": 8
-  },
-  {
     "id": "es-gasp-0127-different-plays",
     "language": "es",
     "level": "A0",
@@ -80,16 +70,6 @@
     "sentenceCount": 8
   },
   {
-    "id": "es-gasp-0007-looking-for-water",
-    "language": "es",
-    "level": "A0",
-    "title": "Buscando agua",
-    "summary": "Where can I get water.",
-    "dir": "ltr",
-    "wordCount": 16,
-    "sentenceCount": 4
-  },
-  {
     "id": "es-gasp-0002-look-at-the-animals",
     "language": "es",
     "level": "A0",
@@ -118,16 +98,6 @@
     "dir": "ltr",
     "wordCount": 36,
     "sentenceCount": 8
-  },
-  {
-    "id": "es-gasp-0130-my-grandma",
-    "language": "es",
-    "level": "A0",
-    "title": "Mi abuela",
-    "summary": "Grandma greets me",
-    "dir": "ltr",
-    "wordCount": 24,
-    "sentenceCount": 5
   },
   {
     "id": "es-gasp-0271-two",
