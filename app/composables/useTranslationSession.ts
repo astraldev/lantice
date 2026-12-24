@@ -55,7 +55,6 @@ export function useTranslationSession(options: TranslationSessionOptions) {
       ? activeRoute.value.read(wordIndex.value, currentInput.value)
       : undefined,
   )
-  /** Spelling the active word is being typed in. */
   const activeSpelling = computed(() => reading.value?.spelling ?? '')
   const isWordComplete = computed(() => reading.value?.completed !== undefined)
   const skippedWords = computed(() => {

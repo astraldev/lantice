@@ -1,14 +1,14 @@
 <script setup lang="ts">
-import { useFocus, useWindowSize } from '@vueuse/core'
+import { useFocus, useResizeObserver } from '@vueuse/core'
 import { computed, nextTick, shallowRef, useId, useTemplateRef, watch } from 'vue'
 import type { TextDirection } from '~~/shared/types/corpus'
 import { formatWordKey } from '~~/shared/utils/word-key'
 
 import type { WordTileState } from '~/components/practice/WordTile.vue'
 import { useDictionary } from '~/composables/useDictionary'
-import { useTileMorph } from '~/composables/useTileMorph'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { useTypingInput } from '~/composables/useTypingInput'
+import { useEffectsStore } from '~/stores/profile/effects'
 import { readWordWindow } from '~/utils/practice/word-window'
 
 export interface TranslationCanvasProps {
@@ -50,10 +50,15 @@ const inputId = useId()
 const inputRef = useTemplateRef('typingInput')
 const tilesRef = useTemplateRef('tiles')
 const { focused } = useFocus(inputRef)
-const { height: windowHeight } = useWindowSize()
-useTileMorph({
-  container: tilesRef,
-  source: () => [props.session.activeTokens, props.session.activeSpelling],
+const effects = useEffectsStore()
+const { typing: typingConfig } = useAppConfig()
+// A new word box appears in place. Only the boxes that stay slide and resize.
+const tileLayout = useAnimeLayout(tilesRef, {
+  children: '[data-layout-id]',
+  duration: typingConfig.tileMorph.durationMs,
+  ease: typingConfig.tileMorph.ease,
+  enterFrom: { opacity: 1 },
+  swapAt: { opacity: 1 },
 })
 const typing = useTypingInput({
   input: inputRef,
@@ -68,7 +73,6 @@ const typing = useTypingInput({
   }),
 })
 const { composingText } = typing
-/** Sentence whose earlier words the person asked to see. */
 const earlierSentence = shallowRef<number>()
 
 const tiles = computed(() => {
@@ -87,10 +91,10 @@ const tiles = computed(() => {
       // A field that is taken out of use while focused reports no blur.
       hasCaret: focused.value && !props.isPaused,
     }
-    // The state is part of the key, so a finished word appears as a new tile.
+    // The state is part of the key, so a finished word is a new tile with the same layout id.
     return {
       key: `${key}:${state}`,
-      'data-word-key': key,
+      'data-layout-id': key,
       token: shown,
       state,
       ...(state === 'active' && typed),
@@ -104,12 +108,23 @@ const shownRange = computed(() => {
     return { start: 0, end: length }
   }
   const showsEarlier = earlierSentence.value === session.sentenceIndex
-  return readWordWindow({ active: session.wordIndex, length, showsEarlier })
+  return readWordWindow({
+    active: session.wordIndex,
+    length,
+    showsEarlier,
+    window: typingConfig.wordWindow,
+  })
 })
 const shownTiles = computed(() =>
   tiles.value.slice(shownRange.value.start, shownRange.value.end),
 )
 const wordsLeft = computed(() => tiles.value.length - shownRange.value.end)
+/** The spelling being typed when it differs from the story's word, which resizes its box. */
+const alternativeSpelling = computed(() => {
+  const { session } = props
+  const word = session.activeTokens[session.wordIndex]
+  return word?.text === session.activeSpelling ? undefined : session.activeSpelling
+})
 const inputLabel = computed(() => `Type your ${props.languageLabel} translation`)
 
 function readState(position: number, isSkipped: boolean): WordTileState {
@@ -136,6 +151,16 @@ function focusInput() {
   }
 }
 
+async function morphTiles() {
+  if (effects.isReduced) {
+    return
+  }
+  tileLayout.record()
+  await nextTick()
+  // The boxes are measured in their final place only once they stop moving.
+  tileLayout.animate().then(revealActiveTile)
+}
+
 async function revealActiveTile() {
   await nextTick()
   const activeTile = tilesRef.value?.querySelector<HTMLElement>('[data-active]')
@@ -147,9 +172,8 @@ async function revealActiveTile() {
     activeTile.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
     return
   }
-  // On a phone only the words' own frame scrolls, never the page, and only as far as the word
-  // needs, so See previous stays in view when it fits. The frame is the tile's offset parent.
-  // Scrolling even when the word is in view stops an earlier scroll that would carry it out.
+  // With little height only the words' frame scrolls, and only as far as the word needs. A
+  // scroll to where it already is stops an earlier scroll that would carry the word away.
   const top = activeTile.offsetTop
   const bottom = top + activeTile.offsetHeight
   const lowest = Math.max(frame.scrollTop, bottom - frame.clientHeight)
@@ -158,22 +182,20 @@ async function revealActiveTile() {
 
 watch(() => props.isPaused, focusInput, { flush: 'post' })
 
-watch(() => [props.session.sentenceIndex, props.session.wordIndex], revealActiveTile)
-// A phone keyboard that opens makes the page shorter and can cover the word.
-watch([windowHeight, focused], () => {
-  if (focused.value) {
-    void revealActiveTile()
-  }
+watch(() => [props.session.activeTokens, alternativeSpelling.value], morphTiles, {
+  flush: 'pre',
 })
+watch(() => [props.session.sentenceIndex, props.session.wordIndex], revealActiveTile)
+// A keyboard that opens shrinks the words' frame and can cover the word.
+useResizeObserver(() => tilesRef.value?.parentElement, revealActiveTile)
 
 defineExpose({ focusInput })
 </script>
 
 <template>
-  <!-- On a phone the words scroll on their own, so the page and the story stay put. -->
   <label
     :for="inputId"
-    class="relative block cursor-text max-sm:min-h-12 max-sm:flex-1 max-sm:shrink-0 max-sm:overflow-y-auto"
+    class="relative block cursor-text compact:min-h-12 compact:shrink compact:overflow-y-auto"
   >
     <!-- Fixed to the window, so a phone never scrolls the page to show its caret. -->
     <input
@@ -200,7 +222,7 @@ defineExpose({ focusInput })
     <div
       ref="tiles"
       data-view="typed-sentence"
-      class="flex flex-wrap gap-1.5 sm:gap-2"
+      class="flex flex-wrap gap-2 compact:gap-1.5"
       :lang="languageCode"
       :dir="dir"
     >
@@ -208,7 +230,7 @@ defineExpose({ focusInput })
         v-if="shownRange.start > 0"
         data-action="show-earlier"
         type="button"
-        class="inline-flex min-h-10 items-center rounded-2xl bg-(--surface-subtle) px-3 text-sm text-(--ink-secondary) transition hover:text-(--ink-primary) sm:min-h-12"
+        class="inline-flex min-h-12 items-center rounded-2xl bg-(--surface-subtle) px-3 text-sm text-(--ink-secondary) transition hover:text-(--ink-primary) compact:min-h-10"
         @mousedown.prevent
         @click="showEarlier"
       >
@@ -226,7 +248,7 @@ defineExpose({ focusInput })
         data-view="words-left"
         dir="ltr"
         :data-amount="wordsLeft"
-        class="inline-flex min-h-10 items-center rounded-2xl border border-dashed border-(--border-subtle) px-3 text-sm text-(--ink-secondary) sm:min-h-12"
+        class="inline-flex min-h-12 items-center rounded-2xl border border-dashed border-(--border-subtle) px-3 text-sm text-(--ink-secondary) compact:min-h-10"
       >
         +{{ wordsLeft }}<span class="sr-only"> more words</span>
       </span>

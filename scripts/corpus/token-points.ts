@@ -19,186 +19,200 @@ const extSchema = v.pipe(
   v.record(v.string(), v.pipe(v.array(v.unknown()), v.minLength(1))),
   v.check((value) => Object.keys(value).length > 0, 'A point needs at least one extension.'),
 )
-const lineSchema = v.union([
-  // One place in one story.
-  v.strictObject({
-    story: v.pipe(v.string(), v.minLength(1)),
-    sentence: v.pipe(v.number(), v.integer(), v.minValue(0)),
-    token: v.pipe(v.number(), v.integer(), v.minValue(0)),
-    text: words,
-    ext: extSchema,
-  }),
-  // Every place the words appear, in any story.
-  v.strictObject({ text: words, ext: extSchema }),
-])
+/** One place in one story. */
+const pinnedSchema = v.strictObject({
+  story: v.pipe(v.string(), v.minLength(1)),
+  sentence: v.pipe(v.number(), v.integer(), v.minValue(0)),
+  token: v.pipe(v.number(), v.integer(), v.minValue(0)),
+  text: words,
+  ext: extSchema,
+})
+/** Every place the words appear, in any story. */
+const sharedSchema = v.strictObject({ text: words, ext: extSchema })
+const lineSchema = v.union([pinnedSchema, sharedSchema])
+
+type PinnedLine = Omit<v.InferOutput<typeof pinnedSchema>, 'ext'> & {
+  values: TokenExtensionValues
+}
+type SharedLine = Omit<v.InferOutput<typeof sharedSchema>, 'ext'> & {
+  values: TokenExtensionValues
+}
+type WordExtensions = Map<number, TokenExtensions>
 
 const englishTokenizer = new SentenceTokenizer({ language: ENGLISH.code })
 
 /**
- * Read token points written as JSON lines, one file per typed language. Each extension is
- * checked by its entry in `TOKEN_EXTENSIONS`, and a name the registry doesn't know stops the
- * build. The `token-extensions` skill describes the format.
+ * Token points of one typed language, read from JSON lines. Each extension is checked by its
+ * entry in `TOKEN_EXTENSIONS`, and a name the registry doesn't know stops the build. The
+ * `token-extensions` skill describes the format.
  */
-export function parsePoints(jsonl: string) {
-  return jsonl
-    .split('\n')
-    .map((line, index) => ({ line: line.trim(), number: index + 1 }))
-    .filter(({ line }) => line)
-    .map(({ line, number }) => {
-      const result = v.safeParse(lineSchema, JSON.parse(line))
-      if (!result.success) {
-        throw new Error(`Point on line ${number} is not valid: ${line}`)
+export class TokenPoints {
+  /** Pinned lines by `storyId:sentence`. */
+  private readonly pinned: Map<string, PinnedLine[]>
+  /** Shared lines by first word, so each word looks only at the lines that could start there. */
+  private readonly shared: Map<string, SharedLine[]>
+  private readonly language: string
+
+  private constructor(lines: (PinnedLine | SharedLine)[], language: string) {
+    this.pinned = Map.groupBy(
+      lines.filter((line) => 'story' in line),
+      (line) => `${line.story}:${line.sentence}`,
+    )
+    this.shared = Map.groupBy(
+      lines.filter((line) => !('story' in line)),
+      (line) => readFirstWord(line.text),
+    )
+    this.language = language
+  }
+
+  static parse(jsonl: string, language: string): TokenPoints {
+    const lines = jsonl
+      .split('\n')
+      .map((line, index) => ({ line: line.trim(), number: index + 1 }))
+      .filter(({ line }) => line)
+      .map(({ line, number }) => {
+        const result = v.safeParse(lineSchema, JSON.parse(line))
+        if (!result.success) {
+          throw new Error(`Point on line ${number} is not valid: ${line}`)
+        }
+        const { ext, ...place } = result.output
+        return { ...place, values: TokenPoints.readValues({ ext, text: place.text, number }) }
+      })
+    return new TokenPoints(lines, language)
+  }
+
+  /**
+   * The stories with the points on the words they belong to: `token.ext` for a story's own
+   * language, `sentence.sourceExt` for English. Throws on any mismatch.
+   */
+  applyTo(stories: Story[]): Story[] {
+    const placed = new Set<string>()
+    const result = stories.map((story) => ({
+      ...story,
+      sentences: story.sentences.map((sentence) => {
+        const key = `${story.id}:${sentence.index}`
+        if (this.pinned.has(key)) {
+          placed.add(key)
+        }
+        return this.writeExt(sentence, this.readSentence({ key, story, sentence }))
+      }),
+    }))
+    const missing = [...this.pinned.keys()].find((key) => !placed.has(key))
+    if (missing) {
+      throw new Error(`Point for a missing sentence: ${missing}`)
+    }
+    return result
+  }
+
+  private readSentence(place: { key: string; story: Story; sentence: AlignedSentence }) {
+    const tokens = this.readTokens(place.story, place.sentence)
+    const byWord: WordExtensions = new Map()
+    for (const line of this.pinned.get(place.key) ?? []) {
+      const span = line.text.split(' ').length
+      const actual = tokens.slice(line.token, line.token + span).map(({ text }) => text)
+      if (actual.join(' ') !== line.text) {
+        throw new Error(
+          `Point for "${line.text}" in ${place.key} finds "${actual.join(' ')}" at word ${line.token}.`,
+        )
       }
-      const { ext: raw, ...place } = result.output
-      return { ...place, values: readValues(raw, place.text, number) }
-    })
-}
-
-type PointLine = ReturnType<typeof parsePoints>[number]
-
-/**
- * Write the points of `language` onto the words they belong to: `token.ext` for a story's own
- * language, `sentence.sourceExt` for English. Throws on any mismatch.
- */
-export function addPoints(stories: Story[], language: string, lines: PointLine[]): Story[] {
-  const pinned = Map.groupBy(
-    lines.filter((line) => 'story' in line),
-    (line) => `${line.story}:${line.sentence}`,
-  )
-  // Grouped by first word, so each word looks only at the lines that could start there.
-  const shared = Map.groupBy(
-    lines.filter((line) => !('story' in line)),
-    (line) => readFirstWord(line.text),
-  )
-  const result = stories.map((story) => ({
-    ...story,
-    sentences: story.sentences.map((sentence) => {
-      const key = `${story.id}:${sentence.index}`
-      const tokens = readTokens(story, sentence, language)
-      const byWord = new Map<number, TokenExtensions>()
-      for (const line of pinned.get(key) ?? []) {
+      TokenPoints.addValues(byWord, { token: line.token, span, values: line.values })
+    }
+    for (const [start, token] of tokens.entries()) {
+      for (const line of this.shared.get(token.text.toLocaleLowerCase()) ?? []) {
         const span = line.text.split(' ').length
-        const actual = tokens.slice(line.token, line.token + span).map(({ text }) => text)
-        if (actual.join(' ') !== line.text) {
-          throw new Error(
-            `Point for "${line.text}" in ${key} finds "${actual.join(' ')}" at word ${line.token}.`,
-          )
-        }
-        addValues(byWord, line.token, span, line.values)
-      }
-      pinned.delete(key)
-      for (const [start, token] of tokens.entries()) {
-        for (const line of shared.get(token.text.toLocaleLowerCase()) ?? []) {
-          if (isPhraseAt(tokens, start, line.text)) {
-            addValues(byWord, start, line.text.split(' ').length, line.values)
-          }
+        if (TokenPoints.isPhrase(tokens.slice(start, start + span), line.text)) {
+          TokenPoints.addValues(byWord, { token: start, span, values: line.values })
         }
       }
-      return writeExt(sentence, language, byWord)
-    }),
-  }))
-  const [missing] = pinned.keys()
-  if (missing) {
-    throw new Error(`Point for a missing sentence: ${missing}`)
-  }
-  return result
-}
-
-function writeExt(
-  sentence: AlignedSentence,
-  language: string,
-  byWord: Map<number, TokenExtensions>,
-): AlignedSentence {
-  if (byWord.size === 0) {
-    return sentence
-  }
-  if (language === ENGLISH.code) {
-    return { ...sentence, sourceExt: Object.fromEntries(byWord) }
-  }
-  const tokens = sentence.tokens.map((token, position) => {
-    const ext = byWord.get(position)
-    return ext ? { ...token, ext } : token
-  })
-  return { ...sentence, tokens }
-}
-
-/** Add the entries of `values` to the word at `token`, each once, covering `span` words. */
-function addValues(
-  byWord: Map<number, TokenExtensions>,
-  token: number,
-  span: number,
-  values: TokenExtensionValues,
-) {
-  const ext = byWord.get(token) ?? {}
-  for (const name of Object.keys(values)) {
-    if (isTokenExtensionName(name)) {
-      addEntries(ext, name, span, values)
     }
+    return byWord
   }
-  byWord.set(token, ext)
-}
 
-function addEntries<Name extends TokenExtensionName>(
-  ext: TokenExtensions,
-  name: Name,
-  span: number,
-  values: TokenExtensionValues,
-) {
-  const known = ext[name] ?? []
-  const seen = new Set(known.map((entry) => JSON.stringify(entry)))
-  const added = (values[name] ?? [])
-    .map((value) => ({ ...value, span }))
-    .filter((entry) => !seen.has(JSON.stringify(entry)))
-  ext[name] = [...known, ...added]
-}
+  private writeExt(sentence: AlignedSentence, byWord: WordExtensions): AlignedSentence {
+    if (byWord.size === 0) {
+      return sentence
+    }
+    if (this.language === ENGLISH.code) {
+      return { ...sentence, sourceExt: Object.fromEntries(byWord) }
+    }
+    const tokens = sentence.tokens.map((token, position) => {
+      const ext = byWord.get(position)
+      return ext ? { ...token, ext } : token
+    })
+    return { ...sentence, tokens }
+  }
 
-/** Check each extension of a line against its registry entry. */
-function readValues(
-  raw: Record<string, unknown[]>,
-  text: string,
-  lineNumber: number,
-): TokenExtensionValues {
-  const values: TokenExtensionValues = {}
-  for (const [name, entries] of Object.entries(raw)) {
-    if (!isTokenExtensionName(name)) {
-      throw new Error(`Point on line ${lineNumber} has an unknown extension "${name}".`)
+  /** Words typed for one side of a sentence, the same way the app splits them. */
+  private readTokens(story: Story, sentence: AlignedSentence): TargetWordToken[] {
+    if (this.language === ENGLISH.code) {
+      return englishTokenizer.tokenize(sentence.sourceText)
     }
-    const extension = TOKEN_EXTENSIONS[name]
-    const result = v.safeParse(v.array(extension.entry), entries)
-    if (!result.success) {
-      throw new Error(`Point on line ${lineNumber} has a "${name}" entry that is not valid.`)
+    return this.language === story.language ? sentence.tokens : []
+  }
+
+  /** Check each extension of a line against its registry entry. */
+  private static readValues(line: {
+    ext: Record<string, unknown[]>
+    text: string
+    number: number
+  }): TokenExtensionValues {
+    const values: TokenExtensionValues = {}
+    for (const [name, entries] of Object.entries(line.ext)) {
+      if (!isTokenExtensionName(name)) {
+        throw new Error(`Point on line ${line.number} has an unknown extension "${name}".`)
+      }
+      const extension = TOKEN_EXTENSIONS[name]
+      const result = v.safeParse(v.array(extension.entry), entries)
+      if (!result.success) {
+        throw new Error(
+          `Point on line ${line.number} has a "${name}" entry that is not valid.`,
+        )
+      }
+      for (const entry of result.output) {
+        const problem = extension.verify?.(entry, line.text)
+        if (problem) {
+          throw new Error(`Point on line ${line.number}: ${problem}`)
+        }
+      }
+      values[name] = result.output
     }
-    for (const entry of result.output) {
-      const problem = extension.verify?.(entry, text)
-      if (problem) {
-        throw new Error(`Point on line ${lineNumber}: ${problem}`)
+    return values
+  }
+
+  /** Add the entries of `values` to the word at `token`, each once, covering `span` words. */
+  private static addValues(
+    byWord: WordExtensions,
+    place: { token: number; span: number; values: TokenExtensionValues },
+  ) {
+    const ext = byWord.get(place.token) ?? {}
+    for (const name of Object.keys(place.values)) {
+      if (isTokenExtensionName(name)) {
+        TokenPoints.addEntries(ext, { name, span: place.span, values: place.values })
       }
     }
-    values[name] = result.output
+    byWord.set(place.token, ext)
   }
-  return values
-}
 
-/** Words typed for one side of a sentence, the same way the app splits them. */
-function readTokens(
-  story: Story,
-  sentence: AlignedSentence,
-  language: string,
-): TargetWordToken[] {
-  if (language === ENGLISH.code) {
-    return englishTokenizer.tokenize(sentence.sourceText)
+  private static addEntries<Name extends TokenExtensionName>(
+    ext: TokenExtensions,
+    added: { name: Name; span: number; values: TokenExtensionValues },
+  ) {
+    const known = ext[added.name] ?? []
+    const seen = new Set(known.map((entry) => JSON.stringify(entry)))
+    const entries = (added.values[added.name] ?? [])
+      .map((value) => ({ ...value, span: added.span }))
+      .filter((entry) => !seen.has(JSON.stringify(entry)))
+    ext[added.name] = [...known, ...entries]
   }
-  return language === story.language ? sentence.tokens : []
-}
 
-/** Whether the words appear at `start` in order, in any case, with no punctuation inside. */
-function isPhraseAt(tokens: TargetWordToken[], start: number, phrase: string): boolean {
-  const wanted = phrase.toLocaleLowerCase().split(' ')
-  const run = tokens.slice(start, start + wanted.length)
-  return (
-    run.length === wanted.length &&
-    run.every((token, offset) => token.text.toLocaleLowerCase() === wanted[offset]) &&
-    run.slice(0, -1).every((token) => !token.trailingPunct) &&
-    run.slice(1).every((token) => !token.leadingPunct)
-  )
+  /** Whether `run` spells the words, in any case, with no punctuation inside. */
+  private static isPhrase(run: TargetWordToken[], phrase: string): boolean {
+    const wanted = phrase.toLocaleLowerCase().split(' ')
+    return (
+      run.length === wanted.length &&
+      run.every((token, offset) => token.text.toLocaleLowerCase() === wanted[offset]) &&
+      run.slice(0, -1).every((token) => !token.trailingPunct) &&
+      run.slice(1).every((token) => !token.leadingPunct)
+    )
+  }
 }

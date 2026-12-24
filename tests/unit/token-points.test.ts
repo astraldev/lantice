@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { buildStory } from '~~/scripts/corpus/build-story'
-import { addPoints, parsePoints } from '~~/scripts/corpus/token-points'
+import { TokenPoints } from '~~/scripts/corpus/token-points'
 
 const story = buildStory({
   id: 'fr-story',
@@ -17,7 +17,7 @@ if (!story) {
 }
 
 function readPoints(jsonl: string) {
-  return addPoints([story], 'en', parsePoints(jsonl))[0]?.sentences[0]?.sourceExt
+  return TokenPoints.parse(jsonl, 'en').applyTo([story])[0]?.sentences[0]?.sourceExt
 }
 
 describe('token points', () => {
@@ -49,14 +49,17 @@ describe('token points', () => {
   })
 
   it('stops on an extension the registry does not know', () => {
-    expect(() => parsePoints('{"text":"like","ext":{"mood":[{"words":"love"}]}}')).toThrow(
-      'unknown extension "mood"',
-    )
+    expect(() =>
+      TokenPoints.parse('{"text":"like","ext":{"mood":[{"words":"love"}]}}', 'en'),
+    ).toThrow('unknown extension "mood"')
   })
 
   it('stops on an alternative that starts with the same word', () => {
     expect(() =>
-      parsePoints('{"text":"like it","ext":{"alternatives":[{"words":"like this"}]}}'),
+      TokenPoints.parse(
+        '{"text":"like it","ext":{"alternatives":[{"words":"like this"}]}}',
+        'en',
+      ),
     ).toThrow('starts with the same word')
   })
 })

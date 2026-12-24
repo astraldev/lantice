@@ -82,12 +82,10 @@ const progressPercent = computed(() => {
 })
 
 const canPause = computed(() => story.value !== null && !session.isCompleted)
-const toolsStyle = computed(() =>
-  keyboardInset.value > 0 ? { bottom: `calc(${keyboardInset.value}px + 0.75rem)` } : undefined,
-)
-/** On a phone the page fits the screen, and a keyboard that covers part of it makes it shorter. */
+const isKeyboardOpen = computed(() => keyboardInset.value > 0)
+/** A keyboard that covers part of the page makes the page shorter, so the words stay above it. */
 const pageStyle = computed(() =>
-  keyboardInset.value > 0 ? { height: `calc(100dvh - ${keyboardInset.value}px)` } : undefined,
+  isKeyboardOpen.value ? { height: `calc(100dvh - ${keyboardInset.value}px)` } : undefined,
 )
 
 const nextStoryPath = computed(() => {
@@ -147,7 +145,11 @@ usePageSeo({
 </script>
 
 <template>
-  <div class="flex flex-1 flex-col max-sm:h-dvh max-sm:flex-none" :style="pageStyle">
+  <div
+    class="flex flex-1 flex-col compact:h-dvh compact:flex-none"
+    :data-keyboard-open="isKeyboardOpen || undefined"
+    :style="pageStyle"
+  >
     <PracticeHeader
       :title="storyTitle"
       :level-label="levelLabel"
@@ -160,7 +162,7 @@ usePageSeo({
 
     <main
       id="main-content"
-      class="mx-auto flex min-h-0 w-full max-w-5xl flex-1 flex-col px-5 pt-4 pb-3 sm:px-8 sm:py-8"
+      class="mx-auto flex w-full max-w-5xl flex-1 flex-col px-5 py-8 sm:px-8 compact:min-h-0 compact:pt-4 compact:pb-3"
     >
       <section
         v-if="hasFailed"
@@ -192,7 +194,7 @@ usePageSeo({
 
       <template v-else>
         <div
-          class="flex min-h-0 flex-1 flex-col gap-3 sm:my-auto sm:flex-none sm:gap-8 sm:pb-8"
+          class="my-auto flex flex-col gap-8 pb-8 compact:my-0 compact:min-h-0 compact:flex-1 compact:justify-center compact:gap-3 compact:pb-0"
         >
           <PracticeSourceStoryPane
             :story="story"
@@ -215,8 +217,7 @@ usePageSeo({
 
         <div
           data-view="typing-tools"
-          class="z-10 mt-3 flex shrink-0 flex-col gap-2 panel border border-(--border-subtle) p-2 text-sm shadow-lg sm:sticky sm:bottom-3 sm:mt-0 sm:text-base"
-          :style="toolsStyle"
+          class="sticky bottom-3 z-10 flex shrink-0 flex-col gap-2 panel border border-(--border-subtle) p-2 text-sm shadow-lg sm:text-base compact:mt-3"
         >
           <PracticeAccentBar
             v-if="showsAccentBar"

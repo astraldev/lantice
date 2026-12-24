@@ -93,7 +93,7 @@ A shared line that matches nothing is not an error.
 
 ## Where the data goes
 
-- `addPoints` in `scripts/corpus/token-points.ts` writes a story language's extensions onto
+- `TokenPoints` in `scripts/corpus/token-points.ts` writes a story language's extensions onto
   `token.ext`. English words are split on the device and not stored, so English extensions go
   in `sentence.sourceExt`, keyed by word position.
 - `orientStory` in `shared/utils/orient-story.ts` puts `sourceExt` on the English words when

@@ -11,7 +11,7 @@ import type { CefrLevel, Story } from '../shared/types/corpus.ts'
 import { buildManifest, summarizeStory } from './corpus/build-manifest.ts'
 import { parseGlobalStorybookPair } from './corpus/global-storybooks.ts'
 import { MELOLINGUA_SOURCE, parseMeloLinguaStories } from './corpus/melo-lingua.ts'
-import { addPoints, parsePoints } from './corpus/token-points.ts'
+import { TokenPoints } from './corpus/token-points.ts'
 import { buildWordIndex } from './corpus/word-index.ts'
 
 /** One file per typed language, such as `en.jsonl`. */
@@ -93,8 +93,8 @@ async function loadPoints(stories: Story[]): Promise<Story[]> {
   const names = (await readdir(POINTS_FOLDER)).filter((name) => name.endsWith('.jsonl'))
   let result = stories
   for (const name of names.toSorted()) {
-    const lines = parsePoints(await readFile(join(POINTS_FOLDER, name), 'utf8'))
-    result = addPoints(result, basename(name, '.jsonl'), lines)
+    const jsonl = await readFile(join(POINTS_FOLDER, name), 'utf8')
+    result = TokenPoints.parse(jsonl, basename(name, '.jsonl')).applyTo(result)
   }
   return result
 }

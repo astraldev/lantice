@@ -18,7 +18,7 @@ const slotVariants = cva('inline-block h-0.5 translate-y-2.5 self-center rounded
   },
 })
 const tileVariants = cva(
-  'inline-flex min-h-10 items-center rounded-2xl border px-2.5 text-lg font-medium sm:min-h-12 sm:px-3 sm:text-xl',
+  'inline-flex min-h-12 items-center rounded-2xl border px-3 text-xl font-medium compact:min-h-10 compact:px-2.5 compact:text-lg',
   {
     variants: {
       state: {
@@ -108,7 +108,7 @@ function handlePick() {
       v-if="isActive"
       data-view="caret"
       :class="caretClass"
-      class="mx-0.5 h-6 w-0.5 rounded-full bg-(--accent) sm:h-7"
+      class="mx-0.5 h-7 w-0.5 rounded-full bg-(--accent) compact:h-6"
       aria-hidden="true"
     />
     <span v-if="showsSlot" data-view="word-length" :class="slotClass" aria-hidden="true" />

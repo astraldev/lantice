@@ -31,10 +31,12 @@ rules are in [`code-writing/references/css-and-html.md`](../code-writing/referen
   `stage` and `tile`, and discs `rounded-full`.
 - Sizes come from Tailwind's scale: `w-140`, not `w-[560px]`.
 - Only things that float above the page have a shadow, such as `SiteUpdateToast`.
-- On a phone the typing screen fits the screen and the page never scrolls, so the keyboard can't
-  push anything away. The header folds to a progress ring that opens the details, the story
-  scrolls in its own box, the words scroll in theirs, and the typing tools sit in a `panel` bar
-  at the bottom. On wider screens that bar is `sticky` at the bottom of the page.
+- The typing tools sit in a `panel` bar that is `sticky` at the bottom of the page.
+- On a phone with little height, such as one with its keyboard open, the typing screen fits the
+  screen and the page never scrolls, so the keyboard can't push anything away. The `compact`
+  variant in `main.css` holds these rules: the header folds to a progress ring that opens the
+  details, the picture and the previous sentence hide, and the story and the words scroll in
+  their own boxes. A tall phone looks as it always has.
 - Nothing on the typing screen jumps. Tiles that move or change size slide and resize, and a
   new tile appears in place without an animation of its own.
 - One layout grid: `app/layouts/default.vue` sets the width and padding, and
