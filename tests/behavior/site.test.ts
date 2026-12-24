@@ -59,6 +59,39 @@ test('finishing the phrase on the home page brings the next one', async ({ app }
   await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
 })
 
+test('the next phrase on the home page appears without its word boxes sliding', async ({
+  app,
+}) => {
+  const [first, second] = DEMO_PHRASES
+  await app.open('/')
+  await app.action('choose-language').selectOption('es')
+  await app.type(first?.translations.es ?? '')
+
+  // Watched until the next phrase is in, since a slide is short. A sliding box is taken out of
+  // the flow while it moves.
+  const sliding = await app.view('typing-demo').evaluate(
+    (element, watchMs) =>
+      new Promise<number>((resolve) => {
+        let most = 0
+        const started = performance.now()
+        const look = () => {
+          const slides = element.querySelectorAll('[data-layout-id][style*="absolute"]')
+          most = Math.max(most, slides.length)
+          if (performance.now() - started < watchMs) {
+            requestAnimationFrame(look)
+          } else {
+            resolve(most)
+          }
+        }
+        look()
+      }),
+    2500,
+  )
+
+  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+  expect(sliding).toBe(0)
+})
+
 test('links in the legal pages lead to the author, the licenses, and the app', async ({
   app,
 }) => {

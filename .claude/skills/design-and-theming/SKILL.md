@@ -41,6 +41,9 @@ rules are in [`code-writing/references/css-and-html.md`](../code-writing/referen
 - With little height, such as a phone with its keyboard open, everything fits the screen and the page
   never scrolls. The `compact` variant in `main.css` holds these rules.
 - Nothing jumps. Tiles slide and resize, and a new tile appears without an animation of its own.
+- On phones the page fits the screen and the footer hides only while a story is being typed. The
+  summary after it scrolls like any page.
+- Every control in the tools bar is a `raised` button, an icon one too.
 
 ## Text sizes
 
@@ -107,6 +110,9 @@ most two accents.
 
 The picture that shows when a page is shared as a link is `app/components/OgImage/Page.takumi.vue`.
 It follows the red share theme, and the build draws one for each page that calls `usePageSeo`.
+
+A card's `color-scheme` is `only light` or `only dark`, so Chrome's dark theme for sites does not
+darken a light card on a dark page.
 
 ## Before handing back
 

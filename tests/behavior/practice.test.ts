@@ -7,6 +7,8 @@ import { expect, test } from '../support/behavior-test'
 
 /** A narrow phone with its keyboard open. */
 const PHONE_WITH_KEYBOARD = { width: 350, height: 410 }
+/** An iPhone 11 Pro with Safari's bars showing, the shortest phone screen without a keyboard. */
+const SHORT_PHONE = { width: 375, height: 635 }
 
 interface StoryLevel {
   language: LanguageCode
@@ -292,4 +294,46 @@ test('the story stays in view while typing a word far down a long sentence', asy
 
   await expect.poll(() => isTopShown(app.view('read-sentence'))).toBe(true)
   await expect.poll(() => isTopShown(app.words('active'))).toBe(true)
+})
+
+test('a long sentence shows only the words around the one being typed', async ({ app }) => {
+  const story = await startLongestStory(app, { language: 'no', level: 'B2' })
+  expect(listWords(story, 0).length).toBeGreaterThan(10)
+
+  await app.action('skip-word').click()
+  await app.action('skip-word').click()
+
+  await expect(app.view('word')).toHaveCount(4)
+  await expect(app.view('words-left')).toBeVisible()
+})
+
+test('the footer is out of the way while typing on a phone, and back after', async ({
+  app,
+}) => {
+  await app.page.setViewportSize(SHORT_PHONE)
+  const story = await app.startStory('fr', 'A0')
+
+  await expect(app.view('site-footer')).toBeHidden()
+  for (const _ of listAllWords(story)) {
+    await app.action('type-word').press('Tab')
+  }
+
+  await expect(app.view('site-footer')).toBeVisible()
+})
+
+test('a finished story on a short phone is not drawn under the footer', async ({ app }) => {
+  await app.page.setViewportSize(SHORT_PHONE)
+  const story = await app.startStory('fr', 'A0')
+  for (const _ of listAllWords(story)) {
+    await app.action('type-word').press('Tab')
+  }
+  await expect(app.view('story-summary')).toBeVisible()
+
+  const summaryBottom = await app
+    .view('story-summary')
+    .evaluate((element) => element.getBoundingClientRect().bottom)
+  const footerTop = await app
+    .view('site-footer')
+    .evaluate((element) => element.getBoundingClientRect().top)
+  expect(footerTop).toBeGreaterThanOrEqual(summaryBottom)
 })

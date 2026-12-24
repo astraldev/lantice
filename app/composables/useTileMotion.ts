@@ -28,12 +28,14 @@ export function useTileMotion(options: TileMotionOptions) {
   })
 
   const sentenceIndex = computed(() => options.session().sentenceIndex)
+  const sentence = computed(() => options.session().activeSentence)
   const wordIndex = computed(() => options.session().wordIndex)
   const activeTokens = computed(() => options.session().activeTokens)
   const alternativeSpelling = computed(() => {
     const { activeSpelling } = options.session()
     const storySpelling = activeTokens.value[wordIndex.value]?.text
-    return activeSpelling === storySpelling ? undefined : activeSpelling
+    // A finished sentence has no word being typed, so nothing to resize.
+    return !activeSpelling || activeSpelling === storySpelling ? undefined : activeSpelling
   })
 
   async function revealActiveTile() {
@@ -64,8 +66,9 @@ export function useTileMotion(options: TileMotionOptions) {
   }
 
   watch([sentenceIndex, wordIndex], revealActiveTile)
-  watch([sentenceIndex, activeTokens, alternativeSpelling], ([sentence], [previous]) => {
-    if (sentence === previous) {
+  // A new sentence brings new boxes, even where its position is the same, as in the home page demo.
+  watch([sentence, activeTokens, alternativeSpelling], ([current], [previous]) => {
+    if (current === previous) {
       return morphTiles()
     }
   })

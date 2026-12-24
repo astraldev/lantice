@@ -13,6 +13,7 @@ import {
 import { computed, useTemplateRef } from 'vue'
 
 import { useAnimatedHeight } from '~/composables/useAnimatedHeight'
+import { useCloseWatcher } from '~/composables/useCloseWatcher'
 
 defineOptions({ inheritAttrs: false })
 
@@ -35,6 +36,7 @@ const props = withDefaults(defineProps<DialogProps>(), {
 })
 
 useAnimatedHeight(useTemplateRef('content'))
+useCloseWatcher(isOpen)
 
 const panelClass = computed(() =>
   cn(
