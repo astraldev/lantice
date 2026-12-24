@@ -1,16 +1,15 @@
 <script setup lang="ts">
 import { useConfirmDialog } from '@vueuse/core'
 import { renderSVG } from 'uqr'
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, ref, shallowRef } from 'vue'
 
 import { useDeviceLink } from '~/composables/useDeviceLink'
 import { useAccountStore } from '~/stores/profile/account'
+import { usePairedDevicesStore } from '~/stores/profile/paired-devices'
+import { PairingCode } from '~/utils/sync/pairing-code'
 
 type SendStep = 'waiting' | 'asking' | 'sending' | 'done'
 
-// Leaves out 0, O, 1 and I, which are easy to misread. 32 characters keep the random pick even.
-const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
-const CODE_LENGTH = 8
 const BACKUP_FILE_NAME = 'practice-language-backup.json'
 
 const emit = defineEmits<{
@@ -19,36 +18,34 @@ const emit = defineEmits<{
 
 const { origin } = useRequestURL()
 const accountStore = useAccountStore()
+const pairedDevices = usePairedDevicesStore()
 const { errorText, run } = useDeviceLink()
+const secret = pairedDevices.offerSecret()
 const { reveal, confirm, cancel } = useConfirmDialog()
 
 const step = ref<SendStep>('waiting')
-const code = ref('')
-const qrCode = computed(() => renderSVG(`${origin}/settings#sync=${code.value}`))
-const spacedCode = computed(() => code.value.replace(/^.{4}/, '$& '))
+const code = shallowRef(PairingCode.createRandom())
+const qrCode = computed(() => renderSVG(origin + code.value.path))
 
-function createCode(): string {
-  const picks = crypto.getRandomValues(new Uint8Array(CODE_LENGTH))
-  return Array.from(picks, (pick) => CODE_ALPHABET[pick % CODE_ALPHABET.length]).join('')
-}
-
-async function answerRequest(): Promise<string | null> {
+async function answerRequest() {
   step.value = 'asking'
   const { isCanceled } = await reveal()
   if (isCanceled) {
     return null
   }
   step.value = 'sending'
-  return accountStore.exportProfile()
+  return accountStore.exportProfile({ syncSecret: secret })
 }
 
 async function start() {
-  code.value = createCode()
+  const pairingCode = PairingCode.createRandom()
+  code.value = pairingCode
   step.value = 'waiting'
   const isSent = await run((link, signal) =>
-    link.share({ code: code.value, signal, onRequest: answerRequest }),
+    link.share({ code: pairingCode.value, signal, onRequest: answerRequest }),
   )
   if (isSent) {
+    pairedDevices.remember(secret)
     step.value = 'done'
   }
 }
@@ -63,17 +60,15 @@ async function downloadBackup() {
   URL.revokeObjectURL(url)
 }
 
-function finish() {
-  emit('finished')
-}
-
 onMounted(start)
 </script>
 
 <template>
   <SyncStatus v-if="errorText" icon="lucide:unplug" :text="errorText">
-    <UiButton button-class="mr-auto" @click="downloadBackup">Save a backup file</UiButton>
-    <UiButton variant="primary" @click="start">Try again</UiButton>
+    <UiButton data-action="save-backup" button-class="mr-auto" @click="downloadBackup"
+      >Save a backup file</UiButton
+    >
+    <UiButton data-action="retry-sync" variant="primary" @click="start">Try again</UiButton>
   </SyncStatus>
 
   <div v-else-if="step === 'waiting'" class="flex animate-appear flex-col gap-8">
@@ -87,12 +82,14 @@ onMounted(start)
         <p class="max-w-[30ch] text-(--ink-secondary)">
           Scan the code, or choose Receive on the other device and type:
         </p>
-        <p class="min-h-10 font-mono text-3xl tracking-wider">{{ spacedCode }}</p>
+        <p data-view="pairing-code" class="min-h-10 font-mono text-3xl tracking-wider">
+          {{ code.spaced }}
+        </p>
       </div>
     </div>
     <footer class="flex flex-wrap items-center justify-between gap-3">
       <p class="text-sm text-(--ink-secondary)" role="status">Waiting for the other device…</p>
-      <UiButton @click="downloadBackup">Save a backup file</UiButton>
+      <UiButton data-action="save-backup" @click="downloadBackup">Save a backup file</UiButton>
     </footer>
   </div>
 
@@ -101,13 +98,21 @@ onMounted(start)
     icon="lucide:smartphone"
     text="The other device is asking for a copy of your progress."
   >
-    <UiButton button-class="mr-auto" @click="cancel">Don’t send</UiButton>
-    <UiButton variant="primary" @click="confirm">Send</UiButton>
+    <UiButton data-action="refuse-send" button-class="mr-auto" @click="cancel"
+      >Don’t send</UiButton
+    >
+    <UiButton data-action="confirm-send" variant="primary" @click="confirm">Send</UiButton>
   </SyncStatus>
 
   <SyncStatus v-else-if="step === 'sending'" icon="lucide:arrow-up" text="Sending…" />
 
-  <SyncStatus v-else icon="lucide:check" text="Sent. Your progress is on both devices.">
-    <UiButton variant="primary" @click="finish">Done</UiButton>
+  <SyncStatus
+    v-else
+    icon="lucide:check"
+    text="Done. These devices now keep each other up to date."
+  >
+    <UiButton data-action="finish-sync" variant="primary" @click="emit('finished')"
+      >Done</UiButton
+    >
   </SyncStatus>
 </template>

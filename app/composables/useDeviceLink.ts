@@ -1,5 +1,6 @@
 import { onScopeDispose, ref } from 'vue'
 
+import { useDeviceLinkLoader } from '~/composables/useDeviceLinkLoader'
 import { DeviceLinkError } from '~/utils/sync/device-link'
 import type { DeviceLink, DeviceLinkFailure } from '~/utils/sync/device-link'
 
@@ -15,8 +16,7 @@ const FAILURE_TEXTS: Record<DeviceLinkFailure, string> = {
 /** Run one copy at a time between this device and another, ending it when the screen closes. */
 export function useDeviceLink() {
   const errorText = ref('')
-  const { relayUrl } = useRuntimeConfig().public
-  const origin = useRequestURL().origin
+  const loadLink = useDeviceLinkLoader()
   let controller = new AbortController()
 
   /** Returns whether the copy finished. A cancelled copy leaves no error. */
@@ -27,12 +27,7 @@ export function useDeviceLink() {
     controller = new AbortController()
     const { signal } = controller
     try {
-      // The only place that names the package behind the link.
-      const { TrysteroLink } = await import('~/utils/sync/trystero-link')
-      const link = new TrysteroLink({
-        relayUrl: relayUrl || `${origin.replace(/^http/, 'ws')}/_ws`,
-      })
-      await copy(link, signal)
+      await copy(await loadLink(), signal)
       return true
     } catch (error) {
       if (signal.aborted) {

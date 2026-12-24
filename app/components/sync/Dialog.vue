@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, shallowRef } from 'vue'
 
+import { PairingCode } from '~/utils/sync/pairing-code'
+
 type SyncView = 'choose' | 'send' | 'receive'
 
 const TITLES: Record<SyncView, string> = {
@@ -8,7 +10,13 @@ const TITLES: Record<SyncView, string> = {
   send: 'Send progress',
   receive: 'Receive progress',
 }
-const LINK_PREFIX = '#sync='
+
+export interface DialogProps {
+  /** Text of the button that opens the dialog. */
+  label: string
+}
+
+defineProps<DialogProps>()
 
 const route = useRoute()
 
@@ -33,10 +41,11 @@ function close() {
 
 // The QR code links here, so the scanning device lands on its own step.
 onMounted(() => {
-  if (!route.hash.startsWith(LINK_PREFIX)) {
+  const code = PairingCode.fromHash(route.hash)
+  if (!code) {
     return
   }
-  linkedCode.value = route.hash.slice(LINK_PREFIX.length)
+  linkedCode.value = code.value
   show('receive')
   isOpen.value = true
 })
@@ -51,14 +60,15 @@ onMounted(() => {
     content-class="max-w-2xl"
   >
     <template #trigger>
-      <UiButton @click="reset">
+      <UiButton data-action="open-sync" @click="reset">
         <Icon name="lucide:refresh-cw" class="size-4" aria-hidden="true" />
-        <span>Sync devices</span>
+        <span>{{ label }}</span>
       </UiButton>
     </template>
     <template #back>
       <UiButton
         v-if="view !== 'choose'"
+        data-action="sync-back"
         variant="ghost"
         button-class="-mt-2 -ml-3"
         @click="reset"
@@ -69,7 +79,7 @@ onMounted(() => {
     </template>
 
     <div v-if="view === 'choose'" class="grid gap-4 sm:grid-cols-2">
-      <UiChoiceCard layout="stacked" @click="show('send')">
+      <UiChoiceCard data-action="send-progress" layout="stacked" @click="show('send')">
         <UiDisc><Icon name="lucide:arrow-up-from-line" class="size-7" /></UiDisc>
         <span class="flex flex-col gap-1">
           <span class="text-xl font-semibold tracking-tight">Send</span>
@@ -78,7 +88,7 @@ onMounted(() => {
           </span>
         </span>
       </UiChoiceCard>
-      <UiChoiceCard layout="stacked" @click="show('receive')">
+      <UiChoiceCard data-action="receive-progress" layout="stacked" @click="show('receive')">
         <UiDisc><Icon name="lucide:arrow-down-to-line" class="size-7" /></UiDisc>
         <span class="flex flex-col gap-1">
           <span class="text-xl font-semibold tracking-tight">Receive</span>

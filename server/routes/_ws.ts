@@ -17,8 +17,8 @@ const Message = v.pipe(
 )
 
 /**
- * Introduces two devices to each other for `~/utils/sync/trystero-link`. It passes on encrypted
- * connection details and stores nothing. Progress itself never comes through here.
+ * Passes each message on to everyone who follows its topic. It cannot read the messages, which are
+ * encrypted, and stores nothing.
  */
 export default defineWebSocketHandler({
   message(peer, frame) {

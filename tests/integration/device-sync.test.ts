@@ -1,5 +1,4 @@
 import { createServer } from 'node:http'
-import type { AddressInfo } from 'node:net'
 
 import type { Hooks } from 'crossws'
 import nodeAdapter from 'crossws/adapters/node'
@@ -15,6 +14,8 @@ const frames: string[] = []
 let relayUrl = ''
 
 beforeAll(async () => {
+  // Node has no WebRTC, so a real implementation stands in for the browser's.
+  vi.stubGlobal('RTCPeerConnection', RTCPeerConnection)
   // Nitro provides this helper globally, so the relay under test is the one the app ships.
   vi.stubGlobal('defineWebSocketHandler', (hooks: Partial<Hooks>) => hooks)
   const { default: hooks } = await import('~~/server/routes/_ws')
@@ -31,11 +32,15 @@ beforeAll(async () => {
   await new Promise<void>((resolve) => {
     server.listen(0, '127.0.0.1', resolve)
   })
-  const { port } = server.address() as AddressInfo
-  relayUrl = `ws://127.0.0.1:${port}`
+  const address = server.address()
+  if (typeof address !== 'object' || !address) {
+    throw new Error('The relay did not start')
+  }
+  relayUrl = `ws://127.0.0.1:${address.port}`
 })
 
 afterAll(() => {
+  vi.unstubAllGlobals()
   server.closeAllConnections()
   server.close()
 })
@@ -44,11 +49,10 @@ describeDeviceLink('copying progress between two devices', {
   async createDevice() {
     // A fresh copy of the package has its own peer id, like a second browser.
     vi.resetModules()
-    const { TrysteroLink } = await import('~/utils/sync/trystero-link')
-    return new TrysteroLink({
+    const { PeerLink } = await import('~/utils/sync/peer-link/peer-link')
+    return new PeerLink({
       relayUrl,
       searchTimeoutMs: SEARCH_TIMEOUT_MS,
-      rtcPolyfill: RTCPeerConnection as never,
     })
   },
   readRelayedText: () => frames.join('\n'),
