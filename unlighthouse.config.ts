@@ -1,6 +1,5 @@
 import { defineUnlighthouseConfig } from 'unlighthouse/config'
 
-// `SHARD=1/2` checks half of the pages, like `--shard` in Playwright.
 const [shard, shards] = (process.env.SHARD ?? '1/1').split('/').map(Number)
 
 export default defineUnlighthouseConfig({

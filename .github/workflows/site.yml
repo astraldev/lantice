@@ -58,7 +58,6 @@ jobs:
           include-hidden-files: true
           retention-days: 1
 
-  # A release that ends in `hotfix` skips this job and the next one.
   behavior:
     needs: build
     if: ${{ !endsWith(github.event.head_commit.message, 'hotfix') }}
@@ -105,7 +104,7 @@ jobs:
 
   deploy:
     needs: [code, build, behavior, lighthouse]
-    # Runs when a hotfix skipped the slow checks, but never when a check failed.
+    # Without `!failure()`, a hotfix that skips the slow checks would skip this too.
     if: ${{ !failure() && !cancelled() && needs.build.outputs.outdated && github.ref == 'refs/heads/main' && vars.SITE_URL }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
