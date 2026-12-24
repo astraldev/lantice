@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { parseGlobalStorybookPair } from '~~/scripts/corpus/global-storybooks'
+import { parseGlobalStorybookPair } from '~~/scripts/corpus/sources/global-storybooks'
 
 const book = {
+  dataset: 'Test books',
   storyNumber: '0001',
   language: 'ar',
   folderUrl: 'https://github.com/global-asp/global-asp/tree/master/ar',

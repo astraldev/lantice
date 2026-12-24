@@ -1,7 +1,16 @@
-import type { CefrLevel, Story } from '../../shared/types/corpus.ts'
-import { buildStory } from './build-story.ts'
+import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+
+import { downloadTemplate } from 'giget'
+
+import type { CefrLevel, Story } from '../../../shared/types/corpus.ts'
+import { buildStory } from '../build-story.ts'
+import type { CorpusSource, SourceSettings } from '../corpus-source.ts'
 
 interface GlobalStorybookPairOptions {
+  /** Collection name shown in credits. */
+  dataset: string
   /** Four-digit story number, such as `0001`. */
   storyNumber: string
   /** ISO 639-1 language code. */
@@ -14,14 +23,92 @@ interface GlobalStorybookPairOptions {
   englishMarkdown: string
 }
 
-/** Collection name shown in credits. */
-export const STORYBOOKS_DATASET = 'Global Storybooks (African Storybook Project)'
-/** Repository that holds most translations. */
-export const STORYBOOKS_URL = 'https://github.com/global-asp/global-asp'
+interface LoadTranslationOptions {
+  /** Folder that holds the downloaded repositories. */
+  root: string
+  /** Where the books of one language are. */
+  translation: SourceSettings['globalStorybooks']['translations'][number]
+  /** English Markdown by story number. */
+  englishBooks: Map<string, string>
+}
 
 /** Longest page of a starter story, in English words. */
 const STARTER_PAGE_WORDS = 8
 const LICENSE_PATTERN = /^CC-BY(?:-NC)?(?:-[34]\.0)?$/
+
+/** Picture books that come as one Markdown file for each language, in several repositories. */
+export class GlobalStorybooks implements CorpusSource {
+  readonly settings: SourceSettings['globalStorybooks']
+
+  constructor(settings: SourceSettings['globalStorybooks']) {
+    this.settings = settings
+  }
+
+  async load(): Promise<Story[]> {
+    const root = await mkdtemp(join(tmpdir(), 'lantice-'))
+    try {
+      await this.download(root)
+      const { english, translations } = this.settings
+      const englishBooks = await readBooks(join(root, english.repository, english.folder))
+      const stories: Story[] = []
+      for (const translation of translations) {
+        stories.push(...(await this.loadTranslation({ root, translation, englishBooks })))
+      }
+      return stories
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  }
+
+  private async download(root: string): Promise<void> {
+    const { owner, english, translations } = this.settings
+    const repositories = new Set([english, ...translations].map((entry) => entry.repository))
+    await Promise.all(
+      [...repositories].map((name) =>
+        downloadTemplate(`github:${owner}/${name}#master`, { dir: join(root, name) }),
+      ),
+    )
+  }
+
+  private async loadTranslation(options: LoadTranslationOptions): Promise<Story[]> {
+    const { root, translation, englishBooks } = options
+    const { language, repository, folder, levels } = translation
+    const stories: Story[] = []
+    for (const [storyNumber, targetMarkdown] of await readBooks(
+      join(root, repository, folder),
+    )) {
+      const englishMarkdown = englishBooks.get(storyNumber)
+      if (!englishMarkdown) {
+        continue
+      }
+      const story = parseGlobalStorybookPair({
+        dataset: this.settings.dataset,
+        storyNumber,
+        language,
+        folderUrl: `https://github.com/${this.settings.owner}/${repository}/tree/master/${folder}`,
+        targetMarkdown,
+        englishMarkdown,
+      })
+      if (story && (!levels || levels.includes(story.level))) {
+        stories.push(story)
+      }
+    }
+    return stories
+  }
+}
+
+/** Markdown of each book by its number. A few have two translations, and the first one is kept. */
+async function readBooks(folder: string): Promise<Map<string, string>> {
+  const books = new Map<string, string>()
+  const names = (await readdir(folder)).filter((name) => /^\d{4}_.*\.md$/.test(name))
+  for (const name of names.toSorted()) {
+    const storyNumber = name.slice(0, 4)
+    if (!books.has(storyNumber)) {
+      books.set(storyNumber, await readFile(join(folder, name), 'utf8'))
+    }
+  }
+  return books
+}
 
 /** Pair a Global Storybooks translation with its English original, page by page. */
 export function parseGlobalStorybookPair(options: GlobalStorybookPairOptions): Story | null {
@@ -54,7 +141,7 @@ export function parseGlobalStorybookPair(options: GlobalStorybookPairOptions): S
     sourceTitle,
     summary: '',
     source: {
-      dataset: STORYBOOKS_DATASET,
+      dataset: options.dataset,
       license: readLicense(target.at(-1) ?? '', id),
       attributionUrl: folderUrl,
     },

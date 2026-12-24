@@ -6,11 +6,16 @@ import type {
   StoryListItem,
   StorySource,
 } from '../../shared/types/corpus.ts'
-import { STORYBOOKS_DATASET, STORYBOOKS_URL } from './global-storybooks.ts'
-import { MELOLINGUA_SOURCE } from './melo-lingua.ts'
+import type { CorpusSource } from './corpus-source.ts'
 
 /** Count stories per language and level, and list the collections to credit. */
-export function buildManifest(stories: Story[]): CorpusManifest {
+export function buildManifest(
+  stories: Story[],
+  corpusSources: CorpusSource[],
+): CorpusManifest {
+  const collectionUrls = new Map(
+    corpusSources.map(({ settings }) => [settings.dataset, settings.attributionUrl]),
+  )
   const sources = new Map<string, StorySource>()
   const languages: CorpusLanguage[] = []
 
@@ -27,10 +32,7 @@ export function buildManifest(stories: Story[]): CorpusManifest {
     for (const { source } of own) {
       sources.set(`${source.dataset}:${source.license}`, {
         ...source,
-        attributionUrl:
-          source.dataset === STORYBOOKS_DATASET
-            ? STORYBOOKS_URL
-            : MELOLINGUA_SOURCE.attributionUrl,
+        attributionUrl: collectionUrls.get(source.dataset) ?? source.attributionUrl,
       })
     }
   }

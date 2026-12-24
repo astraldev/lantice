@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { parseMeloLinguaStories } from '~~/scripts/corpus/melo-lingua'
+import { MeloLingua } from '~~/scripts/corpus/sources/melo-lingua'
 
 const rawStory = {
   id: 'fr-test-story',
@@ -14,20 +14,26 @@ const rawStory = {
   license: 'CC BY-NC 4.0',
 }
 
-describe('parseMeloLinguaStories', () => {
+const source = new MeloLingua({
+  dataset: 'Test stories',
+  attributionUrl: 'https://example.com/stories',
+  downloadUrl: 'https://example.com/stories.json',
+})
+
+describe('MeloLingua', () => {
   it('attaches word meanings and a standard license name', () => {
-    const [story] = parseMeloLinguaStories([rawStory])
+    const [story] = source.parse([rawStory])
     expect(story?.source.license).toBe('CC-BY-NC-4.0')
     expect(story?.sentences[0]?.tokens[2]).toMatchObject({ text: 'matin', gloss: 'morning' })
   })
 
   it('leaves out languages the app does not offer', () => {
     const italianStory = { ...rawStory, id: 'it-story', language: { code: 'it' } }
-    expect(parseMeloLinguaStories([italianStory])).toEqual([])
+    expect(source.parse([italianStory])).toEqual([])
   })
 
   it('rejects a story without an open license', () => {
     const closedStory = { ...rawStory, license: 'All Rights Reserved' }
-    expect(() => parseMeloLinguaStories([closedStory])).toThrow(/unsupported license/i)
+    expect(() => source.parse([closedStory])).toThrow(/unsupported license/i)
   })
 })

@@ -1,0 +1,54 @@
+{
+  "sources": {
+    "meloLingua": {
+      "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
+      "attributionUrl": "https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories",
+      "downloadUrl": "https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories/resolve/main/stories.json"
+    },
+    "globalStorybooks": {
+      "dataset": "Global Storybooks (African Storybook Project)",
+      "attributionUrl": "https://github.com/global-asp/global-asp",
+      "owner": "global-asp",
+      "english": {
+        "repository": "asp-source",
+        "folder": "en"
+      },
+      "translations": [
+        {
+          "language": "ja",
+          "repository": "global-asp",
+          "folder": "ja"
+        },
+        {
+          "language": "no",
+          "repository": "global-asp",
+          "folder": "nb"
+        },
+        {
+          "language": "ar",
+          "repository": "global-asp",
+          "folder": "ar"
+        },
+        {
+          "language": "es",
+          "repository": "global-asp",
+          "folder": "es",
+          "levels": ["A0", "A1"]
+        },
+        {
+          "language": "de",
+          "repository": "global-asp",
+          "folder": "de",
+          "levels": ["A0", "A1"]
+        },
+        {
+          "language": "fr",
+          "repository": "sbc-source",
+          "folder": "fr",
+          "levels": ["A0", "A1"]
+        }
+      ]
+    }
+  },
+  "poorTranslations": []
+}
