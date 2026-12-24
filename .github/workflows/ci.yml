@@ -62,6 +62,7 @@ jobs:
       - run: pnpm build
         env:
           NUXT_SITE_URL: ${{ vars.SITE_URL || 'http://localhost:3000' }}
+          NUXT_PUBLIC_COMMIT: ${{ github.sha }}
       - run: pnpm measure:cpu
       # Both use the Chrome that comes with the runner.
       - run: pnpm test:behavior

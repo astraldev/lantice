@@ -1,6 +1,8 @@
 import tailwindcss from '@tailwindcss/vite'
-import { minutesToMilliseconds, secondsToMilliseconds } from 'date-fns'
+import { format, minutesToMilliseconds, secondsToMilliseconds } from 'date-fns'
 import { secondsInWeek, secondsInYear } from 'date-fns/constants'
+
+import { version } from './package.json'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -64,8 +66,12 @@ export default defineNuxtConfig({
       maxTopicsPerPeer: 16,
     },
     public: {
-      /** WebSocket relay for device sync. Empty uses this server, which needs a host with WebSockets. */
+      /** WebSocket relay for device sync. */
       relayUrl: '',
+      version,
+      builtOn: format(new Date(), 'd MMM yyyy'),
+      /** GitHub sets it with `NUXT_PUBLIC_COMMIT` */
+      commit: '',
     },
   },
 
