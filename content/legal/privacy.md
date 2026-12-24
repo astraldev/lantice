@@ -1,45 +1,58 @@
 ---
 title: Privacy Policy
-description: How Lantice keeps your data on your own device.
+description: What Lantice saves in your browser, and what leaves it.
 updated: December 2026
 ---
 
 ## Overview
 
-Lantice is a local-first web application built by [@astraldev](https://github.com/astraldev). You do not need an email address, password, or remote account to use any feature.
+Lantice is made by [@astraldev](https://github.com/astraldev). You never have to tell it who you are, because everything works without an account, an email address, or a password.
 
-We do not run analytics trackers, advertising pixels, behavioral profiling scripts, or a server-side user database.
+That is possible because your progress is saved in your own browser instead of on our server. We have no list of the people who use Lantice, and since there are no analytics or ads either, nobody follows what you do here.
 
-## Data stored on your device
+Some things do have to leave your browser, such as a word you look up. The rest of this page explains what those are, who receives them, and how you can erase what is saved.
 
-Your local profile name, the place and age group you may choose to add, target language, CEFR level, practice preferences, story progress, and skipped vocabulary words are saved inside your browser using IndexedDB (database name: `language-practice-db`).
+## What your browser saves
 
-Your color theme and effects preferences are stored locally by your browser so they persist across reloads. None of this local data is uploaded automatically.
+As you practice, your browser keeps a small database called `language-practice-db`, so that you can close the page and continue later. It holds:
 
-## Device-to-device transfer
+- Your name, where you practice, and your age group, if you chose to fill them in
+- Your typing preferences
+- Your progress in each story
+- The words you skipped
 
-When you sync two of your own devices, they connect directly to each other and your progress travels between them encrypted. It never passes through our server.
+Your browser also remembers your language, level, color theme, and effects setting, so the site looks the way you left it. If you sync your devices, it keeps a secret that lets them recognize each other.
 
-After that, the two devices keep a shared secret and connect again on their own whenever both have the app open. Choose "Stop syncing" in [Settings](/settings) to end this on a device.
+None of this is sent to our server.
 
-Our server only introduces the two devices. It passes on encrypted connection details, cannot read them, and stores nothing.
+## Syncing your devices
 
-To find a route between the devices, your browser asks public address servers run by [Google](https://policies.google.com/privacy) and [Cloudflare](https://www.cloudflare.com/privacypolicy/). They see your IP address, but not your code or your progress.
+If you use more than one device, you can connect them so that your progress is the same on each. They send it directly to each other, and it is encrypted on the way, so our server never receives it.
 
-## Third-party assets and hosting
+Our server does have one part in this, which is to introduce the devices to each other. It passes on their connection details, which are encrypted as well, and it does not store them.
 
-Static pages, story bundles, and fonts are delivered by our web host and Google Fonts (for the [Geom](https://fonts.google.com/specimen/Geom) typeface). Standard HTTP server logs on those infrastructure providers may record your IP address, user agent, and requested URL for routine delivery and abuse prevention.
+The devices also need to find a route to each other across the internet. For that, your browser contacts servers run by [Google](https://policies.google.com/privacy) and [Cloudflare](https://www.cloudflare.com/privacypolicy/), which see your IP address but not your pairing code or your progress.
 
-Story datasets are bundled as static files and never send your typed translations to third-party language APIs.
+Once two devices are connected, they keep the shared secret and connect again whenever both have the app open. If you no longer want that, open [Settings](/settings) on the device and select "Stop syncing".
 
-When you look up a word in the [dictionary](/dictionary), our server requests that word from the [Free Dictionary API](https://freedictionaryapi.com), which serves [Wiktionary](https://en.wiktionary.org), and keeps the public answer for up to a week. Our web host and your browser may keep a copy for another week. The API does not receive your IP address, profile, or progress.
+## Looking up a word
+
+Word meanings are not stored on your device, so looking one up sends the word to our server. Our server then asks the [Free Dictionary API](https://freedictionaryapi.com), which receives the word but not your IP address or anything from your profile.
+
+Because many people look up the same words, our server keeps each answer for up to a week, without a record of who asked. Our web host and your browser may keep a copy for another week.
+
+To stop one visitor from overloading the dictionary, our server also counts how many words each IP address looks up in a minute. It keeps that count in memory only, so your address is gone when the server restarts.
+
+## Web hosting
+
+Like any website, Lantice needs a company to deliver its pages to you. That company is [Cloudflare](https://www.cloudflare.com/privacypolicy/), and its logs may record your IP address, your browser, and the pages you open. The stories and fonts come from the same place, so opening a story does not contact anyone else.
 
 ## Deleting your data
 
-You control your data directly on your device. Open [Settings](/settings) and select "Delete profile" to erase your account, session history, and skipped words from IndexedDB immediately.
+Since your data is on your device, you can erase it yourself, without asking us. Open [Settings](/settings) and select "Delete profile", which removes your details, your progress, and your skipped words. If you sync devices, do this on each one, because every device has its own copy.
 
-You can also clear site data for this domain at any time through your browser settings.
+Your language and theme stay after that, since they are settings of the site and not part of your profile. To erase those as well, clear the data for this site in your browser settings.
 
-## Changes and contact
+## Changes and questions
 
-If this privacy policy changes, the updated date at the top of this page reflects the latest revision. Questions or privacy requests can be opened on [GitHub](https://github.com/astraldev).
+If Lantice starts to handle your data differently, this page will change with it, and so will the date under its title. If something here is unclear, you can ask about it on [GitHub](https://github.com/astraldev).
