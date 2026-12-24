@@ -171,6 +171,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     currentInput,
     skippedKeys,
     skippedWords,
+    activeSentence,
     correctChars,
     totalTypedChars,
     activeTokens,

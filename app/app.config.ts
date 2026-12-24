@@ -5,7 +5,7 @@ export default defineAppConfig({
   },
   typing: {
     /** Words shown around the active one. */
-    wordWindow: { before: 3, after: 6 },
+    wordWindow: { before: 1, after: 2 },
     /** Slide and resize of word boxes when an alternative splits or joins them. */
     tileMorph: { durationMs: 220, ease: 'out(4)' },
   },

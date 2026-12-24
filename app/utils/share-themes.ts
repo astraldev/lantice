@@ -61,7 +61,8 @@ export function createShareThemeStyle(theme: ShareTheme) {
   const image = theme.image ? `url('/share/backgrounds/${theme.image}') center / cover` : ''
 
   return {
-    colorScheme: theme.scheme,
+    // `only` keeps Chrome's dark theme for sites from darkening a light card on a dark page.
+    colorScheme: `only ${theme.scheme}`,
     background: `${image} ${theme.background}`,
     color: theme.text,
     '--share-accent': theme.accent,

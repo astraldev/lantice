@@ -83,8 +83,10 @@ const progressPercent = computed(() => {
 })
 
 const canPause = computed(() => story.value !== null && !session.isCompleted)
+/** A story is open and not finished. Only then does the page fit the screen of a phone. */
+const isTyping = computed(() => canPause.value && !hasFailed.value)
 
-const isKeyboardOpen = computed(() => keyboardInset.value > 0)
+const isKeyboardOpen = computed(() => isTyping.value && keyboardInset.value > 0)
 const pageStyle = computed(() => ({ '--keyboard-inset': `${keyboardInset.value}px` }))
 
 const nextStoryPath = computed(() => {
@@ -143,7 +145,8 @@ usePageSeo({
 
 <template>
   <div
-    class="flex flex-1 flex-col compact:h-[calc(100dvh-var(--keyboard-inset))] compact:flex-none"
+    class="flex flex-1 flex-col compact:data-typing:h-[calc(100dvh-var(--keyboard-inset))] compact:data-typing:flex-none"
+    :data-typing="isTyping || undefined"
     :data-keyboard-open="isKeyboardOpen || undefined"
     :style="pageStyle"
   >

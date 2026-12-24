@@ -9,6 +9,9 @@ import {
   DialogTitle,
   DialogTrigger,
 } from 'reka-ui'
+import { shallowRef } from 'vue'
+
+import { useCloseWatcher } from '~/composables/useCloseWatcher'
 
 export interface SiteLink {
   /** Visible link text. */
@@ -32,10 +35,14 @@ export interface MobileMenuProps {
 }
 
 defineProps<MobileMenuProps>()
+
+const isOpen = shallowRef(false)
+
+useCloseWatcher(isOpen)
 </script>
 
 <template>
-  <DialogRoot>
+  <DialogRoot v-model:open="isOpen">
     <DialogTrigger as-child>
       <UiButton
         data-action="open-menu"
