@@ -2,7 +2,7 @@ import type { DictionaryProvider } from '~~/server/providers/dictionary-provider
 
 import type { DictionaryResult } from '#shared/types/dictionary'
 
-export interface LookUpWordOptions {
+interface LookUpWordOptions {
   /** Dictionary to ask. */
   provider: DictionaryProvider
   /** Word as written in the story. */

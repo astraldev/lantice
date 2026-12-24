@@ -16,7 +16,7 @@ const STORY_PREVIEW_COUNT = 6
 const courseStore = useCourseStore()
 const historyStore = usePracticeHistoryStore()
 const wordsStore = useSkippedWordsStore()
-const { sessions, finishedIds } = storeToRefs(historyStore)
+const { sessions, finishedKeys } = storeToRefs(historyStore)
 const { words } = storeToRefs(wordsStore)
 
 const showsAllWords = shallowRef(false)
@@ -31,9 +31,13 @@ const stats = computed(() => {
     : 0
   const durationMs = sumOf((item) => item.activeDurationMs)
   return [
-    { label: 'Stories finished', parts: [{ value: finishedIds.value.size, suffix: '' }] },
-    { label: 'Practice time', parts: splitPracticeTime(durationMs) },
-    { label: 'Accuracy', parts: [{ value: accuracy, suffix: '%' }] },
+    {
+      id: 'stories-finished',
+      label: 'Stories finished',
+      parts: [{ value: finishedKeys.value.size, suffix: '' }],
+    },
+    { id: 'practice-time', label: 'Practice time', parts: splitPracticeTime(durationMs) },
+    { id: 'accuracy', label: 'Accuracy', parts: [{ value: accuracy, suffix: '%' }] },
   ]
 })
 const continuePath = computed(() => {
@@ -41,19 +45,15 @@ const continuePath = computed(() => {
   if (!latest || latest.completed) {
     return '/practice'
   }
-  return formatPracticePath(latest.language, latest.level, latest.storyId)
+  return formatPracticePath(latest)
 })
 const visibleWords = computed(() =>
   showsAllWords.value ? words.value : words.value.slice(0, WORD_PREVIEW_COUNT),
 )
 const hasMoreWords = computed(() => visibleWords.value.length < words.value.length)
 
-function sumOf(read: (item: PracticeSessionRecord) => number): number {
+function sumOf(read: (item: PracticeSessionRecord) => number) {
   return sessions.value.reduce((sum, item) => sum + read(item), 0)
-}
-
-function showAllWords() {
-  showsAllWords.value = true
 }
 
 useSeoMeta({
@@ -65,7 +65,9 @@ useSeoMeta({
 <template>
   <div class="flex flex-col gap-10">
     <SitePageHeader title="Profile">
-      <UiButton variant="primary" :to="continuePath">Continue reading</UiButton>
+      <UiButton data-action="continue-reading" variant="primary" :to="continuePath"
+        >Continue reading</UiButton
+      >
     </SitePageHeader>
 
     <UiStatList class="grid-cols-3" :stats="stats" :is-ready="isReady" />
@@ -107,7 +109,11 @@ useSeoMeta({
         <p v-else class="animate-appear text-(--ink-secondary)">
           Words you skip in a story show up here.
         </p>
-        <UiButton v-if="hasMoreWords" @click="showAllWords">
+        <UiButton
+          v-if="hasMoreWords"
+          data-action="show-all-words"
+          @click="showsAllWords = true"
+        >
           Show all {{ words.length }}
         </UiButton>
       </section>

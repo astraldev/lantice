@@ -23,10 +23,6 @@ const entries = computed(() =>
     isBaseForm: entry.word.toLocaleLowerCase() !== props.word.toLocaleLowerCase(),
   })),
 )
-
-function retry() {
-  void refresh()
-}
 </script>
 
 <template>
@@ -35,7 +31,7 @@ function retry() {
 
     <div v-else-if="status === 'error'" class="flex flex-col items-start gap-3">
       <p>Meanings are not available right now. Wait a minute, then try again.</p>
-      <UiButton @click="retry">Try again</UiButton>
+      <UiButton data-action="retry-meaning" @click="refresh()">Try again</UiButton>
     </div>
 
     <p v-else-if="!data || entries.length === 0" class="text-(--ink-secondary)">

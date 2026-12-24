@@ -1,22 +1,25 @@
 <script setup lang="ts">
-import { usePreferredReducedMotion } from '@vueuse/core'
 import { useTemplateRef, watch } from 'vue'
 
 import { animate, stagger } from '#nanime/utils'
+import { useEffectsStore } from '~/stores/profile/effects'
+
+const WIGGLE_DURATION_MS = 700
+const WIGGLE_STAGGER_MS = 50
 
 const route = useRoute()
-const motion = usePreferredReducedMotion()
-const layerRef = useTemplateRef<HTMLElement>('layer')
+const effects = useEffectsStore()
+const layerRef = useTemplateRef('layer')
 
 function wiggle() {
-  if (!layerRef.value || motion.value === 'reduce') {
+  if (!layerRef.value || effects.isReduced) {
     return
   }
   animate(layerRef.value.children, {
     rotate: [0, 14, -10, 0],
     scale: [1, 1.12, 1],
-    duration: 700,
-    delay: stagger(50),
+    duration: WIGGLE_DURATION_MS,
+    delay: stagger(WIGGLE_STAGGER_MS),
     ease: 'inOut(2)',
   })
 }

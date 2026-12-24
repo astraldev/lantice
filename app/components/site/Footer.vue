@@ -12,6 +12,7 @@
         />
         <span>by</span>
         <a
+          data-action="open-author"
           href="https://github.com/astraldev"
           target="_blank"
           rel="noopener noreferrer"
@@ -23,24 +24,30 @@
 
       <nav aria-label="Footer" class="flex flex-wrap items-center gap-6">
         <NuxtLink
+          data-action="open-page"
+          data-value="/privacy"
           to="/privacy"
           class="inline-flex min-h-11 items-center hover:text-(--ink-primary)"
         >
           Privacy
         </NuxtLink>
         <NuxtLink
+          data-action="open-page"
+          data-value="/terms"
           to="/terms"
           class="inline-flex min-h-11 items-center hover:text-(--ink-primary)"
         >
           Terms
         </NuxtLink>
         <a
+          data-action="open-author"
           href="https://github.com/astraldev"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex min-h-11 items-center hover:text-(--ink-primary)"
+          class="inline-flex min-h-11 items-center gap-1.5 hover:text-(--ink-primary)"
         >
-          GitHub
+          <Icon name="lucide:github" class="size-4 shrink-0" aria-hidden="true" />
+          <span>GitHub</span>
         </a>
       </nav>
     </div>

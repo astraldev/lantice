@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import type { Story } from '~~/shared/types/corpus'
+import type { PlayableStory } from '~~/shared/types/corpus'
 import { formatWordKey } from '~~/shared/utils/word-key'
 
 export interface StoryReviewProps {
   /** Completed story with aligned sentences. */
-  story: Story
+  story: PlayableStory
   /** Skipped word keys in `${sentenceIndex}:${wordIndex}` format. */
   skippedKeys: string[]
 }
@@ -30,21 +30,27 @@ const sentences = computed(() => {
 </script>
 
 <template>
-  <div class="flex flex-col gap-8">
+  <div data-view="story-review" class="flex flex-col gap-8">
     <h3 class="text-2xl font-semibold tracking-tight">Your story</h3>
     <ol class="flex max-w-[65ch] flex-col gap-8">
       <li v-for="sentence in sentences" :key="sentence.index" class="flex flex-col gap-2">
         <p
           class="text-lg leading-relaxed [&_mark]:rounded-md [&_mark]:bg-(--accent-soft) [&_mark]:px-1 [&_mark]:text-(--accent)"
-          :lang="story.language"
-          :dir="story.dir"
+          :lang="story.typed.language"
+          :dir="story.typed.dir"
         >
           <template v-for="word in sentence.words" :key="word.index">
             <component :is="word.tag">{{ word.text }}</component>
             {{ ' ' }}
           </template>
         </p>
-        <p class="text-(--ink-secondary) italic">{{ sentence.sourceText }}</p>
+        <p
+          class="text-(--ink-secondary) italic"
+          :lang="story.read.language"
+          :dir="story.read.dir"
+        >
+          {{ sentence.sourceText }}
+        </p>
       </li>
     </ol>
     <p class="text-(--ink-secondary)">

@@ -12,11 +12,18 @@ withDefaults(defineProps<PageHeaderProps>(), { lead: '' })
 <template>
   <header class="flex flex-wrap items-start justify-between gap-x-6 gap-y-4">
     <div class="flex flex-col gap-1.5">
-      <h1 class="text-3xl leading-11 font-semibold tracking-tight text-balance sm:text-4xl">
-        {{ title }}
-      </h1>
-      <p v-if="lead" class="max-w-[65ch] text-(--ink-secondary)">{{ lead }}</p>
+      <div class="flex flex-wrap items-center gap-x-4">
+        <h1 class="text-3xl leading-11 font-semibold tracking-tight text-balance sm:text-4xl">
+          {{ title }}
+        </h1>
+        <SyncBadge />
+      </div>
+      <p v-if="lead" data-view="page-lead" class="max-w-[65ch] text-(--ink-secondary)">
+        {{ lead }}
+      </p>
     </div>
-    <slot />
+    <div v-if="$slots.default" class="flex flex-wrap items-center gap-3">
+      <slot />
+    </div>
   </header>
 </template>

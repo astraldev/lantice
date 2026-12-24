@@ -1,15 +1,14 @@
 import { useDocumentVisibility, useIntervalFn } from '@vueuse/core'
-import { reactive, ref, shallowRef, toValue, watch } from 'vue'
+import { secondsToMilliseconds } from 'date-fns'
+import { computed, reactive, ref, shallowRef, toValue, watch } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 
-export interface SessionTimerOptions {
+interface SessionTimerOptions {
   /** Stops the clock for good. */
   isCompleted: MaybeRefOrGetter<boolean>
   /** Holds the clock without pausing the story. */
   isHeld: MaybeRefOrGetter<boolean>
 }
-
-const TICK_MS = 250
 
 /** Measure practice time, pausing when the tab is hidden. */
 export function useSessionTimer(options: SessionTimerOptions) {
@@ -17,16 +16,22 @@ export function useSessionTimer(options: SessionTimerOptions) {
   const hasStarted = shallowRef(false)
   const isPaused = shallowRef(false)
   const visibility = useDocumentVisibility()
+  const isRunning = computed(
+    () =>
+      hasStarted.value &&
+      !isPaused.value &&
+      !toValue(options.isCompleted) &&
+      !toValue(options.isHeld),
+  )
 
-  useIntervalFn(() => {
-    if (!hasStarted.value || isPaused.value) {
-      return
-    }
-    if (toValue(options.isCompleted) || toValue(options.isHeld)) {
-      return
-    }
-    activeDurationMs.value += TICK_MS
-  }, TICK_MS)
+  let countedUntilMs = 0
+
+  /** Add the time since the last count. Browsers run timers late, so it is always measured. */
+  function count() {
+    const now = performance.now()
+    activeDurationMs.value += now - countedUntilMs
+    countedUntilMs = now
+  }
 
   function start() {
     hasStarted.value = true
@@ -40,10 +45,28 @@ export function useSessionTimer(options: SessionTimerOptions) {
 
   /** Go back to a saved time, waiting for the next keystroke. */
   function restore(durationMs = 0) {
-    activeDurationMs.value = durationMs
     hasStarted.value = false
     isPaused.value = false
+    activeDurationMs.value = durationMs
   }
+
+  // The clock on screen shows seconds.
+  const clock = useIntervalFn(count, secondsToMilliseconds(1), { immediate: false })
+
+  // Runs at once, so the time is complete before anything reads it.
+  watch(
+    isRunning,
+    (runs) => {
+      if (runs) {
+        countedUntilMs = performance.now()
+        clock.resume()
+      } else {
+        clock.pause()
+        count()
+      }
+    },
+    { flush: 'sync' },
+  )
 
   watch(visibility, (state) => {
     if (state === 'hidden' && hasStarted.value) {

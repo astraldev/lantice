@@ -14,12 +14,14 @@ const { showWordSlots, strictAccents } = usePreferences()
 <template>
   <div class="flex w-full flex-col gap-5">
     <UiSwitch
+      data-action="switch-word-lengths"
       v-model="showWordSlots"
       label="Word lengths"
       description="Show how long each word is"
     />
     <UiSwitch
       v-if="hasAccents"
+      data-action="switch-exact-accents"
       v-model="strictAccents"
       label="Exact accents"
       description="Typing e for é counts as a mistake"

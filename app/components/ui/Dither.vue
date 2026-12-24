@@ -7,13 +7,13 @@ import {
   ditheringFragmentShader,
 } from '@paper-design/shaders'
 import type { ShaderMountUniforms } from '@paper-design/shaders'
-import { usePreferredReducedMotion } from '@vueuse/core'
 import { computed, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 
+import { useEffectsStore } from '~/stores/profile/effects'
 import { readElementColors } from '~/utils/css-color'
 
 const DITHER_CONFIG = {
-  /** Animation speed when reduced motion is off. */
+  /** Animation speed when effects are on. */
   speed: 0.12,
   /** Size of one dither block in CSS pixels. */
   pixelSize: 3,
@@ -31,16 +31,19 @@ export interface DitherProps {
 
 const props = defineProps<DitherProps>()
 
-const hostRef = useTemplateRef<HTMLDivElement>('host')
+const hostRef = useTemplateRef('host')
 const shaderMount = shallowRef<ShaderMount | null>(null)
-const reducedMotion = usePreferredReducedMotion()
-const speed = computed(() => (reducedMotion.value === 'reduce' ? 0 : DITHER_CONFIG.speed))
+const effects = useEffectsStore()
+const speed = computed(() => (effects.isReduced ? 0 : DITHER_CONFIG.speed))
+
+function readColorUniforms(element: HTMLElement) {
+  const { back, front } = readElementColors(element)
+  return { u_colorBack: back, u_colorFront: front }
+}
 
 function createUniforms(element: HTMLElement): ShaderMountUniforms {
-  const colors = readElementColors(element)
   return {
-    u_colorBack: colors.back,
-    u_colorFront: colors.front,
+    ...readColorUniforms(element),
     ...SHAPE_UNIFORMS[props.shape],
     u_type: DitheringTypes['4x4'],
     u_pxSize: DITHER_CONFIG.pixelSize,
@@ -56,15 +59,9 @@ function createUniforms(element: HTMLElement): ShaderMountUniforms {
 /** Runs after the short color transition that every theme or accent change starts. */
 function syncShaderColors() {
   const host = hostRef.value
-  const mount = shaderMount.value
-  if (!host || !mount) {
-    return
+  if (host) {
+    shaderMount.value?.setUniforms(readColorUniforms(host))
   }
-  const colors = readElementColors(host)
-  mount.setUniforms({
-    u_colorBack: colors.back,
-    u_colorFront: colors.front,
-  })
 }
 
 watch(speed, (value) => {

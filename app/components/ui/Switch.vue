@@ -2,6 +2,8 @@
 import { SwitchRoot, SwitchThumb } from 'reka-ui'
 import { useId } from 'vue'
 
+defineOptions({ inheritAttrs: false })
+
 export interface SwitchProps {
   /** Visible control label. */
   label: string
@@ -17,7 +19,7 @@ const switchId = useId()
 </script>
 
 <template>
-  <div class="flex items-center justify-between gap-4">
+  <div class="flex w-full items-center justify-between gap-4">
     <label :for="switchId" class="flex flex-col gap-0.5 text-base">
       <span class="font-medium">{{ label }}</span>
       <span class="text-(--ink-secondary)">{{ description }}</span>
@@ -25,6 +27,7 @@ const switchId = useId()
     <SwitchRoot
       :id="switchId"
       v-model="isOn"
+      v-bind="$attrs"
       class="inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 border-(--border-strong) bg-(--border-strong) transition-colors data-[state=checked]:border-(--accent-fill) data-[state=checked]:bg-(--accent-fill)"
     >
       <SwitchThumb

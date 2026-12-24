@@ -15,21 +15,17 @@ const emit = defineEmits<{
 }>()
 
 defineProps<PauseDialogProps>()
-
-function restart() {
-  emit('restarted')
-}
 </script>
 
 <template>
   <UiDialog v-model:open="isOpen" title="Paused" :description="storyTitle">
     <DialogClose as-child>
-      <UiButton variant="primary">Keep playing</UiButton>
+      <UiButton data-action="keep-playing" variant="primary">Keep playing</UiButton>
     </DialogClose>
-    <SettingsPreferenceList :has-accents="hasAccents" />
+    <ProfilePreferenceList :has-accents="hasAccents" />
     <div class="grid grid-cols-2 gap-3">
-      <UiButton @click="restart">Start over</UiButton>
-      <UiButton to="/practice">Leave story</UiButton>
+      <UiButton data-action="start-over" @click="emit('restarted')">Start over</UiButton>
+      <UiButton data-action="leave-paused-story" to="/practice">Leave story</UiButton>
     </div>
   </UiDialog>
 </template>

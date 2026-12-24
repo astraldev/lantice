@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
+import { DEFAULT_NAME, mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
 import type { ProfileSnapshot } from '~/utils/storage/snapshot'
 
 function buildSnapshot(id: string, updatedAtMs: number, completed: boolean): ProfileSnapshot {
@@ -65,6 +65,22 @@ describe('mergeSnapshots', () => {
     expect(merged.skippedWords[0]).toMatchObject({ id: 'laptop:fr:chat', skipCount: 5 })
   })
 
+  it('keeps the two directions of a story apart', () => {
+    const [session] = phone.sessions
+    const flipped = {
+      ...phone,
+      sessions: session ? [{ ...session, direction: 'to-english' as const }] : [],
+    }
+    const merged = mergeSnapshots(laptop, flipped)
+    expect(merged.sessions.map((item) => item.id)).toEqual(['laptop:story', 'laptop:story:en'])
+  })
+
+  it('takes the latest details, but never those of a profile that is still blank', () => {
+    const blank = buildSnapshot(DEFAULT_NAME, 9, false)
+    expect(mergeSnapshots(laptop, phone).account.displayName).toBe('phone')
+    expect(mergeSnapshots(laptop, blank).account.displayName).toBe('laptop')
+  })
+
   it('gives the same result when the same data arrives twice', () => {
     const once = mergeSnapshots(laptop, phone)
     expect(mergeSnapshots(once, phone)).toEqual(once)
@@ -72,13 +88,13 @@ describe('mergeSnapshots', () => {
 })
 
 describe('parseSnapshot', () => {
-  it('reads its own output and rejects anything else', () => {
-    expect(parseSnapshot(JSON.stringify(phone))).toEqual(phone)
-    const detailed = {
-      ...phone,
-      account: { ...phone.account, place: 'At home', ageRange: '25 to 34' },
-    }
+  it('reads a profile with optional details', () => {
+    const account = { ...phone.account, place: 'At home', ageRange: '25 to 34' }
+    const detailed = { ...phone, account }
     expect(parseSnapshot(JSON.stringify(detailed))).toEqual(detailed)
-    expect(() => parseSnapshot('{"account":{}}')).toThrow('Invalid key')
+  })
+
+  it('rejects text that is not a profile', () => {
+    expect(() => parseSnapshot('{"account":{}}')).toThrow(/account|key/i)
   })
 })

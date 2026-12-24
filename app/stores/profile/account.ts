@@ -3,7 +3,7 @@ import { computed, ref, shallowRef } from 'vue'
 
 import { practiceDb, RECORD_STORES } from '~/stores/database/practice-db'
 import { useCourseStore } from '~/stores/practice/course'
-import { mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
+import { DEFAULT_NAME, mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
 import type {
   AccountPreferences,
   LocalAccount,
@@ -14,8 +14,6 @@ import type {
 type AccountPatch = Partial<
   Pick<LocalAccount, 'displayName' | 'place' | 'ageRange' | 'preferences'>
 >
-
-const DEFAULT_NAME = 'Learner'
 
 const DEFAULT_PREFERENCES: AccountPreferences = { strictAccents: false, showWordSlots: true }
 
@@ -39,6 +37,8 @@ export const useAccountStore = defineStore('account', () => {
   const isHydrated = shallowRef(false)
   /** Goes up when saved records were replaced from outside the stores that hold them. */
   const revision = ref(0)
+  /** Goes up with every change made on this device. */
+  const editCount = ref(0)
 
   const accountId = computed(() => account.value?.id ?? null)
   const preferences = computed(() => account.value?.preferences ?? DEFAULT_PREFERENCES)
@@ -64,10 +64,15 @@ export const useAccountStore = defineStore('account', () => {
     await hydration
   }
 
+  function markEdited() {
+    editCount.value += 1
+  }
+
   async function persist(record: LocalAccount): Promise<LocalAccount> {
     const plain = toPlainAccount(record)
     await practiceDb.save('accounts', plain)
     account.value = plain
+    markEdited()
     return plain
   }
 
@@ -120,33 +125,44 @@ export const useAccountStore = defineStore('account', () => {
     account.value = null
   }
 
-  /** Write everything saved on this device as text for another one. */
-  async function exportProfile(): Promise<string> {
+  /** Write everything saved on this device as text, with extra fields for a paired device. */
+  async function exportProfile(extra: Pick<ProfileSnapshot, 'syncSecret'> = {}) {
     const profile = await readProfile(await ensureAccount())
-    return JSON.stringify({ ...profile, course: courseStore.course })
+    return JSON.stringify({ ...profile, ...extra, course: courseStore.course })
   }
 
   /** Combine text from `exportProfile` with what this device has. Rejects unknown text. */
   async function importProfile(json: string) {
     const incoming = parseSnapshot(json)
     await hydrate()
-    const own = account.value ? await readProfile(account.value) : null
-    const merged = mergeSnapshots(own, incoming)
+    const isFirstProfile = !account.value
 
-    await practiceDb.transact(['accounts', ...RECORD_STORES], (transaction) => {
+    // Reads and writes in one transaction, so a word typed meanwhile is never overwritten.
+    await practiceDb.transact(['accounts', ...RECORD_STORES], async (transaction) => {
+      const accountStore = transaction.objectStore('accounts')
       const sessionStore = transaction.objectStore('sessions')
       const wordStore = transaction.objectStore('skippedWords')
-      return Promise.all([
-        transaction.objectStore('accounts').put(toPlainAccount(merged.account)),
+      const [owner] = await accountStore.getAll()
+      const own = owner
+        ? {
+            account: owner,
+            sessions: await sessionStore.index('by-account').getAll(owner.id),
+            skippedWords: await wordStore.index('by-account').getAll(owner.id),
+          }
+        : null
+      const merged = mergeSnapshots(own, incoming)
+      await Promise.all([
+        accountStore.put(merged.account),
         ...merged.sessions.map((item) => sessionStore.put(item)),
         ...merged.skippedWords.map((item) => wordStore.put(item)),
       ])
     })
-    if (!own && incoming.course) {
-      courseStore.course = incoming.course
+    if (isFirstProfile && incoming.course) {
+      courseStore.course = { ...courseStore.course, ...incoming.course }
     }
     await readStoredAccount()
     revision.value += 1
+    return incoming
   }
 
   void hydrate()
@@ -156,6 +172,8 @@ export const useAccountStore = defineStore('account', () => {
     accountId,
     isHydrated,
     revision,
+    editCount,
+    markEdited,
     preferences,
     hydrate,
     ensureAccount,

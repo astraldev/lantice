@@ -10,7 +10,7 @@ import type {
   StoreValue,
 } from 'idb'
 
-export interface LocalDbOptions<TSchema extends DBSchema> {
+interface LocalDbOptions<TSchema extends DBSchema> {
   /** Database name in this browser. */
   name: string
   /** Schema version. Raise it to run `upgrade` again. */
@@ -19,7 +19,7 @@ export interface LocalDbOptions<TSchema extends DBSchema> {
   upgrade: (db: IDBPDatabase<TSchema>, oldVersion: number) => void
 }
 
-export interface IndexQuery<
+interface IndexQuery<
   TSchema extends DBSchema,
   TStore extends StoreNames<TSchema>,
   TIndex extends IndexNames<TSchema, TStore>,

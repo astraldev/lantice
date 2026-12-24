@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import type { SelectOption } from '~/components/ui/Select.vue'
-
 /** Clears the field when picked again. */
-const NOT_CHOSEN: SelectOption = { value: '', label: 'Choose' }
+const NOT_CHOSEN = { value: '', label: 'Choose' }
 
 const PLACE_OPTIONS = [
   NOT_CHOSEN,
-  ...['At home', 'At school', 'At work', 'On the way', 'Somewhere else'].map(toOption),
+  ...['At home', 'At school', 'At work', 'On Duolingo', 'On the way', 'Somewhere else'].map(
+    toOption,
+  ),
 ]
 const AGE_OPTIONS = [
   NOT_CHOSEN,
@@ -27,7 +27,7 @@ const place = defineModel<string>('place', { required: true })
 /** Empty text while nothing is chosen. */
 const ageRange = defineModel<string>('ageRange', { required: true })
 
-function toOption(text: string): SelectOption {
+function toOption(text: string) {
   return { value: text, label: text }
 }
 </script>
@@ -37,6 +37,7 @@ function toOption(text: string): SelectOption {
     <label class="flex flex-col gap-2 sm:col-span-2">
       <span class="font-medium">Name</span>
       <input
+        data-action="type-name"
         v-model="name"
         type="text"
         maxlength="40"
@@ -46,11 +47,11 @@ function toOption(text: string): SelectOption {
     </label>
     <label class="flex flex-col gap-2">
       <span class="font-medium">Where you practice</span>
-      <UiSelect v-model="place" :options="PLACE_OPTIONS" />
+      <UiSelect data-action="choose-place" v-model="place" :options="PLACE_OPTIONS" />
     </label>
     <label class="flex flex-col gap-2">
       <span class="font-medium">Age</span>
-      <UiSelect v-model="ageRange" :options="AGE_OPTIONS" />
+      <UiSelect data-action="choose-age" v-model="ageRange" :options="AGE_OPTIONS" />
     </label>
   </div>
 </template>

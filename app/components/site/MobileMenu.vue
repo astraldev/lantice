@@ -38,6 +38,7 @@ defineProps<MobileMenuProps>()
   <DialogRoot>
     <DialogTrigger as-child>
       <UiButton
+        data-action="open-menu"
         variant="icon"
         aria-label="Open menu"
         button-class="-ml-2 sm:hidden pointer-coarse:-ml-3"
@@ -55,7 +56,7 @@ defineProps<MobileMenuProps>()
 
         <div class="flex items-center gap-1">
           <DialogClose as-child>
-            <UiButton variant="icon" aria-label="Close menu">
+            <UiButton data-action="close-menu" variant="icon" aria-label="Close menu">
               <Icon name="lucide:panel-left" class="size-[1.125rem]" aria-hidden="true" />
             </UiButton>
           </DialogClose>
@@ -73,6 +74,8 @@ defineProps<MobileMenuProps>()
             <h2 class="px-3 py-1 text-sm font-medium text-(--ink-muted)">{{ group.label }}</h2>
             <DialogClose v-for="link in group.links" :key="link.to" as-child>
               <NuxtLink
+                data-action="open-menu-page"
+                :data-value="link.to"
                 :to="link.to"
                 exact-active-class="bg-(--accent-soft) text-(--accent)"
                 class="flex min-h-11 items-center gap-3 rounded-xl px-3 text-[0.9375rem]"

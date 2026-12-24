@@ -1,6 +1,6 @@
 import { computed, onMounted, shallowRef, watch } from 'vue'
 import type { Ref } from 'vue'
-import type { Story } from '~~/shared/types/corpus'
+import type { PlayableStory } from '~~/shared/types/corpus'
 
 import { useDictionary } from '~/composables/useDictionary'
 import { useSessionTimer } from '~/composables/useSessionTimer'
@@ -8,9 +8,10 @@ import { useTranslationSession } from '~/composables/useTranslationSession'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
 import { useAccountStore } from '~/stores/profile/account'
+import { formatProgressKey } from '~/utils/storage/snapshot'
 
 /** Run a story from first keystroke to summary, saving and resuming progress on this device. */
-export function usePracticeRun(story: Ref<Story | null>) {
+export function usePracticeRun(story: Readonly<Ref<PlayableStory | null>>) {
   const accountStore = useAccountStore()
   const historyStore = usePracticeHistoryStore()
   const skippedWordsStore = useSkippedWordsStore()
@@ -25,6 +26,12 @@ export function usePracticeRun(story: Ref<Story | null>) {
     isHeld: dictionary.isOpen,
   })
   const isReady = shallowRef(false)
+  const progressKey = computed(() => {
+    const current = story.value
+    return current
+      ? formatProgressKey({ storyId: current.id, direction: current.direction })
+      : ''
+  })
   const canPlay = computed(() => isReady.value && !timer.isPaused && !session.isCompleted)
 
   async function save() {
@@ -34,6 +41,7 @@ export function usePracticeRun(story: Ref<Story | null>) {
     }
     await historyStore.saveSession({
       storyId: current.id,
+      direction: current.direction,
       storyTitle: current.title,
       language: current.language,
       level: current.level,
@@ -49,11 +57,11 @@ export function usePracticeRun(story: Ref<Story | null>) {
     })
   }
 
-  async function resume(storyId: string) {
+  async function resume(key: string) {
     isReady.value = false
     restart()
-    const saved = await historyStore.findSession(storyId)
-    if (story.value?.id !== storyId) {
+    const saved = await historyStore.findSession(key)
+    if (progressKey.value !== key) {
       return
     }
     if (saved && !saved.completed && session.restore(saved)) {
@@ -84,7 +92,7 @@ export function usePracticeRun(story: Ref<Story | null>) {
     }
     timer.start()
     session.skip()
-    const { language } = story.value
+    const { language } = story.value.typed
     const key = session.skippedKeys.at(-1)
     const skipped = session.skippedWords.find((item) => item.key === key)
     if (!skipped) {
@@ -111,10 +119,10 @@ export function usePracticeRun(story: Ref<Story | null>) {
 
   onMounted(() => {
     watch(
-      () => story.value?.id,
-      (storyId) => {
-        if (storyId) {
-          void resume(storyId)
+      progressKey,
+      (key) => {
+        if (key) {
+          void resume(key)
         }
       },
       { immediate: true },

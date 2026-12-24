@@ -2,9 +2,11 @@ import * as v from 'valibot'
 import { FreeDictionary } from '~~/server/providers/free-dictionary'
 import { lookUpWord } from '~~/server/utils/look-up-word'
 
-import { SUPPORTED_LANGUAGES } from '#shared/data/languages'
+import { ENGLISH, SUPPORTED_LANGUAGES } from '#shared/data/languages'
 
-const Params = v.object({ lang: v.picklist(SUPPORTED_LANGUAGES.map((entry) => entry.code)) })
+const Params = v.object({
+  lang: v.picklist([ENGLISH, ...SUPPORTED_LANGUAGES].map((entry) => entry.code)),
+})
 const Query = v.object({
   word: v.pipe(v.string(), v.trim(), v.minLength(1), v.maxLength(60)),
 })

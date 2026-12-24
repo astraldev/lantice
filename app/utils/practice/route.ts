@@ -1,6 +1,17 @@
-import { CEFR_LEVELS, SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
+import { CEFR_LEVELS, ENGLISH, SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 import type { LanguageCatalogEntry } from '~~/shared/data/languages'
-import type { CefrLevel } from '~~/shared/types/corpus'
+import type { CefrLevel, StoryDirection } from '~~/shared/types/corpus'
+
+interface PracticePathOptions {
+  /** ISO 639-1 language code. */
+  language: string
+  /** CEFR level. */
+  level: CefrLevel
+  /** Story to open. @default the first story of the level */
+  storyId?: string
+  /** Side of the story to type. @default 'from-english' */
+  direction?: StoryDirection
+}
 
 /** Find a language by its ISO 639-1 code. */
 export function findSupportedLanguage(code: string): LanguageCatalogEntry | undefined {
@@ -13,11 +24,16 @@ export function findCefrLevel(code: string): CefrLevel | undefined {
 }
 
 /** Format the practice route for a level, or for one of its stories. */
-export function formatPracticePath(
-  language: string,
-  level: CefrLevel,
-  storyId?: string,
-): string {
-  const path = `/practice/${language}/${level.toLowerCase()}`
-  return storyId ? `${path}?story=${encodeURIComponent(storyId)}` : path
+export function formatPracticePath(options: PracticePathOptions): string {
+  const query = new URLSearchParams({
+    ...(options.storyId && { story: options.storyId }),
+    ...(options.direction === 'to-english' && { to: ENGLISH.code }),
+  })
+  const path = `/practice/${options.language}/${options.level.toLowerCase()}`
+  return query.size > 0 ? `${path}?${query}` : path
+}
+
+/** Read the direction from the query of a practice route. */
+export function readDirection(query: Record<string, unknown>): StoryDirection {
+  return query.to === ENGLISH.code ? 'to-english' : 'from-english'
 }

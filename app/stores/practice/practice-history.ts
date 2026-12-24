@@ -4,6 +4,7 @@ import { computed } from 'vue'
 import { useAccountRecords } from '~/stores/database/account-records'
 import { practiceDb } from '~/stores/database/practice-db'
 import { useAccountStore } from '~/stores/profile/account'
+import { formatProgressKey } from '~/utils/storage/snapshot'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
 /** Saved progress in each story. */
@@ -19,32 +20,34 @@ export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
     save: (record) => practiceDb.save('sessions', record),
   })
 
-  const finishedIds = computed(
+  /** Progress keys of finished stories. */
+  const finishedKeys = computed(
     () =>
       new Set(
         sessions.value
           .filter((item) => item.completed || item.finishedOnce)
-          .map((item) => item.storyId),
+          .map(formatProgressKey),
       ),
   )
 
-  /** Read saved progress in one story, waiting for the account to load first. */
-  async function findSession(storyId: string): Promise<PracticeSessionRecord | undefined> {
+  /** Read saved progress by its key, waiting for the account to load first. */
+  async function findSession(key: string) {
     await accountStore.hydrate()
-    return practiceDb.find('sessions', `${accountStore.accountId}:${storyId}`)
+    return practiceDb.find('sessions', `${accountStore.accountId}:${key}`)
   }
 
   async function saveSession(
     record: Omit<PracticeSessionRecord, 'id' | 'accountId' | 'finishedOnce'>,
   ) {
     const { id: accountId } = await accountStore.ensureAccount()
+    const key = formatProgressKey(record)
     await save({
       ...record,
-      id: `${accountId}:${record.storyId}`,
+      id: `${accountId}:${key}`,
       accountId,
-      finishedOnce: record.completed || finishedIds.value.has(record.storyId),
+      finishedOnce: record.completed || finishedKeys.value.has(key),
     })
   }
 
-  return { sessions, finishedIds, isReady, findSession, saveSession }
+  return { sessions, finishedKeys, isReady, findSession, saveSession }
 })

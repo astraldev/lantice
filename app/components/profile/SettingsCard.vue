@@ -1,12 +1,12 @@
 <script setup lang="ts">
-export interface CardProps {
+export interface SettingsCardProps {
   /** Name of the group. */
   title: string
   /** What the group is for, in one sentence. @default '' */
   description?: string
 }
 
-withDefaults(defineProps<CardProps>(), { description: '' })
+withDefaults(defineProps<SettingsCardProps>(), { description: '' })
 </script>
 
 <template>

@@ -1,22 +1,19 @@
 import type { TransitionProps } from 'vue'
 
 import { animate, stagger } from '#nanime/utils'
+import { useEffectsStore } from '~/stores/profile/effects'
 
 const LEAVE_DURATION_MS = 110
 const ENTER_DURATION_MS = 420
 const ENTER_STAGGER_MS = 55
 const ENTER_OFFSET_PX = 18
 
-function prefersReducedMotion(): boolean {
-  return window.matchMedia('(prefers-reduced-motion: reduce)').matches
-}
-
 /** The old page fades out, then the parts of the new one rise into place one after another. */
 const pageTransition: TransitionProps = {
   mode: 'out-in',
   css: false,
   onLeave(page, done) {
-    if (prefersReducedMotion()) {
+    if (useEffectsStore().isReduced) {
       done()
       return
     }
@@ -28,7 +25,7 @@ const pageTransition: TransitionProps = {
     })
   },
   onEnter(page, done) {
-    if (prefersReducedMotion() || page.children.length === 0) {
+    if (useEffectsStore().isReduced || page.children.length === 0) {
       done()
       return
     }

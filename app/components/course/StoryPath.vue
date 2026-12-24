@@ -1,25 +1,21 @@
 <script setup lang="ts">
 import { cva } from 'class-variance-authority'
-import { cn } from 'cn'
 import { storeToRefs } from 'pinia'
 import { computed, ref } from 'vue'
 
 import { useCorpusLevel } from '~/composables/useCorpus'
 import { useCourseStore } from '~/stores/practice/course'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
-import { formatPracticePath } from '~/utils/practice/route'
+import { formatProgressKey } from '~/utils/storage/snapshot'
 
 const nodeVariants = cva(
   'flex size-16 shrink-0 items-center justify-center rounded-full text-xl font-medium tabular-nums transition-colors',
   {
     variants: {
       state: {
+        selected: 'bg-(--accent-soft) text-(--accent)',
         finished: 'bg-(--correct-soft) text-(--correct)',
         open: 'bg-(--surface-subtle) text-(--ink-secondary)',
-      },
-      selected: {
-        true: 'bg-(--accent-soft) text-(--accent)',
-        false: '',
       },
     },
   },
@@ -28,7 +24,7 @@ const nodeVariants = cva(
 const OFFSET_CLASSES = ['', 'sm:ml-10', 'sm:ml-16', 'sm:ml-10'] as const
 
 const { course, language } = storeToRefs(useCourseStore())
-const { sessions, finishedIds, isReady } = storeToRefs(usePracticeHistoryStore())
+const { sessions, finishedKeys, isReady } = storeToRefs(usePracticeHistoryStore())
 
 const { stories, error } = useCorpusLevel({
   language: () => language.value.code,
@@ -43,53 +39,51 @@ const lead = computed(() => {
   if (!hasStories.value) {
     return '\u00A0'
   }
-  const finished = stories.value.filter((item) => finishedIds.value.has(item.id)).length
+  const finished = stories.value.filter((item) => isFinished(item.id)).length
   return `${language.value.name} ${course.value.level}, ${finished} of ${stories.value.length} finished`
 })
 const selected = computed(
   () =>
     stories.value.find((item) => item.id === pickedId.value) ??
-    stories.value.find((item) => !finishedIds.value.has(item.id)) ??
+    stories.value.find((item) => !isFinished(item.id)) ??
     stories.value[0],
 )
 const selectedSession = computed(() =>
-  sessions.value.find((item) => item.storyId === selected.value?.id),
+  sessions.value.find(
+    (item) => selected.value && formatProgressKey(item) === progressKey(selected.value.id),
+  ),
 )
-const selectedPath = computed(() => {
-  const story = selected.value
-  return story ? formatPracticePath(story.language, story.level, story.id) : ''
-})
-const actionLabel = computed(() => {
-  if (selectedSession.value?.completed) {
-    return 'Play again'
-  }
-  return selectedSession.value ? 'Continue' : 'Start story'
-})
-const sentenceText = computed(() => {
-  const saved = selectedSession.value
-  if (saved && !saved.completed) {
-    return `You are on sentence ${saved.sentenceIndex + 1} of ${saved.sentenceCount}.`
-  }
-  return `${selected.value?.sentenceCount ?? 0} sentences, ${selected.value?.wordCount ?? 0} words.`
-})
 const nodes = computed(() =>
   stories.value.map((story, index) => {
-    const isFinished = finishedIds.value.has(story.id)
+    const isDone = isFinished(story.id)
     const isSelected = story.id === selected.value?.id
     return {
       id: story.id,
       title: story.title,
       language: story.language,
       number: index + 1,
-      isFinished,
+      isDone,
       isSelected,
       offsetClass: OFFSET_CLASSES[index % OFFSET_CLASSES.length],
-      nodeClass: cn(
-        nodeVariants({ state: isFinished ? 'finished' : 'open', selected: isSelected }),
-      ),
+      nodeClass: nodeVariants({ state: readState(isSelected, isDone) }),
     }
   }),
 )
+
+function progressKey(storyId: string) {
+  return formatProgressKey({ storyId, direction: course.value.direction })
+}
+
+function isFinished(storyId: string) {
+  return finishedKeys.value.has(progressKey(storyId))
+}
+
+function readState(isSelected: boolean, isDone: boolean) {
+  if (isSelected) {
+    return 'selected'
+  }
+  return isDone ? 'finished' : 'open'
+}
 
 function pick(id: string) {
   pickedId.value = id
@@ -99,7 +93,8 @@ function pick(id: string) {
 <template>
   <div class="flex flex-col gap-8">
     <SitePageHeader title="Stories" :lead="lead">
-      <UiButton to="/onboarding?step=3">Change level</UiButton>
+      <CourseDirectionPicker />
+      <UiButton data-action="change-level" to="/onboarding?step=3">Change level</UiButton>
     </SitePageHeader>
 
     <p v-if="error" class="tile p-6" role="alert">
@@ -111,34 +106,20 @@ function pick(id: string) {
         v-if="hasStories"
         class="grid animate-appear items-start gap-10 md:grid-cols-2 lg:gap-16"
       >
-        <section
+        <CourseStoryPreview
           v-if="selected"
-          aria-label="Selected story"
-          class="flex flex-col items-start gap-4 md:sticky md:top-8 md:order-2"
-        >
-          <UiIllustration
-            name="reading-side"
-            alt=""
-            has-backdrop
-            figure-class="-mt-8 -mb-4 max-w-96 max-md:hidden"
-          />
-          <h2
-            class="text-2xl font-semibold tracking-tight text-balance sm:text-3xl"
-            :lang="selected.language"
-            :dir="selected.dir"
-          >
-            {{ selected.title }}
-          </h2>
-          <p class="leading-relaxed text-(--ink-secondary)">{{ selected.summary }}</p>
-          <p>{{ sentenceText }}</p>
-          <UiButton variant="primary" :to="selectedPath" button-class="w-full">
-            {{ actionLabel }}
-          </UiButton>
-        </section>
+          :story="selected"
+          :direction="course.direction"
+          :session="selectedSession"
+          class="md:sticky md:top-8 md:order-2"
+        />
 
         <ol aria-label="Stories" class="flex flex-col gap-5">
           <li v-for="node in nodes" :key="node.id" :class="node.offsetClass">
             <button
+              data-action="pick-story"
+              :data-value="node.id"
+              :data-finished="node.isDone || undefined"
               type="button"
               :aria-pressed="node.isSelected"
               class="flex w-full items-center gap-4 rounded-full text-left"
@@ -146,7 +127,7 @@ function pick(id: string) {
             >
               <span :class="node.nodeClass">
                 <Icon
-                  v-if="node.isFinished"
+                  v-if="node.isDone"
                   name="lucide:check"
                   class="size-7"
                   aria-label="Finished"

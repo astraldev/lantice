@@ -14,7 +14,11 @@ const { showWordSlots, strictAccents } = usePreferences()
 <template>
   <fieldset class="flex flex-wrap gap-x-8 text-(--ink-secondary)">
     <legend class="mb-1 font-medium text-(--ink-primary)">While you type</legend>
-    <UiCheckbox v-model="showWordSlots">Show how long each word is</UiCheckbox>
-    <UiCheckbox v-if="hasAccents" v-model="strictAccents">Accents must be exact</UiCheckbox>
+    <UiCheckbox data-action="check-word-lengths" v-model="showWordSlots"
+      >Show how long each word is</UiCheckbox
+    >
+    <UiCheckbox v-if="hasAccents" data-action="check-exact-accents" v-model="strictAccents"
+      >Accents must be exact</UiCheckbox
+    >
   </fieldset>
 </template>

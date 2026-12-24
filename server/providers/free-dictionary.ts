@@ -4,7 +4,7 @@ import type { DictionaryEntry } from '#shared/types/dictionary'
 
 import type { DictionaryPage, DictionaryProvider } from './dictionary-provider'
 
-export interface FreeDictionaryOptions {
+interface FreeDictionaryOptions {
   /** Address of the API, without a trailing slash. */
   apiUrl: string
   /** How long to wait for an answer. */

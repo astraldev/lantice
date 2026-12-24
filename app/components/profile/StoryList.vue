@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { ENGLISH } from '~~/shared/data/languages'
 
 import { findSupportedLanguage, formatPracticePath } from '~/utils/practice/route'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
@@ -11,13 +12,21 @@ export interface StoryListProps {
 
 const props = defineProps<StoryListProps>()
 
+function formatLevelLabel(item: PracticeSessionRecord) {
+  const name = findSupportedLanguage(item.language)?.name ?? item.language
+  return item.direction === 'to-english'
+    ? `${name} to ${ENGLISH.name}, ${item.level}`
+    : `${name} ${item.level}`
+}
+
 const stories = computed(() =>
   props.sessions.map((item) => ({
     id: item.id,
+    storyId: item.storyId,
     title: item.storyTitle,
     language: item.language,
-    path: formatPracticePath(item.language, item.level, item.storyId),
-    levelLabel: `${findSupportedLanguage(item.language)?.name ?? item.language} ${item.level}`,
+    path: formatPracticePath(item),
+    levelLabel: formatLevelLabel(item),
     progressLabel: item.completed
       ? 'Finished'
       : `Sentence ${item.sentenceIndex + 1} of ${item.sentenceCount}`,
@@ -29,6 +38,8 @@ const stories = computed(() =>
   <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
     <li v-for="story in stories" :key="story.id">
       <NuxtLink
+        data-action="open-recent-story"
+        :data-value="story.storyId"
         :to="story.path"
         class="flex h-full flex-col gap-3 rounded-2xl bg-(--surface-subtle) p-4 transition-colors hover:bg-(--border-subtle)"
       >

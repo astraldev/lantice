@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, useTemplateRef, watch } from 'vue'
-import { CEFR_LEVELS } from '~~/shared/data/languages'
+import { CEFR_LEVELS, ENGLISH } from '~~/shared/data/languages'
 
-import type PracticeTranslationCanvas from '~/components/practice/TranslationCanvas.vue'
 import { useStory } from '~/composables/useCorpus'
 import { useDictionary } from '~/composables/useDictionary'
 import { usePracticeRun } from '~/composables/usePracticeRun'
@@ -12,7 +11,9 @@ import {
   findCefrLevel,
   findSupportedLanguage,
   formatPracticePath,
+  readDirection,
 } from '~/utils/practice/route'
+import { formatProgressKey } from '~/utils/storage/snapshot'
 import { formatElapsedDuration } from '~/utils/time'
 
 definePageMeta({
@@ -32,17 +33,24 @@ const language = computed(() => findSupportedLanguage(String(route.params.lang))
 const level = computed(
   () => findCefrLevel(String(route.params.level)) ?? CEFR_LEVELS[0]?.code ?? 'A1',
 )
+const direction = computed(() => readDirection(route.query))
 const { stories, details, story, hasFailed } = useStory({
   language: () => String(route.params.lang),
   level,
+  direction,
   storyId: () => (typeof route.query.story === 'string' ? route.query.story : undefined),
 })
 const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun(story)
 
-const canvasRef = useTemplateRef<InstanceType<typeof PracticeTranslationCanvas>>('canvas')
+const canvasRef = useTemplateRef('canvas')
 
 const languageName = computed(() => language.value?.name ?? '')
-const accents = computed(() => language.value?.accents ?? [])
+const typedName = computed(() =>
+  direction.value === 'to-english' ? ENGLISH.name : languageName.value,
+)
+const accents = computed(() =>
+  direction.value === 'to-english' ? [] : (language.value?.accents ?? []),
+)
 const showsAccentBar = computed(
   () => accountStore.preferences.strictAccents && accents.value.length > 0,
 )
@@ -62,11 +70,22 @@ const canPause = computed(() => story.value !== null && !session.isCompleted)
 const nextStoryPath = computed(() => {
   const position = stories.value.findIndex((item) => item.id === details.value?.id)
   const next = stories.value[position + 1]
-  return next ? formatPracticePath(next.language, next.level, next.id) : ''
+  return next
+    ? formatPracticePath({
+        language: next.language,
+        level: next.level,
+        storyId: next.id,
+        direction: direction.value,
+      })
+    : ''
 })
 const isLevelFinished = computed(() =>
   stories.value.every(
-    (item) => item.id === details.value?.id || historyStore.finishedIds.has(item.id),
+    (item) =>
+      item.id === details.value?.id ||
+      historyStore.finishedKeys.has(
+        formatProgressKey({ storyId: item.id, direction: direction.value }),
+      ),
   ),
 )
 
@@ -107,22 +126,28 @@ useSeoMeta({
       id="main-content"
       class="mx-auto flex w-full max-w-5xl flex-1 flex-col px-5 py-8 sm:px-8"
     >
-      <section v-if="hasFailed" class="flex flex-col items-start gap-4">
+      <section
+        v-if="hasFailed"
+        data-view="story-error"
+        class="flex flex-col items-start gap-4"
+      >
         <h2 class="text-2xl font-semibold">This story did not load</h2>
         <p class="text-(--ink-secondary)">
           It may have been removed. Pick another one, or check your connection.
         </p>
-        <UiButton variant="primary" to="/practice">Back to stories</UiButton>
+        <UiButton data-action="back-to-stories" variant="primary" to="/practice"
+          >Back to stories</UiButton
+        >
       </section>
 
       <p v-else-if="!story" class="text-(--ink-secondary)" role="status">Opening story…</p>
 
-      <StorySummary
+      <PracticeStorySummary
         v-else-if="session.isCompleted"
         :story="story"
         :session="session"
         :active-duration-ms="timer.activeDurationMs"
-        :language-name="languageName"
+        :language-name="typedName"
         :level-label="levelLabel"
         :is-level-finished="isLevelFinished"
         :next-story-path="nextStoryPath"
@@ -132,16 +157,15 @@ useSeoMeta({
       <template v-else>
         <div class="my-auto flex flex-col gap-8 pb-8">
           <PracticeSourceStoryPane
-            :sentences="story.sentences"
+            :story="story"
             :active-sentence-index="session.sentenceIndex"
-            :language-code="story.language"
           />
           <PracticeTranslationCanvas
             ref="canvas"
             :session="session"
-            :language-label="languageName"
-            :language-code="story.language"
-            :dir="story.dir"
+            :language-label="typedName"
+            :language-code="story.typed.language"
+            :dir="story.typed.dir"
             :show-word-slots="accountStore.preferences.showWordSlots"
             :is-paused="timer.isPaused"
             @typed="type"
@@ -158,11 +182,11 @@ useSeoMeta({
         </div>
 
         <div class="flex justify-between gap-3">
-          <UiButton @mousedown.prevent @click="skip">
+          <UiButton data-action="skip-word" @mousedown.prevent @click="skip">
             <span>Skip word</span>
             <UiKeyHint name="Tab" />
           </UiButton>
-          <UiButton @mousedown.prevent @click="peek">
+          <UiButton data-action="show-letter" @mousedown.prevent @click="peek">
             <span>Show letter</span>
             <UiKeyHint name="Alt" />
           </UiButton>

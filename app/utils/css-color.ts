@@ -1,8 +1,8 @@
 /** Normalized RGBA color channels in the `[0, 1]` range for WebGL uniforms. */
-export type RgbaTuple = [number, number, number, number]
+type RgbaTuple = [number, number, number, number]
 
 /** Resolved background and foreground RGBA colors read from a DOM element. */
-export interface ElementColorPair {
+interface ElementColorPair {
   /** Computed CSS `background-color` as normalized RGBA. */
   back: RgbaTuple
   /** Computed CSS `color` as normalized RGBA. */
@@ -11,7 +11,7 @@ export interface ElementColorPair {
 
 // Rasterize any CSS color string (including oklch) into normalized sRGB RGBA via a 1x1 canvas.
 /** Convert a CSS color value into a normalized RGBA tuple for WebGL shader uniforms. */
-export function resolveCssColorToRgba(cssColor: string): RgbaTuple {
+function resolveCssColorToRgba(cssColor: string): RgbaTuple {
   const probe = document.createElement('canvas')
   probe.width = 1
   probe.height = 1

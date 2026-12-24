@@ -1,5 +1,16 @@
 import { intervalToDuration } from 'date-fns'
-import { millisecondsInMinute, minutesInHour } from 'date-fns/constants'
+import {
+  millisecondsInMinute,
+  millisecondsInSecond,
+  minutesInHour,
+  secondsInMinute,
+} from 'date-fns/constants'
+
+interface TimePart {
+  value: number
+  /** Unit written after the value. */
+  suffix: string
+}
 
 /** Format an elapsed millisecond duration as `m:ss`. */
 export function formatElapsedDuration(durationMs: number): string {
@@ -11,9 +22,18 @@ export function formatElapsedDuration(durationMs: number): string {
 }
 
 /** Split total practice time into the hours and minutes to show. Hours are left out below one. */
-export function splitPracticeTime(durationMs: number): { value: number; suffix: string }[] {
+export function splitPracticeTime(durationMs: number): TimePart[] {
   const totalMinutes = Math.round(durationMs / millisecondsInMinute)
   const hours = Math.floor(totalMinutes / minutesInHour)
   const minutes = { value: totalMinutes % minutesInHour, suffix: ' min' }
   return hours > 0 ? [{ value: hours, suffix: ' h' }, minutes] : [minutes]
+}
+
+/** Split the time of one story into minutes and seconds to show. */
+export function splitStoryTime(durationMs: number): TimePart[] {
+  const totalSeconds = Math.floor(durationMs / millisecondsInSecond)
+  return [
+    { value: Math.floor(totalSeconds / secondsInMinute), suffix: ' min' },
+    { value: totalSeconds % secondsInMinute, suffix: ' s' },
+  ]
 }

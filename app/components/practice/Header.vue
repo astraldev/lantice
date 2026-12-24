@@ -19,10 +19,6 @@ const emit = defineEmits<{
 }>()
 
 defineProps<HeaderProps>()
-
-function handlePause() {
-  emit('paused')
-}
 </script>
 
 <template>
@@ -31,6 +27,7 @@ function handlePause() {
       class="mx-auto flex w-full max-w-5xl items-center gap-2 px-5 pt-2 sm:gap-3 sm:px-8 sm:pt-3"
     >
       <UiButton
+        data-action="leave-story"
         variant="icon"
         to="/practice"
         aria-label="Leave story"
@@ -48,11 +45,12 @@ function handlePause() {
         {{ formattedDuration }}
       </span>
       <UiButton
+        data-action="pause"
         variant="icon"
         aria-label="Pause"
         button-class="-mr-2 pointer-coarse:-mr-3"
         :disabled="!canPause"
-        @click="handlePause"
+        @click="emit('paused')"
       >
         <Icon name="lucide:pause" class="size-5" aria-hidden="true" />
       </UiButton>
@@ -62,7 +60,7 @@ function handlePause() {
     >
       <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
       <span class="ml-2">{{ levelLabel }}</span>
-      <span class="ml-2 tabular-nums">{{ sentenceLabel }}</span>
+      <span data-view="sentence-position" class="ml-2 tabular-nums">{{ sentenceLabel }}</span>
     </h1>
   </header>
 </template>

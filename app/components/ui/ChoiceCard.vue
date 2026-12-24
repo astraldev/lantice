@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { cva } from 'class-variance-authority'
-import { cn } from 'cn'
 import { computed } from 'vue'
 
 const cardVariants = cva('flex size-full gap-4 rounded-2xl transition-colors', {
@@ -30,7 +29,7 @@ const props = withDefaults(defineProps<ChoiceCardProps>(), {
 })
 
 const cardClass = computed(() =>
-  cn(cardVariants({ layout: props.layout, selected: props.isSelected })),
+  cardVariants({ layout: props.layout, selected: props.isSelected }),
 )
 </script>
 

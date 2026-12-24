@@ -1,8 +1,11 @@
 import * as v from 'valibot'
+import { CEFR_LEVELS, SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 
 const text = v.pipe(v.string(), v.maxLength(2000))
 const amount = v.pipe(v.number(), v.finite(), v.minValue(0))
-const level = v.picklist(['A0', 'A1', 'A2', 'B1', 'B2'])
+const level = v.picklist(CEFR_LEVELS.map((entry) => entry.code))
+const direction = v.picklist(['from-english', 'to-english'])
+const languageCode = v.picklist(SUPPORTED_LANGUAGES.map((entry) => entry.code))
 
 const preferencesSchema = v.object({
   /** Accents must be typed exactly. */
@@ -24,10 +27,12 @@ const accountSchema = v.object({
 })
 
 const sessionSchema = v.object({
-  /** `${accountId}:${storyId}`. */
+  /** `${accountId}:${progress key}`. */
   id: text,
   accountId: text,
   storyId: text,
+  /** Side of the story that was typed. Missing means the translation. */
+  direction: v.optional(direction),
   storyTitle: text,
   language: text,
   level,
@@ -63,8 +68,12 @@ const snapshotSchema = v.object({
   account: accountSchema,
   sessions: v.array(sessionSchema),
   skippedWords: v.array(skippedWordSchema),
-  /** Language and level in use, adopted by a device that has no profile yet. */
-  course: v.optional(v.object({ language: text, level })),
+  /** Language, level, and direction in use, adopted by a device that has no profile yet. */
+  course: v.optional(
+    v.object({ language: languageCode, level, direction: v.optional(direction) }),
+  ),
+  /** Lets a device that was just paired find this one again. Never part of a backup. */
+  syncSecret: v.optional(text),
 })
 
 export type AccountPreferences = v.InferOutput<typeof preferencesSchema>
@@ -74,9 +83,19 @@ export type SkippedWordEntry = v.InferOutput<typeof skippedWordSchema>
 /** Everything one profile stores on a device. */
 export type ProfileSnapshot = v.InferOutput<typeof snapshotSchema>
 
+/** Name of a profile whose owner has not given one. */
+export const DEFAULT_NAME = 'Learner'
+
 /** Read a snapshot from JSON. Throws when the shape is not a profile snapshot. */
 export function parseSnapshot(json: string): ProfileSnapshot {
   return v.parse(snapshotSchema, JSON.parse(json))
+}
+
+/** Tell apart the progress of a story in each direction. */
+export function formatProgressKey(
+  entry: Pick<PracticeSessionRecord, 'storyId' | 'direction'>,
+): string {
+  return entry.direction === 'to-english' ? `${entry.storyId}:en` : entry.storyId
 }
 
 /** Build the storage key of a skipped word. */
@@ -85,6 +104,23 @@ export function formatWordId(
   entry: Pick<SkippedWordEntry, 'language' | 'word'>,
 ): string {
   return `${accountId}:${entry.language}:${entry.word.toLocaleLowerCase()}`
+}
+
+function hasDetails(account: LocalAccount): boolean {
+  return account.displayName !== DEFAULT_NAME || Boolean(account.place ?? account.ageRange)
+}
+
+/** Keep the latest account, but not one that is newer only because it is still blank. */
+function mergeAccounts(local: LocalAccount, incoming: LocalAccount): LocalAccount {
+  const latest = pickLatest(local, incoming)
+  const other = latest === local ? incoming : local
+  const named = hasDetails(latest) ? latest : other
+  return {
+    ...latest,
+    displayName: named.displayName,
+    place: named.place,
+    ageRange: named.ageRange,
+  }
 }
 
 /** Combine two profiles into the local one, keeping the latest progress of each. */
@@ -97,15 +133,14 @@ export function mergeSnapshots(
   }
 
   const accountId = local.account.id
-  const isSameProfile = incoming.account.id === accountId
-  const isIncomingNewer = incoming.account.updatedAtMs > local.account.updatedAtMs
 
-  const sessions = new Map(local.sessions.map((item) => [item.storyId, item]))
+  const sessions = new Map(local.sessions.map((item) => [formatProgressKey(item), item]))
   for (const item of incoming.sessions) {
-    const own = sessions.get(item.storyId)
-    sessions.set(item.storyId, {
+    const key = formatProgressKey(item)
+    const own = sessions.get(key)
+    sessions.set(key, {
       ...pickLatest(own, item),
-      id: `${accountId}:${item.storyId}`,
+      id: `${accountId}:${key}`,
       accountId,
       finishedOnce: [own, item].some((entry) => entry?.completed || entry?.finishedOnce),
     })
@@ -124,7 +159,7 @@ export function mergeSnapshots(
   }
 
   return {
-    account: isSameProfile && isIncomingNewer ? incoming.account : local.account,
+    account: { ...mergeAccounts(local.account, incoming.account), id: accountId },
     sessions: [...sessions.values()],
     skippedWords: [...words.values()],
   }

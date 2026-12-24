@@ -7,26 +7,14 @@ import { formatWordKey } from '~~/shared/utils/word-key'
 
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
-/** Word that was skipped, with the sentence it came from. */
-export interface SkippedWordRecord {
-  /** Position as `${sentenceIndex}:${wordIndex}`. */
-  key: string
-  /** Word in the target language. */
-  word: string
-  /** Short English meaning. */
-  gloss: string
-  /** English sentence. */
-  sourceSentence: string
-}
-
-export interface TranslationSessionOptions {
+interface TranslationSessionOptions {
   /** Sentences to translate, in order. */
   sentences: MaybeRefOrGetter<AlignedSentence[]>
   /** Accents must be typed exactly. @default false */
   strictAccents?: MaybeRefOrGetter<boolean>
 }
 
-export type SavedSession = Pick<
+type SavedSession = Pick<
   PracticeSessionRecord,
   'sentenceIndex' | 'wordIndex' | 'skippedKeys' | 'correctChars' | 'totalTypedChars'
 >
@@ -59,7 +47,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
       sentenceIndex.value === sentences.value.length - 1 &&
       wordIndex.value === (activeSentence.value?.tokens.length ?? 0) - 1,
   )
-  const skippedWords = computed<SkippedWordRecord[]>(() => {
+  const skippedWords = computed(() => {
     const keys = new Set(skippedKeys.value)
     return sentences.value.flatMap((sentence) =>
       sentence.tokens

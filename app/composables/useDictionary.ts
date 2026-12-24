@@ -1,6 +1,6 @@
 import { computed } from 'vue'
 
-export interface DictionaryLookup {
+interface DictionaryLookup {
   /** Word as written in the story. */
   word: string
   /** ISO 639-1 language code. */

@@ -27,7 +27,7 @@ const buttonVariants = cva(
   },
 )
 
-export type ButtonVariant = NonNullable<VariantProps<typeof buttonVariants>['variant']>
+type ButtonVariant = NonNullable<VariantProps<typeof buttonVariants>['variant']>
 
 export interface ButtonProps {
   /** Visual hierarchy of the control. @default 'secondary' */

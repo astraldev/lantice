@@ -34,7 +34,7 @@ const props = withDefaults(defineProps<DialogProps>(), {
   contentClass: '',
 })
 
-useAnimatedHeight(useTemplateRef<HTMLElement>('content'))
+useAnimatedHeight(useTemplateRef('content'))
 
 const panelClass = computed(() =>
   cn(
@@ -66,6 +66,7 @@ const descriptionClass = computed(() =>
           <slot />
           <DialogClose as-child>
             <UiButton
+              data-action="close-dialog"
               variant="icon"
               aria-label="Close"
               button-class="absolute top-5 right-4 sm:top-7 sm:right-6"

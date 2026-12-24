@@ -4,20 +4,24 @@ import type {
   CefrLevel,
   CorpusManifest,
   Story,
+  StoryDirection,
   StoryListItem,
   WordIndex,
 } from '~~/shared/types/corpus'
+import { orientStory } from '~~/shared/utils/orient-story'
 
-export interface CorpusLevelOptions {
+interface CorpusLevelOptions {
   /** ISO 639-1 language code. */
   language: MaybeRefOrGetter<string>
   /** CEFR level. */
   level: MaybeRefOrGetter<CefrLevel>
 }
 
-export interface StoryOptions extends CorpusLevelOptions {
+interface StoryOptions extends CorpusLevelOptions {
   /** Story to open. @default the first story of the level */
   storyId?: MaybeRefOrGetter<string | undefined>
+  /** Side of the story to type. */
+  direction: MaybeRefOrGetter<StoryDirection>
 }
 
 // Hosts serve `public/` in front of the app server, so stories are fetched in the browser only.
@@ -32,7 +36,7 @@ export function useCorpusManifest() {
 /** Load the alphabetical word list of a language. */
 export function useWordIndex(language: MaybeRefOrGetter<string>) {
   const path = computed(() => `/corpus/${toValue(language)}/words.json`)
-  return useAsyncData<WordIndex>(path, () => $fetch<WordIndex>(path.value), {
+  return useAsyncData(path, () => $fetch<WordIndex>(path.value), {
     server: false,
     default: () => ({ sentences: [], words: [] }),
   })
@@ -41,7 +45,7 @@ export function useWordIndex(language: MaybeRefOrGetter<string>) {
 /** Load the stories of one level. */
 export function useCorpusLevel(options: CorpusLevelOptions) {
   const path = computed(() => `${formatLevelPath(options)}/index.json`)
-  const { data: stories, error } = useAsyncData<StoryListItem[]>(
+  const { data: stories, error } = useAsyncData(
     path,
     () => $fetch<StoryListItem[]>(path.value),
     { server: false, default: () => [] },
@@ -59,10 +63,13 @@ export function useStory(options: StoryOptions) {
   const path = computed(() =>
     details.value ? `${formatLevelPath(options)}/${details.value.id}.json` : '',
   )
-  const { data: story, error: storyError } = useAsyncData<Story | null>(
+  const { data, error: storyError } = useAsyncData(
     () => path.value || 'no-story',
     async () => (path.value ? $fetch<Story>(path.value) : null),
     { server: false, default: () => null },
+  )
+  const story = computed(() =>
+    data.value ? orientStory(data.value, toValue(options.direction)) : null,
   )
   /** True when a request failed, or when a saved link names a story that no longer exists. */
   const hasFailed = computed(() => {

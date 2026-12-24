@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
+import type { LanguageCode } from '~~/shared/types/corpus'
 
 import { useCorpusManifest } from '~/composables/useCorpus'
 import { useCourseStore } from '~/stores/practice/course'
@@ -19,7 +20,7 @@ const languages = computed(() =>
 )
 const sources = computed(() => manifest.value.sources)
 
-function pick(code: string) {
+function pick(code: LanguageCode) {
   courseStore.course.language = code
 }
 
@@ -36,16 +37,18 @@ useSeoMeta({
     <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       <li v-for="item in languages" :key="item.language.code">
         <NuxtLink
+          data-action="pick-language"
+          :data-value="item.language.code"
           to="/onboarding?step=3"
           class="block h-full overflow-hidden rounded-2xl bg-(--surface-subtle) transition-colors hover:bg-(--border-subtle)"
           @click="pick(item.language.code)"
         >
-          <LanguageCardFace
+          <CourseLanguageCardFace
             :language="item.language"
             :is-active="item.language.code === courseStore.language.code"
           >
             <span class="text-(--ink-secondary)"> {{ item.storyCount }} stories </span>
-          </LanguageCardFace>
+          </CourseLanguageCardFace>
         </NuxtLink>
       </li>
     </ul>

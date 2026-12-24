@@ -72,10 +72,6 @@ function pickStory(id: string) {
   storyId.value = id
 }
 
-function goBack() {
-  void goToStep(stepIndex.value - 1)
-}
-
 async function submitStep() {
   if (!isLastStep.value) {
     goForward()
@@ -85,8 +81,7 @@ async function submitStep() {
   isSaving.value = true
   try {
     await saveDetails()
-    const { language, course } = courseStore
-    await router.push(formatPracticePath(language.code, course.level, storyId.value))
+    await router.push(formatPracticePath({ ...courseStore.course, storyId: storyId.value }))
   } finally {
     isSaving.value = false
   }
@@ -109,7 +104,11 @@ useSeoMeta({
         aria-hidden="true"
         class="story-progress h-1.5 flex-1"
       />
-      <p class="text-sm text-(--ink-secondary) tabular-nums" role="status">
+      <p
+        data-view="step-position"
+        class="text-sm text-(--ink-secondary) tabular-nums"
+        role="status"
+      >
         {{ progressLabel }}
       </p>
     </div>
@@ -123,20 +122,25 @@ useSeoMeta({
           v-model:age-range="ageRange"
         />
       </div>
-      <OnboardingLanguageStep v-else-if="step === 'language'" @picked="goForward" />
-      <OnboardingLevelStep v-else-if="step === 'level'" />
+      <CourseLanguageStep v-else-if="step === 'language'" @picked="goForward" />
+      <CourseLevelStep v-else-if="step === 'level'" />
       <div v-else class="flex flex-col gap-6">
-        <OnboardingStoryStep :selected-id="storyId" @selected="pickStory" />
-        <SettingsPreferenceChecks :has-accents="hasAccents" />
+        <CourseStoryStep :selected-id="storyId" @selected="pickStory" />
+        <CourseDirectionPicker class="self-start" />
+        <ProfilePreferenceChecks :has-accents="hasAccents" />
       </div>
     </div>
 
     <div class="flex items-center gap-3">
-      <UiButton v-if="stepIndex > 0" @click="goBack">Back</UiButton>
-      <UiButton variant="primary" type="submit" :disabled="isSaving">
+      <UiButton v-if="stepIndex > 0" data-action="back" @click="goToStep(stepIndex - 1)"
+        >Back</UiButton
+      >
+      <UiButton data-action="continue" variant="primary" type="submit" :disabled="isSaving">
         {{ continueLabel }}
       </UiButton>
-      <UiButton v-if="step === 'details'" @click="skipDetails">Skip</UiButton>
+      <UiButton v-if="step === 'details'" data-action="skip-details" @click="skipDetails"
+        >Skip</UiButton
+      >
     </div>
   </form>
 </template>

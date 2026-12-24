@@ -9,12 +9,12 @@ export default defineNuxtConfig({
   modules: [
     '@nuxt/fonts',
     '@nuxt/icon',
-    '@nuxt/image',
     '@nuxtjs/color-mode',
     '@nuxtjs/seo',
     '@pinia/nuxt',
     '@vueuse/nuxt',
     'nanime',
+    '@nuxtjs/mdc',
   ],
 
   css: ['~/assets/css/main.css'],
@@ -28,6 +28,18 @@ export default defineNuxtConfig({
   app: {
     head: {
       meta: [{ name: 'color-scheme', content: 'light dark' }],
+      link: [
+        { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
+        { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+      ],
+      script: [
+        {
+          // Runs before the page is drawn, so nothing moves when effects are off.
+          innerHTML:
+            "if(localStorage.getItem('effects')==='false')document.documentElement.classList.add('no-effects')",
+        },
+      ],
     },
   },
 
@@ -53,8 +65,14 @@ export default defineNuxtConfig({
     '/api/dictionary/**': { cache: { maxAge: secondsInWeek } },
   },
 
+  mdc: {
+    highlight: false,
+    headings: { anchorLinks: false },
+  },
+
   icon: {
     mode: 'svg',
+    customCollections: [{ prefix: 'brand', dir: './design/logo' }],
   },
 
   nanime: {
@@ -67,6 +85,7 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    serverAssets: [{ baseName: 'legal', dir: '../content/legal' }],
     experimental: {
       websocket: true,
     },

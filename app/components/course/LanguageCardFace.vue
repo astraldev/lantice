@@ -1,14 +1,14 @@
 <script setup lang="ts">
 import type { LanguageCatalogEntry } from '~~/shared/data/languages'
 
-export interface CardFaceProps {
+export interface LanguageCardFaceProps {
   /** Language to present. */
   language: LanguageCatalogEntry
   /** Draw the dithered edge that marks the chosen card. @default false */
   isActive?: boolean
 }
 
-withDefaults(defineProps<CardFaceProps>(), { isActive: false })
+withDefaults(defineProps<LanguageCardFaceProps>(), { isActive: false })
 </script>
 
 <template>

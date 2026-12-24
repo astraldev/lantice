@@ -2,21 +2,19 @@
 import { computed, ref, watch } from 'vue'
 
 import { useAccountStore } from '~/stores/profile/account'
-
-interface SavedDetails {
-  name: string
-  place: string
-  ageRange: string
-}
+import { useEffectsStore } from '~/stores/profile/effects'
+import { usePairedDevicesStore } from '~/stores/profile/paired-devices'
 
 const router = useRouter()
 const accountStore = useAccountStore()
+const effects = useEffectsStore()
+const pairedDevices = usePairedDevicesStore()
 
 const name = ref('')
 const place = ref('')
 const ageRange = ref('')
 
-const saved = computed<SavedDetails>(() => ({
+const saved = computed(() => ({
   name: accountStore.account?.displayName ?? '',
   place: accountStore.account?.place ?? '',
   ageRange: accountStore.account?.ageRange ?? '',
@@ -38,6 +36,8 @@ async function saveDetails() {
 }
 
 async function deleteProfile() {
+  // Otherwise a paired device would bring the profile back.
+  pairedDevices.forgetAll()
   await accountStore.deleteAccount()
   await router.push('/')
 }
@@ -55,7 +55,7 @@ watch(
 
 useSeoMeta({
   title: 'Settings',
-  description: 'Your details, typing preferences, and device sync.',
+  description: 'Your details, preferences, and device sync.',
 })
 </script>
 
@@ -64,31 +64,42 @@ useSeoMeta({
     <SitePageHeader title="Settings" />
 
     <div class="grid gap-x-16 gap-y-12 md:grid-cols-2 lg:gap-x-28">
-      <SettingsCard title="About you" description="Saved only on this device.">
+      <ProfileSettingsCard title="About you" description="Saved only on your devices.">
         <form class="flex w-full flex-col items-start gap-5" @submit.prevent="saveDetails">
           <ProfileDetailFields
             v-model:name="name"
             v-model:place="place"
             v-model:age-range="ageRange"
           />
-          <UiButton type="submit" :disabled="!canSave">Save</UiButton>
+          <UiButton data-action="save-details" type="submit" :disabled="!canSave"
+            >Save</UiButton
+          >
         </form>
-      </SettingsCard>
+      </ProfileSettingsCard>
 
-      <SettingsCard
+      <ProfileSettingsCard
         title="Other devices"
-        description="Copy your progress to a phone or computer."
+        description="Connect a phone or computer once, and they update each other whenever both have the app open."
       >
-        <SyncDialog />
-      </SettingsCard>
+        <SyncPanel />
+      </ProfileSettingsCard>
 
-      <SettingsCard title="Typing">
-        <SettingsPreferenceList />
-      </SettingsCard>
+      <ProfileSettingsCard title="Preferences">
+        <ProfilePreferenceList />
+        <UiSwitch
+          data-action="switch-effects"
+          v-model="effects.isEnabled"
+          label="Effects"
+          description="Animations and confetti"
+        />
+      </ProfileSettingsCard>
 
-      <SettingsCard title="Your data" description="Everything is saved on this device only.">
-        <SettingsDeleteDialog @confirmed="deleteProfile" />
-      </SettingsCard>
+      <ProfileSettingsCard
+        title="Your data"
+        description="Everything is saved only on your devices."
+      >
+        <ProfileDeleteDialog @confirmed="deleteProfile" />
+      </ProfileSettingsCard>
     </div>
   </div>
 </template>

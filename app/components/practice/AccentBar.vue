@@ -11,10 +11,6 @@ const emit = defineEmits<{
 }>()
 
 defineProps<AccentBarProps>()
-
-function insertAccent(char: string) {
-  emit('inserted', char)
-}
 </script>
 
 <template>
@@ -22,10 +18,12 @@ function insertAccent(char: string) {
     <button
       v-for="char in characters"
       :key="char"
+      data-action="insert-accent"
+      :data-value="char"
       type="button"
       class="size-11 raised rounded-2xl border border-(--border-subtle) bg-(--surface-subtle) text-lg font-medium transition hover:border-(--border-strong)"
       @mousedown.prevent
-      @click="insertAccent(char)"
+      @click="emit('inserted', char)"
     >
       {{ char }}
     </button>

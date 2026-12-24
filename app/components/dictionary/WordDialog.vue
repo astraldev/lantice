@@ -20,6 +20,10 @@ const lookup = computed(() => dictionary.lookup.value ?? { word: '', language: '
     hides-description
     content-class="max-sm:mb-4"
   >
-    <DictionaryDefinition :word="lookup.word" :language="lookup.language" />
+    <DictionaryDefinition
+      data-view="word-panel"
+      :word="lookup.word"
+      :language="lookup.language"
+    />
   </UiDialog>
 </template>

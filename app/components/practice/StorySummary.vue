@@ -1,22 +1,22 @@
 <script setup lang="ts">
-import { millisecondsInSecond, secondsInMinute } from 'date-fns/constants'
 import { computed, onMounted, useTemplateRef } from 'vue'
-import type { Story } from '~~/shared/types/corpus'
+import type { PlayableStory } from '~~/shared/types/corpus'
 
-import type { Stat } from '~/components/ui/StatList.vue'
 import { useConfetti } from '~/composables/useConfetti'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { calculateAccuracyPercent, calculateWordsPerMinute } from '~/utils/practice/metrics'
+import { formatProgressKey } from '~/utils/storage/snapshot'
+import { splitStoryTime } from '~/utils/time'
 
 export interface StorySummaryProps {
   /** Finished story. */
-  story: Story
+  story: PlayableStory
   /** Session the story was finished in. */
   session: TranslationSession
   /** Practice time without pauses. */
   activeDurationMs: number
-  /** Language of the story in English. */
+  /** Name of the language that was typed. */
   languageName: string
   /** Language and level, such as `French A1`. */
   levelLabel: string
@@ -34,7 +34,7 @@ const props = defineProps<StorySummaryProps>()
 
 const historyStore = usePracticeHistoryStore()
 
-const heroRef = useTemplateRef<HTMLElement>('hero')
+const heroRef = useTemplateRef('hero')
 const { celebrate } = useConfetti(heroRef)
 
 const praise = computed(() =>
@@ -42,27 +42,26 @@ const praise = computed(() =>
 )
 const milestone = computed(() => {
   // The finished story may still be on its way into the history.
-  const count = new Set([...historyStore.finishedIds, props.story.id]).size
+  const key = formatProgressKey({ storyId: props.story.id, direction: props.story.direction })
+  const count = new Set([...historyStore.finishedKeys, key]).size
   return count === 1 ? 'That’s your first story.' : `That’s ${count} stories now.`
 })
-const stats = computed<Stat[]>(() => {
+const stats = computed(() => {
   const { activeDurationMs, session, story } = props
   const wordCount = story.wordCount - session.skippedKeys.length
-  const seconds = Math.floor(activeDurationMs / millisecondsInSecond)
   const measures = [
-    { label: 'Words typed', parts: [{ value: wordCount, suffix: '' }] },
-    { label: 'Accuracy', parts: [{ value: calculateAccuracyPercent(session), suffix: '%' }] },
+    { id: 'words-typed', label: 'Words typed', parts: [{ value: wordCount, suffix: '' }] },
     {
+      id: 'accuracy',
+      label: 'Accuracy',
+      parts: [{ value: calculateAccuracyPercent(session), suffix: '%' }],
+    },
+    {
+      id: 'speed',
       label: 'Words a minute',
       parts: [{ value: calculateWordsPerMinute({ wordCount, activeDurationMs }), suffix: '' }],
     },
-    {
-      label: 'Time',
-      parts: [
-        { value: Math.floor(seconds / secondsInMinute), suffix: ' min' },
-        { value: seconds % secondsInMinute, suffix: ' s' },
-      ],
-    },
+    { id: 'time', label: 'Time', parts: splitStoryTime(activeDurationMs) },
   ]
   // A zero says nothing good, so it is left out.
   return measures
@@ -70,12 +69,11 @@ const stats = computed<Stat[]>(() => {
     .filter((stat) => stat.parts.length > 0)
 })
 const skippedWords = computed(() =>
-  props.session.skippedWords.map((item) => ({ ...item, language: props.story.language })),
+  props.session.skippedWords.map((item) => ({
+    ...item,
+    language: props.story.typed.language,
+  })),
 )
-
-function handleRestart() {
-  emit('restarted')
-}
 
 onMounted(() => {
   void celebrate({ particleCount: 140, spread: 100, startVelocity: 38 })
@@ -83,7 +81,11 @@ onMounted(() => {
 </script>
 
 <template>
-  <section aria-label="Story summary" class="flex flex-col gap-16 py-4 sm:gap-24 sm:py-10">
+  <section
+    data-view="story-summary"
+    aria-label="Story summary"
+    class="flex flex-col gap-16 py-4 sm:gap-24 sm:py-10"
+  >
     <div class="flex flex-col gap-12 sm:gap-16">
       <div ref="hero" class="grid items-center gap-12 md:grid-cols-[1.4fr_1fr]">
         <div class="flex flex-col items-start gap-8">
@@ -97,11 +99,18 @@ onMounted(() => {
           </div>
 
           <div class="flex flex-wrap items-center gap-3">
-            <UiButton v-if="nextStoryPath" variant="primary" :to="nextStoryPath">
+            <UiButton
+              v-if="nextStoryPath"
+              data-action="next-story"
+              variant="primary"
+              :to="nextStoryPath"
+            >
               Next story
             </UiButton>
-            <UiButton v-else variant="primary" to="/languages">Pick a new level</UiButton>
-            <UiButton @click="handleRestart">Play again</UiButton>
+            <UiButton v-else data-action="pick-new-level" variant="primary" to="/languages"
+              >Pick a new level</UiButton
+            >
+            <UiButton data-action="play-again" @click="emit('restarted')">Play again</UiButton>
           </div>
         </div>
         <UiIllustration name="reading" alt="" figure-class="max-md:hidden" />
@@ -119,6 +128,6 @@ onMounted(() => {
       <DictionarySkippedWordList :words="skippedWords" />
     </div>
 
-    <StoryReview :story="story" :skipped-keys="session.skippedKeys" />
+    <PracticeStoryReview :story="story" :skipped-keys="session.skippedKeys" />
   </section>
 </template>

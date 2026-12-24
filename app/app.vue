@@ -1,3 +1,16 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+
+import { useAutoSync } from '~/composables/useAutoSync'
+import { useEffectsStore } from '~/stores/profile/effects'
+
+const effects = useEffectsStore()
+const rootClass = computed(() => (effects.isEnabled ? '' : 'no-effects'))
+
+useAutoSync()
+useHead({ htmlAttrs: { class: rootClass } })
+</script>
+
 <template>
   <a
     href="#main-content"

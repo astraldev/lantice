@@ -32,6 +32,8 @@ const MENU_GROUPS: SiteLinkGroup[] = [
       <UiButton
         v-for="link in PRIMARY_LINKS"
         :key="link.to"
+        data-action="open-page"
+        :data-value="link.to"
         variant="ghost"
         :to="link.to"
         exact-active-class="text-(--ink-primary) underline decoration-(--accent) underline-offset-8"
@@ -41,6 +43,8 @@ const MENU_GROUPS: SiteLinkGroup[] = [
     </nav>
     <div class="-mr-2 flex max-sm:ml-auto pointer-coarse:-mr-3">
       <UiButton
+        data-action="open-page"
+        :data-value="SETTINGS_LINK.to"
         variant="icon"
         :to="SETTINGS_LINK.to"
         :aria-label="SETTINGS_LINK.label"

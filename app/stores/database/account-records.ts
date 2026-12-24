@@ -7,7 +7,7 @@ interface AccountRecord {
   updatedAtMs: number
 }
 
-export interface AccountRecordsOptions<TRecord extends AccountRecord> {
+interface AccountRecordsOptions<TRecord extends AccountRecord> {
   /** Read every record of an account. */
   list: (accountId: string) => Promise<TRecord[]>
   /** Write one record. */
@@ -27,19 +27,17 @@ export function useAccountRecords<TRecord extends AccountRecord>(
     () => accountStore.isHydrated && loadedAccountId.value === accountStore.accountId,
   )
 
-  function setRecords(items: TRecord[]) {
-    records.value = items.toSorted((a, b) => b.updatedAtMs - a.updatedAtMs)
-  }
-
   async function load() {
     const accountId = accountStore.accountId
-    setRecords(accountId ? await options.list(accountId) : [])
+    const items = accountId ? await options.list(accountId) : []
+    records.value = items.toSorted((a, b) => b.updatedAtMs - a.updatedAtMs)
     loadedAccountId.value = accountId
   }
 
   async function save(record: TRecord) {
     await options.save(record)
-    setRecords([...records.value.filter((item) => item.id !== record.id), record])
+    await load()
+    accountStore.markEdited()
   }
 
   watch([() => accountStore.accountId, () => accountStore.revision], load, {

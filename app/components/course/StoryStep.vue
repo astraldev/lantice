@@ -37,7 +37,12 @@ function handleSelect(id: string) {
   </p>
   <ul v-else class="grid min-h-60 content-start gap-3 sm:grid-cols-2 sm:gap-4">
     <li v-for="item in items" :key="item.id">
-      <UiChoiceCard :is-selected="item.id === activeId" @click="handleSelect(item.id)">
+      <UiChoiceCard
+        data-action="pick-first-story"
+        :data-value="item.id"
+        :is-selected="item.id === activeId"
+        @click="handleSelect(item.id)"
+      >
         <span class="flex h-full flex-col gap-1">
           <bdi class="text-lg font-medium" :lang="item.language">{{ item.title }}</bdi>
           <span class="text-(--ink-secondary)">{{ item.summary }}</span>
