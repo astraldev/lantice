@@ -89,7 +89,7 @@ defineProps<MobileMenuProps>()
           </section>
         </nav>
 
-        <SiteCredit class="mt-auto px-3 pt-6 text-sm text-(--ink-secondary)" />
+        <SiteCredit class="mt-auto px-3 pt-6 pb-3 text-sm text-(--ink-secondary)" />
       </DialogContent>
     </DialogPortal>
   </DialogRoot>

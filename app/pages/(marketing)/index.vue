@@ -33,10 +33,12 @@ useSeoMeta({
 
 <template>
   <div class="flex flex-1 flex-col gap-16 sm:gap-24">
-    <section class="grid flex-1 items-center gap-10 md:grid-cols-2 lg:gap-16">
-      <div class="flex flex-col items-start gap-6">
+    <section
+      class="grid flex-1 items-center gap-14 max-sm:pt-6 md:grid-cols-2 md:gap-10 lg:gap-16"
+    >
+      <div class="flex flex-col items-start gap-8 sm:gap-6">
         <h1
-          class="text-4xl leading-[1.08] font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl"
+          class="text-4xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-5xl sm:leading-[1.08] lg:text-6xl"
         >
           Rewrite a story in a new language
         </h1>
@@ -62,7 +64,7 @@ useSeoMeta({
       </div>
     </section>
 
-    <ol data-stagger aria-label="How it works" class="grid gap-8 sm:grid-cols-3">
+    <ol data-stagger aria-label="How it works" class="grid gap-8 max-sm:px-2.5 sm:grid-cols-3">
       <li v-for="step in STEPS" :key="step.title" class="flex flex-col gap-2">
         <Icon :name="step.icon" class="size-7 text-(--accent)" aria-hidden="true" />
         <h2 class="text-xl font-semibold tracking-tight">{{ step.title }}</h2>

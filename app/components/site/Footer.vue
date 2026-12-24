@@ -1,7 +1,7 @@
 <template>
   <footer class="relative border-t border-(--border-subtle) bg-(--surface-page)">
     <div
-      class="mx-auto flex max-w-5xl flex-col gap-4 px-5 pt-7 pb-3 text-base text-(--ink-secondary) sm:flex-row sm:items-center sm:justify-between sm:px-8"
+      class="mx-auto flex max-w-5xl flex-col gap-4 px-7.5 pt-7 pb-3 text-base text-(--ink-secondary) sm:flex-row sm:items-center sm:justify-between sm:px-8"
     >
       <SiteCredit />
 
