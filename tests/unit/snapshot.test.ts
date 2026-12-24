@@ -81,6 +81,15 @@ describe('mergeSnapshots', () => {
     expect(mergeSnapshots(laptop, blank).account.displayName).toBe('laptop')
   })
 
+  it('drops progress from before a reset on either device, and keeps the reset', () => {
+    const reset = { ...laptop, account: { ...laptop.account, progressResetAtMs: 4 } }
+    const merged = mergeSnapshots(phone, reset)
+    expect(merged.account.progressResetAtMs).toBe(4)
+    expect(merged.sessions.map((item) => item.updatedAtMs)).toEqual([5])
+    expect(mergeSnapshots(reset, buildSnapshot('phone', 2, true)).sessions).toEqual([])
+    expect(mergeSnapshots(reset, buildSnapshot('phone', 2, true)).skippedWords).toEqual([])
+  })
+
   it('gives the same result when the same data arrives twice', () => {
     const once = mergeSnapshots(laptop, phone)
     expect(mergeSnapshots(once, phone)).toEqual(once)

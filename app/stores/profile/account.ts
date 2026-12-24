@@ -138,6 +138,24 @@ export const useAccountStore = defineStore('account', () => {
     account.value = null
   }
 
+  /**
+   * Remove the progress and skipped words but keep the details and preferences. The reset time
+   * goes with the account, so a paired device drops its older progress too.
+   */
+  async function resetProgress() {
+    const current = await ensureAccount()
+    await practiceDb.transact(RECORD_STORES, async (transaction) => {
+      for (const name of RECORD_STORES) {
+        const store = transaction.objectStore(name)
+        const keys = await store.index('by-account').getAllKeys(current.id)
+        await Promise.all(keys.map((key) => store.delete(key)))
+      }
+    })
+    const now = Date.now()
+    await persist({ ...current, progressResetAtMs: now, updatedAtMs: now })
+    revision.value += 1
+  }
+
   /** Write everything saved on this device as text, with extra fields for a paired device. */
   async function exportProfile(extra: Pick<ProfileSnapshot, 'syncSecret'> = {}) {
     const profile = await readProfile(await ensureAccount())
@@ -164,10 +182,20 @@ export const useAccountStore = defineStore('account', () => {
           }
         : null
       const merged = mergeSnapshots(own, incoming)
+      // Records from before a reset on the other device are gone from the merge.
+      const keptIds = new Set(
+        [...merged.sessions, ...merged.skippedWords].map((item) => item.id),
+      )
       await Promise.all([
         accountStore.put(merged.account),
         ...merged.sessions.map((item) => sessionStore.put(item)),
         ...merged.skippedWords.map((item) => wordStore.put(item)),
+        ...(own?.sessions ?? [])
+          .filter((item) => !keptIds.has(item.id))
+          .map((item) => sessionStore.delete(item.id)),
+        ...(own?.skippedWords ?? [])
+          .filter((item) => !keptIds.has(item.id))
+          .map((item) => wordStore.delete(item.id)),
       ])
     })
     if (isFirstProfile && incoming.course) {
@@ -193,6 +221,7 @@ export const useAccountStore = defineStore('account', () => {
     updateAccount,
     updatePreferences,
     deleteAccount,
+    resetProgress,
     exportProfile,
     importProfile,
   }

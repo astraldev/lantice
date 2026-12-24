@@ -100,7 +100,10 @@ usePageSeo({
         title="Your data"
         description="Everything is saved only on your devices."
       >
-        <ProfileDeleteDialog @confirmed="deleteProfile" />
+        <div class="flex flex-wrap gap-3">
+          <ProfileResetDialog @confirmed="accountStore.resetProgress" />
+          <ProfileDeleteDialog @confirmed="deleteProfile" />
+        </div>
       </ProfileSettingsCard>
     </div>
   </div>
