@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { FreeDictionary } from '~~/server/providers/free-dictionary'
-import { listSpellings, lookUpWord } from '~~/server/utils/look-up-word'
+import { listSpellings } from '~~/server/utils/dictionary/spelling'
+import { WordLookup } from '~~/server/utils/dictionary/word-lookup'
 
 const provider = new FreeDictionary({
   apiUrl: 'https://dictionary.test',
@@ -26,7 +27,7 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-describe('lookUpWord', () => {
+describe('WordLookup', () => {
   it('explains an inflected word through its base form', async () => {
     stubPages({
       cherche: [
@@ -37,37 +38,122 @@ describe('lookUpWord', () => {
       ],
       chercher: [{ partOfSpeech: 'verb', senses: [createSense('to look for')] }],
     })
-    expect(await lookUpWord({ provider, word: 'Cherche', language: 'fr' })).toEqual({
-      word: 'cherche',
-      entries: [{ word: 'chercher', partOfSpeech: 'verb', definitions: ['to look for'] }],
-      sourceUrl: 'page:cherche',
-    })
+    expect(await new WordLookup(provider, 'fr').explain('Cherche')).toEqual([
+      {
+        word: 'chercher',
+        partOfSpeech: 'verb',
+        definitions: ['to look for'],
+        sourceUrl: 'page:chercher',
+      },
+    ])
   })
 
   it('merges entries that share a part of speech', async () => {
     const noun = { partOfSpeech: 'noun', senses: [createSense('a cat')] }
     stubPages({ 猫: [noun, noun] })
-    const result = await lookUpWord({ provider, word: '猫', language: 'ja' })
-    expect(result.entries).toEqual([
-      { word: '猫', partOfSpeech: 'noun', definitions: ['a cat'] },
+    const result = await new WordLookup(provider, 'ja').explain('猫')
+    expect(result).toEqual([
+      { word: '猫', partOfSpeech: 'noun', definitions: ['a cat'], sourceUrl: 'page:猫' },
     ])
+  })
+
+  it('follows every base form, and keeps its meanings for the same part of speech', async () => {
+    stubPages({
+      suis: [
+        {
+          partOfSpeech: 'verb',
+          senses: [
+            createSense('first-person singular of être', ['form of']),
+            createSense('first-person singular of suivre', ['form of']),
+          ],
+        },
+      ],
+      être: [
+        { partOfSpeech: 'verb', senses: [createSense('to be')] },
+        { partOfSpeech: 'noun', senses: [createSense('a being')] },
+      ],
+      suivre: [{ partOfSpeech: 'verb', senses: [createSense('to follow')] }],
+    })
+    const result = await new WordLookup(provider, 'fr').explain('suis')
+    expect(result).toEqual([
+      { word: 'être', partOfSpeech: 'verb', definitions: ['to be'], sourceUrl: 'page:être' },
+      {
+        word: 'suivre',
+        partOfSpeech: 'verb',
+        definitions: ['to follow'],
+        sourceUrl: 'page:suivre',
+      },
+    ])
+  })
+
+  it('follows a base form that is itself inflected, and credits the page it ends on', async () => {
+    stubPages({
+      mangées: [
+        {
+          partOfSpeech: 'verb',
+          senses: [createSense('feminine plural of mangé', ['form of'])],
+        },
+      ],
+      mangé: [
+        {
+          partOfSpeech: 'verb',
+          senses: [createSense('past participle of manger', ['form of'])],
+        },
+      ],
+      manger: [{ partOfSpeech: 'verb', senses: [createSense('to eat')] }],
+    })
+    expect(await new WordLookup(provider, 'fr').explain('mangées')).toEqual([
+      {
+        word: 'manger',
+        partOfSpeech: 'verb',
+        definitions: ['to eat'],
+        sourceUrl: 'page:manger',
+      },
+    ])
+  })
+
+  it('finds the verb in a word that has a pronoun attached', async () => {
+    stubPages({
+      contarle: [
+        {
+          partOfSpeech: 'verb',
+          senses: [createSense('infinitive of contar combined with le', ['form of'])],
+        },
+      ],
+      contar: [{ partOfSpeech: 'verb', senses: [createSense('to tell')] }],
+    })
+    const result = await new WordLookup(provider, 'es').explain('contarle')
+    expect(result.map((entry) => entry.word)).toEqual(['contar'])
+  })
+
+  it('stops when two words name each other as their base form', async () => {
+    stubPages({
+      a: [{ partOfSpeech: 'noun', senses: [createSense('plural of b', ['form of'])] }],
+      b: [{ partOfSpeech: 'noun', senses: [createSense('plural of a', ['form of'])] }],
+    })
+    const result = await new WordLookup(provider, 'fr').explain('a')
+    expect(result).toEqual([])
   })
 
   it('asks for Norwegian Bokmål and returns no entries for an unknown word', async () => {
     const fetchPage = stubPages({})
-    expect((await lookUpWord({ provider, word: 'xyz', language: 'no' })).entries).toEqual([])
+    expect(await new WordLookup(provider, 'no').explain('xyz')).toEqual([])
     expect(fetchPage.mock.calls[0]?.[0]).toBe('https://dictionary.test/entries/nb/xyz')
   })
 
   it('fails clearly when the service changes its answer', async () => {
     vi.stubGlobal('fetch', async () => Response.json({ results: [] }))
-    await expect(lookUpWord({ provider, word: 'chat', language: 'fr' })).rejects.toThrow(
+    await expect(new WordLookup(provider, 'fr').explain('chat')).rejects.toThrow(
       'changed shape',
     )
   })
 })
 
 describe('listSpellings', () => {
+  it('writes a curly apostrophe the way dictionaries do', () => {
+    expect(listSpellings('aujourd’hui', 'fr')).toEqual(["aujourd'hui"])
+  })
+
   it('prefers lowercase, except for German nouns', () => {
     expect(listSpellings('Le', 'fr')).toEqual(['le', 'Le'])
     expect(listSpellings('Hund', 'de')).toEqual(['Hund', 'hund'])

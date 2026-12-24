@@ -5,11 +5,14 @@ test.beforeEach(async ({ page }) => {
   await page.route('**/api/dictionary/**', (route) => {
     const word = new URL(route.request().url()).searchParams.get('word') ?? ''
     return route.fulfill({
-      json: {
-        word,
-        entries: [{ word, partOfSpeech: 'noun', definitions: [`meaning of ${word}`] }],
-        sourceUrl: 'https://example.com',
-      },
+      json: [
+        {
+          word,
+          partOfSpeech: 'noun',
+          definitions: [`meaning of ${word}`],
+          sourceUrl: 'https://example.com',
+        },
+      ],
     })
   })
 })

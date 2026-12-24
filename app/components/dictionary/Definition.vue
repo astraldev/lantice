@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, toRef } from 'vue'
-import type { DictionaryResult } from '~~/shared/types/dictionary'
+import type { DictionaryEntry } from '~~/shared/types/dictionary'
 
 export interface DefinitionProps {
   /** Word to look up. */
@@ -11,14 +11,14 @@ export interface DefinitionProps {
 
 const props = defineProps<DefinitionProps>()
 
-const { data, status, refresh } = useFetch<DictionaryResult>(
+const { data, status, refresh } = useFetch<DictionaryEntry[]>(
   () => `/api/dictionary/${props.language}`,
   { query: { word: toRef(props, 'word') }, server: false },
 )
 
 const isLoading = computed(() => status.value === 'pending' || status.value === 'idle')
 const entries = computed(() =>
-  (data.value?.entries ?? []).map((entry) => ({
+  (data.value ?? []).map((entry) => ({
     ...entry,
     isBaseForm: entry.word.toLocaleLowerCase() !== props.word.toLocaleLowerCase(),
   })),
@@ -34,7 +34,7 @@ const entries = computed(() =>
       <UiButton data-action="retry-meaning" @click="refresh()">Try again</UiButton>
     </div>
 
-    <p v-else-if="!data || entries.length === 0" class="text-(--ink-secondary)">
+    <p v-else-if="!entries[0]" class="text-(--ink-secondary)">
       No entry for this word. Check the spelling, or try its basic form.
     </p>
 
@@ -54,7 +54,7 @@ const entries = computed(() =>
         </ul>
       </section>
       <a
-        :href="data.sourceUrl"
+        :href="entries[0].sourceUrl"
         target="_blank"
         rel="noopener noreferrer"
         class="self-start text-(--ink-secondary) underline underline-offset-4 hover:text-(--ink-primary)"

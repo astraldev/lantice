@@ -2,7 +2,7 @@ import * as v from 'valibot'
 
 import type { DictionaryEntry } from '#shared/types/dictionary'
 
-import type { DictionaryPage, DictionaryProvider } from './dictionary-provider'
+import type { BaseForm, DictionaryPage, DictionaryProvider } from './dictionary-provider'
 
 interface FreeDictionaryOptions {
   /** Address of the API, without a trailing slash. */
@@ -14,29 +14,22 @@ interface FreeDictionaryOptions {
 }
 
 const FORM_TAG = 'form of'
-/** Reads `chercher` from `inflection of chercher:`. */
-const BASE_FORM = /\bof ([^:;,(]+)/
+/** Reads `chercher` from `inflection of chercher:`, and `contar` from `infinitive of contar combined with le`. */
+const BASE_FORM = /\bof ([^:;,(]+?)(?= combined with |\s*[:;,(]|$)/
 /** Codes that differ from the ones this app uses. */
 const LANGUAGE_CODES: Record<string, string> = { no: 'nb' }
 
+const Sense = v.object({
+  definition: v.string(),
+  tags: v.array(v.string()),
+  subsenses: v.array(v.object({ tags: v.array(v.string()) })),
+})
+const Entry = v.object({ partOfSpeech: v.string(), senses: v.array(Sense) })
 /** The fields this reads from an answer. */
 const Page = v.object({
-  entries: v.array(
-    v.object({
-      partOfSpeech: v.string(),
-      senses: v.array(
-        v.object({
-          definition: v.string(),
-          tags: v.array(v.string()),
-          subsenses: v.array(v.object({ tags: v.array(v.string()) })),
-        }),
-      ),
-    }),
-  ),
+  entries: v.array(Entry),
   source: v.object({ url: v.string() }),
 })
-
-type Sense = v.InferOutput<typeof Page>['entries'][number]['senses'][number]
 
 /** Wiktionary data as JSON, from freedictionaryapi.com. */
 export class FreeDictionary implements DictionaryProvider {
@@ -61,22 +54,28 @@ export class FreeDictionary implements DictionaryProvider {
       throw new Error(`Free Dictionary changed shape: ${v.summarize(page.issues)}`)
     }
 
-    const senses = page.output.entries.flatMap((entry) => entry.senses)
-    const form = senses.find((sense) => this.isForm(sense))
     return {
-      entries: this.groupEntries(word, page.output.entries),
-      baseForm: BASE_FORM.exec(form?.definition ?? '')?.[1]?.trim() ?? null,
-      sourceUrl: page.output.source.url,
+      entries: this.groupEntries(word, page.output),
+      baseForms: this.listBaseForms(page.output.entries),
     }
   }
 
-  private isForm(sense: Sense): boolean {
+  private listBaseForms(entries: v.InferOutput<typeof Entry>[]): BaseForm[] {
+    return entries.flatMap(({ partOfSpeech, senses }) =>
+      senses
+        .filter((sense) => this.isForm(sense))
+        .flatMap((sense) => BASE_FORM.exec(sense.definition)?.[1] ?? [])
+        .map((word) => ({ word, partOfSpeech })),
+    )
+  }
+
+  private isForm(sense: v.InferOutput<typeof Sense>): boolean {
     return [sense, ...sense.subsenses].some((item) => item.tags.includes(FORM_TAG))
   }
 
   private groupEntries(
     word: string,
-    entries: v.InferOutput<typeof Page>['entries'],
+    { entries, source }: v.InferOutput<typeof Page>,
   ): DictionaryEntry[] {
     const definitionsByPart = new Map<string, Set<string>>()
     for (const entry of entries) {
@@ -93,6 +92,7 @@ export class FreeDictionary implements DictionaryProvider {
       word,
       partOfSpeech,
       definitions: [...definitions].slice(0, this.options.maxDefinitions),
+      sourceUrl: source.url,
     })).filter((entry) => entry.definitions.length > 0)
   }
 }

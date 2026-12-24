@@ -45,8 +45,10 @@ export class PeerLink implements DeviceLink {
 - `dictionary-provider.ts`: the `DictionaryProvider` interface.
 - `free-dictionary.ts`: the `FreeDictionary` class. A valibot schema of only the fields it
   reads, `safeParse` with a "changed shape" error, private helpers.
-- `server/api/dictionary/[lang].get.ts` creates it from `useRuntimeConfig`.
-- `server/utils/look-up-word.ts` takes any provider, so `tests/unit/dictionary.test.ts` can
+- `server/utils/dictionary/dictionary.ts`: the only place that picks the implementation. It creates it from
+  `useRuntimeConfig` and remembers the pages it read. The service refuses requests after about 180
+  in a short time, so never call it without that cache.
+- `WordLookup` in `server/utils/dictionary/word-lookup.ts` takes any provider, so `tests/unit/dictionary.test.ts` can
   pass a small one.
 
 ## Rules
