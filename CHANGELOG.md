@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.7 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/826affd...7c109e0)
+
+### Fixes
+
+- **pwa:** Open the installed app in the dark ([7c109e0](https://github.com/astraldev/lantice/commit/7c109e0))
+  - The launch screen takes one color for both themes, and is now dark instead of white.
+  - The status bar follows the system theme from the first frame.
+
 ## 1.2.6 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/78497a4...eec17aa)
