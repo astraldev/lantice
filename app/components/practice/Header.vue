@@ -59,8 +59,10 @@ defineProps<HeaderProps>()
       class="mx-auto w-full max-w-5xl px-5 pb-2 text-sm font-normal text-(--ink-secondary) sm:px-8"
     >
       <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
-      <span class="ml-2">{{ levelLabel }}</span>
-      <span data-view="sentence-position" class="ml-2 tabular-nums">{{ sentenceLabel }}</span>
+      <span class="ml-2 whitespace-nowrap">{{ levelLabel }}</span>
+      <span data-view="sentence-position" class="ml-2 whitespace-nowrap tabular-nums">{{
+        sentenceLabel
+      }}</span>
     </h1>
   </header>
 </template>
