@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.4 (24 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/f69ba86...eebd319)
+
+### Fixes
+
+- **practice:** Open the next story at its top ([e28f21b](https://github.com/astraldev/lantice/commit/e28f21b))
+
+### CI
+
+- List the behavior tests by the path they cover ([eebd319](https://github.com/astraldev/lantice/commit/eebd319))
+
 ## 1.2.3 (24 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/bd9f008...4c384dc)
