@@ -44,14 +44,13 @@
 {"story":"ar-gasp-0067-cooking","sentence":1,"token":2,"text":"الملفوف","ext":{"alternatives":[{"words":"الكرنب"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":2,"token":1,"text":"أبشر","ext":{"alternatives":[{"words":"أقوم ببشر"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":3,"token":1,"text":"أغسل","ext":{"alternatives":[{"words":"أنظف"}]}}
-{"story":"ar-gasp-0067-cooking","sentence":4,"token":1,"text":"أقطع","ext":{"alternatives":[{"words":"أقص"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":4,"token":2,"text":"الجوز","ext":{"alternatives":[{"words":"القرع"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":5,"token":1,"text":"أفرم","ext":{"alternatives":[{"words":"أقطع"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":6,"token":0,"text":"أمي","ext":{"alternatives":[{"words":"ماما"},{"words":"والدتي"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":6,"token":1,"text":"تفرم","ext":{"alternatives":[{"words":"تقطع"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":7,"token":1,"text":"يجعلني أبكي","ext":{"alternatives":[{"words":"يبكيني"}]}}
 {"story":"ar-gasp-0067-cooking","sentence":7,"token":3,"text":"عندما","ext":{"alternatives":[{"words":"حين"},{"words":"حينما"}]}}
-{"story":"ar-gasp-0067-cooking","sentence":7,"token":4,"text":"يبشرونه","ext":{"alternatives":[{"words":"يقطع"},{"words":"يفرمونه"},{"words":"يقطعونه"}]}}
+{"story":"ar-gasp-0067-cooking","sentence":7,"token":4,"text":"يبشرونه","ext":{"alternatives":[{"words":"يفرمونه"},{"words":"يقطعونه"}]}}
 {"story":"ar-gasp-0112-my-body","sentence":0,"token":0,"text":"استطيع","ext":{"alternatives":[{"words":"أستطيع"},{"words":"يمكنني"}]}}
 {"story":"ar-gasp-0112-my-body","sentence":0,"token":3,"text":"أركض","ext":{"alternatives":[{"words":"أجري"}]}}
 {"story":"ar-gasp-0112-my-body","sentence":1,"token":0,"text":"استطيع","ext":{"alternatives":[{"words":"أستطيع"},{"words":"يمكنني"}]}}
@@ -68,8 +67,10 @@
 {"story":"ar-gasp-0112-my-body","sentence":7,"token":0,"text":"لكنني","ext":{"alternatives":[{"words":"ولكنني"},{"words":"لكني"}]}}
 {"story":"ar-gasp-0112-my-body","sentence":7,"token":1,"text":"لااستطيع","ext":{"alternatives":[{"words":"لا أستطيع"},{"words":"لن أستطيع"}]}}
 {"story":"ar-gasp-0112-my-body","sentence":7,"token":4,"text":"أطير","ext":{"alternatives":[{"words":"أحلق"}]}}
-{"story":"ar-gasp-0120-hair","sentence":0,"token":1,"text":"لديها","ext":{"alternatives":[{"words":"عندها"},{"words":"تملك"}]}}
-{"story":"ar-gasp-0120-hair","sentence":1,"token":1,"text":"لديها","ext":{"alternatives":[{"words":"عندها"},{"words":"تملك"}]}}
+{"story":"ar-gasp-0120-hair","sentence":0,"token":1,"text":"لديها","ext":{"alternatives":[{"words":"عندها"}]}}
+{"story":"ar-gasp-0120-hair","sentence":0,"token":1,"text":"لديها شعر قصير","ext":{"alternatives":[{"words":"تملك شعرا قصيرا"}]}}
+{"story":"ar-gasp-0120-hair","sentence":1,"token":1,"text":"لديها","ext":{"alternatives":[{"words":"عندها"}]}}
+{"story":"ar-gasp-0120-hair","sentence":1,"token":1,"text":"لديها شعر طويل","ext":{"alternatives":[{"words":"تملك شعرا طويلا"}]}}
 {"story":"ar-gasp-0120-hair","sentence":2,"token":1,"text":"لديها","ext":{"alternatives":[{"words":"عندها"},{"words":"تملك"}]}}
 {"story":"ar-gasp-0120-hair","sentence":3,"token":1,"text":"جدلت","ext":{"alternatives":[{"words":"ضفرت"}]}}
 {"story":"ar-gasp-0120-hair","sentence":4,"token":0,"text":"بابا","ext":{"alternatives":[{"words":"أبي"}]}}
@@ -151,14 +152,12 @@
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":1,"token":4,"text":"ببطء","ext":{"alternatives":[{"words":"على مهل"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":1,"token":6,"text":"وفجأة","ext":{"alternatives":[{"words":"ثم"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":2,"token":1,"text":"قفز","ext":{"alternatives":[{"words":"هجم"},{"words":"انقض"}]}}
-{"story":"ar-gasp-0156-the-hungry-crocodile","sentence":3,"token":3,"text":"جائعا","ext":{"alternatives":[{"words":"جوعانا"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":3,"token":4,"text":"بعد ذلك","ext":{"alternatives":[{"words":"بعدها"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":3,"token":6,"text":"بل","ext":{"alternatives":[{"words":"و"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":3,"token":7,"text":"أصبح","ext":{"alternatives":[{"words":"صار"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":3,"token":8,"text":"سعيدا","ext":{"alternatives":[{"words":"مسرورا"},{"words":"فرحا"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":4,"token":0,"text":"إلى أن","ext":{"alternatives":[{"words":"حتى"}]}}
 {"story":"ar-gasp-0156-the-hungry-crocodile","sentence":4,"token":3,"text":"مرة أخرى","ext":{"alternatives":[{"words":"ثانية"},{"words":"من جديد"}]}}
-{"story":"ar-gasp-0001-a-very-tall-man","sentence":0,"token":1,"text":"معوله","ext":{"alternatives":[{"words":"فأسه"},{"words":"مجرفته"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":0,"token":3,"text":"جدا","ext":{"alternatives":[{"words":"للغاية"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":1,"token":3,"text":"جدا","ext":{"alternatives":[{"words":"للغاية"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":2,"token":1,"text":"فراشه","ext":{"alternatives":[{"words":"سريره"}]}}
@@ -167,9 +166,9 @@
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":4,"token":1,"text":"لرجل","ext":{"alternatives":[{"words":"رجل"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":4,"token":3,"text":"جدا","ext":{"alternatives":[{"words":"للغاية"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":5,"token":2,"text":"قام بصناعة","ext":{"alternatives":[{"words":"صنع"}]}}
-{"story":"ar-gasp-0001-a-very-tall-man","sentence":5,"token":4,"text":"مسكة","ext":{"alternatives":[{"words":"يدا"},{"words":"قبضة"}]}}
+{"story":"ar-gasp-0001-a-very-tall-man","sentence":5,"token":4,"text":"مسكة","ext":{"alternatives":[{"words":"قبضة"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":6,"token":0,"text":"ووسع","ext":{"alternatives":[{"words":"ورفع"}]}}
-{"story":"ar-gasp-0001-a-very-tall-man","sentence":7,"token":1,"text":"قام بصناعة","ext":{"alternatives":[{"words":"صنع"}]}}
+{"story":"ar-gasp-0001-a-very-tall-man","sentence":7,"token":1,"text":"قام بصناعة فراش طويل","ext":{"alternatives":[{"words":"صنع فراشا طويلا"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":7,"token":3,"text":"فراش","ext":{"alternatives":[{"words":"سرير"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":8,"token":0,"text":"واشترى","ext":{"alternatives":[{"words":"وابتاع"}]}}
 {"story":"ar-gasp-0001-a-very-tall-man","sentence":8,"token":3,"text":"عالية","ext":{"alternatives":[{"words":"مرتفعة جدا"}]}}
@@ -232,7 +231,7 @@
 {"story":"ar-gasp-0089-khalai-talks-to-plants","sentence":7,"token":3,"text":"بقي","ext":{"alternatives":[{"words":"ما زال"}]}}
 {"story":"ar-gasp-0089-khalai-talks-to-plants","sentence":7,"token":6,"text":"تقول","ext":{"alternatives":[{"words":"تضيف"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":0,"token":7,"text":"باكرا","ext":{"alternatives":[{"words":"مبكرا"}]}}
-{"story":"ar-gasp-0095-zama-is-great","sentence":0,"token":9,"text":"مميزة","ext":{"alternatives":[{"words":"مميز"},{"words":"رائعة"},{"words":"رائع"}]}}
+{"story":"ar-gasp-0095-zama-is-great","sentence":0,"token":9,"text":"مميزة","ext":{"alternatives":[{"words":"رائعة"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":1,"token":6,"text":"أن تدخل","ext":{"alternatives":[{"words":"بالدخول"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":2,"token":0,"text":"ماما","ext":{"alternatives":[{"words":"أمي"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":3,"token":1,"text":"استحم","ext":{"alternatives":[{"words":"أستحم"},{"words":"أغتسل"}]}}
@@ -254,7 +253,6 @@
 {"story":"ar-gasp-0095-zama-is-great","sentence":9,"token":8,"text":"أخبار","ext":{"alternatives":[{"words":"أنباء"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":10,"token":1,"text":"جهدي","ext":{"alternatives":[{"words":"قصارى جهدي"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":10,"token":3,"text":"الصف","ext":{"alternatives":[{"words":"الفصل"}]}}
-{"story":"ar-gasp-0095-zama-is-great","sentence":11,"token":1,"text":"أقوم","ext":{"alternatives":[{"words":"أفعل"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":11,"token":4,"text":"الأفعال","ext":{"alternatives":[{"words":"الأعمال"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":11,"token":11,"text":"أحبها","ext":{"alternatives":[{"words":"أفضلها"}]}}
 {"story":"ar-gasp-0095-zama-is-great","sentence":11,"token":12,"text":"اللعب","ext":{"alternatives":[{"words":"هو اللعب"}]}}
@@ -266,9 +264,8 @@
 {"story":"ar-gasp-0210-tingi-and-the-cows","sentence":3,"token":0,"text":"وأخذوا","ext":{"alternatives":[{"words":"وساقوا"}]}}
 {"story":"ar-gasp-0210-tingi-and-the-cows","sentence":3,"token":1,"text":"البقر","ext":{"alternatives":[{"words":"الأبقار"}]}}
 {"story":"ar-gasp-0210-tingi-and-the-cows","sentence":4,"token":0,"text":"هرب","ext":{"alternatives":[{"words":"فر"}]}}
-{"story":"ar-gasp-0210-tingi-and-the-cows","sentence":4,"token":4,"text":"واختبؤا","ext":{"alternatives":[{"words":"واختبآ"},{"words":"واختبأا"}]}}
+{"story":"ar-gasp-0210-tingi-and-the-cows","sentence":4,"token":4,"text":"واختبؤا","ext":{"alternatives":[{"words":"واختبآ"}]}}
 {"story":"ar-gasp-0210-tingi-and-the-cows","sentence":5,"token":0,"text":"واختبؤا","ext":{"alternatives":[{"words":"واختبآ"}]}}
-{"story":"ar-gasp-0210-tingi-and-the-cows","sentence":5,"token":2,"text":"الشجيرات","ext":{"alternatives":[{"words":"الأشجار"}]}}
 {"story":"ar-gasp-0210-tingi-and-the-cows","sentence":6,"token":1,"text":"عاد","ext":{"alternatives":[{"words":"رجع"}]}}
 {"story":"ar-gasp-0210-tingi-and-the-cows","sentence":7,"token":0,"text":"اخبئت","ext":{"alternatives":[{"words":"خبأت"},{"words":"أخفت"}]}}
 {"story":"ar-gasp-0210-tingi-and-the-cows","sentence":8,"token":7,"text":"بقي","ext":{"alternatives":[{"words":"ظل"}]}}
@@ -283,7 +280,6 @@
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":1,"token":4,"text":"لبيع","ext":{"alternatives":[{"words":"كي يبيع"},{"words":"ليبيع"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":2,"token":3,"text":"يشترون","ext":{"alternatives":[{"words":"يبتاعون"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":2,"token":4,"text":"الفاكهة","ext":{"alternatives":[{"words":"الفواكه"}]}}
-{"story":"ar-gasp-0296-tom-the-banana-seller","sentence":3,"token":2,"text":"أحد","ext":{"alternatives":[{"words":"شخص"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":3,"token":7,"text":"يحبذون","ext":{"alternatives":[{"words":"يفضلون"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":3,"token":9,"text":"الفاكهة","ext":{"alternatives":[{"words":"الفواكه"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":4,"token":3,"text":"مجتمعنا","ext":{"alternatives":[{"words":"بلدتنا"}]}}
@@ -296,14 +292,12 @@
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":6,"token":2,"text":"حزمة","ext":{"alternatives":[{"words":"قرطا من"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":6,"token":7,"text":"وتفحصتها","ext":{"alternatives":[{"words":"ونظرت إليها"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":7,"token":1,"text":"المرأة","ext":{"alternatives":[{"words":"السيدة"}]}}
-{"story":"ar-gasp-0296-tom-the-banana-seller","sentence":8,"token":0,"text":"توافد","ext":{"alternatives":[{"words":"أتى"},{"words":"جاء"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":8,"token":3,"text":"المنضدة","ext":{"alternatives":[{"words":"الكشك"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":9,"token":0,"text":"أفرغ","ext":{"alternatives":[{"words":"فرغ"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":9,"token":2,"text":"بسرعة","ext":{"alternatives":[{"words":"سريعا"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":9,"token":5,"text":"يحصي","ext":{"alternatives":[{"words":"يعد"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":9,"token":6,"text":"المال","ext":{"alternatives":[{"words":"النقود"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":9,"token":8,"text":"ربحه","ext":{"alternatives":[{"words":"كسبه"}]}}
-{"story":"ar-gasp-0296-tom-the-banana-seller","sentence":10,"token":1,"text":"اشترى","ext":{"alternatives":[{"words":"يشتري"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":10,"token":7,"text":"المشتريات","ext":{"alternatives":[{"words":"الأشياء"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":11,"token":5,"text":"ورجع","ext":{"alternatives":[{"words":"وعاد"}]}}
 {"story":"ar-gasp-0296-tom-the-banana-seller","sentence":11,"token":7,"text":"منزله","ext":{"alternatives":[{"words":"بيته"}]}}
@@ -314,8 +308,7 @@
 {"story":"ar-gasp-0327-counting-animals","sentence":3,"token":6,"text":"نحو","ext":{"alternatives":[{"words":"إلى"}]}}
 {"story":"ar-gasp-0327-counting-animals","sentence":4,"token":3,"text":"تجري","ext":{"alternatives":[{"words":"تركض"}]}}
 {"story":"ar-gasp-0327-counting-animals","sentence":4,"token":4,"text":"نحو","ext":{"alternatives":[{"words":"إلى"}]}}
-{"story":"ar-gasp-0327-counting-animals","sentence":5,"token":3,"text":"سمكات","ext":{"alternatives":[{"words":"أسماك"}]}}
-{"story":"ar-gasp-0327-counting-animals","sentence":5,"token":4,"text":"يسبحن","ext":{"alternatives":[{"words":"تسبح"},{"words":"يسبحون"}]}}
+{"story":"ar-gasp-0327-counting-animals","sentence":5,"token":4,"text":"يسبحن","ext":{"alternatives":[{"words":"تسبح"}]}}
 {"story":"ar-gasp-0327-counting-animals","sentence":6,"token":2,"text":"يزمجر","ext":{"alternatives":[{"words":"يزأر"}]}}
 {"story":"ar-gasp-0327-counting-animals","sentence":6,"token":4,"text":"أيضا","ext":{"alternatives":[{"words":"كذلك"}]}}
 {"story":"ar-gasp-0327-counting-animals","sentence":6,"token":11,"text":"يخاف","ext":{"alternatives":[{"words":"يخشى"}]}}
@@ -324,7 +317,6 @@
 {"story":"ar-gasp-0337-children-of-wax","sentence":1,"token":4,"text":"خلاف","ext":{"alternatives":[{"words":"شجار"},{"words":"نزاع"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":1,"token":5,"text":"قط","ext":{"alternatives":[{"words":"أبدا"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":1,"token":8,"text":"يعاونون","ext":{"alternatives":[{"words":"يساعدون"}]}}
-{"story":"ar-gasp-0337-children-of-wax","sentence":1,"token":9,"text":"والديهم","ext":{"alternatives":[{"words":"أهلهم"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":1,"token":13,"text":"المنزل","ext":{"alternatives":[{"words":"البيت"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":2,"token":4,"text":"بالاقتراب","ext":{"alternatives":[{"words":"بالذهاب بالقرب"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":2,"token":7,"text":"أبدا","ext":{"alternatives":[{"words":"قط"}]}}
@@ -342,7 +334,6 @@
 {"story":"ar-gasp-0337-children-of-wax","sentence":7,"token":4,"text":"للغاية","ext":{"alternatives":[{"words":"جدا"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":7,"token":7,"text":"يذوب","ext":{"alternatives":[{"words":"وهو يذوب"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":8,"token":0,"text":"إلا أنهم","ext":{"alternatives":[{"words":"لكنهم"}]}}
-{"story":"ar-gasp-0337-children-of-wax","sentence":8,"token":3,"text":"بتشكيل","ext":{"alternatives":[{"words":"بصنع"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":8,"token":6,"text":"المنصهر","ext":{"alternatives":[{"words":"الذائب"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":8,"token":8,"text":"طير","ext":{"alternatives":[{"words":"طائر"}]}}
 {"story":"ar-gasp-0337-children-of-wax","sentence":9,"token":7,"text":"طير","ext":{"alternatives":[{"words":"طائر"}]}}
@@ -354,13 +345,11 @@
 {"story":"ar-gasp-0342-punishment","sentence":1,"token":4,"text":"نأخذ","ext":{"alternatives":[{"words":"نأكل"},{"words":"نتناول"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":1,"token":5,"text":"القليل","ext":{"alternatives":[{"words":"بعضا"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":1,"token":7,"text":"أجابت","ext":{"alternatives":[{"words":"ردت"}]}}
-{"story":"ar-gasp-0342-punishment","sentence":1,"token":11,"text":"المساء","ext":{"alternatives":[{"words":"الليلة"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":2,"token":3,"text":"طماعا","ext":{"alternatives":[{"words":"جشعا"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":2,"token":4,"text":"تذوق","ext":{"alternatives":[{"words":"ذاق"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":2,"token":8,"text":"الكثير","ext":{"alternatives":[{"words":"العديد"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":3,"token":0,"text":"صرخ","ext":{"alternatives":[{"words":"صاح"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":3,"token":4,"text":"فعل","ext":{"alternatives":[{"words":"صنع"}]}}
-{"story":"ar-gasp-0342-punishment","sentence":3,"token":8,"text":"فقلت","ext":{"alternatives":[{"words":"فأقول"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":3,"token":10,"text":"غير محترم","ext":{"alternatives":[{"words":"مشاغب"},{"words":"شقي"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":4,"token":0,"text":"غضبت","ext":{"alternatives":[{"words":"زعلت"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":4,"token":1,"text":"ماما","ext":{"alternatives":[{"words":"أمي"}]}}
@@ -370,8 +359,8 @@
 {"story":"ar-gasp-0342-punishment","sentence":7,"token":1,"text":"ماما","ext":{"alternatives":[{"words":"أمي"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":7,"token":7,"text":"حالا","ext":{"alternatives":[{"words":"قريبا"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":8,"token":0,"text":"بدأ","ext":{"alternatives":[{"words":"أخذ"}]}}
-{"story":"ar-gasp-0342-punishment","sentence":8,"token":3,"text":"بالمرض","ext":{"alternatives":[{"words":"بالتعب"},{"words":"بالإعياء"}]}}
-{"story":"ar-gasp-0342-punishment","sentence":9,"token":2,"text":"معدتي","ext":{"alternatives":[{"words":"بطني"}]}}
+{"story":"ar-gasp-0342-punishment","sentence":8,"token":3,"text":"بالمرض","ext":{"alternatives":[{"words":"بالإعياء"}]}}
+{"story":"ar-gasp-0342-punishment","sentence":9,"token":2,"text":"معدتي تؤلموني","ext":{"alternatives":[{"words":"بطني يؤلمني"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":9,"token":3,"text":"تؤلموني","ext":{"alternatives":[{"words":"تؤلمني"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":10,"token":0,"text":"عرفت","ext":{"alternatives":[{"words":"علمت"}]}}
 {"story":"ar-gasp-0342-punishment","sentence":10,"token":1,"text":"ماما","ext":{"alternatives":[{"words":"أمي"}]}}
@@ -386,13 +375,11 @@
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":0,"token":16,"text":"الأقمشة","ext":{"alternatives":[{"words":"القماش"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":0,"token":20,"text":"الحديدية","ext":{"alternatives":[{"words":"المعدنية"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":1,"token":7,"text":"يملك","ext":{"alternatives":[{"words":"يمتلك"},{"words":"لديه"}]}}
-{"story":"ar-gasp-0006-anansi-and-wisdom","sentence":1,"token":9,"text":"الحكمة","ext":{"alternatives":[{"words":"المعرفة"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":1,"token":14,"text":"محتفظا","ext":{"alternatives":[{"words":"يحتفظ"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":1,"token":17,"text":"وعاء من الفخار","ext":{"alternatives":[{"words":"جرة من الفخار"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":2,"token":0,"text":"في يوم من الأيام","ext":{"alternatives":[{"words":"ذات يوم"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":2,"token":7,"text":"يعطي","ext":{"alternatives":[{"words":"يمنح"},{"words":"يهدي"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":2,"token":19,"text":"وعاء","ext":{"alternatives":[{"words":"جرة"}]}}
-{"story":"ar-gasp-0006-anansi-and-wisdom","sentence":2,"token":22,"text":"يتعلم","ext":{"alternatives":[{"words":"يعرف"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":3,"token":1,"text":"أمرا","ext":{"alternatives":[{"words":"شيئا"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":3,"token":2,"text":"مثيرا","ext":{"alternatives":[{"words":"مشوقا"}]}}
 {"story":"ar-gasp-0006-anansi-and-wisdom","sentence":4,"token":1,"text":"الجشع","ext":{"alternatives":[{"words":"الطماع"}]}}
@@ -440,7 +427,6 @@
 {"story":"ar-gasp-0027-decision","sentence":3,"token":1,"text":"العديد","ext":{"alternatives":[{"words":"الكثير"}]}}
 {"story":"ar-gasp-0027-decision","sentence":3,"token":3,"text":"الأطفال","ext":{"alternatives":[{"words":"الأولاد"}]}}
 {"story":"ar-gasp-0027-decision","sentence":4,"token":0,"text":"والفتيات","ext":{"alternatives":[{"words":"والبنات"}]}}
-{"story":"ar-gasp-0027-decision","sentence":4,"token":1,"text":"الصغيرات","ext":{"alternatives":[{"words":"الشابات"}]}}
 {"story":"ar-gasp-0027-decision","sentence":4,"token":3,"text":"خادمات","ext":{"alternatives":[{"words":"كخادمات"}]}}
 {"story":"ar-gasp-0027-decision","sentence":5,"token":0,"text":"يتسكع","ext":{"alternatives":[{"words":"يتجول"}]}}
 {"story":"ar-gasp-0027-decision","sentence":5,"token":1,"text":"الصبية","ext":{"alternatives":[{"words":"الأولاد"}]}}
@@ -453,7 +439,7 @@
 {"story":"ar-gasp-0027-decision","sentence":6,"token":7,"text":"الأشجار والأسوار","ext":{"alternatives":[{"words":"الشجر والأسوار"}]}}
 {"story":"ar-gasp-0027-decision","sentence":7,"token":2,"text":"بالزجاج","ext":{"alternatives":[{"words":"بسبب الزجاج"}]}}
 {"story":"ar-gasp-0027-decision","sentence":8,"token":0,"text":"وفي أحد الأيام","ext":{"alternatives":[{"words":"وذات يوم"}]}}
-{"story":"ar-gasp-0027-decision","sentence":8,"token":4,"text":"الصنبور","ext":{"alternatives":[{"words":"الحنفية"}]}}
+{"story":"ar-gasp-0027-decision","sentence":8,"token":3,"text":"جف الصنبور","ext":{"alternatives":[{"words":"جفت الحنفية"}]}}
 {"story":"ar-gasp-0027-decision","sentence":8,"token":6,"text":"أوعيتنا","ext":{"alternatives":[{"words":"أوانينا"}]}}
 {"story":"ar-gasp-0027-decision","sentence":9,"token":0,"text":"دار","ext":{"alternatives":[{"words":"تنقل"},{"words":"طاف"}]}}
 {"story":"ar-gasp-0027-decision","sentence":9,"token":1,"text":"أبي","ext":{"alternatives":[{"words":"والدي"}]}}
@@ -518,13 +504,13 @@
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":11,"token":7,"text":"ساعديني","ext":{"alternatives":[{"words":"أنقذيني"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":11,"token":16,"text":"واستمعت","ext":{"alternatives":[{"words":"وأنصتت"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":11,"token":17,"text":"بعناية","ext":{"alternatives":[{"words":"جيدا"}]}}
-{"story":"ar-gasp-0141-chicken-and-millipede","sentence":11,"token":20,"text":"يأتي","ext":{"alternatives":[{"words":"ينبعث"},{"words":"صادر"}]}}
+{"story":"ar-gasp-0141-chicken-and-millipede","sentence":11,"token":20,"text":"يأتي","ext":{"alternatives":[{"words":"ينبعث"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":12,"token":0,"text":"صاحت","ext":{"alternatives":[{"words":"صرخت"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":12,"token":1,"text":"والدة","ext":{"alternatives":[{"words":"أم"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":12,"token":10,"text":"يستطيع الديدان","ext":{"alternatives":[{"words":"تستطيع الديدان"},{"words":"يمكن للديدان"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":12,"token":14,"text":"كريهة","ext":{"alternatives":[{"words":"سيئة"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":13,"token":0,"text":"بدأت","ext":{"alternatives":[{"words":"أخذت"}]}}
-{"story":"ar-gasp-0141-chicken-and-millipede","sentence":13,"token":3,"text":"بالمرض","ext":{"alternatives":[{"words":"بالتعب"},{"words":"بالإعياء"}]}}
+{"story":"ar-gasp-0141-chicken-and-millipede","sentence":13,"token":3,"text":"بالمرض","ext":{"alternatives":[{"words":"بالإعياء"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":14,"token":0,"text":"تجشأت","ext":{"alternatives":[{"words":"تكرعت"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":14,"token":13,"text":"مثيرا للاشمئزاز","ext":{"alternatives":[{"words":"مقرفا"},{"words":"مقززا"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":15,"token":0,"text":"استمرت","ext":{"alternatives":[{"words":"ظلت"},{"words":"واصلت"}]}}
@@ -542,14 +528,13 @@
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":1,"token":0,"text":"في يوم من الأيام","ext":{"alternatives":[{"words":"ذات يوم"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":1,"token":6,"text":"مجاعة","ext":{"alternatives":[{"words":"قحط"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":1,"token":12,"text":"السير","ext":{"alternatives":[{"words":"أن يمشي"}]}}
-{"story":"ar-gasp-0158-hen-and-eagle","sentence":1,"token":15,"text":"للعثور","ext":{"alternatives":[{"words":"للبحث"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":1,"token":20,"text":"متعبا","ext":{"alternatives":[{"words":"مرهقا"},{"words":"منهكا"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":1,"token":28,"text":"وسيلة","ext":{"alternatives":[{"words":"طريقة"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":1,"token":29,"text":"أسهل","ext":{"alternatives":[{"words":"أيسر"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":8,"text":"رائعة","ext":{"alternatives":[{"words":"ذكية"},{"words":"عبقرية"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":10,"text":"بجمع","ext":{"alternatives":[{"words":"تجمع"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":20,"text":"لنقم بخياطة","ext":{"alternatives":[{"words":"لنخط"}]}}
-{"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":28,"text":"لعل","ext":{"alternatives":[{"words":"ربما"},{"words":"عسى أن"}]}}
+{"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":28,"text":"لعل","ext":{"alternatives":[{"words":"ربما"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":31,"text":"السفر","ext":{"alternatives":[{"words":"الطيران"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":3,"token":7,"text":"يملك","ext":{"alternatives":[{"words":"يمتلك"},{"words":"لديه"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":3,"token":10,"text":"بالخياطة","ext":{"alternatives":[{"words":"تخيط"}]}}
@@ -580,7 +565,6 @@
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":11,"token":5,"text":"الدولاب","ext":{"alternatives":[{"words":"الخزانة"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":11,"token":11,"text":"الفناء","ext":{"alternatives":[{"words":"الحوش"},{"words":"الساحة"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":11,"token":14,"text":"تعثر على","ext":{"alternatives":[{"words":"تجد"}]}}
-{"story":"ar-gasp-0158-hen-and-eagle","sentence":12,"token":0,"text":"توسلت","ext":{"alternatives":[{"words":"رجت"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":12,"token":4,"text":"أمهلني","ext":{"alternatives":[{"words":"أعطني"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":12,"token":8,"text":"سيمكنك","ext":{"alternatives":[{"words":"ستستطيع"},{"words":"ستتمكن من"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":12,"token":13,"text":"بعيدا","ext":{"alternatives":[{"words":"للبعيد"}]}}
@@ -615,13 +599,10 @@
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":2,"token":8,"text":"للبنات","ext":{"alternatives":[{"words":"للفتيات"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":2,"token":11,"text":"للصبيان","ext":{"alternatives":[{"words":"للأولاد"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":3,"token":7,"text":"كبيرة","ext":{"alternatives":[{"words":"مهمة"}]}}
-{"story":"ar-gasp-0234-andiswa-soccer-star","sentence":3,"token":12,"text":"قلقا","ext":{"alternatives":[{"words":"منزعجا"}]}}
-{"story":"ar-gasp-0234-andiswa-soccer-star","sentence":3,"token":18,"text":"مريضا","ext":{"alternatives":[{"words":"متعبا"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":3,"token":21,"text":"اللعب","ext":{"alternatives":[{"words":"أن يلعب"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":4,"token":2,"text":"وترجته","ext":{"alternatives":[{"words":"وتوسلت إليه"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":4,"token":4,"text":"يدعها","ext":{"alternatives":[{"words":"يتركها"},{"words":"يسمح لها أن"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":4,"token":9,"text":"وثقا","ext":{"alternatives":[{"words":"واثقا"},{"words":"متأكدا"}]}}
-{"story":"ar-gasp-0234-andiswa-soccer-star","sentence":4,"token":10,"text":"مما عليه فعله","ext":{"alternatives":[{"words":"ماذا يفعل"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":4,"token":17,"text":"يسمح","ext":{"alternatives":[{"words":"يأذن"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":4,"token":19,"text":"بالانضمام","ext":{"alternatives":[{"words":"أن تنضم"}]}}
 {"story":"ar-gasp-0234-andiswa-soccer-star","sentence":5,"token":0,"text":"المبارة","ext":{"alternatives":[{"words":"المباراة"},{"words":"اللعبة"}]}}
@@ -669,12 +650,10 @@
 {"story":"ar-gasp-0052-simbegwire","sentence":2,"token":22,"text":"يتحدث","ext":{"alternatives":[{"words":"يتكلم"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":2,"token":35,"text":"أرجو","ext":{"alternatives":[{"words":"آمل"},{"words":"أتمنى"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":2,"token":37,"text":"تقبلي أنيتا","ext":{"alternatives":[{"words":"ترضي بأنيتا"}]}}
-{"story":"ar-gasp-0052-simbegwire","sentence":3,"token":4,"text":"يعد","ext":{"alternatives":[{"words":"تعد"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":3,"token":8,"text":"لأبيها","ext":{"alternatives":[{"words":"مع أبيها"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":3,"token":14,"text":"تكلفها","ext":{"alternatives":[{"words":"تحملها"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":3,"token":30,"text":"مباشرة","ext":{"alternatives":[{"words":"فورا"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":3,"token":37,"text":"الوحيد","ext":{"alternatives":[{"words":"الأوحد"}]}}
-{"story":"ar-gasp-0052-simbegwire","sentence":3,"token":38,"text":"غطاء ملون","ext":{"alternatives":[{"words":"بطانية ملونة"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":3,"token":46,"text":"الأب","ext":{"alternatives":[{"words":"والدها"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":3,"token":52,"text":"لاحظ","ext":{"alternatives":[{"words":"أدرك"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":4,"token":2,"text":"أشهر","ext":{"alternatives":[{"words":"شهور"}]}}
@@ -703,7 +682,6 @@
 {"story":"ar-gasp-0052-simbegwire","sentence":7,"token":7,"text":"المنزل","ext":{"alternatives":[{"words":"البيت"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":7,"token":8,"text":"فأخذت","ext":{"alternatives":[{"words":"وأخذت"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":7,"token":14,"text":"وغادرت","ext":{"alternatives":[{"words":"وتركت"}]}}
-{"story":"ar-gasp-0052-simbegwire","sentence":7,"token":17,"text":"الطريق","ext":{"alternatives":[{"words":"الدرب"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":8,"token":1,"text":"أقبل","ext":{"alternatives":[{"words":"حل"},{"words":"جاء"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":8,"token":3,"text":"تسلقت","ext":{"alternatives":[{"words":"صعدت"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":8,"token":6,"text":"باسقة","ext":{"alternatives":[{"words":"عالية"},{"words":"طويلة"}]}}
@@ -757,7 +735,6 @@
 {"story":"ar-gasp-0052-simbegwire","sentence":15,"token":5,"text":"وأخيرا","ext":{"alternatives":[{"words":"وفي النهاية"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":15,"token":6,"text":"اصطحب","ext":{"alternatives":[{"words":"أحضر"},{"words":"أخذ"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":15,"token":18,"text":"وقالت","ext":{"alternatives":[{"words":"وهي تقول"}]}}
-{"story":"ar-gasp-0052-simbegwire","sentence":15,"token":26,"text":"هلا","ext":{"alternatives":[{"words":"هل"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":15,"token":30,"text":"نظرت","ext":{"alternatives":[{"words":"فنظرت"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":15,"token":33,"text":"أبيها","ext":{"alternatives":[{"words":"والدها"}]}}
 {"story":"ar-gasp-0052-simbegwire","sentence":15,"token":38,"text":"فتقدمت","ext":{"alternatives":[{"words":"فاقتربت"}]}}
@@ -787,10 +764,9 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":1,"token":8,"text":"ضخمة","ext":{"alternatives":[{"words":"كبيرة"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":1,"token":9,"text":"أخذ","ext":{"alternatives":[{"words":"بدأ"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":1,"token":20,"text":"وكأنما","ext":{"alternatives":[{"words":"وكأنه"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":1,"token":34,"text":"يستطع","ext":{"alternatives":[{"words":"يتمكن"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":1,"token":37,"text":"يرى","ext":{"alternatives":[{"words":"يشاهد"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":1,"token":43,"text":"غير أنه","ext":{"alternatives":[{"words":"لكنه"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":0,"text":"وضع","ext":{"alternatives":[{"words":"ألقى"},{"words":"ترك"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":0,"text":"وضع","ext":{"alternatives":[{"words":"ترك"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":5,"text":"وجمع","ext":{"alternatives":[{"words":"ثم جمع"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":8,"text":"اليابسة","ext":{"alternatives":[{"words":"الجافة"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":2,"token":9,"text":"وأشعل","ext":{"alternatives":[{"words":"وأوقد"}]}}
@@ -803,7 +779,6 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":0,"text":"وسرعان ما","ext":{"alternatives":[{"words":"وبعد قليل"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":4,"text":"أزيز","ext":{"alternatives":[{"words":"طنين"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":18,"text":"وعندما","ext":{"alternatives":[{"words":"ولما"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":19,"text":"بلغ","ext":{"alternatives":[{"words":"وصل إلى"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":30,"text":"فهرع","ext":{"alternatives":[{"words":"فاندفع"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":35,"text":"ساخطا","ext":{"alternatives":[{"words":"غاضبا"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":3,"token":48,"text":"الموجعة","ext":{"alternatives":[{"words":"المؤلمة"}]}}
@@ -817,7 +792,6 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":5,"token":9,"text":"يأمل","ext":{"alternatives":[{"words":"يرجو"},{"words":"ينتظر"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":5,"token":13,"text":"كبيرة","ext":{"alternatives":[{"words":"ضخمة"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":5,"token":19,"text":"فأخذ","ext":{"alternatives":[{"words":"فبدأ"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":5,"token":31,"text":"وصل","ext":{"alternatives":[{"words":"بلغ"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":5,"token":35,"text":"حط","ext":{"alternatives":[{"words":"وقف"},{"words":"استقر"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":5,"token":46,"text":"يناوله","ext":{"alternatives":[{"words":"يعطيه"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":0,"text":"لكن","ext":{"alternatives":[{"words":"ولكن"}]}}
@@ -825,7 +799,6 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":4,"text":"والتقط","ext":{"alternatives":[{"words":"وأخذ"},{"words":"وحمل"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":6,"text":"وعاد أدراجه","ext":{"alternatives":[{"words":"ورجع"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":14,"text":"صاح","ext":{"alternatives":[{"words":"نادى"},{"words":"صرخ"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":23,"text":"وحدق","ext":{"alternatives":[{"words":"ونظر"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":30,"text":"تريد","ext":{"alternatives":[{"words":"تود"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":49,"text":"أقتسم","ext":{"alternatives":[{"words":"أتقاسم"},{"words":"أشارك"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":6,"token":52,"text":"الرائع","ext":{"alternatives":[{"words":"اللذيذ"}]}}
@@ -842,7 +815,6 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":9,"token":10,"text":"ليستريح","ext":{"alternatives":[{"words":"ليرتاح"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":9,"token":13,"text":"كبيرة","ext":{"alternatives":[{"words":"ضخمة"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":9,"token":17,"text":"فكر","ext":{"alternatives":[{"words":"ففكر"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":10,"token":1,"text":"بد","ext":{"alternatives":[{"words":"شك"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":10,"token":9,"text":"أسرع","ext":{"alternatives":[{"words":"سارع"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":10,"token":11,"text":"بإشعال","ext":{"alternatives":[{"words":"بإيقاد"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":10,"token":14,"text":"وبدأ","ext":{"alternatives":[{"words":"وأخذ"}]}}
@@ -850,7 +822,7 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":11,"token":4,"text":"قابعا","ext":{"alternatives":[{"words":"جالسا"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":11,"token":5,"text":"يراقب","ext":{"alternatives":[{"words":"يشاهد"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":12,"token":0,"text":"تسلق","ext":{"alternatives":[{"words":"صعد"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":12,"token":3,"text":"مستغربا","ext":{"alternatives":[{"words":"متعجبا"},{"words":"متسائلا"}]}}
+{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":12,"token":3,"text":"مستغربا","ext":{"alternatives":[{"words":"متعجبا"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":12,"token":12,"text":"وقال","ext":{"alternatives":[{"words":"فقال"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":12,"token":15,"text":"قد تكون","ext":{"alternatives":[{"words":"ربما تكون"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":12,"token":22,"text":"واصل","ext":{"alternatives":[{"words":"تابع"}]}}
@@ -865,7 +837,6 @@
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":13,"token":42,"text":"لازالت","ext":{"alternatives":[{"words":"لا تزال"},{"words":"ما زالت"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":13,"token":45,"text":"النعاس","ext":{"alternatives":[{"words":"النوم"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":13,"token":54,"text":"ولقن","ext":{"alternatives":[{"words":"وعلم"}]}}
-{"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":14,"token":1,"text":"كلما","ext":{"alternatives":[{"words":"حينما"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":14,"token":3,"text":"أبناء","ext":{"alternatives":[{"words":"أولاد"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":14,"token":8,"text":"واحترموا","ext":{"alternatives":[{"words":"وقدروا"}]}}
 {"story":"ar-gasp-0072-the-honeyguide-s-revenge","sentence":15,"token":4,"text":"لجمع","ext":{"alternatives":[{"words":"لقطف"},{"words":"لحصاد"}]}}
@@ -890,7 +861,6 @@
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":3,"token":9,"text":"لكن","ext":{"alternatives":[{"words":"ولكن"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":3,"token":14,"text":"تبقى","ext":{"alternatives":[{"words":"تظل"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":3,"token":17,"text":"لإعانتهما","ext":{"alternatives":[{"words":"لمساعدتهما"}]}}
-{"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":4,"token":0,"text":"شغفت","ext":{"alternatives":[{"words":"أحبت"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":4,"token":7,"text":"زاد","ext":{"alternatives":[{"words":"ازداد"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":4,"token":10,"text":"وحققت","ext":{"alternatives":[{"words":"وأحرزت"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":4,"token":13,"text":"باهرة","ext":{"alternatives":[{"words":"رائعة"},{"words":"ممتازة"}]}}
@@ -906,7 +876,6 @@
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":3,"text":"تزداد","ext":{"alternatives":[{"words":"تزيد"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":15,"text":"تريدهم","ext":{"alternatives":[{"words":"تريد لهم"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":17,"text":"يكونوا","ext":{"alternatives":[{"words":"يعيشوا"}]}}
-{"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":25,"text":"تعلقها","ext":{"alternatives":[{"words":"حبها"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":7,"token":4,"text":"رجعت","ext":{"alternatives":[{"words":"عادت"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":7,"token":8,"text":"اكتشفت","ext":{"alternatives":[{"words":"وجدت"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":7,"token":15,"text":"الشاسعة","ext":{"alternatives":[{"words":"الواسعة"},{"words":"الضخمة"}]}}
@@ -920,7 +889,6 @@
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":8,"token":23,"text":"بالسعادة","ext":{"alternatives":[{"words":"بالفرح"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":0,"text":"وبمرور","ext":{"alternatives":[{"words":"ومع مرور"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":1,"text":"الزمن","ext":{"alternatives":[{"words":"الوقت"}]}}
-{"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":2,"text":"تحولت","ext":{"alternatives":[{"words":"أصبحت"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":15,"text":"كامل أرجاء","ext":{"alternatives":[{"words":"جميع أنحاء"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":18,"text":"ونمت","ext":{"alternatives":[{"words":"وكبرت"}]}}
 {"story":"ar-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":10,"token":6,"text":"تفاني","ext":{"alternatives":[{"words":"اجتهاد"}]}}
@@ -957,8 +925,6 @@
 {"story":"ar-gasp-0201-donkey-child","sentence":6,"token":17,"text":"تخوف","ext":{"alternatives":[{"words":"خشي"},{"words":"خاف"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":6,"token":25,"text":"شؤم","ext":{"alternatives":[{"words":"سوء"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":7,"token":4,"text":"وحيدة","ext":{"alternatives":[{"words":"بمفردها"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":7,"token":7,"text":"تسأل","ext":{"alternatives":[{"words":"تتساءل"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":7,"token":17,"text":"الأخرق","ext":{"alternatives":[{"words":"الغريب"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":8,"token":0,"text":"وانتهى","ext":{"alternatives":[{"words":"وآل"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":8,"token":4,"text":"قبول","ext":{"alternatives":[{"words":"تقبل"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":8,"token":8,"text":"ابنها","ext":{"alternatives":[{"words":"طفلها"}]}}
@@ -1005,7 +971,6 @@
 {"story":"ar-gasp-0201-donkey-child","sentence":15,"token":12,"text":"الجبل","ext":{"alternatives":[{"words":"جبل"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":16,"token":2,"text":"السحب","ext":{"alternatives":[{"words":"الغيوم"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":16,"token":3,"text":"خلد الاثنان إلى النوم","ext":{"alternatives":[{"words":"نام الاثنان"}]}}
-{"story":"ar-gasp-0201-donkey-child","sentence":16,"token":11,"text":"مريضة","ext":{"alternatives":[{"words":"متعبة"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":16,"token":15,"text":"استفاق","ext":{"alternatives":[{"words":"استيقظ"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":17,"token":1,"text":"الغيوم","ext":{"alternatives":[{"words":"السحب"}]}}
 {"story":"ar-gasp-0201-donkey-child","sentence":17,"token":3,"text":"اختفت","ext":{"alternatives":[{"words":"تلاشت"}]}}
@@ -1029,13 +994,11 @@
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":0,"token":9,"text":"ينتظران","ext":{"alternatives":[{"words":"يترقبان"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":0,"token":10,"text":"العطلة","ext":{"alternatives":[{"words":"الإجازة"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":0,"token":17,"text":"ستغلق","ext":{"alternatives":[{"words":"ستقفل"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":0,"token":31,"text":"محاذية","ext":{"alternatives":[{"words":"قريبة من"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":0,"token":33,"text":"كبيرة","ext":{"alternatives":[{"words":"واسعة"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":1,"token":3,"text":"متحمسين أشد الحماس","ext":{"alternatives":[{"words":"في غاية الحماس"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":1,"token":12,"text":"من جديد","ext":{"alternatives":[{"words":"مرة أخرى"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":2,"token":5,"text":"حزم","ext":{"alternatives":[{"words":"جهز"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":2,"token":6,"text":"الصغيران","ext":{"alternatives":[{"words":"الطفلان"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":2,"token":9,"text":"للرحلة","ext":{"alternatives":[{"words":"للسفر"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":3,"token":4,"text":"ولبثا","ext":{"alternatives":[{"words":"وظلا"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":3,"token":7,"text":"العطلة","ext":{"alternatives":[{"words":"الإجازة"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":3,"token":8,"text":"طوال الليل","ext":{"alternatives":[{"words":"طيلة الليل"}]}}
@@ -1051,12 +1014,10 @@
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":6,"token":5,"text":"لدى","ext":{"alternatives":[{"words":"عند"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":6,"token":10,"text":"الصغيران","ext":{"alternatives":[{"words":"الطفلان"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":6,"token":14,"text":"تستريح","ext":{"alternatives":[{"words":"ترتاح"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":6,"token":23,"text":"يعني","ext":{"alternatives":[{"words":"يعنى"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":6,"token":29,"text":"جميلة وقوية","ext":{"alternatives":[{"words":"قوية وجميلة"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":7,"token":1,"text":"الجدة","ext":{"alternatives":[{"words":"جدتهما"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":7,"token":2,"text":"بحفاوة","ext":{"alternatives":[{"words":"بترحاب"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":7,"token":8,"text":"شدة الفرح","ext":{"alternatives":[{"words":"فرط السعادة"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":8,"token":3,"text":"بإعطاء","ext":{"alternatives":[{"words":"بتقديم"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":8,"token":16,"text":"أنا أولا","ext":{"alternatives":[{"words":"أولا"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":9,"token":0,"text":"وقالت","ext":{"alternatives":[{"words":"فقالت"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":10,"token":10,"text":"الطريقة","ext":{"alternatives":[{"words":"العادة"}]}}
@@ -1089,9 +1050,7 @@
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":17,"token":14,"text":"حقل","ext":{"alternatives":[{"words":"مزرعة"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":17,"token":17,"text":"غضب","ext":{"alternatives":[{"words":"استاء"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":17,"token":21,"text":"وهدد","ext":{"alternatives":[{"words":"وتوعد"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":17,"token":23,"text":"يحتفظ","ext":{"alternatives":[{"words":"يبقي"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":17,"token":32,"text":"عزم","ext":{"alternatives":[{"words":"قرر"}]}}
-{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":17,"token":41,"text":"مشكل","ext":{"alternatives":[{"words":"مشكلة"}]}}
+{"story":"ar-gasp-0243-holidays-with-grandmother","sentence":17,"token":41,"text":"مشكل جديد","ext":{"alternatives":[{"words":"مشكلة جديدة"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":18,"token":9,"text":"التسوق","ext":{"alternatives":[{"words":"السوق"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":18,"token":12,"text":"تضع","ext":{"alternatives":[{"words":"تعرض"}]}}
 {"story":"ar-gasp-0243-holidays-with-grandmother","sentence":18,"token":21,"text":"تعلم","ext":{"alternatives":[{"words":"تخبر"}]}}
@@ -1158,7 +1117,7 @@
 {"story":"ar-gasp-0262-magozwe","sentence":5,"token":14,"text":"التسول","ext":{"alternatives":[{"words":"الشحاذة"}]}}
 {"story":"ar-gasp-0262-magozwe","sentence":5,"token":17,"text":"البلاستيك","ext":{"alternatives":[{"words":"المواد البلاستيكية"}]}}
 {"story":"ar-gasp-0262-magozwe","sentence":6,"token":4,"text":"خاصة","ext":{"alternatives":[{"words":"لا سيما"}]}}
-{"story":"ar-gasp-0262-magozwe","sentence":6,"token":6,"text":"المعارك","ext":{"alternatives":[{"words":"الشجارات"},{"words":"العراك"}]}}
+{"story":"ar-gasp-0262-magozwe","sentence":6,"token":6,"text":"المعارك","ext":{"alternatives":[{"words":"الشجارات"}]}}
 {"story":"ar-gasp-0262-magozwe","sentence":6,"token":17,"text":"أحياء","ext":{"alternatives":[{"words":"أجزاء"}]}}
 {"story":"ar-gasp-0262-magozwe","sentence":7,"token":7,"text":"يبحث","ext":{"alternatives":[{"words":"يفتش"}]}}
 {"story":"ar-gasp-0262-magozwe","sentence":7,"token":9,"text":"صناديق القمامة","ext":{"alternatives":[{"words":"حاويات القمامة"},{"words":"سلال المهملات"}]}}
@@ -1230,13 +1189,12 @@
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":0,"token":17,"text":"لوالديك","ext":{"alternatives":[{"words":"لأبويك"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":0,"text":"يريدان","ext":{"alternatives":[{"words":"إنهما يريدان"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":1,"text":"تحضير","ext":{"alternatives":[{"words":"صنع"},{"words":"إعداد"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":2,"text":"كعكة","ext":{"alternatives":[{"words":"قالب حلوى"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":2,"text":"كعكة كبيرة","ext":{"alternatives":[{"words":"قالب حلوى كبير"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":1,"token":6,"text":"زفاف","ext":{"alternatives":[{"words":"عرس"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":0,"text":"صاح","ext":{"alternatives":[{"words":"صرخ"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":4,"text":"البيضة كانت","ext":{"alternatives":[{"words":"كانت البيضة"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":6,"text":"لصنع","ext":{"alternatives":[{"words":"لعمل"},{"words":"لتحضير"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":3,"token":20,"text":"العرس","ext":{"alternatives":[{"words":"الزفاف"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":0,"text":"أسف","ext":{"alternatives":[{"words":"ندم"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":2,"text":"لإزعاجهما","ext":{"alternatives":[{"words":"لمضايقتهما"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":8,"text":"المساعدة","ext":{"alternatives":[{"words":"أن نساعد"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":22,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
@@ -1256,7 +1214,7 @@
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":0,"text":"أخذ","ext":{"alternatives":[{"words":"حمل"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":3,"text":"وواصل","ext":{"alternatives":[{"words":"وأكمل"},{"words":"وتابع"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":0,"text":"وبينما","ext":{"alternatives":[{"words":"وفيما"}]}}
-{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":6,"text":"اعترضه","ext":{"alternatives":[{"words":"قابله"},{"words":"التقى"}]}}
+{"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":6,"text":"اعترضه","ext":{"alternatives":[{"words":"قابله"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":14,"text":"لذيذ","ext":{"alternatives":[{"words":"شهي"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":17,"text":"بقضمه","ext":{"alternatives":[{"words":"بلقمة"}]}}
 {"story":"ar-gasp-0291-what-vusi-s-sister-said","sentence":9,"token":27,"text":"التهمته كله","ext":{"alternatives":[{"words":"أكلته كله"}]}}
@@ -1284,11 +1242,10 @@
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":2,"text":"حديقة","ext":{"alternatives":[{"words":"جنينة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":3,"text":"رائعة","ext":{"alternatives":[{"words":"جميلة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":13,"text":"أجمل","ext":{"alternatives":[{"words":"أفضل"}]}}
-{"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":25,"text":"يقين","ext":{"alternatives":[{"words":"ثقة"},{"words":"علم"}]}}
+{"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":25,"text":"يقين","ext":{"alternatives":[{"words":"ثقة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":33,"text":"دوما","ext":{"alternatives":[{"words":"دائما"},{"words":"كثيرا"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":35,"text":"منزلها","ext":{"alternatives":[{"words":"بيتها"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":37,"text":"تودعني أسرارها","ext":{"alternatives":[{"words":"تخبرني بأسرارها"}]}}
-{"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":47,"text":"ترغب","ext":{"alternatives":[{"words":"تريد"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":0,"token":53,"text":"المكان الذي","ext":{"alternatives":[{"words":"الموضع الذي"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":1,"token":5,"text":"سلة كبيرة","ext":{"alternatives":[{"words":"قفة كبيرة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":1,"token":8,"text":"السعف","ext":{"alternatives":[{"words":"القش"}]}}
@@ -1318,7 +1275,7 @@
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":7,"token":3,"text":"فاجئني","ext":{"alternatives":[{"words":"أفزعني"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":7,"token":6,"text":"ماذا","ext":{"alternatives":[{"words":"ما الذي"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":7,"token":12,"text":"أسرعت","ext":{"alternatives":[{"words":"سارعت"}]}}
-{"story":"ar-gasp-0294-grandma-s-bananas","sentence":7,"token":21,"text":"أتفطن","ext":{"alternatives":[{"words":"أنتبه"},{"words":"أدرك"}]}}
+{"story":"ar-gasp-0294-grandma-s-bananas","sentence":7,"token":21,"text":"أتفطن","ext":{"alternatives":[{"words":"أنتبه"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":7,"token":24,"text":"لازلت","ext":{"alternatives":[{"words":"ما زلت"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":8,"token":2,"text":"الموالي","ext":{"alternatives":[{"words":"التالي"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":8,"token":8,"text":"أسرعت","ext":{"alternatives":[{"words":"هرعت"},{"words":"سارعت"}]}}
@@ -1332,7 +1289,6 @@
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":10,"token":7,"text":"ذهبت","ext":{"alternatives":[{"words":"مشيت"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":10,"token":10,"text":"والتهمت","ext":{"alternatives":[{"words":"وأكلت"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":10,"token":15,"text":"ألذ","ext":{"alternatives":[{"words":"أشهى"},{"words":"أحلى"}]}}
-{"story":"ar-gasp-0294-grandma-s-bananas","sentence":11,"token":1,"text":"الغد","ext":{"alternatives":[{"words":"اليوم التالي"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":11,"token":7,"text":"تجمع","ext":{"alternatives":[{"words":"تقطف"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":11,"token":9,"text":"تسللت","ext":{"alternatives":[{"words":"دخلت خلسة"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":11,"token":27,"text":"أخذ","ext":{"alternatives":[{"words":"التقاط"}]}}
@@ -1352,7 +1308,6 @@
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":14,"token":25,"text":"إنسان","ext":{"alternatives":[{"words":"شخص"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":0,"token":10,"text":"ضيعة","ext":{"alternatives":[{"words":"مزرعة"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":0,"token":13,"text":"ثري","ext":{"alternatives":[{"words":"غني"}]}}
-{"story":"ar-gasp-0315-sakima-s-song","sentence":0,"token":15,"text":"كوخهم","ext":{"alternatives":[{"words":"بيتهم"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":0,"token":20,"text":"نهاية","ext":{"alternatives":[{"words":"آخر"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":1,"token":8,"text":"بصره","ext":{"alternatives":[{"words":"نظره"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":1,"token":11,"text":"صبيا","ext":{"alternatives":[{"words":"ولدا"}]}}
@@ -1386,7 +1341,7 @@
 {"story":"ar-gasp-0315-sakima-s-song","sentence":9,"token":8,"text":"ولزما الصمت","ext":{"alternatives":[{"words":"وكانا صامتين"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":9,"token":13,"text":"عرف","ext":{"alternatives":[{"words":"علم"},{"words":"أدرك"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":10,"token":4,"text":"ما خطبكما","ext":{"alternatives":[{"words":"ماذا بكما"}]}}
-{"story":"ar-gasp-0315-sakima-s-song","sentence":10,"token":6,"text":"أخبره","ext":{"alternatives":[{"words":"فأخبره"},{"words":"قال له"}]}}
+{"story":"ar-gasp-0315-sakima-s-song","sentence":10,"token":6,"text":"أخبره","ext":{"alternatives":[{"words":"فأخبره"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":10,"token":13,"text":"اختفى","ext":{"alternatives":[{"words":"فقد"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":10,"token":16,"text":"يشعر","ext":{"alternatives":[{"words":"يحس"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":11,"token":9,"text":"يفرح","ext":{"alternatives":[{"words":"يسعد"}]}}
@@ -1418,7 +1373,6 @@
 {"story":"ar-gasp-0315-sakima-s-song","sentence":16,"token":13,"text":"أرجوك","ext":{"alternatives":[{"words":"من فضلك"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":17,"token":2,"text":"اللحظة","ext":{"alternatives":[{"words":"الأثناء"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":17,"token":4,"text":"أقبل","ext":{"alternatives":[{"words":"جاء"},{"words":"أتى"}]}}
-{"story":"ar-gasp-0315-sakima-s-song","sentence":17,"token":7,"text":"شخصا","ext":{"alternatives":[{"words":"أحدا"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":17,"token":9,"text":"محفة","ext":{"alternatives":[{"words":"نقالة"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":17,"token":18,"text":"حافة","ext":{"alternatives":[{"words":"جانب"}]}}
 {"story":"ar-gasp-0315-sakima-s-song","sentence":17,"token":22,"text":"أشبع","ext":{"alternatives":[{"words":"ضرب"}]}}
@@ -1431,7 +1385,6 @@
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":1,"token":2,"text":"ينادون على مقاصدهم","ext":{"alternatives":[{"words":"يصرخون بوجهاتهم"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":2,"token":3,"text":"يصرخ","ext":{"alternatives":[{"words":"يصيح"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":2,"token":6,"text":"متجهين","ext":{"alternatives":[{"words":"متجهون"},{"words":"ذاهبون"}]}}
-{"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":2,"token":11,"text":"الحافلة","ext":{"alternatives":[{"words":"الباص"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":2,"token":13,"text":"احتاجها","ext":{"alternatives":[{"words":"أحتاجها"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":3,"token":2,"text":"قد اشرفت","ext":{"alternatives":[{"words":"أوشكت"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":3,"token":5,"text":"الاكتمال","ext":{"alternatives":[{"words":"الامتلاء"}]}}
@@ -1450,7 +1403,7 @@
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":6,"token":2,"text":"بجانب","ext":{"alternatives":[{"words":"قرب"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":6,"token":7,"text":"بجانبي","ext":{"alternatives":[{"words":"بقربي"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":6,"token":9,"text":"يحتضن","ext":{"alternatives":[{"words":"يمسك بإحكام"}]}}
-{"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":6,"token":10,"text":"حقيبة","ext":{"alternatives":[{"words":"كيسا"}]}}
+{"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":6,"token":10,"text":"حقيبة خضراء","ext":{"alternatives":[{"words":"كيسا أخضر"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":7,"token":3,"text":"خفا","ext":{"alternatives":[{"words":"صندلا"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":7,"token":8,"text":"بدي","ext":{"alternatives":[{"words":"ظهر"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":7,"token":10,"text":"القلق","ext":{"alternatives":[{"words":"التوتر"}]}}
@@ -1459,7 +1412,6 @@
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":8,"token":10,"text":"نشأت","ext":{"alternatives":[{"words":"كبرت"},{"words":"ترعرعت"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":8,"token":13,"text":"ذاهبا","ext":{"alternatives":[{"words":"متجها"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":9,"token":3,"text":"جميع","ext":{"alternatives":[{"words":"كل"}]}}
-{"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":9,"token":9,"text":"الباعة","ext":{"alternatives":[{"words":"البائعون"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":9,"token":15,"text":"بضائعهم","ext":{"alternatives":[{"words":"سلعهم"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":10,"token":3,"text":"ينادي","ext":{"alternatives":[{"words":"يصيح"}]}}
 {"story":"ar-gasp-0324-the-day-i-left-home-for-the-city","sentence":10,"token":9,"text":"تضحكني","ext":{"alternatives":[{"words":"مضحكة لي"}]}}
@@ -1518,16 +1470,15 @@
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":1,"token":8,"text":"ليستحممن","ext":{"alternatives":[{"words":"ليسبحن"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":1,"token":13,"text":"هنا وهناك","ext":{"alternatives":[{"words":"في كل مكان"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":2,"token":0,"text":"وفجأة","ext":{"alternatives":[{"words":"وبغتة"}]}}
-{"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":2,"token":1,"text":"انتبهن","ext":{"alternatives":[{"words":"أدركن"},{"words":"تنبهن"}]}}
+{"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":2,"token":1,"text":"انتبهن","ext":{"alternatives":[{"words":"تنبهن"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":2,"token":8,"text":"فأسرعن","ext":{"alternatives":[{"words":"فسارعن"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":2,"token":9,"text":"بالعودة","ext":{"alternatives":[{"words":"بالرجوع"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":0,"text":"وعندما","ext":{"alternatives":[{"words":"ولما"}]}}
-{"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":1,"text":"شارفن","ext":{"alternatives":[{"words":"أوشكن"},{"words":"اقتربن"}]}}
+{"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":1,"text":"شارفن","ext":{"alternatives":[{"words":"أوشكن"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":3,"text":"بلوغ","ext":{"alternatives":[{"words":"الوصول إلى"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":9,"text":"رقبتها","ext":{"alternatives":[{"words":"عنقها"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":10,"text":"فتفطنت","ext":{"alternatives":[{"words":"فانتبهت"},{"words":"فأدركت"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":14,"text":"عقدها","ext":{"alternatives":[{"words":"قلادتها"}]}}
-{"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":17,"text":"توسلت","ext":{"alternatives":[{"words":"رجت"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":22,"text":"يرجعا","ext":{"alternatives":[{"words":"تعودا"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":3,"token":27,"text":"رفضتا","ext":{"alternatives":[{"words":"أبتا"}]}}
 {"story":"ar-gasp-0066-nozibele-and-the-three-hairs","sentence":4,"token":0,"text":"رجعت","ext":{"alternatives":[{"words":"عادت"}]}}
@@ -1592,7 +1543,6 @@
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":0,"text":"ذهب","ext":{"alternatives":[{"words":"راح"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":2,"text":"ليبحث","ext":{"alternatives":[{"words":"ليفتش"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":6,"text":"واحرقي","ext":{"alternatives":[{"words":"وأحرقي"}]}}
-{"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":10,"text":"تأتي","ext":{"alternatives":[{"words":"تخرج"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":16,"text":"داست","ext":{"alternatives":[{"words":"خطت"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":4,"token":23,"text":"صديقي","ext":{"alternatives":[{"words":"صاحبي"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":5,"token":0,"text":"وبعد ذلك","ext":{"alternatives":[{"words":"وبعدها"}]}}
@@ -1603,7 +1553,6 @@
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":3,"text":"بالبكاء","ext":{"alternatives":[{"words":"تبكي"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":5,"text":"ركضت","ext":{"alternatives":[{"words":"جرت"},{"words":"أسرعت"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":9,"text":"حرقت","ext":{"alternatives":[{"words":"أحرقت"}]}}
-{"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":13,"text":"ظلت","ext":{"alternatives":[{"words":"أخذت"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":30,"text":"الجميل","ext":{"alternatives":[{"words":"الرائع"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":7,"token":0,"text":"فرح","ext":{"alternatives":[{"words":"سعد"},{"words":"سر"}]}}
 {"story":"ar-gasp-0111-why-hippos-have-no-hair","sentence":7,"token":8,"text":"وحتى يومنا هذا","ext":{"alternatives":[{"words":"وإلى اليوم"}]}}

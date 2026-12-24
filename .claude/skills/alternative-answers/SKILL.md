@@ -49,5 +49,7 @@ The first prints a batch, the second saves its strikes (or `none`) and prints th
 removes everything struck. Do not edit the points in between, because the ids are line numbers. Build
 the stories again afterwards.
 
-An agent can do the reading, but check its strikes before `apply`. In a trial, a small model caught 20
-of 34 known mistakes, and about a fifth of its strikes on Arabic stories were fair answers.
+Agents can do the reading. Use two on different models, neither seeing the other's strikes: over all
+stories, Haiku found 125 real mistakes and Sonnet 237, and only 52 were the same. Check every strike
+before `apply`, because a fifth of Haiku's were fair answers. When only the grammar is wrong, correct
+the line after `apply` by covering the article or adjective too.

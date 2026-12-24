@@ -1,4 +1,4 @@
-{"story":"es-gasp-0002-look-at-the-animals","sentence":0,"token":0,"text":"Mira a","ext":{"alternatives":[{"words":"Miren a"},{"words":"Observa a"}]}}
+{"story":"es-gasp-0002-look-at-the-animals","sentence":0,"token":0,"text":"Mira a","ext":{"alternatives":[{"words":"Observa a"}]}}
 {"story":"es-gasp-0002-look-at-the-animals","sentence":4,"token":1,"text":"cerdo","ext":{"alternatives":[{"words":"puerco"},{"words":"cochino"},{"words":"chancho"}]}}
 {"story":"es-gasp-0002-look-at-the-animals","sentence":7,"token":1,"text":"granjero","ext":{"alternatives":[{"words":"campesino"}]}}
 {"story":"es-gasp-0003-school-clothes","sentence":1,"token":1,"text":"suéter","ext":{"alternatives":[{"words":"jersey"},{"words":"pulóver"}]}}
@@ -11,7 +11,6 @@
 {"story":"es-gasp-0007-looking-for-water","sentence":0,"token":1,"text":"encontraré","ext":{"alternatives":[{"words":"puedo encontrar"},{"words":"puedo conseguir"},{"words":"consigo"}]}}
 {"story":"es-gasp-0007-looking-for-water","sentence":1,"token":1,"text":"un poco","ext":{"alternatives":[{"words":"algo de agua"}]}}
 {"story":"es-gasp-0007-looking-for-water","sentence":1,"token":5,"text":"olla","ext":{"alternatives":[{"words":"cazuela"},{"words":"cacerola"}]}}
-{"story":"es-gasp-0007-looking-for-water","sentence":2,"token":0,"text":"Está","ext":{"alternatives":[{"words":"Es"}]}}
 {"story":"es-gasp-0007-looking-for-water","sentence":3,"token":0,"text":"Estará","ext":{"alternatives":[{"words":"Puede estar"}]}}
 {"story":"es-gasp-0008-what-are-you-doing","sentence":1,"token":0,"text":"Está despidiéndose","ext":{"alternatives":[{"words":"Se está despidiendo"}]}}
 {"story":"es-gasp-0008-what-are-you-doing","sentence":1,"token":1,"text":"despidiéndose","ext":{"alternatives":[{"words":"saludando"}]}}
@@ -22,10 +21,8 @@
 {"story":"es-gasp-0009-where-is-my-cat","sentence":1,"token":1,"text":"debajo de","ext":{"alternatives":[{"words":"bajo"}]}}
 {"story":"es-gasp-0009-where-is-my-cat","sentence":2,"token":0,"text":"Estará encima del","ext":{"alternatives":[{"words":"Está encima del"},{"words":"Está sobre el"}]}}
 {"story":"es-gasp-0009-where-is-my-cat","sentence":2,"token":1,"text":"encima del","ext":{"alternatives":[{"words":"arriba del"}]}}
-{"story":"es-gasp-0009-where-is-my-cat","sentence":2,"token":3,"text":"armario","ext":{"alternatives":[{"words":"aparador"}]}}
 {"story":"es-gasp-0009-where-is-my-cat","sentence":3,"token":0,"text":"Estará detrás del","ext":{"alternatives":[{"words":"Está detrás del"}]}}
 {"story":"es-gasp-0009-where-is-my-cat","sentence":3,"token":1,"text":"detrás del","ext":{"alternatives":[{"words":"atrás del"}]}}
-{"story":"es-gasp-0009-where-is-my-cat","sentence":3,"token":3,"text":"sofá","ext":{"alternatives":[{"words":"sillón"}]}}
 {"story":"es-gasp-0009-where-is-my-cat","sentence":4,"token":0,"text":"Estará al lado del","ext":{"alternatives":[{"words":"Está al lado del"},{"words":"Está junto al"}]}}
 {"story":"es-gasp-0009-where-is-my-cat","sentence":4,"token":1,"text":"al lado del","ext":{"alternatives":[{"words":"junto al"}]}}
 {"story":"es-gasp-0009-where-is-my-cat","sentence":4,"token":4,"text":"bote de basura","ext":{"alternatives":[{"words":"cubo de basura"},{"words":"basurero"},{"words":"tacho de basura"}]}}
@@ -55,14 +52,11 @@
 {"story":"es-gasp-0067-cooking","sentence":7,"token":4,"text":"llorar","ext":{"alternatives":[{"words":"lagrimear"}]}}
 {"story":"es-gasp-0067-cooking","sentence":7,"token":6,"text":"las cortan","ext":{"alternatives":[{"words":"están cortadas"},{"words":"se cortan"}]}}
 {"story":"es-gasp-0067-cooking","sentence":7,"token":7,"text":"cortan","ext":{"alternatives":[{"words":"pican"}]}}
-{"story":"es-gasp-0112-my-body","sentence":0,"token":0,"text":"Con él puedo","ext":{"alternatives":[{"words":"Puedo"}]}}
-{"story":"es-gasp-0112-my-body","sentence":0,"token":1,"text":"él puedo","ext":{"alternatives":[{"words":"ella puedo"}]}}
 {"story":"es-gasp-0112-my-body","sentence":1,"token":3,"text":"brincar","ext":{"alternatives":[{"words":"saltar"}]}}
 {"story":"es-gasp-0112-my-body","sentence":2,"token":3,"text":"bailar","ext":{"alternatives":[{"words":"danzar"}]}}
 {"story":"es-gasp-0112-my-body","sentence":4,"token":3,"text":"saltar","ext":{"alternatives":[{"words":"brincar"}]}}
 {"story":"es-gasp-0112-my-body","sentence":5,"token":3,"text":"patear","ext":{"alternatives":[{"words":"dar patadas"},{"words":"chutar"}]}}
 {"story":"es-gasp-0112-my-body","sentence":6,"token":3,"text":"escapar","ext":{"alternatives":[{"words":"huir"},{"words":"escaparme"}]}}
-{"story":"es-gasp-0112-my-body","sentence":7,"token":4,"text":"podré","ext":{"alternatives":[{"words":"puedo"}]}}
 {"story":"es-gasp-0112-my-body","sentence":7,"token":3,"text":"nunca podré","ext":{"alternatives":[{"words":"jamás podré"},{"words":"no podré nunca"}]}}
 {"story":"es-gasp-0120-hair","sentence":0,"token":3,"text":"pelo corto","ext":{"alternatives":[{"words":"cabello corto"}]}}
 {"story":"es-gasp-0120-hair","sentence":0,"token":2,"text":"el pelo corto","ext":{"alternatives":[{"words":"pelo corto"}]}}
@@ -138,8 +132,8 @@
 {"story":"es-el-mercado","sentence":0,"token":8,"text":"hacia el","ext":{"alternatives":[{"words":"al"}]}}
 {"story":"es-el-mercado","sentence":0,"token":7,"text":"camina hacia el","ext":{"alternatives":[{"words":"va andando al"},{"words":"va caminando al"}]}}
 {"story":"es-el-mercado","sentence":1,"token":8,"text":"vibrantes","ext":{"alternatives":[{"words":"vivos"}]}}
+{"story":"es-el-mercado","sentence":2,"token":3,"text":"verduras frescas","ext":{"alternatives":[{"words":"vegetales frescos"}]}}
 {"story":"es-el-mercado","sentence":2,"token":7,"text":"aromáticas","ext":{"alternatives":[{"words":"fragantes"},{"words":"perfumadas"}]}}
-{"story":"es-el-mercado","sentence":2,"token":3,"text":"verduras","ext":{"alternatives":[{"words":"vegetales"}]}}
 {"story":"es-el-mercado","sentence":2,"token":9,"text":"necesita","ext":{"alternatives":[{"words":"requiere"}]}}
 {"story":"es-el-mercado","sentence":3,"token":3,"text":"saluda","ext":{"alternatives":[{"words":"dice"}]}}
 {"story":"es-el-mercado","sentence":3,"token":8,"text":"Quiero","ext":{"alternatives":[{"words":"Quisiera"},{"words":"Me gustaría"},{"words":"Querría"}]}}
@@ -155,7 +149,8 @@
 {"story":"es-el-parque","sentence":0,"token":7,"text":"lleva a","ext":{"alternatives":[{"words":"saca a"}]}}
 {"story":"es-el-parque","sentence":0,"token":14,"text":"lleno de vida","ext":{"alternatives":[{"words":"animado"}]}}
 {"story":"es-el-parque","sentence":1,"token":11,"text":"alegremente","ext":{"alternatives":[{"words":"felizmente"},{"words":"con alegría"}]}}
-{"story":"es-el-parque","sentence":1,"token":14,"text":"césped","ext":{"alternatives":[{"words":"pasto"},{"words":"hierba"}]}}
+{"story":"es-el-parque","sentence":1,"token":13,"text":"el césped","ext":{"alternatives":[{"words":"la hierba"}]}}
+{"story":"es-el-parque","sentence":1,"token":14,"text":"césped","ext":{"alternatives":[{"words":"pasto"}]}}
 {"story":"es-el-parque","sentence":2,"token":4,"text":"un banco","ext":{"alternatives":[{"words":"una banca"}]}}
 {"story":"es-el-parque","sentence":2,"token":1,"text":"se sienta","ext":{"alternatives":[{"words":"está sentada"}]}}
 {"story":"es-el-parque","sentence":3,"token":1,"text":"niña","ext":{"alternatives":[{"words":"chica"}]}}
@@ -181,7 +176,7 @@
 {"story":"es-el-puesto-de-churros","sentence":3,"token":18,"text":"muy dulce","ext":{"alternatives":[{"words":"demasiado dulce"}]}}
 {"story":"es-el-puesto-de-churros","sentence":4,"token":1,"text":"entrega","ext":{"alternatives":[{"words":"da"}]}}
 {"story":"es-el-puesto-de-churros","sentence":4,"token":9,"text":"junto al","ext":{"alternatives":[{"words":"al lado del"}]}}
-{"story":"es-el-puesto-de-churros","sentence":5,"token":13,"text":"merienda","ext":{"alternatives":[{"words":"bocadillo"},{"words":"tentempié"}]}}
+{"story":"es-el-puesto-de-churros","sentence":5,"token":13,"text":"merienda favorita","ext":{"alternatives":[{"words":"tentempié favorito"}]}}
 {"story":"es-gasp-0030-feelings","sentence":0,"token":3,"text":"muchas cosas","ext":{"alternatives":[{"words":"un montón de cosas"}]}}
 {"story":"es-gasp-0030-feelings","sentence":1,"token":2,"text":"feliz","ext":{"alternatives":[{"words":"contenta"},{"words":"contento"},{"words":"alegre"}]}}
 {"story":"es-gasp-0030-feelings","sentence":1,"token":5,"text":"abuelita","ext":{"alternatives":[{"words":"abuela"}]}}
@@ -189,7 +184,8 @@
 {"story":"es-gasp-0030-feelings","sentence":1,"token":9,"text":"en las tardes","ext":{"alternatives":[{"words":"por la tarde"},{"words":"por las tardes"}]}}
 {"story":"es-gasp-0030-feelings","sentence":1,"token":10,"text":"las tardes","ext":{"alternatives":[{"words":"la tarde"}]}}
 {"story":"es-gasp-0030-feelings","sentence":2,"token":2,"text":"chistosa","ext":{"alternatives":[{"words":"tonta"},{"words":"tonto"},{"words":"chistoso"},{"words":"graciosa"}]}}
-{"story":"es-gasp-0030-feelings","sentence":2,"token":7,"text":"amigos","ext":{"alternatives":[{"words":"amigas"},{"words":"amigo"}]}}
+{"story":"es-gasp-0030-feelings","sentence":2,"token":6,"text":"mis amigos","ext":{"alternatives":[{"words":"mi amigo"}]}}
+{"story":"es-gasp-0030-feelings","sentence":2,"token":7,"text":"amigos","ext":{"alternatives":[{"words":"amigas"}]}}
 {"story":"es-gasp-0030-feelings","sentence":3,"token":2,"text":"mal","ext":{"alternatives":[{"words":"triste"}]}}
 {"story":"es-gasp-0030-feelings","sentence":3,"token":5,"text":"papá","ext":{"alternatives":[{"words":"padre"}]}}
 {"story":"es-gasp-0030-feelings","sentence":3,"token":6,"text":"me dice que","ext":{"alternatives":[{"words":"dice que"}]}}
@@ -206,10 +202,8 @@
 {"story":"es-gasp-0087-i-like-to-read","sentence":6,"token":4,"text":"abuelo","ext":{"alternatives":[{"words":"abuelito"}]}}
 {"story":"es-gasp-0087-i-like-to-read","sentence":7,"token":0,"text":"Para quién puedo leer","ext":{"alternatives":[{"words":"A quién puedo leerle"},{"words":"A quién le puedo leer"}]}}
 {"story":"es-gasp-0087-i-like-to-read","sentence":7,"token":8,"text":"mismo","ext":{"alternatives":[{"words":"misma"}]}}
-{"story":"es-gasp-0087-i-like-to-read","sentence":7,"token":4,"text":"Puedo leer para mí mismo","ext":{"alternatives":[{"words":"Me puedo leer a mí mismo"}]}}
 {"story":"es-gasp-0129-lazy-little-brother","sentence":0,"token":0,"text":"Despierto","ext":{"alternatives":[{"words":"Me despierto"},{"words":"Me levanto"}]}}
 {"story":"es-gasp-0129-lazy-little-brother","sentence":0,"token":2,"text":"enciendo el fuego","ext":{"alternatives":[{"words":"hago fuego"},{"words":"prendo el fuego"},{"words":"prendo fuego"}]}}
-{"story":"es-gasp-0129-lazy-little-brother","sentence":1,"token":1,"text":"un poco de agua","ext":{"alternatives":[{"words":"agua"}]}}
 {"story":"es-gasp-0129-lazy-little-brother","sentence":2,"token":0,"text":"Corto","ext":{"alternatives":[{"words":"Parto"},{"words":"Pico"}]}}
 {"story":"es-gasp-0129-lazy-little-brother","sentence":3,"token":1,"text":"la olla","ext":{"alternatives":[{"words":"en la olla"}]}}
 {"story":"es-gasp-0129-lazy-little-brother","sentence":4,"token":2,"text":"piso","ext":{"alternatives":[{"words":"suelo"}]}}
@@ -237,7 +231,7 @@
 {"story":"es-la-cena","sentence":1,"token":2,"text":"arregla","ext":{"alternatives":[{"words":"pone"},{"words":"prepara"}]}}
 {"story":"es-la-cena","sentence":1,"token":11,"text":"cristal","ext":{"alternatives":[{"words":"vidrio"}]}}
 {"story":"es-la-cena","sentence":2,"token":3,"text":"a lavar","ext":{"alternatives":[{"words":"lavando"}]}}
-{"story":"es-la-cena","sentence":2,"token":6,"text":"verduras","ext":{"alternatives":[{"words":"vegetales"}]}}
+{"story":"es-la-cena","sentence":2,"token":5,"text":"las verduras","ext":{"alternatives":[{"words":"los vegetales"}]}}
 {"story":"es-la-cena","sentence":2,"token":7,"text":"riendo","ext":{"alternatives":[{"words":"riéndose"}]}}
 {"story":"es-la-cena","sentence":3,"token":5,"text":"comenta","ext":{"alternatives":[{"words":"observa"},{"words":"dice"}]}}
 {"story":"es-la-cena","sentence":3,"token":12,"text":"olor a","ext":{"alternatives":[{"words":"aroma a"},{"words":"aroma de"}]}}
@@ -278,8 +272,8 @@
 {"story":"es-una-llamada-a-mama","sentence":4,"token":1,"text":"responde que no","ext":{"alternatives":[{"words":"dice que no"},{"words":"contesta que no"}]}}
 {"story":"es-una-llamada-a-mama","sentence":5,"token":4,"text":"colgar","ext":{"alternatives":[{"words":"que cuelgue"}]}}
 {"story":"es-una-llamada-a-mama","sentence":5,"token":7,"text":"cerca del","ext":{"alternatives":[{"words":"junto al"}]}}
-{"story":"es-una-llamada-a-mama","sentence":5,"token":16,"text":"frigorífico","ext":{"alternatives":[{"words":"refrigerador"},{"words":"refri"},{"words":"nevera"},{"words":"heladera"}]}}
-{"story":"es-una-llamada-a-mama","sentence":6,"token":3,"text":"llamarme","ext":{"alternatives":[{"words":"llamar"}]}}
+{"story":"es-una-llamada-a-mama","sentence":5,"token":15,"text":"del frigorífico","ext":{"alternatives":[{"words":"de la nevera"},{"words":"de la heladera"}]}}
+{"story":"es-una-llamada-a-mama","sentence":5,"token":16,"text":"frigorífico","ext":{"alternatives":[{"words":"refrigerador"},{"words":"refri"}]}}
 {"story":"es-una-llamada-a-mama","sentence":6,"token":5,"text":"añade","ext":{"alternatives":[{"words":"agrega"}]}}
 {"story":"es-una-llamada-a-mama","sentence":6,"token":7,"text":"jugando a ponerse seria","ext":{"alternatives":[{"words":"fingiendo estar seria"},{"words":"haciéndose la seria"}]}}
 {"story":"es-una-llamada-a-mama","sentence":7,"token":5,"text":"corta","ext":{"alternatives":[{"words":"breve"}]}}
@@ -298,7 +292,8 @@
 {"story":"es-el-viaje-en-tren","sentence":3,"token":10,"text":"empezaron a hablar","ext":{"alternatives":[{"words":"comenzaron a charlar"},{"words":"comenzaron a hablar"},{"words":"se pusieron a charlar"}]}}
 {"story":"es-el-viaje-en-tren","sentence":4,"token":17,"text":"junto a","ext":{"alternatives":[{"words":"al lado de"}]}}
 {"story":"es-el-viaje-en-tren","sentence":5,"token":3,"text":"miró","ext":{"alternatives":[{"words":"contempló"},{"words":"observó"}]}}
-{"story":"es-el-viaje-en-tren","sentence":5,"token":14,"text":"retraso","ext":{"alternatives":[{"words":"atraso"},{"words":"demora"}]}}
+{"story":"es-el-viaje-en-tren","sentence":5,"token":13,"text":"un retraso","ext":{"alternatives":[{"words":"una demora"}]}}
+{"story":"es-el-viaje-en-tren","sentence":5,"token":14,"text":"retraso","ext":{"alternatives":[{"words":"atraso"}]}}
 {"story":"es-el-viaje-en-tren","sentence":5,"token":16,"text":"traer","ext":{"alternatives":[{"words":"llevar a"}]}}
 {"story":"es-el-viaje-en-tren","sentence":5,"token":19,"text":"agradable","ext":{"alternatives":[{"words":"encantadora"}]}}
 {"story":"es-fin-de-semana-en-granada","sentence":0,"token":11,"text":"económico","ext":{"alternatives":[{"words":"barato"}]}}
@@ -307,7 +302,8 @@
 {"story":"es-fin-de-semana-en-granada","sentence":0,"token":15,"text":"chirriaba","ext":{"alternatives":[{"words":"rechinaba"}]}}
 {"story":"es-fin-de-semana-en-granada","sentence":1,"token":6,"text":"pequeño","ext":{"alternatives":[{"words":"chico"}]}}
 {"story":"es-fin-de-semana-en-granada","sentence":1,"token":15,"text":"contra","ext":{"alternatives":[{"words":"sobre"}]}}
-{"story":"es-fin-de-semana-en-granada","sentence":2,"token":6,"text":"callejas","ext":{"alternatives":[{"words":"callejuelas"},{"words":"callejones"}]}}
+{"story":"es-fin-de-semana-en-granada","sentence":2,"token":6,"text":"callejas","ext":{"alternatives":[{"words":"callejuelas"}]}}
+{"story":"es-fin-de-semana-en-granada","sentence":2,"token":6,"text":"callejas empinadas","ext":{"alternatives":[{"words":"callejones empinados"}]}}
 {"story":"es-fin-de-semana-en-granada","sentence":3,"token":4,"text":"camarero","ext":{"alternatives":[{"words":"mesero"},{"words":"mozo"}]}}
 {"story":"es-fin-de-semana-en-granada","sentence":3,"token":6,"text":"sugirió","ext":{"alternatives":[{"words":"aconsejó"}]}}
 {"story":"es-fin-de-semana-en-granada","sentence":3,"token":18,"text":"anotó","ext":{"alternatives":[{"words":"apuntó"}]}}
@@ -374,7 +370,7 @@
 {"story":"es-una-tarde-en-la-biblioteca","sentence":6,"token":2,"text":"irse","ext":{"alternatives":[{"words":"marcharse"}]}}
 {"story":"es-una-tarde-en-la-biblioteca","sentence":6,"token":10,"text":"antiguos","ext":{"alternatives":[{"words":"de la antigüedad"}]}}
 {"story":"es-una-tarde-en-la-biblioteca","sentence":7,"token":1,"text":"volvió a casa","ext":{"alternatives":[{"words":"regresó a casa"},{"words":"se fue a casa"}]}}
-{"story":"es-una-tarde-en-la-biblioteca","sentence":7,"token":6,"text":"apuntes","ext":{"alternatives":[{"words":"notas"}]}}
+{"story":"es-una-tarde-en-la-biblioteca","sentence":7,"token":6,"text":"apuntes terminados","ext":{"alternatives":[{"words":"notas terminadas"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":0,"token":1,"text":"planeado","ext":{"alternatives":[{"words":"planificado"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":0,"token":3,"text":"puente de septiembre","ext":{"alternatives":[{"words":"fin de semana largo de septiembre"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":0,"token":17,"text":"tumbarse al sol","ext":{"alternatives":[{"words":"tomar el sol"},{"words":"echarse al sol"}]}}
@@ -400,7 +396,8 @@
 {"story":"es-el-puente-de-septiembre","sentence":13,"token":0,"text":"Menos mal que","ext":{"alternatives":[{"words":"Qué bueno que"}]}}
 {"story":"es-el-puente-de-septiembre","sentence":13,"token":17,"text":"frustrado","ext":{"alternatives":[{"words":"fallido"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":0,"token":9,"text":"cafetería-panadería","ext":{"alternatives":[{"words":"panadería-cafetería"}]}}
-{"story":"es-la-bandeja-equivocada","sentence":0,"token":15,"text":"escaparate","ext":{"alternatives":[{"words":"aparador"},{"words":"vitrina"},{"words":"mostrador"}]}}
+{"story":"es-la-bandeja-equivocada","sentence":0,"token":14,"text":"el escaparate","ext":{"alternatives":[{"words":"la vitrina"}]}}
+{"story":"es-la-bandeja-equivocada","sentence":0,"token":15,"text":"escaparate","ext":{"alternatives":[{"words":"aparador"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":1,"token":0,"text":"Pidió","ext":{"alternatives":[{"words":"Ordenó"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":1,"token":10,"text":"cruasanes","ext":{"alternatives":[{"words":"croissants"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":1,"token":16,"text":"la pagó","ext":{"alternatives":[{"words":"pagó"}]}}
@@ -413,10 +410,9 @@
 {"story":"es-la-bandeja-equivocada","sentence":3,"token":3,"text":"recibo","ext":{"alternatives":[{"words":"ticket"},{"words":"tique"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":3,"token":8,"text":"preguntó","ext":{"alternatives":[{"words":"le preguntó"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":4,"token":16,"text":"señor","ext":{"alternatives":[{"words":"hombre"}]}}
-{"story":"es-la-bandeja-equivocada","sentence":4,"token":18,"text":"abrigo","ext":{"alternatives":[{"words":"saco"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":5,"token":3,"text":"exigir","ext":{"alternatives":[{"words":"pedir"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":6,"token":1,"text":"dueño","ext":{"alternatives":[{"words":"propietario"}]}}
-{"story":"es-la-bandeja-equivocada","sentence":6,"token":7,"text":"La equivocación","ext":{"alternatives":[{"words":"El error"}]}}
+{"story":"es-la-bandeja-equivocada","sentence":6,"token":7,"text":"La equivocación fue nuestra","ext":{"alternatives":[{"words":"el error fue nuestro"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":6,"token":8,"text":"equivocación","ext":{"alternatives":[{"words":"culpa"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":7,"token":9,"text":"confundido","ext":{"alternatives":[{"words":"despistado"}]}}
 {"story":"es-la-bandeja-equivocada","sentence":8,"token":2,"text":"después","ext":{"alternatives":[{"words":"más tarde"}]}}
@@ -438,7 +434,8 @@
 {"story":"es-la-carta-de-reclamacion","sentence":6,"token":0,"text":"Sonaba","ext":{"alternatives":[{"words":"Parecía"}]}}
 {"story":"es-la-carta-de-reclamacion","sentence":6,"token":3,"text":"sumiso","ext":{"alternatives":[{"words":"servil"}]}}
 {"story":"es-la-carta-de-reclamacion","sentence":7,"token":6,"text":"firme","ext":{"alternatives":[{"words":"contundente"}]}}
-{"story":"es-la-carta-de-reclamacion","sentence":7,"token":15,"text":"almacén","ext":{"alternatives":[{"words":"depósito"},{"words":"bodega"}]}}
+{"story":"es-la-carta-de-reclamacion","sentence":7,"token":14,"text":"el almacén","ext":{"alternatives":[{"words":"la bodega"}]}}
+{"story":"es-la-carta-de-reclamacion","sentence":7,"token":15,"text":"almacén","ext":{"alternatives":[{"words":"depósito"}]}}
 {"story":"es-la-carta-de-reclamacion","sentence":8,"token":1,"text":"ajustó","ext":{"alternatives":[{"words":"modificó"},{"words":"adaptó"}]}}
 {"story":"es-la-carta-de-reclamacion","sentence":9,"token":0,"text":"Explicó","ext":{"alternatives":[{"words":"Ella explicó"},{"words":"Expuso"}]}}
 {"story":"es-la-carta-de-reclamacion","sentence":9,"token":6,"text":"ofreció disculpas","ext":{"alternatives":[{"words":"se disculpó"},{"words":"pidió disculpas"}]}}
@@ -462,7 +459,6 @@
 {"story":"es-la-cola-en-el-banco","sentence":8,"token":22,"text":"móvil","ext":{"alternatives":[{"words":"celular"},{"words":"teléfono"}]}}
 {"story":"es-la-cola-en-el-banco","sentence":8,"token":4,"text":"salirse de","ext":{"alternatives":[{"words":"dejar"}]}}
 {"story":"es-la-cola-en-el-banco","sentence":8,"token":2,"text":"iba a salirse de","ext":{"alternatives":[{"words":"estaba a punto de salirse de"},{"words":"estaba por salirse de"}]}}
-{"story":"es-la-cola-en-el-banco","sentence":9,"token":1,"text":"te preocupes","ext":{"alternatives":[{"words":"se preocupe"}]}}
 {"story":"es-la-cola-en-el-banco","sentence":9,"token":5,"text":"conseguí","ext":{"alternatives":[{"words":"he conseguido"}]}}
 {"story":"es-la-cola-en-el-banco","sentence":9,"token":9,"text":"hace falta que","ext":{"alternatives":[{"words":"es necesario que"}]}}
 {"story":"es-la-cola-en-el-banco","sentence":10,"token":19,"text":"sitio","ext":{"alternatives":[{"words":"lugar"},{"words":"puesto"}]}}
@@ -493,7 +489,7 @@
 {"story":"es-la-fila-en-la-farmacia","sentence":4,"token":6,"text":"comenta","ext":{"alternatives":[{"words":"dice"}]}}
 {"story":"es-la-fila-en-la-farmacia","sentence":5,"token":6,"text":"ríe","ext":{"alternatives":[{"words":"se ríe"}]}}
 {"story":"es-la-fila-en-la-farmacia","sentence":5,"token":8,"text":"vergüenza","ext":{"alternatives":[{"words":"pena"}]}}
-{"story":"es-la-fila-en-la-farmacia","sentence":6,"token":0,"text":"Beba","ext":{"alternatives":[{"words":"Bebe"},{"words":"Tome"}]}}
+{"story":"es-la-fila-en-la-farmacia","sentence":6,"token":0,"text":"Beba","ext":{"alternatives":[{"words":"Tome"}]}}
 {"story":"es-la-fila-en-la-farmacia","sentence":6,"token":10,"text":"recomienda","ext":{"alternatives":[{"words":"aconseja"}]}}
 {"story":"es-la-fila-en-la-farmacia","sentence":6,"token":15,"text":"cola","ext":{"alternatives":[{"words":"fila"}]}}
 {"story":"es-la-fila-en-la-farmacia","sentence":7,"token":4,"text":"pide","ext":{"alternatives":[{"words":"solicita"}]}}
@@ -551,7 +547,8 @@
 {"story":"es-el-juicio","sentence":18,"token":4,"text":"volvió","ext":{"alternatives":[{"words":"regresó"}]}}
 {"story":"es-el-juicio","sentence":19,"token":6,"text":"trataba de","ext":{"alternatives":[{"words":"era sobre"}]}}
 {"story":"es-el-juicio","sentence":21,"token":2,"text":"discutiría","ext":{"alternatives":[{"words":"disputaría"}]}}
-{"story":"es-el-juicio","sentence":22,"token":7,"text":"gafas","ext":{"alternatives":[{"words":"lentes"},{"words":"anteojos"}]}}
+{"story":"es-el-juicio","sentence":22,"token":6,"text":"las gafas","ext":{"alternatives":[{"words":"los anteojos"}]}}
+{"story":"es-el-juicio","sentence":22,"token":7,"text":"gafas","ext":{"alternatives":[{"words":"lentes"}]}}
 {"story":"es-el-juicio","sentence":22,"token":9,"text":"guardó silencio","ext":{"alternatives":[{"words":"permaneció en silencio"},{"words":"se quedó callado"}]}}
 {"story":"es-el-juicio","sentence":23,"token":10,"text":"ambos lados","ext":{"alternatives":[{"words":"ambas partes"}]}}
 {"story":"es-el-juicio","sentence":23,"token":6,"text":"fallo","ext":{"alternatives":[{"words":"dictamen"}]}}
@@ -579,7 +576,8 @@
 {"story":"es-el-mercado-de-artesanos","sentence":11,"token":12,"text":"lugar de irse","ext":{"alternatives":[{"words":"vez de irse"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":11,"token":14,"text":"irse","ext":{"alternatives":[{"words":"marcharse"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":11,"token":22,"text":"hizo","ext":{"alternatives":[{"words":"hiciste"}]}}
-{"story":"es-el-mercado-de-artesanos","sentence":13,"token":22,"text":"manantial","ext":{"alternatives":[{"words":"ojo de agua"},{"words":"fuente"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":13,"token":21,"text":"un manantial","ext":{"alternatives":[{"words":"una fuente"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":13,"token":22,"text":"manantial","ext":{"alternatives":[{"words":"ojo de agua"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":13,"token":32,"text":"carreteras","ext":{"alternatives":[{"words":"rutas"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":14,"token":14,"text":"se quedó sin agua","ext":{"alternatives":[{"words":"quedó sin agua"}]}}
 {"story":"es-el-mercado-de-artesanos","sentence":15,"token":3,"text":"guarda","ext":{"alternatives":[{"words":"conserva"}]}}
@@ -607,12 +605,11 @@
 {"story":"es-el-vuelo-reprogramado","sentence":9,"token":20,"text":"al mediodía","ext":{"alternatives":[{"words":"a mediodía"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":9,"token":22,"text":"guarda el","ext":{"alternatives":[{"words":"guárdame el"}]}}
 {"story":"es-el-vuelo-reprogramado","sentence":9,"token":0,"text":"Mientras Madrid se alejaba","ext":{"alternatives":[{"words":"A medida que Madrid se alejaba"}]}}
-{"story":"es-la-entrevista-final","sentence":1,"token":3,"text":"la prueba","ext":{"alternatives":[{"words":"el examen"}]}}
+{"story":"es-la-entrevista-final","sentence":1,"token":3,"text":"la prueba técnica","ext":{"alternatives":[{"words":"el examen técnico"}]}}
 {"story":"es-la-entrevista-final","sentence":1,"token":18,"text":"gerente","ext":{"alternatives":[{"words":"jefe"}]}}
 {"story":"es-la-entrevista-final","sentence":2,"token":12,"text":"comenzó","ext":{"alternatives":[{"words":"empezó"}]}}
 {"story":"es-la-entrevista-final","sentence":2,"token":16,"text":"Cuénteme sobre","ext":{"alternatives":[{"words":"Hábleme de"}]}}
 {"story":"es-la-entrevista-final","sentence":2,"token":17,"text":"sobre","ext":{"alternatives":[{"words":"acerca de"}]}}
-{"story":"es-la-entrevista-final","sentence":3,"token":1,"text":"haría","ext":{"alternatives":[{"words":"hace"}]}}
 {"story":"es-la-entrevista-final","sentence":4,"token":1,"text":"respondía","ext":{"alternatives":[{"words":"contestaba"},{"words":"respondió"}]}}
 {"story":"es-la-entrevista-final","sentence":5,"token":1,"text":"ensayado","ext":{"alternatives":[{"words":"practicado"}]}}
 {"story":"es-la-entrevista-final","sentence":5,"token":18,"text":"contenido","ext":{"alternatives":[{"words":"fondo"}]}}
@@ -638,7 +635,8 @@
 {"story":"es-la-renuncia-por-correo","sentence":0,"token":31,"text":"ventanales","ext":{"alternatives":[{"words":"cristales"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":1,"token":20,"text":"releía","ext":{"alternatives":[{"words":"volvía a leer"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":2,"token":10,"text":"alzar","ext":{"alternatives":[{"words":"levantar"}]}}
-{"story":"es-la-renuncia-por-correo","sentence":3,"token":2,"text":"portátil","ext":{"alternatives":[{"words":"ordenador portátil"},{"words":"computadora portátil"},{"words":"laptop"}]}}
+{"story":"es-la-renuncia-por-correo","sentence":3,"token":1,"text":"el portátil","ext":{"alternatives":[{"words":"la computadora portátil"}]}}
+{"story":"es-la-renuncia-por-correo","sentence":3,"token":2,"text":"portátil","ext":{"alternatives":[{"words":"ordenador portátil"},{"words":"laptop"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":4,"token":0,"text":"Quería","ext":{"alternatives":[{"words":"Quisiera"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":4,"token":11,"text":"deseaba","ext":{"alternatives":[{"words":"quería"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":5,"token":1,"text":"hubiera podido","ext":{"alternatives":[{"words":"hubiese podido"}]}}
@@ -651,4 +649,3 @@
 {"story":"es-la-renuncia-por-correo","sentence":8,"token":10,"text":"tardó","ext":{"alternatives":[{"words":"demoró"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":9,"token":0,"text":"Guardó","ext":{"alternatives":[{"words":"Metió"}]}}
 {"story":"es-la-renuncia-por-correo","sentence":9,"token":2,"text":"portátil","ext":{"alternatives":[{"words":"laptop"}]}}
-{"story":"es-la-renuncia-por-correo","sentence":9,"token":4,"text":"la mochila","ext":{"alternatives":[{"words":"el bolso"}]}}

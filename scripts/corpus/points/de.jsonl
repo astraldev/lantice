@@ -6,14 +6,12 @@
 {"story":"de-gasp-0002-look-at-the-animals","sentence":5,"token":2,"text":"macht","ext":{"alternatives":[{"words":"sagt"}]}}
 {"story":"de-gasp-0002-look-at-the-animals","sentence":6,"token":2,"text":"macht","ext":{"alternatives":[{"words":"sagt"}]}}
 {"story":"de-gasp-0002-look-at-the-animals","sentence":7,"token":2,"text":"sagt","ext":{"alternatives":[{"words":"macht"}]}}
-{"story":"de-gasp-0003-school-clothes","sentence":1,"token":0,"text":"Dieser Pullover","ext":{"alternatives":[{"words":"dieses Trikot"}]}}
 {"story":"de-gasp-0003-school-clothes","sentence":2,"token":0,"text":"Diese Tasche","ext":{"alternatives":[{"words":"dieser Beutel"}]}}
 {"story":"de-gasp-0003-school-clothes","sentence":7,"token":2,"text":"gut","ext":{"alternatives":[{"words":"prima"}]}}
 {"story":"de-gasp-0008-what-are-you-doing","sentence":3,"token":1,"text":"streckt sich","ext":{"alternatives":[{"words":"dehnt sich"}]}}
 {"story":"de-gasp-0008-what-are-you-doing","sentence":4,"token":1,"text":"ruft","ext":{"alternatives":[{"words":"telefoniert"}]}}
 {"story":"de-gasp-0008-what-are-you-doing","sentence":5,"token":1,"text":"beantworte","ext":{"alternatives":[{"words":"antworte"}]}}
 {"story":"de-gasp-0008-what-are-you-doing","sentence":7,"token":1,"text":"tust","ext":{"alternatives":[{"words":"machst"}]}}
-{"story":"de-gasp-0009-where-is-my-cat","sentence":0,"token":2,"text":"meine Katze","ext":{"alternatives":[{"words":"mein Kater"}]}}
 {"story":"de-gasp-0009-where-is-my-cat","sentence":2,"token":4,"text":"Schrank","ext":{"alternatives":[{"words":"Küchenschrank"}]}}
 {"story":"de-gasp-0009-where-is-my-cat","sentence":4,"token":4,"text":"Mülleimer","ext":{"alternatives":[{"words":"Abfalleimer"}]}}
 {"story":"de-gasp-0009-where-is-my-cat","sentence":5,"token":2,"text":"im","ext":{"alternatives":[{"words":"in dem"}]}}
@@ -88,7 +86,6 @@
 {"story":"de-der-regentag-in-berlin","sentence":6,"token":1,"text":"probiert","ext":{"alternatives":[{"words":"versucht"}]}}
 {"story":"de-der-regentag-in-berlin","sentence":6,"token":10,"text":"macht","ext":{"alternatives":[{"words":"schießt"}]}}
 {"story":"de-der-regentag-in-berlin","sentence":7,"token":3,"text":"noch immer","ext":{"alternatives":[{"words":"immer noch"},{"words":"weiterhin"}]}}
-{"story":"de-der-regentag-in-berlin","sentence":7,"token":11,"text":"setzt","ext":{"alternatives":[{"words":"hockt"}]}}
 {"story":"de-der-regentag-in-berlin","sentence":8,"token":14,"text":"regnerische Tag","ext":{"alternatives":[{"words":"Regentag"}]}}
 {"story":"de-der-supermarkt-am-samstag","sentence":0,"token":1,"text":"geht","ext":{"alternatives":[{"words":"schlendert"},{"words":"spaziert"}]}}
 {"story":"de-der-supermarkt-am-samstag","sentence":0,"token":7,"text":"neben dem Park","ext":{"alternatives":[{"words":"am Park"}]}}
@@ -125,7 +122,8 @@
 {"story":"de-ein-tag-im-schwarzwald","sentence":1,"token":14,"text":"Weg","ext":{"alternatives":[{"words":"Pfad"}]}}
 {"story":"de-ein-tag-im-schwarzwald","sentence":2,"token":0,"text":"Hör","ext":{"alternatives":[{"words":"Horch"}]}}
 {"story":"de-ein-tag-im-schwarzwald","sentence":2,"token":4,"text":"singt","ext":{"alternatives":[{"words":"zwitschert"}]}}
-{"story":"de-ein-tag-im-schwarzwald","sentence":3,"token":3,"text":"kommen sie zu","ext":{"alternatives":[{"words":"erreichen sie"},{"words":"gelangen sie zu"}]}}
+{"story":"de-ein-tag-im-schwarzwald","sentence":3,"token":3,"text":"kommen sie zu","ext":{"alternatives":[{"words":"gelangen sie zu"}]}}
+{"story":"de-ein-tag-im-schwarzwald","sentence":3,"token":3,"text":"kommen sie zu einem kleinen","ext":{"alternatives":[{"words":"erreichen sie einen kleinen"}]}}
 {"story":"de-ein-tag-im-schwarzwald","sentence":4,"token":5,"text":"Stein","ext":{"alternatives":[{"words":"Felsen"}]}}
 {"story":"de-ein-tag-im-schwarzwald","sentence":4,"token":9,"text":"Butterbrote","ext":{"alternatives":[{"words":"Sandwiches"},{"words":"Brote"}]}}
 {"story":"de-ein-tag-im-schwarzwald","sentence":5,"token":4,"text":"schön","ext":{"alternatives":[{"words":"wunderschön"}]}}
@@ -151,12 +149,11 @@
 {"story":"de-gasp-0129-lazy-little-brother","sentence":1,"token":3,"text":"wenig","ext":{"alternatives":[{"words":"bisschen"}]}}
 {"story":"de-gasp-0129-lazy-little-brother","sentence":2,"token":3,"text":"Brennholz","ext":{"alternatives":[{"words":"Feuerholz"}]}}
 {"story":"de-gasp-0129-lazy-little-brother","sentence":3,"token":2,"text":"um","ext":{"alternatives":[{"words":"den Topf um"}]}}
-{"story":"de-gasp-0129-lazy-little-brother","sentence":4,"token":1,"text":"wasche","ext":{"alternatives":[{"words":"fege"},{"words":"kehre"},{"words":"wische"}]}}
+{"story":"de-gasp-0129-lazy-little-brother","sentence":4,"token":1,"text":"wasche","ext":{"alternatives":[{"words":"fege"},{"words":"kehre"}]}}
 {"story":"de-gasp-0129-lazy-little-brother","sentence":5,"token":1,"text":"spüle","ext":{"alternatives":[{"words":"wasche"}]}}
 {"story":"de-gasp-0129-lazy-little-brother","sentence":6,"token":4,"text":"viel","ext":{"alternatives":[{"words":"hart"},{"words":"schwer"}]}}
 {"story":"de-gasp-0129-lazy-little-brother","sentence":6,"token":5,"text":"während","ext":{"alternatives":[{"words":"wenn"}]}}
 {"story":"de-gasp-0156-the-hungry-crocodile","sentence":0,"token":1,"text":"war einmal ein sehr hungriges Krokodil","ext":{"alternatives":[{"words":"gab einmal ein sehr hungriges Krokodil"}]}}
-{"story":"de-gasp-0156-the-hungry-crocodile","sentence":1,"token":3,"text":"suchte","ext":{"alternatives":[{"words":"sucht"}]}}
 {"story":"de-gasp-0156-the-hungry-crocodile","sentence":1,"token":6,"text":"Fressen","ext":{"alternatives":[{"words":"Futter"},{"words":"Essen"}]}}
 {"story":"de-gasp-0156-the-hungry-crocodile","sentence":2,"token":3,"text":"schlägt zu","ext":{"alternatives":[{"words":"greift an"}]}}
 {"story":"de-gasp-0156-the-hungry-crocodile","sentence":3,"token":8,"text":"glücklich","ext":{"alternatives":[{"words":"zufrieden"}]}}
@@ -165,7 +162,7 @@
 {"story":"de-das-team-meeting-am-montag","sentence":0,"token":13,"text":"sanfter","ext":{"alternatives":[{"words":"milder"}]}}
 {"story":"de-das-team-meeting-am-montag","sentence":1,"token":1,"text":"Chefin","ext":{"alternatives":[{"words":"Vorgesetzte"}]}}
 {"story":"de-das-team-meeting-am-montag","sentence":1,"token":2,"text":"möchte","ext":{"alternatives":[{"words":"will"}]}}
-{"story":"de-das-team-meeting-am-montag","sentence":1,"token":6,"text":"zu","ext":{"alternatives":[{"words":"über"}]}}
+{"story":"de-das-team-meeting-am-montag","sentence":1,"token":6,"text":"zu den","ext":{"alternatives":[{"words":"über die"}]}}
 {"story":"de-das-team-meeting-am-montag","sentence":2,"token":19,"text":"wegen","ext":{"alternatives":[{"words":"aufgrund"}]}}
 {"story":"de-das-team-meeting-am-montag","sentence":3,"token":4,"text":"aber","ext":{"alternatives":[{"words":"doch"}]}}
 {"story":"de-das-team-meeting-am-montag","sentence":3,"token":7,"text":"vor allem","ext":{"alternatives":[{"words":"hauptsächlich"},{"words":"besonders"}]}}
@@ -177,7 +174,7 @@
 {"story":"de-der-baecker-an-der-ecke","sentence":1,"token":0,"text":"Drinnen","ext":{"alternatives":[{"words":"Innen"}]}}
 {"story":"de-der-baecker-an-der-ecke","sentence":1,"token":10,"text":"Duft","ext":{"alternatives":[{"words":"Geruch"}]}}
 {"story":"de-der-baecker-an-der-ecke","sentence":2,"token":15,"text":"Brötchen","ext":{"alternatives":[{"words":"Semmeln"}]}}
-{"story":"de-der-baecker-an-der-ecke","sentence":3,"token":6,"text":"Roggenbrot","ext":{"alternatives":[{"words":"Roggenlaib"}]}}
+{"story":"de-der-baecker-an-der-ecke","sentence":3,"token":4,"text":"ein dunkles Roggenbrot","ext":{"alternatives":[{"words":"einen dunklen Roggenlaib"}]}}
 {"story":"de-der-baecker-an-der-ecke","sentence":3,"token":8,"text":"sagt","ext":{"alternatives":[{"words":"spricht"}]}}
 {"story":"de-der-baecker-an-der-ecke","sentence":4,"token":1,"text":"zahlt mit Karte","ext":{"alternatives":[{"words":"bezahlt mit Karte"}]}}
 {"story":"de-der-baecker-an-der-ecke","sentence":6,"token":9,"text":"schönen","ext":{"alternatives":[{"words":"angenehmen"}]}}
@@ -203,8 +200,6 @@
 {"story":"de-ein-wochenende-am-see","sentence":0,"token":7,"text":"an einen kleinen","ext":{"alternatives":[{"words":"zu einem kleinen"}]}}
 {"story":"de-ein-wochenende-am-see","sentence":2,"token":17,"text":"glitzerte","ext":{"alternatives":[{"words":"funkelte"},{"words":"schimmerte"}]}}
 {"story":"de-ein-wochenende-am-see","sentence":3,"token":3,"text":"gingen sie spazieren","ext":{"alternatives":[{"words":"machten sie einen Spaziergang"}]}}
-{"story":"de-ein-wochenende-am-see","sentence":3,"token":7,"text":"sammelten","ext":{"alternatives":[{"words":"suchten"}]}}
-{"story":"de-ein-wochenende-am-see","sentence":4,"token":1,"text":"wurde","ext":{"alternatives":[{"words":"war"}]}}
 {"story":"de-ein-wochenende-am-see","sentence":4,"token":7,"text":"starker","ext":{"alternatives":[{"words":"heftiger"}]}}
 {"story":"de-ein-wochenende-am-see","sentence":4,"token":9,"text":"prasselte nieder","ext":{"alternatives":[{"words":"fiel"}]}}
 {"story":"de-ein-wochenende-am-see","sentence":5,"token":3,"text":"schnell","ext":{"alternatives":[{"words":"rasch"}]}}
@@ -270,7 +265,6 @@
 {"story":"de-die-wohnungssuche","sentence":10,"token":6,"text":"unwohl","ext":{"alternatives":[{"words":"unbehaglich"}]}}
 {"story":"de-die-wohnungssuche","sentence":11,"token":11,"text":"toll","ext":{"alternatives":[{"words":"super"}]}}
 {"story":"de-die-wohnungssuche","sentence":11,"token":21,"text":"trotzdem nehmen","ext":{"alternatives":[{"words":"dennoch nehmen"}]}}
-{"story":"de-die-wohnungssuche","sentence":12,"token":2,"text":"überlegt","ext":{"alternatives":[{"words":"denkt"}]}}
 {"story":"de-die-wohnungssuche","sentence":13,"token":8,"text":"sogar","ext":{"alternatives":[{"words":"auch"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":0,"token":4,"text":"düsteren","ext":{"alternatives":[{"words":"trüben"},{"words":"grauen"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":0,"token":22,"text":"statt","ext":{"alternatives":[{"words":"anstatt"}]}}
@@ -278,7 +272,7 @@
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":1,"token":28,"text":"Handy","ext":{"alternatives":[{"words":"Smartphone"},{"words":"Telefon"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":2,"token":11,"text":"erkannte","ext":{"alternatives":[{"words":"begriff"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":3,"token":6,"text":"stritt","ext":{"alternatives":[{"words":"diskutierte"}]}}
-{"story":"de-ein-besuch-im-pergamonmuseum","sentence":4,"token":24,"text":"Respekt","ext":{"alternatives":[{"words":"Achtung"}]}}
+{"story":"de-ein-besuch-im-pergamonmuseum","sentence":4,"token":23,"text":"ehrlichen Respekt","ext":{"alternatives":[{"words":"ehrliche Achtung"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":5,"token":2,"text":"ordnete","ext":{"alternatives":[{"words":"sortierte"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":6,"token":3,"text":"beschloss","ext":{"alternatives":[{"words":"entschied"}]}}
 {"story":"de-ein-besuch-im-pergamonmuseum","sentence":6,"token":9,"text":"wiederzukommen","ext":{"alternatives":[{"words":"zurückzukommen"}]}}
@@ -293,7 +287,6 @@
 {"story":"de-im-biergarten","sentence":7,"token":2,"text":"bunte","ext":{"alternatives":[{"words":"farbige"}]}}
 {"story":"de-im-biergarten","sentence":8,"token":7,"text":"schafft","ext":{"alternatives":[{"words":"erzeugt"}]}}
 {"story":"de-im-biergarten","sentence":11,"token":10,"text":"leuchten","ext":{"alternatives":[{"words":"scheinen"},{"words":"zu leuchten beginnen"}]}}
-{"story":"de-lichtinstallation-im-museum","sentence":0,"token":7,"text":"geschlichen","ext":{"alternatives":[{"words":"gegangen"}]}}
 {"story":"de-lichtinstallation-im-museum","sentence":1,"token":2,"text":"erfahren","ext":{"alternatives":[{"words":"herausgefunden"},{"words":"entdeckt"}]}}
 {"story":"de-lichtinstallation-im-museum","sentence":2,"token":2,"text":"dunklen","ext":{"alternatives":[{"words":"dämmrigen"}]}}
 {"story":"de-lichtinstallation-im-museum","sentence":2,"token":10,"text":"beobachtete","ext":{"alternatives":[{"words":"sah zu"}]}}
@@ -329,7 +322,6 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":5,"token":5,"text":"böse","ext":{"alternatives":[{"words":"schlimm"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":6,"token":5,"text":"legt","ext":{"alternatives":[{"words":"schiebt"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":6,"token":12,"text":"erklär","ext":{"alternatives":[{"words":"erzähl"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":7,"token":9,"text":"wollen","ext":{"alternatives":[{"words":"möchten"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":8,"token":3,"text":"will","ext":{"alternatives":[{"words":"möchte"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":8,"token":10,"text":"Genuss","ext":{"alternatives":[{"words":"Vergnügen"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":8,"token":12,"text":"darf","ext":{"alternatives":[{"words":"kann"}]}}
@@ -346,7 +338,6 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":14,"token":0,"text":"Vielleicht sollten wir","ext":{"alternatives":[{"words":"Wir sollten vielleicht"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":14,"token":14,"text":"ausgezeichnet","ext":{"alternatives":[{"words":"hervorragend"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":15,"token":14,"text":"Müll","ext":{"alternatives":[{"words":"Abfall"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":16,"token":8,"text":"einfach","ext":{"alternatives":[{"words":"noch"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":17,"token":6,"text":"Treffen","ext":{"alternatives":[{"words":"Zusammentreffen"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":17,"token":14,"text":"angegriffen","ext":{"alternatives":[{"words":"attackiert"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":18,"token":2,"text":"doch keine Freundschaft","ext":{"alternatives":[{"words":"keine Freundschaft"}]}}
@@ -364,9 +355,8 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":27,"token":1,"text":"reden","ext":{"alternatives":[{"words":"sprechen"},{"words":"unterhalten sich"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":27,"token":16,"text":"aber","ext":{"alternatives":[{"words":"jedoch"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":28,"token":25,"text":"gerne","ext":{"alternatives":[{"words":"gern"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":29,"token":6,"text":"gleiche Lachen","ext":{"alternatives":[{"words":"selbe Lachen"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":29,"token":5,"text":"das gleiche Lachen","ext":{"alternatives":[{"words":"dasselbe Lachen"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":0,"text":"Tief im Schwarzwald","ext":{"alternatives":[{"words":"Im tiefen Schwarzwald"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":6,"text":"Tannen","ext":{"alternatives":[{"words":"Fichten"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":1,"token":16,"text":"Bewohner","ext":{"alternatives":[{"words":"Einwohner"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":2,"token":10,"text":"gestoßen","ext":{"alternatives":[{"words":"aufmerksam geworden"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":2,"token":34,"text":"angereist","ext":{"alternatives":[{"words":"hingefahren"},{"words":"dorthin gereist"}]}}
@@ -389,10 +379,8 @@
 {"story":"de-das-dorf-im-schwarzwald","sentence":11,"token":22,"text":"vertuschen","ext":{"alternatives":[{"words":"verbergen"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":1,"text":"Großvater","ext":{"alternatives":[{"words":"Opa"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":12,"token":8,"text":"hab's","ext":{"alternatives":[{"words":"habe es"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":13,"token":12,"text":"weiter","ext":{"alternatives":[{"words":"weiterhin"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":14,"token":1,"text":"bedenken","ext":{"alternatives":[{"words":"überlegen"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":14,"token":17,"text":"zerbrechen","ext":{"alternatives":[{"words":"auseinanderbrechen"}]}}
-{"story":"de-das-dorf-im-schwarzwald","sentence":15,"token":8,"text":"Pension","ext":{"alternatives":[{"words":"Gaststätte"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":4,"text":"des Fests","ext":{"alternatives":[{"words":"vom Fest"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":7,"text":"Internet","ext":{"alternatives":[{"words":"Netz"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":16,"token":11,"text":"Lampions","ext":{"alternatives":[{"words":"Laternen"}]}}
@@ -492,7 +480,6 @@
 {"story":"de-die-fusion","sentence":10,"token":13,"text":"bisher","ext":{"alternatives":[{"words":"bis dahin"}]}}
 {"story":"de-die-fusion","sentence":11,"token":10,"text":"entwickelt","ext":{"alternatives":[{"words":"gebaut"}]}}
 {"story":"de-die-fusion","sentence":11,"token":14,"text":"eigenverantwortlich","ext":{"alternatives":[{"words":"selbstständig"},{"words":"autonom"}]}}
-{"story":"de-die-fusion","sentence":11,"token":16,"text":"durfte","ext":{"alternatives":[{"words":"konnte"}]}}
 {"story":"de-die-fusion","sentence":12,"token":0,"text":"Vielleicht liegt","ext":{"alternatives":[{"words":"Womöglich liegt"}]}}
 {"story":"de-die-fusion","sentence":12,"token":6,"text":"Autonomie","ext":{"alternatives":[{"words":"Selbstständigkeit"},{"words":"Eigenständigkeit"}]}}
 {"story":"de-die-fusion","sentence":13,"token":8,"text":"widersprach","ext":{"alternatives":[{"words":"protestierte"}]}}

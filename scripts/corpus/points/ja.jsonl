@@ -161,7 +161,7 @@
 {"story":"ja-gasp-0302-fire","sentence":4,"token":0,"text":"火","ext":{"alternatives":[{"words":"ひ"}]}}
 {"story":"ja-gasp-0302-fire","sentence":4,"token":2,"text":"明かり","ext":{"alternatives":[{"words":"光"},{"words":"あかり"},{"words":"ひかり"}]}}
 {"story":"ja-gasp-0302-fire","sentence":5,"token":0,"text":"見 て","ext":{"alternatives":[{"words":"み て"},{"words":"ほら"}]}}
-{"story":"ja-gasp-0302-fire","sentence":5,"token":2,"text":"火","ext":{"alternatives":[{"words":"ひ"},{"words":"火事"}]}}
+{"story":"ja-gasp-0302-fire","sentence":5,"token":2,"text":"火","ext":{"alternatives":[{"words":"ひ"}]}}
 {"story":"ja-gasp-0302-fire","sentence":6,"token":0,"text":"火","ext":{"alternatives":[{"words":"ひ"}]}}
 {"story":"ja-gasp-0302-fire","sentence":6,"token":3,"text":"素晴らしい","ext":{"alternatives":[{"words":"すばらしい"}]}}
 {"story":"ja-gasp-0302-fire","sentence":7,"token":0,"text":"そして","ext":{"alternatives":[{"words":"それに"}]}}
@@ -171,7 +171,6 @@
 {"story":"ja-gasp-0030-feelings","sentence":0,"token":2,"text":"心","ext":{"alternatives":[{"words":"こころ"}]}}
 {"story":"ja-gasp-0030-feelings","sentence":0,"token":4,"text":"いろんな","ext":{"alternatives":[{"words":"たくさんの"},{"words":"色々 な"},{"words":"いろいろな"}]}}
 {"story":"ja-gasp-0030-feelings","sentence":1,"token":0,"text":"夕暮れ 時","ext":{"alternatives":[{"words":"夕方"}]}}
-{"story":"ja-gasp-0030-feelings","sentence":1,"token":3,"text":"ばあちゃん","ext":{"alternatives":[{"words":"おばあさん"}]}}
 {"story":"ja-gasp-0030-feelings","sentence":1,"token":7,"text":"お話","ext":{"alternatives":[{"words":"話"},{"words":"物語"}]}}
 {"story":"ja-gasp-0030-feelings","sentence":1,"token":14,"text":"嬉しい","ext":{"alternatives":[{"words":"うれしい"},{"words":"幸せ な"}]}}
 {"story":"ja-gasp-0030-feelings","sentence":2,"token":0,"text":"お 友達","ext":{"alternatives":[{"words":"友だち"},{"words":"ともだち"},{"words":"友人"}]}}
@@ -251,7 +250,6 @@
 {"story":"ja-gasp-0001-a-very-tall-man","sentence":4,"token":6,"text":"高","ext":{"alternatives":[{"words":"たか"}]}}
 {"story":"ja-gasp-0001-a-very-tall-man","sentence":5,"token":0,"text":"だから","ext":{"alternatives":[{"words":"それで"}]}}
 {"story":"ja-gasp-0001-a-very-tall-man","sentence":5,"token":1,"text":"か れ","ext":{"alternatives":[{"words":"彼"}]}}
-{"story":"ja-gasp-0001-a-very-tall-man","sentence":5,"token":6,"text":"の","ext":{"alternatives":[{"words":"も"}]}}
 {"story":"ja-gasp-0001-a-very-tall-man","sentence":5,"token":8,"text":"く わ","ext":{"alternatives":[{"words":"鍬"},{"words":"クワ"}]}}
 {"story":"ja-gasp-0001-a-very-tall-man","sentence":5,"token":11,"text":"作った","ext":{"alternatives":[{"words":"つくった"}]}}
 {"story":"ja-gasp-0001-a-very-tall-man","sentence":6,"token":0,"text":"か れ","ext":{"alternatives":[{"words":"彼"}]}}
@@ -343,7 +341,6 @@
 {"story":"ja-gasp-0210-tingi-and-the-cows","sentence":9,"token":6,"text":"おばあさん","ext":{"alternatives":[{"words":"おばあちゃん"},{"words":"祖母"}]}}
 {"story":"ja-gasp-0210-tingi-and-the-cows","sentence":10,"token":0,"text":"二人","ext":{"alternatives":[{"words":"ふたり"},{"words":"彼ら"}]}}
 {"story":"ja-gasp-0296-tom-the-banana-seller","sentence":0,"token":9,"text":"箱","ext":{"alternatives":[{"words":"お盆"},{"words":"トレー"}]}}
-{"story":"ja-gasp-0296-tom-the-banana-seller","sentence":0,"token":2,"text":"食べごろ","ext":{"alternatives":[{"words":"熟 した"},{"words":"熟 れ た"}]}}
 {"story":"ja-gasp-0327-counting-animals","sentence":3,"token":10,"text":"水","ext":{"alternatives":[{"words":"お 水"}]}}
 {"story":"ja-gasp-0327-counting-animals","sentence":3,"token":15,"text":"や って きた","ext":{"alternatives":[{"words":"来 た"},{"words":"向 かって いる"}]}}
 {"story":"ja-gasp-0327-counting-animals","sentence":4,"token":3,"text":"シマウマ","ext":{"alternatives":[{"words":"しまうま"}]}}
@@ -368,7 +365,6 @@
 {"story":"ja-gasp-0337-children-of-wax","sentence":3,"token":20,"text":"溶け","ext":{"alternatives":[{"words":"とけ"}]}}
 {"story":"ja-gasp-0337-children-of-wax","sentence":4,"token":0,"text":"けれども","ext":{"alternatives":[{"words":"しかし"},{"words":"でも"}]}}
 {"story":"ja-gasp-0337-children-of-wax","sentence":4,"token":3,"text":"一人","ext":{"alternatives":[{"words":"ひとり"}]}}
-{"story":"ja-gasp-0337-children-of-wax","sentence":5,"token":16,"text":"兄弟 たち","ext":{"alternatives":[{"words":"兄たち"}]}}
 {"story":"ja-gasp-0337-children-of-wax","sentence":6,"token":8,"text":"太陽","ext":{"alternatives":[{"words":"日"}]}}
 {"story":"ja-gasp-0337-children-of-wax","sentence":6,"token":14,"text":"溶け","ext":{"alternatives":[{"words":"とけ"}]}}
 {"story":"ja-gasp-0337-children-of-wax","sentence":7,"token":0,"text":"ワックス","ext":{"alternatives":[{"words":"ろう"},{"words":"蝋"}]}}
@@ -391,7 +387,7 @@
 {"story":"ja-gasp-0342-punishment","sentence":4,"token":0,"text":"お母さん","ext":{"alternatives":[{"words":"ママ"},{"words":"おかあさん"}]}}
 {"story":"ja-gasp-0342-punishment","sentence":4,"token":6,"text":"怒 って","ext":{"alternatives":[{"words":"おこ って"}]}}
 {"story":"ja-gasp-0342-punishment","sentence":5,"token":4,"text":"に 腹 を 立て てい ます","ext":{"alternatives":[{"words":"を 怒 って い ます"}]}}
-{"story":"ja-gasp-0342-punishment","sentence":6,"token":2,"text":"お仕置き","ext":{"alternatives":[{"words":"おしおき"},{"words":"罰"}]}}
+{"story":"ja-gasp-0342-punishment","sentence":6,"token":2,"text":"お仕置き","ext":{"alternatives":[{"words":"おしおき"}]}}
 {"story":"ja-gasp-0342-punishment","sentence":6,"token":8,"text":"お母さん","ext":{"alternatives":[{"words":"ママ"}]}}
 {"story":"ja-gasp-0342-punishment","sentence":7,"token":1,"text":"もうすぐ","ext":{"alternatives":[{"words":"すぐに"}]}}
 {"story":"ja-gasp-0342-punishment","sentence":7,"token":12,"text":"お母さん","ext":{"alternatives":[{"words":"ママ"}]}}
@@ -511,7 +507,7 @@
 {"story":"ja-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":15,"text":"全部","ext":{"alternatives":[{"words":"すべて"},{"words":"全て"}]}}
 {"story":"ja-gasp-0111-why-hippos-have-no-hair","sentence":6,"token":47,"text":"すっかり","ext":{"alternatives":[{"words":"全部"}]}}
 {"story":"ja-gasp-0111-why-hippos-have-no-hair","sentence":7,"token":0,"text":"ウサギ","ext":{"alternatives":[{"words":"うさぎ"}]}}
-{"story":"ja-gasp-0111-why-hippos-have-no-hair","sentence":7,"token":11,"text":"嬉 しく","ext":{"alternatives":[{"words":"う れ しく"},{"words":"喜 ば しく"}]}}
+{"story":"ja-gasp-0111-why-hippos-have-no-hair","sentence":7,"token":11,"text":"嬉 しく","ext":{"alternatives":[{"words":"う れ しく"}]}}
 {"story":"ja-gasp-0111-why-hippos-have-no-hair","sentence":7,"token":35,"text":"二度と","ext":{"alternatives":[{"words":"決して"}]}}
 {"story":"ja-gasp-0141-chicken-and-millipede","sentence":0,"token":0,"text":"鶏","ext":{"alternatives":[{"words":"にわとり"},{"words":"ニワトリ"}]}}
 {"story":"ja-gasp-0141-chicken-and-millipede","sentence":0,"token":4,"text":"友達","ext":{"alternatives":[{"words":"ともだち"},{"words":"友だち"}]}}
@@ -552,7 +548,6 @@
 {"story":"ja-gasp-0158-hen-and-eagle","sentence":12,"token":44,"text":"ぼく","ext":{"alternatives":[{"words":"わたし"},{"words":"私"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":0,"token":8,"text":"本当に","ext":{"alternatives":[{"words":"とても"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":0,"token":35,"text":"ふたり","ext":{"alternatives":[{"words":"二人"}]}}
-{"story":"ja-gasp-0052-simbegwire","sentence":0,"token":57,"text":"こと","ext":{"alternatives":[{"words":"話"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":0,"token":72,"text":"皿洗い","ext":{"alternatives":[{"words":"洗い物"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":0,"token":80,"text":"宿題","ext":{"alternatives":[{"words":"しゅくだい"}]}}
 {"story":"ja-gasp-0052-simbegwire","sentence":1,"token":10,"text":"遅 く","ext":{"alternatives":[{"words":"お そく"}]}}
@@ -642,7 +637,6 @@
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":27,"token":45,"text":"彼 は","ext":{"alternatives":[{"words":"ギンギーレ は"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":27,"token":62,"text":"幸運 な","ext":{"alternatives":[{"words":"幸い な"}]}}
 {"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":29,"token":14,"text":"一番","ext":{"alternatives":[{"words":"いちばん"}]}}
-{"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":0,"token":6,"text":"斜面","ext":{"alternatives":[{"words":"ふもと"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":0,"token":11,"text":"お母さん","ext":{"alternatives":[{"words":"母親"},{"words":"母"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":0,"token":23,"text":"な ま え","ext":{"alternatives":[{"words":"名前"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":1,"token":3,"text":"外","ext":{"alternatives":[{"words":"そと"}]}}
@@ -654,7 +648,7 @@
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":4,"token":3,"text":"かしこ かった","ext":{"alternatives":[{"words":"賢 かった"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":5,"token":6,"text":"大好き","ext":{"alternatives":[{"words":"だいすき"},{"words":"好き"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":6,"token":26,"text":"喜び","ext":{"alternatives":[{"words":"よろこび"}]}}
-{"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":8,"token":41,"text":"きれい","ext":{"alternatives":[{"words":"美しい"},{"words":"綺麗"}]}}
+{"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":8,"token":41,"text":"きれい","ext":{"alternatives":[{"words":"綺麗"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":9,"token":38,"text":"幸せ","ext":{"alternatives":[{"words":"しあわせ"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":10,"token":9,"text":"自分","ext":{"alternatives":[{"words":"じぶん"}]}}
 {"story":"ja-gasp-0110-a-tiny-seed-the-story-of-wangari-maathai","sentence":11,"token":36,"text":"女性 たち","ext":{"alternatives":[{"words":"女 の 人 たち"},{"words":"女 たち"}]}}
@@ -679,7 +673,7 @@
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":6,"token":20,"text":"強 く","ext":{"alternatives":[{"words":"つ よく"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":7,"token":11,"text":"友だち","ext":{"alternatives":[{"words":"友達"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":7,"token":13,"text":"あそべる","ext":{"alternatives":[{"words":"遊べる"}]}}
-{"story":"ja-gasp-0139-crocodile-in-my-body","sentence":8,"token":7,"text":"しあわせ","ext":{"alternatives":[{"words":"幸せ"},{"words":"うれしい"}]}}
+{"story":"ja-gasp-0139-crocodile-in-my-body","sentence":8,"token":7,"text":"しあわせ","ext":{"alternatives":[{"words":"幸せ"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":9,"token":20,"text":"餌","ext":{"alternatives":[{"words":"エサ"},{"words":"えさ"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":10,"token":4,"text":"ね む り","ext":{"alternatives":[{"words":"眠り"}]}}
 {"story":"ja-gasp-0139-crocodile-in-my-body","sentence":10,"token":14,"text":"兵士","ext":{"alternatives":[{"words":"兵隊 さん"}]}}
@@ -821,11 +815,10 @@
 {"story":"ja-gasp-0262-magozwe","sentence":24,"token":81,"text":"子供","ext":{"alternatives":[{"words":"子ども"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":25,"token":17,"text":"おじさん","ext":{"alternatives":[{"words":"叔父さん"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":25,"token":23,"text":"愚か者","ext":{"alternatives":[{"words":"ばか"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":26,"token":12,"text":"叩","ext":{"alternatives":[{"words":"殴"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":27,"token":4,"text":"不安","ext":{"alternatives":[{"words":"心配"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":28,"token":5,"text":"屋根","ext":{"alternatives":[{"words":"やね"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":28,"token":18,"text":"2 人","ext":{"alternatives":[{"words":"二人"}]}}
-{"story":"ja-gasp-0262-magozwe","sentence":29,"token":4,"text":"全部","ext":{"alternatives":[{"words":"全員"},{"words":"合わせ て"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":29,"token":4,"text":"全部","ext":{"alternatives":[{"words":"全員"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":29,"token":32,"text":"山羊","ext":{"alternatives":[{"words":"やぎ"},{"words":"ヤギ"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":30,"token":9,"text":"難しい","ext":{"alternatives":[{"words":"むずかしい"},{"words":"大変 な"}]}}
 {"story":"ja-gasp-0262-magozwe","sentence":30,"token":22,"text":"時折","ext":{"alternatives":[{"words":"時々"},{"words":"ときどき"}]}}
@@ -889,7 +882,6 @@
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":2,"token":5,"text":"使う","ext":{"alternatives":[{"words":"つかう"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":3,"token":9,"text":"魔法","ext":{"alternatives":[{"words":"まほう"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":3,"token":11,"text":"カゴ","ext":{"alternatives":[{"words":"かご"},{"words":"籠"}]}}
-{"story":"ja-gasp-0294-grandma-s-bananas","sentence":4,"token":9,"text":"何 枚","ext":{"alternatives":[{"words":"数 枚"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":4,"token":15,"text":"葉っぱ","ext":{"alternatives":[{"words":"葉"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":4,"token":39,"text":"魔法","ext":{"alternatives":[{"words":"まほう"}]}}
 {"story":"ja-gasp-0294-grandma-s-bananas","sentence":5,"token":18,"text":"楽 しかった","ext":{"alternatives":[{"words":"た の しかった"},{"words":"面白 かった"}]}}
