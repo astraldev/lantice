@@ -1,20 +1,20 @@
 <script setup lang="ts">
-import { promiseTimeout, until } from '@vueuse/core'
+import { until } from '@vueuse/core'
 import { storeToRefs } from 'pinia'
-import { onMounted } from 'vue'
+import { onMounted, useTemplateRef } from 'vue'
 
 import { useFirstLoadStore } from '~/stores/first-load'
-
-/** Shortest time on screen, so a fast load does not make the screen itself flash. */
-const MIN_VISIBLE_MS = 500
 
 const firstLoad = useFirstLoadStore()
 const { isDone, isPageReady } = storeToRefs(firstLoad)
 
+const fill = useTemplateRef('fill')
+
 onMounted(async () => {
-  await Promise.all([
+  const animations = fill.value?.getAnimations() ?? []
+  await Promise.allSettled([
     until(isPageReady).toBe(true),
-    promiseTimeout(Math.max(0, MIN_VISIBLE_MS - performance.now())),
+    ...animations.map(({ finished }) => finished),
   ])
   firstLoad.finish()
 })
@@ -28,7 +28,11 @@ onMounted(async () => {
       data-view="loading-screen"
       class="loading-screen fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 bg-(--surface-page)"
     >
-      <span class="mark" aria-hidden="true"><span class="wave" /></span>
+      <span class="mark" aria-hidden="true">
+        <span ref="fill" class="fill">
+          <span class="surface"><span class="wave" /></span>
+        </span>
+      </span>
       <span class="text-xl font-semibold tracking-tight">Lantice</span>
       <span class="sr-only">Loading</span>
     </div>
@@ -60,6 +64,30 @@ onMounted(async () => {
   overflow: hidden;
   background: var(--accent-soft);
   mask: url('~/assets/icons/logo.svg') center / contain no-repeat;
+}
+
+/* Rises until the solid part under the wave covers the whole logo. */
+.fill {
+  display: block;
+  height: 200%;
+  background: linear-gradient(transparent 50%, var(--accent-fill) 50%);
+  animation: rise 1.4s steps(64) both;
+}
+
+@keyframes rise {
+  from {
+    translate: 0 50%;
+  }
+
+  to {
+    translate: 0 -50%;
+  }
+}
+
+.surface {
+  display: block;
+  height: 50%;
+  overflow: hidden;
 }
 
 /* 24 drawings of a dithered wave, one under the other. */

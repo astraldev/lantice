@@ -74,3 +74,20 @@ test('links in the legal pages lead to the author, the licenses, and the app', a
 
   await expect(app.action('type-name')).toBeVisible()
 })
+
+test('a page left open for hours does not reload by itself after a deploy', async ({
+  app,
+}) => {
+  await app.page.clock.install()
+  await app.page.route('**/builds/latest.json*', (route) =>
+    route.fulfill({ json: { id: 'newer', timestamp: 0 } }),
+  )
+  await app.open('/')
+  await app.page.clock.fastForward('03:00:00')
+  await app.page.evaluate(() => document.body.setAttribute('data-same-page', ''))
+
+  await app.action('open-page', '/dictionary').first().click()
+
+  await expect(app.action('search-word')).toBeVisible()
+  await expect(app.page.locator('body[data-same-page]')).toHaveCount(1)
+})

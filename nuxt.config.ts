@@ -53,6 +53,9 @@ export default defineNuxtConfig({
     families: [{ name: 'Geom', provider: 'google', weights: ['400 900'], preload: true }],
   },
 
+  // Nuxt would reload the page on the next click after a deploy. `SiteUpdateToast` asks instead.
+  experimental: { checkOutdatedBuildInterval: false },
+
   runtimeConfig: {
     dictionary: {
       apiUrl: 'https://freedictionaryapi.com/api/v1',
