@@ -41,27 +41,29 @@ defineProps<MobileMenuProps>()
         data-action="open-menu"
         variant="icon"
         aria-label="Open menu"
-        button-class="-ml-2 sm:hidden pointer-coarse:-ml-3"
+        button-class="sm:hidden"
       >
-        <Icon name="lucide:panel-left" class="size-[1.125rem]" aria-hidden="true" />
+        <Icon name="lucide:panel-right" class="size-[1.125rem]" aria-hidden="true" />
       </UiButton>
     </DialogTrigger>
     <DialogPortal>
-      <DialogOverlay class="fixed inset-0 z-30 animate-appear bg-black/25 sm:hidden" />
+      <DialogOverlay
+        class="fixed inset-0 z-30 animate-appear bg-black/25 data-[state=closed]:animate-disappear sm:hidden"
+      />
       <DialogContent
-        class="fixed inset-y-2 left-2 z-40 flex w-80 max-w-[calc(100vw-4rem)] animate-slide-in flex-col overflow-y-auto panel px-2 pb-3 focus:outline-none sm:hidden"
+        class="fixed inset-y-2 right-2 z-40 flex w-80 max-w-[calc(100vw-4rem)] animate-slide-in flex-col overflow-y-auto panel px-2 pb-3 focus:outline-none data-[state=closed]:animate-slide-out sm:hidden"
       >
         <DialogTitle class="sr-only">Menu</DialogTitle>
         <DialogDescription class="sr-only">Site pages</DialogDescription>
 
-        <div class="flex items-center gap-1">
-          <DialogClose as-child>
-            <UiButton data-action="close-menu" variant="icon" aria-label="Close menu">
-              <Icon name="lucide:panel-left" class="size-[1.125rem]" aria-hidden="true" />
-            </UiButton>
-          </DialogClose>
+        <div class="flex items-center justify-between pt-1 pl-3">
           <DialogClose as-child>
             <SiteLogo />
+          </DialogClose>
+          <DialogClose as-child>
+            <UiButton data-action="close-menu" variant="icon" aria-label="Close menu">
+              <Icon name="lucide:panel-right" class="size-[1.125rem]" aria-hidden="true" />
+            </UiButton>
           </DialogClose>
         </div>
 
@@ -86,6 +88,8 @@ defineProps<MobileMenuProps>()
             </DialogClose>
           </section>
         </nav>
+
+        <SiteCredit class="mt-auto px-3 pt-6 text-sm text-(--ink-secondary)" />
       </DialogContent>
     </DialogPortal>
   </DialogRoot>

@@ -5,7 +5,9 @@
   --font-sans: 'Geom', system-ui, sans-serif;
   --animate-typo-shake: typo-shake 180ms ease-in-out;
   --animate-appear: appear 160ms ease-out;
-  --animate-slide-in: slide-in 200ms ease-out;
+  --animate-disappear: disappear 180ms ease-in forwards;
+  --animate-slide-in: slide-in 180ms ease-out;
+  --animate-slide-out: slide-out 180ms ease-in forwards;
   --animate-caret: caret 1s steps(2, jump-none) infinite;
 
   @keyframes typo-shake {
@@ -21,9 +23,19 @@
       opacity: 0;
     }
   }
+  @keyframes disappear {
+    to {
+      opacity: 0;
+    }
+  }
   @keyframes slide-in {
     from {
-      translate: -100% 0;
+      translate: calc(100% + 0.5rem) 0;
+    }
+  }
+  @keyframes slide-out {
+    to {
+      translate: calc(100% + 0.5rem) 0;
     }
   }
   @keyframes caret {

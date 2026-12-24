@@ -25,7 +25,6 @@ const MENU_GROUPS: SiteLinkGroup[] = [
 
 <template>
   <header class="mx-auto flex w-full max-w-5xl items-center gap-1 px-5 pt-2 sm:px-8 sm:pt-3">
-    <SiteMobileMenu :groups="MENU_GROUPS" />
     <SiteLogo />
 
     <nav aria-label="Primary" class="ml-auto flex items-center max-sm:hidden">
@@ -53,6 +52,7 @@ const MENU_GROUPS: SiteLinkGroup[] = [
         <Icon :name="SETTINGS_LINK.icon" class="size-[1.125rem]" aria-hidden="true" />
       </UiButton>
       <SiteThemeToggle />
+      <SiteMobileMenu :groups="MENU_GROUPS" />
     </div>
   </header>
 </template>
