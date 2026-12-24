@@ -2,6 +2,7 @@
 import { useFocus, useResizeObserver } from '@vueuse/core'
 import { computed, nextTick, shallowRef, useId, useTemplateRef, watch } from 'vue'
 import type { TextDirection } from '~~/shared/types/corpus'
+import type { RouteWord } from '~~/shared/utils/answer-route'
 import { formatWordKey } from '~~/shared/utils/word-key'
 
 import type { WordTileState } from '~/components/practice/WordTile.vue'
@@ -29,6 +30,9 @@ export interface TranslationCanvasProps {
   /** Tell people how to start while the field is not focused. @default true */
   hasHint?: boolean
 }
+
+/** Sentence, its words, and the spelling being typed when it differs from the story's. */
+type MorphSource = [number, readonly RouteWord[], string | undefined]
 
 const emit = defineEmits<{
   typed: [char: string]
@@ -151,8 +155,9 @@ function focusInput() {
   }
 }
 
-async function morphTiles() {
-  if (effects.isReduced) {
+/** Slides the boxes when an alternative changes them, but not when a new sentence starts. */
+async function morphTiles(next: MorphSource, previous: MorphSource) {
+  if (effects.isReduced || next[0] !== previous[0]) {
     return
   }
   tileLayout.record()
@@ -182,9 +187,11 @@ async function revealActiveTile() {
 
 watch(() => props.isPaused, focusInput, { flush: 'post' })
 
-watch(() => [props.session.activeTokens, alternativeSpelling.value], morphTiles, {
-  flush: 'pre',
-})
+watch(
+  [() => props.session.sentenceIndex, () => props.session.activeTokens, alternativeSpelling],
+  morphTiles,
+  { flush: 'pre' },
+)
 watch(() => [props.session.sentenceIndex, props.session.wordIndex], revealActiveTile)
 // A keyboard that opens shrinks the words' frame and can cover the word.
 useResizeObserver(() => tilesRef.value?.parentElement, revealActiveTile)

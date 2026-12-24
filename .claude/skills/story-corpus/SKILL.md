@@ -43,6 +43,14 @@ attribution on each story and in the manifest, and update the credits in
 7. `server/providers/free-dictionary.ts`: `LANGUAGE_CODES`, if the service uses another code.
 8. Regenerate, and check that every level has stories.
 
+## Long lines
+
+A line longer than `SPLIT_ABOVE_CHARS` in `scripts/corpus.ts` splits into parts that are read
+and typed one after another (`scripts/corpus/sentence-splitter.ts`). It splits only at sentence
+ends, and only when the English and the translation have the same number of sentences, so a
+line whose two sides don't line up stays whole. The split runs before the token points, so a
+point's `sentence` counts the parts.
+
 ## Token points
 
 `scripts/corpus/points/<language>.jsonl` adds extra data to words, such as other wording that
