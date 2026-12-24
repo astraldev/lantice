@@ -11,6 +11,7 @@ export default defineConfig({
     'no-console': 'warn',
     'no-debugger': 'error',
     eqeqeq: 'error',
+    'no-underscore-dangle': ['warn', { allow: ['__WB_MANIFEST'] }],
     curly: 'error',
   },
   overrides: [

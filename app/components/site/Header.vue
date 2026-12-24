@@ -40,7 +40,8 @@ const MENU_GROUPS: SiteLinkGroup[] = [
         {{ link.label }}
       </UiButton>
     </nav>
-    <div class="-mr-2 flex max-sm:ml-auto pointer-coarse:-mr-3">
+    <SiteOfflineBadge class="px-2 max-sm:ml-auto" />
+    <div class="-mr-2 flex pointer-coarse:-mr-3">
       <UiButton
         data-action="open-page"
         :data-value="SETTINGS_LINK.to"

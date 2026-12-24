@@ -94,6 +94,7 @@ function waitForRequest(status: Ref<AsyncDataRequestStatus>) {
   useFirstLoadStore().waitFor(() => status.value === 'success' || status.value === 'error')
 }
 
-function formatLevelPath(options: CorpusLevelOptions): string {
+/** Folder that holds the stories of one level. */
+export function formatLevelPath(options: CorpusLevelOptions): string {
   return `/corpus/${toValue(options.language)}/${toValue(options.level).toLowerCase()}`
 }

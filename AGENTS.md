@@ -34,6 +34,8 @@ teaching: say "practice" in copy, not "learn".
   `pnpm measure:cpu` checks that. `pnpm measure:lighthouse` checks every page for a score of at least 85.
 - Icons are bundled by scanning `.vue` files and `share-themes.ts` for their full name. An icon named elsewhere, or
   built from parts, is fetched from the server.
+- The service worker exists only in a build. Behavior tests block it, and only `offline.test.ts`
+  turns it on, so run those against a build.
 - After a dependency change, look for `run_worker_first` in `.output/server/wrangler.json`. It
   sends static files through the server.
 

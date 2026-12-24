@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useOnline } from '@vueuse/core'
 import { computed, toRef } from 'vue'
 import type { DictionaryEntry } from '~~/shared/types/dictionary'
 
@@ -16,6 +17,8 @@ const { data, status, refresh } = useFetch<DictionaryEntry[]>(
   { query: { word: toRef(props, 'word') }, server: false },
 )
 
+const isOnline = useOnline()
+
 const isLoading = computed(() => status.value === 'pending' || status.value === 'idle')
 const entries = computed(() =>
   (data.value ?? []).map((entry) => ({
@@ -30,7 +33,10 @@ const entries = computed(() =>
     <p v-if="isLoading" class="text-(--ink-secondary)">Looking it up…</p>
 
     <div v-else-if="status === 'error'" class="flex flex-col items-start gap-3">
-      <p>Meanings are not available right now. Wait a minute, then try again.</p>
+      <p v-if="isOnline">
+        Meanings are not available right now. Wait a minute, then try again.
+      </p>
+      <p v-else>Looking up a word needs a connection. Go online, then try again.</p>
       <UiButton data-action="retry-meaning" @click="refresh()">Try again</UiButton>
     </div>
 

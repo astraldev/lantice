@@ -2,13 +2,25 @@
 import { computed } from 'vue'
 
 import { useAutoSync } from '~/composables/useAutoSync'
+import { useOfflineStories } from '~/composables/useOfflineStories'
 import { useEffectsStore } from '~/stores/profile/effects'
 
+const LIGHT_PAGE = '#ffffff'
+const DARK_PAGE = '#0a0d0d'
+
 const effects = useEffectsStore()
+const colorMode = useColorMode()
+
 const rootClass = computed(() => (effects.isEnabled ? '' : 'no-effects'))
 
+const themeColor = computed(() => (colorMode.value === 'dark' ? DARK_PAGE : LIGHT_PAGE))
+
 useAutoSync()
-useHead({ htmlAttrs: { class: rootClass } })
+useOfflineStories()
+useHead({
+  htmlAttrs: { class: rootClass },
+  meta: [{ name: 'theme-color', content: themeColor }],
+})
 </script>
 
 <template>

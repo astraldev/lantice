@@ -12,6 +12,7 @@ export default defineNuxtConfig({
     '@nuxtjs/color-mode',
     '@nuxtjs/seo',
     '@pinia/nuxt',
+    '@vite-pwa/nuxt',
     '@vueuse/nuxt',
     'nanime',
     '@nuxtjs/mdc',
@@ -35,6 +36,7 @@ export default defineNuxtConfig({
         { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
         { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+        { rel: 'manifest', href: '/manifest.webmanifest' },
       ],
       script: [
         {
@@ -121,6 +123,37 @@ export default defineNuxtConfig({
     cssLayer: 'base',
     customCollections: [{ prefix: 'brand', dir: './app/assets/icons' }],
     clientBundle: { scan: { globInclude: ['app/**/*.vue', 'app/utils/share-themes.ts'] } },
+  },
+
+  pwa: {
+    strategies: 'buildSW',
+    buildSW: {
+      swSrc: '~/service-worker.ts',
+      globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+      globIgnores: ['404.html', 'icons/**'],
+    },
+    manifest: {
+      id: '/',
+      name: 'Lantice',
+      short_name: 'Lantice',
+      description: 'Practice a language by translating short stories, one word at a time.',
+      lang: 'en',
+      start_url: '/practice',
+      display: 'standalone',
+      background_color: '#ffffff',
+      theme_color: '#ffffff',
+      categories: ['education'],
+      icons: [
+        { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+        { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+        {
+          src: '/icons/icon-maskable-512.png',
+          sizes: '512x512',
+          type: 'image/png',
+          purpose: 'maskable',
+        },
+      ],
+    },
   },
 
   nanime: {

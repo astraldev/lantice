@@ -41,6 +41,7 @@ defineProps<HeaderProps>()
         aria-label="Story progress"
         class="story-progress h-2 min-w-0 flex-1"
       />
+      <SiteOfflineBadge />
       <span class="w-10 text-right text-sm text-(--ink-secondary) tabular-nums">
         {{ formattedDuration }}
       </span>
