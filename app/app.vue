@@ -13,14 +13,24 @@ const colorMode = useColorMode()
 
 const rootClass = computed(() => (effects.isEnabled ? '' : 'no-effects'))
 
-const themeColor = computed(() => (colorMode.value === 'dark' ? DARK_PAGE : LIGHT_PAGE))
+/** Pages are built without knowing the theme, so the browser picks one until a person switches it. */
+const themeColors = computed(() =>
+  ['light', 'dark'].map((scheme) => {
+    const shown = colorMode.preference === 'system' ? scheme : colorMode.value
+    return {
+      name: 'theme-color',
+      media: `(prefers-color-scheme: ${scheme})`,
+      content: shown === 'dark' ? DARK_PAGE : LIGHT_PAGE,
+    }
+  }),
+)
 
 useAutoSync()
 useOfflineStories()
-useHead({
-  htmlAttrs: { class: rootClass },
-  meta: [{ name: 'theme-color', content: themeColor }],
-})
+useHead(() => ({
+  htmlAttrs: { class: rootClass.value },
+  meta: themeColors.value,
+}))
 </script>
 
 <template>

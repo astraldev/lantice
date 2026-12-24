@@ -169,8 +169,9 @@ export default defineNuxtConfig({
       lang: 'en',
       start_url: '/practice',
       display: 'standalone',
-      background_color: '#ffffff',
-      theme_color: '#ffffff',
+      // The launch screen takes one color for both themes, and white glares in the dark.
+      background_color: '#0a0d0d',
+      theme_color: '#0a0d0d',
       categories: ['education'],
       icons: [
         { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
