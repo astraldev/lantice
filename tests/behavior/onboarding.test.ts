@@ -10,7 +10,6 @@ test('a new person gets from the home page into a story in the language they pic
   await app.action('skip-details').click()
   await app.action('pick-language', 'es').click()
   await app.action('pick-level', 'A0').click()
-  await app.action('continue').click()
   await app.action('pick-first-story', second?.id).click()
   await app.action('continue').click()
 

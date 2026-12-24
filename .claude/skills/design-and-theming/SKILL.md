@@ -42,8 +42,17 @@ rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md)
 - With little height, such as a phone with its keyboard open, everything fits the screen and the page
   never scrolls. The `compact` variant in `main.css` holds these rules.
 - Nothing jumps. Tiles slide and resize, and a new tile appears without an animation of its own. Only
-  a new sentence brings its tiles in one after another.
-- A finished sentence gets a very small burst of confetti. The big one is for a finished story.
+  a new sentence brings its tiles in: each one fades, rises and scales up slightly, and
+  `playbackEase` eases the whole run out.
+- The boxes of a finished sentence fade out downwards, from the last to the first. Typing never waits
+  for them.
+- What leaves is gone, and the screen has rested for a moment, before anything new comes in. This
+  holds for sentences, onboarding steps and pages. Never overlap the two.
+- A finished sentence throws a few pieces of confetti from its last box. A finished story gets
+  more. Neither shows when fewer than 60% of the words were typed.
+- "See previous" and "+N" are for a sentence that does not fit the screen, by measured room. They never
+  show while everything fits.
+- Skip moves on by itself. Only the last word of a sentence waits, with a Next button.
 - Earlier words fold behind "See previous" only when the sentence takes a lot of room.
 - On phones the page fits the screen and the footer hides only while a story is being typed. The
   summary after it scrolls like any page.
@@ -93,6 +102,11 @@ with color and a little confetti, not a sentence. Wording follows the
   browser calls `useFirstLoadStore().waitFor()`, as `useCorpus.ts` does.
 - On later pages, browser-only data must not pop in. Show `UiSkeleton` until the store's `isReady`,
   then the content with `animate-appear`.
+- A pressed card or wide row changes color and never shrinks. `press` is only for small controls.
+- A page, or an onboarding step, comes in on one timeline (`page-motion.ts`): every part once, in
+  reading order, with a fade, a short rise and a scale from 0.98, no smaller. Mark a list or section
+  `data-stagger` to split it into parts. Never give a list a stagger of its own.
+- One dialog at a time. Nothing opens over a dialog that is already open.
 - `UiStatList` takes `is-ready` and rolls from zero.
 - Animate size changes that would shift the layout (`useAnimatedHeight`).
 - Use `animate` from `#nanime/utils` for scripted motion. Check `useEffectsStore().isReduced`

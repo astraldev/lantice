@@ -99,7 +99,7 @@ usePageSeo({
 
     <UiStatList class="grid-cols-3" :stats="stats" :is-ready="isReady" />
 
-    <div class="flex flex-col gap-10">
+    <div data-stagger class="flex flex-col gap-10">
       <section aria-labelledby="recent-stories" class="divider flex flex-col gap-4">
         <h2 id="recent-stories" class="text-xl font-semibold tracking-tight">
           Recent stories
@@ -113,7 +113,7 @@ usePageSeo({
         <ProfileStoryList
           v-else-if="recentSessions.length > 0"
           :sessions="recentSessions"
-          class="stagger"
+          class="animate-appear"
         />
         <p v-else class="animate-appear text-(--ink-secondary)">
           Stories you open show up here.

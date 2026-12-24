@@ -41,7 +41,7 @@ const stories = computed(() =>
         data-action="open-recent-story"
         :data-value="story.storyId"
         :to="story.path"
-        class="flex h-full press flex-col gap-3 rounded-2xl bg-(--surface-subtle) p-4 transition hover:bg-(--border-subtle)"
+        class="flex h-full flex-col gap-3 rounded-2xl bg-(--surface-subtle) p-4 transition hover:bg-(--border-subtle) active:bg-(--border-subtle)"
       >
         <bdi class="font-medium" :lang="story.language">{{ story.title }}</bdi>
         <span class="mt-auto flex justify-between gap-3 text-sm text-(--ink-secondary)">

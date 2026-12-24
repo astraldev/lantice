@@ -65,13 +65,6 @@
   }
 }
 
-@keyframes rise {
-  from {
-    opacity: 0;
-    translate: 0 0.625rem;
-  }
-}
-
 html {
   background-color: var(--surface-page);
   color: var(--ink-primary);
@@ -177,18 +170,10 @@ body {
   color: var(--ink-primary);
 }
 
-/* The items of a short list rise in one after another. Without `sibling-index()` they rise together. */
-@utility stagger {
-  & > * {
-    animation: rise 260ms ease-out backwards;
-    animation-delay: calc(min(sibling-index() - 1, 8) * 35ms);
-  }
-}
-
-/* A flat control that gives a little under the finger. */
+/* A small flat control that gives a little under the finger. Cards and wide rows change color instead. */
 @utility press {
   &:active:not(:disabled) {
-    scale: 0.97;
+    scale: 0.98;
   }
 }
 

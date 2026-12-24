@@ -42,7 +42,7 @@ usePageSeo({
           data-action="pick-language"
           :data-value="item.language.code"
           to="/onboarding?step=3"
-          class="block h-full press overflow-hidden rounded-2xl bg-(--surface-subtle) transition hover:bg-(--border-subtle)"
+          class="block h-full overflow-hidden rounded-2xl bg-(--surface-subtle) transition hover:bg-(--border-subtle) active:bg-(--border-subtle)"
           @click="pick(item.language.code)"
         >
           <CourseLanguageCardFace

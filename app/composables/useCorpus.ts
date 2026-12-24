@@ -59,7 +59,7 @@ export function useCorpusLevel(options: CorpusLevelOptions) {
     default: () => [],
   })
   waitForRequest(status)
-  return { stories, error }
+  return { stories, error, status }
 }
 
 /** Load the stories of one level and open one of them. */

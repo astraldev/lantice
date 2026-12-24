@@ -64,7 +64,7 @@ usePageSeo({
   <div class="flex flex-col gap-8">
     <SitePageHeader title="Settings" />
 
-    <div class="grid gap-x-16 gap-y-12 md:grid-cols-2 lg:gap-x-28">
+    <div data-stagger class="grid gap-x-16 gap-y-12 md:grid-cols-2 lg:gap-x-28">
       <ProfileSettingsCard
         title="About you"
         description="Add your name and a little about you."

@@ -39,9 +39,10 @@ usePageSeo({
 <template>
   <div class="flex flex-1 flex-col gap-16 sm:gap-24">
     <section
+      data-stagger
       class="grid flex-1 items-center gap-14 max-sm:pt-6 md:grid-cols-2 md:gap-10 lg:gap-16"
     >
-      <div class="flex flex-col items-start gap-8 sm:gap-6">
+      <div data-stagger class="flex flex-col items-start gap-8 sm:gap-6">
         <h1
           class="text-4xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-5xl sm:leading-[1.08] lg:text-6xl"
         >

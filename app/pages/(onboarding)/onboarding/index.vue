@@ -1,10 +1,14 @@
 <script setup lang="ts">
-import { computed, ref, shallowRef } from 'vue'
+import { until } from '@vueuse/core'
+import { computed, ref, shallowRef, useTemplateRef, watch } from 'vue'
 
+import { useCorpusLevel } from '~/composables/useCorpus'
 import { usePageQuery } from '~/composables/usePageQuery'
 import { usePageSeo } from '~/composables/usePageSeo'
 import { useCourseStore } from '~/stores/practice/course'
 import { useAccountStore } from '~/stores/profile/account'
+import { useEffectsStore } from '~/stores/profile/effects'
+import { bringIn, fadeOut } from '~/utils/page-motion'
 import { formatPracticePath } from '~/utils/practice/route'
 
 const STEPS = ['details', 'language', 'level', 'story'] as const
@@ -19,12 +23,20 @@ const { isReady: isStepKnown, readQuery } = usePageQuery()
 const router = useRouter()
 const courseStore = useCourseStore()
 const accountStore = useAccountStore()
+const effects = useEffectsStore()
+// Loaded ahead, so the stories come in together with the rest of the last step.
+const { status: storiesStatus } = useCorpusLevel({
+  language: () => courseStore.language.code,
+  level: () => courseStore.course.level,
+})
 
 const name = ref('')
 const place = ref('')
 const ageRange = ref('')
 const storyId = ref('')
 const isSaving = shallowRef(false)
+const formRef = useTemplateRef('form')
+const leaving = shallowRef<ReturnType<typeof fadeOut>>()
 
 const stepIndex = computed(() => {
   const requested = Number(readQuery('step')) || 1
@@ -38,15 +50,30 @@ const title = computed(() => TITLES[step.value])
 
 // Saved choices are only known in the browser, so they are not shown and then replaced.
 const stepClass = computed(() =>
-  courseStore.isReady || step.value === 'details' ? 'animate-appear' : 'invisible',
+  courseStore.isReady || step.value === 'details' ? '' : 'invisible',
 )
 // The address says which step is open, and the static page is built without it.
-const formClass = computed(() => (isStepKnown.value ? '' : 'invisible'))
+const formClass = computed(() => [
+  !isStepKnown.value && 'invisible',
+  leaving.value && 'pointer-events-none',
+])
 
 const hasAccents = computed(() => courseStore.language.accents.length > 0)
 const continueLabel = computed(() => (isLastStep.value ? 'Start reading' : 'Continue'))
 
 async function goToStep(index: number) {
+  const form = formRef.value
+  if (leaving.value) {
+    return
+  }
+  if (form && !effects.isReduced) {
+    await new Promise<void>((resolve) => {
+      leaving.value = fadeOut(form, resolve)
+    })
+  }
+  if (STEPS[index] === 'story') {
+    await until(storiesStatus).toMatch((status) => status !== 'pending', { timeout: 600 })
+  }
   storyId.value = ''
   await router.push({ query: { step: String(index + 1) } })
 }
@@ -79,6 +106,16 @@ function pickStory(id: string) {
   storyId.value = id
 }
 
+function enterStep() {
+  leaving.value?.revert()
+  leaving.value = undefined
+  // A long step leaves the page scrolled down, past the title of the next one.
+  window.scrollTo({ top: 0 })
+  if (formRef.value && !effects.isReduced) {
+    bringIn(formRef.value)
+  }
+}
+
 async function submitStep() {
   if (!isLastStep.value) {
     goForward()
@@ -94,6 +131,8 @@ async function submitStep() {
   }
 }
 
+watch(step, enterStep, { flush: 'post' })
+
 usePageSeo({
   title: 'Get started',
   description: 'Choose a language and a level, then start your first story.',
@@ -101,10 +140,10 @@ usePageSeo({
 </script>
 
 <template>
-  <form class="flex flex-col gap-8" :class="formClass" @submit.prevent="submitStep">
+  <form ref="form" class="flex flex-col gap-8" :class="formClass" @submit.prevent="submitStep">
     <SitePageHeader :title="title" />
 
-    <div class="flex items-center gap-4">
+    <div data-stays class="flex items-center gap-4">
       <progress
         :value="stepIndex + 1"
         :max="STEPS.length"
@@ -129,8 +168,8 @@ usePageSeo({
         />
       </div>
       <CourseLanguageStep v-else-if="step === 'language'" @picked="goForward" />
-      <CourseLevelStep v-else-if="step === 'level'" />
-      <div v-else class="flex flex-col gap-6">
+      <CourseLevelStep v-else-if="step === 'level'" @picked="goForward" />
+      <div v-else data-stagger class="flex flex-col gap-6">
         <CourseStoryStep :selected-id="storyId" @selected="pickStory" />
         <CourseDirectionPicker class="self-start" />
         <ProfilePreferenceChecks :has-accents="hasAccents" />

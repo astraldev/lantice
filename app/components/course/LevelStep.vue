@@ -6,6 +6,10 @@ import type { CefrLevel } from '~~/shared/types/corpus'
 import { useCorpusManifest } from '~/composables/useCorpus'
 import { useCourseStore } from '~/stores/practice/course'
 
+const emit = defineEmits<{
+  picked: []
+}>()
+
 const courseStore = useCourseStore()
 const { data: manifest } = useCorpusManifest()
 
@@ -21,11 +25,12 @@ const levels = computed(() => {
 
 function pick(level: CefrLevel) {
   courseStore.course.level = level
+  emit('picked')
 }
 </script>
 
 <template>
-  <ul class="flex stagger flex-col gap-3">
+  <ul data-stagger class="flex flex-col gap-3">
     <li v-for="item in levels" :key="item.code">
       <UiChoiceCard
         data-action="pick-level"
