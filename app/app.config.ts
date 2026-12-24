@@ -4,10 +4,12 @@ export default defineAppConfig({
     nextPhraseDelayMs: 1400,
   },
   typing: {
-    /** Words shown around the active one, in sentences wider than `wholeWidth` letters. */
-    wordWindow: { before: 1, after: 2, wholeWidth: 72, buttonWidth: 15 },
+    /** Used only when a sentence does not fit the screen. Widths are in pixels. */
+    wordWindow: { ahead: 2, earlierWidth: 112, laterWidth: 60 },
     /** Word boxes of a new sentence, coming in one after another. */
-    tileEntrance: { durationMs: 260, staggerMs: 40, rise: 8 },
+    tileEntrance: { durationMs: 680, staggerMs: 80, rise: 12, scale: 0.98 },
+    /** Word boxes of a finished sentence, going out from the last one to the first, and then a rest. */
+    tileExit: { durationMs: 180, spreadMs: 120, drop: 12, restMs: 60 },
     /** Slide and resize of word boxes when an alternative splits or joins them. */
     tileMorph: { durationMs: 220, ease: 'out(4)' },
   },

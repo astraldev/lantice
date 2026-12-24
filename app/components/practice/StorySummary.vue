@@ -5,7 +5,11 @@ import type { PlayableStory } from '~~/shared/types/corpus'
 import { useConfetti } from '~/composables/useConfetti'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
-import { calculateAccuracyPercent, calculateWordsPerMinute } from '~/utils/practice/metrics'
+import {
+  calculateAccuracyPercent,
+  calculateWordsPerMinute,
+  deservesConfetti,
+} from '~/utils/practice/metrics'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 import { splitStoryTime } from '~/utils/time'
 
@@ -80,7 +84,15 @@ const skippedWords = computed(() =>
 )
 
 onMounted(() => {
-  void celebrate({ particleCount: 140, spread: 100, startVelocity: 38 })
+  const { session, story } = props
+  if (
+    deservesConfetti({
+      wordCount: story.wordCount,
+      skippedCount: session.skippedWords.length,
+    })
+  ) {
+    void celebrate({ particleCount: 60, spread: 90, startVelocity: 32 })
+  }
 })
 </script>
 

@@ -10,17 +10,20 @@ import { useTranslationSession } from '~/composables/useTranslationSession'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
 import { useAccountStore } from '~/stores/profile/account'
+import type { TypedShare } from '~/utils/practice/metrics'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 
 interface PracticeRunOptions {
   /** Story to run. */
   story: Readonly<Ref<PlayableStory | null>>
+  /** A dialog is open, so the clock waits. */
+  isHeld: Readonly<Ref<boolean>>
   /** Called when a sentence is done and another one follows. */
-  onSentenceFinished: () => void
+  onSentenceFinished: (share: TypedShare) => void
 }
 
 /** Run a story from first keystroke to summary, saving and resuming progress on this device. */
-export function usePracticeRun({ story, onSentenceFinished }: PracticeRunOptions) {
+export function usePracticeRun({ story, isHeld, onSentenceFinished }: PracticeRunOptions) {
   const accountStore = useAccountStore()
   const historyStore = usePracticeHistoryStore()
   const skippedWordsStore = useSkippedWordsStore()
@@ -34,7 +37,7 @@ export function usePracticeRun({ story, onSentenceFinished }: PracticeRunOptions
   })
   const timer = useSessionTimer({
     isCompleted: () => session.isCompleted,
-    isHeld: dictionary.isOpen,
+    isHeld: () => isHeld.value || dictionary.isOpen.value,
   })
   const isReady = shallowRef(false)
   const progressKey = computed(() => {
@@ -105,8 +108,9 @@ export function usePracticeRun({ story, onSentenceFinished }: PracticeRunOptions
       return
     }
     timer.start()
+    const skippedCount = session.skippedKeys.length
     session.skip()
-    if (!session.isRevealed) {
+    if (session.skippedKeys.length === skippedCount) {
       return
     }
     const { language } = story.value.typed

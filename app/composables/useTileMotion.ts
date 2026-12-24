@@ -11,17 +11,21 @@ interface TileMotionOptions {
   frame: Readonly<ShallowRef<HTMLElement | null>>
   /** Parent of the word boxes. */
   tiles: Readonly<ShallowRef<HTMLElement | null>>
+  /** Whether the boxes of the finished sentence are still drawn. */
+  isLeaving: () => boolean
+  /** Called when those boxes are gone, to draw the next ones. */
+  onLeft: () => void
   /** Session whose words are shown. */
   session: () => TranslationSession
 }
 
 /**
- * Keep the word being typed in view, slide the boxes when an alternative changes them, and bring in
- * the boxes of a new sentence one after another.
+ * Keep the word being typed in view, slide the boxes when an alternative changes them, and swap
+ * the boxes of a finished sentence for those of the next.
  */
 export function useTileMotion(options: TileMotionOptions) {
   const effects = useEffectsStore()
-  const { tileMorph, tileEntrance } = useAppConfig().typing
+  const { tileMorph, tileEntrance, tileExit } = useAppConfig().typing
 
   const tileLayout = useAnimeLayout(options.tiles, {
     children: '[data-layout-id]',
@@ -69,11 +73,35 @@ export function useTileMotion(options: TileMotionOptions) {
     await revealActiveTile()
   }
 
-  async function enterTiles() {
+  /** Take the finished boxes away, and only then bring in the next ones. */
+  async function swapTiles() {
     if (effects.isReduced) {
       return
     }
     await nextTick()
+    if (options.isLeaving()) {
+      await leaveTiles()
+      options.onLeft()
+      await nextTick()
+    }
+    enterTiles()
+  }
+
+  function leaveTiles() {
+    return new Promise<void>((resolve) => {
+      animate(options.tiles.value?.children ?? [], {
+        opacity: 0,
+        y: tileExit.drop,
+        duration: tileExit.durationMs,
+        delay: stagger([0, tileExit.spreadMs], { from: 'last' }),
+        endDelay: tileExit.restMs,
+        ease: 'in(2)',
+        onComplete: () => resolve(),
+      })
+    })
+  }
+
+  function enterTiles() {
     const boxes = [...(options.tiles.value?.children ?? [])]
     if (boxes.length === 0) {
       return
@@ -81,9 +109,12 @@ export function useTileMotion(options: TileMotionOptions) {
     animate(boxes, {
       opacity: { from: 0, to: 1 },
       y: { from: tileEntrance.rise, to: 0 },
+      scale: { from: tileEntrance.scale, to: 1 },
       duration: tileEntrance.durationMs,
       delay: stagger(tileEntrance.staggerMs),
       ease: 'out(3)',
+      // Eases the whole run, so the last boxes settle more softly than the first.
+      playbackEase: 'out(2)',
       onComplete: (animation) => animation.revert(),
     })
   }
@@ -91,7 +122,7 @@ export function useTileMotion(options: TileMotionOptions) {
   watch([sentenceIndex, wordIndex], revealActiveTile)
   // Compared by sentence and not by position, since a new sentence can take the old one's position.
   watch([sentence, activeTokens, alternativeSpelling], ([current], [previous]) =>
-    current === previous ? morphTiles() : enterTiles(),
+    current === previous ? morphTiles() : swapTiles(),
   )
 
   useResizeObserver(options.frame, revealActiveTile)

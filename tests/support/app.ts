@@ -101,10 +101,13 @@ export class App {
     }
   }
 
-  /** Skip words with the keyboard: once to show each word, and once to move on. */
+  /** Skip words with the keyboard. The last word of a sentence takes a second press to move on. */
   async skipWords(count: number) {
-    for (let press = 0; press < count * 2; press += 1) {
+    for (let skipped = 0; skipped < count; skipped += 1) {
       await this.action('type-word').press('Tab')
+      if (await this.action('next-sentence').isVisible()) {
+        await this.action('type-word').press('Tab')
+      }
     }
   }
 

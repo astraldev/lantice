@@ -8,12 +8,17 @@ export interface SourceStoryPaneProps {
   story: PlayableStory
   /** Zero-based index of the sentence currently being translated. */
   activeSentenceIndex: number
+  /** Fade the text out, because the sentence is finished. @default false */
+  isLeaving?: boolean
 }
 
-const props = defineProps<SourceStoryPaneProps>()
+const props = withDefaults(defineProps<SourceStoryPaneProps>(), {
+  isLeaving: false,
+})
 
 const current = computed(() => props.story.sentences[props.activeSentenceIndex])
 const previous = computed(() => props.story.sentences[props.activeSentenceIndex - 1])
+const textClass = computed(() => (props.isLeaving ? 'opacity-0' : ''))
 const isLong = computed(() => (current.value?.sourceText.length ?? 0) > STORY_LINE_MAX_CHARS)
 </script>
 
@@ -21,7 +26,8 @@ const isLong = computed(() => (current.value?.sourceText.length ?? 0) > STORY_LI
   <div class="flex flex-col gap-6 compact:max-h-3/5 compact:min-h-0 compact:overflow-y-auto">
     <div
       v-if="previous"
-      class="flex flex-col gap-0.5 text-(--ink-muted) italic compact:hidden"
+      :class="textClass"
+      class="flex flex-col gap-0.5 text-(--ink-muted) italic transition-opacity duration-300 compact:hidden"
     >
       <p :lang="story.read.language" :dir="story.read.dir">{{ previous.sourceText }}</p>
       <p :lang="story.typed.language" :dir="story.typed.dir">{{ previous.targetText }}</p>
@@ -43,7 +49,9 @@ const isLong = computed(() => (current.value?.sourceText.length ?? 0) > STORY_LI
         :lang="story.read.language"
         :dir="story.read.dir"
       >
-        {{ current.sourceText }}
+        <span class="transition-opacity duration-300" :class="textClass">{{
+          current.sourceText
+        }}</span>
       </p>
     </div>
   </div>

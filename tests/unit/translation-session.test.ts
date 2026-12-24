@@ -3,6 +3,8 @@ import type { AlignedSentence } from '~~/shared/types/corpus'
 
 import { useTranslationSession } from '~/composables/useTranslationSession'
 import type { TranslationSession } from '~/composables/useTranslationSession'
+import { deservesConfetti } from '~/utils/practice/metrics'
+import type { TypedShare } from '~/utils/practice/metrics'
 
 const sentences: AlignedSentence[] = [
   {
@@ -55,14 +57,29 @@ describe('useTranslationSession', () => {
     expect(session).toMatchObject({ correctChars: 3, totalTypedChars: 5 })
   })
 
-  it('keeps a skipped word on show until a space', () => {
+  it('moves on from a skipped word, but keeps the last one on show until a space', () => {
     const session = useTranslationSession({ sentences })
     session.skip()
-    typeText(session, 'un')
-    session.peek()
-    expect(session).toMatchObject({ wordIndex: 0, currentInput: '', isRevealed: true })
-    typeText(session, ' ')
     expect(session).toMatchObject({ wordIndex: 1, isRevealed: false, totalTypedChars: 2 })
+    session.skip()
+    typeText(session, 'ete')
+    session.peek()
+    expect(session).toMatchObject({ sentenceIndex: 0, currentInput: '', isRevealed: true })
+    typeText(session, ' ')
+    expect(session).toMatchObject({ sentenceIndex: 1, isRevealed: false })
+  })
+
+  it('tells how many words of a finished sentence were skipped', () => {
+    const shares: TypedShare[] = []
+    const session = useTranslationSession({
+      sentences,
+      onSentenceFinished: (share) => shares.push(share),
+    })
+    session.skip()
+    typeText(session, 'ete ')
+    expect(shares).toEqual([{ wordCount: 2, skippedCount: 1 }])
+    expect(shares.map(deservesConfetti)).toEqual([false])
+    expect(deservesConfetti({ wordCount: 5, skippedCount: 2 })).toBe(true)
   })
 
   it('moves on without a space when asked to, and ignores a space typed anyway', () => {
@@ -100,7 +117,6 @@ describe('useTranslationSession', () => {
     typeText(session, ' ')
     expect(session.activeTokens.map((token) => token.text)).toEqual(['A', 'hot', 'summer'])
     expect(session).toMatchObject({ wordIndex: 1, resumeWordIndex: 0 })
-    session.skip()
     session.skip()
     expect(session).toMatchObject({ wordIndex: 2, resumeWordIndex: 1 })
     expect(session.skippedKeys).toEqual(['0:0.1'])

@@ -2,35 +2,31 @@ import { describe, expect, it } from 'vitest'
 
 import { readWordWindow } from '~/utils/practice/word-window'
 
-const window = { before: 1, after: 2, wholeWidth: 40, buttonWidth: 15 }
+const sizes = { ahead: 2, earlierWidth: 100, laterWidth: 50 }
+/** Three words of 90 fit on a line. */
+const widths = Array.from({ length: 12 }, () => 90)
+
+function read(active: number, lines: number, showsEarlier = false) {
+  const room = { width: 300, lines, gap: 10 }
+  return readWordWindow({ active, widths, showsEarlier, room, sizes })
+}
 
 describe('readWordWindow', () => {
-  it('shows a sentence whole by the room it takes, not by its number of words', () => {
-    const short = Array.from({ length: 8 }, () => 'ab')
-    const long = Array.from({ length: 8 }, () => 'abcdefgh')
-    expect(readWordWindow({ active: 7, words: short, showsEarlier: false, window })).toEqual({
-      start: 0,
-      end: 8,
-    })
-    expect(readWordWindow({ active: 4, words: long, showsEarlier: false, window })).toEqual({
-      start: 3,
-      end: 7,
-    })
+  it('shows every word when the lines fit the screen', () => {
+    expect(read(11, 4)).toEqual({ start: 0, end: 12 })
   })
 
-  it('keeps earlier words that take less room than the button', () => {
-    const words = ['ab', 'ab', 'abcdefghijkl', 'abcdefghijkl', 'abcdefghijkl']
-    const read = (active: number) =>
-      readWordWindow({ active, words, showsEarlier: false, window }).start
-    expect(read(3)).toBe(0)
-    expect(read(4)).toBe(3)
+  it('folds as few words as it can when they do not fit', () => {
+    expect(read(0, 3)).toEqual({ start: 0, end: 8 })
+    expect(read(5, 3)).toEqual({ start: 0, end: 8 })
+    expect(read(11, 3)).toEqual({ start: 4, end: 12 })
   })
 
-  it('shows every earlier word when asked, and stops at the end of the sentence', () => {
-    const words = Array.from({ length: 12 }, () => 'abcdefgh')
-    expect(readWordWindow({ active: 10, words, showsEarlier: true, window })).toEqual({
-      start: 0,
-      end: 12,
-    })
+  it('always shows the word being typed', () => {
+    expect(read(6, 1)).toMatchObject({ start: 6, end: 7 })
+  })
+
+  it('shows every earlier word when asked', () => {
+    expect(read(11, 3, true)).toEqual({ start: 0, end: 12 })
   })
 })

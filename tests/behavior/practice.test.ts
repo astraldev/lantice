@@ -172,17 +172,21 @@ test('the letter button gives away one letter at a time', async ({ app }) => {
   await expect(app.words('completed')).toHaveCount(1)
 })
 
-test('a skipped word stays on show until the person moves on', async ({ app }) => {
+test('the last word of a sentence stays on show when skipped, until the person moves on', async ({
+  app,
+}) => {
   const story = await app.startStory('fr', 'A0')
-  const [word = ''] = listWords(story, 0)
+  const words = listWords(story, 0)
 
+  await app.skipWords(words.length - 1)
+  await expect(app.words('active')).toHaveCount(1)
   await app.action('skip-word').click()
 
-  await expect(app.words('skipped')).toContainText(word)
+  await expect(app.words('skipped').last()).toContainText(words.at(-1) ?? '')
   await expect(app.words('active')).toHaveCount(0)
   await expect(app.action('show-letter')).toBeDisabled()
   await app.page.reload()
-  await app.action('next-word').click()
+  await app.action('next-sentence').click()
 
   await expect(app.words('active')).toHaveCount(1)
   await expect(app.action('type-word')).toBeFocused()
@@ -327,7 +331,6 @@ test('the story stays in view while typing a word far down a long sentence', asy
   for (let index = 0; index < words.length - 1; index += 1) {
     // A tap does not scroll the page first, as Playwright's click does to centre its target.
     await app.action('skip-word').dispatchEvent('click')
-    await app.action('next-word').dispatchEvent('click')
   }
   await app.type(last?.charAt(0) ?? '')
 
@@ -335,15 +338,18 @@ test('the story stays in view while typing a word far down a long sentence', asy
   await expect.poll(() => isTopShown(app.words('active'))).toBe(true)
 })
 
-test('a long sentence shows only the words around the one being typed', async ({ app }) => {
+test('a long sentence is folded only while it does not fit the screen', async ({ app }) => {
   const story = await startLongestStory(app, { language: 'no', level: 'B2' })
-  expect(listWords(story, 0).length).toBeGreaterThan(10)
+  const words = listWords(story, 0)
+  await app.skipWords(words.length - 2)
 
-  await app.skipWords(6)
+  await expect(app.view('word')).toHaveCount(words.length)
+  await expect(app.action('show-earlier')).toHaveCount(0)
 
-  await expect(app.view('word')).toHaveCount(4)
-  await expect(app.action('show-earlier')).toBeVisible()
-  await expect(app.view('words-left')).toBeVisible()
+  await app.page.setViewportSize(PHONE_WITH_KEYBOARD)
+  await app.action('show-earlier').click()
+
+  await expect(app.view('word')).toHaveCount(words.length)
 })
 
 test('the footer is out of the way while typing on a phone, and back after', async ({
@@ -394,4 +400,20 @@ test('a problem with a sentence can be reported from the typing screen', async (
   })
   await expect(app.action('report-problem')).toHaveAttribute('data-state', 'sent')
   await expect(app.action('type-word')).toBeFocused()
+})
+
+test('leaving the tab with a dialog open does not open the pause dialog over it', async ({
+  app,
+}) => {
+  await app.startStory('fr', 'A0')
+  await app.action('show-letter').click()
+  await app.action('report-problem').click()
+
+  await app.page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { value: 'hidden' })
+    document.dispatchEvent(new Event('visibilitychange'))
+  })
+
+  await expect(app.action('send-report')).toBeVisible()
+  await expect(app.action('keep-playing')).toHaveCount(0)
 })

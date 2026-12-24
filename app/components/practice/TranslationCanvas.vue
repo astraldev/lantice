@@ -9,7 +9,8 @@ import { useDictionary } from '~/composables/useDictionary'
 import { useTileMotion } from '~/composables/useTileMotion'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { useTypingInput } from '~/composables/useTypingInput'
-import { readWordWindow } from '~/utils/practice/word-window'
+import { useWordWindow } from '~/composables/useWordWindow'
+import { useEffectsStore } from '~/stores/profile/effects'
 
 export interface TranslationCanvasProps {
   /** Session to show. */
@@ -28,6 +29,8 @@ export interface TranslationCanvasProps {
   capturesTab?: boolean
   /** Tell people how to start while the field is not focused. @default true */
   hasHint?: boolean
+  /** Height the words can take before some are folded away. @default undefined, which folds none */
+  roomHeight?: number
 }
 
 const emit = defineEmits<{
@@ -43,16 +46,16 @@ const props = withDefaults(defineProps<TranslationCanvasProps>(), {
   isPaused: false,
   capturesTab: true,
   hasHint: true,
+  roomHeight: undefined,
 })
 
 const dictionary = useDictionary()
+const effects = useEffectsStore()
 const inputId = useId()
 const inputRef = useTemplateRef('typingInput')
 const tilesRef = useTemplateRef('tiles')
 const frameRef = useTemplateRef('frame')
 const { focused } = useFocus(inputRef)
-const appConfig = useAppConfig()
-useTileMotion({ frame: frameRef, tiles: tilesRef, session: () => props.session })
 
 const typing = useTypingInput({
   input: inputRef,
@@ -98,25 +101,48 @@ const tiles = computed(() => {
   })
 })
 
-const shownRange = computed(() => {
-  const { session } = props
-  if (session.isCompleted) {
-    return { start: 0, end: tiles.value.length }
-  }
-  const showsEarlier = earlierSentence.value === session.sentenceIndex
-  return readWordWindow({
-    active: session.wordIndex,
-    words: session.activeTokens.map((token) => token.text),
-    showsEarlier,
-    window: appConfig.typing.wordWindow,
-  })
+interface CanvasView {
+  sentenceIndex: number
+  tiles: typeof tiles.value
+  /** Earlier words are folded away. */
+  hasEarlier: boolean
+  /** Later words that are folded away. */
+  wordsLeft: number
+}
+
+/** The sentence that was just finished, while its words go out. */
+const leavingView = shallowRef<CanvasView>()
+
+const shownRange = useWordWindow({
+  tiles: tilesRef,
+  // The next words are measured once they are drawn.
+  ids: () => (leavingView.value ? [] : tiles.value.map((tile) => tile['data-layout-id'])),
+  active: () => props.session.wordIndex,
+  height: () => props.roomHeight,
+  showsEarlier: () => earlierSentence.value === props.session.sentenceIndex,
 })
-const shownTiles = computed(() =>
-  tiles.value.slice(shownRange.value.start, shownRange.value.end),
+const view = computed<CanvasView>(
+  () =>
+    leavingView.value ?? {
+      sentenceIndex: props.session.sentenceIndex,
+      tiles: tiles.value.slice(shownRange.value.start, shownRange.value.end),
+      hasEarlier: shownRange.value.start > 0,
+      wordsLeft: tiles.value.length - shownRange.value.end,
+    },
 )
-const wordsLeft = computed(() => tiles.value.length - shownRange.value.end)
+const isLeaving = computed(() => leavingView.value !== undefined)
 
 const inputLabel = computed(() => `Type your ${props.languageLabel} translation`)
+
+useTileMotion({
+  frame: frameRef,
+  tiles: tilesRef,
+  isLeaving: () => isLeaving.value,
+  session: () => props.session,
+  onLeft: () => {
+    leavingView.value = undefined
+  },
+})
 
 function readState(position: number, isSkipped: boolean): WordTileState {
   if (isSkipped) {
@@ -142,9 +168,26 @@ function focusInput() {
   }
 }
 
+function findActiveTile() {
+  return tilesRef.value?.querySelector<HTMLElement>('[data-active]')
+}
+
+watch([() => props.session.activeSentence, view], ([current], [previous, finished]) => {
+  // A story that starts over leaves words untyped, and those were not finished.
+  const isFinished = finished.tiles.every((tile) => tile.state !== 'pending')
+  if (current === previous || isLeaving.value || !isFinished || effects.isReduced) {
+    return
+  }
+  leavingView.value = {
+    ...finished,
+    tiles: finished.tiles.map((tile) =>
+      tile.state === 'active' ? { ...tile, state: 'completed' } : tile,
+    ),
+  }
+})
 watch(() => props.isPaused, focusInput, { flush: 'post' })
 
-defineExpose({ focusInput })
+defineExpose({ focusInput, findActiveTile, view, isLeaving })
 </script>
 
 <template>
@@ -178,12 +221,13 @@ defineExpose({ focusInput })
     <div
       ref="tiles"
       data-view="typed-sentence"
-      class="flex flex-wrap gap-2 compact:gap-1.5"
+      :data-leaving="isLeaving || undefined"
+      class="flex flex-wrap gap-2 data-leaving:*:animate-none compact:gap-1.5"
       :lang="languageCode"
       :dir="dir"
     >
       <button
-        v-if="shownRange.start > 0"
+        v-if="view.hasEarlier"
         data-action="show-earlier"
         type="button"
         class="word-box bg-(--surface-subtle) text-sm text-(--ink-secondary) transition hover:text-(--ink-primary)"
@@ -193,24 +237,27 @@ defineExpose({ focusInput })
         See previous
       </button>
       <PracticeWordTile
-        v-for="{ key, ...tile } in shownTiles"
+        v-for="{ key, ...tile } in view.tiles"
         :key="key"
         v-bind="tile"
         :show-word-slots="showWordSlots"
         @picked="lookUp"
       />
       <span
-        v-if="wordsLeft > 0"
+        v-if="view.wordsLeft > 0"
         data-view="words-left"
         dir="ltr"
-        :data-amount="wordsLeft"
+        :data-amount="view.wordsLeft"
         class="word-box border border-dashed border-(--border-subtle) text-sm text-(--ink-secondary)"
       >
-        +{{ wordsLeft }}<span class="sr-only"> more words</span>
+        +{{ view.wordsLeft }}<span class="sr-only"> more words</span>
       </span>
     </div>
 
-    <span v-if="hasHint" class="mt-4 block text-(--ink-secondary) peer-focus:invisible">
+    <span
+      v-if="hasHint"
+      class="mt-4 block text-(--ink-secondary) peer-focus:invisible compact:peer-focus:hidden"
+    >
       Tap the words to start typing.
     </span>
   </label>

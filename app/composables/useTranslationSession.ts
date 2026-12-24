@@ -6,6 +6,7 @@ import { doesCharMatch } from '~~/shared/utils/diacritics'
 import { formatWordKey, readSourceKey } from '~~/shared/utils/word-key'
 
 import { AnswerRoute } from '~/utils/practice/answer-route'
+import type { TypedShare } from '~/utils/practice/metrics'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
 interface TranslationSessionOptions {
@@ -16,7 +17,7 @@ interface TranslationSessionOptions {
   /** Go to the next word on the last letter, without a space. @default false */
   autoAdvance?: MaybeRefOrGetter<boolean>
   /** Called when a sentence is done and another one follows. */
-  onSentenceFinished?: () => void
+  onSentenceFinished?: (share: TypedShare) => void
 }
 
 type SavedSession = Pick<
@@ -65,7 +66,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
 
   const activeSpelling = computed(() => reading.value?.spelling ?? '')
   const isWordComplete = computed(() => reading.value?.completed !== undefined)
-  /** The word was skipped and stays on show until the person moves on. */
+  /** The last word was skipped, and the sentence stays on show until the person moves on. */
   const isRevealed = computed(
     () =>
       activeToken.value !== undefined &&
@@ -94,10 +95,14 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     if (wordIndex.value + 1 < activeRoute.value.length) {
       wordIndex.value += 1
     } else if (sentenceIndex.value + 1 < sentences.value.length) {
+      const keys = activeTokens.value.map((token) =>
+        formatWordKey(sentenceIndex.value, token.key),
+      )
+      const skippedCount = keys.filter((key) => skippedKeys.value.includes(key)).length
       sentenceIndex.value += 1
       wordIndex.value = 0
       typedRoute.value = undefined
-      options.onSentenceFinished?.()
+      options.onSentenceFinished?.({ wordCount: keys.length, skippedCount })
     } else {
       isCompleted.value = true
     }
@@ -193,8 +198,8 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   }
 
   /**
-   * Give up on the word and show it. The letters left count as missed, which lowers accuracy.
-   * Skipping again moves on.
+   * Give up on the word and show it. The letters left count as missed, which lowers accuracy. The
+   * last word of a sentence waits to be read, and skipping again moves on.
    */
   function skip() {
     const token = activeToken.value
@@ -208,6 +213,9 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     totalTypedChars.value += activeSpelling.value.length - currentInput.value.length
     skippedKeys.value = [...skippedKeys.value, formatWordKey(sentenceIndex.value, token.key)]
     currentInput.value = ''
+    if (wordIndex.value + 1 < activeRoute.value.length) {
+      advance()
+    }
   }
 
   /** Go to a saved position, or to the start when there is none that fits the story. */

@@ -32,3 +32,15 @@ export function calculateAccuracyPercent(options: AccuracyPercentOptions): numbe
   }
   return Math.round((options.correctChars / options.totalTypedChars) * 100)
 }
+
+export interface TypedShare {
+  /** Words in the sentence or story. */
+  wordCount: number
+  /** Words that were skipped. */
+  skippedCount: number
+}
+
+/** Confetti is for typing at least 60% of the words. */
+export function deservesConfetti({ wordCount, skippedCount }: TypedShare): boolean {
+  return wordCount - skippedCount >= wordCount * 0.6
+}

@@ -9,8 +9,10 @@ import { useDictionary } from '~/composables/useDictionary'
 import { usePageQuery } from '~/composables/usePageQuery'
 import { usePageSeo } from '~/composables/usePageSeo'
 import { usePracticeRun } from '~/composables/usePracticeRun'
+import { useTypingRoom } from '~/composables/useTypingRoom'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useAccountStore } from '~/stores/profile/account'
+import { deservesConfetti } from '~/utils/practice/metrics'
 import {
   findCefrLevel,
   findSupportedLanguage,
@@ -49,18 +51,28 @@ const { stories, details, story, hasFailed } = useStory({
   storyId: () => readQuery('story'),
 })
 
-const { celebrate } = useConfetti(useTemplateRef('lesson'))
+const lessonRef = useTemplateRef('lesson')
+const canvasRef = useTemplateRef('canvas')
+const isReporting = shallowRef(false)
+const { celebrate } = useConfetti(() => canvasRef.value?.findActiveTile())
 const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun({
   story,
-  onSentenceFinished: () =>
-    void celebrate({ particleCount: 12, spread: 55, startVelocity: 16 }),
+  isHeld: isReporting,
+  onSentenceFinished(share) {
+    if (deservesConfetti(share)) {
+      void celebrate({ particleCount: 6, spread: 70, startVelocity: 9, ticks: 70 })
+    }
+  },
 })
 useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], measureKeyboard)
 
-const canvasRef = useTemplateRef('canvas')
-const isReporting = shallowRef(false)
 /** Height that an iPhone keyboard covers. Other phones shorten the page instead. */
 const keyboardInset = shallowRef(0)
+const roomHeight = useTypingRoom({
+  lesson: lessonRef,
+  tools: useTemplateRef('tools'),
+  keyboardInset,
+})
 
 const languageName = computed(() => language.value?.name ?? '')
 const typedName = computed(() =>
@@ -82,6 +94,8 @@ const sentenceCount = computed(() => story.value?.sentences.length ?? 0)
 const sentenceLabel = computed(() =>
   sentenceCount.value > 0 ? `${session.sentenceIndex + 1} / ${sentenceCount.value}` : '',
 )
+/** The sentence to read changes together with the words below it. */
+const readIndex = computed(() => canvasRef.value?.view.sentenceIndex ?? session.sentenceIndex)
 const progressPercent = computed(() => {
   if (session.isCompleted) {
     return 100
@@ -104,7 +118,7 @@ const reportPlace = computed(() => ({
 
 const skipButton = computed(() =>
   session.isRevealed
-    ? ({ action: 'next-word', label: 'Next word', variant: 'primary' } as const)
+    ? ({ action: 'next-sentence', label: 'Next', variant: 'primary' } as const)
     : ({ action: 'skip-word', label: 'Skip word', variant: 'secondary' } as const),
 )
 
@@ -221,7 +235,8 @@ usePageSeo({
         >
           <PracticeSourceStoryPane
             :story="story"
-            :active-sentence-index="session.sentenceIndex"
+            :active-sentence-index="readIndex"
+            :is-leaving="canvasRef?.isLeaving"
           />
           <PracticeTranslationCanvas
             ref="canvas"
@@ -231,6 +246,7 @@ usePageSeo({
             :dir="story.typed.dir"
             :show-word-slots="accountStore.preferences.showWordSlots"
             :is-paused="timer.isPaused"
+            :room-height="roomHeight"
             @typed="type"
             @skipped="skip"
             @peeked="peek"
@@ -239,6 +255,7 @@ usePageSeo({
         </div>
 
         <div
+          ref="tools"
           data-view="typing-tools"
           class="sticky bottom-3 z-10 flex shrink-0 flex-col gap-2 text-sm max-sm:panel max-sm:border max-sm:border-(--border-subtle) max-sm:p-2 max-sm:shadow-lg sm:text-base compact:mt-3"
         >
@@ -257,7 +274,7 @@ usePageSeo({
               @click="skip"
             >
               <span>{{ skipButton.label }}</span>
-              <UiKeyHint name="Tab" />
+              <UiKeyHint name="Tab" class="max-sm:hidden" />
             </UiButton>
             <UiButton
               data-action="show-letter"
@@ -267,7 +284,7 @@ usePageSeo({
               @click="peek"
             >
               <span>Show letter</span>
-              <UiKeyHint name="Alt" />
+              <UiKeyHint name="Alt" class="max-sm:hidden" />
             </UiButton>
             <PracticeReportDialog v-model:open="isReporting" :place="reportPlace" />
           </div>

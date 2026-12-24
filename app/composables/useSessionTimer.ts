@@ -69,7 +69,8 @@ export function useSessionTimer(options: SessionTimerOptions) {
   )
 
   watch(visibility, (state) => {
-    if (state === 'hidden' && hasStarted.value) {
+    // An open dialog already stops the clock, and a second one would cover it.
+    if (state === 'hidden' && isRunning.value) {
       pause()
     }
   })
