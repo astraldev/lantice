@@ -1,6 +1,6 @@
 import { defineUnlighthouseConfig } from 'unlighthouse/config'
 
-const [shard, shards] = (process.env.SHARD ?? '1/1').split('/').map(Number)
+const [shard = 1, shards = 1] = (process.env.SHARD ?? '1/1').split('/').map(Number)
 
 export default defineUnlighthouseConfig({
   site: 'http://localhost:3000',

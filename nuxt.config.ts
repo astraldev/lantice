@@ -206,6 +206,10 @@ export default defineNuxtConfig({
 
   typescript: {
     strict: true,
+    nodeTsConfig: {
+      compilerOptions: { types: ['node'] },
+      include: ['../scripts/**/*', '../*.config.ts'],
+    },
   },
 
   hooks: {
