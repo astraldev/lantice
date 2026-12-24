@@ -56,5 +56,6 @@ teaching: say "practice" in copy, not "learn".
 - A push to `main` deploys only when `version` in `package.json` is not the one that is live. So the
   last commit before a push that changes the app raises it, as `chore(release): 1.0.1`. Raise the
   last number unless the owner names another. Changes to docs, tests or CI need no release.
+  Add the release to `CHANGELOG.md` in the same commit, in words a person who uses the app would know.
 - `chore(release): 1.1.1 hotfix` skips the behavior tests and Lighthouse. Use it only when the owner
   asks, and run the behavior tests for the change here first.

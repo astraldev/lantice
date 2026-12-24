@@ -55,6 +55,7 @@ const IGNORED = [
   '.claude/',
   '.github/',
   'AGENTS.md',
+  'CHANGELOG.md',
   'README.md',
   'lefthook.yml',
   'package.json',
