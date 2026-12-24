@@ -79,6 +79,20 @@ test('a half-finished story opens where it was left', async ({ app }) => {
   await expect(app.words('completed')).toHaveCount(1)
 })
 
+test('the caret shows only while the field takes keys', async ({ app }) => {
+  await app.startStory('fr', 'A0')
+  await expect(app.view('caret')).toBeVisible()
+
+  await app.action('type-word').blur()
+  await expect(app.view('caret')).toBeHidden()
+
+  await app.action('type-word').focus()
+  await expect(app.view('caret')).toBeVisible()
+
+  await app.action('pause').click()
+  await expect(app.view('caret')).toBeHidden()
+})
+
 test('nothing can be typed while the story is paused', async ({ app }) => {
   const story = await app.startStory('fr', 'A0')
 

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useFocus } from '@vueuse/core'
 import { computed, nextTick, useId, useTemplateRef, watch } from 'vue'
 import type { TargetWordToken, TextDirection } from '~~/shared/types/corpus'
 import { formatWordKey } from '~~/shared/utils/word-key'
@@ -46,6 +47,7 @@ const dictionary = useDictionary()
 const inputId = useId()
 const inputRef = useTemplateRef('typingInput')
 const tilesRef = useTemplateRef('tiles')
+const { focused } = useFocus(inputRef)
 const typing = useTypingInput({
   input: inputRef,
   onType: (char) => emit('typed', char),
@@ -70,6 +72,8 @@ const tiles = computed(() => {
       typedText: session.currentInput,
       composingText: composingText.value,
       hasTypo: session.hasTypoFlash,
+      // A field that is taken out of use while focused reports no blur.
+      hasCaret: focused.value && !props.isPaused,
     }
     // The state is part of the key, so a finished word appears as a new tile.
     return { key: `${key}:${state}`, token, state, ...(state === 'active' && typed) }

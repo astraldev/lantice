@@ -45,6 +45,8 @@ export interface WordTileProps {
   composingText?: string
   /** Shake after a wrong letter. @default false */
   hasTypo?: boolean
+  /** Show the caret, because the field takes keys. @default false */
+  hasCaret?: boolean
   /** Show how many letters are left. @default true */
   showWordSlots?: boolean
 }
@@ -57,6 +59,7 @@ const props = withDefaults(defineProps<WordTileProps>(), {
   typedText: '',
   composingText: '',
   hasTypo: false,
+  hasCaret: false,
   showWordSlots: true,
 })
 
@@ -74,6 +77,9 @@ const trailingPunct = computed(() => (isDone.value ? props.token.trailingPunct :
 const lettersLeft = computed(() => props.token.text.length - props.typedText.length)
 const showsSlot = computed(() => props.showWordSlots && !isDone.value && lettersLeft.value > 0)
 const showsSpaceHint = computed(() => isActive.value && lettersLeft.value === 0)
+
+// Keeps its space while hidden, so the word does not move.
+const caretClass = computed(() => (props.hasCaret ? 'animate-caret' : 'invisible'))
 
 const slotClass = computed(() => [
   slotVariants({ active: isActive.value }),
@@ -100,7 +106,9 @@ function handlePick() {
     <span v-if="shownText">{{ shownText }}</span>
     <span
       v-if="isActive"
-      class="mx-0.5 h-7 w-0.5 animate-caret rounded-full bg-(--accent)"
+      data-view="caret"
+      :class="caretClass"
+      class="mx-0.5 h-7 w-0.5 rounded-full bg-(--accent)"
       aria-hidden="true"
     />
     <span v-if="showsSlot" data-view="word-length" :class="slotClass" aria-hidden="true" />
