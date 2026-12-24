@@ -50,7 +50,7 @@ const MENU_GROUPS: SiteLinkGroup[] = [
         :aria-label="SETTINGS_LINK.label"
         button-class="aria-[current=page]:text-(--accent) max-sm:hidden"
       >
-        <Icon :name="SETTINGS_LINK.icon" class="size-[1.125rem]" aria-hidden="true" />
+        <Icon :name="SETTINGS_LINK.icon" class="size-4.5" aria-hidden="true" />
       </UiButton>
       <SiteThemeToggle />
       <SiteMobileMenu :groups="MENU_GROUPS" />

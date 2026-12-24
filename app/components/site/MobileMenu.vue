@@ -43,7 +43,7 @@ defineProps<MobileMenuProps>()
         aria-label="Open menu"
         button-class="sm:hidden"
       >
-        <Icon name="lucide:panel-right" class="size-[1.125rem]" aria-hidden="true" />
+        <Icon name="lucide:panel-right" class="size-4.5" aria-hidden="true" />
       </UiButton>
     </DialogTrigger>
     <DialogPortal>
@@ -62,7 +62,7 @@ defineProps<MobileMenuProps>()
           </DialogClose>
           <DialogClose as-child>
             <UiButton data-action="close-menu" variant="icon" aria-label="Close menu">
-              <Icon name="lucide:panel-right" class="size-[1.125rem]" aria-hidden="true" />
+              <Icon name="lucide:panel-right" class="size-4.5" aria-hidden="true" />
             </UiButton>
           </DialogClose>
         </div>
