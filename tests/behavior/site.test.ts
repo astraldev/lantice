@@ -107,3 +107,16 @@ test('every page has its own picture and description for a shared link', async (
 
   expect(descriptions.size).toBe(paths.length)
 })
+
+test('a file that is missing during a deploy is not saved as missing', async ({ page }) => {
+  for (const path of [
+    '/_nuxt/missing.js',
+    '/_nuxt/fonts/missing.woff2',
+    '/_og/s/missing.png',
+  ]) {
+    const response = await page.request.get(path)
+
+    expect(response.status(), path).toBe(404)
+    expect(response.headers()['cache-control'], path).toMatch(/no-cache|no-store/)
+  }
+})

@@ -82,6 +82,8 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/**': { prerender: true },
+    // Nuxt's one-year rule also covers a file that is missing for a second during a deploy.
+    '/_nuxt/**': { headers: { 'cache-control': 'no-cache' } },
     // Empty for anyone who arrives from a search.
     '/onboarding': { robots: false },
     '/profile': { robots: false },

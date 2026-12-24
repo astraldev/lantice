@@ -96,7 +96,7 @@ async function submitStep() {
 
 usePageSeo({
   title: 'Get started',
-  description: 'Choose a language and level, then start reading.',
+  description: 'Choose a language and a level, then start your first story.',
 })
 </script>
 
