@@ -43,6 +43,10 @@ Because many people look up the same words, our server keeps each answer for up 
 
 To stop one visitor from overloading the dictionary, our server also counts how many words each IP address looks up in a minute. It keeps that count in memory only, so your address is gone when the server restarts.
 
+## Reporting a problem
+
+If you report a problem with a sentence, your browser sends our server the story, the sentence and what you typed in it, your note, the app version, the name and version of your browser, and the last few errors the page ran into. The server writes it to its log, which Cloudflare keeps for a few days, and stores nothing else. Nothing in it says who you are.
+
 ## Web hosting
 
 Like any website, Lantice needs a company to deliver its pages to you. That company is [Cloudflare](https://www.cloudflare.com/privacypolicy/), and its logs may record your IP address, your browser, and the pages you open. The stories and fonts come from the same place, so opening a story does not contact anyone else.

@@ -22,6 +22,7 @@ const COVERAGE = {
     'app/components/profile/',
     'app/components/share/',
     'app/pages/(app)/practice/',
+    'server/api/reports',
   ],
   profile: [
     'app/components/dictionary/',

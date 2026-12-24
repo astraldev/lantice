@@ -89,6 +89,16 @@ export default defineNuxtConfig({
     '/onboarding': { robots: false },
     '/profile': { robots: false },
     '/settings': { robots: false },
+    '/api/reports': {
+      security: {
+        allowedMethodsRestricter: { methods: ['POST'] },
+        rateLimiter: {
+          tokensPerInterval: 5,
+          interval: minutesToMilliseconds(1),
+          ipHeader: 'cf-connecting-ip',
+        },
+      },
+    },
     '/api/dictionary/**': {
       security: {
         rateLimiter: {
