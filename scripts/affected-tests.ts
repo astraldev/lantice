@@ -61,6 +61,7 @@ const IGNORED = [
   'scripts/',
   'tests/integration/',
   'tests/unit/',
+  'unlighthouse.config.ts',
 ]
 
 function changedSince(commit: string) {

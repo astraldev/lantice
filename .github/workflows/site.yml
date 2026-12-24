@@ -14,10 +14,6 @@ concurrency:
   group: site-${{ github.ref }}
   cancel-in-progress: true
 
-# A release that ends in `hotfix` skips the slow checks.
-env:
-  IS_HOTFIX: ${{ endsWith(github.event.head_commit.message, 'hotfix') }}
-
 jobs:
   code:
     runs-on: ubuntu-latest
@@ -31,14 +27,14 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test --changed ${{ github.event.pull_request.base.sha || github.event.before }}
 
-  site:
-    needs: code
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
+    outputs:
+      live-commit: ${{ steps.live.outputs.commit }}
+      outdated: ${{ steps.live.outputs.outdated }}
     steps:
       - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
       - uses: ./.github/actions/setup
       - id: live
         run: |
@@ -53,20 +49,73 @@ jobs:
           NUXT_SITE_URL: ${{ vars.SITE_URL || 'http://localhost:3000' }}
           NUXT_PUBLIC_COMMIT: ${{ github.sha }}
       - run: pnpm measure:cpu
-      - if: env.IS_HOTFIX != 'true'
-        run: pnpm test:behavior $(node scripts/affected-tests.ts "${{ steps.live.outputs.commit }}")
-      - if: steps.live.outputs.outdated && env.IS_HOTFIX != 'true'
-        run: |
-          pnpm preview &
-          curl --silent --output /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/
-          pnpm measure:lighthouse
+      - uses: actions/upload-artifact@v7
+        with:
+          name: build
+          path: |
+            .output
+            .wrangler/deploy
+          include-hidden-files: true
+          retention-days: 1
+
+  # A release that ends in `hotfix` skips this job and the next one.
+  behavior:
+    needs: build
+    if: ${{ !endsWith(github.event.head_commit.message, 'hotfix') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        shard: [1/2, 2/2]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v8
+        with:
+          name: build
+      - run: pnpm test:behavior --shard=${{ matrix.shard }} $(node scripts/affected-tests.ts "${{ needs.build.outputs.live-commit }}")
       - if: failure()
         uses: actions/upload-artifact@v7
         with:
-          name: behavior-traces
+          name: behavior-traces-${{ strategy.job-index }}
           path: test-results
-      - if: steps.live.outputs.outdated && github.ref == 'refs/heads/main' && vars.SITE_URL
-        run: pnpm wrangler deploy
+
+  lighthouse:
+    needs: build
+    if: ${{ needs.build.outputs.outdated && !endsWith(github.event.head_commit.message, 'hotfix') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        shard: [1/2, 2/2]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v8
+        with:
+          name: build
+      - run: |
+          pnpm preview &
+          curl --silent --output /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/
+          pnpm measure:lighthouse
+        env:
+          SHARD: ${{ matrix.shard }}
+
+  deploy:
+    needs: [code, build, behavior, lighthouse]
+    # Runs when a hotfix skipped the slow checks, but never when a check failed.
+    if: ${{ !failure() && !cancelled() && needs.build.outputs.outdated && github.ref == 'refs/heads/main' && vars.SITE_URL }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v8
+        with:
+          name: build
+      - run: pnpm wrangler deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
