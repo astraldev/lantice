@@ -49,8 +49,9 @@ teaching: say "practice" in copy, not "learn".
 - One complaint usually means a pattern. Fix every instance at its shared source.
 - Look for a maintained package before writing something by hand.
 - Before handing back, run typecheck, lint, `pnpm test --changed`, and the behavior test files for
-  the screens you changed. GitHub skips changes to docs, and runs every behavior test otherwise.
-  Say what you did not run.
+  the screens you changed. Say what you did not run.
+- GitHub skips changes to docs, and runs the behavior tests that `scripts/affected-tests.ts` names.
+  Add a new screen or test file there.
 - Commit only when asked, straight to `main`.
 - A push to `main` deploys only when `version` in `package.json` is not the one that is live. So the
   last commit before a push that changes the app raises it, as `chore(release): 1.0.1`. Raise the

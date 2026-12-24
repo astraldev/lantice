@@ -34,13 +34,20 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: ./.github/actions/setup
       - run: pnpm build
         env:
           NUXT_SITE_URL: ${{ vars.SITE_URL || 'http://localhost:3000' }}
           NUXT_PUBLIC_COMMIT: ${{ github.sha }}
       - run: pnpm measure:cpu
-      - run: pnpm test:behavior
+      # Compares with the commit that is live, so a cancelled run leaves nothing untested.
+      - run: |
+          live=$(curl --silent "$SITE_URL" | grep --only-matching --extended-regexp 'commit/[0-9a-f]{7}' | head -1)
+          pnpm test:behavior $(node scripts/affected-tests.ts "${live#commit/}")
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
       - run: |
           pnpm preview &
           curl --silent --output /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/
