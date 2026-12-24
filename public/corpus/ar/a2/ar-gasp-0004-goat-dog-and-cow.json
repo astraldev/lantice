@@ -11,7 +11,7 @@
     "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
   },
   "dir": "rtl",
-  "wordCount": 120,
+  "wordCount": 121,
   "sentences": [
     {
       "index": 0,
@@ -313,67 +313,72 @@
         },
         {
           "index": 3,
-          "text": "الكلب،حتى"
+          "text": "الكلب",
+          "trailingPunct": "،"
         },
         {
           "index": 4,
-          "text": "اليوم"
+          "text": "حتى"
         },
         {
           "index": 5,
-          "text": "أمام"
+          "text": "اليوم"
         },
         {
           "index": 6,
-          "text": "كل"
+          "text": "أمام"
         },
         {
           "index": 7,
-          "text": "سيارة"
+          "text": "كل"
         },
         {
           "index": 8,
+          "text": "سيارة"
+        },
+        {
+          "index": 9,
           "text": "وينظر",
           "leadingPunct": "،"
         },
         {
-          "index": 9,
+          "index": 10,
           "text": "إليها"
         },
         {
-          "index": 10,
+          "index": 11,
           "text": "نظرة"
         },
         {
-          "index": 11,
+          "index": 12,
           "text": "سريعة"
         },
         {
-          "index": 12,
+          "index": 13,
           "text": "للبحث"
         },
         {
-          "index": 13,
+          "index": 14,
           "text": "عن"
         },
         {
-          "index": 14,
+          "index": 15,
           "text": "السائق"
         },
         {
-          "index": 15,
+          "index": 16,
           "text": "الذي"
         },
         {
-          "index": 16,
+          "index": 17,
           "text": "أخذ"
         },
         {
-          "index": 17,
+          "index": 18,
           "text": "باقي"
         },
         {
-          "index": 18,
+          "index": 19,
           "text": "النقود",
           "trailingPunct": "."
         }

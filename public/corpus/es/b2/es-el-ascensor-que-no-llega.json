@@ -514,11 +514,12 @@
         {
           "index": 3,
           "text": "ayude",
-          "trailingPunct": "? —"
+          "trailingPunct": "?"
         },
         {
           "index": 4,
-          "text": "dijo"
+          "text": "dijo",
+          "leadingPunct": "—"
         },
         {
           "index": 5,
@@ -905,7 +906,7 @@
         {
           "index": 0,
           "text": "Usted",
-          "leadingPunct": "— "
+          "leadingPunct": "—"
         },
         {
           "index": 1,
@@ -965,12 +966,12 @@
         },
         {
           "index": 15,
-          "text": "partes",
-          "trailingPunct": " —"
+          "text": "partes"
         },
         {
           "index": 16,
-          "text": "dijo"
+          "text": "dijo",
+          "leadingPunct": "—"
         },
         {
           "index": 17,
@@ -1044,7 +1045,7 @@
         {
           "index": 0,
           "text": "A",
-          "leadingPunct": "— "
+          "leadingPunct": "—"
         },
         {
           "index": 1,
@@ -1085,12 +1086,12 @@
         },
         {
           "index": 10,
-          "text": "tanto",
-          "trailingPunct": " —"
+          "text": "tanto"
         },
         {
           "index": 11,
-          "text": "dijo"
+          "text": "dijo",
+          "leadingPunct": "—"
         },
         {
           "index": 12,

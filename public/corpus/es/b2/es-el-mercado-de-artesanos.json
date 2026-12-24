@@ -421,11 +421,12 @@
         {
           "index": 1,
           "text": "cuesta",
-          "trailingPunct": "? —"
+          "trailingPunct": "?"
         },
         {
           "index": 2,
-          "text": "preguntó"
+          "text": "preguntó",
+          "leadingPunct": "—"
         },
         {
           "index": 3,
@@ -820,11 +821,12 @@
         {
           "index": 2,
           "text": "dicho",
-          "trailingPunct": "? —"
+          "trailingPunct": "?"
         },
         {
           "index": 3,
-          "text": "preguntó"
+          "text": "preguntó",
+          "leadingPunct": "—"
         },
         {
           "index": 4,

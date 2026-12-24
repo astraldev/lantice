@@ -196,8 +196,8 @@
         {
           "index": 15,
           "text": "entretien",
-          "gloss": "interview",
-          "trailingPunct": " :"
+          "trailingPunct": " :",
+          "gloss": "interview"
         },
         {
           "index": 16,
@@ -389,7 +389,6 @@
           "index": 15,
           "text": "heure",
           "leadingPunct": "l'",
-          "gloss": "on time",
           "trailingPunct": " ;"
         },
         {

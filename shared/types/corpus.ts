@@ -4,6 +4,9 @@ export type CefrLevel = 'A0' | 'A1' | 'A2' | 'B1' | 'B2'
 /** ISO 639-1 code of a language that has stories. */
 export type LanguageCode = 'fr' | 'ja' | 'no' | 'es' | 'de' | 'ar'
 
+/** Whether people type the translation of the English text, or English itself. */
+export type StoryDirection = 'from-english' | 'to-english'
+
 /** Text reading direction. */
 export type TextDirection = 'ltr' | 'rtl'
 
@@ -70,6 +73,24 @@ export interface Story extends StoryDetails {
   source: StorySource
 }
 
+/** Language and reading direction of one side of a story. */
+interface TextSide {
+  /** ISO 639-1 language code. */
+  language: string
+  /** Reading direction. */
+  dir: TextDirection
+}
+
+/** Story set up for one direction. `sourceText` is read and `tokens` are typed. */
+export interface PlayableStory extends Story {
+  /** Direction the sentences are in. */
+  direction: StoryDirection
+  /** Side shown to the reader. */
+  read: TextSide
+  /** Side the reader types. */
+  typed: TextSide
+}
+
 /** Story as listed in `public/corpus/<lang>/<level>/index.json`. */
 export interface StoryListItem extends StoryDetails {
   /** Number of sentences. */
@@ -95,7 +116,7 @@ export interface CorpusManifest {
 }
 
 /** Story sentence shown as a usage example. */
-export interface WordExample {
+interface WordExample {
   /** Sentence in the target language. */
   target: string
   /** English sentence. */

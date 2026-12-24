@@ -15,7 +15,10 @@ const story = buildStory({
     { sourceText: 'In summer, the cat sleeps.', targetText: "L'été, le chat dort." },
   ],
 })
-const index = buildWordIndex(story ? [story] : [], 'fr')
+if (!story) {
+  throw new Error('The fixture must build')
+}
+const index = buildWordIndex([story], 'fr')
 
 describe('buildWordIndex', () => {
   it('lists each word once in order, without names or sentence-start capitals', () => {

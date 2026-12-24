@@ -1,0 +1,43 @@
+import { describe, expect, it } from 'vitest'
+import { buildStory } from '~~/scripts/corpus/build-story'
+import { orientStory } from '~~/shared/utils/orient-story'
+
+const story = buildStory({
+  id: 'ar-story',
+  language: 'ar',
+  level: 'A1',
+  title: 'منزل',
+  sourceTitle: 'House',
+  summary: '',
+  source: { dataset: 'Test', license: 'CC0-1.0', attributionUrl: 'https://example.com' },
+  pairs: [{ sourceText: '“I’m home,” she said.', targetText: 'أنا في المنزل' }],
+})
+if (!story) {
+  throw new Error('The fixture must build')
+}
+
+describe('orientStory', () => {
+  it('keeps English on the reading side by default', () => {
+    expect(orientStory(story, 'from-english')).toMatchObject({
+      read: { language: 'en', dir: 'ltr' },
+      typed: { language: 'ar', dir: 'rtl' },
+      sentences: story.sentences,
+    })
+  })
+
+  it('makes the English words the ones to type', () => {
+    const flipped = orientStory(story, 'to-english')
+    expect(flipped).toMatchObject({
+      read: { language: 'ar', dir: 'rtl' },
+      typed: { language: 'en', dir: 'ltr' },
+      wordCount: 4,
+    })
+    expect(flipped.sentences[0]?.sourceText).toBe('أنا في المنزل')
+    expect(flipped.sentences[0]?.tokens.map((token) => token.text)).toEqual([
+      "I'm",
+      'home',
+      'she',
+      'said',
+    ])
+  })
+})

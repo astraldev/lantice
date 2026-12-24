@@ -11,7 +11,7 @@
     "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
   },
   "dir": "rtl",
-  "wordCount": 166,
+  "wordCount": 167,
   "sentences": [
     {
       "index": 0,
@@ -183,39 +183,44 @@
         },
         {
           "index": 15,
-          "text": "النهر،أنت"
+          "text": "النهر",
+          "trailingPunct": "،"
         },
         {
           "index": 16,
-          "text": "يا"
+          "text": "أنت"
         },
         {
           "index": 17,
-          "text": "فراس"
+          "text": "يا"
         },
         {
           "index": 18,
+          "text": "فراس"
+        },
+        {
+          "index": 19,
           "text": "النهر",
           "trailingPunct": "!"
         },
         {
-          "index": 19,
+          "index": 20,
           "text": "ألاترين"
         },
         {
-          "index": 20,
+          "index": 21,
           "text": "أنك"
         },
         {
-          "index": 21,
+          "index": 22,
           "text": "دست"
         },
         {
-          "index": 22,
+          "index": 23,
           "text": "على"
         },
         {
-          "index": 23,
+          "index": 24,
           "text": "قدمي",
           "trailingPunct": " ؟"
         }

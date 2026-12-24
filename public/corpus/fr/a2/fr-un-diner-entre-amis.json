@@ -314,8 +314,8 @@
         {
           "index": 5,
           "text": "fromage",
-          "gloss": "the cheese",
-          "trailingPunct": " »,"
+          "trailingPunct": " »,",
+          "gloss": "the cheese"
         },
         {
           "index": 6,
@@ -572,8 +572,8 @@
         {
           "index": 8,
           "text": "délicieux",
-          "gloss": "delicious",
-          "trailingPunct": " ! »"
+          "trailingPunct": " ! »",
+          "gloss": "delicious"
         },
         {
           "index": 9,

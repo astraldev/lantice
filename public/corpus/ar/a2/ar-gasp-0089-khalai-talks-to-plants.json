@@ -517,12 +517,12 @@
         },
         {
           "index": 1,
-          "text": "خلاي"
+          "text": "خلاي",
+          "trailingPunct": " :"
         },
         {
           "index": 2,
-          "text": "البرتقال",
-          "leadingPunct": ":"
+          "text": "البرتقال"
         },
         {
           "index": 3,

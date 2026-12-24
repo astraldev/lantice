@@ -36,17 +36,7 @@
     "title": "العقاب",
     "summary": "One day, mama got a lot of fruit.",
     "dir": "rtl",
-    "wordCount": 95,
-    "sentenceCount": 12
-  },
-  {
-    "id": "ar-gasp-0095-zama-is-great",
-    "language": "ar",
-    "level": "A2",
-    "title": "!زاما المميز",
-    "summary": "My little brother sleeps very late. I wake early, because I am great!",
-    "dir": "rtl",
-    "wordCount": 102,
+    "wordCount": 96,
     "sentenceCount": 12
   },
   {
@@ -57,6 +47,16 @@
     "summary": "Tom carries a tray of ripe bananas.",
     "dir": "rtl",
     "wordCount": 102,
+    "sentenceCount": 12
+  },
+  {
+    "id": "ar-gasp-0095-zama-is-great",
+    "language": "ar",
+    "level": "A2",
+    "title": "!زاما المميز",
+    "summary": "My little brother sleeps very late. I wake early, because I am great!",
+    "dir": "rtl",
+    "wordCount": 105,
     "sentenceCount": 12
   },
   {
@@ -76,7 +76,7 @@
     "title": "الماعز و الكلب و البقرة",
     "summary": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
     "dir": "rtl",
-    "wordCount": 120,
+    "wordCount": 121,
     "sentenceCount": 8
   },
   {

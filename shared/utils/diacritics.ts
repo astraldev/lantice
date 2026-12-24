@@ -1,4 +1,4 @@
-export interface CharMatchOptions {
+interface CharMatchOptions {
   /** Typed character. */
   typed: string
   /** Character in the word. */

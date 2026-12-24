@@ -380,7 +380,7 @@
         {
           "index": 10,
           "text": "باكرا",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         },
         {
           "index": 11,
@@ -636,18 +636,16 @@
         },
         {
           "index": 28,
-          "text": "امرأة",
-          "trailingPunct": "ً"
+          "text": "امرأة"
         },
         {
           "index": 29,
-          "text": "جميلة",
-          "trailingPunct": "ً"
+          "text": "جميلة"
         },
         {
           "index": 30,
           "text": "وقوية",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         }
       ]
     },
@@ -772,7 +770,7 @@
         {
           "index": 27,
           "text": "أولا",
-          "trailingPunct": "ً\"."
+          "trailingPunct": "\"."
         },
         {
           "index": 28,
@@ -804,7 +802,7 @@
         {
           "index": 34,
           "text": "أولا",
-          "trailingPunct": "ً\""
+          "trailingPunct": "\""
         }
       ]
     },
@@ -1705,8 +1703,7 @@
         },
         {
           "index": 6,
-          "text": "لزاما",
-          "trailingPunct": "ً"
+          "text": "لزاما"
         },
         {
           "index": 7,
@@ -1772,8 +1769,7 @@
         },
         {
           "index": 22,
-          "text": "طعاما",
-          "trailingPunct": "ً"
+          "text": "طعاما"
         },
         {
           "index": 23,
@@ -1899,7 +1895,7 @@
         {
           "index": 24,
           "text": "عجوزا",
-          "trailingPunct": "ً،"
+          "trailingPunct": "،"
         },
         {
           "index": 25,

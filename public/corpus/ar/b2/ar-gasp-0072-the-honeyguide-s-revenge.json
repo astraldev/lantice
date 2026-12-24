@@ -884,13 +884,11 @@
         },
         {
           "index": 35,
-          "text": "ساخطا",
-          "trailingPunct": "ً"
+          "text": "ساخطا"
         },
         {
           "index": 36,
-          "text": "مزمجرا",
-          "trailingPunct": "ً"
+          "text": "مزمجرا"
         },
         {
           "index": 37,
@@ -898,13 +896,11 @@
         },
         {
           "index": 38,
-          "text": "عاليا",
-          "trailingPunct": "ً"
+          "text": "عاليا"
         },
         {
           "index": 39,
-          "text": "تاركا",
-          "trailingPunct": "ً"
+          "text": "تاركا"
         },
         {
           "index": 40,
@@ -1208,13 +1204,11 @@
         },
         {
           "index": 26,
-          "text": "رويدا",
-          "trailingPunct": "ً"
+          "text": "رويدا"
         },
         {
           "index": 27,
-          "text": "رويدا",
-          "trailingPunct": "ً"
+          "text": "رويدا"
         },
         {
           "index": 28,
@@ -1347,8 +1341,7 @@
         },
         {
           "index": 10,
-          "text": "متناسيا",
-          "trailingPunct": "ً"
+          "text": "متناسيا"
         },
         {
           "index": 11,
@@ -1375,7 +1368,7 @@
         {
           "index": 16,
           "text": "غاضبا",
-          "trailingPunct": "ً:"
+          "trailingPunct": ":"
         },
         {
           "index": 17,
@@ -1427,7 +1420,7 @@
         {
           "index": 28,
           "text": "ضاحكا",
-          "trailingPunct": "ً:"
+          "trailingPunct": ":"
         },
         {
           "index": 29,
@@ -1544,7 +1537,7 @@
         {
           "index": 56,
           "text": "بعيدا",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         },
         {
           "index": 57,
@@ -1817,7 +1810,7 @@
         {
           "index": 47,
           "text": "أشواك",
-          "trailingPunct": "ٍ."
+          "trailingPunct": "."
         },
         {
           "index": 48,
@@ -1986,8 +1979,7 @@
         },
         {
           "index": 3,
-          "text": "مستغربا",
-          "trailingPunct": "ً"
+          "text": "مستغربا"
         },
         {
           "index": 4,
@@ -2325,8 +2317,7 @@
         },
         {
           "index": 20,
-          "text": "مدويا",
-          "trailingPunct": "ً"
+          "text": "مدويا"
         },
         {
           "index": 21,

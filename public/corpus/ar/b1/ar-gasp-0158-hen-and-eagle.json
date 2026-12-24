@@ -95,8 +95,7 @@
         },
         {
           "index": 18,
-          "text": "أيا",
-          "trailingPunct": "ً"
+          "text": "أيا"
         },
         {
           "index": 19,
@@ -170,13 +169,11 @@
         },
         {
           "index": 13,
-          "text": "بعيدا",
-          "trailingPunct": "ً"
+          "text": "بعيدا"
         },
         {
           "index": 14,
-          "text": "جدا",
-          "trailingPunct": "ً"
+          "text": "جدا"
         },
         {
           "index": 15,
@@ -201,13 +198,12 @@
         },
         {
           "index": 20,
-          "text": "متعبا",
-          "trailingPunct": "ً"
+          "text": "متعبا"
         },
         {
           "index": 21,
           "text": "جدا",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         },
         {
           "index": 22,
@@ -995,13 +991,12 @@
         },
         {
           "index": 5,
-          "text": "يوما",
-          "trailingPunct": "ً"
+          "text": "يوما"
         },
         {
           "index": 6,
           "text": "واحدا",
-          "trailingPunct": "ً،"
+          "trailingPunct": "،"
         },
         {
           "index": 7,
@@ -1029,8 +1024,7 @@
         },
         {
           "index": 13,
-          "text": "بعيدا",
-          "trailingPunct": "ً"
+          "text": "بعيدا"
         },
         {
           "index": 14,
@@ -1381,8 +1375,7 @@
         {
           "index": 21,
           "text": "طبعا",
-          "leadingPunct": "\"",
-          "trailingPunct": "ً"
+          "leadingPunct": "\""
         },
         {
           "index": 22,

@@ -11,7 +11,7 @@
     "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
   },
   "dir": "rtl",
-  "wordCount": 137,
+  "wordCount": 139,
   "sentences": [
     {
       "index": 0,
@@ -358,14 +358,19 @@
         },
         {
           "index": 4,
-          "text": "الصنبور،وأصبحت"
+          "text": "الصنبور",
+          "trailingPunct": "،"
         },
         {
           "index": 5,
-          "text": "أوعيتنا"
+          "text": "وأصبحت"
         },
         {
           "index": 6,
+          "text": "أوعيتنا"
+        },
+        {
+          "index": 7,
           "text": "فارغة",
           "trailingPunct": "."
         }
@@ -625,14 +630,19 @@
         },
         {
           "index": 4,
-          "text": "قال:الرجال"
+          "text": "قال",
+          "trailingPunct": ":"
         },
         {
           "index": 5,
-          "text": "سيحفرون"
+          "text": "الرجال"
         },
         {
           "index": 6,
+          "text": "سيحفرون"
+        },
+        {
+          "index": 7,
           "text": "بئرا",
           "trailingPunct": "."
         }

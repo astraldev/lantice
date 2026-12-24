@@ -1,7 +1,7 @@
 import type { CefrLevel, Story } from '../../shared/types/corpus.ts'
 import { buildStory } from './build-story.ts'
 
-export interface GlobalStorybookPairOptions {
+interface GlobalStorybookPairOptions {
   /** Four-digit story number, such as `0001`. */
   storyNumber: string
   /** ISO 639-1 language code. */

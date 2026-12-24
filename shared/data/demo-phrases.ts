@@ -1,7 +1,7 @@
 import type { LanguageCode } from '../types/corpus'
 
 /** Short phrase to try on the home page. */
-export interface DemoPhrase {
+interface DemoPhrase {
   /** English phrase. */
   sourceText: string
   /** The phrase in every supported language. Words are separated by spaces. */
@@ -9,7 +9,7 @@ export interface DemoPhrase {
 }
 
 /** Phrases in the order they are shown. */
-export const DEMO_PHRASES: [DemoPhrase, ...DemoPhrase[]] = [
+export const DEMO_PHRASES: DemoPhrase[] = [
   {
     sourceText: 'Thank you very much',
     translations: {

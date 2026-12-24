@@ -454,16 +454,16 @@
         {
           "index": 0,
           "text": "El",
-          "leadingPunct": "— "
+          "leadingPunct": "—"
         },
         {
           "index": 1,
-          "text": "problema",
-          "trailingPunct": " —"
+          "text": "problema"
         },
         {
           "index": 2,
-          "text": "le"
+          "text": "le",
+          "leadingPunct": "—"
         },
         {
           "index": 3,

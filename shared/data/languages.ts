@@ -16,7 +16,7 @@ export interface LanguageCatalogEntry {
   accents: string[]
 }
 
-export interface CefrLevelDescriptor {
+interface CefrLevelDescriptor {
   /** CEFR band. */
   code: CefrLevel
   /** Plain-language name. */
@@ -25,16 +25,22 @@ export interface CefrLevelDescriptor {
   summary: string
 }
 
+/** Other side of every story. */
+export const ENGLISH = { code: 'en', name: 'English', dir: 'ltr' } as const
+
+/** Language shown until one is picked. */
+export const DEFAULT_LANGUAGE: LanguageCatalogEntry = {
+  code: 'fr',
+  name: 'French',
+  nativeName: 'Français',
+  monogram: 'Fr',
+  dir: 'ltr',
+  accents: [...'éèêëàâçùûôîïœ'],
+}
+
 /** Languages in display order. Every one has stories at every level. */
-export const SUPPORTED_LANGUAGES: [LanguageCatalogEntry, ...LanguageCatalogEntry[]] = [
-  {
-    code: 'fr',
-    name: 'French',
-    nativeName: 'Français',
-    monogram: 'Fr',
-    dir: 'ltr',
-    accents: [...'éèêëàâçùûôîïœ'],
-  },
+export const SUPPORTED_LANGUAGES: LanguageCatalogEntry[] = [
+  DEFAULT_LANGUAGE,
   {
     code: 'ja',
     name: 'Japanese',

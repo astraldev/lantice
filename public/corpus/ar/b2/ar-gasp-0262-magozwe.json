@@ -37,8 +37,7 @@
         },
         {
           "index": 4,
-          "text": "بعيدا",
-          "trailingPunct": "ً"
+          "text": "بعيدا"
         },
         {
           "index": 5,
@@ -188,8 +187,7 @@
         },
         {
           "index": 40,
-          "text": "نارا",
-          "trailingPunct": "ً"
+          "text": "نارا"
         },
         {
           "index": 41,
@@ -247,7 +245,7 @@
         {
           "index": 54,
           "text": "سنا",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         }
       ]
     },
@@ -408,8 +406,7 @@
         },
         {
           "index": 1,
-          "text": "أيضا",
-          "trailingPunct": "ً"
+          "text": "أيضا"
         },
         {
           "index": 2,
@@ -654,8 +651,7 @@
         },
         {
           "index": 9,
-          "text": "يوميا",
-          "trailingPunct": "ً"
+          "text": "يوميا"
         },
         {
           "index": 10,
@@ -697,12 +693,11 @@
         {
           "index": 19,
           "text": "أحيانا",
-          "trailingPunct": "ً،"
+          "trailingPunct": "،"
         },
         {
           "index": 20,
-          "text": "وأحيانا",
-          "trailingPunct": "ً"
+          "text": "وأحيانا"
         },
         {
           "index": 21,
@@ -1179,7 +1174,7 @@
         {
           "index": 7,
           "text": "طيارا",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         },
         {
           "index": 8,
@@ -1199,8 +1194,7 @@
         },
         {
           "index": 12,
-          "text": "حالما",
-          "trailingPunct": "ً"
+          "text": "حالما"
         },
         {
           "index": 13,
@@ -1213,7 +1207,7 @@
         {
           "index": 15,
           "text": "طيارا",
-          "trailingPunct": "ً،"
+          "trailingPunct": "،"
         },
         {
           "index": 16,
@@ -1281,8 +1275,7 @@
         },
         {
           "index": 2,
-          "text": "باردا",
-          "trailingPunct": "ً"
+          "text": "باردا"
         },
         {
           "index": 3,
@@ -1298,8 +1291,7 @@
         },
         {
           "index": 6,
-          "text": "متسولا",
-          "trailingPunct": "ً"
+          "text": "متسولا"
         },
         {
           "index": 7,
@@ -1334,7 +1326,7 @@
           "index": 14,
           "text": "أهلا",
           "leadingPunct": "\"",
-          "trailingPunct": "ً..."
+          "trailingPunct": "..."
         },
         {
           "index": 15,
@@ -1351,8 +1343,7 @@
         },
         {
           "index": 18,
-          "text": "قريبا",
-          "trailingPunct": "ً"
+          "text": "قريبا"
         },
         {
           "index": 19,
@@ -1389,8 +1380,7 @@
         },
         {
           "index": 27,
-          "text": "شيئا",
-          "trailingPunct": "ً"
+          "text": "شيئا"
         },
         {
           "index": 28,
@@ -1523,7 +1513,7 @@
         {
           "index": 58,
           "text": "بعيدا",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         }
       ]
     },
@@ -1668,12 +1658,12 @@
         {
           "index": 32,
           "text": "جديا",
-          "trailingPunct": "ً،"
+          "trailingPunct": "،"
         },
         {
           "index": 33,
           "text": "صبورا",
-          "trailingPunct": "ً،"
+          "trailingPunct": "،"
         },
         {
           "index": 34,
@@ -1685,13 +1675,11 @@
         },
         {
           "index": 36,
-          "text": "قاسيا",
-          "trailingPunct": "ً"
+          "text": "قاسيا"
         },
         {
           "index": 37,
-          "text": "أبدا",
-          "trailingPunct": "ً"
+          "text": "أبدا"
         },
         {
           "index": 38,
@@ -1808,8 +1796,7 @@
         },
         {
           "index": 4,
-          "text": "جالسا",
-          "trailingPunct": "ً"
+          "text": "جالسا"
         },
         {
           "index": 5,
@@ -1895,7 +1882,7 @@
         {
           "index": 24,
           "text": "طيارا",
-          "trailingPunct": "ً\"."
+          "trailingPunct": "\"."
         },
         {
           "index": 25,
@@ -2049,8 +2036,7 @@
         },
         {
           "index": 19,
-          "text": "يمل",
-          "trailingPunct": "ِ"
+          "text": "يمل"
         },
         {
           "index": 20,
@@ -2112,8 +2098,7 @@
         },
         {
           "index": 34,
-          "text": "أحيانا",
-          "trailingPunct": "ً"
+          "text": "أحيانا"
         },
         {
           "index": 35,
@@ -2194,13 +2179,12 @@
         },
         {
           "index": 7,
-          "text": "قصة",
-          "trailingPunct": "ً"
+          "text": "قصة"
         },
         {
           "index": 8,
           "text": "جديدة",
-          "trailingPunct": "ً."
+          "trailingPunct": "."
         },
         {
           "index": 9,
@@ -2894,8 +2878,7 @@
         },
         {
           "index": 11,
-          "text": "جاهدا",
-          "trailingPunct": "ً"
+          "text": "جاهدا"
         },
         {
           "index": 12,

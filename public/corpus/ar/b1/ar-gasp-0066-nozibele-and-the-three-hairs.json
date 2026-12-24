@@ -11,7 +11,7 @@
     "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
   },
   "dir": "rtl",
-  "wordCount": 321,
+  "wordCount": 322,
   "sentences": [
     {
       "index": 0,
@@ -729,48 +729,53 @@
         },
         {
           "index": 19,
-          "text": "هيا...اطبخي",
-          "leadingPunct": "\""
+          "text": "هيا",
+          "leadingPunct": "\"",
+          "trailingPunct": "..."
         },
         {
           "index": 20,
-          "text": "وإلا"
+          "text": "اطبخي"
         },
         {
           "index": 21,
-          "text": "قمت"
+          "text": "وإلا"
         },
         {
           "index": 22,
+          "text": "قمت"
+        },
+        {
+          "index": 23,
           "text": "بعضك",
           "trailingPunct": "\"."
         },
         {
-          "index": 23,
+          "index": 24,
           "text": "انصاعت"
         },
         {
-          "index": 24,
+          "index": 25,
           "text": "نوزيبال"
         },
         {
-          "index": 25,
+          "index": 26,
           "text": "لأمر"
         },
         {
-          "index": 26,
+          "index": 27,
           "text": "الكلب"
         },
         {
-          "index": 27,
+          "index": 28,
           "text": "وطبخت"
         },
         {
-          "index": 28,
+          "index": 29,
           "text": "له"
         },
         {
-          "index": 29,
+          "index": 30,
           "text": "طعاما",
           "trailingPunct": "."
         }

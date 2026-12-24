@@ -11,7 +11,7 @@
     "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
   },
   "dir": "rtl",
-  "wordCount": 95,
+  "wordCount": 96,
   "sentences": [
     {
       "index": 0,
@@ -94,12 +94,12 @@
         },
         {
           "index": 7,
-          "text": "أجابت"
+          "text": "أجابت",
+          "trailingPunct": " :"
         },
         {
           "index": 8,
-          "text": "سنأكل",
-          "leadingPunct": ":"
+          "text": "سنأكل"
         },
         {
           "index": 9,
@@ -308,12 +308,12 @@
         },
         {
           "index": 2,
-          "text": "الصغير"
+          "text": "الصغير",
+          "trailingPunct": " :"
         },
         {
           "index": 3,
-          "text": "ألن",
-          "leadingPunct": ":"
+          "text": "ألن"
         },
         {
           "index": 4,
@@ -345,18 +345,23 @@
         },
         {
           "index": 3,
-          "text": "فقالت:عليك"
+          "text": "فقالت",
+          "trailingPunct": ":"
         },
         {
           "index": 4,
-          "text": "أن"
+          "text": "عليك"
         },
         {
           "index": 5,
-          "text": "تعتذر"
+          "text": "أن"
         },
         {
           "index": 6,
+          "text": "تعتذر"
+        },
+        {
+          "index": 7,
           "text": "حالا",
           "trailingPunct": "."
         }
@@ -397,12 +402,12 @@
         },
         {
           "index": 1,
-          "text": "رهيم"
+          "text": "رهيم",
+          "trailingPunct": " :"
         },
         {
           "index": 2,
-          "text": "معدتي",
-          "leadingPunct": ":"
+          "text": "معدتي"
         },
         {
           "index": 3,

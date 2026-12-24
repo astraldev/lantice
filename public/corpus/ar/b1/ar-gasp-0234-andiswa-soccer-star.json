@@ -11,7 +11,7 @@
     "attributionUrl": "https://github.com/global-asp/global-asp/tree/master/ar"
   },
   "dir": "rtl",
-  "wordCount": 133,
+  "wordCount": 134,
   "sentences": [
     {
       "index": 0,
@@ -208,14 +208,19 @@
         },
         {
           "index": 8,
-          "text": "للبنات،وكرة"
+          "text": "للبنات",
+          "trailingPunct": "،"
         },
         {
           "index": 9,
-          "text": "القدم"
+          "text": "وكرة"
         },
         {
           "index": 10,
+          "text": "القدم"
+        },
+        {
+          "index": 11,
           "text": "للصبيان"
         }
       ]

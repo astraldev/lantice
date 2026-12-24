@@ -1,9 +1,9 @@
 import { SUPPORTED_LANGUAGES } from '../../shared/data/languages.ts'
 import type { AlignedSentence, Story } from '../../shared/types/corpus.ts'
-import { tokenizeSentence } from './tokenize-sentence.ts'
-import type { VocabGlossEntry } from './tokenize-sentence.ts'
+import type { VocabGlossEntry } from '../../shared/utils/tokenizer/gloss-lookup.ts'
+import { SentenceTokenizer } from '../../shared/utils/tokenizer/sentence-tokenizer.ts'
 
-export interface SentencePair {
+interface SentencePair {
   /** English sentence. */
   sourceText: string
   /** Translation. */
@@ -12,7 +12,7 @@ export interface SentencePair {
   vocab?: VocabGlossEntry[]
 }
 
-export interface BuildStoryOptions extends Omit<Story, 'dir' | 'wordCount' | 'sentences'> {
+interface BuildStoryOptions extends Omit<Story, 'dir' | 'wordCount' | 'sentences'> {
   /** Sentences in reading order. */
   pairs: SentencePair[]
   /** Meanings from anywhere in the story. */
@@ -22,15 +22,11 @@ export interface BuildStoryOptions extends Omit<Story, 'dir' | 'wordCount' | 'se
 /** Split a translated story into typing tokens. Returns `null` when nothing can be typed. */
 export function buildStory(options: BuildStoryOptions): Story | null {
   const { pairs, storyVocab, ...details } = options
+  const tokenizer = new SentenceTokenizer({ language: details.language, vocab: storyVocab })
   const sentences: AlignedSentence[] = []
 
   for (const pair of pairs) {
-    const tokens = tokenizeSentence({
-      text: pair.targetText,
-      language: details.language,
-      sentenceVocab: pair.vocab,
-      storyVocab,
-    })
+    const tokens = tokenizer.tokenize(pair.targetText, pair.vocab)
     if (tokens.length === 0) {
       continue
     }
