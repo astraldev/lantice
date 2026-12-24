@@ -48,7 +48,8 @@ usePageSeo({
           Practice with short stories
         </h1>
         <p class="max-w-[38ch] text-lg leading-relaxed text-(--ink-secondary)">
-          Read each sentence in English, then type it in {{ LANGUAGE_NAMES }}.
+          Pick either {{ LANGUAGE_NAMES }}, then translate stories either
+          <b>to or from English</b>.
         </p>
         <div class="flex flex-wrap items-center gap-2">
           <UiButton data-action="get-started" variant="primary" to="/onboarding"
