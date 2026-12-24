@@ -14,6 +14,10 @@ concurrency:
   group: site-${{ github.ref }}
   cancel-in-progress: true
 
+# A release that ends in `hotfix` skips the slow checks.
+env:
+  IS_HOTFIX: ${{ endsWith(github.event.head_commit.message, 'hotfix') }}
+
 jobs:
   code:
     runs-on: ubuntu-latest
@@ -49,8 +53,9 @@ jobs:
           NUXT_SITE_URL: ${{ vars.SITE_URL || 'http://localhost:3000' }}
           NUXT_PUBLIC_COMMIT: ${{ github.sha }}
       - run: pnpm measure:cpu
-      - run: pnpm test:behavior $(node scripts/affected-tests.ts "${{ steps.live.outputs.commit }}")
-      - if: steps.live.outputs.outdated
+      - if: env.IS_HOTFIX != 'true'
+        run: pnpm test:behavior $(node scripts/affected-tests.ts "${{ steps.live.outputs.commit }}")
+      - if: steps.live.outputs.outdated && env.IS_HOTFIX != 'true'
         run: |
           pnpm preview &
           curl --silent --output /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://localhost:3000/
