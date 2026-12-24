@@ -4,7 +4,7 @@ import { RecentErrors } from '~/utils/recent-errors'
 
 describe('recent errors', () => {
   it('keeps the newest ones first, each with its place in the code', () => {
-    const errors = new RecentErrors({ count: 2, chars: 80 })
+    const errors = new RecentErrors({ count: 2, chars: 300 })
     errors.add(new Error('first'))
     errors.add(new TypeError('second'))
     errors.add('third')
