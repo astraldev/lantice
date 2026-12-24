@@ -89,10 +89,10 @@ pnpm dev
 
 GitHub measures every pull request, and refuses a build that misses one of these limits:
 
-| Command                   | Limit                                                                  |
-| ------------------------- | ---------------------------------------------------------------------- |
-| `pnpm measure:cpu`        | 10 ms of CPU time for each request, the most on Cloudflare's free plan |
-| `pnpm measure:lighthouse` | A Lighthouse score of 85 for each page, in every category              |
+| Command                   | Limit                                                                                         |
+| ------------------------- | --------------------------------------------------------------------------------------------- |
+| `pnpm measure:cpu`        | 10 ms of CPU time for each request, as on Cloudflare's free plan, and 20 ms for the first one |
+| `pnpm measure:lighthouse` | A Lighthouse score of 85 for each page, in every category                                     |
 
 To run them yourself, build the app first:
 

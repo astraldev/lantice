@@ -16,6 +16,8 @@ export default defineConfig({
     provide: {
       /** CPU time that Cloudflare's free plan gives a request. */
       cpuLimitMs: 10,
+      /** The first request also loads code. Cloudflare lets a Worker go over the limit now and then. */
+      cpuFirstLimitMs: 20,
       /** Requests to average. The app allows 60 lookups a minute. */
       cpuRequests: 50,
     },
@@ -27,6 +29,7 @@ export default defineConfig({
 declare module 'vitest' {
   export interface ProvidedContext {
     cpuLimitMs: number
+    cpuFirstLimitMs: number
     cpuRequests: number
   }
 }

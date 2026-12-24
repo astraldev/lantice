@@ -11,6 +11,7 @@ import { formatDictionaryPage } from '../support/dictionary-page'
 const BUILD_CONFIG = '.output/server/wrangler.json'
 
 const limitMs = inject('cpuLimitMs')
+const firstLimitMs = inject('cpuFirstLimitMs')
 const requestCount = inject('cpuRequests')
 
 const dictionary = createServer((message, response) => {
@@ -103,6 +104,6 @@ test.for([
   const averageMs = totalMs / requestCount
 
   await annotate(`first ${firstMs.toFixed(1)} ms, then ${averageMs.toFixed(1)} ms`)
-  expect(firstMs).toBeLessThan(limitMs)
+  expect(firstMs).toBeLessThan(firstLimitMs)
   expect(averageMs).toBeLessThan(limitMs)
 })
