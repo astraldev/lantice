@@ -16,6 +16,6 @@ describe('formatPracticePath', () => {
     })
     const { searchParams } = new URL(path, 'https://app.test')
     expect(searchParams.get('story')).toBe('fr-story')
-    expect(readDirection(Object.fromEntries(searchParams))).toBe('to-english')
+    expect(readDirection(searchParams.get('to') ?? undefined)).toBe('to-english')
   })
 })

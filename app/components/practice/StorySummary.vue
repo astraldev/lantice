@@ -46,6 +46,7 @@ const milestone = computed(() => {
   const count = new Set([...historyStore.finishedKeys, key]).size
   return count === 1 ? 'That’s your first story.' : `That’s ${count} stories now.`
 })
+
 const stats = computed(() => {
   const { activeDurationMs, session, story } = props
   const wordCount = story.wordCount - session.skippedKeys.length
@@ -68,6 +69,7 @@ const stats = computed(() => {
     .map((stat) => ({ ...stat, parts: stat.parts.filter((part) => part.value > 0) }))
     .filter((stat) => stat.parts.length > 0)
 })
+
 const skippedWords = computed(() =>
   props.session.skippedWords.map((item) => ({
     ...item,

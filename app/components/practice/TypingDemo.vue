@@ -14,9 +14,12 @@ const { language, isReady } = storeToRefs(useCourseStore())
 const panelRef = useTemplateRef('panel')
 const canvasRef = useTemplateRef('canvas')
 const { celebrate } = useConfetti(panelRef)
+
 const { state: phrase, next: showNextPhrase } = useCycleList(DEMO_PHRASES)
+
 // The saved language is only known in the browser, so nothing is shown and then replaced.
 const contentClass = computed(() => (isReady.value ? '' : 'invisible'))
+
 const sentence = computed(() => {
   const targetText = phrase.value.translations[language.value.code]
   return {

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, shallowRef } from 'vue'
 
+import { usePageQuery } from '~/composables/usePageQuery'
 import { useCourseStore } from '~/stores/practice/course'
 import { useAccountStore } from '~/stores/profile/account'
 import { formatPracticePath } from '~/utils/practice/route'
@@ -13,7 +14,7 @@ const TITLES = {
   story: 'Which story first?',
 }
 
-const route = useRoute()
+const { isReady: isStepKnown, readQuery } = usePageQuery()
 const router = useRouter()
 const courseStore = useCourseStore()
 const accountStore = useAccountStore()
@@ -25,17 +26,22 @@ const storyId = ref('')
 const isSaving = shallowRef(false)
 
 const stepIndex = computed(() => {
-  const requested = Number(route.query.step) || 1
+  const requested = Number(readQuery('step')) || 1
   return Math.min(Math.max(requested, 1), STEPS.length) - 1
 })
 const step = computed(() => STEPS[stepIndex.value] ?? 'details')
 const isLastStep = computed(() => stepIndex.value === STEPS.length - 1)
+
 const progressLabel = computed(() => `Step ${stepIndex.value + 1} of ${STEPS.length}`)
 const title = computed(() => TITLES[step.value])
+
 // Saved choices are only known in the browser, so they are not shown and then replaced.
 const stepClass = computed(() =>
   courseStore.isReady || step.value === 'details' ? 'animate-appear' : 'invisible',
 )
+// The address says which step is open, and the static page is built without it.
+const formClass = computed(() => (isStepKnown.value ? '' : 'invisible'))
+
 const hasAccents = computed(() => courseStore.language.accents.length > 0)
 const continueLabel = computed(() => (isLastStep.value ? 'Start reading' : 'Continue'))
 
@@ -94,7 +100,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <form class="flex flex-col gap-8" @submit.prevent="submitStep">
+  <form class="flex flex-col gap-8" :class="formClass" @submit.prevent="submitStep">
     <SitePageHeader :title="title" />
 
     <div class="flex items-center gap-4">

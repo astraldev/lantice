@@ -33,7 +33,7 @@ export function formatPracticePath(options: PracticePathOptions): string {
   return query.size > 0 ? `${path}?${query}` : path
 }
 
-/** Read the direction from the query of a practice route. */
-export function readDirection(query: Record<string, unknown>): StoryDirection {
-  return query.to === ENGLISH.code ? 'to-english' : 'from-english'
+/** Read the direction from the `to` query of a practice route. */
+export function readDirection(to: string | undefined): StoryDirection {
+  return to === ENGLISH.code ? 'to-english' : 'from-english'
 }

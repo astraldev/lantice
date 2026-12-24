@@ -43,10 +43,15 @@ export const useAccountStore = defineStore('account', () => {
   const accountId = computed(() => account.value?.id ?? null)
   const preferences = computed(() => account.value?.preferences ?? DEFAULT_PREFERENCES)
 
+  /** Saved data waits for this, so it never changes a page that is still matching the server's HTML. */
+  const pageReady = new Promise<void>((resolve) => {
+    onNuxtReady(resolve)
+  })
   let hydration: Promise<void> | undefined
   let creation: Promise<LocalAccount> | undefined
 
   async function readStoredAccount() {
+    await pageReady
     try {
       const accounts = await practiceDb.list('accounts')
       account.value = accounts[0] ?? null

@@ -52,9 +52,7 @@ test('a wrong letter is not accepted, and an unaccented one is', async ({ app })
 test('a skipped word lowers accuracy and is kept in the profile with its meaning', async ({
   app,
 }) => {
-  await app.page.route('**/api/dictionary/**', (route) =>
-    route.fulfill({ json: { word: '', entries: [], sourceUrl: '' } }),
-  )
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ json: [] }))
   const story = await app.startStory('fr', 'A0')
   const words = listAllWords(story)
   const skipped = words[0] ?? ''
@@ -135,9 +133,7 @@ test('the skip button moves on to the next word', async ({ app }) => {
 })
 
 test('a finished word opens its meaning without losing the place', async ({ app }) => {
-  await app.page.route('**/api/dictionary/**', (route) =>
-    route.fulfill({ json: { word: '', entries: [], sourceUrl: '' } }),
-  )
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ json: [] }))
   const story = await app.startStory('fr', 'A0')
   await app.typeWords(listWords(story, 0).slice(0, 1))
 

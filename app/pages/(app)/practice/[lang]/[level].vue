@@ -4,6 +4,7 @@ import { CEFR_LEVELS, ENGLISH } from '~~/shared/data/languages'
 
 import { useStory } from '~/composables/useCorpus'
 import { useDictionary } from '~/composables/useDictionary'
+import { usePageQuery } from '~/composables/usePageQuery'
 import { usePracticeRun } from '~/composables/usePracticeRun'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useAccountStore } from '~/stores/profile/account'
@@ -25,6 +26,8 @@ definePageMeta({
 })
 
 const route = useRoute()
+const { readQuery } = usePageQuery()
+
 const accountStore = useAccountStore()
 const historyStore = usePracticeHistoryStore()
 const dictionary = useDictionary()
@@ -33,13 +36,16 @@ const language = computed(() => findSupportedLanguage(String(route.params.lang))
 const level = computed(
   () => findCefrLevel(String(route.params.level)) ?? CEFR_LEVELS[0]?.code ?? 'A1',
 )
-const direction = computed(() => readDirection(route.query))
+
+const direction = computed(() => readDirection(readQuery('to')))
+
 const { stories, details, story, hasFailed } = useStory({
   language: () => String(route.params.lang),
   level,
   direction,
-  storyId: () => (typeof route.query.story === 'string' ? route.query.story : undefined),
+  storyId: () => readQuery('story'),
 })
+
 const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun(story)
 
 const canvasRef = useTemplateRef('canvas')
@@ -48,14 +54,17 @@ const languageName = computed(() => language.value?.name ?? '')
 const typedName = computed(() =>
   direction.value === 'to-english' ? ENGLISH.name : languageName.value,
 )
+
 const accents = computed(() =>
   direction.value === 'to-english' ? [] : (language.value?.accents ?? []),
 )
 const showsAccentBar = computed(
   () => accountStore.preferences.strictAccents && accents.value.length > 0,
 )
+
 const storyTitle = computed(() => details.value?.title ?? '')
 const levelLabel = computed(() => `${languageName.value} ${level.value}`)
+
 const sentenceCount = computed(() => story.value?.sentences.length ?? 0)
 const sentenceLabel = computed(() =>
   sentenceCount.value > 0 ? `${session.sentenceIndex + 1} / ${sentenceCount.value}` : '',
@@ -66,7 +75,9 @@ const progressPercent = computed(() => {
   }
   return (session.sentenceIndex / Math.max(sentenceCount.value, 1)) * 100
 })
+
 const canPause = computed(() => story.value !== null && !session.isCompleted)
+
 const nextStoryPath = computed(() => {
   const position = stories.value.findIndex((item) => item.id === details.value?.id)
   const next = stories.value[position + 1]
@@ -79,6 +90,7 @@ const nextStoryPath = computed(() => {
       })
     : ''
 })
+
 const isLevelFinished = computed(() =>
   stories.value.every(
     (item) =>

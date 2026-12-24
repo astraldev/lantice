@@ -29,8 +29,10 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   const wordIndex = ref(0)
   const currentInput = ref('')
   const skippedKeys = ref<string[]>([])
+
   const correctChars = ref(0)
   const totalTypedChars = ref(0)
+
   const isCompleted = shallowRef(false)
   const typoFlash = useTimeoutFn(() => {}, TYPO_FLASH_DURATION_MS, { immediate: false })
 

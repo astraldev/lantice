@@ -16,13 +16,16 @@ const STORY_PREVIEW_COUNT = 6
 const courseStore = useCourseStore()
 const historyStore = usePracticeHistoryStore()
 const wordsStore = useSkippedWordsStore()
+
 const { sessions, finishedKeys } = storeToRefs(historyStore)
 const { words } = storeToRefs(wordsStore)
 
 const showsAllWords = shallowRef(false)
 
 const isReady = computed(() => historyStore.isReady && wordsStore.isReady)
+
 const recentSessions = computed(() => sessions.value.slice(0, STORY_PREVIEW_COUNT))
+
 const stats = computed(() => {
   const totalTypedChars = sumOf((item) => item.totalTypedChars ?? 0)
   const correctChars = sumOf((item) => item.correctChars ?? 0)
@@ -40,6 +43,7 @@ const stats = computed(() => {
     { id: 'accuracy', label: 'Accuracy', parts: [{ value: accuracy, suffix: '%' }] },
   ]
 })
+
 const continuePath = computed(() => {
   const latest = sessions.value.find((item) => item.language === courseStore.language.code)
   if (!latest || latest.completed) {
@@ -47,6 +51,7 @@ const continuePath = computed(() => {
   }
   return formatPracticePath(latest)
 })
+
 const visibleWords = computed(() =>
   showsAllWords.value ? words.value : words.value.slice(0, WORD_PREVIEW_COUNT),
 )

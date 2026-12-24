@@ -1,7 +1,8 @@
 import { useFuse } from '@vueuse/integrations/useFuse'
-import { computed, ref, watch } from 'vue'
+import { computed, ref, shallowRef } from 'vue'
 
 import { useWordIndex } from '~/composables/useCorpus'
+import { usePageQuery } from '~/composables/usePageQuery'
 import { useCourseStore } from '~/stores/practice/course'
 import { findSupportedLanguage } from '~/utils/practice/route'
 
@@ -15,28 +16,33 @@ const wordCollator = new Intl.Collator(undefined, { sensitivity: 'base' })
 
 /** Browse the story words of a language by letter or search, and pick one to read about. */
 export function useWordBrowser() {
-  const route = useRoute()
+  const { readQuery } = usePageQuery()
   const courseStore = useCourseStore()
 
   // A link to a word opens its own language, until another one is picked here.
-  const linkedLanguage = ref(findSupportedLanguage(readQuery('lang'))?.code)
+  const followsLink = shallowRef(true)
+  const linkedLanguage = computed(() =>
+    followsLink.value ? findSupportedLanguage(readQuery('lang') ?? '')?.code : undefined,
+  )
   const language = computed({
     get: () => linkedLanguage.value ?? courseStore.language.code,
     set(code) {
-      linkedLanguage.value = undefined
+      followsLink.value = false
       courseStore.course.language = code
+      pickLetter('')
+      pickWord('')
     },
   })
+
   const pickedLetter = ref('')
-  const pickedWord = ref(readQuery('word'))
-  const search = ref('')
+  const pickedWord = ref<string>()
+  const openedWord = computed(() => pickedWord.value ?? readQuery('word') ?? '')
 
   const { data: index, status } = useWordIndex(language)
 
   const direction = computed(() => findSupportedLanguage(language.value)?.dir ?? 'ltr')
-  const isLanguageKnown = computed(
-    () => courseStore.isReady || linkedLanguage.value !== undefined,
-  )
+
+  const isLanguageKnown = computed(() => courseStore.isReady)
   const isLoading = computed(
     () => !courseStore.isReady || status.value === 'idle' || status.value === 'pending',
   )
@@ -44,24 +50,27 @@ export function useWordBrowser() {
 
   const pickedEntry = computed(() => {
     const { words } = index.value
-    const lowercase = pickedWord.value.toLocaleLowerCase(language.value)
+    const lowercase = openedWord.value.toLocaleLowerCase(language.value)
     return (
-      words.find((entry) => entry.word === pickedWord.value) ??
+      words.find((entry) => entry.word === openedWord.value) ??
       words.find((entry) => entry.word.toLocaleLowerCase(language.value) === lowercase)
     )
   })
-  const shownWord = computed(() => pickedEntry.value?.word ?? pickedWord.value)
+
+  const shownWord = computed(() => pickedEntry.value?.word ?? openedWord.value)
   const examples = computed(() =>
     (pickedEntry.value?.examples ?? []).flatMap(
       (position) => index.value.sentences[position] ?? [],
     ),
   )
 
+  const search = ref('')
   const query = computed(() => search.value.trim())
   const { results } = useFuse(query, () => index.value.words, {
     fuseOptions: { keys: ['word'], threshold: FUZZINESS, ignoreDiacritics: true },
     resultLimit: MAX_MATCHES,
   })
+
   /** Story word that was searched for, when there is one. */
   const exactMatch = computed(
     () =>
@@ -69,6 +78,7 @@ export function useWordBrowser() {
         ?.item.word,
   )
   const canLookUpSearch = computed(() => query.value !== '' && !exactMatch.value)
+
   const letters = computed(() => [...new Set(index.value.words.map((entry) => entry.letter))])
   /** Empty while a search decides which words are listed. */
   const activeLetter = computed(() => {
@@ -80,17 +90,13 @@ export function useWordBrowser() {
     }
     return pickedEntry.value?.letter ?? letters.value[0] ?? ''
   })
+
   const words = computed(() => {
     const entries = query.value
       ? results.value.map((result) => result.item)
       : index.value.words.filter((entry) => entry.letter === activeLetter.value)
     return entries.map((entry) => entry.word)
   })
-
-  function readQuery(name: string) {
-    const value = route.query[name]
-    return typeof value === 'string' ? value : ''
-  }
 
   function pickLetter(letter: string) {
     pickedLetter.value = letter
@@ -107,11 +113,6 @@ export function useWordBrowser() {
       pickWord(exactMatch.value ?? query.value)
     }
   }
-
-  watch(language, () => {
-    pickLetter('')
-    pickWord('')
-  })
 
   return {
     language,

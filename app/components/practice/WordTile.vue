@@ -62,15 +62,19 @@ const props = withDefaults(defineProps<WordTileProps>(), {
 
 const isActive = computed(() => props.state === 'active')
 const isDone = computed(() => props.state === 'completed' || props.state === 'skipped')
+
 const tag = computed(() => (isDone.value ? 'button' : 'span'))
 const tileClass = computed(() => tileVariants({ state: props.state, typo: props.hasTypo }))
+
 const shownText = computed(() =>
   isDone.value ? props.token.text : props.typedText + props.composingText,
 )
 const trailingPunct = computed(() => (isDone.value ? props.token.trailingPunct : ''))
+
 const lettersLeft = computed(() => props.token.text.length - props.typedText.length)
 const showsSlot = computed(() => props.showWordSlots && !isDone.value && lettersLeft.value > 0)
 const showsSpaceHint = computed(() => isActive.value && lettersLeft.value === 0)
+
 const slotClass = computed(() => [
   slotVariants({ active: isActive.value }),
   SLOT_SIZES.find((size) => lettersLeft.value <= size.maxLength)?.class,
