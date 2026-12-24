@@ -63,11 +63,11 @@ test('search forgives a spelling mistake and still offers the word as typed', as
 }) => {
   await app.open('/dictionary?lang=fr')
 
-  await app.action('search-word').fill('echaper')
-  await expect(app.action('pick-word', 'échapper')).toBeVisible()
+  await app.action('search-word').fill('emerveilement')
+  await expect(app.action('pick-word', 'émerveillement')).toBeVisible()
   await app.action('look-up-anyway').click()
 
-  await expect(app.view('meaning')).toContainText('meaning of echaper')
+  await expect(app.view('meaning')).toContainText('meaning of emerveilement')
 })
 
 test('picking another language lists its words', async ({ app }) => {
