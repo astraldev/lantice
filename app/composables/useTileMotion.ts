@@ -87,17 +87,14 @@ export function useTileMotion(options: TileMotionOptions) {
     enterTiles()
   }
 
-  function leaveTiles() {
-    return new Promise<void>((resolve) => {
-      animate(options.tiles.value?.children ?? [], {
-        opacity: 0,
-        y: tileExit.drop,
-        duration: tileExit.durationMs,
-        delay: stagger([0, tileExit.spreadMs], { from: 'last' }),
-        endDelay: tileExit.restMs,
-        ease: 'in(2)',
-        onComplete: () => resolve(),
-      })
+  async function leaveTiles() {
+    await animate(options.tiles.value?.children ?? [], {
+      opacity: 0,
+      y: tileExit.drop,
+      duration: tileExit.durationMs,
+      delay: stagger([0, tileExit.spreadMs], { from: 'last' }),
+      endDelay: tileExit.restMs,
+      ease: 'in(2)',
     })
   }
 
