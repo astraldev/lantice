@@ -45,7 +45,7 @@ function handleSelect(id: string) {
       >
         <span class="flex h-full flex-col gap-1">
           <bdi class="text-lg font-medium" :lang="item.language">{{ item.title }}</bdi>
-          <span class="text-(--ink-secondary)">{{ item.summary }}</span>
+          <span class="text-(--ink-secondary) italic">{{ item.summary }}</span>
           <span class="mt-auto pt-2 text-(--ink-secondary)">
             {{ item.sentenceCount }} sentences
           </span>

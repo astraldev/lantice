@@ -55,16 +55,18 @@ const progressText = computed(() => {
       has-backdrop
       figure-class="-mt-8 -mb-4 max-w-96 max-md:hidden"
     />
-    <h2
-      class="text-2xl font-semibold tracking-tight text-balance sm:text-3xl"
-      :lang="story.language"
-      :dir="story.dir"
-    >
-      {{ story.title }}
-    </h2>
-    <p v-if="isFromEnglish" class="leading-relaxed text-(--ink-secondary)">
-      {{ story.summary }}
-    </p>
+    <div class="flex flex-col gap-1">
+      <h2
+        class="text-2xl font-semibold tracking-tight text-balance sm:text-3xl"
+        :lang="story.language"
+        :dir="story.dir"
+      >
+        {{ story.title }}
+      </h2>
+      <p v-if="isFromEnglish" class="leading-relaxed text-(--ink-secondary) italic">
+        {{ story.summary }}
+      </p>
+    </div>
     <p>{{ progressText }}</p>
     <UiButton data-action="open-story" variant="primary" :to="path" button-class="w-full">{{
       actionLabel
