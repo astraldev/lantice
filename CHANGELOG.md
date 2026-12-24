@@ -1,5 +1,49 @@
 # Changelog
 
+## 1.2.3 (24 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/bd9f008...4c384dc)
+
+### Features
+
+- **practice:** Move on without a space on touch screens ([9be1013](https://github.com/astraldev/lantice/commit/9be1013))
+  - On touch screens a finished word moves on at its last letter. A word that could still grow into a longer answer waits and shows a Space hint.
+  - On desktop the tools have no background, with the report button on the right.
+  - The picked kind of problem in a report stands out and has a check mark.
+  - Continue reading on the profile opens the chosen level, not the latest story.
+- **practice:** Fold words only when they do not fit, and calm the end of a sentence ([dc8e573](https://github.com/astraldev/lantice/commit/dc8e573))
+  - Skip on the last word of a sentence shows the word, and the button becomes Next.
+  - "See previous" and the count of later words show only when a sentence does not fit the screen.
+  - Finished words go out first, and the next ones come in after a short rest.
+  - A sentence or story with at least 60% of its words typed gets a little confetti.
+  - Leaving the tab no longer opens the pause dialog over another dialog.
+- **ui:** Bring pages and onboarding steps in on one timeline ([4c384dc](https://github.com/astraldev/lantice/commit/4c384dc))
+  - Picking a level goes to the next onboarding step.
+  - Cards change color when pressed and keep their size.
+
+### Fixes
+
+- **corpus:** Rebuild the stories with whole quotes ([4703b78](https://github.com/astraldev/lantice/commit/4703b78))
+  - Six Arabic lines and two titles no longer start with an exclamation mark.
+- **corpus:** Leave out stories with poor translations ([fa866f1](https://github.com/astraldev/lantice/commit/fa866f1))
+  - Removed 69 stories with wrong, missing or loose sentences, most of them Arabic and Japanese.
+
+### Refactors
+
+- **corpus:** Read the story sources from a manifest ([5d45f9f](https://github.com/astraldev/lantice/commit/5d45f9f))
+
+### Documentation
+
+- Describe screenshots and films with Playwright's command line ([05388d5](https://github.com/astraldev/lantice/commit/05388d5))
+
+### Tests
+
+- **dictionary:** Search for a word that is still in a story ([2f81b11](https://github.com/astraldev/lantice/commit/2f81b11))
+
+### Chores
+
+- **types:** Check the scripts with Node types ([32f5ad5](https://github.com/astraldev/lantice/commit/32f5ad5))
+
 ## 1.2.2 (24 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/c644e89...9b23469)
