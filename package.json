@@ -20,6 +20,7 @@
     "typecheck": "nuxt typecheck",
     "lint": "oxlint && oxfmt --check .",
     "lint:fix": "oxlint --fix && oxfmt --write .",
+    "changelog": "pnpm dlx changelogen@0.6.2",
     "clean": "nuxt cleanup"
   },
   "dependencies": {
@@ -79,5 +80,38 @@
     "werift": "^0.29.4",
     "wrangler": "^4.177.0"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.18.0",
+  "changelog": {
+    "noAuthors": true,
+    "types": {
+      "feat": {
+        "title": "Features"
+      },
+      "perf": {
+        "title": "Performance"
+      },
+      "fix": {
+        "title": "Fixes"
+      },
+      "refactor": {
+        "title": "Refactors"
+      },
+      "docs": {
+        "title": "Documentation"
+      },
+      "build": false,
+      "types": false,
+      "chore": false,
+      "examples": false,
+      "test": {
+        "title": "Tests"
+      },
+      "style": {
+        "title": "Styles"
+      },
+      "ci": {
+        "title": "CI"
+      }
+    }
+  }
 }
