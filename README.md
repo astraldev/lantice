@@ -1,4 +1,4 @@
-# Practice Language
+# Lantice
 
 Practice a language by translating short stories, one word at a time.
 
@@ -32,13 +32,23 @@ connect them, and they copy your progress directly to each other.
 | Word lookups   | [Free Dictionary API][dictionary] |                           |
 | Illustrations  | [Open Doodles][doodles]           | CC0 1.0                   |
 | Icons and logo | [Lucide][lucide]                  | ISC                       |
-| Logo           | [Heroicons][heroicons]            | MIT                       |
 | Font           | [Geom][geom]                      |                           |
 
 The CC BY-NC stories do not allow commercial use, so you cannot sell them or charge for access to
 them.
 
 Made by [@astraldev](https://github.com/astraldev).
+
+## License
+
+The code is under the [Apache License 2.0](LICENSE), so you can read it, change it and use it in a
+project of your own.
+
+The license does not cover the Lantice name, its logo or its visual design, which includes the
+layout, the colors and the way the illustrations are drawn here. If you publish something made from
+this code, give it its own name, logo and design.
+
+The work listed under [Credits](#credits) keeps its own licenses.
 
 ## Contributing
 
@@ -133,7 +143,6 @@ node scripts/corpus.ts
 [dictionary]: https://freedictionaryapi.com
 [doodles]: https://www.opendoodles.com
 [geom]: https://fonts.google.com/specimen/Geom
-[heroicons]: https://github.com/tailwindlabs/heroicons
 [lucide]: https://github.com/lucide-icons/lucide
 [melolingua]: https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories
 [storybooks]: https://github.com/global-asp/global-asp

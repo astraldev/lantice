@@ -6,7 +6,7 @@ updated: December 2026
 
 ## Non-commercial use
 
-Practice Language is an independent, non-commercial educational project maintained by [@astraldev](https://github.com/astraldev) for personal language study.
+Lantice is an independent, non-commercial educational project maintained by [@astraldev](https://github.com/astraldev) for personal language study.
 
 Because several bundled story datasets are licensed strictly for non-commercial use, you may not resell, paywall, or redistribute this site or its bundled corpus for commercial purposes.
 
@@ -24,17 +24,17 @@ We may rate-limit or close abusive connections to keep the service reliable for 
 
 ## Open content and attributions
 
-Each third-party resource retains its own license and attribution requirements.
+The app's own code is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). That license does not cover the Lantice name, logo, or visual design, so a project made from the code needs its own. Each third-party resource retains its own license and attribution requirements.
 
 - **Stories** come from the [MeloLingua dataset](https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories), licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), and from [Global Storybooks](https://github.com/global-asp/global-asp), an African Storybook project licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) or [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), depending on the story.
 - **Illustrations** are adapted from [Open Doodles](https://www.opendoodles.com) by Pablo Stanley, under the [CC0 1.0 Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
 - **Icons** are provided by [Lucide](https://github.com/lucide-icons/lucide) under the [ISC License](https://github.com/lucide-icons/lucide/blob/main/LICENSE).
-- **The logo** is adapted from Lucide's book icon and from the pencil icon in [Heroicons](https://github.com/tailwindlabs/heroicons), which is under the [MIT License](https://github.com/tailwindlabs/heroicons/blob/master/LICENSE).
+- **The logo** is adapted from Lucide's book icon, under the same license.
 - **Dictionary meanings** come from [Wiktionary](https://en.wiktionary.org), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Disclaimer and liability
 
-Practice Language is provided "as is" and "as available" without warranties of any kind, whether express or implied. Story translations, word glosses, and CEFR level classifications come from open datasets and may contain errors or regional variations.
+Lantice is provided "as is" and "as available" without warranties of any kind, whether express or implied. Story translations, word glosses, and CEFR level classifications come from open datasets and may contain errors or regional variations.
 
 To the fullest extent permitted by law, the project author is not liable for lost local data, service interruptions, or indirect damages arising from your use of the application.
 

@@ -1,9 +1,7 @@
-# Practice Language
+# Lantice
 
 A Nuxt 4 app where people translate short stories word by word. It is for practice, not
 teaching: say "practice" in copy, not "learn".
-
-`spec.md` is partly out of date. The code wins.
 
 ## Rules the code does not show
 

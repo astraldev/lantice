@@ -1,6 +1,7 @@
 {
-  "name": "language-practice",
+  "name": "lantice",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "build": "nuxt build",
