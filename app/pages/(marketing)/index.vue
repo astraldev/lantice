@@ -7,22 +7,24 @@ const LANGUAGE_NAMES = new Intl.ListFormat('en-GB', { type: 'disjunction' }).for
   SUPPORTED_LANGUAGES.map((entry) => entry.name),
 )
 
-const STEPS = [
+const FEATURES = [
   {
     icon: 'lucide:book-open',
-    title: 'Read a sentence',
-    detail: 'Short stories, from beginner to upper intermediate.',
+    title: 'Practice at your level',
+    detail:
+      'The easiest stories use a beginner’s first words in very short sentences. The hardest stories are longer and use idioms.',
   },
   {
-    icon: 'lucide:keyboard',
-    title: 'Type it in the new language',
-    detail: 'One word at a time, with the length of each word as a hint.',
+    icon: 'lucide:lightbulb',
+    title: 'Help while typing',
+    detail:
+      'When you are stuck on a word, the app can fill in its next letter, and you type the rest.',
   },
   {
     icon: 'lucide:bookmark',
-    title: 'Skip what you don’t know',
+    title: 'Look up skipped words',
     detail:
-      'Your skipped words are saved, so you can practice them later. You do not need an account.',
+      'When you skip a word in a story, it is saved on your profile. Open it there to see what it means.',
   },
 ]
 
@@ -30,7 +32,7 @@ useHead({ titleTemplate: '%s' })
 usePageSeo({
   title: 'Lantice: language practice',
   imageTitle: 'Language practice',
-  description: 'Read a story in English and retype it in a new language, one word at a time.',
+  description: 'Practice a language by translating short stories, one word at a time.',
 })
 </script>
 
@@ -43,10 +45,10 @@ usePageSeo({
         <h1
           class="text-4xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-5xl sm:leading-[1.08] lg:text-6xl"
         >
-          Rewrite a story in a new language
+          Practice with short stories
         </h1>
         <p class="max-w-[38ch] text-lg leading-relaxed text-(--ink-secondary)">
-          Read it in English. Type it in {{ LANGUAGE_NAMES }}.
+          Read each sentence in English, then type it in {{ LANGUAGE_NAMES }}.
         </p>
         <div class="flex flex-wrap items-center gap-2">
           <UiButton data-action="get-started" variant="primary" to="/onboarding"
@@ -67,12 +69,16 @@ usePageSeo({
       </div>
     </section>
 
-    <ol data-stagger aria-label="How it works" class="grid gap-8 max-sm:px-2.5 sm:grid-cols-3">
-      <li v-for="step in STEPS" :key="step.title" class="flex flex-col gap-2">
-        <Icon :name="step.icon" class="size-7 text-(--accent)" aria-hidden="true" />
-        <h2 class="text-xl font-semibold tracking-tight">{{ step.title }}</h2>
-        <p class="leading-relaxed text-(--ink-secondary)">{{ step.detail }}</p>
+    <ul
+      data-stagger
+      aria-label="About the stories"
+      class="grid gap-8 max-sm:px-2.5 sm:grid-cols-3"
+    >
+      <li v-for="feature in FEATURES" :key="feature.title" class="flex flex-col gap-2">
+        <Icon :name="feature.icon" class="size-7 text-(--accent)" aria-hidden="true" />
+        <h2 class="text-xl font-semibold tracking-tight">{{ feature.title }}</h2>
+        <p class="leading-relaxed text-(--ink-secondary)">{{ feature.detail }}</p>
       </li>
-    </ol>
+    </ul>
   </div>
 </template>
