@@ -125,7 +125,7 @@ export interface CorpusManifest {
 }
 
 /** Story sentence shown as a usage example. */
-interface WordExample {
+export interface WordExample {
   /** Sentence in the target language. */
   target: string
   /** English sentence. */
