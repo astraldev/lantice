@@ -32,6 +32,7 @@ async function readProfile(owner: LocalAccount): Promise<ProfileSnapshot> {
 
 /** Profile and preferences saved in this browser. */
 export const useAccountStore = defineStore('account', () => {
+  const nuxtApp = useNuxtApp()
   const courseStore = useCourseStore()
   const account = ref<LocalAccount | null>(null)
   const isHydrated = shallowRef(false)
@@ -43,9 +44,16 @@ export const useAccountStore = defineStore('account', () => {
   const accountId = computed(() => account.value?.id ?? null)
   const preferences = computed(() => account.value?.preferences ?? DEFAULT_PREFERENCES)
 
-  /** Saved data waits for this, so it never changes a page that Vue is still hydrating. */
+  /**
+   * Saved data waits for this, so it never changes a page that Vue is still hydrating.
+   * `onNuxtReady` also waits for an idle browser, which the loading screen can keep busy.
+   */
   const pageReady = new Promise<void>((resolve) => {
-    onNuxtReady(resolve)
+    if (nuxtApp.isHydrating) {
+      nuxtApp.hooks.hookOnce('app:suspense:resolve', () => resolve())
+    } else {
+      resolve()
+    }
   })
   let hydration: Promise<void> | undefined
   let creation: Promise<LocalAccount> | undefined

@@ -44,7 +44,7 @@ export class App {
     return this.page.locator(`[data-view="word"][data-state="${state}"]`)
   }
 
-  /** Open a page and wait until it reacts to clicks. */
+  /** Open a page and wait until a person can use it. */
   async open(path: string) {
     await this.page.goto(path)
     await this.waitUntilReady()
@@ -54,6 +54,7 @@ export class App {
     await this.page.waitForFunction(
       () => 'useNuxtApp' in window && !window.useNuxtApp?.().isHydrating,
     )
+    await expect(this.view('loading-screen')).toHaveCount(0)
   }
 
   /** Stories of a level, easiest first. */

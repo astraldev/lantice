@@ -27,6 +27,16 @@ test('every page opens without an error', async ({ app }) => {
   expect(errors).toEqual([])
 })
 
+test('a page opens even when the browser is never idle', async ({ app }) => {
+  await app.page.addInitScript(() => {
+    window.requestIdleCallback = () => 0
+  })
+
+  await app.open('/settings')
+
+  await expect(app.action('type-name')).toBeVisible()
+})
+
 test('the menu on a phone opens a page and closes', async ({ app }) => {
   await app.page.setViewportSize({ width: 390, height: 844 })
   await app.open('/')

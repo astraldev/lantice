@@ -37,6 +37,7 @@ test('keeping the profile leaves everything as it was', async ({ app }) => {
   await app.open('/settings')
   await app.action('type-name').fill('Ada')
   await app.action('save-details').click()
+  await expect(app.action('save-details')).toBeDisabled()
 
   await app.action('delete-profile').click()
   await app.action('keep-profile').click()
