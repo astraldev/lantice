@@ -1,0 +1,60 @@
+---
+name: story-corpus
+description: How stories are generated and how to add stories, a source or a language. Use when changing scripts/corpus.ts or scripts/corpus, the tokenizer, shared/data/languages.ts, story levels or word lists, or anything under public/corpus.
+---
+
+# Story corpus
+
+`public/corpus/` is generated. The script deletes the folder and writes it again, so hand edits
+are lost. Change the script or the tokenizer, then regenerate.
+
+```sh
+node scripts/corpus.ts
+```
+
+It downloads MeloLingua from Hugging Face and the Global Storybooks repositories from GitHub.
+Ask before running anything that downloads. `--out <folder>` writes elsewhere, which is useful
+to compare before replacing the real folder.
+
+## Layout
+
+- `manifest.json`: languages, counts and credits. Served by `server/api/corpus.get.ts`.
+- `<lang>/<level>/index.json` and one JSON file per story, easiest first.
+- `<lang>/words.json`: the dictionary's word list.
+
+Levels are `A0` to `B2`. MeloLingua states its level. Global Storybooks levels come from
+English length (`classifyLevel` in `scripts/corpus/global-storybooks.ts`).
+
+## Add stories or a source
+
+Only openly licensed text (CC BY, CC BY-NC, CC0). The parsers reject other licenses. Keep
+attribution on each story and in the manifest, and update `content/legal/terms.md` for a new
+source. A new source gets its own parser in `scripts/corpus/` that returns stories through
+`buildStory`.
+
+## Add a language
+
+1. `shared/types/corpus.ts`: add the code to `LanguageCode`.
+2. `shared/data/languages.ts`: add to `SUPPORTED_LANGUAGES` (name, direction, accents).
+3. `shared/data/demo-phrases.ts`: translate every phrase. The type requires it.
+4. `scripts/corpus.ts`: add to `STORYBOOK_FOLDERS` if it comes from Global Storybooks.
+5. `shared/utils/tokenizer/language-rules.ts`: only what `Intl.Segmenter` does not know.
+6. `scripts/corpus/word-index.ts`: letter grouping for a new script or alphabet.
+7. `server/providers/free-dictionary.ts`: `LANGUAGE_CODES`, if the service uses another code.
+8. Regenerate, and check that every level has stories.
+
+## Tokenizer
+
+`shared/utils/tokenizer/` splits sentences into the words people type. `Intl.Segmenter` finds
+words, and `language-rules.ts` adds the exceptions:
+
+```ts
+de: {
+  ...DEFAULT_RULES,
+  stopWords: new Set('der die das den dem des ein eine'.split(' ')),
+},
+```
+
+Add a case to `tests/unit/sentence-tokenizer.test.ts` for every rule. Tokens are stored in the
+story files, so a tokenizer change needs a regeneration. Check the result across the whole
+corpus, not only the sentence you were fixing.

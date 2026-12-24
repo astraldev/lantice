@@ -23,5 +23,8 @@ export default defineConfig({
     'node_modules',
     'pnpm-lock.yaml',
     'public/corpus',
+    '.claude/skills/code-writing',
+    '.claude/skills/writing',
+    'skills-lock.json',
   ],
 })
