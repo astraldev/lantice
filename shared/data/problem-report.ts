@@ -17,11 +17,18 @@ export const PROBLEM_REPORT_LIMITS = {
   errorChars: 300,
   /** Longest request body the server reads. */
   bodyBytes: 6144,
+  /** Highest sentence or word position, past any story. */
+  position: 10_000,
 }
 
 const DIRECTIONS: StoryDirection[] = ['from-english', 'to-english']
 const text = (maxChars: number) => v.pipe(v.string(), v.maxLength(maxChars))
-const position = v.pipe(v.number(), v.integer(), v.minValue(0))
+const position = v.pipe(
+  v.number(),
+  v.integer(),
+  v.minValue(0),
+  v.maxValue(PROBLEM_REPORT_LIMITS.position),
+)
 
 /** A problem with one sentence of a story. It holds nothing about the person who sent it. */
 export const ProblemReport = v.object({
