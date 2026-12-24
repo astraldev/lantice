@@ -93,21 +93,21 @@ export const CEFR_LEVELS: CefrLevelDescriptor[] = [
   {
     code: 'A1',
     label: 'Beginner',
-    summary: 'Short everyday sentences and core vocabulary.',
+    summary: 'Short sentences with everyday words.',
   },
   {
     code: 'A2',
     label: 'Elementary',
-    summary: 'Routine stories and simple past or future phrasing.',
+    summary: 'Stories about daily life, with simple past and future.',
   },
   {
     code: 'B1',
     label: 'Intermediate',
-    summary: 'Connected narratives on familiar topics.',
+    summary: 'Longer stories about familiar topics.',
   },
   {
     code: 'B2',
     label: 'Upper intermediate',
-    summary: 'Longer stories with nuanced phrasing and idioms.',
+    summary: 'The longest stories, with idioms.',
   },
 ]

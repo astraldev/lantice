@@ -24,7 +24,7 @@ export default defineNuxtConfig({
     /** `NUXT_SITE_URL` replaces it in a deployed build. */
     url: 'http://localhost:3000',
     name: 'Lantice',
-    description: 'Translate graded stories word by word with local-first progress.',
+    description: 'Practice a language by translating short stories, one word at a time.',
     defaultLocale: 'en',
   },
 

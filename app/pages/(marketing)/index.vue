@@ -19,7 +19,8 @@ const STEPS = [
   {
     icon: 'lucide:bookmark',
     title: 'Skip what you don’t know',
-    detail: 'Skipped words are saved for review. No sign-up, everything stays on this device.',
+    detail:
+      'Your skipped words are saved, so you can practice them later. You do not need an account.',
   },
 ]
 

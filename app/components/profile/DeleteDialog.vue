@@ -10,7 +10,7 @@ const emit = defineEmits<{
   <UiDialog
     role="alertdialog"
     title="Delete your profile?"
-    description="Your story progress and skipped words are removed from this device. This cannot be undone."
+    description="Your details, progress and skipped words are removed from this device. This cannot be undone."
   >
     <template #trigger>
       <UiButton data-action="delete-profile" variant="danger">Delete profile</UiButton>
