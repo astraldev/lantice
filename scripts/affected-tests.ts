@@ -13,6 +13,7 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/components/share/': ['practice', 'profile', 'share'],
   'app/components/sync/': ['device-sync', 'settings'],
   'app/components/ui/ChoiceCard.vue': ['onboarding', 'practice'],
+  'app/components/ui/Dither.vue': ['onboarding', 'settings'],
   'app/components/ui/KeyHint.vue': ['practice'],
 
   'app/composables/useConfetti.ts': ['practice', 'settings'],

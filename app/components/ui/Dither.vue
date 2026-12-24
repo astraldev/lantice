@@ -7,16 +7,18 @@ import {
   ditheringFragmentShader,
 } from '@paper-design/shaders'
 import type { ShaderMountUniforms } from '@paper-design/shaders'
+import { useElementVisibility } from '@vueuse/core'
 import { computed, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 
+import { createTimer } from '#nanime/utils'
 import { useEffectsStore } from '~/stores/profile/effects'
 import { readElementColors } from '~/utils/css-color'
 
 const DITHER_CONFIG = {
   /** Animation speed when effects are on. */
   speed: 0.12,
-  /** Size of one dither block in CSS pixels. */
-  pixelSize: 3,
+  /** The pattern moves slowly, and every frame makes the browser draw the page again. */
+  frameRate: 12,
 }
 /** Placement of each pattern inside its box. */
 const SHAPE_UNIFORMS = {
@@ -32,9 +34,12 @@ export interface DitherProps {
 const props = defineProps<DitherProps>()
 
 const hostRef = useTemplateRef('host')
+const canvasBoxRef = useTemplateRef('canvasBox')
 const shaderMount = shallowRef<ShaderMount | null>(null)
+const timer = shallowRef<ReturnType<typeof createTimer> | null>(null)
 const effects = useEffectsStore()
-const speed = computed(() => (effects.isReduced ? 0 : DITHER_CONFIG.speed))
+const isVisible = useElementVisibility(hostRef)
+const isMoving = computed(() => isVisible.value && !effects.isReduced)
 
 function readColorUniforms(element: HTMLElement) {
   const { back, front } = readElementColors(element)
@@ -46,13 +51,9 @@ function createUniforms(element: HTMLElement): ShaderMountUniforms {
     ...readColorUniforms(element),
     ...SHAPE_UNIFORMS[props.shape],
     u_type: DitheringTypes['4x4'],
-    u_pxSize: DITHER_CONFIG.pixelSize,
+    u_pxSize: 1,
     u_fit: ShaderFitOptions.cover,
-    u_rotation: 0,
     u_originX: 0.5,
-    u_offsetX: 0,
-    u_worldWidth: 0,
-    u_worldHeight: 0,
   }
 }
 
@@ -64,32 +65,47 @@ function syncShaderColors() {
   }
 }
 
-watch(speed, (value) => {
-  shaderMount.value?.setSpeed(value)
+watch(isMoving, (value) => {
+  if (value) {
+    timer.value?.resume()
+  } else {
+    timer.value?.pause()
+  }
 })
 
 onMounted(() => {
   const host = hostRef.value
-  if (!host) {
+  const canvasBox = canvasBoxRef.value
+  if (!host || !canvasBox) {
     return
   }
 
   try {
-    shaderMount.value = new ShaderMount(
-      host,
+    const mount = new ShaderMount(
+      canvasBox,
       ditheringFragmentShader,
       createUniforms(host),
       undefined,
-      speed.value,
+      0,
+      0,
+      1,
     )
+    shaderMount.value = mount
+    timer.value = createTimer({
+      frameRate: DITHER_CONFIG.frameRate,
+      autoplay: isMoving.value,
+      onUpdate: ({ currentTime }) => {
+        mount.setFrame(currentTime * DITHER_CONFIG.speed)
+      },
+    })
   } catch {
-    shaderMount.value = null
+    // Without WebGL the page has no pattern.
   }
 })
 
 onBeforeUnmount(() => {
+  timer.value?.revert()
   shaderMount.value?.dispose()
-  shaderMount.value = null
 })
 </script>
 
@@ -99,5 +115,11 @@ onBeforeUnmount(() => {
     class="pointer-events-none overflow-hidden text-(--accent-fill) opacity-45 transition-colors duration-1"
     aria-hidden="true"
     @transitionend.self="syncShaderColors"
-  />
+  >
+    <!-- Drawn at a third of its size, one pixel for each dot, then enlarged without blurring. -->
+    <div
+      ref="canvasBox"
+      class="size-1/3 origin-top-left scale-300 [image-rendering:pixelated]"
+    />
+  </div>
 </template>
