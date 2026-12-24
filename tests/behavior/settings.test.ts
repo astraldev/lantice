@@ -93,6 +93,9 @@ test('the theme stays the way it was switched', async ({ app }) => {
 
   await app.action('switch-theme').click()
   await expect(app.page.locator('html')).toHaveClass(/dark/)
+  await expect
+    .poll(() => app.page.evaluate(() => localStorage.getItem('nuxt-color-mode')))
+    .toBe('dark')
   await app.page.reload()
 
   await expect(app.page.locator('html')).toHaveClass(/dark/)

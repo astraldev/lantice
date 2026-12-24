@@ -8,6 +8,9 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
   reporter: 'list',
+  // GitHub's machines are slower than a laptop. A check that passes does not wait any longer.
+  timeout: 60_000,
+  expect: { timeout: 20_000 },
   use: { baseURL, trace: 'retain-on-failure', serviceWorkers: 'block' },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'], channel: 'chrome' } }],
   // Uses the app that is already running, and starts one only when there is none.
