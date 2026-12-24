@@ -53,14 +53,18 @@ const entries = computed(() =>
           <li v-for="definition in entry.definitions" :key="definition">{{ definition }}</li>
         </ul>
       </section>
-      <a
-        :href="entries[0].sourceUrl"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="self-start text-(--ink-secondary) underline underline-offset-4 hover:text-(--ink-primary)"
+      <p
+        class="text-(--ink-secondary) [&_a]:underline [&_a]:underline-offset-4 [&_a:hover]:text-(--ink-primary)"
       >
-        From Wiktionary, CC BY-SA
-      </a>
+        From
+        <a :href="entries[0].sourceUrl" target="_blank" rel="noopener noreferrer"
+          >Wiktionary</a
+        >
+        (CC BY-SA 4.0) through
+        <a href="https://freedictionaryapi.com" target="_blank" rel="noopener noreferrer"
+          >FreeDictionaryAPI.com</a
+        >
+      </p>
     </template>
   </div>
 </template>
