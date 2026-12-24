@@ -3,7 +3,7 @@ import * as v from 'valibot'
 import type { StoryDirection } from '../types/corpus.ts'
 
 /** What a person can say is wrong with a sentence. */
-export const PROBLEM_KINDS = ['answer-should-count', 'translation-wrong', 'other'] as const
+const PROBLEM_KINDS = ['answer-should-count', 'translation-wrong', 'other'] as const
 
 export type ProblemKind = (typeof PROBLEM_KINDS)[number]
 

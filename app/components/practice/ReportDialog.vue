@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, shallowRef } from 'vue'
-import { PROBLEM_KINDS, PROBLEM_REPORT_LIMITS } from '~~/shared/data/problem-report'
-import type { ProblemKind, ProblemReport } from '~~/shared/data/problem-report'
+import { PROBLEM_REPORT_LIMITS, ProblemReport } from '~~/shared/data/problem-report'
+import type { ProblemKind } from '~~/shared/data/problem-report'
 
 /** The place in a story that a report is about. */
 export type ReportPlace = Pick<
@@ -34,12 +34,13 @@ const sentPlace = ref('')
 const isSending = shallowRef(false)
 const hasFailed = shallowRef(false)
 
-const kinds = PROBLEM_KINDS.map((id) => ({ id, label: KIND_LABELS[id] }))
+const kinds = ProblemReport.entries.kind.options.map((id) => ({ id, label: KIND_LABELS[id] }))
 const placeKey = computed(() => `${props.place.storyId}:${props.place.sentence}`)
 const isSent = computed(() => sentPlace.value === placeKey.value)
 const buttonLabel = computed(() => (isSent.value ? 'Problem reported' : 'Report a problem'))
 const buttonIcon = computed(() => (isSent.value ? 'lucide:check' : 'lucide:flag'))
 const buttonState = computed(() => (isSent.value ? 'sent' : undefined))
+const sendLabel = computed(() => (isSending.value ? 'Sending' : 'Send'))
 
 async function send() {
   isSending.value = true
@@ -52,16 +53,18 @@ async function send() {
     userAgent: navigator.userAgent,
     errors: $recentErrors.list(),
   }
-  try {
-    await $fetch('/api/reports', { method: 'POST', body: report })
-    sentPlace.value = placeKey.value
-    note.value = ''
-    isOpen.value = false
-  } catch {
+  const wasSent = await $fetch('/api/reports', { method: 'POST', body: report }).then(
+    () => true,
+    () => false,
+  )
+  isSending.value = false
+  if (!wasSent) {
     hasFailed.value = true
-  } finally {
-    isSending.value = false
+    return
   }
+  sentPlace.value = placeKey.value
+  note.value = ''
+  isOpen.value = false
 }
 </script>
 
@@ -79,25 +82,24 @@ async function send() {
         :disabled="isSent"
         button-class="shrink-0 px-3.5"
         @mousedown.prevent
+        @click="hasFailed = false"
       >
         <Icon :name="buttonIcon" class="size-5" aria-hidden="true" />
       </UiButton>
     </template>
 
-    <div role="radiogroup" aria-label="Problem" class="flex flex-col gap-2">
-      <UiChoiceCard
-        v-for="item in kinds"
-        :key="item.id"
-        data-action="pick-report-kind"
-        :data-value="item.id"
-        role="radio"
-        :aria-checked="kind === item.id"
-        :is-selected="kind === item.id"
-        @click="kind = item.id"
-      >
-        {{ item.label }}
-      </UiChoiceCard>
-    </div>
+    <ul class="flex flex-col gap-2">
+      <li v-for="item in kinds" :key="item.id">
+        <UiChoiceCard
+          data-action="pick-report-kind"
+          :data-value="item.id"
+          :is-selected="kind === item.id"
+          @click="kind = item.id"
+        >
+          {{ item.label }}
+        </UiChoiceCard>
+      </li>
+    </ul>
     <textarea
       v-model="note"
       data-action="report-note"
@@ -111,7 +113,7 @@ async function send() {
       It didn't send. Check your connection and try again.
     </p>
     <UiButton data-action="send-report" variant="primary" :disabled="isSending" @click="send">
-      Send
+      {{ sendLabel }}
     </UiButton>
   </UiDialog>
 </template>
