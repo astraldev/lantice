@@ -41,6 +41,15 @@ describe('useTranslationSession', () => {
     expect(session.totalTypedChars).toBe(3)
   })
 
+  it('takes nothing after a wrong letter until it is deleted', () => {
+    const session = useTranslationSession({ sentences })
+    typeText(session, 'umn ')
+    expect(session).toMatchObject({ currentInput: 'U', wrongLetter: 'm', totalTypedChars: 2 })
+    session.backspace()
+    typeText(session, 'n')
+    expect(session).toMatchObject({ currentInput: 'Un', wrongLetter: '', correctChars: 2 })
+  })
+
   it('lists skipped words with their meaning', () => {
     const session = useTranslationSession({ sentences })
     typeText(session, 'un ')

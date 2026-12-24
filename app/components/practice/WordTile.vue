@@ -43,6 +43,8 @@ export interface WordTileProps {
   typedText?: string
   /** Text still being composed. @default '' */
   composingText?: string
+  /** Wrong letter after the accepted ones. @default '' */
+  wrongLetter?: string
   /** Shake after a wrong letter. @default false */
   hasTypo?: boolean
   /** Show the caret, because the field takes keys. @default false */
@@ -58,6 +60,7 @@ const emit = defineEmits<{
 const props = withDefaults(defineProps<WordTileProps>(), {
   typedText: '',
   composingText: '',
+  wrongLetter: '',
   hasTypo: false,
   hasCaret: false,
   showWordSlots: true,
@@ -104,6 +107,12 @@ function handlePick() {
   >
     <span v-if="token.leadingPunct" class="whitespace-pre">{{ token.leadingPunct }}</span>
     <span v-if="shownText">{{ shownText }}</span>
+    <span
+      v-if="isActive && wrongLetter"
+      data-view="wrong-letter"
+      class="text-(--accent) line-through"
+      >{{ wrongLetter }}</span
+    >
     <span
       v-if="isActive"
       data-view="caret"

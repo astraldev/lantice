@@ -58,6 +58,9 @@ rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md)
   summary after it scrolls like any page.
 - Every control in the tools bar is a `raised` button, an icon one too.
 
+- A wrong letter stays in the word, struck through in the accent, and blocks typing until it is
+  deleted.
+
 ## Text sizes
 
 | Text                             | Classes                                  |

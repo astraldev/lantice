@@ -164,6 +164,10 @@ function measureKeyboard() {
 }
 
 function insertAccent(char: string) {
+  // The button stands in for the letter that was refused.
+  if (session.wrongLetter) {
+    session.backspace()
+  }
   type(char)
   canvasRef.value?.focusInput()
 }

@@ -2,16 +2,14 @@ import { ref, shallowRef, watch } from 'vue'
 import type { ShallowRef } from 'vue'
 
 const SAFARI_COMPOSITION_KEY_CODE = 229
-/** Japanese text is converted while it is composed, so it is not final before the keyboard says so. */
-const CONVERTED_TEXT = /[\p{scx=Hira}\p{scx=Kana}\p{scx=Han}]/u
 
 interface TypingInputOptions {
   /** Field that receives the keys. */
   input: Readonly<ShallowRef<HTMLInputElement | null>>
-  /** Letters accepted so far in the current word, which the field always holds. */
+  /** Letters shown for the current word, which the field always holds. */
   readText: () => string
-  /** Whether composed text finishes the word, so it is taken without waiting for the keyboard. */
-  finishesWord: (text: string) => boolean
+  /** Whether letters count while the keyboard still composes them, as Android does with every word. */
+  takesComposed: () => boolean
   /** Called with each typed character. */
   onType: (char: string) => void
   /** Called for each character that was deleted. */
@@ -26,24 +24,33 @@ interface TypingInputOptions {
 export function useTypingInput(options: TypingInputOptions) {
   const isComposing = shallowRef(false)
   const isAltAlone = shallowRef(false)
-  /** Text still being composed. */
+  /** Composed text that waits for the keyboard. */
   const composingText = ref('')
+  /** Field text already passed on, with one character for each letter shown. */
+  let takenText = ''
 
   function syncField() {
     const field = options.input.value
-    if (field && !isComposing.value) {
-      field.value = options.readText()
+    if (!field || (isComposing.value && !options.takesComposed())) {
+      return
     }
+    const text = options.readText()
+    // A new value ends the composition, so one that differs only in case or accents can stay.
+    if (!isComposing.value || field.value.length !== text.length) {
+      isComposing.value = false
+      field.value = text
+    }
+    takenText = field.value
   }
 
   function applyFieldChange() {
     const typed = options.input.value?.value ?? ''
-    const accepted = options.readText()
+    const taken = takenText
     let shared = 0
-    while (shared < accepted.length && accepted[shared] === typed[shared]) {
+    while (shared < taken.length && taken[shared] === typed[shared]) {
       shared += 1
     }
-    for (let count = shared; count < accepted.length; count += 1) {
+    for (let count = shared; count < taken.length; count += 1) {
       options.onErase()
     }
     for (const char of typed.slice(shared)) {
@@ -57,7 +64,7 @@ export function useTypingInput(options: TypingInputOptions) {
   }
 
   function onCompositionUpdate(event: CompositionEvent) {
-    composingText.value = event.data
+    composingText.value = options.takesComposed() ? '' : event.data
   }
 
   function onCompositionEnd() {
@@ -67,11 +74,7 @@ export function useTypingInput(options: TypingInputOptions) {
   }
 
   function onInput() {
-    const text = options.input.value?.value ?? ''
-    // Android composes every word, and would otherwise hand it over only after a space.
-    if (isComposing.value && !CONVERTED_TEXT.test(text) && options.finishesWord(text)) {
-      onCompositionEnd()
-    } else if (!isComposing.value) {
+    if (!isComposing.value || options.takesComposed()) {
       applyFieldChange()
     }
   }

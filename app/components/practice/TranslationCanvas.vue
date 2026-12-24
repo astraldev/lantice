@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useFocus } from '@vueuse/core'
+import { useFocus, useMediaQuery } from '@vueuse/core'
 import { computed, shallowRef, useId, useTemplateRef, watch } from 'vue'
 import type { TextDirection } from '~~/shared/types/corpus'
 import { formatWordKey } from '~~/shared/utils/word-key'
@@ -56,11 +56,13 @@ const inputRef = useTemplateRef('typingInput')
 const tilesRef = useTemplateRef('tiles')
 const frameRef = useTemplateRef('frame')
 const { focused } = useFocus(inputRef)
+const isTouch = useMediaQuery('(pointer: coarse)')
 
 const typing = useTypingInput({
   input: inputRef,
-  readText: () => props.session.currentInput,
-  finishesWord: props.session.wouldAdvance,
+  readText: () => props.session.currentInput + props.session.wrongLetter,
+  // A Japanese keyboard converts the text first, so its letters are not final yet.
+  takesComposed: () => isTouch.value && props.languageCode !== 'ja',
   onType: (char) => emit('typed', char),
   onErase: props.session.backspace,
   onLoneAlt: () => emit('peeked'),
@@ -86,6 +88,7 @@ const tiles = computed(() => {
     const typed = {
       typedText: session.currentInput,
       composingText: composingText.value,
+      wrongLetter: session.wrongLetter,
       hasTypo: session.hasTypoFlash,
       // A field that is taken out of use while focused reports no blur.
       hasCaret: focused.value && !props.isPaused,

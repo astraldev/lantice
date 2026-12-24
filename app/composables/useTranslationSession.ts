@@ -34,6 +34,8 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   const sentenceIndex = ref(0)
   const wordIndex = ref(0)
   const currentInput = ref('')
+  /** Wrong letter after the accepted ones. Nothing more can be typed until it is deleted. */
+  const wrongLetter = shallowRef('')
   const skippedKeys = ref<string[]>([])
   /** Words of the active sentence after an alternative was typed, or none for its own words. */
   const typedRoute = shallowRef<AnswerRoute>()
@@ -132,24 +134,12 @@ export function useTranslationSession(options: TranslationSessionOptions) {
       )
   }
 
-  /** Whether typing all of `text` would move on to the next word by itself. */
-  function wouldAdvance(text: string): boolean {
-    if (!toValue(options.autoAdvance) || !activeToken.value || isRevealed.value) {
-      return false
-    }
-    let input = ''
-    for (const char of text) {
-      const letter = findLetter(char, input)
-      if (!letter) {
-        return false
-      }
-      input += letter
-    }
-    return activeRoute.value.read(wordIndex.value, input).isSettled
-  }
-
   function typeChar(char: string) {
     if (!activeToken.value) {
+      return
+    }
+    if (wrongLetter.value) {
+      typoFlash.start()
       return
     }
     if (isRevealed.value) {
@@ -174,6 +164,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     totalTypedChars.value += 1
     const expected = findLetter(char, currentInput.value)
     if (!expected) {
+      wrongLetter.value = char
       typoFlash.start()
       return
     }
@@ -183,14 +174,19 @@ export function useTranslationSession(options: TranslationSessionOptions) {
   }
 
   function backspace() {
-    currentInput.value = currentInput.value.slice(0, -1)
+    if (wrongLetter.value) {
+      wrongLetter.value = ''
+    } else {
+      currentInput.value = currentInput.value.slice(0, -1)
+    }
   }
 
-  /** Fill in the next letter. */
+  /** Fill in the next letter, in place of a wrong one. */
   function peek() {
     if (isRevealed.value) {
       return
     }
+    wrongLetter.value = ''
     currentInput.value += activeSpelling.value[currentInput.value.length] ?? ''
     if (toValue(options.autoAdvance)) {
       advanceIfSettled()
@@ -213,6 +209,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     totalTypedChars.value += activeSpelling.value.length - currentInput.value.length
     skippedKeys.value = [...skippedKeys.value, formatWordKey(sentenceIndex.value, token.key)]
     currentInput.value = ''
+    wrongLetter.value = ''
     if (wordIndex.value + 1 < activeRoute.value.length) {
       advance()
     }
@@ -231,6 +228,7 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     correctChars.value = source?.correctChars ?? 0
     totalTypedChars.value = source?.totalTypedChars ?? 0
     currentInput.value = ''
+    wrongLetter.value = ''
     isCompleted.value = false
     typoFlash.stop()
     return fits
@@ -251,9 +249,9 @@ export function useTranslationSession(options: TranslationSessionOptions) {
     isWordComplete,
     isRevealed,
     isCompleted,
+    wrongLetter,
     hasTypoFlash: typoFlash.isPending,
     typeChar,
-    wouldAdvance,
     backspace,
     peek,
     skip,

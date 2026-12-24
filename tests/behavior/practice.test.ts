@@ -67,7 +67,9 @@ test('a finished story is marked on the stories page and counted in the profile'
   await expect.poll(() => app.readStat('stories-finished')).toEqual([1])
 })
 
-test('a wrong letter is not accepted, and an unaccented one is', async ({ app }) => {
+test('a wrong letter blocks the word until it is deleted, and an unaccented one is accepted', async ({
+  app,
+}) => {
   const story = await app.startStory('fr', 'A0')
   const accented = story.sentences.findIndex((sentence) =>
     sentence.tokens.some((token) => /[éèê]/.test(token.text)),
@@ -76,9 +78,11 @@ test('a wrong letter is not accepted, and an unaccented one is', async ({ app })
     await app.typeWords(listWords(story, index))
   }
 
-  await app.type('#')
-  await expect(app.words('completed')).toHaveCount(0)
   const words = listWords(story, accented)
+  await app.type(`#${words[0]}`)
+  await expect(app.view('wrong-letter')).toHaveText('#')
+  await expect(app.words('completed')).toHaveCount(0)
+  await app.action('type-word').press('Backspace')
   await app.typeWords(words.map((word) => word.normalize('NFD').replace(/\p{M}/gu, '')))
 
   await expect(app.view('sentence-position')).toContainText(`${accented + 2} /`)
@@ -204,6 +208,24 @@ test.describe('on a touch screen', () => {
 
     await expect(app.view('story-summary')).toBeVisible()
     expect(await app.readStat('accuracy')).toEqual([100])
+  })
+
+  test('a wrong letter shows while the keyboard is still composing the word', async ({
+    app,
+  }) => {
+    const story = await app.startStory('fr', 'A0')
+    const keyboard = await app.page.context().newCDPSession(app.page)
+    const first = listWords(story, 0)[0]?.charAt(0) ?? ''
+
+    for (const text of [first, `${first}#`]) {
+      await keyboard.send('Input.imeSetComposition', {
+        text,
+        selectionStart: text.length,
+        selectionEnd: text.length,
+      })
+    }
+
+    await expect(app.view('wrong-letter')).toHaveText('#')
   })
 
   test('a word that the keyboard is still composing moves on when it is finished', async ({
