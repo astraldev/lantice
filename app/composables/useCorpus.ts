@@ -1,5 +1,5 @@
 import { computed, toValue } from 'vue'
-import type { MaybeRefOrGetter } from 'vue'
+import type { MaybeRefOrGetter, Ref } from 'vue'
 import type {
   CefrLevel,
   CorpusManifest,
@@ -9,6 +9,9 @@ import type {
   WordIndex,
 } from '~~/shared/types/corpus'
 import { orientStory } from '~~/shared/utils/orient-story'
+
+import type { AsyncDataRequestStatus } from '#app'
+import { useFirstLoadStore } from '~/stores/first-load'
 
 interface CorpusLevelOptions {
   /** ISO 639-1 language code. */
@@ -36,20 +39,26 @@ export function useCorpusManifest() {
 /** Load the alphabetical word list of a language. */
 export function useWordIndex(language: MaybeRefOrGetter<string>) {
   const path = computed(() => `/corpus/${toValue(language)}/words.json`)
-  return useAsyncData(path, () => $fetch<WordIndex>(path.value), {
+  const request = useAsyncData(path, () => $fetch<WordIndex>(path.value), {
     server: false,
     default: () => ({ sentences: [], words: [] }),
   })
+  waitForRequest(request.status)
+  return request
 }
 
 /** Load the stories of one level. */
 export function useCorpusLevel(options: CorpusLevelOptions) {
   const path = computed(() => `${formatLevelPath(options)}/index.json`)
-  const { data: stories, error } = useAsyncData(
-    path,
-    () => $fetch<StoryListItem[]>(path.value),
-    { server: false, default: () => [] },
-  )
+  const {
+    data: stories,
+    error,
+    status,
+  } = useAsyncData(path, () => $fetch<StoryListItem[]>(path.value), {
+    server: false,
+    default: () => [],
+  })
+  waitForRequest(status)
   return { stories, error }
 }
 
@@ -76,7 +85,13 @@ export function useStory(options: StoryOptions) {
     const isMissing = stories.value.length > 0 && !details.value
     return isMissing || Boolean(listError.value ?? storyError.value)
   })
+  useFirstLoadStore().waitFor(() => hasFailed.value || Boolean(story.value))
   return { stories, details, story, hasFailed }
+}
+
+/** Keep the loading screen until a request has finished, or failed. */
+function waitForRequest(status: Ref<AsyncDataRequestStatus>) {
+  useFirstLoadStore().waitFor(() => status.value === 'success' || status.value === 'error')
 }
 
 function formatLevelPath(options: CorpusLevelOptions): string {

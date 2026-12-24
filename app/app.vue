@@ -22,4 +22,5 @@ useHead({ htmlAttrs: { class: rootClass } })
     <NuxtPage />
   </NuxtLayout>
   <DictionaryWordDialog />
+  <SiteLoadingScreen />
 </template>
