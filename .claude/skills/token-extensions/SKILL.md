@@ -1,6 +1,6 @@
 ---
 name: token-extensions
-description: How to add extra data to the words of a story, such as other wording that counts as correct, through the token extension registry. Use when adding or changing an extension in shared/data/token-extensions.ts, changing scripts/corpus/token-points.ts, or reading token.ext in the app.
+description: How to add extra data to the words of a story, such as other wording that counts as correct, through the token extension registry. Use when adding or changing an extension in shared/data/corpus/token-extensions.ts, changing scripts/corpus/stories/token-points.ts, or reading token.ext in the app.
 ---
 
 # Token extensions
@@ -12,13 +12,13 @@ wording that counts as correct from that word on. The `alternative-answers` skil
 
 The build, the story types and the loader stay as they are.
 
-1. Add an entry to `TOKEN_EXTENSIONS` in `shared/data/token-extensions.ts`. Use `v.strictObject`, so
+1. Add an entry to `TOKEN_EXTENSIONS` in `shared/data/corpus/token-extensions.ts`. Use `v.strictObject`, so
    a misspelt field stops the build. The registry types `token.ext`.
 2. Add `verify` when an entry can be valid on its own but wrong for the words it sits on. It returns
    why it is wrong, or `undefined`.
 3. Write the data in `scripts/corpus/points`.
-4. Add a case to `tests/unit/token-points.test.ts`, and one for each reason `verify` gives.
-5. Read it in the app from `session.activeTokens` in `useTranslationSession`.
+4. Add a case to `tests/integration/corpus/token-points.test.ts`, and one for each reason `verify` gives.
+5. Read it in the app from `activeTokens` in `useTypingStore`.
 6. Build the stories with `node scripts/corpus.ts`. It downloads the sources, so ask first.
 
 ## Points files

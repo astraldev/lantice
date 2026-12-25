@@ -13,10 +13,20 @@ edits are lost. Ask before running it. `--out <folder>` writes elsewhere, to com
 `scripts/corpus/manifest.json` holds what the build reads: the sources, where their files are, and
 the stories to leave out. Change data there, not in code.
 
-Only openly licensed text (CC BY, CC BY-NC, CC0). A new source gets an entry in the manifest, its
-shape in `corpus-source.ts`, and a class in `scripts/corpus/sources/` that returns stories through
-`buildStory`. Keep the attribution on each story, and add the source to the credits in
+Only openly licensed text (CC BY, CC BY-NC, CC0). A new source gets an entry in the manifest, a
+class in `scripts/corpus/sources/` that checks that entry and returns stories through `buildStory`,
+and a line in `SOURCES` in `scripts/corpus.ts`. No other source changes. Keep the attribution on each story, and add the source to the credits in
 `content/legal/terms.md` and `README.md`.
+
+## Translate a story ourselves
+
+Never write a story. Take a published English one with an open license, and translate it line by
+line, so that each English sentence has one sentence of its own.
+
+- **A book** goes in `scripts/corpus/translations/<language>.json`, by its number in
+  [asp-source](https://github.com/global-asp/asp-source/tree/master/en), with one text for each page.
+- **A poem** goes in `scripts/corpus/poems/<id>.json` with its English lines, and in `poetryDb` in
+  the manifest, spelled as [PoetryDB](https://poetrydb.org) has it. Add it once every language has it.
 
 ## Leave a story out
 
@@ -30,9 +40,11 @@ Add its id to `poorTranslations` in the manifest, and delete its lines from ever
 3. `shared/data/demo-phrases.ts`: translate every phrase.
 4. `scripts/corpus/manifest.json`: `translations`, if it comes from Global Storybooks.
 5. `shared/utils/tokenizer/language-rules.ts`: only what `Intl.Segmenter` does not know.
-6. `scripts/corpus/word-index.ts`: letter grouping for a new script or alphabet.
+6. `scripts/corpus/output/word-index.ts`: letter grouping for a new script or alphabet.
 7. `server/providers/free-dictionary.ts`: `LANGUAGE_CODES`, if the service uses another code.
-8. Build the stories, and check that every level has some.
+8. `server/utils/dictionary/spelling.ts`: marks that the dictionary adds to base forms, such as the
+   stress in Russian. Look up some inflected words from the stories to find them.
+9. Build the stories, and check that every level has some.
 
 ## Long lines and tokens
 
@@ -42,5 +54,5 @@ Add its id to `poorTranslations` in the manifest, and delete its lines from ever
   counts the parts.
 - Tokens are stored in the story files, so a tokenizer change needs a new build. It can also stop
   the build at a point that no longer matches its words.
-- Add a case to `tests/unit/sentence-tokenizer.test.ts` for every tokenizer rule, and check the
+- Add a case to `tests/integration/corpus/sentence-tokenizer.test.ts` for every tokenizer rule, and check the
   result across all stories, not only the sentence you were fixing.

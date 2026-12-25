@@ -12,8 +12,16 @@ teaching: say "practice" in copy, not "learn".
   never names a client package.
 - **One saved course** (language, level, direction) drives every screen. No component keeps its
   own copy.
+- **Practice is a small core with extensions.** `app/practice/core` holds the rules of typing in plain
+  code, without Vue or stores. The typing store runs it and tells the extensions in
+  `app/practice/extensions` what happened. `session.ts` lists them, and they do not import each other. A store
+  holds state and never acts as an extension: the extension connects a store to typing.
+  An extension gets a file when it has rules of its own. One that only passes calls on is written in the list.
 - **No hydration flash.** `SiteLoadingScreen` covers the first page until `useFirstLoadStore` is done.
   Later pages start from a default: numbers roll from zero, sections show a skeleton.
+- **A test is either integration or behavior.** A behavior test drives the app in a browser. An integration
+  test runs real modules together through their entry point, and only for what a browser cannot pin down.
+  Neither mocks our own code, and nothing is exported or split off so that a test can reach it.
 - **Tests find elements by `data-action`, `data-view` and `data-value`**, never by wording or
   looks. Tag new controls.
 - `public/corpus` is generated. Never edit it by hand.

@@ -15,12 +15,12 @@ library).
 3. Add a class that implements it, not a factory that returns an object.
 4. Import the package in one file, and pick the implementation in one file.
 
-|                | Device sync (`app/utils/sync/`)             | Dictionary (`server/providers/`)        |
-| -------------- | ------------------------------------------- | --------------------------------------- |
-| Interface      | `device-link.ts`                            | `dictionary-provider.ts`                |
-| Implementation | `peer-link/peer-link.ts`                    | `free-dictionary.ts`                    |
-| Picked in      | `app/composables/useDeviceLinkLoader.ts`    | `server/utils/dictionary/dictionary.ts` |
-| Tests          | `tests/integration/device-link-contract.ts` | `tests/unit/dictionary.test.ts`         |
+|                | Device sync (`app/utils/sync/`)                  | Dictionary (`server/providers/`)              |
+| -------------- | ------------------------------------------------ | --------------------------------------------- |
+| Interface      | `device-link.ts`                                 | `dictionary-provider.ts`                      |
+| Implementation | `peer-link/peer-link.ts`                         | `free-dictionary.ts`                          |
+| Picked in      | `app/composables/sync/useDeviceLinkLoader.ts`    | `server/utils/dictionary/dictionary.ts`       |
+| Tests          | `tests/integration/sync/device-link-contract.ts` | `tests/integration/server/dictionary.test.ts` |
 
 ## Rules
 
@@ -28,5 +28,5 @@ library).
 - The relay validates a message and passes it on. It stores nothing.
 - The dictionary service allows 1,000 requests an hour, and refused some after about 180 in a
   short time. Never call it without `CachedDictionary`.
-- `LocalDb` is generic. The stores own the schema and the queries.
+- `LocalDb` is generic. `PracticeDb` extends it with the schema and the queries.
 - A wrapper with one user stays there, such as `canvas-confetti` in `useConfetti.ts`.

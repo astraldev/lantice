@@ -14,6 +14,8 @@ or Nigerian English, or another fair wording, would be marked wrong. The alterna
 Wording a careful translator of the other side could write at that spot: spelling (`colour`),
 vocabulary (`film` for `movie`), contractions both ways, or another phrasing over several words.
 
+- After a quote, both orders count: `asks the baker` and `the baker asks`. Leave out pronouns and
+  verbs that do not introduce the quote.
 - Leave out a looser meaning, a word the other side does not support, and punctuation.
 - Never start with the same word as the story, because typing it could not tell the two apart. The
   build rejects this.

@@ -41,9 +41,11 @@ rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md)
   background, with Skip word and Show letter on the left and the report button on the right.
 - With little height, such as a phone with its keyboard open, everything fits the screen and the page
   never scrolls. The `compact` variant in `main.css` holds these rules.
+- The demo on the home page never changes height. The phrase and its words take one line each on
+  desktop and two on phones, and words that do not fit fold behind "See previous" and "+N".
 - Nothing jumps. Tiles slide and resize, and a new tile appears without an animation of its own. Only
   a new sentence brings its tiles in: each one fades, rises and scales up slightly, and
-  `playbackEase` eases the whole run out.
+  `playbackEase` eases the whole run out. Typing has its own motion, in `sentence-motion.ts`.
 - The boxes of a finished sentence fade out downwards, from the last to the first. Typing never waits
   for them.
 - What leaves is gone, and the screen has rested for a moment, before anything new comes in. This
@@ -55,7 +57,8 @@ rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md)
 - Skip moves on by itself. Only the last word of a sentence waits, with a Next button.
 - Earlier words fold behind "See previous" only when the sentence takes a lot of room.
 - On phones the page fits the screen and the footer hides only while a story is being typed. The
-  summary after it scrolls like any page.
+  summary after it scrolls like any page, under the site header in place of the story bar.
+- A story longer than `story.maxPartWords` stops between its parts, on a screen of its own.
 - Every control in the tools bar is a `raised` button, an icon one too.
 
 - A wrong letter stays in the word, struck through in the accent, and blocks typing until it is
@@ -88,6 +91,8 @@ line under the logo.
 
 ## Phones
 
+- Size by `svh`, never `dvh`, except on the typing screen. `dvh` changes while a phone's address bar
+  slides away on scroll, and the footer jumps.
 - Check at 375px. Short lines, such as a toast, a header or the version, stay on one line. Shorten
   the words before making the text smaller.
 - A tall dialog puts the picture first and its options below, aligned left.
@@ -101,26 +106,30 @@ with color and a little confetti, not a sentence. Wording follows the
 
 ## Loading and motion
 
-- The first page of a visit waits behind `SiteLoadingScreen`. Data that a page fetches in the
-  browser calls `useFirstLoadStore().waitFor()`, as `useCorpus.ts` does.
+- The first page of a visit waits behind `SiteLoadingScreen`. Data that only the
+  browser can read goes through `useBrowserData`, with `holdsFirstPage` when the page needs it.
 - On later pages, browser-only data must not pop in. Show `UiSkeleton` until the store's `isReady`,
   then the content with `animate-appear`.
 - A pressed card or wide row changes color and never shrinks. `press` is only for small controls.
 - A page, or an onboarding step, comes in on one timeline (`page-motion.ts`): every part once, in
   reading order, with a fade, a short rise and a scale from 0.98, no smaller. Mark a list or section
   `data-stagger` to split it into parts. Never give a list a stagger of its own.
-- One dialog at a time. Nothing opens over a dialog that is already open.
+- One dialog at a time. Every dialog is a `UiDialog`, which refuses to open over another one and
+  blocks typing while it is open.
 - `UiStatList` takes `is-ready` and rolls from zero.
 - Animate size changes that would shift the layout (`useAnimatedHeight`).
-- Use `animate` from `#nanime/utils` for scripted motion. Check `useEffectsStore().isReduced`
-  first, so the effects setting and the system setting both work.
+- Use `animate` from `#nanime/utils` for scripted motion. Check `useSettingsStore().isMotionReduced`
+  first, so the effects setting and the system setting both work. Transitions, groups and composables
+  of nanime need no check: `app.vue` passes the setting on to them.
 - Keyboard hints go through `UiKeyHint`, which shows Mac names on a Mac.
 
 ## Drawings and dither
 
-- Never hand-draw SVG, except backgrounds and small accents (`SitePageAccents`). Illustrations are files in `public/illustrations`, shown with
+- Never hand-draw SVG, except backgrounds and small accents (`SitePageDecoration`). Illustrations are files in `public/illustrations`, shown with
   `UiIllustration`. They take the `--art-*` roles: outlines on light, muted fills on dark.
 - Dither always takes the accent (`UiDither`). Use it sparingly, and keep the footer band.
+- A selected card is a `UiChoiceCard`, which draws the moving dither on its right edge. A
+  selected story circle is solid accent instead. Never only a tint.
 - Icons are `<Icon name="lucide:...">`, with the full name written out.
 
 ## Shared pictures

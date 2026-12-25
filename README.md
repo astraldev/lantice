@@ -8,9 +8,9 @@ Try it at [lantice.ekureedem.workers.dev](https://lantice.ekureedem.workers.dev)
 The story shows "The cat is sleeping", and you type "Le chat dort". When you are stuck, you can
 reveal a letter or skip the word.
 
-There are stories in French, Spanish, German, Japanese, Norwegian and Arabic, from first words to
-upper intermediate. You do not need an account, because your progress stays in your browser. The
-stories also work without a connection.
+There are stories in French, Spanish, German, Japanese, Norwegian, Arabic and Russian, from first
+words to upper intermediate. You do not need an account, because your progress stays in your
+browser. The stories also work without a connection.
 
 ## Credits
 
@@ -18,13 +18,15 @@ stories also work without a connection.
 | -------------- | --------------------------------- | ------------------------- |
 | Stories        | [MeloLingua][melolingua]          | CC BY-NC 4.0              |
 | Stories        | [Global Storybooks][storybooks]   | CC BY 4.0 or CC BY-NC 4.0 |
+| Poems          | [PoetryDB][poetrydb]              | CC BY 4.0                 |
 | Word meanings  | [Wiktionary][wiktionary]          | CC BY-SA 4.0              |
 | Word lookups   | [Free Dictionary API][dictionary] | CC BY-SA 4.0              |
 | Illustrations  | [Open Doodles][doodles]           | CC0 1.0                   |
 | Icons and logo | [Lucide][lucide]                  | ISC                       |
 | Font           | [Geom][geom]                      | SIL OFL 1.1               |
 
-The CC BY-NC stories do not allow commercial use.
+AI models translated the poems and some of the Global Storybooks for Lantice. The CC BY-NC stories
+do not allow commercial use.
 
 ## Contributing
 
@@ -66,5 +68,6 @@ visual design, so give anything you publish from this code its own.
 [geom]: https://fonts.google.com/specimen/Geom
 [lucide]: https://github.com/lucide-icons/lucide
 [melolingua]: https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories
+[poetrydb]: https://poetrydb.org
 [storybooks]: https://github.com/global-asp/global-asp
 [wiktionary]: https://en.wiktionary.org

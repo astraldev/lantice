@@ -21,14 +21,14 @@ renamed or removed, update its tag and tests together.
 
 ## Tests
 
-- Import `test` and `expect` from `tests/support/behavior-test.ts`. Each test starts in a browser
+- Import `test` and `expect` from `tests/support/browser/behavior-test.ts`. Each test starts in a browser
   with nothing saved.
-- Drive the app through `App` in `tests/support/app.ts`. Use `app.open()`, not `page.goto()`,
+- Drive the app through `App` in `tests/support/browser/app.ts`. Use `app.open()`, not `page.goto()`,
   because it waits for hydration.
 - Read expected text from real data (`readStory`, `DEMO_PHRASES`), never from typed-out strings.
 - Never find things with `getByText`, a named `getByRole` or a CSS class.
 - Stub outside services with `page.route`, as `dictionary.test.ts` does. For two devices, use two
   browser contexts, as `device-sync.test.ts` does.
 
-Run one file with `pnpm test:behavior tests/behavior/profile.test.ts`. It uses the server on port
+Run one file with `pnpm test:behavior tests/behavior/account/profile.test.ts`. It uses the server on port
 3000, or the one in `BASE_URL`.
