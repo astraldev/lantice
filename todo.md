@@ -2,19 +2,11 @@
 
 ## Next
 
-- [ ] Custom practice: pick a language, direction, level and number of sentences, on the usual typing
-      screen. The sentences come from the stories we have. Agree on the design first.
+- [ ] Custom practice: pick a language, direction, level and 5 to 50 sentences, on the usual typing
+      screen. The sentences come from the stories we have, either mixed from many of them or in the
+      order of one story. Agree on the design first.
 - [ ] Sentence of the day on the home page, for people who have finished the story there. Everyone else
       still gets the story.
-
-## Bugs
-
-- [ ] Reloading right after typing a word can lose that word. Reloading right after a reset can stop
-      the reset.
-- [ ] German closing quotes move to the start of the next sentence when a long line is split, in 15
-      sentences such as sentence 3 of `de-book-0164`. `OPENING_PUNCT` in `sentence-splitter.ts` counts
-      `“` as an opening mark. Fix it there, then build the stories again.
-- [ ] Cloudflare's "Workers Builds: lantice" check fails on pull requests. Find out why.
 
 ## Stories
 
