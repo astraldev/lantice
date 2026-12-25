@@ -4,16 +4,16 @@ import { computed } from 'vue'
 
 import type { TargetWordToken } from '#shared/types/corpus'
 
-/** Slot class for a word with up to `maxLength` letters left. */
-const SLOT_SIZES = [
-  { maxLength: 2, class: 'w-5' },
-  { maxLength: 4, class: 'w-9' },
-  { maxLength: 6, class: 'w-13' },
-  { maxLength: 9, class: 'w-18' },
-  { maxLength: Infinity, class: 'w-24' },
+/** Room for a word of up to `maxLength` letters, kept from the start so typing moves nothing. */
+const WORD_SIZES = [
+  { maxLength: 2, class: 'min-w-5' },
+  { maxLength: 4, class: 'min-w-9' },
+  { maxLength: 6, class: 'min-w-13' },
+  { maxLength: 9, class: 'min-w-18' },
+  { maxLength: Infinity, class: 'min-w-24' },
 ]
 
-const slotVariants = cva('inline-block h-0.5 translate-y-2.5 self-center rounded-full', {
+const slotVariants = cva('h-0.5 min-w-1.5 flex-1 translate-y-2.5 self-center rounded-full', {
   variants: {
     active: { true: 'bg-(--accent)', false: 'bg-(--border-strong)' },
   },
@@ -91,10 +91,13 @@ const caretClass = computed(() =>
   props.hasCaret ? 'animate-caret in-[.is-leaving]:invisible' : 'invisible',
 )
 
-const slotClass = computed(() => [
-  slotVariants({ active: isActive.value }),
-  SLOT_SIZES.find((size) => lettersLeft.value <= size.maxLength)?.class,
-])
+const wordClass = computed(
+  () =>
+    props.showWordSlots &&
+    !isRead.value &&
+    WORD_SIZES.find((size) => props.token.text.length <= size.maxLength)?.class,
+)
+const slotClass = computed(() => slotVariants({ active: isActive.value }))
 
 function handlePick() {
   if (isDone.value) {
@@ -113,23 +116,25 @@ function handlePick() {
     @click="handlePick"
   >
     <span v-if="token.leadingPunct" class="whitespace-pre">{{ token.leadingPunct }}</span>
-    <span v-if="shownText">{{ shownText }}</span>
-    <span
-      v-if="isActive && wrongLetter"
-      data-view="wrong-letter"
-      class="text-(--accent) line-through"
-      >{{ wrongLetter }}</span
-    >
-    <span
-      v-if="isActive"
-      data-view="caret"
-      :class="caretClass"
-      class="mx-0.5 h-7 w-0.5 rounded-full bg-(--accent) compact:h-6"
-      aria-hidden="true"
-    />
-    <span v-if="showsSlot" data-view="word-length" :class="slotClass" aria-hidden="true" />
+    <span class="inline-flex items-center" :class="wordClass">
+      <span v-if="shownText">{{ shownText }}</span>
+      <span
+        v-if="isActive && wrongLetter"
+        data-view="wrong-letter"
+        class="text-(--accent) line-through"
+        >{{ wrongLetter }}</span
+      >
+      <span
+        v-if="isActive"
+        data-view="caret"
+        :class="caretClass"
+        class="mx-0.5 h-7 w-0.5 rounded-full bg-(--accent) compact:h-6"
+        aria-hidden="true"
+      />
+      <span v-if="showsSlot" data-view="word-length" :class="slotClass" aria-hidden="true" />
+    </span>
     <span v-if="trailingPunct" class="whitespace-pre">{{ trailingPunct }}</span>
     <span v-if="state === 'skipped'" class="sr-only">(skipped)</span>
-    <UiKeyHint v-if="showsSpaceHint" name="Space" is-on-touch lang="en" class="ml-2" />
+    <UiKeyHint v-if="showsSpaceHint" name="Space" lang="en" class="ml-2" />
   </component>
 </template>

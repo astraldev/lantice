@@ -9,8 +9,6 @@ interface WordWindowOptions {
   tiles: Readonly<Ref<HTMLElement | null>>
   /** `data-layout-id` of every word in the sentence. */
   ids: () => string[]
-  /** Whether the frame has a height of its own, which the words must fit. */
-  hasFixedHeight: () => boolean
   /** Position of the word being typed. */
   active: () => number
   /** Letters typed for that word. They make its tile wider. */
@@ -23,7 +21,11 @@ interface WordWindowOptions {
 function readRoom(frame: HTMLElement): number {
   const lesson = frame.parentElement
   const read = lesson?.firstElementChild
-  if (!lesson || !read || getComputedStyle(frame).overflowY === 'visible') {
+  const { maxHeight, overflowY } = getComputedStyle(frame)
+  if (maxHeight !== 'none') {
+    return Number.parseFloat(maxHeight)
+  }
+  if (!lesson || !read || overflowY === 'visible') {
     return Infinity
   }
   const above = frame.getBoundingClientRect().top - read.getBoundingClientRect().top
@@ -48,7 +50,7 @@ export function useWordWindow(options: WordWindowOptions) {
     if (!frame || !tiles || !boxes[0]) {
       return
     }
-    const height = options.hasFixedHeight() ? frame.clientHeight : readRoom(frame)
+    const height = readRoom(frame)
     const gap = Number.parseFloat(getComputedStyle(tiles).columnGap) || 0
     const lines = Math.floor((height + gap) / (boxes[0].offsetHeight + gap))
     room.value = { width: tiles.clientWidth, lines: Math.max(1, lines), gap }

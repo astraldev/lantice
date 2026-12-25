@@ -4,6 +4,7 @@ import { PopoverContent, PopoverPortal, PopoverRoot, PopoverTrigger } from 'reka
 import { computed, useTemplateRef, watch } from 'vue'
 
 import { DEMO_STORY } from '#shared/data/demo-phrases'
+import { useAnimatedHeight } from '~/composables/page/useAnimatedHeight'
 import { useConfetti } from '~/composables/page/useConfetti'
 import { useDemoStore } from '~/practice/stores/demo'
 import { useTypingStore } from '~/practice/stores/typing'
@@ -16,6 +17,7 @@ const typing = useTypingStore('demo')
 const panelRef = useTemplateRef('panel')
 const canvasRef = useTemplateRef('canvas')
 const { celebrate } = useConfetti(panelRef)
+useAnimatedHeight(panelRef)
 
 // The page is built without the saved language and place. Hidden until they are read, so no other
 // phrase flashes.
@@ -46,8 +48,7 @@ watch(
 
 <template>
   <section ref="panel" data-view="typing-demo" aria-label="Try it" class="flex flex-col gap-5">
-    <!-- Room for the longest phrase, so the box keeps its height from phrase to phrase. -->
-    <div class="flex min-h-14 items-end justify-between gap-2 sm:min-h-7">
+    <div class="flex min-h-7 items-end justify-between gap-2">
       <p
         data-view="demo-phrase"
         :class="contentClass"
@@ -97,10 +98,9 @@ watch(
       ref="canvas"
       :typing="typing"
       :class="contentClass"
-      class="h-26 [scrollbar-width:none] overflow-y-auto sm:h-12"
-      has-fixed-height
-      :captures-tab="false"
-      :has-hint="false"
+      class="max-h-22 min-h-12 [scrollbar-width:none] overflow-y-auto sm:max-h-12"
+      is-embedded
+      data-compact
       :language-label="language.name"
       :language-code="language.code"
       :dir="language.dir"

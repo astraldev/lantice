@@ -23,12 +23,11 @@ export interface TypingCanvasProps {
   showWordSlots?: boolean
   /** Disables the typing field. @default false */
   isPaused?: boolean
-  /** Tab skips a word instead of moving focus. Shift+Tab still moves focus. @default true */
-  capturesTab?: boolean
-  /** Shows how to start typing while the field has no focus. @default true */
-  hasHint?: boolean
-  /** The canvas has a set height, and words that do not fit fold away. @default false */
-  hasFixedHeight?: boolean
+  /**
+   * Part of a page that scrolls. A phone keyboard brings the words into view, Tab moves the focus
+   * instead of skipping a word, and no hint shows how to start. @default false
+   */
+  isEmbedded?: boolean
 }
 
 const emit = defineEmits<{
@@ -44,9 +43,7 @@ const props = withDefaults(defineProps<TypingCanvasProps>(), {
   dir: 'ltr',
   showWordSlots: true,
   isPaused: false,
-  capturesTab: true,
-  hasHint: true,
-  hasFixedHeight: false,
+  isEmbedded: false,
 })
 
 const { tileMorph } = useAppConfig().typing
@@ -57,6 +54,14 @@ const tilesRef = computed(() => sentenceRef.value?.$el ?? null)
 const frameRef = useTemplateRef('frame')
 const isFocused = shallowRef(false)
 const isTouch = useMediaQuery('(pointer: coarse)')
+
+// A phone scrolls the page to bring the focused field into view. Fixed to the window, the field
+// keeps the page still.
+const inputClass = computed(() =>
+  props.isEmbedded
+    ? 'pointer-events-none absolute inset-0 size-full'
+    : 'fixed top-0 left-0 size-px',
+)
 
 const field = useTypingInput({
   input: inputRef,
@@ -70,7 +75,7 @@ const field = useTypingInput({
   readActions: (event) => ({
     Escape: () => emit('paused'),
     Enter: () => emit('typed', ' '),
-    ...(props.capturesTab && !event.shiftKey && { Tab: () => emit('skipped') }),
+    ...(!props.isEmbedded && !event.shiftKey && { Tab: () => emit('skipped') }),
   }),
 })
 const { composingText } = field
@@ -116,7 +121,6 @@ const shownRange = useWordWindow({
   frame: frameRef,
   tiles: tilesRef,
   ids: () => tiles.value.map((tile) => tile['data-layout-id']),
-  hasFixedHeight: () => props.hasFixedHeight,
   active: () => props.typing.core.wordIndex,
   letters: () => props.typing.core.letters.typed + props.typing.core.letters.wrong,
   showsEarlier: () => earlierSentence.value === sentenceKey.value,
@@ -212,8 +216,6 @@ defineExpose({ focusInput, findActiveTile, shownSentenceIndex, isLeaving })
     :for="inputId"
     class="relative block cursor-text compact:min-h-12 compact:shrink compact:overflow-y-auto"
   >
-    <!-- Fixed to the window, because a phone scrolls the page to bring a focused field into
-         view. -->
     <input
       ref="typingInput"
       data-action="type-word"
@@ -226,7 +228,8 @@ defineExpose({ focusInput, findActiveTile, shownSentenceIndex, isLeaving })
       spellcheck="false"
       enterkeyhint="next"
       :aria-label="inputLabel"
-      class="peer fixed top-0 left-0 size-px opacity-0"
+      :class="inputClass"
+      class="peer opacity-0"
       @focus="isFocused = true"
       @blur="isFocused = false"
       @compositionstart="field.onCompositionStart"
@@ -286,7 +289,7 @@ defineExpose({ focusInput, findActiveTile, shownSentenceIndex, isLeaving })
     </Transition>
 
     <span
-      v-if="hasHint"
+      v-if="!isEmbedded"
       class="mt-4 block text-(--ink-secondary) peer-focus:invisible compact:peer-focus:hidden"
     >
       Tap the words to start typing.

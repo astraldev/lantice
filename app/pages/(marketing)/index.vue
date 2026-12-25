@@ -77,7 +77,10 @@ usePageSeo({
           has-backdrop
           figure-class="pointer-events-none max-w-sm"
         />
-        <PracticeTypingDemo />
+        <!-- The demo animates the height of its parent. -->
+        <div>
+          <PracticeTypingDemo />
+        </div>
       </div>
     </section>
 

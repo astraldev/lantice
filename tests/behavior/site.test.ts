@@ -148,33 +148,26 @@ test('a phrase finished with one shown letter brings the next one', async ({ app
   await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
 })
 
-for (const viewport of [
-  { width: 360, height: 780 },
-  { width: 1280, height: 800 },
-]) {
-  test(`the story on the home page keeps its height at ${viewport.width} pixels`, async ({
-    app,
-  }) => {
-    await app.page.setViewportSize(viewport)
-    await app.open('/')
-    await app.action('choose-language').selectOption('de')
-    const demo = app.view('typing-demo')
-    const first = await demo.boundingBox()
+test('the story on the home page keeps its height on desktop', async ({ app }) => {
+  await app.page.setViewportSize({ width: 1280, height: 800 })
+  await app.open('/')
+  await app.action('choose-language').selectOption('de')
+  const demo = app.view('typing-demo')
+  const first = await demo.boundingBox()
 
-    await app.page.evaluate(
-      (phraseIndex) =>
-        localStorage.setItem(
-          'demo-places',
-          JSON.stringify({ de: { phraseIndex, sentenceIndex: 0, wordIndex: 4 } }),
-        ),
-      DEMO_PHRASES.length - 1,
-    )
-    await app.open('/')
-    await expect(app.view('demo-phrase')).toContainText(DEMO_PHRASES.at(-1)?.sourceText ?? '')
-    await expect(app.action('show-earlier')).toBeVisible()
-    expect((await demo.boundingBox())?.height).toBe(first?.height)
-  })
-}
+  await app.page.evaluate(
+    (phraseIndex) =>
+      localStorage.setItem(
+        'demo-places',
+        JSON.stringify({ de: { phraseIndex, sentenceIndex: 0, wordIndex: 4 } }),
+      ),
+    DEMO_PHRASES.length - 1,
+  )
+  await app.open('/')
+  await expect(app.view('demo-phrase')).toContainText(DEMO_PHRASES.at(-1)?.sourceText ?? '')
+  await expect(app.action('show-earlier')).toBeVisible()
+  expect((await demo.boundingBox())?.height).toBe(first?.height)
+})
 
 test('the info button on the home page names the author of the story', async ({ app }) => {
   await app.open('/')
@@ -314,4 +307,21 @@ test('no page grows or shrinks as a phone hides its address bar on scroll', asyn
   }
 
   expect(sized).toEqual([])
+})
+
+test('the words on the home page stay in view when the phone keyboard opens', async ({
+  app,
+}) => {
+  await app.page.setViewportSize({ width: 375, height: 667 })
+  await app.open('/')
+  await app.view('typing-demo').evaluate((demo) => demo.scrollIntoView({ block: 'end' }))
+  await app.words('active').click()
+  await expect(app.action('type-word')).toBeFocused()
+
+  // Android shortens the page by the height of the keyboard.
+  await app.page.setViewportSize({ width: 375, height: 370 })
+  await app.type(DEMO_PHRASES[0]?.translations.fr.slice(0, 1) ?? '')
+
+  await expect(app.view('demo-phrase')).toBeInViewport({ ratio: 1 })
+  await expect(app.words('active')).toBeInViewport({ ratio: 1 })
 })

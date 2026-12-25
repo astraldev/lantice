@@ -178,13 +178,13 @@ body {
   }
 }
 
-/* A phone with little height, such as with its keyboard open. An iPhone keyboard does not shorten the page, so `Screen.vue` sets the attribute. */
+/* A phone with little height, such as with its keyboard open. An iPhone keyboard does not shorten the page, so `Screen.vue` sets an attribute. `data-compact` keeps an element compact at any height. */
 @custom-variant compact {
   @media (width < 40rem) and (height < 40rem) {
     @slot;
   }
   @media (width < 40rem) {
-    &:where([data-keyboard-open], [data-keyboard-open] *) {
+    &:where([data-keyboard-open], [data-keyboard-open] *, [data-compact], [data-compact] *) {
       @slot;
     }
   }
