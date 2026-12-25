@@ -135,8 +135,9 @@ with color and a little confetti, not a sentence. Wording follows the
 ## Shared pictures
 
 A theme is one entry in `app/utils/share-themes.ts`, and its background is a file in
-`public/share/backgrounds`. Themes have no icon unless the owner asks for one, and a card has at
-most two accents.
+`public/share/backgrounds`. It names all its own colors and never uses a role of the page, such as
+`--ink-primary`, which changes with the page's theme. Themes have no icon unless the owner asks for
+one, and a card has at most two accents.
 
 The picture that shows when a page is shared as a link is `app/components/OgImage/Page.takumi.vue`.
 It follows the red share theme, and the build draws one for each page that calls `usePageSeo`.

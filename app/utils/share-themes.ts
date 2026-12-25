@@ -1,3 +1,9 @@
+/** Colors of the parts of a drawing, the `--art-*` roles. */
+type DrawingColors = Record<
+  'ink' | 'skin' | 'cloth' | 'shade' | 'paper' | 'leaf' | 'pot' | 'accent',
+  string
+>
+
 export interface ShareTheme {
   /** Name in code and tests. */
   id: string
@@ -5,7 +11,7 @@ export interface ShareTheme {
   label: string
   /** Icon on the card, and on the button that picks the theme. @default none */
   icon?: string
-  /** Which colors the drawing uses. */
+  /** Whether the card is light or dark, for the browser. */
   scheme: 'light' | 'dark'
   /** CSS background of the card. */
   background: string
@@ -18,54 +24,98 @@ export interface ShareTheme {
   text: string
   /** Color of the squiggle and the icon. */
   accent: string
-  /** Color of the book and other bright parts of the drawing. @default the app's accent */
-  drawing?: string
+  /** Colors of the drawing. */
+  drawing: DrawingColors
 }
 
-const CREAM = 'oklch(98% 0.01 80)'
-
-/** Themes of a shared picture, in display order. The first one is picked at the start. */
+/**
+ * Themes of a shared picture, in display order. The first one is picked at the start. A theme
+ * names all its colors, because the app's own ones follow the page and not the card.
+ */
 export const SHARE_THEMES: [ShareTheme, ...ShareTheme[]] = [
   {
     id: 'red',
     label: 'Red',
     scheme: 'light',
-    background: 'var(--accent-fill)',
-    text: 'var(--accent-ink)',
-    accent: CREAM,
-    drawing: CREAM,
+    background: '#ce3126',
+    text: '#fcf8f1',
+    accent: '#fcf8f1',
+    drawing: {
+      ink: '#24180c',
+      skin: 'transparent',
+      cloth: 'transparent',
+      shade: 'transparent',
+      paper: '#fcf8f1',
+      leaf: 'transparent',
+      pot: 'transparent',
+      accent: '#fcf8f1',
+    },
   },
   {
     id: 'yellow',
     label: 'Yellow',
     scheme: 'light',
-    background: 'oklch(85% 0.13 88)',
+    background: '#f1c961',
     image: 'sun.png',
-    text: 'var(--ink-primary)',
-    accent: 'var(--accent)',
+    text: '#24180c',
+    accent: '#b02018',
+    drawing: {
+      ink: '#24180c',
+      skin: 'transparent',
+      cloth: 'transparent',
+      shade: 'transparent',
+      paper: 'transparent',
+      leaf: 'transparent',
+      pot: 'transparent',
+      accent: '#ce3126',
+    },
   },
   {
     id: 'paper',
     label: 'Paper',
     scheme: 'light',
-    background: 'var(--surface-subtle)',
+    background: '#f5efe9',
     image: 'wave.png',
-    text: 'var(--ink-primary)',
-    accent: 'var(--accent-fill)',
+    text: '#24180c',
+    accent: '#ce3126',
+    drawing: {
+      ink: '#24180c',
+      skin: 'transparent',
+      cloth: 'transparent',
+      shade: 'transparent',
+      paper: 'transparent',
+      leaf: 'transparent',
+      pot: 'transparent',
+      accent: '#ce3126',
+    },
   },
   {
     id: 'night',
     label: 'Night',
     scheme: 'dark',
-    background: 'var(--surface-subtle)',
-    text: 'var(--ink-primary)',
-    accent: 'var(--accent)',
+    background: '#191d1d',
+    text: '#d7dcdc',
+    accent: '#ea8e80',
+    drawing: {
+      ink: '#1e2323',
+      skin: '#906b58',
+      cloth: '#3f5152',
+      shade: '#283333',
+      paper: '#a49d92',
+      leaf: '#3c5b46',
+      pot: '#795d3c',
+      accent: '#81332a',
+    },
   },
 ]
 
 /** Create the style that gives a card and its drawing the colors of a theme. */
 export function createShareThemeStyle(theme: ShareTheme) {
   const image = theme.image ? `url('/share/backgrounds/${theme.image}') center / cover` : ''
+  const drawing = Object.entries(theme.drawing).map(([part, color]) => [
+    `--art-${part}`,
+    color,
+  ])
 
   return {
     // `only` stops Chrome's automatic dark theme from darkening a light card.
@@ -73,7 +123,6 @@ export function createShareThemeStyle(theme: ShareTheme) {
     background: `${image} ${theme.background}`,
     color: theme.text,
     '--share-accent': theme.accent,
-    '--art-paper': theme.drawing,
-    '--art-accent': theme.drawing,
+    ...Object.fromEntries(drawing),
   }
 }
