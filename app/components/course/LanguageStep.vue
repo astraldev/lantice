@@ -26,10 +26,7 @@ function pick(code: LanguageCode) {
         :is-selected="item.code === courseStore.language.code"
         @click="pick(item.code)"
       >
-        <CourseLanguageCardFace
-          :language="item"
-          :is-active="item.code === courseStore.language.code"
-        />
+        <CourseLanguageCardFace :language="item" />
       </UiChoiceCard>
     </li>
   </ul>

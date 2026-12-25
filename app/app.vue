@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { PAGE_COLORS } from '~~/shared/data/page-colors'
 
 import { useAutoSync } from '~/composables/useAutoSync'
 import { useOfflineStories } from '~/composables/useOfflineStories'
 import { useEffectsStore } from '~/stores/profile/effects'
-
-const LIGHT_PAGE = '#ffffff'
-const DARK_PAGE = '#0a0d0d'
 
 const effects = useEffectsStore()
 const colorMode = useColorMode()
@@ -20,7 +18,7 @@ const themeColors = computed(() =>
     return {
       name: 'theme-color',
       media: `(prefers-color-scheme: ${scheme})`,
-      content: shown === 'dark' ? DARK_PAGE : LIGHT_PAGE,
+      content: shown === 'dark' ? PAGE_COLORS.dark : PAGE_COLORS.light,
     }
   }),
 )

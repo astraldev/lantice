@@ -3,6 +3,7 @@ import { format, minutesToMilliseconds, secondsToMilliseconds } from 'date-fns'
 import { secondsInHour, secondsInWeek, secondsInYear } from 'date-fns/constants'
 
 import { version } from './package.json'
+import { PAGE_COLORS } from './shared/data/page-colors'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -169,9 +170,11 @@ export default defineNuxtConfig({
       lang: 'en',
       start_url: '/practice',
       display: 'standalone',
-      // The launch screen takes one color for both themes, and white glares in the dark.
-      background_color: '#0a0d0d',
-      theme_color: '#0a0d0d',
+      // Chrome colors an installed app's bars from here, once, at install. The launch screen
+      // stays dark in both themes, because white glares in the dark.
+      background_color: PAGE_COLORS.dark,
+      theme_color: PAGE_COLORS.light,
+      color_scheme_dark: { theme_color: PAGE_COLORS.dark },
       categories: ['education'],
       icons: [
         { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },

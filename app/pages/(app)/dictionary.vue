@@ -115,7 +115,7 @@ usePageSeo({
       </div>
     </div>
 
-    <div class="grid min-h-dvh content-start items-start gap-8 md:grid-cols-2">
+    <div class="grid min-h-svh content-start items-start gap-8 md:grid-cols-2">
       <section
         data-view="meaning"
         aria-label="Meaning"

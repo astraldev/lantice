@@ -9,7 +9,7 @@ import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 
 const nodeVariants = cva(
-  'flex size-16 shrink-0 items-center justify-center rounded-full text-xl font-medium tabular-nums transition',
+  'relative isolate flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full text-xl font-medium tabular-nums transition',
   {
     variants: {
       state: {
@@ -101,7 +101,7 @@ function pick(id: string) {
       Stories did not load. Check your connection and reload the page.
     </p>
 
-    <div class="min-h-dvh">
+    <div class="min-h-svh">
       <div
         v-if="hasStories"
         class="grid animate-appear items-start gap-10 md:grid-cols-2 lg:gap-16"
@@ -126,6 +126,7 @@ function pick(id: string) {
               @click="pick(node.id)"
             >
               <span :class="node.nodeClass">
+                <UiSelectedDither v-if="node.isSelected" shape="disc" />
                 <Icon
                   v-if="node.isDone"
                   name="lucide:check"

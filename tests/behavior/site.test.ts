@@ -153,3 +153,41 @@ test('a file that is missing during a deploy is not saved as missing', async ({ 
     expect(response.headers()['cache-control'], path).toMatch(/no-cache|no-store/)
   }
 })
+
+test('no page grows or shrinks as a phone hides its address bar on scroll', async ({
+  app,
+}) => {
+  // The dynamic viewport height changes while the address bar slides away, and moves the footer.
+  await app.page.setViewportSize({ width: 375, height: 667 })
+  const sized: string[] = []
+
+  for (const path of PAGES) {
+    await app.open(path)
+    const selectors = await app.page.evaluate(() => {
+      const found: string[] = []
+      function read(rules: CSSRuleList) {
+        for (const rule of rules) {
+          if (rule instanceof CSSStyleRule) {
+            const { height, minHeight } = rule.style
+            if (
+              /dvh/.test(`${height} ${minHeight}`) &&
+              document.querySelector(rule.selectorText)
+            ) {
+              found.push(rule.selectorText)
+            }
+          }
+          if ('cssRules' in rule && rule.cssRules instanceof CSSRuleList) {
+            read(rule.cssRules)
+          }
+        }
+      }
+      for (const sheet of document.styleSheets) {
+        read(sheet.cssRules)
+      }
+      return found
+    })
+    sized.push(...selectors.map((selector) => `${path} ${selector}`))
+  }
+
+  expect(sized).toEqual([])
+})
