@@ -114,7 +114,7 @@ usePageSeo({
             description="Your progress and your words to practice will be removed from this device and the devices synced to it. Your name and preferences stay. You can't undo this."
             keep-label="Keep progress"
             confirm-label="Reset progress"
-            @confirmed="profileStore.resetProgress"
+            :confirm="profileStore.resetProgress"
           >
             <UiButton data-action="reset-progress">Reset progress</UiButton>
           </ProfileConfirmDialog>
@@ -123,7 +123,7 @@ usePageSeo({
             description="Your name, your progress and your words to practice will be removed from this device. You can't undo this."
             keep-label="Keep profile"
             confirm-label="Delete profile"
-            @confirmed="deleteProfile"
+            :confirm="deleteProfile"
           >
             <UiButton data-action="delete-profile" variant="danger">Delete profile</UiButton>
           </ProfileConfirmDialog>

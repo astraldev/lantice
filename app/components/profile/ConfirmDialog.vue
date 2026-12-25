@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { DialogClose } from 'reka-ui'
+import { shallowRef } from 'vue'
 
 export interface ConfirmDialogProps {
   /** Question to answer. */
@@ -10,17 +11,22 @@ export interface ConfirmDialogProps {
   keepLabel: string
   /** Text of the button that goes ahead. */
   confirmLabel: string
+  /** What the person confirms. The dialog closes when it is done. */
+  confirm: () => Promise<void>
 }
 
-const emit = defineEmits<{
-  confirmed: []
-}>()
+const props = defineProps<ConfirmDialogProps>()
 
-defineProps<ConfirmDialogProps>()
+const isOpen = shallowRef(false)
+
+async function goAhead() {
+  await props.confirm()
+  isOpen.value = false
+}
 </script>
 
 <template>
-  <UiDialog role="alertdialog" :title="title" :description="description">
+  <UiDialog v-model:open="isOpen" role="alertdialog" :title="title" :description="description">
     <template #trigger>
       <slot />
     </template>
@@ -28,9 +34,9 @@ defineProps<ConfirmDialogProps>()
       <DialogClose as-child>
         <UiButton data-action="keep">{{ keepLabel }}</UiButton>
       </DialogClose>
-      <DialogClose as-child @click="emit('confirmed')">
-        <UiButton data-action="confirm" variant="danger">{{ confirmLabel }}</UiButton>
-      </DialogClose>
+      <UiButton data-action="confirm" variant="danger" @click="goAhead">{{
+        confirmLabel
+      }}</UiButton>
     </div>
   </UiDialog>
 </template>

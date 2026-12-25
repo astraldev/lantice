@@ -50,9 +50,6 @@ test('stories that were never opened can be finished in a row without a connecti
     }
   }
 
-  // Leaves like a person does. A reload this soon would stop the last save.
-  await app.action('open-page', '/profile').first().click()
-  await expect.poll(() => app.readStat('stories-finished')).toEqual([STORIES_IN_A_ROW])
   await context.setOffline(false)
   await app.open('/profile')
   await expect.poll(() => app.readStat('stories-finished')).toEqual([STORIES_IN_A_ROW])

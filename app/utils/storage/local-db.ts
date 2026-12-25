@@ -78,7 +78,11 @@ export class LocalDb<TSchema extends DBSchema> {
     record: StoreValue<TSchema, TStore>,
   ): Promise<void> {
     const db = await this.open()
-    await db.put(store, record)
+    const transaction = db.transaction(store, 'readwrite')
+    const written = transaction.store.put(record)
+    // Commits at once, so a page that is closed right after a save does not lose it.
+    transaction.commit()
+    await Promise.all([written, transaction.done])
   }
 
   /**
@@ -109,7 +113,7 @@ export class LocalDb<TSchema extends DBSchema> {
   ): Promise<void> {
     const db = await this.open()
     const transaction = db.transaction(stores, 'readwrite')
-    await Promise.all([change(transaction), transaction.done])
+    await Promise.all([change(transaction).then(() => transaction.commit()), transaction.done])
   }
 
   private async open(): Promise<IDBPDatabase<TSchema>> {

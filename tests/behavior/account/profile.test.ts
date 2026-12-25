@@ -63,9 +63,7 @@ test('words typed without help are counted for their language, and skipped ones 
   await app.typeWords(typed)
   await expect(app.view('sentence-position')).toContainText('2 /')
 
-  // Leaves like a person does. A reload this soon would stop the last save.
-  await app.action('leave-story').click()
-  await app.action('open-page', '/profile').first().click()
+  await app.open('/profile')
 
   const known = new Set(typed.map((word) => word.toLowerCase()))
   known.delete(skipped.toLowerCase())

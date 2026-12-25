@@ -1,4 +1,5 @@
-import { union } from 'es-toolkit'
+import { useLocalStorage } from '@vueuse/core'
+import { omit, union } from 'es-toolkit'
 import { defineStore } from 'pinia'
 import { computed } from 'vue'
 
@@ -46,6 +47,7 @@ export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
 
   /** Find the place where an unfinished story was left. */
   async function findPlace(story: PlayableStory) {
+    await leftovers
     await accountStore.hydrate()
     const key = formatProgressKey({ storyId: story.id, direction: story.direction })
     const saved = await practiceDb.find('sessions', `${accountStore.accountId}:${key}`)
@@ -68,30 +70,51 @@ export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
     }))
   }
 
-  /** The newest progress of each story that is not written yet, by progress key. */
-  const waiting = new Map<string, SessionDraft>()
+  /**
+   * The newest progress of each story that is not in the database yet, by progress key. Local
+   * storage saves at once, so a page that is closed before the database is done loses nothing.
+   */
+  const unsaved = useLocalStorage<Record<string, SessionDraft>>(
+    'unsaved-progress',
+    {},
+    { shallow: true, flush: 'sync' },
+  )
   let isWriting = false
 
+  function findUnsaved() {
+    return Object.entries(unsaved.value)[0]
+  }
+
   /**
-   * Save progress. Fast typing asks for a save before the last one is done, so only the newest
-   * one waits. A queue of old ones would still be running when the page is closed.
+   * Write the unsaved progress to the database. Fast typing asks for a save before the last one
+   * is done, so only the newest one of each story waits.
    */
-  async function saveSession(record: SessionDraft) {
-    waiting.set(formatProgressKey(record), record)
+  async function writeUnsaved() {
     if (isWriting) {
       return
     }
     isWriting = true
     try {
-      // The loop also reaches what is added while it runs.
-      for (const [key, next] of waiting) {
-        waiting.delete(key)
-        await writeSession(next)
+      for (let next = findUnsaved(); next; next = findUnsaved()) {
+        const [key, record] = next
+        await writeSession(record)
+        // A newer one may have come in during the write.
+        if (unsaved.value[key] === record) {
+          unsaved.value = omit(unsaved.value, [key])
+        }
       }
     } finally {
       isWriting = false
     }
   }
+
+  async function saveSession(record: SessionDraft) {
+    unsaved.value = { ...unsaved.value, [formatProgressKey(record)]: record }
+    await writeUnsaved()
+  }
+
+  // Progress that an earlier visit had no time to write.
+  const leftovers = import.meta.client ? writeUnsaved() : undefined
 
   return { sessions, finishedKeys, isReady, isFinished, findSession, findPlace, saveSession }
 })

@@ -73,11 +73,22 @@ class PracticeDb extends LocalDb<PracticeSchema> {
     })
   }
 
-  /** Delete the progress and words of an account. */
-  async deleteRecords(accountId: string): Promise<void> {
-    await this.transact(RECORD_STORES, (transaction) =>
-      this.clearRecords(transaction, accountId),
-    )
+  /**
+   * Delete the progress and words of an account and save when, in one transaction. A page that is
+   * closed during the reset leaves all of it or none.
+   */
+  async resetProgress(accountId: string): Promise<void> {
+    await this.transact(['accounts', ...RECORD_STORES], async (transaction) => {
+      const accounts = transaction.objectStore('accounts')
+      const now = Date.now()
+      const [account] = await Promise.all([
+        accounts.get(accountId),
+        this.clearRecords(transaction, accountId),
+      ])
+      if (account) {
+        await accounts.put({ ...account, progressResetAtMs: now, updatedAtMs: now })
+      }
+    })
   }
 
   /** Delete an account with its progress and words. */
@@ -92,11 +103,13 @@ class PracticeDb extends LocalDb<PracticeSchema> {
     transaction: WriteTransaction<PracticeSchema>,
     accountId: string,
   ): Promise<void> {
-    for (const name of RECORD_STORES) {
-      const store = transaction.objectStore(name)
-      const keys = await store.index('by-account').getAllKeys(accountId)
-      await Promise.all(keys.map((key) => store.delete(key)))
-    }
+    await Promise.all(
+      RECORD_STORES.map(async (name) => {
+        const store = transaction.objectStore(name)
+        const keys = await store.index('by-account').getAllKeys(accountId)
+        await Promise.all(keys.map((key) => store.delete(key)))
+      }),
+    )
   }
 }
 

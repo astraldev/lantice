@@ -46,8 +46,9 @@ export const useProfileStore = defineStore('profile', () => {
    */
   async function resetProgress() {
     const { id } = await accountStore.ensureAccount()
-    await practiceDb.deleteRecords(id)
-    await accountStore.updateAccount(() => ({ progressResetAtMs: Date.now() }))
+    await practiceDb.resetProgress(id)
+    await accountStore.reload()
+    savedChanges.markEdited()
     savedChanges.markReplaced()
   }
 

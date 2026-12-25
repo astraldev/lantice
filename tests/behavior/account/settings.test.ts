@@ -74,11 +74,8 @@ test('resetting the progress keeps the name', async ({ app }) => {
 
   await app.action('reset-progress').click()
   await app.action('confirm').click()
+  await expect(app.action('confirm')).toHaveCount(0)
 
-  // Leaves like a person does. A reload this soon would stop the reset.
-  await app.action('open-page', '/profile').first().click()
-  await expect(app.view('stat', 'stories-finished')).toBeVisible()
-  await expect(app.action('open-recent-story')).toHaveCount(0)
   await app.open('/settings')
   await expect(app.action('type-name')).toHaveValue('Ada')
   await app.open('/profile')
