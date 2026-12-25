@@ -2,6 +2,8 @@
 import { computed } from 'vue'
 import type { StoryDirection, StoryListItem } from '~~/shared/types/corpus'
 
+import { useDictionary } from '~/composables/useDictionary'
+import { useNewWords } from '~/composables/useNewWords'
 import { formatPracticePath } from '~/utils/practice/route'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
@@ -15,6 +17,12 @@ export interface StoryPreviewProps {
 }
 
 const props = withDefaults(defineProps<StoryPreviewProps>(), { session: undefined })
+
+const dictionary = useDictionary()
+const newWords = useNewWords(() => props.story)
+const { newWordsShown } = useAppConfig().story
+const shownNewWords = computed(() => newWords.value.slice(0, newWordsShown))
+const moreNewWords = computed(() => newWords.value.length - shownNewWords.value.length)
 
 const path = computed(() =>
   formatPracticePath({
@@ -68,6 +76,33 @@ const progressText = computed(() => {
       </p>
     </div>
     <p>{{ progressText }}</p>
+    <div
+      v-if="newWords.length > 0"
+      data-view="new-words"
+      class="flex animate-appear flex-col gap-2"
+    >
+      <p class="text-sm text-(--ink-secondary)">New words in this story</p>
+      <ul class="flex flex-wrap gap-2">
+        <li v-for="word in shownNewWords" :key="word">
+          <button
+            data-action="open-new-word"
+            :data-value="word"
+            type="button"
+            class="word-chip press font-medium text-(--accent)"
+            :lang="story.language"
+            @click="dictionary.open({ word, language: story.language })"
+          >
+            {{ word }}
+          </button>
+        </li>
+        <li
+          v-if="moreNewWords > 0"
+          class="flex min-h-11 items-center px-1 text-(--ink-secondary)"
+        >
+          and {{ moreNewWords }} more
+        </li>
+      </ul>
+    </div>
     <UiButton data-action="open-story" variant="primary" :to="path" button-class="w-full">{{
       actionLabel
     }}</UiButton>

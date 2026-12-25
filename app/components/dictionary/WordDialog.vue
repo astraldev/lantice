@@ -20,6 +20,14 @@ const lookup = computed(() => dictionary.lookup.value ?? { word: '', language: '
     hides-description
     content-class="max-sm:mb-4"
   >
+    <p
+      v-if="lookup.reference"
+      data-view="reference"
+      class="-mt-3 text-sm text-(--ink-secondary) italic"
+    >
+      From
+      <bdi class="font-semibold text-(--accent)" lang="en">{{ lookup.reference }}</bdi>
+    </p>
     <DictionaryDefinition
       data-view="word-panel"
       :word="lookup.word"

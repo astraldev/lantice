@@ -5,7 +5,6 @@ import type { TextDirection } from '~~/shared/types/corpus'
 import { formatWordKey } from '~~/shared/utils/word-key'
 
 import type { WordTileState } from '~/components/practice/WordTile.vue'
-import { useDictionary } from '~/composables/useDictionary'
 import { useTileMotion } from '~/composables/useTileMotion'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { useTypingInput } from '~/composables/useTypingInput'
@@ -38,6 +37,8 @@ const emit = defineEmits<{
   skipped: []
   peeked: []
   paused: []
+  /** A finished word was tapped, to look it up. */
+  picked: [word: string]
 }>()
 
 const props = withDefaults(defineProps<TranslationCanvasProps>(), {
@@ -49,7 +50,6 @@ const props = withDefaults(defineProps<TranslationCanvasProps>(), {
   roomHeight: undefined,
 })
 
-const dictionary = useDictionary()
 const effects = useEffectsStore()
 const inputId = useId()
 const inputRef = useTemplateRef('typingInput')
@@ -161,10 +161,6 @@ function showEarlier() {
   earlierSentence.value = props.session.sentenceIndex
 }
 
-function lookUp(word: string) {
-  dictionary.open({ word, language: props.languageCode })
-}
-
 function focusInput() {
   if (!props.isPaused) {
     inputRef.value?.focus({ preventScroll: true })
@@ -244,7 +240,7 @@ defineExpose({ focusInput, findActiveTile, view, isLeaving })
         :key="key"
         v-bind="tile"
         :show-word-slots="showWordSlots"
-        @picked="lookUp"
+        @picked="emit('picked', $event)"
       />
       <span
         v-if="view.wordsLeft > 0"

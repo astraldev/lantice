@@ -8,6 +8,8 @@ interface SessionTimerOptions {
   isCompleted: MaybeRefOrGetter<boolean>
   /** Holds the clock without pausing the story. */
   isHeld: MaybeRefOrGetter<boolean>
+  /** Leaving the tab pauses the story. Otherwise it only holds the clock. */
+  pausesWhenHidden: MaybeRefOrGetter<boolean>
 }
 
 /** Measure practice time, pausing when the tab is hidden. */
@@ -16,13 +18,15 @@ export function useSessionTimer(options: SessionTimerOptions) {
   const hasStarted = shallowRef(false)
   const isPaused = shallowRef(false)
   const visibility = useDocumentVisibility()
-  const isRunning = computed(
+  /** The story is under way, whether or not the tab is on show. */
+  const isUnderWay = computed(
     () =>
       hasStarted.value &&
       !isPaused.value &&
       !toValue(options.isCompleted) &&
       !toValue(options.isHeld),
   )
+  const isRunning = computed(() => isUnderWay.value && visibility.value === 'visible')
 
   let countedUntilMs = 0
 
@@ -70,7 +74,7 @@ export function useSessionTimer(options: SessionTimerOptions) {
 
   watch(visibility, (state) => {
     // An open dialog already stops the clock, and a second one would cover it.
-    if (state === 'hidden' && isRunning.value) {
+    if (state === 'hidden' && isUnderWay.value && toValue(options.pausesWhenHidden)) {
       pause()
     }
   })

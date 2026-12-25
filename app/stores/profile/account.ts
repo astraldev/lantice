@@ -3,7 +3,12 @@ import { computed, ref, shallowRef } from 'vue'
 
 import { practiceDb, RECORD_STORES } from '~/stores/database/practice-db'
 import { useCourseStore } from '~/stores/practice/course'
-import { DEFAULT_NAME, mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
+import {
+  DEFAULT_NAME,
+  hasDetails,
+  mergeSnapshots,
+  parseSnapshot,
+} from '~/utils/storage/snapshot'
 import type {
   AccountPreferences,
   LocalAccount,
@@ -15,7 +20,11 @@ type AccountPatch = Partial<
   Pick<LocalAccount, 'displayName' | 'place' | 'ageRange' | 'preferences'>
 >
 
-const DEFAULT_PREFERENCES: AccountPreferences = { strictAccents: false, showWordSlots: true }
+const DEFAULT_PREFERENCES: AccountPreferences = {
+  strictAccents: false,
+  showWordSlots: true,
+  showTimer: true,
+}
 
 /** Copy a reactive account into a plain object, the only kind IndexedDB accepts. */
 function toPlainAccount(record: LocalAccount): LocalAccount {
@@ -42,7 +51,14 @@ export const useAccountStore = defineStore('account', () => {
   const editCount = ref(0)
 
   const accountId = computed(() => account.value?.id ?? null)
-  const preferences = computed(() => account.value?.preferences ?? DEFAULT_PREFERENCES)
+
+  // Saved before a preference existed, an account has no value for it.
+  const preferences = computed(() => ({
+    ...DEFAULT_PREFERENCES,
+    ...account.value?.preferences,
+  }))
+  /** True once someone has given a name, place or age range. */
+  const hasSavedDetails = computed(() => (account.value ? hasDetails(account.value) : false))
 
   /**
    * Saved data waits for this, so it never changes a page that Vue is still hydrating.
@@ -208,6 +224,7 @@ export const useAccountStore = defineStore('account', () => {
     account,
     accountId,
     isHydrated,
+    hasSavedDetails,
     revision,
     editCount,
     markEdited,

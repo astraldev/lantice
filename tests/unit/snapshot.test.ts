@@ -8,7 +8,7 @@ function buildSnapshot(id: string, updatedAtMs: number, completed: boolean): Pro
     account: {
       id,
       displayName: id,
-      preferences: { strictAccents: false, showWordSlots: true },
+      preferences: { strictAccents: false, showWordSlots: true, showTimer: true },
       createdAtMs: 1,
       updatedAtMs,
     },
@@ -37,6 +37,7 @@ function buildSnapshot(id: string, updatedAtMs: number, completed: boolean): Pro
         gloss: '',
         sourceSentence: 'A cat.',
         skipCount: updatedAtMs,
+        typedCount: 0,
         updatedAtMs,
       },
     ],
@@ -101,6 +102,15 @@ describe('parseSnapshot', () => {
     const account = { ...phone.account, place: 'At home', ageRange: '25 to 34' }
     const detailed = { ...phone, account }
     expect(parseSnapshot(JSON.stringify(detailed))).toEqual(detailed)
+  })
+
+  it('keeps the timer on for a profile saved before it could be switched off', () => {
+    const older = {
+      ...phone.account,
+      preferences: { strictAccents: false, showWordSlots: true },
+    }
+    const parsed = parseSnapshot(JSON.stringify({ ...phone, account: older }))
+    expect(parsed.account.preferences.showTimer).toBe(true)
   })
 
   it('rejects text that is not a profile', () => {

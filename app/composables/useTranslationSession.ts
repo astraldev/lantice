@@ -18,6 +18,8 @@ interface TranslationSessionOptions {
   autoAdvance?: MaybeRefOrGetter<boolean>
   /** Called when a sentence is done and another one follows. */
   onSentenceFinished?: (share: TypedShare) => void
+  /** Called with the story's word when it was typed in full, not skipped. */
+  onWordTyped?: (word: string) => void
 }
 
 type SavedSession = Pick<
@@ -82,13 +84,16 @@ export function useTranslationSession(options: TranslationSessionOptions) {
           key: formatWordKey(sentence.index, token.index),
           word: token.text,
           gloss: token.gloss ?? '',
-          sourceSentence: sentence.sourceText,
+          sentence,
         }))
         .filter((item) => keys.has(item.key)),
     )
   })
 
   function advance() {
+    if (activeToken.value && !isRevealed.value && reading.value?.completed) {
+      options.onWordTyped?.(activeToken.value.text)
+    }
     const alternative = reading.value?.completed?.alternative
     if (alternative) {
       typedRoute.value = activeRoute.value.take(wordIndex.value, alternative)

@@ -5,12 +5,15 @@ import type { PlayableStory } from '~~/shared/types/corpus'
 import { readSourceKey } from '~~/shared/utils/word-key'
 
 import { useDictionary } from '~/composables/useDictionary'
+import { usePracticeWords } from '~/composables/usePracticeWords'
+import type { SkippedWord } from '~/composables/usePracticeWords'
 import { useSessionTimer } from '~/composables/useSessionTimer'
 import { useTranslationSession } from '~/composables/useTranslationSession'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
 import { useAccountStore } from '~/stores/profile/account'
 import type { TypedShare } from '~/utils/practice/metrics'
+import { StoryParts } from '~/utils/practice/story-parts'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 
 interface PracticeRunOptions {
@@ -28,16 +31,33 @@ export function usePracticeRun({ story, isHeld, onSentenceFinished }: PracticeRu
   const historyStore = usePracticeHistoryStore()
   const skippedWordsStore = useSkippedWordsStore()
   const dictionary = useDictionary()
+  const practiceWords = usePracticeWords()
+  const { partMaxWords } = useAppConfig().story
+  /** A part was just finished, and the next one waits to be started. */
+  const isBetweenParts = shallowRef(false)
 
   const session = useTranslationSession({
     sentences: () => story.value?.sentences ?? [],
     strictAccents: () => accountStore.preferences.strictAccents,
     autoAdvance: useMediaQuery('(pointer: coarse)'),
-    onSentenceFinished,
+    onSentenceFinished(share) {
+      onSentenceFinished(share)
+      // Typing into a new part stops at its start. A saved place that opens a part does not.
+      if (parts.value.startsPart(session.sentenceIndex)) {
+        isBetweenParts.value = true
+      }
+    },
+    onWordTyped(word) {
+      // Only words typed in the language practiced can take a word off the list.
+      if (story.value?.direction === 'from-english') {
+        void skippedWordsStore.recordTypedWord({ language: story.value.language, word })
+      }
+    },
   })
   const timer = useSessionTimer({
     isCompleted: () => session.isCompleted,
-    isHeld: () => isHeld.value || dictionary.isOpen.value,
+    isHeld: () => isHeld.value || dictionary.isOpen.value || isBetweenParts.value,
+    pausesWhenHidden: () => accountStore.preferences.showTimer,
   })
   const isReady = shallowRef(false)
   const progressKey = computed(() => {
@@ -46,7 +66,13 @@ export function usePracticeRun({ story, isHeld, onSentenceFinished }: PracticeRu
       ? formatProgressKey({ storyId: current.id, direction: current.direction })
       : ''
   })
-  const canPlay = computed(() => isReady.value && !timer.isPaused && !session.isCompleted)
+  const parts = computed(() =>
+    StoryParts.of(story.value?.sentences ?? [], { maxWords: partMaxWords }),
+  )
+  const partIndex = computed(() => Math.max(0, parts.value.indexOf(session.sentenceIndex)))
+  const canPlay = computed(
+    () => isReady.value && !timer.isPaused && !session.isCompleted && !isBetweenParts.value,
+  )
 
   async function save() {
     const current = story.value
@@ -113,19 +139,29 @@ export function usePracticeRun({ story, isHeld, onSentenceFinished }: PracticeRu
     if (session.skippedKeys.length === skippedCount) {
       return
     }
-    const { language } = story.value.typed
     const key = session.skippedKeys.at(-1)
     const skipped = key && session.skippedWords.find((item) => item.key === readSourceKey(key))
     if (!skipped) {
       return
     }
-    const { word, gloss, sourceSentence } = skipped
-    void skippedWordsStore.recordSkippedWord({ language, word, gloss, sourceSentence })
+    void recordSkippedWord(skipped, story.value)
+  }
+
+  async function recordSkippedWord(skipped: SkippedWord, current: PlayableStory) {
+    const word = await practiceWords.read(skipped, current)
+    if (word) {
+      await skippedWordsStore.recordSkippedWord(word)
+    }
   }
 
   function restart() {
+    isBetweenParts.value = false
     session.restore()
     timer.restore()
+  }
+
+  function startNextPart() {
+    isBetweenParts.value = false
   }
 
   // Progress is saved after every word, and when a pause may be the end of the visit.
@@ -156,5 +192,17 @@ export function usePracticeRun({ story, isHeld, onSentenceFinished }: PracticeRu
     )
   })
 
-  return { session, timer, isReady, type, peek, skip, restart }
+  return {
+    session,
+    timer,
+    isReady,
+    parts,
+    partIndex,
+    isBetweenParts,
+    type,
+    peek,
+    skip,
+    restart,
+    startNextPart,
+  }
 }

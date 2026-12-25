@@ -15,6 +15,7 @@ function flipSentence(sentence: AlignedSentence): AlignedSentence {
     sourceText: sentence.targetText,
     targetText: sentence.sourceText,
     tokens,
+    readTokens: sentence.tokens,
   }
 }
 

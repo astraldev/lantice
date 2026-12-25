@@ -55,8 +55,21 @@ describe('useTranslationSession', () => {
     typeText(session, 'un ')
     session.skip()
     expect(session.skippedWords).toEqual([
-      { key: '0:1', word: 'été', gloss: 'summer', sourceSentence: 'The summer.' },
+      { key: '0:1', word: 'été', gloss: 'summer', sentence: sentences[0] },
     ])
+  })
+
+  it('reports the words typed in full, and not the skipped ones', () => {
+    const typed: string[] = []
+    const session = useTranslationSession({
+      sentences,
+      onWordTyped: (word) => typed.push(word),
+    })
+    typeText(session, 'un ')
+    session.skip()
+    session.skip()
+    typeText(session, 'oui')
+    expect(typed).toEqual(['Un', 'Oui'])
   })
 
   it('counts the missing letters of a skipped word against accuracy', () => {

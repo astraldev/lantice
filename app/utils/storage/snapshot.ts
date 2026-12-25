@@ -12,6 +12,8 @@ const preferencesSchema = v.object({
   strictAccents: v.boolean(),
   /** Upcoming words show how long they are. */
   showWordSlots: v.boolean(),
+  /** A clock runs while a story is practiced. Profiles from before the switch keep it. */
+  showTimer: v.optional(v.boolean(), true),
 })
 
 const accountSchema = v.object({
@@ -63,6 +65,10 @@ const skippedWordSchema = v.object({
   gloss: text,
   sourceSentence: text,
   skipCount: amount,
+  /** Times typed in full since it was last skipped. */
+  typedCount: v.optional(amount, 0),
+  /** Typed in full often enough after its last skip to leave the list. */
+  practicedAtMs: v.optional(amount),
   updatedAtMs: amount,
 })
 
@@ -108,7 +114,8 @@ export function formatWordId(
   return `${accountId}:${entry.language}:${entry.word.toLocaleLowerCase()}`
 }
 
-function hasDetails(account: LocalAccount): boolean {
+/** True once someone has given a name, place or age range. */
+export function hasDetails(account: LocalAccount): boolean {
   return account.displayName !== DEFAULT_NAME || Boolean(account.place ?? account.ageRange)
 }
 

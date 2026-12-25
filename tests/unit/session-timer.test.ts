@@ -14,7 +14,7 @@ describe('useSessionTimer', () => {
 
   it('counts from the first keystroke until the story is finished', () => {
     const isCompleted = ref(false)
-    const timer = useSessionTimer({ isCompleted, isHeld: false })
+    const timer = useSessionTimer({ isCompleted, isHeld: false, pausesWhenHidden: true })
 
     vi.advanceTimersByTime(5000)
     timer.start()
@@ -27,7 +27,7 @@ describe('useSessionTimer', () => {
 
   it('leaves out the time spent paused or looking up a word', () => {
     const isHeld = ref(false)
-    const timer = useSessionTimer({ isCompleted: false, isHeld })
+    const timer = useSessionTimer({ isCompleted: false, isHeld, pausesWhenHidden: true })
 
     timer.start()
     vi.advanceTimersByTime(1200)
@@ -42,7 +42,11 @@ describe('useSessionTimer', () => {
   })
 
   it('goes on from a saved time', () => {
-    const timer = useSessionTimer({ isCompleted: false, isHeld: false })
+    const timer = useSessionTimer({
+      isCompleted: false,
+      isHeld: false,
+      pausesWhenHidden: true,
+    })
 
     timer.start()
     vi.advanceTimersByTime(700)

@@ -118,3 +118,16 @@ test('the theme stays the way it was switched', async ({ app }) => {
 
   await expect(app.page.locator('html')).toHaveClass(/dark/)
 })
+
+test('turning the timer off takes the clock out of stories', async ({ app }) => {
+  await app.startStory('fr', 'A0')
+  await expect(app.view('timer')).toBeVisible()
+
+  await app.open('/settings')
+  await app.action('show-more-settings').click()
+  await app.action('switch-timer').click()
+  await expect(app.action('switch-timer')).toHaveAttribute('data-state', 'unchecked')
+  await app.startStory('fr', 'A0')
+
+  await expect(app.view('timer')).toHaveCount(0)
+})

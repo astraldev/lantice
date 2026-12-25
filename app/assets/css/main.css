@@ -189,6 +189,13 @@ body {
   }
 }
 
+/* The installed app, where the page starts right under the status bar with no address bar. */
+@custom-variant standalone {
+  @media (display-mode: standalone) {
+    @slot;
+  }
+}
+
 @utility word-box {
   display: inline-flex;
   min-height: --spacing(12);
@@ -211,6 +218,23 @@ body {
     var(--half) right 12px top / 4px 4px repeat-y,
     var(--half) right 16px top / 4px 4px repeat-y,
     var(--quarter) right top / 4px 4px;
+}
+
+/* A word that opens its meaning. */
+@utility word-chip {
+  display: flex;
+  min-height: --spacing(11);
+  align-items: center;
+  gap: --spacing(2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-2xl);
+  background-color: var(--accent-soft);
+  padding-inline: --spacing(3);
+  transition: border-color 150ms;
+
+  &:hover {
+    border-color: var(--accent);
+  }
 }
 
 @utility dither-fade-mask {

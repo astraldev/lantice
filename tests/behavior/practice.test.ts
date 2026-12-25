@@ -57,7 +57,7 @@ test('a finished story is marked on the stories page and counted in the profile'
   await app.typeWords(listAllWords(story))
   await expect(app.view('story-summary')).toBeVisible()
 
-  await app.action('leave-story').click()
+  await app.action('open-page', '/practice').click()
   await app.action('change-level').click()
   await app.action('pick-level', 'A0').click()
   await app.open('/practice')
@@ -451,4 +451,46 @@ test('the next story opens at its top after a summary that was scrolled', async 
   await expect(app.action('type-word')).toBeFocused()
   await expect(app.view('read-sentence')).toBeInViewport({ ratio: 1 })
   expect(await app.page.evaluate(() => window.scrollY)).toBe(0)
+})
+
+test('a long story stops between its parts, and goes on from there', async ({ app }) => {
+  const story = await app.startStory('de', 'B2')
+  await expect(app.view('part-position')).toHaveText(/^Part 1 of \d+$/)
+  const position = (await app.view('sentence-position').textContent()) ?? ''
+  const sentenceCount = Number(position.split('/')[1])
+  const firstPart = story.sentences.slice(0, sentenceCount)
+
+  await app.skipWords(firstPart.reduce((sum, item) => sum + item.tokens.length, 0))
+  await expect(app.view('part-break')).toBeVisible()
+  await app.action('next-part').click()
+
+  await expect(app.view('part-position')).toHaveText(/^Part 2 of \d+$/)
+  await expect(app.action('type-word')).toBeFocused()
+})
+
+test('a beginner story lists the words no finished story used', async ({ app }) => {
+  await app.pickLevel('A1')
+  await app.open('/practice')
+
+  await expect(app.view('new-words')).toBeVisible()
+  await expect(app.action('open-new-word').first()).toBeVisible()
+})
+
+test('a finished English word opens the French word it stands for', async ({ app }) => {
+  // The meanings come from an outside service. Only cœur means heart here.
+  await app.page.route('**/api/dictionary/**', (route) => {
+    const word = new URL(route.request().url()).searchParams.get('word') ?? ''
+    const definition = word === 'cœur' ? 'heart' : `meaning of ${word}`
+    return route.fulfill({
+      json: [{ word, partOfSpeech: 'noun', definitions: [definition], sourceUrl: '' }],
+    })
+  })
+  await app.open('/practice/fr/a1?story=fr-gasp-0030-feelings&to=en')
+  await expect(app.action('type-word')).toBeFocused()
+
+  await app.typeWords(['My', 'heart'])
+  await app.words('completed').nth(1).click()
+
+  await expect(app.page.getByRole('dialog')).toContainText('cœur')
+  await expect(app.view('reference')).toContainText('heart')
 })

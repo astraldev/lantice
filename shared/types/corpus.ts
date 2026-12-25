@@ -40,6 +40,8 @@ export interface AlignedSentence {
   tokens: TargetWordToken[]
   /** Extensions on the English words by position, since those words are not stored. */
   sourceExt?: Record<number, TokenExtensions>
+  /** Words of the side being read, kept when the English side is the one typed. */
+  readTokens?: TargetWordToken[]
 }
 
 /** Credit for a story collection. */

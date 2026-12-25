@@ -15,5 +15,10 @@ export function usePreferences() {
     set: (value) => void accountStore.updatePreferences({ strictAccents: value }),
   })
 
-  return { showWordSlots, strictAccents }
+  const showTimer = computed({
+    get: () => accountStore.preferences.showTimer,
+    set: (value) => void accountStore.updatePreferences({ showTimer: value }),
+  })
+
+  return { showWordSlots, strictAccents, showTimer }
 }

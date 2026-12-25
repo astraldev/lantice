@@ -9,6 +9,7 @@ import { useDictionary } from '~/composables/useDictionary'
 import { usePageQuery } from '~/composables/usePageQuery'
 import { usePageSeo } from '~/composables/usePageSeo'
 import { usePracticeRun } from '~/composables/usePracticeRun'
+import { usePracticeWords } from '~/composables/usePracticeWords'
 import { useTypingRoom } from '~/composables/useTypingRoom'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useAccountStore } from '~/stores/profile/account'
@@ -36,6 +37,9 @@ const { readQuery } = usePageQuery()
 const accountStore = useAccountStore()
 const historyStore = usePracticeHistoryStore()
 const dictionary = useDictionary()
+const practiceWords = usePracticeWords()
+/** Word tapped last, so an answer for an earlier tap does not open over it. */
+let lookedUpWord = ''
 
 const language = computed(() => findSupportedLanguage(String(route.params.lang)))
 const level = computed(
@@ -55,7 +59,19 @@ const lessonRef = useTemplateRef('lesson')
 const canvasRef = useTemplateRef('canvas')
 const isReporting = shallowRef(false)
 const { celebrate } = useConfetti(() => canvasRef.value?.findActiveTile())
-const { session, timer, isReady, type, peek, skip, restart } = usePracticeRun({
+const {
+  session,
+  timer,
+  isReady,
+  parts,
+  partIndex,
+  isBetweenParts,
+  type,
+  peek,
+  skip,
+  restart,
+  startNextPart,
+} = usePracticeRun({
   story,
   isHeld: isReporting,
   onSentenceFinished(share) {
@@ -90,20 +106,42 @@ const storyTitle = computed(() => details.value?.title ?? '')
 const levelSummary = CEFR_LEVELS.find(({ code }) => code === level.value)?.summary ?? ''
 const levelLabel = computed(() => `${languageName.value} ${level.value}`)
 
-const sentenceCount = computed(() => story.value?.sentences.length ?? 0)
+/** Between parts the header still shows the one just finished. */
+const shownPartIndex = computed(() => partIndex.value - (isBetweenParts.value ? 1 : 0))
+/** The part being practiced, which a short story fills alone. */
+const part = computed(() => parts.value.at(shownPartIndex.value) ?? { start: 0, end: 0 })
+const partSentenceCount = computed(() => part.value.end - part.value.start)
+const partLabel = computed(() =>
+  parts.value.count > 1 ? `Part ${shownPartIndex.value + 1} of ${parts.value.count}` : '',
+)
+/** Between parts the cursor already waits in the next part, so the finished one reads as full. */
+const sentenceInPart = computed(() =>
+  isBetweenParts.value
+    ? partSentenceCount.value
+    : session.sentenceIndex - part.value.start + 1,
+)
 const sentenceLabel = computed(() =>
-  sentenceCount.value > 0 ? `${session.sentenceIndex + 1} / ${sentenceCount.value}` : '',
+  partSentenceCount.value > 0 ? `${sentenceInPart.value} / ${partSentenceCount.value}` : '',
 )
 /** The sentence to read changes together with the words below it. */
 const readIndex = computed(() => canvasRef.value?.view.sentenceIndex ?? session.sentenceIndex)
 const progressPercent = computed(() => {
-  if (session.isCompleted) {
+  if (session.isCompleted || isBetweenParts.value) {
     return 100
   }
-  return (session.sentenceIndex / Math.max(sentenceCount.value, 1)) * 100
+  return (
+    ((session.sentenceIndex - part.value.start) / Math.max(partSentenceCount.value, 1)) * 100
+  )
 })
 
-const canPause = computed(() => story.value !== null && !session.isCompleted)
+const canPause = computed(
+  () => story.value !== null && !session.isCompleted && !isBetweenParts.value,
+)
+const formattedDuration = computed(() =>
+  accountStore.preferences.showTimer
+    ? formatElapsedDuration(timer.activeDurationMs)
+    : undefined,
+)
 /** A story is open and not finished. Only then does the page fit the screen of a phone. */
 const isTyping = computed(() => canPause.value && !hasFailed.value)
 /** The words are on screen with no dialog over them, so the field can have the focus. */
@@ -163,6 +201,26 @@ function measureKeyboard() {
   keyboardInset.value = Math.max(0, Math.round(covered))
 }
 
+/** A typed English word opens the word of the story's language that it stands for, when one is found. */
+async function lookUp(word: string) {
+  const current = story.value
+  const sentence = session.activeSentence
+  if (!current || !sentence) {
+    return
+  }
+  lookedUpWord = word
+  const found = await practiceWords.read({ word, gloss: '', sentence }, current)
+  // A word tapped while this one was being found wins.
+  if (lookedUpWord !== word) {
+    return
+  }
+  if (found && found.language !== current.typed.language) {
+    dictionary.open({ word: found.word, language: found.language, reference: word })
+    return
+  }
+  dictionary.open({ word, language: current.typed.language })
+}
+
 function insertAccent(char: string) {
   // The button stands in for the letter that was refused.
   if (session.wrongLetter) {
@@ -173,9 +231,13 @@ function insertAccent(char: string) {
 }
 
 // The next story has the same path, so the page would stay where the summary was scrolled to.
-watch([isReady, () => session.isCompleted], () => window.scrollTo({ top: 0 }), {
-  flush: 'post',
-})
+watch(
+  [isReady, () => session.isCompleted, isBetweenParts],
+  () => window.scrollTo({ top: 0 }),
+  {
+    flush: 'post',
+  },
+)
 watch(takesKeys, () => canvasRef.value?.focusInput(), { flush: 'post' })
 
 usePageSeo({
@@ -191,12 +253,15 @@ usePageSeo({
     :data-keyboard-open="isKeyboardOpen || undefined"
     :style="pageStyle"
   >
+    <SiteHeader v-if="session.isCompleted" />
     <PracticeHeader
+      v-else
       :title="storyTitle"
       :level-label="levelLabel"
-      :formatted-duration="formatElapsedDuration(timer.activeDurationMs)"
+      :formatted-duration="formattedDuration"
       :progress-percent="progressPercent"
       :sentence-label="sentenceLabel"
+      :part-label="partLabel"
       :can-pause="canPause"
       @paused="timer.pause"
     />
@@ -220,6 +285,14 @@ usePageSeo({
       </section>
 
       <p v-else-if="!story" class="text-(--ink-secondary)" role="status">Opening story…</p>
+
+      <PracticePartBreak
+        v-else-if="isBetweenParts"
+        :story-title="storyTitle"
+        :finished-part="shownPartIndex + 1"
+        :part-count="parts.count"
+        @continued="startNextPart"
+      />
 
       <PracticeStorySummary
         v-else-if="session.isCompleted"
@@ -255,6 +328,7 @@ usePageSeo({
             @typed="type"
             @skipped="skip"
             @peeked="peek"
+            @picked="lookUp"
             @paused="timer.pause"
           />
         </div>

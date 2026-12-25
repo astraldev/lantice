@@ -55,7 +55,8 @@ rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md)
 - Skip moves on by itself. Only the last word of a sentence waits, with a Next button.
 - Earlier words fold behind "See previous" only when the sentence takes a lot of room.
 - On phones the page fits the screen and the footer hides only while a story is being typed. The
-  summary after it scrolls like any page.
+  summary after it scrolls like any page, under the site header in place of the story bar.
+- A story longer than `story.partMaxWords` stops between its parts, on a screen of its own.
 - Every control in the tools bar is a `raised` button, an icon one too.
 
 - A wrong letter stays in the word, struck through in the accent, and blocks typing until it is
@@ -88,6 +89,8 @@ line under the logo.
 
 ## Phones
 
+- Size by `svh`, never `dvh`, except on the typing screen. `dvh` changes while a phone's address bar
+  slides away on scroll, and the footer jumps.
 - Check at 375px. Short lines, such as a toast, a header or the version, stay on one line. Shorten
   the words before making the text smaller.
 - A tall dialog puts the picture first and its options below, aligned left.
@@ -121,6 +124,8 @@ with color and a little confetti, not a sentence. Wording follows the
 - Never hand-draw SVG, except backgrounds and small accents (`SitePageAccents`). Illustrations are files in `public/illustrations`, shown with
   `UiIllustration`. They take the `--art-*` roles: outlines on light, muted fills on dark.
 - Dither always takes the accent (`UiDither`). Use it sparingly, and keep the footer band.
+- A selected card is a `UiChoiceCard`, which draws the moving dither on its right edge
+  (`UiSelectedDither`). A selected story circle takes the same dither. Never only a tint.
 - Icons are `<Icon name="lucide:...">`, with the full name written out.
 
 ## Shared pictures
