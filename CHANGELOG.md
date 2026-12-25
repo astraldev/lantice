@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.4.1 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/64577d9...da183ae)
+
+### Features
+
+- **practice:** Show the settings of a story before it starts ([da183ae](https://github.com/astraldev/lantice/commit/da183ae))
+  - Tapping the selected story on the Stories page starts it.
+  - Following a story in custom practice stays within one story, and amounts that no story can fill are disabled.
+  - The dither on a selected card is wider.
+
+### Fixes
+
+- **practice:** Forget the place of a restarted story ([1b77ffa](https://github.com/astraldev/lantice/commit/1b77ffa))
+  - A keyboard suggestion replaces a mistyped word and leaves no letters in the next one.
+- **typing:** Keep the words still while typing ([4ce827e](https://github.com/astraldev/lantice/commit/4ce827e))
+  - On phones the words on the home page stay above the keyboard, without an empty row.
+  - The Space hint shows only with a physical keyboard.
+
 ## 1.4.0 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/af6e82f...adbe1c3)
