@@ -124,8 +124,8 @@ with color and a little confetti, not a sentence. Wording follows the
 - Never hand-draw SVG, except backgrounds and small accents (`SitePageAccents`). Illustrations are files in `public/illustrations`, shown with
   `UiIllustration`. They take the `--art-*` roles: outlines on light, muted fills on dark.
 - Dither always takes the accent (`UiDither`). Use it sparingly, and keep the footer band.
-- A selected card is a `UiChoiceCard`, which draws the moving dither on its right edge
-  (`UiSelectedDither`). A selected story circle takes the same dither. Never only a tint.
+- A selected card is a `UiChoiceCard`, which draws the moving dither on its right edge. A
+  selected story circle is solid accent instead. Never only a tint.
 - Icons are `<Icon name="lucide:...">`, with the full name written out.
 
 ## Shared pictures

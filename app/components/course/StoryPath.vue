@@ -9,11 +9,11 @@ import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 
 const nodeVariants = cva(
-  'relative isolate flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full text-xl font-medium tabular-nums transition',
+  'flex size-16 shrink-0 items-center justify-center rounded-full text-xl font-medium tabular-nums transition',
   {
     variants: {
       state: {
-        selected: 'bg-(--accent-soft) text-(--ink-primary)',
+        selected: 'bg-(--accent-fill) text-(--accent-ink)',
         finished: 'bg-(--correct-soft) text-(--correct)',
         open: 'bg-(--surface-subtle) text-(--ink-secondary) group-hover:bg-(--border-subtle) group-active:bg-(--border-subtle)',
       },
@@ -126,7 +126,6 @@ function pick(id: string) {
               @click="pick(node.id)"
             >
               <span :class="node.nodeClass">
-                <UiSelectedDither v-if="node.isSelected" shape="disc" />
                 <Icon
                   v-if="node.isDone"
                   name="lucide:check"
