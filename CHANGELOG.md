@@ -1,5 +1,62 @@
 # Changelog
 
+## 1.3.0 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/6b675cb...3c3a670)
+
+### Features
+
+- **corpus:** Add Russian, and at least ten stories at every level up to B1 ([a0978cf](https://github.com/astraldev/lantice/commit/a0978cf))
+  - Russian is the seventh language.
+  - Picture books from Global Storybooks and two poems are translated here, from published English.
+  - The new stories accept English contractions, both word orders after a quote, and some synonyms.
+  - The build is split into sources, stories and output, and each source checks its own settings.
+  - Word types and corpus data live together in `shared`.
+- **practice:** Practice missed words as gaps in story sentences ([7673ede](https://github.com/astraldev/lantice/commit/7673ede))
+  - A page of its own shows each word as a gap in a sentence from a story. The profile opens it.
+  - A word that needed at least half of its letters shown counts as missed too.
+  - The profile shows how many words were typed without help in each language.
+- **settings:** Show the timer as a normal setting ([1529bbf](https://github.com/astraldev/lantice/commit/1529bbf))
+  - It is a switch below Effects and in the pause dialog, and a checkbox before the first story.
+  - Onboarding starts at the language for someone who gave their details before.
+  - The reset, the privacy page and the terms name the words to practice.
+- **home:** Tell a story in 25 phrases that keeps its place ([3fae99e](https://github.com/astraldev/lantice/commit/3fae99e))
+  - The place is saved for each language on this device, and Start over goes back to the start.
+  - An info button names the author of the book.
+  - Show next letter moves on from a word that is already full.
+
+### Fixes
+
+- **dictionary:** Find the meaning of inflected Russian words ([f28e864](https://github.com/astraldev/lantice/commit/f28e864))
+  - The dictionary writes base forms with a stress mark, which the address of a page does not have.
+  - The server uses es-toolkit, and the report route writes its own log line.
+- **ui:** Mark selected cards with the moving dither, and steady the installed app ([b8a8b6d](https://github.com/astraldev/lantice/commit/b8a8b6d))
+  - Every choice card draws the moving dither when it is selected. A selected story circle is solid.
+  - The headers and the navigation bar of the installed app fit its theme and its screen.
+  - The Stories and Dictionary pages keep their height while a phone hides its address bar.
+  - A shared picture shows zeros too.
+
+### Refactors
+
+- **app:** Build practice as a small core with extensions ([2a64a1f](https://github.com/astraldev/lantice/commit/2a64a1f))
+  - The typing rules are plain code in `practice/core`. The typing store runs them and tells the extensions what happened.
+  - Stores only hold state, and all settings are in one store.
+  - A story longer than 120 words stops between its parts, to go on or to stop there.
+  - A skipped English word saves the French word that it translates.
+  - A word leaves the words to practice after it is typed without help 3 times.
+  - Progress is saved once for each word, not after each letter.
+  - es-toolkit, VueUse and nanime replace hand-written helpers.
+
+### Documentation
+
+- Describe the practice core, the extensions and the new file layout ([3c3a670](https://github.com/astraldev/lantice/commit/3c3a670))
+
+### Tests
+
+- Keep only integration and behavior tests ([f5bc5ef](https://github.com/astraldev/lantice/commit/f5bc5ef))
+  - Unit tests of single functions are gone.
+  - Behavior tests act like a person. Pairing uses two real devices, and a page is left by its links.
+
 ## 1.2.7 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/826affd...7c109e0)
