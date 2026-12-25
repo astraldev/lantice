@@ -23,6 +23,7 @@ defineProps<PauseDialogProps>()
       <UiButton data-action="keep-playing" variant="primary">Keep playing</UiButton>
     </DialogClose>
     <ProfilePreferenceList :has-accents="hasAccents" />
+    <ProfileMoreSettings />
     <div class="grid grid-cols-2 gap-3">
       <UiButton data-action="start-over" @click="emit('restarted')">Start over</UiButton>
       <UiButton data-action="leave-paused-story" to="/practice">Leave story</UiButton>
