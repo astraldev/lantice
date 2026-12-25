@@ -232,14 +232,33 @@ test('switching to English shows the translation, and keeps its own progress', a
   await app.action('pick-level', 'A0').click()
   await app.open('/practice')
   await app.action('choose-direction').selectOption('to-english')
-  await app.action('pick-story', story.id).click()
   await app.action('open-story').click()
+  await app.action('continue').click()
 
   await expect(app.view('sentence-position')).toContainText('1 /')
   await expect(app.view('read-sentence')).toHaveText(story.sentences[0]?.targetText ?? '')
   await expect(app.action('type-word')).toBeFocused()
   await app.typeWords((story.sentences[0]?.sourceText ?? '').match(/[\p{L}']+/gu) ?? [])
   await expect(app.view('sentence-position')).toContainText('2 /')
+})
+
+test('tapping a story selects it, and tapping it again opens its settings', async ({
+  app,
+}) => {
+  await app.pickLevel('A0')
+  const second = (await app.listStories('fr', 'A0'))[1]
+  await app.open('/practice')
+
+  await app.action('pick-story', second?.id).click()
+  await expect(app.view('story-preview')).toContainText(second?.title ?? '')
+  await app.action('pick-story', second?.id).click()
+  await expect(app.action('pick-first-story')).toHaveCount(1)
+  await app.action('check-timer').click()
+  await app.action('continue').click()
+
+  await expect(app.view('timer')).toHaveCount(0)
+  await expect(app.view('page-title')).toContainText(second?.title ?? '')
+  await expect(app.action('type-word')).toBeFocused()
 })
 
 test('the letter button gives away one letter at a time', async ({ app }) => {
@@ -305,6 +324,25 @@ test.describe('on a touch screen', () => {
     await expect(app.view('wrong-letter')).toHaveText('#')
   })
 
+  test('a keyboard suggestion replaces a mistyped word', async ({ app }) => {
+    const story = await app.startStory('fr', 'A0')
+    const keyboard = await app.page.context().newCDPSession(app.page)
+    const [word = ''] = listWords(story, 0)
+    const mistyped = `${word.charAt(0)}#`
+
+    for (const text of [mistyped, `${mistyped}x`]) {
+      await keyboard.send('Input.imeSetComposition', {
+        text,
+        selectionStart: text.length,
+        selectionEnd: text.length,
+      })
+    }
+    await keyboard.send('Input.insertText', { text: `${word} ` })
+
+    await expect(app.words('completed')).toHaveText(word)
+    await expect(app.view('wrong-letter')).toHaveCount(0)
+  })
+
   test('a word that the keyboard is still composing moves on when it is finished', async ({
     app,
   }) => {
@@ -339,7 +377,7 @@ test('a finished word opens its meaning without losing the place', async ({ app 
 })
 
 test('starting over from the pause screen clears the story', async ({ app }) => {
-  const story = await app.startStory('fr', 'A0')
+  const story = await app.startStory('fr', 'A1')
   await app.typeWords([...listWords(story, 0), listWords(story, 1)[0] ?? ''])
   await expect(app.words('completed')).toHaveCount(1)
 
@@ -349,6 +387,11 @@ test('starting over from the pause screen clears the story', async ({ app }) => 
   await expect(app.view('sentence-position')).toContainText('1 /')
   await expect(app.words('completed')).toHaveCount(0)
   await expect(app.action('type-word')).toBeEnabled()
+
+  await app.open('/practice')
+  await expect(app.view('story-preview')).toContainText(`${story.sentences.length} sentences`)
+  await app.open('/profile')
+  await expect(app.action('open-recent-story', story.id)).toHaveCount(0)
 })
 
 test('leaving from the pause screen keeps the place', async ({ app }) => {
@@ -636,7 +679,7 @@ test('custom practice has the number of sentences that was picked, and can start
   await expect(app.action('type-word')).toBeFocused()
 })
 
-test('custom practice that follows a story asks for its sentences in order', async ({
+test('custom practice that follows a story stays within one story, in order', async ({
   app,
 }) => {
   const stories = await Promise.all(
@@ -644,8 +687,13 @@ test('custom practice that follows a story asks for its sentences in order', asy
   )
   await app.pickLevel('A0')
   await app.action('pick-practice-kind', 'custom').click()
+  await app.action('pick-sentence-count', '50').click()
   await app.action('pick-order', 'story').click()
+  await expect(app.action('pick-sentence-count', '15')).toBeDisabled()
+  await expect(app.action('pick-sentence-count', '10')).toHaveAttribute('aria-pressed', 'true')
   await app.action('continue').click()
+
+  await expect(app.view('sentence-position')).toHaveText('1 / 10')
 
   await expect(app.view('read-sentence')).not.toHaveText('')
   const first = await app.view('read-sentence').textContent()

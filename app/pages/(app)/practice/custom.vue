@@ -9,6 +9,7 @@ import { orientStory } from '#shared/utils/orient-story'
 import { formatLevelPath } from '~/composables/corpus/useCorpusLevel'
 import { usePageSeo } from '~/composables/page/usePageSeo'
 import { useBrowserData } from '~/composables/useBrowserData'
+import { fitSentenceCount } from '~/practice/custom-round'
 import { useSessionStore } from '~/practice/stores/session/session'
 import { useTimerStore } from '~/practice/stores/session/timer'
 import { useTypingStore } from '~/practice/stores/typing'
@@ -18,6 +19,7 @@ import { useSettingsStore } from '~/stores/profile/settings'
 
 definePageMeta({ layout: 'practice' })
 
+const { customSentenceCounts } = useAppConfig().story
 const settings = useSettingsStore()
 const session = useSessionStore()
 const timer = useTimerStore()
@@ -47,9 +49,18 @@ async function loadRound(): Promise<PlayableText> {
   const { course, practice } = settings
   const path = formatLevelPath(course)
 
-  const list = await $fetch<StoryListItem[]>(`${path}/index.json`)
+  const list = shuffle(await $fetch<StoryListItem[]>(`${path}/index.json`))
+  const sentenceCount = fitSentenceCount({
+    ...practice,
+    stories: list,
+    offered: customSentenceCounts,
+  })
+  const picked =
+    practice.order === 'story'
+      ? list.filter((item) => item.sentenceCount >= sentenceCount).slice(0, 1)
+      : list
   const stories = await Promise.all(
-    shuffle(list).map(async (item) =>
+    picked.map(async (item) =>
       orientStory(await $fetch<Story>(`${path}/${item.id}.json`), course.direction),
     ),
   )
@@ -65,7 +76,7 @@ async function loadRound(): Promise<PlayableText> {
     read: first.read,
     typed: first.typed,
     sentences: sentences
-      .slice(0, practice.sentenceCount)
+      .slice(0, sentenceCount)
       .map((sentence, index) => ({ ...sentence, index })),
   }
 }

@@ -1,10 +1,28 @@
 <script setup lang="ts">
 import { storeToRefs } from 'pinia'
+import { computed } from 'vue'
 
+import { useCorpusLevel } from '~/composables/corpus/useCorpusLevel'
+import { fitSentenceCount } from '~/practice/custom-round'
 import { useSettingsStore } from '~/stores/profile/settings'
 
 const { customSentenceCounts } = useAppConfig().story
-const { practice } = storeToRefs(useSettingsStore())
+const { course, practice } = storeToRefs(useSettingsStore())
+const { stories } = useCorpusLevel(course)
+
+const selectedCount = computed(() => fitCount(practice.value.sentenceCount))
+const counts = computed(() =>
+  customSentenceCounts.map((count) => ({ count, isAvailable: fitCount(count) === count })),
+)
+
+function fitCount(sentenceCount: number) {
+  return fitSentenceCount({
+    stories: stories.value,
+    order: practice.value.order,
+    sentenceCount,
+    offered: customSentenceCounts,
+  })
+}
 </script>
 
 <template>
@@ -40,11 +58,12 @@ const { practice } = storeToRefs(useSettingsStore())
       <legend class="mb-3 font-medium">Sentences</legend>
       <div class="grid grid-cols-3 gap-3 sm:grid-cols-6">
         <UiChoiceCard
-          v-for="count in customSentenceCounts"
+          v-for="{ count, isAvailable } in counts"
           :key="count"
           data-action="pick-sentence-count"
           :data-value="count"
-          :is-selected="count === practice.sentenceCount"
+          :is-selected="count === selectedCount"
+          :disabled="!isAvailable"
           @click="practice.sentenceCount = count"
         >
           <span class="font-medium tabular-nums">{{ count }}</span>

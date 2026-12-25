@@ -14,7 +14,7 @@ const { showWordSlots, strictAccents, showTimer } = storeToRefs(useSettingsStore
 </script>
 
 <template>
-  <fieldset class="flex flex-wrap gap-x-8 text-(--ink-secondary)">
+  <fieldset class="flex flex-col items-start text-(--ink-secondary)">
     <legend class="mb-1 font-medium text-(--ink-primary)">While you type</legend>
     <UiCheckbox data-action="check-word-lengths" v-model="showWordSlots"
       >Show how long each word is</UiCheckbox

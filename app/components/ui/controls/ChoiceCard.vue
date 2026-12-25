@@ -2,10 +2,10 @@
 import { cva } from 'class-variance-authority'
 import { computed } from 'vue'
 
-const DITHER_CLASS = 'absolute inset-y-0 right-0 -z-10 w-1/4 animate-appear mask-l-from-10%'
+const DITHER_CLASS = 'absolute inset-y-0 right-0 -z-10 w-9/20 animate-appear mask-l-from-10%'
 
 const cardVariants = cva(
-  'relative isolate flex size-full gap-4 overflow-hidden rounded-2xl transition',
+  'relative isolate flex size-full gap-4 overflow-hidden rounded-2xl transition disabled:cursor-not-allowed disabled:opacity-45',
   {
     variants: {
       layout: {
@@ -15,7 +15,8 @@ const cardVariants = cva(
       },
       selected: {
         true: 'bg-(--accent-soft)',
-        false: 'bg-(--surface-subtle) hover:bg-(--border-subtle) active:bg-(--border-subtle)',
+        false:
+          'bg-(--surface-subtle) hover:bg-(--border-subtle) active:bg-(--border-subtle) disabled:bg-(--surface-subtle)',
       },
     },
   },

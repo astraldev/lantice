@@ -2,13 +2,15 @@
 import { computed } from 'vue'
 
 import type { StoryDirection, StoryListItem } from '#shared/types/corpus'
-import { formatPracticePath } from '~/practice/route'
+import { hasPlace } from '~/practice/stores/records/practice-history'
 import { useSettingsStore } from '~/stores/profile/settings'
 import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
 
 export interface StoryPreviewProps {
   /** Story to show. */
   story: StoryListItem
+  /** Page that starts the story. */
+  path: string
   /** Side of the story to type. */
   direction: StoryDirection
   /** Saved progress of the story. @default undefined */
@@ -19,25 +21,17 @@ const props = withDefaults(defineProps<StoryPreviewProps>(), { session: undefine
 
 const settings = useSettingsStore()
 
-const path = computed(() =>
-  formatPracticePath({
-    language: props.story.language,
-    level: props.story.level,
-    storyId: props.story.id,
-    direction: props.direction,
-  }),
-)
 // The summary and word count in the data describe the `from-english` direction.
 const isFromEnglish = computed(() => props.direction === 'from-english')
 const actionLabel = computed(() => {
   if (props.session?.completed) {
     return 'Play again'
   }
-  return props.session ? 'Continue' : 'Start story'
+  return hasPlace(props.session) ? 'Continue' : 'Start story'
 })
 const progressText = computed(() => {
   const { session, story } = props
-  if (session && !session.completed) {
+  if (hasPlace(session)) {
     return `You are on sentence ${session.sentenceIndex + 1} of ${session.sentenceCount}.`
   }
   return isFromEnglish.value

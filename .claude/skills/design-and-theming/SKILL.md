@@ -41,9 +41,11 @@ rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md)
   background, with Skip word and Show letter on the left and the report button on the right.
 - With little height, such as a phone with its keyboard open, everything fits the screen and the page
   never scrolls. The `compact` variant in `main.css` holds these rules.
-- The demo on the home page never changes height. The phrase and its words take one line each on
-  desktop and two on phones, and words that do not fit fold behind "See previous" and "+N".
-- Nothing jumps. Tiles slide and resize, and a new tile appears without an animation of its own. Only
+- The demo on the home page has no empty rows. Its words take one line on desktop. On phones the tiles are
+  always the small ones of an open keyboard, and a second line opens only for a phrase that needs it, with
+  an animated height. Words that still do not fit fold behind "See previous" and "+N".
+- Nothing jumps. A tile has room for its word from the start, so typing does not push words to another
+  line. Tiles slide and resize, and a new tile appears without an animation of its own. Only
   a new sentence brings its tiles in: each one fades, rises and scales up slightly, and
   `playbackEase` eases the whole run out. Typing has its own motion, in `sentence-motion.ts`.
 - The boxes of a finished sentence fade out downwards, from the last to the first. Typing never waits
@@ -128,7 +130,7 @@ with color and a little confetti, not a sentence. Wording follows the
 - Never hand-draw SVG, except backgrounds and small accents (`SitePageDecoration`). Illustrations are files in `public/illustrations`, shown with
   `UiIllustration`. They take the `--art-*` roles: outlines on light, muted fills on dark.
 - Dither always takes the accent (`UiDither`). Use it sparingly, and keep the footer band.
-- A selected card is a `UiChoiceCard`, which draws the moving dither on its right edge. A
+- A selected card is a `UiChoiceCard`, which draws the moving dither over the right 45% of the card. A
   selected story circle is solid accent instead. Never only a tint.
 - Icons are `<Icon name="lucide:...">`, with the full name written out.
 

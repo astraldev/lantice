@@ -34,9 +34,10 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/pages/(app)/settings.vue': ['device-sync', 'offline', 'settings'],
   'app/pages/(legal)/': ['site'],
   'app/pages/(marketing)/': ['site'],
-  'app/pages/(onboarding)/': ['onboarding'],
+  'app/pages/(onboarding)/': ['offline', 'onboarding', 'practice'],
 
   'app/practice/core/': ['offline', 'practice'],
+  'app/practice/custom-round.ts': ['practice'],
   'app/practice/extensions/': ['offline', 'practice', 'profile'],
   'app/practice/extensions/records/demo-progress.ts': ['settings', 'site'],
   'app/practice/stores/demo.ts': ['settings', 'site'],

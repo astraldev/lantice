@@ -7,18 +7,26 @@ import { useSettingsStore } from '~/stores/profile/settings'
 export interface StoryStepProps {
   /** Id of the chosen story. An empty string means the first one. */
   selectedId: string
+  /** Story to show instead of the first four. @default '' */
+  onlyId?: string
 }
 
 const emit = defineEmits<{
   selected: [id: string]
 }>()
 
-const props = defineProps<StoryStepProps>()
+const props = withDefaults(defineProps<StoryStepProps>(), { onlyId: '' })
 
 const settings = useSettingsStore()
 const { stories, error } = useCorpusLevel(() => settings.course)
 
-const items = computed(() => stories.value.slice(0, 4))
+const items = computed(() =>
+  props.onlyId
+    ? stories.value.filter((item) => item.id === props.onlyId)
+    : stories.value.slice(0, 4),
+)
+// Room for the cards, so nothing moves when they load.
+const listClass = computed(() => (props.onlyId ? 'min-h-30' : 'min-h-60 sm:grid-cols-2'))
 const activeId = computed(() => props.selectedId || items.value[0]?.id)
 </script>
 
@@ -29,7 +37,8 @@ const activeId = computed(() => props.selectedId || items.value[0]?.id)
   <ul
     v-else
     data-stagger
-    class="grid min-h-60 animate-appear content-start gap-3 sm:grid-cols-2 sm:gap-4"
+    :class="listClass"
+    class="grid animate-appear content-start gap-3 sm:gap-4"
   >
     <li v-for="item in items" :key="item.id">
       <UiChoiceCard

@@ -4,7 +4,8 @@ import { storeToRefs } from 'pinia'
 import { computed, ref } from 'vue'
 
 import { useCorpusLevel } from '~/composables/corpus/useCorpusLevel'
-import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { formatPracticePath } from '~/practice/route'
+import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useSettingsStore } from '~/stores/profile/settings'
 
 const nodeVariants = cva(
@@ -22,6 +23,7 @@ const nodeVariants = cva(
 
 const OFFSET_CLASSES = ['', 'sm:ml-10', 'sm:ml-16', 'sm:ml-10']
 
+const router = useRouter()
 const { course, language } = storeToRefs(useSettingsStore())
 const historyStore = usePracticeHistoryStore()
 const { isReady } = storeToRefs(historyStore)
@@ -53,6 +55,13 @@ const selectedSession = computed(
       direction: course.value.direction,
     }),
 )
+/** An unfinished story goes on at once. Any other one opens its settings first. */
+const startPath = computed(() => {
+  const storyId = selected.value?.id
+  return hasPlace(selectedSession.value)
+    ? formatPracticePath({ ...course.value, storyId })
+    : `/onboarding?step=5&story=${storyId}`
+})
 const nodes = computed(() =>
   stories.value.map((story, index) => {
     const isDone = isFinished(story.id)
@@ -72,6 +81,15 @@ const nodes = computed(() =>
 
 function isFinished(storyId: string) {
   return historyStore.isFinished({ storyId, direction: course.value.direction })
+}
+
+/** Select a story, or start it when it is already selected. */
+function pickStory(storyId: string) {
+  if (storyId === selected.value?.id) {
+    void router.push(startPath.value)
+    return
+  }
+  pickedId.value = storyId
 }
 
 function readState(isSelected: boolean, isDone: boolean) {
@@ -101,6 +119,7 @@ function readState(isSelected: boolean, isDone: boolean) {
         <CourseStoryPreview
           v-if="selected"
           :story="selected"
+          :path="startPath"
           :direction="course.direction"
           :session="selectedSession"
           class="md:sticky md:top-8 md:order-2"
@@ -115,7 +134,7 @@ function readState(isSelected: boolean, isDone: boolean) {
               type="button"
               :aria-pressed="node.isSelected"
               class="group flex w-full items-center gap-4 rounded-full text-left transition"
-              @click="pickedId = node.id"
+              @click="pickStory(node.id)"
             >
               <span :class="node.nodeClass">
                 <Icon

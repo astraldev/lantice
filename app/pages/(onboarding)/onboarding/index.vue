@@ -19,6 +19,7 @@ const TITLES = {
   kind: 'How do you want to practice?',
   story: 'Which story first?',
   custom: 'Set up your practice',
+  chosen: 'Set up your story',
 }
 
 const { isReady: isStepKnown, readQuery } = usePageQuery()
@@ -41,12 +42,15 @@ const stepIndex = computed(() => {
   const requested = requestedStep.value || (accountStore.hasSavedDetails ? 2 : 1)
   return clamp(requested, 1, STEPS.length) - 1
 })
+/** Story picked on the Stories page, which opens the last step for it. */
+const chosenStoryId = computed(() => readQuery('story') ?? '')
+const practiceView = computed(() => (chosenStoryId.value ? 'chosen' : settings.practice.kind))
 const step = computed(() => STEPS[stepIndex.value] ?? 'details')
 const isLastStep = computed(() => stepIndex.value === STEPS.length - 1)
 
 const progressLabel = computed(() => `Step ${stepIndex.value + 1} of ${STEPS.length}`)
 const title = computed(
-  () => TITLES[step.value === 'practice' ? settings.practice.kind : step.value],
+  () => TITLES[step.value === 'practice' ? practiceView.value : step.value],
 )
 
 // The page is built without the saved choices. Hidden until they are read, so no other choice
@@ -83,6 +87,10 @@ async function goToStep(index: number) {
 
 function goForward() {
   void goToStep(stepIndex.value + 1)
+}
+
+function goBack() {
+  void (chosenStoryId.value ? router.push('/practice') : goToStep(stepIndex.value - 1))
 }
 
 function skipDetails() {
@@ -126,9 +134,12 @@ async function submitStep() {
   try {
     await saveDetails()
     await router.push(
-      settings.practice.kind === 'custom'
+      practiceView.value === 'custom'
         ? '/practice/custom'
-        : formatPracticePath({ ...settings.course, storyId: storyId.value }),
+        : formatPracticePath({
+            ...settings.course,
+            storyId: chosenStoryId.value || storyId.value,
+          }),
     )
   } finally {
     isSaving.value = false
@@ -147,7 +158,7 @@ usePageSeo({
   <form ref="form" class="flex flex-col gap-8" :class="formClass" @submit.prevent="submitStep">
     <SitePageHeader :title="title" />
 
-    <div data-stays class="flex items-center gap-4">
+    <div v-if="!chosenStoryId" data-stays class="flex items-center gap-4">
       <progress
         :value="stepIndex + 1"
         :max="STEPS.length"
@@ -176,17 +187,20 @@ usePageSeo({
       <CourseLevelStep v-else-if="step === 'level'" @picked="goForward" />
       <CoursePracticeKindStep v-else-if="step === 'kind'" @picked="goForward" />
       <div v-else data-stagger class="flex flex-col gap-6">
-        <CourseCustomPracticeStep v-if="settings.practice.kind === 'custom'" />
-        <CourseStoryStep v-else :selected-id="storyId" @selected="storyId = $event" />
+        <CourseCustomPracticeStep v-if="practiceView === 'custom'" />
+        <CourseStoryStep
+          v-else
+          :selected-id="storyId"
+          :only-id="chosenStoryId"
+          @selected="storyId = $event"
+        />
         <CourseDirectionPicker class="self-start" />
         <ProfilePreferenceFieldset :has-accents="hasAccents" />
       </div>
     </div>
 
     <div class="flex items-center gap-3">
-      <UiButton v-if="stepIndex > 0" data-action="back" @click="goToStep(stepIndex - 1)"
-        >Back</UiButton
-      >
+      <UiButton v-if="stepIndex > 0" data-action="back" @click="goBack">Back</UiButton>
       <UiButton data-action="continue" variant="primary" type="submit" :disabled="isSaving">
         {{ continueLabel }}
       </UiButton>
