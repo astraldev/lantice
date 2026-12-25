@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import { computed, onMounted, shallowRef, useTemplateRef } from 'vue'
+import { computed, onMounted, useTemplateRef } from 'vue'
 import type { PlayableStory } from '~~/shared/types/corpus'
 
 import { useAnimatedHeight } from '~/composables/useAnimatedHeight'
 import { useConfetti } from '~/composables/useConfetti'
-import { usePracticeWords } from '~/composables/usePracticeWords'
-import type { PracticeWord } from '~/composables/usePracticeWords'
 import type { TranslationSession } from '~/composables/useTranslationSession'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import {
@@ -13,6 +11,7 @@ import {
   calculateWordsPerMinute,
   deservesConfetti,
 } from '~/utils/practice/metrics'
+import { readPracticeWord } from '~/utils/practice/practice-word'
 import { formatProgressKey } from '~/utils/storage/snapshot'
 import { splitStoryTime } from '~/utils/time'
 
@@ -79,21 +78,20 @@ const stats = computed(() => {
 
 const shareMeta = computed(() => `I translated this ${props.levelLabel} story`)
 
-const practiceWords = usePracticeWords()
-/** English words wait for the dictionary, so the list fills in after the summary shows. */
-const skippedWords = shallowRef<PracticeWord[]>([])
+const { data: skippedWords } = useAsyncData(
+  () => `practice-words:${props.story.id}`,
+  async () => {
+    const found = await Promise.all(
+      props.session.skippedWords.map((item) => readPracticeWord(item, props.story)),
+    )
+    return found.filter((item) => item !== undefined)
+  },
+  { server: false, default: () => [] },
+)
 
-useAnimatedHeight(useTemplateRef('practiceWordsContent'))
-
-async function findSkippedWords() {
-  const found = await Promise.all(
-    props.session.skippedWords.map((item) => practiceWords.read(item, props.story)),
-  )
-  skippedWords.value = found.filter((item) => item !== undefined)
-}
+useAnimatedHeight(useTemplateRef('practiceWords'))
 
 onMounted(() => {
-  void findSkippedWords()
   const { session, story } = props
   if (
     deservesConfetti({
@@ -157,9 +155,8 @@ onMounted(() => {
       />
     </div>
 
-    <!-- Takes back the gap above it until it has words, so an empty list leaves no space. -->
     <div class="-mt-16 sm:-mt-24">
-      <div ref="practiceWordsContent">
+      <div ref="practiceWords">
         <div v-if="skippedWords.length > 0" class="flex flex-col gap-6 pt-16 sm:pt-24">
           <h3 class="text-2xl font-semibold tracking-tight">Words to practice</h3>
           <DictionarySkippedWordList :words="skippedWords" />

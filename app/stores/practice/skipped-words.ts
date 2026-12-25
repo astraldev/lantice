@@ -22,9 +22,9 @@ export const useSkippedWordsStore = defineStore('skippedWords', () => {
     save: (record) => practiceDb.save('skippedWords', record),
   })
 
-  const { typedToPractice } = useAppConfig().story
+  const { typingsToClearSkip } = useAppConfig().story
 
-  // Words saved in English before only the practiced language was kept say nothing to practice.
+  // Older builds saved English words, which have nothing to practice.
   const words = computed(() =>
     records.value.filter(
       (item) => item.language !== ENGLISH.code && item.practicedAtMs === undefined,
@@ -52,7 +52,7 @@ export const useSkippedWordsStore = defineStore('skippedWords', () => {
     })
   }
 
-  /** Count a word typed in full. A skipped word typed often enough after its skip is practiced. */
+  /** Count a skipped word typed in full, and take it off the list after `story.typingsToClearSkip`. */
   async function recordTypedWord(entry: Pick<SkippedWordEntry, 'language' | 'word'>) {
     const accountId = accountStore.accountId
     const { previous } = accountId ? findRecord(entry, accountId) : { previous: undefined }
@@ -63,7 +63,7 @@ export const useSkippedWordsStore = defineStore('skippedWords', () => {
     await save({
       ...previous,
       typedCount,
-      practicedAtMs: typedCount >= typedToPractice ? Date.now() : undefined,
+      practicedAtMs: typedCount >= typingsToClearSkip ? Date.now() : undefined,
       updatedAtMs: Date.now(),
     })
   }

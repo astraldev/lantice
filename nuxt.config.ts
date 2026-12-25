@@ -170,8 +170,7 @@ export default defineNuxtConfig({
       lang: 'en',
       start_url: '/practice',
       display: 'standalone',
-      // Chrome colors an installed app's bars from here, once, at install. The launch screen
-      // stays dark in both themes, because white glares in the dark.
+      // The launch screen takes one color for both themes, and white glares in the dark.
       background_color: PAGE_COLORS.dark,
       theme_color: PAGE_COLORS.light,
       color_scheme_dark: { theme_color: PAGE_COLORS.dark },

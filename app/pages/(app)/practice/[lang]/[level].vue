@@ -9,11 +9,11 @@ import { useDictionary } from '~/composables/useDictionary'
 import { usePageQuery } from '~/composables/usePageQuery'
 import { usePageSeo } from '~/composables/usePageSeo'
 import { usePracticeRun } from '~/composables/usePracticeRun'
-import { usePracticeWords } from '~/composables/usePracticeWords'
 import { useTypingRoom } from '~/composables/useTypingRoom'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { useAccountStore } from '~/stores/profile/account'
 import { deservesConfetti } from '~/utils/practice/metrics'
+import { findReadWord } from '~/utils/practice/practice-word'
 import {
   findCefrLevel,
   findSupportedLanguage,
@@ -37,9 +37,7 @@ const { readQuery } = usePageQuery()
 const accountStore = useAccountStore()
 const historyStore = usePracticeHistoryStore()
 const dictionary = useDictionary()
-const practiceWords = usePracticeWords()
-/** Word tapped last, so an answer for an earlier tap does not open over it. */
-let lookedUpWord = ''
+let tappedWord = ''
 
 const language = computed(() => findSupportedLanguage(String(route.params.lang)))
 const level = computed(
@@ -63,8 +61,7 @@ const {
   session,
   timer,
   isReady,
-  parts,
-  partIndex,
+  partStarts,
   isBetweenParts,
   type,
   peek,
@@ -106,32 +103,20 @@ const storyTitle = computed(() => details.value?.title ?? '')
 const levelSummary = CEFR_LEVELS.find(({ code }) => code === level.value)?.summary ?? ''
 const levelLabel = computed(() => `${languageName.value} ${level.value}`)
 
-/** Between parts the header still shows the one just finished. */
-const shownPartIndex = computed(() => partIndex.value - (isBetweenParts.value ? 1 : 0))
-/** The part being practiced, which a short story fills alone. */
-const part = computed(() => parts.value.at(shownPartIndex.value) ?? { start: 0, end: 0 })
-const partSentenceCount = computed(() => part.value.end - part.value.start)
-const partLabel = computed(() =>
-  parts.value.count > 1 ? `Part ${shownPartIndex.value + 1} of ${parts.value.count}` : '',
-)
-/** Between parts the cursor already waits in the next part, so the finished one reads as full. */
-const sentenceInPart = computed(() =>
-  isBetweenParts.value
-    ? partSentenceCount.value
-    : session.sentenceIndex - part.value.start + 1,
-)
+const sentenceCount = computed(() => story.value?.sentences.length ?? 0)
 const sentenceLabel = computed(() =>
-  partSentenceCount.value > 0 ? `${sentenceInPart.value} / ${partSentenceCount.value}` : '',
+  sentenceCount.value > 0 ? `${session.sentenceIndex + 1} / ${sentenceCount.value}` : '',
+)
+const finishedPart = computed(
+  () => partStarts.value.filter((start) => start <= session.sentenceIndex).length,
 )
 /** The sentence to read changes together with the words below it. */
 const readIndex = computed(() => canvasRef.value?.view.sentenceIndex ?? session.sentenceIndex)
 const progressPercent = computed(() => {
-  if (session.isCompleted || isBetweenParts.value) {
+  if (session.isCompleted) {
     return 100
   }
-  return (
-    ((session.sentenceIndex - part.value.start) / Math.max(partSentenceCount.value, 1)) * 100
-  )
+  return (session.sentenceIndex / Math.max(sentenceCount.value, 1)) * 100
 })
 
 const canPause = computed(
@@ -201,24 +186,23 @@ function measureKeyboard() {
   keyboardInset.value = Math.max(0, Math.round(covered))
 }
 
-/** A typed English word opens the word of the story's language that it stands for, when one is found. */
-async function lookUp(word: string) {
+async function openTappedWord(word: string) {
   const current = story.value
   const sentence = session.activeSentence
   if (!current || !sentence) {
     return
   }
-  lookedUpWord = word
-  const found = await practiceWords.read({ word, gloss: '', sentence }, current)
-  // A word tapped while this one was being found wins.
-  if (lookedUpWord !== word) {
+  tappedWord = word
+  const readWord = await findReadWord(word, sentence, current.language)
+  // A later tap wins over a lookup still on its way.
+  if (tappedWord !== word) {
     return
   }
-  if (found && found.language !== current.typed.language) {
-    dictionary.open({ word: found.word, language: found.language, reference: word })
-    return
+  if (readWord) {
+    dictionary.open({ word: readWord.text, language: current.language, reference: word })
+  } else {
+    dictionary.open({ word, language: current.typed.language })
   }
-  dictionary.open({ word, language: current.typed.language })
 }
 
 function insertAccent(char: string) {
@@ -261,7 +245,6 @@ usePageSeo({
       :formatted-duration="formattedDuration"
       :progress-percent="progressPercent"
       :sentence-label="sentenceLabel"
-      :part-label="partLabel"
       :can-pause="canPause"
       @paused="timer.pause"
     />
@@ -289,8 +272,8 @@ usePageSeo({
       <PracticePartBreak
         v-else-if="isBetweenParts"
         :story-title="storyTitle"
-        :finished-part="shownPartIndex + 1"
-        :part-count="parts.count"
+        :finished-part="finishedPart"
+        :part-count="partStarts.length + 1"
         @continued="startNextPart"
       />
 
@@ -328,7 +311,7 @@ usePageSeo({
             @typed="type"
             @skipped="skip"
             @peeked="peek"
-            @picked="lookUp"
+            @picked="openTappedWord"
             @paused="timer.pause"
           />
         </div>

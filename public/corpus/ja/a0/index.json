@@ -7,7 +7,13 @@
     "summary": "A girl",
     "dir": "ltr",
     "wordCount": 4,
-    "sentenceCount": 4
+    "sentenceCount": 4,
+    "newWords": [
+      "女の子",
+      "鳥",
+      "ライオン",
+      "猫"
+    ]
   },
   {
     "id": "ja-gasp-0127-different-plays",
@@ -17,7 +23,16 @@
     "summary": "Skipping",
     "dir": "ltr",
     "wordCount": 8,
-    "sentenceCount": 4
+    "sentenceCount": 4,
+    "newWords": [
+      "縄跳び",
+      "を",
+      "する",
+      "走る",
+      "ボール",
+      "蹴る",
+      "跳ぶ"
+    ]
   },
   {
     "id": "ja-gasp-0009-where-is-my-cat",
@@ -27,7 +42,21 @@
     "summary": "Where is my cat?",
     "dir": "ltr",
     "wordCount": 48,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "わたし",
+      "の",
+      "ネコ",
+      "ちゃん",
+      "は",
+      "どこ",
+      "ベッド",
+      "下",
+      "に",
+      "いる",
+      "と",
+      "だ"
+    ]
   },
   {
     "id": "ja-gasp-0302-fire",
@@ -37,7 +66,21 @@
     "summary": "Look, fire!",
     "dir": "ltr",
     "wordCount": 53,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "ほら",
+      "火",
+      "燃",
+      "え",
+      "ます",
+      "で",
+      "料理",
+      "し",
+      "暖か",
+      "さ",
+      "与",
+      "えて"
+    ]
   },
   {
     "id": "ja-gasp-0002-look-at-the-animals",
@@ -47,7 +90,21 @@
     "summary": "Look at the animals.",
     "dir": "ltr",
     "wordCount": 57,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "動物",
+      "たち",
+      "ごらん",
+      "うし",
+      "が",
+      "モー",
+      "ない",
+      "やぎ",
+      "メー",
+      "うま",
+      "ヒヒ",
+      "ーン"
+    ]
   },
   {
     "id": "ja-gasp-0120-hair",
@@ -57,7 +114,21 @@
     "summary": "Thuli has short hair.",
     "dir": "ltr",
     "wordCount": 59,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "トゥーリ",
+      "髪",
+      "短い",
+      "アナ",
+      "長い",
+      "キャシー",
+      "一番",
+      "ザーマ",
+      "編み",
+      "こ",
+      "んで",
+      "ババ"
+    ]
   },
   {
     "id": "ja-gasp-0271-two",
@@ -67,6 +138,20 @@
     "summary": "Two little hands to hold.",
     "dir": "ltr",
     "wordCount": 40,
-    "sentenceCount": 5
+    "sentenceCount": 5,
+    "newWords": [
+      "握る",
+      "ため",
+      "二つ",
+      "小さな",
+      "手",
+      "足",
+      "見る",
+      "目",
+      "聞く",
+      "耳",
+      "抱きしめる",
+      "愛情"
+    ]
   }
 ]

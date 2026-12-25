@@ -7,7 +7,21 @@
     "summary": "Once there was a very hungry crocodile.",
     "dir": "ltr",
     "wordCount": 35,
-    "sentenceCount": 5
+    "sentenceCount": 5,
+    "newWords": [
+      "war",
+      "einmal",
+      "sehr",
+      "hungriges",
+      "krokodil",
+      "langsam",
+      "leise",
+      "suchte",
+      "nach",
+      "fressen",
+      "dann",
+      "zack"
+    ]
   },
   {
     "id": "de-gasp-0030-feelings",
@@ -17,7 +31,21 @@
     "summary": "My heart feels a lot of things.",
     "dir": "ltr",
     "wordCount": 48,
-    "sentenceCount": 5
+    "sentenceCount": 5,
+    "newWords": [
+      "mein",
+      "herz",
+      "fühlt",
+      "viele",
+      "dinge",
+      "fühle",
+      "wenn",
+      "oma",
+      "uns",
+      "am",
+      "abend",
+      "geschichten"
+    ]
   },
   {
     "id": "de-das-fruehstueck",
@@ -27,7 +55,21 @@
     "summary": "Every morning, Anna wakes up at seven o'clock. She goes to the kitchen and makes coffee. The coffee is hot and strong. Anna sits down at the table and looks out the window.",
     "dir": "ltr",
     "wordCount": 83,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "jeden",
+      "morgen",
+      "wacht",
+      "um",
+      "sieben",
+      "uhr",
+      "geht",
+      "in",
+      "küche",
+      "stark",
+      "setzt",
+      "sich"
+    ]
   },
   {
     "id": "de-auf-dem-weihnachtsmarkt",
@@ -37,7 +79,21 @@
     "summary": "In December, Lukas visits a magical Christmas market filled with lights, music, and the scent of mulled wine and roasted almonds.",
     "dir": "ltr",
     "wordCount": 86,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "dezember",
+      "lukas",
+      "schlendert",
+      "über",
+      "weihnachtsmarkt",
+      "markt",
+      "glitzert",
+      "lichtermeer",
+      "überall",
+      "erklingt",
+      "fröhliche",
+      "musik"
+    ]
   },
   {
     "id": "de-ein-tag-im-schwarzwald",
@@ -47,7 +103,21 @@
     "summary": "On Saturday, Maria and Jan drive to the Black Forest. They want to go hiking. The air is fresh and the forest is green. They walk on a narrow path between tall trees.",
     "dir": "ltr",
     "wordCount": 100,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "samstag",
+      "fahren",
+      "maria",
+      "jan",
+      "schwarzwald",
+      "wollen",
+      "wandern",
+      "luft",
+      "wald",
+      "grün",
+      "gehen",
+      "einem"
+    ]
   },
   {
     "id": "de-ein-besuch-beim-bauern",
@@ -57,7 +127,21 @@
     "summary": "A city child visits a Bavarian farm stand for the first time and must overcome her fear of a friendly cow to buy fresh milk.",
     "dir": "ltr",
     "wordCount": 192,
-    "sentenceCount": 10
+    "sentenceCount": 10,
+    "newWords": [
+      "kommt",
+      "lina",
+      "ihrer",
+      "freundlicher",
+      "sitzt",
+      "voller",
+      "käse",
+      "möchte",
+      "frische",
+      "kaufen",
+      "komm",
+      "zeige"
+    ]
   },
   {
     "id": "de-der-regentag-in-berlin",
@@ -67,7 +151,21 @@
     "summary": "A rainy day in Berlin forces a tourist to explore a small museum that turns out to be the unexpected highlight of her trip.",
     "dir": "ltr",
     "wordCount": 174,
-    "sentenceCount": 9
+    "sentenceCount": 9,
+    "newWords": [
+      "ganzen",
+      "berlin",
+      "emma",
+      "ihres",
+      "hotels",
+      "nassen",
+      "straßen",
+      "regenschirm",
+      "dabei",
+      "springt",
+      "pfützen",
+      "u-bahn"
+    ]
   },
   {
     "id": "de-der-supermarkt-am-samstag",
@@ -77,6 +175,20 @@
     "summary": "Lina navigates Saturday crowds, hunts down milk and apples, and escapes the checkout with a full canvas bag.",
     "dir": "ltr",
     "wordCount": 80,
-    "sentenceCount": 4
+    "sentenceCount": 4,
+    "newWords": [
+      "supermarkt",
+      "park",
+      "leute",
+      "schieben",
+      "laute",
+      "wagen",
+      "regalen",
+      "joghurt",
+      "findet",
+      "kassenband",
+      "wartet",
+      "geduldig"
+    ]
   }
 ]

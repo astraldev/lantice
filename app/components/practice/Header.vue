@@ -7,14 +7,12 @@ export interface HeaderProps {
   title: string
   /** Language and level, such as `French A1`. */
   levelLabel: string
-  /** Practice time without pauses, such as `0:42`. Left out when the timer is off. */
+  /** Practice time without pauses, such as `0:42`. Hidden when left out. */
   formattedDuration?: string
   /** Share of the story translated so far, from 0 to 100. */
   progressPercent: number
   /** Current sentence and total, such as `3 / 12`. */
   sentenceLabel: string
-  /** Part of a long story, such as `Part 2 of 3`, or an empty string for a short one. */
-  partLabel: string
   /** False once the story is finished and there is nothing to pause. */
   canPause: boolean
 }
@@ -26,9 +24,6 @@ const emit = defineEmits<{
 const props = defineProps<HeaderProps>()
 
 const ringLabel = computed(() => `Story details, ${Math.round(props.progressPercent)}% done`)
-const detailsLabel = computed(() =>
-  [props.partLabel, `sentence ${props.sentenceLabel}`].filter(Boolean).join(' · '),
-)
 </script>
 
 <template>
@@ -68,7 +63,7 @@ const detailsLabel = computed(() =>
             class="z-30 flex max-w-72 origin-(--reka-popover-content-transform-origin) animate-grow flex-col gap-0.5 panel border border-(--border-subtle) px-4 py-3 text-sm text-(--ink-secondary) shadow-lg focus:outline-hidden data-[state=closed]:animate-shrink"
           >
             <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
-            <span>{{ levelLabel }} · {{ detailsLabel }}</span>
+            <span>{{ levelLabel }} · sentence {{ sentenceLabel }}</span>
           </PopoverContent>
         </PopoverPortal>
       </PopoverRoot>
@@ -97,9 +92,6 @@ const detailsLabel = computed(() =>
     >
       <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
       <span class="ml-2 whitespace-nowrap">{{ levelLabel }}</span>
-      <span v-if="partLabel" data-view="part-position" class="ml-2 whitespace-nowrap">{{
-        partLabel
-      }}</span>
       <span data-view="sentence-position" class="ml-2 whitespace-nowrap tabular-nums">{{
         sentenceLabel
       }}</span>

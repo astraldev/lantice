@@ -455,42 +455,47 @@ test('the next story opens at its top after a summary that was scrolled', async 
 
 test('a long story stops between its parts, and goes on from there', async ({ app }) => {
   const story = await app.startStory('de', 'B2')
-  await expect(app.view('part-position')).toHaveText(/^Part 1 of \d+$/)
-  const position = (await app.view('sentence-position').textContent()) ?? ''
-  const sentenceCount = Number(position.split('/')[1])
-  const firstPart = story.sentences.slice(0, sentenceCount)
+  let finished = 0
+  while (!(await app.view('part-break').isVisible())) {
+    await app.skipWords(story.sentences[finished]?.tokens.length ?? 0)
+    finished += 1
+  }
 
-  await app.skipWords(firstPart.reduce((sum, item) => sum + item.tokens.length, 0))
-  await expect(app.view('part-break')).toBeVisible()
   await app.action('next-part').click()
 
-  await expect(app.view('part-position')).toHaveText(/^Part 2 of \d+$/)
+  await expect(app.view('sentence-position')).toHaveText(
+    `${finished + 1} / ${story.sentences.length}`,
+  )
   await expect(app.action('type-word')).toBeFocused()
 })
 
-test('a beginner story lists the words no finished story used', async ({ app }) => {
+test('a beginner story lists the words that no story before it used', async ({ app }) => {
+  const [first] = await app.listStories('fr', 'A1')
   await app.pickLevel('A1')
+
   await app.open('/practice')
 
-  await expect(app.view('new-words')).toBeVisible()
-  await expect(app.action('open-new-word').first()).toBeVisible()
+  await expect(app.action('open-new-word')).toHaveText(first?.newWords ?? [])
 })
 
-test('a finished English word opens the French word it stands for', async ({ app }) => {
-  // The meanings come from an outside service. Only cœur means heart here.
+test('a finished English word opens the word whose meaning names it', async ({ app }) => {
+  const [item] = await app.listStories('fr', 'A1')
+  const story = item && (await app.readStory(item))
+  const [english = ''] = story?.sentences[0]?.sourceText.split(' ') ?? []
+  const french = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
   await app.page.route('**/api/dictionary/**', (route) => {
     const word = new URL(route.request().url()).searchParams.get('word') ?? ''
-    const definition = word === 'cœur' ? 'heart' : `meaning of ${word}`
+    const definition = word === french ? english : 'something else'
     return route.fulfill({
       json: [{ word, partOfSpeech: 'noun', definitions: [definition], sourceUrl: '' }],
     })
   })
-  await app.open('/practice/fr/a1?story=fr-gasp-0030-feelings&to=en')
+  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
   await expect(app.action('type-word')).toBeFocused()
 
-  await app.typeWords(['My', 'heart'])
-  await app.words('completed').nth(1).click()
+  await app.typeWords([english])
+  await app.words('completed').first().click()
 
-  await expect(app.page.getByRole('dialog')).toContainText('cœur')
-  await expect(app.view('reference')).toContainText('heart')
+  await expect(app.page.getByRole('dialog')).toContainText(french)
+  await expect(app.view('reference')).toContainText(english)
 })

@@ -20,11 +20,11 @@ const cardVariants = cva(
 )
 
 export interface ChoiceCardProps {
-  /** Highlights the card with the moving dither and tells screen readers it is on. @default false */
+  /** Highlights the card and tells screen readers it is on. @default false */
   isSelected?: boolean
   /** Content centered under an emblem, filling the card, or side by side. @default 'row' */
   layout?: 'stacked' | 'cover' | 'row'
-  /** Route to open. The card is then a link, and the page it opens shows the choice. */
+  /** Route to open, which makes the card a link. */
   to?: string
 }
 

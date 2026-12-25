@@ -7,7 +7,21 @@
     "summary": "I wake up and make fire.",
     "dir": "ltr",
     "wordCount": 32,
-    "sentenceCount": 7
+    "sentenceCount": 7,
+    "newWords": [
+      "står",
+      "ilden",
+      "koker",
+      "vann",
+      "hogger",
+      "rører",
+      "gryta",
+      "feier",
+      "gulvet",
+      "hvorfor",
+      "jobber",
+      "så"
+    ]
   },
   {
     "id": "no-gasp-0087-i-like-to-read",
@@ -17,7 +31,20 @@
     "summary": "I like to read.",
     "dir": "ltr",
     "wordCount": 45,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "lese",
+      "hvem",
+      "søstera",
+      "mi",
+      "sover",
+      "mamma",
+      "bestemor",
+      "tid",
+      "pappa",
+      "bestefar",
+      "selv"
+    ]
   },
   {
     "id": "no-gasp-0156-the-hungry-crocodile",
@@ -27,7 +54,21 @@
     "summary": "Once there was a very hungry crocodile.",
     "dir": "ltr",
     "wordCount": 36,
-    "sentenceCount": 5
+    "sentenceCount": 5,
+    "newWords": [
+      "var",
+      "gang",
+      "veldig",
+      "sulten",
+      "lette",
+      "etter",
+      "sakte",
+      "lydløst",
+      "pang",
+      "krokodillen",
+      "slår",
+      "etterpå"
+    ]
   },
   {
     "id": "no-gasp-0030-feelings",
@@ -37,6 +78,20 @@
     "summary": "My heart feels a lot of things.",
     "dir": "ltr",
     "wordCount": 50,
-    "sentenceCount": 5
+    "sentenceCount": 5,
+    "newWords": [
+      "hjertet",
+      "mitt",
+      "føler",
+      "ting",
+      "glad",
+      "forteller",
+      "oss",
+      "historier",
+      "om",
+      "kvelden",
+      "tøysete",
+      "vennene"
+    ]
   }
 ]

@@ -5,6 +5,7 @@ import { consola } from 'consola'
 
 import type { CorpusManifest, Story } from '../../shared/types/corpus.ts'
 import { summarizeStory } from './build-manifest.ts'
+import { findNewWords } from './new-words.ts'
 import { buildWordIndex } from './word-index.ts'
 
 interface WriteCorpusOptions {
@@ -29,10 +30,15 @@ export async function writeCorpus({
     const levelStories = levels.map(({ level }) =>
       stories.filter((story) => story.language === code && story.level === level),
     )
+    const newWords = findNewWords(levelStories.flat(), code)
     for (const [index, { level }] of levels.entries()) {
       const folder = join(out, code, level.toLowerCase())
       const own = levelStories[index] ?? []
-      await writeJson(join(folder, 'index.json'), own.map(summarizeStory))
+      const items = own.map((story) => ({
+        ...summarizeStory(story),
+        newWords: newWords.get(story.id),
+      }))
+      await writeJson(join(folder, 'index.json'), items)
       for (const story of own) {
         await writeJson(join(folder, `${story.id}.json`), story, 0)
       }

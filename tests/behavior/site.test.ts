@@ -157,7 +157,7 @@ test('a file that is missing during a deploy is not saved as missing', async ({ 
 test('no page grows or shrinks as a phone hides its address bar on scroll', async ({
   app,
 }) => {
-  // The dynamic viewport height changes while the address bar slides away, and moves the footer.
+  // `dvh` changes while the address bar slides away, which moves the footer.
   await app.page.setViewportSize({ width: 375, height: 667 })
   const sized: string[] = []
 

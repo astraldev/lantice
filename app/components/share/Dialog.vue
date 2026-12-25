@@ -4,7 +4,7 @@ import { computed } from 'vue'
 import type { ShareProgress } from '~/components/share/Card.vue'
 
 export interface ShareDialogProps extends ShareProgress {
-  /** Shows only the icon, for a quiet spot beside a title. @default false */
+  /** Shows the icon without its label. @default false */
   isIconOnly?: boolean
 }
 
@@ -15,6 +15,7 @@ const progress = computed(() => {
   return shared
 })
 const triggerVariant = computed(() => (props.isIconOnly ? 'icon' : 'secondary'))
+const triggerLabel = computed(() => (props.isIconOnly ? 'Share' : undefined))
 </script>
 
 <template>
@@ -24,11 +25,7 @@ const triggerVariant = computed(() => (props.isIconOnly ? 'icon' : 'secondary'))
     hides-description
   >
     <template #trigger>
-      <UiButton
-        data-action="open-share"
-        :variant="triggerVariant"
-        :aria-label="isIconOnly ? 'Share' : undefined"
-      >
+      <UiButton data-action="open-share" :variant="triggerVariant" :aria-label="triggerLabel">
         <Icon name="lucide:share" class="size-5" aria-hidden="true" />
         <template v-if="!isIconOnly">Share</template>
       </UiButton>

@@ -1,6 +1,6 @@
 import type { Story, WordIndex, WordIndexEntry } from '../../shared/types/corpus.ts'
 
-const WORD_PATTERN = /^\p{L}[\p{L}\p{M}'’-]*$/u
+export const WORD_PATTERN = /^\p{L}[\p{L}\p{M}'’-]*$/u
 const KANA_PATTERN = /^[\u3041-\u3096\u30A1-\u30FA]/u
 const KATAKANA_OFFSET = 0x60
 const MAX_EXAMPLES = 2

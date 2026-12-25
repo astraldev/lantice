@@ -12,7 +12,7 @@ const preferencesSchema = v.object({
   strictAccents: v.boolean(),
   /** Upcoming words show how long they are. */
   showWordSlots: v.boolean(),
-  /** A clock runs while a story is practiced. Profiles from before the switch keep it. */
+  /** A clock shows while a story is practiced. */
   showTimer: v.optional(v.boolean(), true),
 })
 
@@ -65,9 +65,9 @@ const skippedWordSchema = v.object({
   gloss: text,
   sourceSentence: text,
   skipCount: amount,
-  /** Times typed in full since it was last skipped. */
+  /** Times typed in full since the last skip. */
   typedCount: v.optional(amount, 0),
-  /** Typed in full often enough after its last skip to leave the list. */
+  /** When enough typings took it off the list. */
   practicedAtMs: v.optional(amount),
   updatedAtMs: amount,
 })

@@ -39,7 +39,6 @@ const formRef = useTemplateRef('form')
 const leaving = shallowRef<ReturnType<typeof fadeOut>>()
 
 const requestedStep = computed(() => Number(readQuery('step')))
-/** Someone who told us about themselves before starts at the language. */
 const stepIndex = computed(() => {
   const requested = requestedStep.value || (accountStore.hasSavedDetails ? 2 : 1)
   return Math.min(Math.max(requested, 1), STEPS.length) - 1

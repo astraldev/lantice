@@ -52,12 +52,11 @@ export const useAccountStore = defineStore('account', () => {
 
   const accountId = computed(() => account.value?.id ?? null)
 
-  // Saved before a preference existed, an account has no value for it.
+  // Older accounts have no value for newer preferences.
   const preferences = computed(() => ({
     ...DEFAULT_PREFERENCES,
     ...account.value?.preferences,
   }))
-  /** True once someone has given a name, place or age range. */
   const hasSavedDetails = computed(() => (account.value ? hasDetails(account.value) : false))
 
   /**

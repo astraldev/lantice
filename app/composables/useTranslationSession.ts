@@ -18,7 +18,7 @@ interface TranslationSessionOptions {
   autoAdvance?: MaybeRefOrGetter<boolean>
   /** Called when a sentence is done and another one follows. */
   onSentenceFinished?: (share: TypedShare) => void
-  /** Called with the story's word when it was typed in full, not skipped. */
+  /** Called with each word typed in full, not skipped or shown. */
   onWordTyped?: (word: string) => void
 }
 

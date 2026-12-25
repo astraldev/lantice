@@ -8,7 +8,7 @@ interface SessionTimerOptions {
   isCompleted: MaybeRefOrGetter<boolean>
   /** Holds the clock without pausing the story. */
   isHeld: MaybeRefOrGetter<boolean>
-  /** Leaving the tab pauses the story. Otherwise it only holds the clock. */
+  /** Leaving the tab pauses the story, not only the clock. */
   pausesWhenHidden: MaybeRefOrGetter<boolean>
 }
 
@@ -18,7 +18,6 @@ export function useSessionTimer(options: SessionTimerOptions) {
   const hasStarted = shallowRef(false)
   const isPaused = shallowRef(false)
   const visibility = useDocumentVisibility()
-  /** The story is under way, whether or not the tab is on show. */
   const isUnderWay = computed(
     () =>
       hasStarted.value &&

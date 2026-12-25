@@ -37,7 +37,7 @@ const emit = defineEmits<{
   skipped: []
   peeked: []
   paused: []
-  /** A finished word was tapped, to look it up. */
+  /** A finished word was tapped. */
   picked: [word: string]
 }>()
 

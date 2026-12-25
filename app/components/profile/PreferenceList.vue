@@ -33,16 +33,15 @@ useAnimatedHeight(useTemplateRef('content'))
         label="Exact accents"
         description="Typing e for é counts as a mistake"
       />
-      <CollapsibleRoot v-slot="{ open }" class="flex flex-col gap-5">
+      <CollapsibleRoot class="flex flex-col gap-5">
         <CollapsibleTrigger
           data-action="show-more-settings"
-          class="flex items-center gap-1.5 self-start text-(--ink-secondary) transition hover:text-(--ink-primary)"
+          class="group flex items-center gap-1.5 self-start text-(--ink-secondary) transition hover:text-(--ink-primary)"
         >
           More settings
           <Icon
             name="lucide:chevron-down"
-            class="size-4 transition-transform"
-            :class="open && 'rotate-180'"
+            class="size-4 transition-transform group-data-[state=open]:rotate-180"
             aria-hidden="true"
           />
         </CollapsibleTrigger>

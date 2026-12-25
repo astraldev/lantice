@@ -5,7 +5,7 @@ interface DictionaryLookup {
   word: string
   /** ISO 639-1 language code. */
   language: string
-  /** English word that opened this one, the word of the story's language it stands for. */
+  /** English word that was tapped to open this one, shown above its meanings. */
   reference?: string
 }
 

@@ -40,7 +40,7 @@ export interface AlignedSentence {
   tokens: TargetWordToken[]
   /** Extensions on the English words by position, since those words are not stored. */
   sourceExt?: Record<number, TokenExtensions>
-  /** Words of the side being read, kept when the English side is the one typed. */
+  /** Words of the sentence being read, set when English is typed. */
   readTokens?: TargetWordToken[]
 }
 
@@ -103,6 +103,8 @@ export interface PlayableStory extends Story {
 export interface StoryListItem extends StoryDetails {
   /** Number of sentences. */
   sentenceCount: number
+  /** Up to 12 words that no earlier story in the language used, at A0 and A1. */
+  newWords?: string[]
 }
 
 /** Stories available for one language. */

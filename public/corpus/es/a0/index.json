@@ -7,7 +7,15 @@
     "summary": "A girl",
     "dir": "ltr",
     "wordCount": 8,
-    "sentenceCount": 4
+    "sentenceCount": 4,
+    "newWords": [
+      "una",
+      "chica",
+      "un",
+      "ave",
+      "león",
+      "gato"
+    ]
   },
   {
     "id": "es-gasp-0008-what-are-you-doing",
@@ -17,7 +25,21 @@
     "summary": "I am singing.",
     "dir": "ltr",
     "wordCount": 17,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "estoy",
+      "cantando",
+      "está",
+      "despidiéndose",
+      "aplaudiendo",
+      "estirándose",
+      "llamando",
+      "respondiendo",
+      "escuchando",
+      "qué",
+      "estás",
+      "haciendo"
+    ]
   },
   {
     "id": "es-gasp-0127-different-plays",
@@ -27,7 +49,17 @@
     "summary": "Skipping",
     "dir": "ltr",
     "wordCount": 11,
-    "sentenceCount": 4
+    "sentenceCount": 4,
+    "newWords": [
+      "saltar",
+      "la",
+      "cuerda",
+      "correr",
+      "dar",
+      "patada",
+      "a",
+      "pelota"
+    ]
   },
   {
     "id": "es-gasp-0302-fire",
@@ -37,7 +69,20 @@
     "summary": "Look, fire!",
     "dir": "ltr",
     "wordCount": 23,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "mira",
+      "fuego",
+      "el",
+      "quema",
+      "cocina",
+      "calienta",
+      "ilumina",
+      "es",
+      "maravilloso",
+      "y",
+      "poderoso"
+    ]
   },
   {
     "id": "es-gasp-0049-the-rainbow",
@@ -47,7 +92,21 @@
     "summary": "It has many colours.",
     "dir": "ltr",
     "wordCount": 22,
-    "sentenceCount": 6
+    "sentenceCount": 6,
+    "newWords": [
+      "tiene",
+      "muchos",
+      "colores",
+      "aparecen",
+      "juntos",
+      "puedes",
+      "ver",
+      "anaranjado",
+      "azul",
+      "rojo",
+      "los",
+      "son"
+    ]
   },
   {
     "id": "es-gasp-0003-school-clothes",
@@ -57,7 +116,21 @@
     "summary": "This dress is long.",
     "dir": "ltr",
     "wordCount": 31,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "este",
+      "vestido",
+      "largo",
+      "suéter",
+      "grande",
+      "bolso",
+      "cinturón",
+      "sombrero",
+      "pequeño",
+      "calcetines",
+      "cortos",
+      "pero"
+    ]
   },
   {
     "id": "es-gasp-0067-cooking",
@@ -67,7 +140,21 @@
     "summary": "I peel the potatoes.",
     "dir": "ltr",
     "wordCount": 31,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "pelo",
+      "las",
+      "papas",
+      "corto",
+      "repollo",
+      "rallo",
+      "zanahorias",
+      "lavo",
+      "frijoles",
+      "calabaza",
+      "pico",
+      "espinaca"
+    ]
   },
   {
     "id": "es-gasp-0002-look-at-the-animals",
@@ -77,7 +164,21 @@
     "summary": "Look at the animals.",
     "dir": "ltr",
     "wordCount": 33,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "animales",
+      "vaca",
+      "dice",
+      "muu",
+      "cabra",
+      "be",
+      "caballo",
+      "hin",
+      "cerdo",
+      "oink-oink",
+      "gallina",
+      "cló-cló"
+    ]
   },
   {
     "id": "es-gasp-0112-my-body",
@@ -87,7 +188,20 @@
     "summary": "I can run with it.",
     "dir": "ltr",
     "wordCount": 34,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "con",
+      "él",
+      "puedo",
+      "brincar",
+      "bailar",
+      "nadar",
+      "patear",
+      "escapar",
+      "nunca",
+      "podré",
+      "volar"
+    ]
   },
   {
     "id": "es-gasp-0009-where-is-my-cat",
@@ -97,7 +211,21 @@
     "summary": "Where is my cat?",
     "dir": "ltr",
     "wordCount": 36,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "dónde",
+      "estará",
+      "debajo",
+      "de",
+      "cama",
+      "encima",
+      "del",
+      "armario",
+      "detrás",
+      "sofá",
+      "al",
+      "lado"
+    ]
   },
   {
     "id": "es-gasp-0271-two",
@@ -107,7 +235,21 @@
     "summary": "Two little hands to hold.",
     "dir": "ltr",
     "wordCount": 26,
-    "sentenceCount": 5
+    "sentenceCount": 5,
+    "newWords": [
+      "dos",
+      "pequeñas",
+      "manos",
+      "para",
+      "sostener",
+      "pequeños",
+      "pies",
+      "ojos",
+      "oídos",
+      "escuchar",
+      "brazos",
+      "amorosos"
+    ]
   },
   {
     "id": "es-gasp-0120-hair",
@@ -117,6 +259,20 @@
     "summary": "Thuli has short hair.",
     "dir": "ltr",
     "wordCount": 46,
-    "sentenceCount": 8
+    "sentenceCount": 8,
+    "newWords": [
+      "thuli",
+      "anna",
+      "cathy",
+      "que",
+      "más",
+      "zama",
+      "se",
+      "ha",
+      "trenzado",
+      "baba",
+      "barba",
+      "zanele"
+    ]
   }
 ]

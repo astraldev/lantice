@@ -31,7 +31,6 @@ const FEATURES = [
 ]
 
 const continuePractice = useContinuePractice()
-/** Someone who has practiced before goes back to their stories instead of the first steps. */
 const startButton = computed(() =>
   continuePractice.hasPracticed.value
     ? {

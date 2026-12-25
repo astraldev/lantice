@@ -189,7 +189,6 @@ body {
   }
 }
 
-/* The installed app, where the page starts right under the status bar with no address bar. */
 @custom-variant standalone {
   @media (display-mode: standalone) {
     @slot;
@@ -220,7 +219,6 @@ body {
     var(--quarter) right top / 4px 4px;
 }
 
-/* A word that opens its meaning. */
 @utility word-chip {
   display: flex;
   min-height: --spacing(11);

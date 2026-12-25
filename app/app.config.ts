@@ -4,14 +4,10 @@ export default defineAppConfig({
     nextPhraseDelayMs: 1400,
   },
   story: {
-    /** Words of a part. A longer story is split at sentence ends, so a sitting stays short. */
-    partMaxWords: 120,
-    /** Highest level whose preview lists the words that finished stories have not used. */
-    newWordsUpToLevel: 'A1',
-    /** Most new words a preview lists, in the order the story uses them. */
-    newWordsShown: 12,
-    /** Times a skipped word is typed in full, after its last skip, before it leaves the list. */
-    typedToPractice: 3,
+    /** A longer story pauses between parts of about this many words. */
+    maxPartWords: 120,
+    /** A skipped word leaves the list once it is typed in full this many times. */
+    typingsToClearSkip: 3,
   },
   typing: {
     /** Used only when a sentence does not fit the screen. Widths are in pixels. */

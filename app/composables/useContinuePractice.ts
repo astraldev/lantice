@@ -4,7 +4,7 @@ import { useCourseStore } from '~/stores/practice/course'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
 import { formatPracticePath } from '~/utils/practice/route'
 
-/** Where to send someone who wants to practice: the open story of their course, or the stories. */
+/** Path and label of a button that opens the course's unfinished story, or the stories page. */
 export function useContinuePractice() {
   const courseStore = useCourseStore()
   const historyStore = usePracticeHistoryStore()
