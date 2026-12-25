@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.2 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/64fbc88...c6d66f6)
+
+### Features
+
+- **share:** Share a finished story later, with a link to it ([c6d66f6](https://github.com/astraldev/lantice/commit/c6d66f6))
+  - Finished stories in the profile have a Share button.
+  - A shared picture comes with a line of text and a link that opens the story.
+  - Share is beside Next story again on the finished screen.
+
 ## 1.3.1 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/b6eb4d6...1fed519)
