@@ -6,7 +6,7 @@ const PLACEMENTS = {
   disc: {
     pattern: 'sphere',
     class:
-      'w-full mask-circle mask-radial-closest-side mask-radial-from-30% mask-radial-to-65%',
+      'w-full mask-circle mask-radial-closest-side mask-radial-from-40% mask-radial-to-80%',
   },
 } as const
 

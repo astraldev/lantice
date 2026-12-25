@@ -13,7 +13,7 @@ const nodeVariants = cva(
   {
     variants: {
       state: {
-        selected: 'bg-(--accent-soft) text-(--accent)',
+        selected: 'bg-(--accent-soft) text-(--ink-primary)',
         finished: 'bg-(--correct-soft) text-(--correct)',
         open: 'bg-(--surface-subtle) text-(--ink-secondary) group-hover:bg-(--border-subtle) group-active:bg-(--border-subtle)',
       },
