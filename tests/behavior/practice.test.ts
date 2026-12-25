@@ -469,15 +469,6 @@ test('a long story stops between its parts, and goes on from there', async ({ ap
   await expect(app.action('type-word')).toBeFocused()
 })
 
-test('a beginner story lists the words that no story before it used', async ({ app }) => {
-  const [first] = await app.listStories('fr', 'A1')
-  await app.pickLevel('A1')
-
-  await app.open('/practice')
-
-  await expect(app.action('open-new-word')).toHaveText(first?.newWords ?? [])
-})
-
 test('a finished English word opens the word whose meaning names it', async ({ app }) => {
   const [item] = await app.listStories('fr', 'A1')
   const story = item && (await app.readStory(item))

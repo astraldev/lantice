@@ -4,6 +4,9 @@ import { ENGLISH } from '~~/shared/data/languages'
 
 import { useDictionary } from '~/composables/useDictionary'
 
+const CHIP_CLASS =
+  'flex min-h-11 press items-center gap-2 rounded-2xl border border-transparent bg-(--accent-soft) px-3 transition hover:border-(--accent)'
+
 interface SkippedWord {
   /** Word that was skipped. */
   word: string
@@ -42,8 +45,9 @@ const items = computed(() => {
         data-action="open-skipped-word"
         :data-value="item.word"
         type="button"
+        :class="CHIP_CLASS"
         :lang="item.language"
-        class="word-chip press font-medium text-(--accent)"
+        class="font-medium text-(--accent)"
         @click="dictionary.open(item)"
       >
         {{ item.word }}
@@ -53,7 +57,7 @@ const items = computed(() => {
         data-action="open-skipped-word"
         :data-value="item.word"
         :to="item.path"
-        class="word-chip press"
+        :class="CHIP_CLASS"
       >
         <bdi class="font-medium text-(--accent)" :lang="item.language">{{ item.word }}</bdi>
         <span v-if="item.gloss" class="text-(--ink-secondary)">{{ item.gloss }}</span>

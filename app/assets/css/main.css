@@ -219,22 +219,6 @@ body {
     var(--quarter) right top / 4px 4px;
 }
 
-@utility word-chip {
-  display: flex;
-  min-height: --spacing(11);
-  align-items: center;
-  gap: --spacing(2);
-  border: 1px solid transparent;
-  border-radius: var(--radius-2xl);
-  background-color: var(--accent-soft);
-  padding-inline: --spacing(3);
-  transition: border-color 150ms;
-
-  &:hover {
-    border-color: var(--accent);
-  }
-}
-
 @utility dither-fade-mask {
   mask-image: linear-gradient(to bottom, transparent 0%, black 55%, black 100%);
 }

@@ -103,8 +103,6 @@ export interface PlayableStory extends Story {
 export interface StoryListItem extends StoryDetails {
   /** Number of sentences. */
   sentenceCount: number
-  /** Up to 12 words that no earlier story in the language used, at A0 and A1. */
-  newWords?: string[]
 }
 
 /** Stories available for one language. */

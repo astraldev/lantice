@@ -2,7 +2,6 @@
 import { computed } from 'vue'
 import type { StoryDirection, StoryListItem } from '~~/shared/types/corpus'
 
-import { useDictionary } from '~/composables/useDictionary'
 import { formatPracticePath } from '~/utils/practice/route'
 import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
 
@@ -16,12 +15,6 @@ export interface StoryPreviewProps {
 }
 
 const props = withDefaults(defineProps<StoryPreviewProps>(), { session: undefined })
-
-const dictionary = useDictionary()
-
-function openWord(word: string) {
-  dictionary.open({ word, language: props.story.language })
-}
 
 const path = computed(() =>
   formatPracticePath({
@@ -75,23 +68,6 @@ const progressText = computed(() => {
       </p>
     </div>
     <p>{{ progressText }}</p>
-    <div v-if="story.newWords?.length" data-view="new-words" class="flex flex-col gap-2">
-      <p class="text-sm text-(--ink-secondary)">New words in this story</p>
-      <ul class="flex flex-wrap gap-2">
-        <li v-for="word in story.newWords" :key="word">
-          <button
-            data-action="open-new-word"
-            :data-value="word"
-            type="button"
-            class="word-chip press font-medium text-(--accent)"
-            :lang="story.language"
-            @click="openWord(word)"
-          >
-            {{ word }}
-          </button>
-        </li>
-      </ul>
-    </div>
     <UiButton data-action="open-story" variant="primary" :to="path" button-class="w-full">{{
       actionLabel
     }}</UiButton>
