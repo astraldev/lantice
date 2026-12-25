@@ -15,6 +15,8 @@
   --animate-slide-out: slide-out 180ms ease-in forwards;
   --animate-grow: grow 180ms ease-out;
   --animate-shrink: shrink 140ms ease-in forwards;
+  --animate-expand: expand 240ms ease-out;
+  --animate-collapse: collapse 180ms ease-in;
   --ease-overshoot: cubic-bezier(0.34, 1.5, 0.64, 1);
   --animate-caret: caret 1s steps(2, jump-none) infinite;
 
@@ -56,6 +58,22 @@
     to {
       opacity: 0;
       scale: 0.4;
+    }
+  }
+  @keyframes expand {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--reka-collapsible-content-height);
+    }
+  }
+  @keyframes collapse {
+    from {
+      height: var(--reka-collapsible-content-height);
+    }
+    to {
+      height: 0;
     }
   }
   @keyframes caret {
