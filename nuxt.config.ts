@@ -178,8 +178,7 @@ export default defineNuxtConfig({
       display: 'standalone',
       // The launch screen has one color for both themes, and white is too bright at night.
       background_color: PAGE_COLORS.dark,
-      theme_color: PAGE_COLORS.light,
-      color_scheme_dark: { theme_color: PAGE_COLORS.dark },
+      theme_color: PAGE_COLORS.dark,
       categories: ['education'],
       icons: [
         { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
