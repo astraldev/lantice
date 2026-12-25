@@ -3,10 +3,19 @@ import { format, minutesToMilliseconds, secondsToMilliseconds } from 'date-fns'
 import { secondsInHour, secondsInWeek, secondsInYear } from 'date-fns/constants'
 
 import { version } from './package.json'
+import { PAGE_COLORS } from './shared/data/page-colors'
+import { EFFECTS_KEY } from './shared/utils/storage-keys'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
+
+  // `UiButton` keeps its short name inside a subfolder. Nuxt takes the deepest folder first.
+  components: [
+    { path: '~/components/ui/art', prefix: 'Ui' },
+    { path: '~/components/ui/controls', prefix: 'Ui' },
+    '~/components',
+  ],
 
   modules: [
     '@nuxt/fonts',
@@ -15,7 +24,6 @@ export default defineNuxtConfig({
     '@nuxtjs/seo',
     '@pinia/nuxt',
     '@vite-pwa/nuxt',
-    '@vueuse/nuxt',
     'nanime',
     '@nuxtjs/mdc',
     'nuxt-security',
@@ -24,7 +32,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   site: {
-    /** `NUXT_SITE_URL` replaces it in a deployed build. */
+    /** The deployed build sets `NUXT_SITE_URL` instead. */
     url: 'http://localhost:3000',
     name: 'Lantice',
     description: 'Practice a language by translating short stories, one word at a time.',
@@ -43,8 +51,7 @@ export default defineNuxtConfig({
       ],
       script: [
         {
-          innerHTML:
-            "if(localStorage.getItem('effects')==='false')document.documentElement.classList.add('no-effects')",
+          innerHTML: `if(localStorage.getItem('${EFFECTS_KEY}')==='false')document.documentElement.classList.add('no-effects')`,
         },
       ],
     },
@@ -56,7 +63,7 @@ export default defineNuxtConfig({
     ],
   },
 
-  // Nuxt would reload the page on the next click after a deploy. `SiteUpdateToast` asks instead.
+  // After a deploy, Nuxt reloads the page on the next click. `SiteUpdateToast` asks first instead.
   experimental: { checkOutdatedBuildInterval: false },
 
   runtimeConfig: {
@@ -83,9 +90,9 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/**': { prerender: true },
-    // Nuxt's one-year rule also covers a file that is missing for a second during a deploy.
+    // Nuxt caches these for a year, also a 404 for a file that is missing for a second during a deploy.
     '/_nuxt/**': { headers: { 'cache-control': 'no-cache' } },
-    // Empty for anyone who arrives from a search.
+    // These pages show nothing useful to someone who arrives from a search engine.
     '/onboarding': { robots: false },
     '/profile': { robots: false },
     '/settings': { robots: false },
@@ -136,7 +143,7 @@ export default defineNuxtConfig({
     },
   },
 
-  aiReady: { zeroRuntimeMarkdown: true },
+  aiReady: { enabled: false },
   ogImage: { zeroRuntime: true, defaults: { height: 630 } },
   sitemap: { zeroRuntime: true },
   skewProtection: { enabled: false },
@@ -169,9 +176,10 @@ export default defineNuxtConfig({
       lang: 'en',
       start_url: '/practice',
       display: 'standalone',
-      // The launch screen takes one color for both themes, and white glares in the dark.
-      background_color: '#0a0d0d',
-      theme_color: '#0a0d0d',
+      // The launch screen has one color for both themes, and white is too bright at night.
+      background_color: PAGE_COLORS.dark,
+      theme_color: PAGE_COLORS.light,
+      color_scheme_dark: { theme_color: PAGE_COLORS.dark },
       categories: ['education'],
       icons: [
         { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
@@ -210,18 +218,6 @@ export default defineNuxtConfig({
     nodeTsConfig: {
       compilerOptions: { types: ['node'] },
       include: ['../scripts/**/*', '../*.config.ts'],
-    },
-  },
-
-  hooks: {
-    // nuxt-ai-ready adds a lazy catch-all middleware, which keeps WebSocket messages from
-    // reaching `server/routes/_ws.ts`. Loading middleware up front avoids that.
-    'nitro:init'(nitro) {
-      for (const handler of nitro.options.handlers) {
-        if (handler.middleware) {
-          handler.lazy = false
-        }
-      }
     },
   },
 })

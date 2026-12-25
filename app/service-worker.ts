@@ -8,12 +8,12 @@ import type { PrecacheEntry } from '@vite-pwa/workbox-swkit/precaching/types'
 import { registerRoute } from '@vite-pwa/workbox-swkit/routing'
 import { NetworkFirst, StaleWhileRevalidate } from '@vite-pwa/workbox-swkit/strategies'
 
-import { STORY_CACHE } from '~/utils/story-cache'
+import { STORY_CACHE } from '~/utils/storage/story-cache'
 
 declare const self: ServiceWorkerGlobalScope & { __WB_MANIFEST: (PrecacheEntry | string)[] }
 
-// A new worker waits until every tab is closed or someone presses Reload, so an open page keeps
-// the files it started with.
+// A new worker waits until all tabs are closed or the person presses Reload. An open page
+// keeps the files it was loaded with.
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') {
     void self.skipWaiting()
@@ -22,8 +22,8 @@ self.addEventListener('message', (event) => {
 clientsClaim()
 cleanupOutdatedCaches()
 
-// Pages come from the network, so nobody is kept on an old version. The copy saved with the
-// worker is used without a connection, or with one that takes too long.
+// Pages load from the network, so everyone gets the latest version. Offline, or after a
+// timeout, the copy saved with the worker is used.
 registerRoute(
   ({ request, url, sameOrigin }) =>
     sameOrigin && (request.mode === 'navigate' || url.pathname.endsWith('/_payload.json')),

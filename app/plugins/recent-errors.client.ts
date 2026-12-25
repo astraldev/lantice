@@ -1,15 +1,28 @@
-import { PROBLEM_REPORT_LIMITS } from '~~/shared/data/problem-report'
+import { PROBLEM_REPORT_LIMITS } from '#shared/data/problem-report'
 
-import { RecentErrors } from '~/utils/recent-errors'
+/** Return the name and message of an error, and the first line of code in its stack. */
+function describeError(error: unknown): string {
+  if (!(error instanceof Error)) {
+    return String(error)
+  }
+  const place = error.stack
+    ?.split('\n')
+    .find((line) => /:\d+:\d+/.test(line) && !line.includes(error.message))
+    ?.trim()
+  return [`${error.name}: ${error.message}`, place].filter(Boolean).join(' ')
+}
 
-/** Keep the last errors of the page, for problem reports. */
+/** Record the last errors of the page, newest first, for problem reports. */
 export default defineNuxtPlugin((nuxtApp) => {
-  const errors = new RecentErrors({
-    count: PROBLEM_REPORT_LIMITS.errors,
-    chars: PROBLEM_REPORT_LIMITS.errorChars,
-  })
-  window.addEventListener('error', (event) => errors.add(event.error ?? event.message))
-  window.addEventListener('unhandledrejection', (event) => errors.add(event.reason))
-  nuxtApp.hook('vue:error', (error) => errors.add(error))
-  return { provide: { recentErrors: errors } }
+  const recentErrors: string[] = []
+
+  function add(error: unknown) {
+    recentErrors.unshift(describeError(error).slice(0, PROBLEM_REPORT_LIMITS.errorChars))
+    recentErrors.length = Math.min(recentErrors.length, PROBLEM_REPORT_LIMITS.errors)
+  }
+
+  window.addEventListener('error', (event) => add(event.error ?? event.message))
+  window.addEventListener('unhandledrejection', (event) => add(event.reason))
+  nuxtApp.hook('vue:error', add)
+  return { provide: { recentErrors } }
 })

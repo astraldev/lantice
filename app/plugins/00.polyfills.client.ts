@@ -1,6 +1,6 @@
 /**
- * Newer browser features that Safari before 17.4 lacks, filled in before anything uses them. The
- * errors in a problem report show what else an old browser is missing.
+ * Add browser features that Safari lacks before 17.4. The file name starts with `00` so it
+ * runs first. The errors in problem reports show which other features are missing.
  */
 export default defineNuxtPlugin(() => {
   if (!('withResolvers' in Promise)) {

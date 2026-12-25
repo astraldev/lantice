@@ -1,16 +1,17 @@
 <script setup lang="ts">
 import { computed, ref, shallowRef } from 'vue'
-import { PROBLEM_REPORT_LIMITS, ProblemReport } from '~~/shared/data/problem-report'
-import type { ProblemKind } from '~~/shared/data/problem-report'
+
+import { PROBLEM_REPORT_LIMITS, ProblemReport } from '#shared/data/problem-report'
+import type { ProblemKind } from '#shared/data/problem-report'
 
 /** The place in a story that a report is about. */
-export type ReportPlace = Pick<
+type ReportPlace = Pick<
   ProblemReport,
   'storyId' | 'direction' | 'sentence' | 'word' | 'expected' | 'typed'
 >
 
 export interface ReportDialogProps {
-  /** Where the person is in the story. */
+  /** Place in the story that the report is about. */
   place: ReportPlace
 }
 
@@ -20,8 +21,6 @@ const KIND_LABELS: Record<ProblemKind, string> = {
   other: 'Something else',
 }
 
-const isOpen = defineModel<boolean>('open', { default: false })
-
 const props = defineProps<ReportDialogProps>()
 
 const { version, commit } = useRuntimeConfig().public
@@ -29,8 +28,9 @@ const { $recentErrors } = useNuxtApp()
 
 const kind = ref<ProblemKind>('answer-should-count')
 const note = ref('')
-/** Sentence of the last report, so it is not sent twice. */
+/** Place of the last sent report, so the same one is not sent twice. */
 const sentPlace = ref('')
+const isOpen = shallowRef(false)
 const isSending = shallowRef(false)
 const hasFailed = shallowRef(false)
 
@@ -51,7 +51,7 @@ async function send() {
     note: note.value.trim(),
     version: commit ? `${version} (${commit.slice(0, 7)})` : version,
     userAgent: navigator.userAgent,
-    errors: $recentErrors.list(),
+    errors: $recentErrors,
   }
   const wasSent = await $fetch('/api/reports', { method: 'POST', body: report }).then(
     () => true,
@@ -84,7 +84,7 @@ async function send() {
         @mousedown.prevent
         @click="hasFailed = false"
       >
-        <Icon :name="buttonIcon" class="size-5" aria-hidden="true" />
+        <Icon :name="buttonIcon" class="size-5" />
       </UiButton>
     </template>
 
@@ -101,7 +101,6 @@ async function send() {
             v-if="kind === item.id"
             name="lucide:check"
             class="size-5 shrink-0 text-(--accent)"
-            aria-hidden="true"
           />
         </UiChoiceCard>
       </li>

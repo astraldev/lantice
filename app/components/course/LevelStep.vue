@@ -1,21 +1,21 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { CEFR_LEVELS } from '~~/shared/data/languages'
-import type { CefrLevel } from '~~/shared/types/corpus'
 
-import { useCorpusManifest } from '~/composables/useCorpus'
-import { useCourseStore } from '~/stores/practice/course'
+import { CEFR_LEVELS } from '#shared/data/cefr-levels'
+import type { CefrLevel } from '#shared/types/corpus'
+import { useCorpusManifest } from '~/composables/corpus/useCorpusManifest'
+import { useSettingsStore } from '~/stores/profile/settings'
 
 const emit = defineEmits<{
   picked: []
 }>()
 
-const courseStore = useCourseStore()
+const settings = useSettingsStore()
 const { data: manifest } = useCorpusManifest()
 
 const levels = computed(() => {
   const language = manifest.value.languages.find(
-    (entry) => entry.code === courseStore.language.code,
+    (entry) => entry.code === settings.language.code,
   )
   return CEFR_LEVELS.map((entry) => ({
     ...entry,
@@ -24,7 +24,7 @@ const levels = computed(() => {
 })
 
 function pick(level: CefrLevel) {
-  courseStore.course.level = level
+  settings.course.level = level
   emit('picked')
 }
 </script>
@@ -35,7 +35,7 @@ function pick(level: CefrLevel) {
       <UiChoiceCard
         data-action="pick-level"
         :data-value="item.code"
-        :is-selected="item.code === courseStore.course.level"
+        :is-selected="item.code === settings.course.level"
         @click="pick(item.code)"
       >
         <span class="flex flex-col">

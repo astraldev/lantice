@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { useOnline } from '@vueuse/core'
-import { computed, toRef } from 'vue'
-import type { DictionaryEntry } from '~~/shared/types/dictionary'
+import { computed } from 'vue'
+
+import { useBrowserData } from '~/composables/useBrowserData'
+import { useMeaningsStore } from '~/stores/dictionary/meanings'
 
 export interface DefinitionProps {
   /** Word to look up. */
@@ -12,9 +14,11 @@ export interface DefinitionProps {
 
 const props = defineProps<DefinitionProps>()
 
-const { data, status, refresh } = useFetch<DictionaryEntry[]>(
-  () => `/api/dictionary/${props.language}`,
-  { query: { word: toRef(props, 'word') }, server: false },
+const meanings = useMeaningsStore()
+
+const { data, status, refresh } = useBrowserData(
+  () => `meaning:${props.language}:${props.word}`,
+  () => meanings.fetchMeanings(props.word, props.language),
 )
 
 const isOnline = useOnline()

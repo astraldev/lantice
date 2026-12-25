@@ -1,8 +1,9 @@
-import type { ConnectOptions, DeviceConnection } from '../device-link'
+import type { ConnectOptions, DeviceConnection } from '~/utils/sync/device-link'
+
 import { PrivateRoom } from './private-room'
 import type { TextChannel } from './private-room'
 
-/** Lasting connection between paired devices. */
+/** A connection between paired devices that stays open. */
 export class PairedConnection implements DeviceConnection {
   private readonly deviceIds = new Set<string>()
   private readonly channel: TextChannel

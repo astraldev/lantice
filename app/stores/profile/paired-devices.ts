@@ -2,28 +2,24 @@ import { refAutoReset, useLocalStorage } from '@vueuse/core'
 import { defineStore, skipHydrate } from 'pinia'
 import { computed, ref } from 'vue'
 
-import { useAccountStore } from '~/stores/profile/account'
+import { useProfileStore } from '~/stores/profile/profile'
 
-const STORAGE_KEY = 'paired-devices'
-/** Each secret keeps a connection open, and the server limits those per browser. */
-const MAX_SECRETS = 6
-/** A copy takes a moment too short to see, so the sign stays on a little longer. */
-const SYNCING_SIGN_MS = 1200
-
-/** Devices that update each other without being asked. */
+/** The devices this one syncs with automatically. */
 export const usePairedDevicesStore = defineStore('pairedDevices', () => {
-  const accountStore = useAccountStore()
+  const profileStore = useProfileStore()
+  const { maxSecrets } = useAppConfig().sync
 
-  /** Each secret is shared by a group of devices and lets them find each other again. */
-  const secrets = useLocalStorage<string[]>(STORAGE_KEY, [], { initOnMounted: true })
-  /** Paired devices that have the app open right now. */
+  /** One secret per group of paired devices. Devices with the same secret find each other. */
+  const secrets = useLocalStorage<string[]>('paired-devices', [], { initOnMounted: true })
+  /** Number of paired devices that have the app open. */
   const connectedCount = ref(0)
-  const isSyncing = refAutoReset(false, SYNCING_SIGN_MS)
+  /** Stays true for 1.2 seconds, because a copy is too quick for the sign to be seen. */
+  const isSyncing = refAutoReset(false, 1200)
   const isPaired = computed(() => secrets.value.length > 0)
 
   function remember(secret: string) {
     if (!secrets.value.includes(secret)) {
-      secrets.value = [secret, ...secrets.value].slice(0, MAX_SECRETS)
+      secrets.value = [secret, ...secrets.value].slice(0, maxSecrets)
     }
   }
 
@@ -31,14 +27,16 @@ export const usePairedDevicesStore = defineStore('pairedDevices', () => {
     secrets.value = []
   }
 
-  /** Secret to offer a new device. Reusing the first one keeps all devices in one group. */
+  /**
+   * Return the secret for a new device. Reusing the first one keeps all devices in one group.
+   */
   function offerSecret() {
     return secrets.value[0] ?? `${crypto.randomUUID()}${crypto.randomUUID()}`
   }
 
-  /** Save the profile of a device that was just paired, and remember it. */
+  /** Merge the profile of a newly paired device, and remember its secret. */
   async function acceptProfile(json: string) {
-    const { syncSecret } = await accountStore.importProfile(json)
+    const { syncSecret } = await profileStore.importProfile(json)
     if (syncSecret) {
       remember(syncSecret)
     }

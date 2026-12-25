@@ -7,29 +7,20 @@ export type DeviceLinkFailure =
   | 'disconnected'
   | 'not_saved'
 
-/** Raised by every `DeviceLink` when a copy does not finish. */
-export class DeviceLinkError extends Error {
-  override name = 'DeviceLinkError'
-
-  constructor(readonly reason: DeviceLinkFailure) {
-    super(`Device link failed: ${reason}`)
-  }
-}
-
 interface CopyOptions {
   /** Code shown on the sending device. */
   code: string
-  /** Stops the copy and leaves. */
+  /** Cancels the copy. */
   signal: AbortSignal
 }
 
 export interface ShareOptions extends CopyOptions {
-  /** Called when the other device asks. Resolve with the text to copy, or `null` to decline. */
+  /** Called when the other device asks for the text. Return `null` to decline. */
   onRequest: () => Promise<string | null>
 }
 
 export interface ReceiveOptions extends CopyOptions {
-  /** Called with the copied text. Reject when it cannot be saved. */
+  /** Called with the copied text. Throw when it cannot be saved. */
   onReceive: (text: string) => Promise<void>
 }
 
@@ -54,7 +45,7 @@ export interface DeviceConnection {
   send: (text: string) => Promise<void>
 }
 
-/** Passes text between devices, without the server seeing it. */
+/** Sends text between two devices. The server cannot read it. */
 export interface DeviceLink {
   /** Wait for the other device. Resolves once it has saved the text. */
   share: (options: ShareOptions) => Promise<void>
@@ -62,4 +53,13 @@ export interface DeviceLink {
   receive: (options: ReceiveOptions) => Promise<void>
   /** Stay connected to every device with the same secret, finding new ones as they appear. */
   connect: (options: ConnectOptions) => DeviceConnection
+}
+
+/** Thrown when a copy between two devices does not finish. */
+export class DeviceLinkError extends Error {
+  override name = 'DeviceLinkError'
+
+  constructor(readonly reason: DeviceLinkFailure) {
+    super(`Device link failed: ${reason}`)
+  }
 }

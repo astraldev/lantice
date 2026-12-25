@@ -16,12 +16,6 @@ export default defineConfig({
     functions: ['cn', 'cva'],
   },
   ignorePatterns: [
-    '.nuxt',
-    '.output',
-    '.nitro',
-    'dist',
-    'node_modules',
-    'pnpm-lock.yaml',
     'public/corpus',
     '.claude/skills/code-writing',
     '.claude/skills/writing',

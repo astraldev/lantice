@@ -1,11 +1,12 @@
 import { onMounted, shallowRef, watch } from 'vue'
 import type { ShallowRef, WatchSource } from 'vue'
 
-import { downloadFile } from '~/utils/download-file'
+import { downloadFile } from '~/utils/browser/download-file'
 
-const IMAGE_WIDTH = 1080
-
-/** Copy in the drawings that `<use>` loads from a file, which a picture cannot load itself. */
+/**
+ * Replace each `<use>` with the drawing it loads, because html-to-image draws a `<use>` out of
+ * place.
+ */
 async function inlineDrawings(element: HTMLElement) {
   const links = [...element.querySelectorAll('use')]
 
@@ -24,7 +25,7 @@ async function inlineDrawings(element: HTMLElement) {
   )
 }
 
-/** Turn an element into a picture in this browser, and again whenever `look` changes. */
+/** Turn an element into a picture to share or save. Draws it again when `look` changes. */
 export function useShareImage(
   target: Readonly<ShallowRef<HTMLElement | null>>,
   look: WatchSource,
@@ -44,7 +45,7 @@ export function useShareImage(
     try {
       const { toBlob } = await import('html-to-image')
       await inlineDrawings(element)
-      const image = await toBlob(element, { pixelRatio: IMAGE_WIDTH / element.offsetWidth })
+      const image = await toBlob(element, { pixelRatio: 1080 / element.offsetWidth })
       if (!image) {
         throw new Error('The browser returned no image')
       }
@@ -73,7 +74,7 @@ export function useShareImage(
     try {
       await navigator.share({ files: [file] })
     } catch (error) {
-      // Closing the share sheet is not a failure.
+      // Closing the share sheet also throws, but is not an error.
       if (error instanceof DOMException && error.name === 'AbortError') {
         return
       }
@@ -88,7 +89,7 @@ export function useShareImage(
     }
   }
 
-  // Drawn ahead of the click, since Safari only opens the share sheet right after one.
+  // Draws before the click, because Safari opens the share sheet only directly after one.
   onMounted(draw)
   watch(look, draw, { flush: 'post' })
 

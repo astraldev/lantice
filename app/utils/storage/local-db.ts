@@ -30,7 +30,7 @@ interface IndexQuery<
   value: IndexKey<TSchema, TStore, TIndex>
 }
 
-type WriteTransaction<TSchema extends DBSchema> = IDBPTransaction<
+export type WriteTransaction<TSchema extends DBSchema> = IDBPTransaction<
   TSchema,
   StoreNames<TSchema>[],
   'readwrite'
@@ -45,7 +45,6 @@ export class LocalDb<TSchema extends DBSchema> {
     this.options = options
   }
 
-  /** Read one record. */
   async find<TStore extends StoreNames<TSchema>>(
     store: TStore,
     key: StoreKey<TSchema, TStore>,
@@ -54,7 +53,6 @@ export class LocalDb<TSchema extends DBSchema> {
     return db.get(store, key)
   }
 
-  /** Read every record in a store. */
   async list<TStore extends StoreNames<TSchema>>(
     store: TStore,
   ): Promise<StoreValue<TSchema, TStore>[]> {
@@ -83,7 +81,28 @@ export class LocalDb<TSchema extends DBSchema> {
     await db.put(store, record)
   }
 
-  /** Change several stores together. When a write fails, nothing is saved. */
+  /**
+   * Change a record in one transaction, so no other write can come in between, not even from
+   * another tab. Nothing is written when `change` returns `undefined`.
+   */
+  async update<TStore extends StoreNames<TSchema>>(
+    store: TStore,
+    key: StoreKey<TSchema, TStore>,
+    change: (
+      previous: StoreValue<TSchema, TStore> | undefined,
+    ) => StoreValue<TSchema, TStore> | undefined,
+  ): Promise<StoreValue<TSchema, TStore> | undefined> {
+    const db = await this.open()
+    const transaction = db.transaction(store, 'readwrite')
+    const record = change(await transaction.store.get(key))
+    const written = record && transaction.store.put(record)
+    // Commits at once, so a page that is closed right after a change does not lose it.
+    transaction.commit()
+    await Promise.all([written, transaction.done])
+    return record
+  }
+
+  /** Change several stores in one transaction. When one write fails, none is saved. */
   async transact(
     stores: StoreNames<TSchema>[],
     change: (transaction: WriteTransaction<TSchema>) => Promise<unknown>,

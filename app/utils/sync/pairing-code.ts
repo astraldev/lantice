@@ -1,4 +1,5 @@
-// Leaves out 0, O, 1 and I, which are easy to misread. 32 characters keep the random pick even.
+// Without 0, O, 1 and I, which look alike. 256 divides evenly by 32, so each character is as
+// likely.
 const ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
 const LENGTH = 8
 const HASH_PREFIX = '#sync='
@@ -19,7 +20,7 @@ export class PairingCode {
     )
   }
 
-  /** Read a code the way people type it. Returns `null` until it is complete. */
+  /** Parse a typed code in any case and spacing. Returns `null` while it is incomplete. */
   static parse(typed: string): PairingCode | null {
     const value = typed.replace(/[^a-z0-9]/gi, '').toUpperCase()
     return value.length === LENGTH ? new PairingCode(value) : null
@@ -32,12 +33,12 @@ export class PairingCode {
       : null
   }
 
-  /** Two halves that are easier to read. */
+  /** The code in two halves, for display. */
   get spaced(): string {
     return this.value.replace(/^.{4}/, '$& ')
   }
 
-  /** Page address that opens sync with the code filled in. */
+  /** Path of the page that opens sync with this code filled in. */
   get path(): string {
     return `/settings${HASH_PREFIX}${this.value}`
   }

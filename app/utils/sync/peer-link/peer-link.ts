@@ -6,28 +6,27 @@ import type {
   DeviceLink,
   ReceiveOptions,
   ShareOptions,
-} from '../device-link'
+} from '~/utils/sync/device-link'
+
 import { PairedConnection } from './paired-connection'
-import { ReceiveSession } from './receive-session'
-import { ShareSession } from './share-session'
+import { ReceiveSession } from './session/receive-session'
+import { ShareSession } from './session/share-session'
 
 interface PeerLinkOptions {
-  /** WebSocket address of the server that introduces the devices. */
+  /** WebSocket URL of the relay, through which the devices find each other. */
   relayUrl: string
-  /** How long to look for the other device. @default 30000 */
+  /** Time to look for the other device. @default 30000 */
   searchTimeoutMs?: number
 }
 
-const SEARCH_TIMEOUT_MS = secondsToMilliseconds(30)
-
-/** Device link over an encrypted connection from one browser straight to the other. */
+/** A device link over an encrypted WebRTC connection between the two browsers. */
 export class PeerLink implements DeviceLink {
   private readonly relayUrl: string
   private readonly searchTimeoutMs: number
 
   constructor(options: PeerLinkOptions) {
     this.relayUrl = options.relayUrl
-    this.searchTimeoutMs = options.searchTimeoutMs ?? SEARCH_TIMEOUT_MS
+    this.searchTimeoutMs = options.searchTimeoutMs ?? secondsToMilliseconds(30)
   }
 
   async share(options: ShareOptions): Promise<void> {

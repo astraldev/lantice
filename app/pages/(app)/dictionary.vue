@@ -2,15 +2,16 @@
 import { useMediaQuery } from '@vueuse/core'
 import { computed, shallowRef, useId, useTemplateRef } from 'vue'
 
-import { useAnimatedHeight } from '~/composables/useAnimatedHeight'
-import { usePageSeo } from '~/composables/usePageSeo'
-import { useWordBrowser } from '~/composables/useWordBrowser'
-import { LANGUAGE_OPTIONS } from '~/utils/practice/language-options'
+import { useWordBrowser } from '~/composables/corpus/useWordBrowser'
+import { useAnimatedHeight } from '~/composables/page/useAnimatedHeight'
+import { usePageSeo } from '~/composables/page/usePageSeo'
+import { useSettingsStore } from '~/stores/profile/settings'
+import { LANGUAGE_OPTIONS } from '~/utils/languages'
 
+const settings = useSettingsStore()
 const {
   language,
   direction,
-  isLanguageKnown,
   isLoading,
   hasFailed,
   search,
@@ -37,7 +38,7 @@ const wordId = useId()
 
 const isEntryClosed = shallowRef(false)
 
-const languageClass = computed(() => (isLanguageKnown.value ? '' : 'invisible'))
+const languageClass = computed(() => (settings.isCourseReady ? '' : 'invisible'))
 const isEntryOpen = computed({
   get: () =>
     isNarrow.value && shownWord.value !== '' && !isLoading.value && !isEntryClosed.value,
@@ -115,7 +116,7 @@ usePageSeo({
       </div>
     </div>
 
-    <div class="grid min-h-dvh content-start items-start gap-8 md:grid-cols-2">
+    <div class="grid min-h-svh content-start items-start gap-8 md:grid-cols-2">
       <section
         data-view="meaning"
         aria-label="Meaning"

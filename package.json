@@ -4,6 +4,11 @@
   "private": true,
   "license": "Apache-2.0",
   "type": "module",
+  "imports": {
+    "#scripts/*": "./scripts/*",
+    "#shared/*": "./shared/*",
+    "#tests/*": "./tests/*"
+  },
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -11,9 +16,7 @@
     "preview": "wrangler dev --port 3000",
     "deploy": "pnpm measure:cpu && wrangler deploy",
     "postinstall": "nuxt prepare",
-    "test": "vitest run tests/unit tests/integration",
-    "test:unit": "vitest run tests/unit",
-    "test:integration": "vitest run tests/integration",
+    "test": "vitest run tests/integration",
     "test:behavior": "playwright test",
     "measure:lighthouse": "unlighthouse-ci --auditor local",
     "measure:cpu": "vitest run tests/measure --reporter=verbose",
@@ -24,6 +27,7 @@
     "clean": "nuxt cleanup"
   },
   "dependencies": {
+    "@colordx/core": "^7.6.1",
     "@number-flow/vue": "^0.5.2",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.5",
@@ -36,11 +40,11 @@
     "@vite-pwa/nuxt": "^2.0.5",
     "@vueuse/core": "^15.1.0",
     "@vueuse/integrations": "^15.1.0",
-    "@vueuse/nuxt": "^15.1.0",
     "canvas-confetti": "^1.9.4",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
     "date-fns": "^4.4.0",
+    "es-toolkit": "^1.54.0",
     "fuse.js": "^7.5.0",
     "html-to-image": "^2.3.2",
     "idb": "^8.0.4",

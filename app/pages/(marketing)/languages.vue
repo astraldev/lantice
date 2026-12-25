@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
-import type { LanguageCode } from '~~/shared/types/corpus'
 
-import { useCorpusManifest } from '~/composables/useCorpus'
-import { usePageSeo } from '~/composables/usePageSeo'
-import { useCourseStore } from '~/stores/practice/course'
+import { SUPPORTED_LANGUAGES } from '#shared/data/languages'
+import type { LanguageCode } from '#shared/types/corpus'
+import { useCorpusManifest } from '~/composables/corpus/useCorpusManifest'
+import { usePageSeo } from '~/composables/page/usePageSeo'
+import { useSettingsStore } from '~/stores/profile/settings'
+import { LANGUAGE_NAMES } from '~/utils/languages'
 
-const courseStore = useCourseStore()
+const settings = useSettingsStore()
 const { data: manifest } = await useCorpusManifest()
 
 const languages = computed(() =>
@@ -22,13 +23,12 @@ const languages = computed(() =>
 const sources = computed(() => manifest.value.sources)
 
 function pick(code: LanguageCode) {
-  courseStore.course.language = code
+  settings.course.language = code
 }
 
 usePageSeo({
   title: 'Languages',
-  description:
-    'Practice French, Japanese, Norwegian, Spanish, German or Arabic with short stories.',
+  description: `Practice ${LANGUAGE_NAMES} with short stories.`,
 })
 </script>
 
@@ -38,20 +38,18 @@ usePageSeo({
 
     <ul data-stagger class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       <li v-for="item in languages" :key="item.language.code">
-        <NuxtLink
+        <UiChoiceCard
           data-action="pick-language"
           :data-value="item.language.code"
+          layout="cover"
           to="/onboarding?step=3"
-          class="block h-full overflow-hidden rounded-2xl bg-(--surface-subtle) transition hover:bg-(--border-subtle) active:bg-(--border-subtle)"
+          :is-selected="item.language.code === settings.language.code"
           @click="pick(item.language.code)"
         >
-          <CourseLanguageCardFace
-            :language="item.language"
-            :is-active="item.language.code === courseStore.language.code"
-          >
+          <CourseLanguageCardFace :language="item.language">
             <span class="text-(--ink-secondary)"> {{ item.storyCount }} stories </span>
           </CourseLanguageCardFace>
-        </NuxtLink>
+        </UiChoiceCard>
       </li>
     </ul>
 

@@ -13,6 +13,15 @@ export default defineConfig({
     eqeqeq: 'error',
     'no-underscore-dangle': ['warn', { allow: ['__WB_MANIFEST'] }],
     curly: 'error',
+    'no-restricted-imports': [
+      'error',
+      {
+        patterns: [
+          { group: ['../*'], message: 'Use an alias: ~/, #shared/, #scripts/ or #tests/.' },
+          { group: ['~~/shared/*'], message: 'Use #shared/.' },
+        ],
+      },
+    ],
   },
   overrides: [
     {
@@ -20,13 +29,5 @@ export default defineConfig({
       plugins: ['vitest'],
     },
   ],
-  ignorePatterns: [
-    '.nuxt',
-    '.output',
-    '.nitro',
-    'dist',
-    'node_modules',
-    'public/corpus',
-    '.claude/skills/code-writing',
-  ],
+  ignorePatterns: ['public/corpus', '.claude/skills/code-writing'],
 })

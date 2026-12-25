@@ -1,18 +1,19 @@
 import { computed } from 'vue'
 
-/** Installing the app and moving to a newer version. The only file that knows the PWA package. */
+/** Install the app, and update it to a new version. No other file uses the PWA package. */
 export function useAppVersion() {
   const pwa = usePWA()
 
   const hasUpdate = computed(() => pwa?.needRefresh ?? false)
   const canInstall = computed(() => pwa?.showInstallPrompt ?? false)
-  // `standalone` is how an iPhone or iPad shows itself, and there people install from the Share menu.
+  // Only iPhones and iPads have `navigator.standalone`. They install an app from the Share
+  // menu.
   const canAddFromShareMenu = computed(
     () => pwa?.isPWAInstalled === false && 'standalone' in navigator,
   )
 
   async function update() {
-    // The package skips this reload in a tab that was open before the first worker started.
+    // The package does not reload a tab that was open before the first service worker started.
     navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), {
       once: true,
     })

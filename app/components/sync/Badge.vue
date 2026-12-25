@@ -18,7 +18,7 @@ const iconClass = computed(() => (isSyncing.value ? 'animate-spin' : ''))
     class="flex animate-appear items-center gap-1.5 text-sm text-(--ink-secondary)"
     role="status"
   >
-    <Icon name="lucide:refresh-cw" class="size-4" :class="iconClass" aria-hidden="true" />
+    <Icon name="lucide:refresh-cw" class="size-4" :class="iconClass" />
     <span>{{ label }}</span>
   </p>
 </template>

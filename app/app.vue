@@ -1,28 +1,34 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, watchEffect } from 'vue'
 
-import { useAutoSync } from '~/composables/useAutoSync'
-import { useOfflineStories } from '~/composables/useOfflineStories'
-import { useEffectsStore } from '~/stores/profile/effects'
+import { PAGE_COLORS } from '#shared/data/page-colors'
+import { useOfflineStories } from '~/composables/corpus/useOfflineStories'
+import { useAutoSync } from '~/composables/sync/useAutoSync'
+import { useSettingsStore } from '~/stores/profile/settings'
 
-const LIGHT_PAGE = '#ffffff'
-const DARK_PAGE = '#0a0d0d'
-
-const effects = useEffectsStore()
+const settings = useSettingsStore()
 const colorMode = useColorMode()
 
-const rootClass = computed(() => (effects.isEnabled ? '' : 'no-effects'))
+const rootClass = computed(() => (settings.hasEffects ? '' : 'no-effects'))
 
-/** Pages are built without knowing the theme, so the browser picks one until a person switches it. */
+/**
+ * The build does not know the theme, so the page sends both colors until the person picks a
+ * theme.
+ */
 const themeColors = computed(() =>
   ['light', 'dark'].map((scheme) => {
     const shown = colorMode.preference === 'system' ? scheme : colorMode.value
     return {
       name: 'theme-color',
       media: `(prefers-color-scheme: ${scheme})`,
-      content: shown === 'dark' ? DARK_PAGE : LIGHT_PAGE,
+      content: shown === 'dark' ? PAGE_COLORS.dark : PAGE_COLORS.light,
     }
   }),
+)
+
+// `system` also follows the setting of the device.
+watchEffect(() =>
+  updateAppConfig({ nanime: { reducedMotion: settings.hasEffects ? 'system' : 'always' } }),
 )
 
 useAutoSync()
@@ -40,6 +46,7 @@ useHead(() => ({
   >
     Skip to content
   </a>
+  <NuxtRouteAnnouncer />
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>

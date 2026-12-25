@@ -11,12 +11,12 @@ const TITLES: Record<SyncView, string> = {
   receive: 'Receive progress',
 }
 
-export interface DialogProps {
+export interface SyncDialogProps {
   /** Text of the button that opens the dialog. */
   label: string
 }
 
-defineProps<DialogProps>()
+defineProps<SyncDialogProps>()
 
 const route = useRoute()
 
@@ -26,27 +26,19 @@ const linkedCode = ref('')
 
 const title = computed(() => TITLES[view.value])
 
-function show(next: SyncView) {
-  view.value = next
-}
-
 function reset() {
-  show('choose')
+  view.value = 'choose'
   linkedCode.value = ''
 }
 
-function close() {
-  isOpen.value = false
-}
-
-// The QR code links here, so the scanning device lands on its own step.
+// A scanned QR code opens this page with a pairing code in the URL.
 onMounted(() => {
   const code = PairingCode.fromHash(route.hash)
   if (!code) {
     return
   }
   linkedCode.value = code.value
-  show('receive')
+  view.value = 'receive'
   isOpen.value = true
 })
 </script>
@@ -61,7 +53,7 @@ onMounted(() => {
   >
     <template #trigger>
       <UiButton data-action="open-sync" @click="reset">
-        <Icon name="lucide:refresh-cw" class="size-4" aria-hidden="true" />
+        <Icon name="lucide:refresh-cw" class="size-4" />
         <span>{{ label }}</span>
       </UiButton>
     </template>
@@ -73,13 +65,13 @@ onMounted(() => {
         button-class="-mt-2 -ml-3"
         @click="reset"
       >
-        <Icon name="lucide:arrow-left" class="size-4" aria-hidden="true" />
+        <Icon name="lucide:arrow-left" class="size-4" />
         <span>Back</span>
       </UiButton>
     </template>
 
     <div v-if="view === 'choose'" class="grid gap-4 sm:grid-cols-2">
-      <UiChoiceCard data-action="send-progress" layout="stacked" @click="show('send')">
+      <UiChoiceCard data-action="send-progress" layout="stacked" @click="view = 'send'">
         <UiDisc><Icon name="lucide:arrow-up-from-line" class="size-7" /></UiDisc>
         <span class="flex flex-col gap-1">
           <span class="text-xl font-semibold tracking-tight">Send</span>
@@ -88,7 +80,7 @@ onMounted(() => {
           </span>
         </span>
       </UiChoiceCard>
-      <UiChoiceCard data-action="receive-progress" layout="stacked" @click="show('receive')">
+      <UiChoiceCard data-action="receive-progress" layout="stacked" @click="view = 'receive'">
         <UiDisc><Icon name="lucide:arrow-down-to-line" class="size-7" /></UiDisc>
         <span class="flex flex-col gap-1">
           <span class="text-xl font-semibold tracking-tight">Receive</span>
@@ -98,7 +90,7 @@ onMounted(() => {
         </span>
       </UiChoiceCard>
     </div>
-    <SyncSendPanel v-else-if="view === 'send'" @finished="close" />
-    <SyncReceivePanel v-else :linked-code="linkedCode" @finished="close" />
+    <SyncPanelSend v-else-if="view === 'send'" @finished="isOpen = false" />
+    <SyncPanelReceive v-else :linked-code="linkedCode" @finished="isOpen = false" />
   </UiDialog>
 </template>

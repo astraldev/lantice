@@ -1,53 +1,28 @@
 import { defineStore } from 'pinia'
-import { computed, ref, shallowRef } from 'vue'
+import { computed, shallowRef } from 'vue'
 
-import { practiceDb, RECORD_STORES } from '~/stores/database/practice-db'
-import { useCourseStore } from '~/stores/practice/course'
-import { DEFAULT_NAME, mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
-import type {
-  AccountPreferences,
-  LocalAccount,
-  ProfileSnapshot,
-} from '~/utils/storage/snapshot'
+import { useSavedChangesStore } from '~/stores/profile/saved-changes'
+import { practiceDb } from '~/utils/storage/practice-db'
+import { DEFAULT_NAME, hasDetails } from '~/utils/storage/profile/account-details'
+import { DEFAULT_PREFERENCES } from '~/utils/storage/profile/profile-schema'
+import type { LocalAccount } from '~/utils/storage/profile/profile-schema'
 
-/** Parts of the account that screens may change. */
-type AccountPatch = Partial<
-  Pick<LocalAccount, 'displayName' | 'place' | 'ageRange' | 'preferences'>
->
+type AccountChange = (current: LocalAccount) => Partial<LocalAccount>
 
-const DEFAULT_PREFERENCES: AccountPreferences = { strictAccents: false, showWordSlots: true }
-
-/** Copy a reactive account into a plain object, the only kind IndexedDB accepts. */
-function toPlainAccount(record: LocalAccount): LocalAccount {
-  return { ...record, preferences: { ...record.preferences } }
-}
-
-async function readProfile(owner: LocalAccount): Promise<ProfileSnapshot> {
-  const [sessions, skippedWords] = await Promise.all([
-    practiceDb.listByIndex('sessions', { index: 'by-account', value: owner.id }),
-    practiceDb.listByIndex('skippedWords', { index: 'by-account', value: owner.id }),
-  ])
-  return { account: owner, sessions, skippedWords }
-}
-
-/** Profile and preferences saved in this browser. */
+/**
+ * The account saved in this browser, created when the first progress or preference is saved.
+ */
 export const useAccountStore = defineStore('account', () => {
   const nuxtApp = useNuxtApp()
-  const courseStore = useCourseStore()
-  const account = ref<LocalAccount | null>(null)
+  const savedChanges = useSavedChangesStore()
+
+  const account = shallowRef<LocalAccount | null>(null)
   const isHydrated = shallowRef(false)
-  /** Goes up when saved records were replaced from outside the stores that hold them. */
-  const revision = ref(0)
-  /** Goes up with every change made on this device. */
-  const editCount = ref(0)
-
   const accountId = computed(() => account.value?.id ?? null)
-  const preferences = computed(() => account.value?.preferences ?? DEFAULT_PREFERENCES)
+  const hasSavedDetails = computed(() => account.value !== null && hasDetails(account.value))
 
-  /**
-   * Saved data waits for this, so it never changes a page that Vue is still hydrating.
-   * `onNuxtReady` also waits for an idle browser, which the loading screen can keep busy.
-   */
+  // Saved data must not change the page while Vue hydrates it, so reads wait for that.
+  // `onNuxtReady` also waits for an idle browser, which the animated loading screen delays.
   const pageReady = new Promise<void>((resolve) => {
     if (nuxtApp.isHydrating) {
       nuxtApp.hooks.hookOnce('app:suspense:resolve', () => resolve())
@@ -58,148 +33,81 @@ export const useAccountStore = defineStore('account', () => {
   let hydration: Promise<void> | undefined
   let creation: Promise<LocalAccount> | undefined
 
-  async function readStoredAccount() {
+  /** Read the account again after another store changed it. */
+  async function reload() {
     await pageReady
     try {
-      const accounts = await practiceDb.list('accounts')
-      account.value = accounts[0] ?? null
+      const [saved] = await practiceDb.list('accounts')
+      account.value = saved ?? null
     } finally {
       isHydrated.value = true
     }
   }
 
-  /** Load the stored account once. Every caller awaits the same read. */
+  /** Read the account on the first call. Later calls wait for the same read. */
   async function hydrate() {
-    if (!import.meta.client) {
-      return
+    if (import.meta.client) {
+      hydration ??= reload()
+      await hydration
     }
-    hydration ??= readStoredAccount()
-    await hydration
   }
 
-  function markEdited() {
-    editCount.value += 1
-  }
-
-  async function persist(record: LocalAccount): Promise<LocalAccount> {
-    const plain = toPlainAccount(record)
-    await practiceDb.save('accounts', plain)
-    account.value = plain
-    markEdited()
-    return plain
-  }
-
-  async function createAccount(): Promise<LocalAccount> {
+  async function saveNewAccount(change?: AccountChange): Promise<LocalAccount> {
     const now = Date.now()
-    return persist({
+    const blank = {
       id: crypto.randomUUID(),
       displayName: DEFAULT_NAME,
-      preferences: preferences.value,
+      preferences: DEFAULT_PREFERENCES,
       createdAtMs: now,
       updatedAtMs: now,
-    })
+    }
+    const created = { ...blank, ...change?.(blank) }
+    await practiceDb.save('accounts', created)
+    account.value = created
+    savedChanges.markEdited()
+    return created
   }
 
-  /** Return the stored account, creating it on first use. Parallel callers share one account. */
-  async function ensureAccount(): Promise<LocalAccount> {
-    await hydrate()
-    if (account.value) {
-      return account.value
-    }
-    creation ??= createAccount().finally(() => {
+  /**
+   * Create the account with its first change in one write, so no blank account shows in
+   * between.
+   */
+  function createAccount(change?: AccountChange): Promise<LocalAccount> {
+    creation ??= saveNewAccount(change).finally(() => {
       creation = undefined
     })
     return creation
   }
 
-  async function updateAccount(patch: AccountPatch) {
-    const current = await ensureAccount()
-    await persist({ ...current, ...patch, updatedAtMs: Date.now() })
-  }
-
-  async function updatePreferences(patch: Partial<AccountPreferences>) {
-    await updateAccount({ preferences: { ...preferences.value, ...patch } })
-  }
-
-  async function deleteAccount() {
+  /**
+   * Return the account, and create it if there is none. Calls at the same time get the same
+   * account.
+   */
+  async function ensureAccount(): Promise<LocalAccount> {
     await hydrate()
-    const id = accountId.value
-    if (!id) {
+    return account.value ?? createAccount()
+  }
+
+  /**
+   * Change the saved account. `change` gets the latest version, so two quick changes are both
+   * kept.
+   */
+  async function updateAccount(change: AccountChange) {
+    await hydrate()
+    if (!account.value && !creation) {
+      await createAccount(change)
       return
     }
-    await practiceDb.transact(['accounts', ...RECORD_STORES], async (transaction) => {
-      await transaction.objectStore('accounts').delete(id)
-      for (const name of RECORD_STORES) {
-        const store = transaction.objectStore(name)
-        const keys = await store.index('by-account').getAllKeys(id)
-        await Promise.all(keys.map((key) => store.delete(key)))
-      }
-    })
-    account.value = null
-  }
-
-  /** Remove the progress and skipped words here and on paired devices, and keep the rest. */
-  async function resetProgress() {
-    const current = await ensureAccount()
-    await practiceDb.transact(RECORD_STORES, async (transaction) => {
-      for (const name of RECORD_STORES) {
-        const store = transaction.objectStore(name)
-        const keys = await store.index('by-account').getAllKeys(current.id)
-        await Promise.all(keys.map((key) => store.delete(key)))
-      }
-    })
-    const now = Date.now()
-    await persist({ ...current, progressResetAtMs: now, updatedAtMs: now })
-    revision.value += 1
-  }
-
-  /** Write everything saved on this device as text, with extra fields for a paired device. */
-  async function exportProfile(extra: Pick<ProfileSnapshot, 'syncSecret'> = {}) {
-    const profile = await readProfile(await ensureAccount())
-    return JSON.stringify({ ...profile, ...extra, course: courseStore.course })
-  }
-
-  /** Combine text from `exportProfile` with what this device has. Rejects unknown text. */
-  async function importProfile(json: string) {
-    const incoming = parseSnapshot(json)
-    await hydrate()
-    const isFirstProfile = !account.value
-
-    // Reads and writes in one transaction, so a word typed meanwhile is never overwritten.
-    await practiceDb.transact(['accounts', ...RECORD_STORES], async (transaction) => {
-      const accountStore = transaction.objectStore('accounts')
-      const sessionStore = transaction.objectStore('sessions')
-      const wordStore = transaction.objectStore('skippedWords')
-      const [owner] = await accountStore.getAll()
-      const own = owner
-        ? {
-            account: owner,
-            sessions: await sessionStore.index('by-account').getAll(owner.id),
-            skippedWords: await wordStore.index('by-account').getAll(owner.id),
-          }
-        : null
-      const merged = mergeSnapshots(own, incoming)
-      const keptIds = new Set(
-        [...merged.sessions, ...merged.skippedWords].map((item) => item.id),
-      )
-      await Promise.all([
-        accountStore.put(merged.account),
-        ...merged.sessions.map((item) => sessionStore.put(item)),
-        ...merged.skippedWords.map((item) => wordStore.put(item)),
-        ...(own?.sessions ?? [])
-          .filter((item) => !keptIds.has(item.id))
-          .map((item) => sessionStore.delete(item.id)),
-        ...(own?.skippedWords ?? [])
-          .filter((item) => !keptIds.has(item.id))
-          .map((item) => wordStore.delete(item.id)),
-      ])
-    })
-    if (isFirstProfile && incoming.course) {
-      courseStore.course = { ...courseStore.course, ...incoming.course }
+    const { id } = await ensureAccount()
+    const changed = await practiceDb.update(
+      'accounts',
+      id,
+      (current) => current && { ...current, ...change(current), updatedAtMs: Date.now() },
+    )
+    if (changed) {
+      account.value = changed
+      savedChanges.markEdited()
     }
-    await readStoredAccount()
-    revision.value += 1
-    return incoming
   }
 
   void hydrate()
@@ -208,17 +116,10 @@ export const useAccountStore = defineStore('account', () => {
     account,
     accountId,
     isHydrated,
-    revision,
-    editCount,
-    markEdited,
-    preferences,
+    hasSavedDetails,
     hydrate,
+    reload,
     ensureAccount,
     updateAccount,
-    updatePreferences,
-    deleteAccount,
-    resetProgress,
-    exportProfile,
-    importProfile,
   }
 })
