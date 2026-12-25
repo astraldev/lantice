@@ -64,6 +64,26 @@ test('every theme keeps its colors on a light and on a dark page', async ({ app 
   }
 })
 
+test('a finished story can be shared later, with a link that opens it', async ({ app }) => {
+  // The share sheet belongs to the system, so the test reads what it is given.
+  await app.page.addInitScript(() => {
+    navigator.canShare = () => true
+    navigator.share = async ({ text = '' }) => {
+      document.title = text
+    }
+  })
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listAllWords(story))
+  await app.action('open-page', '/profile').first().click()
+  await app.page.locator('li').locator(app.action('open-share')).click()
+  await app.action('share-picture').click()
+
+  await expect(app.page).toHaveTitle(/https?:/)
+  const link = new URL((await app.page.title()).split(' ').at(-1) ?? '')
+  await app.open(link.pathname + link.search)
+  await expect(app.view('read-sentence')).toHaveText(story.sentences[0]?.sourceText ?? '')
+})
+
 test('the profile shares overall progress once a story is finished', async ({ app }) => {
   await app.open('/profile')
   await expect(app.action('continue-practice')).toBeVisible()
@@ -73,7 +93,7 @@ test('the profile shares overall progress once a story is finished', async ({ ap
   await expect(app.view('story-summary')).toBeVisible()
 
   await app.open('/profile')
-  await app.action('open-share').click()
+  await app.action('open-share').first().click()
 
   await expect(app.view('share-picture')).toContainText('French')
   await expect(app.view('share-picture')).not.toContainText(story.title)

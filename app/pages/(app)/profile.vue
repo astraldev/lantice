@@ -94,6 +94,7 @@ usePageSeo({
           :meta="shareMeta"
           :stats="stats"
           illustration="reading-side"
+          path="/"
         />
       </div>
       <UiButton

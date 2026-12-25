@@ -17,6 +17,8 @@ export interface ShareProgress {
   stats: Stat[]
   /** Drawing on the card. */
   illustration: IllustrationProps['name']
+  /** Page that the link sent with the picture opens. */
+  path: string
 }
 
 export interface ShareCardProps extends ShareProgress {

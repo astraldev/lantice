@@ -1,13 +1,12 @@
 <script setup lang="ts">
-import { millisecondsInSecond, secondsInMinute } from 'date-fns/constants'
 import { computed, onMounted, useTemplateRef } from 'vue'
 
 import type { PlayableStory } from '#shared/types/corpus'
-import type { Stat } from '~/components/ui/StatList.vue'
 import { useAnimatedHeight } from '~/composables/page/useAnimatedHeight'
 import { useConfetti } from '~/composables/page/useConfetti'
 import { useBrowserData } from '~/composables/useBrowserData'
-import { measureTyping } from '~/practice/core/measures'
+import { measureTyping, splitStoryTime } from '~/practice/core/measures'
+import { formatPracticePath } from '~/practice/route'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useBehaviorStore } from '~/practice/stores/session/behavior'
 import { useTimerStore } from '~/practice/stores/session/timer'
@@ -57,14 +56,6 @@ const measured = computed(() =>
   }),
 )
 
-/** Split the time of one story into minutes and seconds. Leaves out minutes when there are none. */
-function splitStoryTime(durationMs: number): Stat['parts'] {
-  const totalSeconds = Math.floor(durationMs / millisecondsInSecond)
-  const minutes = Math.floor(totalSeconds / secondsInMinute)
-  const seconds = { value: totalSeconds % secondsInMinute, suffix: ' s' }
-  return minutes > 0 ? [{ value: minutes, suffix: ' min' }, seconds] : [seconds]
-}
-
 const stats = computed(() => {
   const { typedCount, wordsPerMinute } = measured.value
   return [
@@ -83,6 +74,9 @@ const stats = computed(() => {
   ]
 })
 
+const sharePath = computed(() =>
+  formatPracticePath({ ...props.story, storyId: props.story.id }),
+)
 const shareMeta = computed(() => `I translated this ${props.levelLabel} story`)
 
 const { data: wordsToPractice } = useBrowserData(
@@ -115,18 +109,7 @@ onMounted(() => {
       <div ref="hero" class="grid items-center gap-12 md:grid-cols-[1.4fr_1fr]">
         <div class="flex flex-col items-start gap-8">
           <div class="flex flex-col gap-4">
-            <div class="flex items-start justify-between gap-4">
-              <h2 class="text-4xl font-semibold tracking-tight sm:text-6xl">{{ praise }}</h2>
-              <ShareDialog
-                :title="story.title"
-                :language="story.language"
-                :meta="shareMeta"
-                :stats="stats"
-                illustration="reading"
-                is-icon-only
-                class="shrink-0"
-              />
-            </div>
+            <h2 class="text-4xl font-semibold tracking-tight sm:text-6xl">{{ praise }}</h2>
             <p class="max-w-md text-lg leading-relaxed text-(--ink-secondary) sm:text-xl">
               You rewrote
               <bdi class="font-medium text-(--ink-primary)">{{ story.title }}</bdi> in
@@ -134,17 +117,27 @@ onMounted(() => {
             </p>
           </div>
 
-          <UiButton
-            v-if="nextStoryPath"
-            data-action="next-story"
-            variant="primary"
-            :to="nextStoryPath"
-          >
-            Next story
-          </UiButton>
-          <UiButton v-else data-action="pick-new-level" variant="primary" to="/languages"
-            >Pick a new level</UiButton
-          >
+          <div class="flex flex-wrap gap-3">
+            <UiButton
+              v-if="nextStoryPath"
+              data-action="next-story"
+              variant="primary"
+              :to="nextStoryPath"
+            >
+              Next story
+            </UiButton>
+            <UiButton v-else data-action="pick-new-level" variant="primary" to="/languages"
+              >Pick a new level</UiButton
+            >
+            <ShareDialog
+              :title="story.title"
+              :language="story.language"
+              :meta="shareMeta"
+              :stats="stats"
+              :path="sharePath"
+              illustration="reading"
+            />
+          </div>
         </div>
         <UiIllustration name="reading" alt="" figure-class="max-md:hidden" />
       </div>

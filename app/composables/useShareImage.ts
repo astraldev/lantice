@@ -65,14 +65,14 @@ export function useShareImage(
     drawing = createFile()
   }
 
-  async function share() {
+  async function share(text: string) {
     const file = await drawing
     if (!file) {
       return
     }
 
     try {
-      await navigator.share({ files: [file] })
+      await navigator.share({ files: [file], text })
     } catch (error) {
       // Closing the share sheet also throws, but is not an error.
       if (error instanceof DOMException && error.name === 'AbortError') {

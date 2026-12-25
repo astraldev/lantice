@@ -2,6 +2,8 @@
 import { computed } from 'vue'
 
 import { ENGLISH } from '#shared/data/languages'
+import type { ShareProgress } from '~/components/share/Card.vue'
+import { calculateAccuracyPercent, splitStoryTime } from '~/practice/core/measures'
 import { formatPracticePath } from '~/practice/route'
 import { findSupportedLanguage } from '~/utils/languages'
 import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
@@ -20,6 +22,28 @@ function formatLevelLabel(item: PracticeSessionRecord) {
     : `${name} ${item.level}`
 }
 
+function describeFinished(item: PracticeSessionRecord): ShareProgress {
+  const { correctChars = 0, totalTypedChars = 0 } = item
+  const accuracy = calculateAccuracyPercent({ correctChars, totalTypedChars })
+  const name = findSupportedLanguage(item.language)?.name ?? item.language
+  return {
+    title: item.storyTitle,
+    language: item.language,
+    meta: `I translated this ${name} ${item.level} story`,
+    stats: [
+      {
+        id: 'sentences',
+        label: 'Sentences',
+        parts: [{ value: item.sentenceCount, suffix: '' }],
+      },
+      { id: 'accuracy', label: 'Accuracy', parts: [{ value: accuracy, suffix: '%' }] },
+      { id: 'time', label: 'Time', parts: splitStoryTime(item.activeDurationMs) },
+    ],
+    illustration: 'reading',
+    path: formatPracticePath(item),
+  }
+}
+
 const stories = computed(() =>
   props.sessions.map((item) => ({
     id: item.id,
@@ -28,6 +52,7 @@ const stories = computed(() =>
     language: item.language,
     path: formatPracticePath(item),
     levelLabel: formatLevelLabel(item),
+    shared: item.completed ? describeFinished(item) : undefined,
     progressLabel: item.completed
       ? 'Finished'
       : `Sentence ${item.sentenceIndex + 1} of ${item.sentenceCount}`,
@@ -37,19 +62,22 @@ const stories = computed(() =>
 
 <template>
   <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-    <li v-for="story in stories" :key="story.id">
+    <li v-for="story in stories" :key="story.id" class="relative">
       <NuxtLink
         data-action="open-recent-story"
         :data-value="story.storyId"
         :to="story.path"
         class="flex h-full flex-col gap-3 rounded-2xl bg-(--surface-subtle) p-4 transition hover:bg-(--border-subtle) active:bg-(--border-subtle)"
       >
-        <bdi class="font-medium" :lang="story.language">{{ story.title }}</bdi>
+        <bdi class="pr-10 font-medium" :lang="story.language">{{ story.title }}</bdi>
         <span class="mt-auto flex justify-between gap-3 text-sm text-(--ink-secondary)">
           <span>{{ story.levelLabel }}</span>
           <span>{{ story.progressLabel }}</span>
         </span>
       </NuxtLink>
+      <div v-if="story.shared" class="absolute top-1.5 right-1.5">
+        <ShareDialog v-bind="story.shared" is-icon-only />
+      </div>
     </li>
   </ul>
 </template>

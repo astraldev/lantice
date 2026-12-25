@@ -15,6 +15,11 @@ const { isReady, hasFailed, canShare, draw, share, save } = useShareImage(
   theme,
   'lantice-progress.png',
 )
+// Many apps drop a separate link next to a picture, so it is part of the text.
+function createText() {
+  return `${props.meta}: ${location.origin}${props.path}`
+}
+
 const saveVariant = computed(() => (canShare.value ? 'secondary' : 'primary'))
 </script>
 
@@ -34,7 +39,12 @@ const saveVariant = computed(() => (canShare.value ? 'secondary' : 'primary'))
       <UiButton data-action="retry-picture" @click="draw">Try again</UiButton>
     </div>
     <div v-else class="flex flex-wrap gap-3">
-      <UiButton v-if="canShare" data-action="share-picture" variant="primary" @click="share">
+      <UiButton
+        v-if="canShare"
+        data-action="share-picture"
+        variant="primary"
+        @click="share(createText())"
+      >
         Share
       </UiButton>
       <UiButton

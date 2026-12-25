@@ -1,4 +1,8 @@
-import { millisecondsInMinute } from 'date-fns/constants'
+import {
+  millisecondsInMinute,
+  millisecondsInSecond,
+  secondsInMinute,
+} from 'date-fns/constants'
 
 /** Keystrokes to count the accuracy from. */
 interface Keystrokes {
@@ -35,4 +39,12 @@ export function measureTyping(text: TypedText) {
     /** At least 60% of the words were typed, which earns confetti. */
     isMostlyTyped: typedCount >= text.wordCount * 0.6,
   }
+}
+
+/** Split the time of one story into minutes and seconds. Leaves out minutes when there are none. */
+export function splitStoryTime(durationMs: number) {
+  const totalSeconds = Math.floor(durationMs / millisecondsInSecond)
+  const minutes = Math.floor(totalSeconds / secondsInMinute)
+  const seconds = { value: totalSeconds % secondsInMinute, suffix: ' s' }
+  return minutes > 0 ? [{ value: minutes, suffix: ' min' }, seconds] : [seconds]
 }

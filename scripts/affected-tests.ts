@@ -12,7 +12,7 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/components/course/': ['offline', 'onboarding', 'practice'],
   'app/components/dictionary/': ['dictionary', 'practice', 'profile'],
   'app/components/practice/': ['offline', 'practice', 'share'],
-  'app/components/profile/': ['onboarding', 'practice', 'profile', 'settings'],
+  'app/components/profile/': ['onboarding', 'practice', 'profile', 'settings', 'share'],
   'app/components/share/': ['practice', 'profile', 'share'],
   'app/components/sync/': ['device-sync', 'settings'],
   'app/components/ui/controls/ChoiceCard.vue': ['onboarding', 'practice'],
