@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.3.3 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/ea2f9f0...beed0e9)
+
+### Fixes
+
+- **profile:** Keep progress when the page is closed right after typing ([c7f5a34](https://github.com/astraldev/lantice/commit/c7f5a34))
+  - Progress goes to local storage at once, and to the database from there.
+  - A reset is one write, so it happens fully or not at all.
+  - The reset and delete dialogs stay open until the change is saved.
+- **corpus:** Keep a closing German quote in its own sentence ([beed0e9](https://github.com/astraldev/lantice/commit/beed0e9))
+  - Fixes 15 sentences in 12 German stories. A changed story that was not finished starts over.
+
 ## 1.3.2 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/64fbc88...c6d66f6)
