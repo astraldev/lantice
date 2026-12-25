@@ -3,6 +3,7 @@ import { computed } from 'vue'
 
 import type { StoryDirection, StoryListItem } from '#shared/types/corpus'
 import { formatPracticePath } from '~/practice/route'
+import { useSettingsStore } from '~/stores/profile/settings'
 import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
 
 export interface StoryPreviewProps {
@@ -15,6 +16,8 @@ export interface StoryPreviewProps {
 }
 
 const props = withDefaults(defineProps<StoryPreviewProps>(), { session: undefined })
+
+const settings = useSettingsStore()
 
 const path = computed(() =>
   formatPracticePath({
@@ -68,8 +71,20 @@ const progressText = computed(() => {
       </p>
     </div>
     <p>{{ progressText }}</p>
-    <UiButton data-action="open-story" variant="primary" :to="path" button-class="w-full">{{
-      actionLabel
-    }}</UiButton>
+    <div class="flex w-full gap-3 max-sm:flex-col">
+      <UiButton
+        data-action="open-story"
+        variant="primary"
+        :to="path"
+        button-class="sm:flex-1"
+        >{{ actionLabel }}</UiButton
+      >
+      <UiButton
+        data-action="open-custom-practice"
+        to="/onboarding?step=5"
+        @click="settings.practice.kind = 'custom'"
+        >Custom practice</UiButton
+      >
+    </div>
   </section>
 </template>

@@ -206,7 +206,7 @@ export default defineNuxtConfig({
   nitro: {
     preset: 'cloudflare-durable',
     cloudflare: { deployConfig: true },
-    prerender: { routes: ['/404.html', '/robots.txt'] },
+    prerender: { routes: ['/404.html', '/robots.txt', '/practice/custom'] },
     serverAssets: [{ baseName: 'legal', dir: '../content/legal' }],
     experimental: {
       websocket: true,

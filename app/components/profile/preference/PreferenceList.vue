@@ -33,7 +33,7 @@ const { showWordSlots, strictAccents, showTimer } = storeToRefs(useSettingsStore
       data-action="switch-timer"
       v-model="showTimer"
       label="Timer"
-      description="Show how long a story takes you"
+      description="Show how long you practice"
     />
   </div>
 </template>

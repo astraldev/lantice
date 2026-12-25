@@ -10,6 +10,7 @@ test('a new person gets from the home page into a story in the language they pic
   await app.action('skip-details').click()
   await app.action('pick-language', 'es').click()
   await app.action('pick-level', 'A0').click()
+  await app.action('pick-practice-kind', 'story').click()
   await app.action('pick-first-story', second?.id).click()
   await app.action('continue').click()
 
@@ -23,6 +24,7 @@ test('details typed during onboarding are in settings afterwards', async ({ app 
   await app.action('choose-place').selectOption('At work')
   await app.action('continue').click()
   await app.action('pick-language', 'fr').click()
+  await app.action('continue').click()
   await app.action('continue').click()
   await app.action('continue').click()
   await expect(app.view('read-sentence')).toBeVisible()
@@ -54,6 +56,7 @@ test('skipping the details leaves them blank, even after typing', async ({ app }
   await app.action('pick-language', 'fr').click()
   await app.action('continue').click()
   await app.action('continue').click()
+  await app.action('continue').click()
   await expect(app.view('read-sentence')).toBeVisible()
 
   await app.open('/settings')
@@ -77,6 +80,7 @@ test('going back keeps what was typed', async ({ app }) => {
 test('preferences checked before the first story apply to it', async ({ app }) => {
   await app.open('/onboarding?step=2')
   await app.action('pick-language', 'fr').click()
+  await app.action('continue').click()
   await app.action('continue').click()
   await app.action('check-exact-accents').click()
   await app.action('check-word-lengths').click()

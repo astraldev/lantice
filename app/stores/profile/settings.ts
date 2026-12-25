@@ -19,9 +19,19 @@ interface Course {
   direction: StoryDirection
 }
 
+/** What the last onboarding step starts. */
+interface PracticeChoice {
+  /** One whole story, or sentences taken from the stories of the level. */
+  kind: 'story' | 'custom'
+  /** `mixed` shuffles the sentences of all stories. `story` keeps them in reading order. */
+  order: 'mixed' | 'story'
+  /** Number of sentences in custom practice. */
+  sentenceCount: number
+}
+
 /**
  * Everything the person can set. The typing preferences are saved in the account, which syncs.
- * The course and the effects are saved on this device only.
+ * The course, the practice choice and the effects are saved on this device only.
  */
 export const useSettingsStore = defineStore('settings', () => {
   const accountStore = useAccountStore()
@@ -30,6 +40,11 @@ export const useSettingsStore = defineStore('settings', () => {
   const course = useLocalStorage<Course>(
     'course',
     { language: SUPPORTED_LANGUAGES[0].code, level: 'A1', direction: 'from-english' },
+    { initOnMounted: true, mergeDefaults: true },
+  )
+  const practice = useLocalStorage<PracticeChoice>(
+    'practice',
+    { kind: 'story', order: 'mixed', sentenceCount: 10 },
     { initOnMounted: true, mergeDefaults: true },
   )
   /** True once the saved course has been read. */
@@ -61,6 +76,7 @@ export const useSettingsStore = defineStore('settings', () => {
 
   return {
     course: skipHydrate(course),
+    practice: skipHydrate(practice),
     language,
     isCourseReady: skipHydrate(isCourseReady),
     hasEffects: skipHydrate(hasEffects),

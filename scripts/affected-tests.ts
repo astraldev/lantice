@@ -44,6 +44,7 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/practice/stores/typing.ts': ['offline', 'practice', 'site'],
   'app/practice/typing/': ['offline', 'practice'],
   'app/practice/useContinuePractice.ts': ['profile', 'share', 'site'],
+  'app/practice/useTypingStats.ts': ['practice', 'share'],
 
   'app/utils/page-motion.ts': ['onboarding', 'site'],
   'app/utils/share-themes.ts': ['share'],

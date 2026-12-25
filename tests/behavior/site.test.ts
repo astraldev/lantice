@@ -7,6 +7,7 @@ const PAGES = [
   '/onboarding',
   '/practice',
   '/practice/words',
+  '/practice/custom',
   '/dictionary',
   '/profile',
   '/settings',
@@ -283,7 +284,8 @@ test('no page grows or shrinks as a phone hides its address bar on scroll', asyn
   await app.page.setViewportSize({ width: 375, height: 667 })
   const sized: string[] = []
 
-  for (const path of PAGES) {
+  // Custom practice opens on the typing screen, which follows the height above the keyboard.
+  for (const path of PAGES.filter((item) => item !== '/practice/custom')) {
     await app.open(path)
     const selectors = await app.page.evaluate(() => {
       const found: string[] = []

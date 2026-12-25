@@ -36,7 +36,9 @@ const sentenceLabel = computed(() =>
 const progressPercent = computed(
   () => (typing.core.sentenceIndex / Math.max(sentenceCount.value, 1)) * 100,
 )
-const ringLabel = computed(() => `Story details, ${Math.round(progressPercent.value)}% done`)
+const ringLabel = computed(
+  () => `Practice details, ${Math.round(progressPercent.value)}% done`,
+)
 </script>
 
 <template>
@@ -48,7 +50,7 @@ const ringLabel = computed(() => `Story details, ${Math.round(progressPercent.va
         data-action="leave-story"
         variant="icon"
         :to="closePath"
-        aria-label="Leave story"
+        aria-label="Leave"
         button-class="-ml-2 pointer-coarse:-ml-3"
       >
         <Icon name="lucide:x" class="size-5" />
@@ -56,7 +58,7 @@ const ringLabel = computed(() => `Story details, ${Math.round(progressPercent.va
       <progress
         :value="progressPercent"
         max="100"
-        aria-label="Story progress"
+        aria-label="Practice progress"
         class="story-progress h-2 min-w-0 flex-1 compact:hidden"
       />
       <PopoverRoot>

@@ -16,6 +16,14 @@ import { useSettingsStore } from '~/stores/profile/settings'
 /** What the practice page shows: the words, a rest between two parts, or the summary. */
 type PracticeStage = 'typing' | 'resting' | 'finished'
 
+export interface SessionOptions {
+  /**
+   * Times the text. The page needs a pause dialog, which opens when its tab is hidden.
+   * @default false
+   */
+  hasClock?: boolean
+}
+
 /** Opens a text on a practice page, with the extensions for that kind of text. */
 export const useSessionStore = defineStore('session', () => {
   const settings = useSettingsStore()
@@ -30,6 +38,7 @@ export const useSessionStore = defineStore('session', () => {
     createWordRecorderExtension(),
     { isHolding: () => dialogs.isAnyOpen },
   ]
+  const timerExtension = createTimerExtension()
   const storyExtensions: PracticeExtension[] = [
     ...roundExtensions,
     {
@@ -37,7 +46,7 @@ export const useSessionStore = defineStore('session', () => {
       onSentence: rests.restBetweenParts,
       isHolding: () => rests.isResting,
     },
-    createTimerExtension(),
+    timerExtension,
     createProgressExtension(),
   ]
 
@@ -61,11 +70,14 @@ export const useSessionStore = defineStore('session', () => {
   let turn = 0
 
   /** Open a text at its start, or a story where it was left. */
-  async function open(next: PlayableText | PlayableStory) {
+  async function open(next: PlayableText | PlayableStory, options: SessionOptions = {}) {
     turn += 1
     const ownTurn = turn
     if (!('id' in next)) {
-      typing.open(next, { extensions: roundExtensions })
+      const extensions = options.hasClock
+        ? [...roundExtensions, timerExtension]
+        : roundExtensions
+      typing.open(next, { extensions })
       return
     }
     const saved = await historyStore.findPlace(next)

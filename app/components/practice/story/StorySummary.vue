@@ -5,12 +5,10 @@ import type { PlayableStory } from '#shared/types/corpus'
 import { useAnimatedHeight } from '~/composables/page/useAnimatedHeight'
 import { useConfetti } from '~/composables/page/useConfetti'
 import { useBrowserData } from '~/composables/useBrowserData'
-import { measureTyping, splitStoryTime } from '~/practice/core/measures'
 import { formatPracticePath } from '~/practice/route'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
-import { useBehaviorStore } from '~/practice/stores/session/behavior'
-import { useTimerStore } from '~/practice/stores/session/timer'
 import { useTypingStore } from '~/practice/stores/typing'
+import { useTypingStats } from '~/practice/useTypingStats'
 import { useMeaningsStore } from '~/stores/dictionary/meanings'
 import { formatProgressKey } from '~/utils/storage/profile/record-keys'
 
@@ -31,8 +29,6 @@ const props = defineProps<StorySummaryProps>()
 
 const historyStore = usePracticeHistoryStore()
 const meanings = useMeaningsStore()
-const behavior = useBehaviorStore()
-const timer = useTimerStore()
 const typing = useTypingStore('session')
 
 const heroRef = useTemplateRef('hero')
@@ -48,31 +44,7 @@ const milestone = computed(() => {
   return count === 1 ? 'That’s your first story.' : `That’s ${count} stories now.`
 })
 
-const measured = computed(() =>
-  measureTyping({
-    wordCount: props.story.wordCount,
-    skippedCount: typing.core.skippedWords.length,
-    activeDurationMs: timer.activeDurationMs,
-  }),
-)
-
-const stats = computed(() => {
-  const { typedCount, wordsPerMinute } = measured.value
-  return [
-    { id: 'words-typed', label: 'Words typed', parts: [{ value: typedCount, suffix: '' }] },
-    {
-      id: 'accuracy',
-      label: 'Accuracy',
-      parts: [{ value: behavior.accuracyPercent, suffix: '%' }],
-    },
-    {
-      id: 'speed',
-      label: 'Words a minute',
-      parts: [{ value: wordsPerMinute, suffix: '' }],
-    },
-    { id: 'time', label: 'Time', parts: splitStoryTime(timer.activeDurationMs) },
-  ]
-})
+const { stats, isMostlyTyped } = useTypingStats()
 
 const sharePath = computed(() =>
   formatPracticePath({ ...props.story, storyId: props.story.id }),
@@ -93,7 +65,7 @@ const { data: wordsToPractice } = useBrowserData(
 useAnimatedHeight(useTemplateRef('wordFrame'))
 
 onMounted(() => {
-  if (measured.value.isMostlyTyped) {
+  if (isMostlyTyped.value) {
     void celebrate({ particleCount: 60, spread: 90, startVelocity: 32 })
   }
 })

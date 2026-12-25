@@ -11,12 +11,14 @@ import { useAccountStore } from '~/stores/profile/account'
 import { useSettingsStore } from '~/stores/profile/settings'
 import { bringIn, fadeOut } from '~/utils/page-motion'
 
-const STEPS = ['details', 'language', 'level', 'story'] as const
+const STEPS = ['details', 'language', 'level', 'kind', 'practice'] as const
 const TITLES = {
   details: 'Tell us about you',
   language: 'What do you want to practice?',
   level: 'How much do you know?',
+  kind: 'How do you want to practice?',
   story: 'Which story first?',
+  custom: 'Set up your practice',
 }
 
 const { isReady: isStepKnown, readQuery } = usePageQuery()
@@ -43,7 +45,9 @@ const step = computed(() => STEPS[stepIndex.value] ?? 'details')
 const isLastStep = computed(() => stepIndex.value === STEPS.length - 1)
 
 const progressLabel = computed(() => `Step ${stepIndex.value + 1} of ${STEPS.length}`)
-const title = computed(() => TITLES[step.value])
+const title = computed(
+  () => TITLES[step.value === 'practice' ? settings.practice.kind : step.value],
+)
 
 // The page is built without the saved choices. Hidden until they are read, so no other choice
 // flashes.
@@ -70,7 +74,7 @@ async function goToStep(index: number) {
       leaving.value = fadeOut(form, resolve)
     })
   }
-  if (STEPS[index] === 'story') {
+  if (STEPS[index] === 'practice') {
     await until(storiesStatus).toMatch((status) => status !== 'pending', { timeout: 600 })
   }
   storyId.value = ''
@@ -121,7 +125,11 @@ async function submitStep() {
   isSaving.value = true
   try {
     await saveDetails()
-    await router.push(formatPracticePath({ ...settings.course, storyId: storyId.value }))
+    await router.push(
+      settings.practice.kind === 'custom'
+        ? '/practice/custom'
+        : formatPracticePath({ ...settings.course, storyId: storyId.value }),
+    )
   } finally {
     isSaving.value = false
   }
@@ -131,7 +139,7 @@ watch(step, enterStep, { flush: 'post' })
 
 usePageSeo({
   title: 'Get started',
-  description: 'Choose a language and a level, then start your first story.',
+  description: 'Choose a language and a level, then start practicing.',
 })
 </script>
 
@@ -166,8 +174,10 @@ usePageSeo({
       </div>
       <CourseLanguageStep v-else-if="step === 'language'" @picked="goForward" />
       <CourseLevelStep v-else-if="step === 'level'" @picked="goForward" />
+      <CoursePracticeKindStep v-else-if="step === 'kind'" @picked="goForward" />
       <div v-else data-stagger class="flex flex-col gap-6">
-        <CourseStoryStep :selected-id="storyId" @selected="storyId = $event" />
+        <CourseCustomPracticeStep v-if="settings.practice.kind === 'custom'" />
+        <CourseStoryStep v-else :selected-id="storyId" @selected="storyId = $event" />
         <CourseDirectionPicker class="self-start" />
         <ProfilePreferenceFieldset :has-accents="hasAccents" />
       </div>

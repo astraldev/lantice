@@ -2,9 +2,6 @@
 
 ## Next
 
-- [ ] Custom practice: pick a language, direction, level and 5 to 50 sentences, on the usual typing
-      screen. The sentences come from the stories we have, either mixed from many of them or in the
-      order of one story. Agree on the design first.
 - [ ] Sentence of the day on the home page, for people who have finished the story there. Everyone else
       still gets the story.
 

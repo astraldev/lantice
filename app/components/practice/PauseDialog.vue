@@ -2,8 +2,8 @@
 import { DialogClose } from 'reka-ui'
 
 export interface PauseDialogProps {
-  /** Title of the paused story. */
-  storyTitle: string
+  /** Title of the paused text. */
+  textTitle: string
   /** False for languages without special characters. */
   hasAccents: boolean
 }
@@ -18,14 +18,14 @@ defineProps<PauseDialogProps>()
 </script>
 
 <template>
-  <UiDialog v-model:open="isOpen" title="Paused" :description="storyTitle">
+  <UiDialog v-model:open="isOpen" title="Paused" :description="textTitle">
     <DialogClose as-child>
       <UiButton data-action="keep-playing" variant="primary">Keep playing</UiButton>
     </DialogClose>
     <ProfilePreferenceList :has-accents="hasAccents" />
     <div class="grid grid-cols-2 gap-3">
       <UiButton data-action="start-over" @click="emit('restarted')">Start over</UiButton>
-      <UiButton data-action="leave-paused-story" to="/practice">Leave story</UiButton>
+      <UiButton data-action="leave-paused-story" to="/practice">Leave</UiButton>
     </div>
   </UiDialog>
 </template>

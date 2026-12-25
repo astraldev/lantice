@@ -13,6 +13,8 @@ export default defineAppConfig({
     typingsToClearSkip: 3,
     /** Number of sentences in one round on the words page. */
     wordsPerRound: 10,
+    /** Numbers of sentences the person can pick for custom practice. */
+    customSentenceCounts: [5, 10, 15, 20, 30, 50],
   },
   sync: {
     /**

@@ -175,7 +175,7 @@ usePageSeo({
       <PracticePauseDialog
         v-model:open="timer.isPaused"
         :has-accents="hasAccents"
-        :story-title="storyTitle"
+        :text-title="storyTitle"
         @restarted="typing.restart"
       />
     </template>
