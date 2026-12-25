@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.2 (26 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/c7cbc9f...85acc4c)
+
+### Fixes
+
+- **app:** Open the installed app without a light flash ([565c417](https://github.com/astraldev/lantice/commit/565c417))
+  - The app icon is dark, with a red dither over its lower part.
+- **ui:** Give pages and the sidebar more room at the sides ([85acc4c](https://github.com/astraldev/lantice/commit/85acc4c))
+
 ## 1.4.1 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/64577d9...da183ae)
