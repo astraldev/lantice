@@ -107,6 +107,25 @@ export const SHARE_THEMES: [ShareTheme, ...ShareTheme[]] = [
       accent: '#81332a',
     },
   },
+  {
+    id: 'christmas',
+    label: 'Christmas',
+    scheme: 'dark',
+    background: '#1c4a34',
+    image: 'snow.png',
+    text: '#fcf8f1',
+    accent: '#f1c961',
+    drawing: {
+      ink: '#10271b',
+      skin: '#a5765f',
+      cloth: '#ce3126',
+      shade: '#0f2a1c',
+      paper: '#fcf8f1',
+      leaf: '#35694f',
+      pot: '#795d3c',
+      accent: '#f1c961',
+    },
+  },
 ]
 
 /** Create the style that gives a card and its drawing the colors of a theme. */
