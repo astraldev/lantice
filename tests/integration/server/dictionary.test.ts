@@ -127,6 +127,20 @@ describe('WordLookup', () => {
     expect(result.map((entry) => entry.word)).toEqual(['contar'])
   })
 
+  it('finds a Russian base form that is written with a stress mark', async () => {
+    stubPages({
+      собаку: [
+        {
+          partOfSpeech: 'noun',
+          senses: [createSense('accusative singular of соба\u0301ка', ['form of'])],
+        },
+      ],
+      собака: [{ partOfSpeech: 'noun', senses: [createSense('dog')] }],
+    })
+    const result = await new WordLookup(provider, 'ru').explain('собаку')
+    expect(result.map((entry) => entry.word)).toEqual(['собака'])
+  })
+
   it('stops when two words name each other as their base form', async () => {
     stubPages({
       a: [{ partOfSpeech: 'noun', senses: [createSense('plural of b', ['form of'])] }],

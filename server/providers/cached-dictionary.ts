@@ -4,13 +4,13 @@ import { LRUCache } from 'lru-cache'
 import type { DictionaryPage, DictionaryProvider } from './dictionary-provider'
 
 interface CachedDictionaryOptions {
-  /** Most pages to remember. */
+  /** Maximum number of pages to keep. */
   cachePages: number
-  /** How long to remember a page. */
+  /** Time to keep a page. */
   cacheSeconds: number
 }
 
-/** Remembers the pages that another dictionary found. A failure is not remembered. */
+/** Caches the pages of another dictionary. Failed lookups are not cached. */
 export class CachedDictionary implements DictionaryProvider {
   private readonly provider: DictionaryProvider
   private readonly pages: LRUCache<string, DictionaryPage>
@@ -29,7 +29,8 @@ export class CachedDictionary implements DictionaryProvider {
     if (known) {
       return known
     }
-    // Two visitors never share an unfinished request, which Cloudflare does not allow.
+    // Cloudflare does not let one request wait for another's fetch, so only finished pages are
+    // shared.
     const page = await this.provider.find(word, language)
     this.pages.set(key, page)
     return page

@@ -19,7 +19,7 @@ export default defineEventHandler(async (event) => {
   const entries = await new WordLookup(getDictionary(), lang)
     .explain(word)
     .catch((cause: unknown) => {
-      // `unhandled` logs the cause and keeps it out of the answer.
+      // `unhandled` logs the cause and hides it from the response.
       throw createError({
         statusCode: 502,
         statusMessage: 'Dictionary unavailable',
@@ -28,7 +28,7 @@ export default defineEventHandler(async (event) => {
       })
     })
 
-  // Set once there is an answer, so the edge never keeps a failure.
+  // Set only after success, so the edge does not cache an error.
   const { cacheSeconds } = useRuntimeConfig(event).dictionary
   setResponseHeaders(event, {
     'cache-control': `public, max-age=${cacheSeconds}`,

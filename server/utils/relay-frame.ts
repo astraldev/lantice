@@ -6,9 +6,9 @@ interface RelayFrameOptions {
   peer: Pick<Peer, 'topics' | 'subscribe' | 'unsubscribe' | 'publish' | 'close'>
   /** Frame as text. */
   text: string
-  /** Longest frame to accept. */
+  /** Maximum length of a frame. */
   maxFrameChars: number
-  /** Most topics one device can follow. */
+  /** Maximum number of topics per device. */
   maxTopicsPerPeer: number
 }
 
@@ -25,7 +25,7 @@ const Message = v.pipe(
   ]),
 )
 
-/** Pass a message on to everyone who follows its topic. */
+/** Send a message to every device that follows its topic. */
 export function relayFrame(options: RelayFrameOptions): void {
   const { peer, text, maxFrameChars, maxTopicsPerPeer } = options
   if (text.length > maxFrameChars) {

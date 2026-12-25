@@ -8,7 +8,9 @@ const Details = v.object({
   updated: v.string(),
 })
 
-/** Parse a legal document here, so the browser never downloads the markdown parser. */
+/**
+ * Parse a legal document on the server, so the browser does not download the Markdown parser.
+ */
 export default defineEventHandler(async (event) => {
   const { name } = await getValidatedRouterParams(event, v.parser(Params))
   const markdown = await useStorage<string>('assets:legal').getItem(`${name}.md`)

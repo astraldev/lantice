@@ -1,8 +1,8 @@
 import { relayFrame } from '~~/server/utils/relay-frame'
 
 /**
- * Introduces two devices that sync. It cannot read their messages, which are encrypted, and stores
- * nothing.
+ * Relays the messages with which two devices find each other. They are encrypted, and nothing
+ * is stored.
  */
 export default defineWebSocketHandler({
   message(peer, frame) {

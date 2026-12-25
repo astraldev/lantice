@@ -1,7 +1,7 @@
 import * as v from 'valibot'
 import { describe, expect, it } from 'vitest'
-import { formatReportLine } from '~~/server/utils/problem-report'
-import { ProblemReport } from '~~/shared/data/problem-report'
+
+import { ProblemReport } from '#shared/data/problem-report'
 
 const report = {
   kind: 'answer-should-count',
@@ -31,11 +31,5 @@ describe('problem report', () => {
     expect(v.safeParse(ProblemReport, { ...report, note: 'a'.repeat(501) }).success).toBe(
       false,
     )
-  })
-
-  it('writes one line that a log search can find', () => {
-    const line = formatReportLine(v.parse(ProblemReport, report))
-    expect(line).not.toContain('\n')
-    expect(JSON.parse(line)).toEqual({ event: 'problem-report', ...report })
   })
 })

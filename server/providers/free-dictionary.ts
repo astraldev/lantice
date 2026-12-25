@@ -1,3 +1,4 @@
+import { groupBy, uniq } from 'es-toolkit'
 import * as v from 'valibot'
 
 import type { DictionaryEntry } from '#shared/types/dictionary'
@@ -9,14 +10,16 @@ interface FreeDictionaryOptions {
   apiUrl: string
   /** How long to wait for an answer. */
   timeoutMs: number
-  /** Most meanings to keep for each part of speech. */
+  /** Maximum number of meanings for each part of speech. */
   maxDefinitions: number
 }
 
-const FORM_TAG = 'form of'
-/** Reads `chercher` from `inflection of chercher:`, and `contar` from `infinitive of contar combined with le`. */
+/**
+ * Reads `chercher` from `inflection of chercher:`, and `contar` from `infinitive of contar
+ * combined with le`.
+ */
 const BASE_FORM = /\bof ([^:;,(]+?)(?= combined with |\s*[:;,(]|$)/
-/** Codes that differ from the ones this app uses. */
+/** Language codes of the service, where they differ from the app's. */
 const LANGUAGE_CODES: Record<string, string> = { no: 'nb' }
 
 const Sense = v.object({
@@ -25,7 +28,7 @@ const Sense = v.object({
   subsenses: v.array(v.object({ tags: v.array(v.string()) })),
 })
 const Entry = v.object({ partOfSpeech: v.string(), senses: v.array(Sense) })
-/** The fields this reads from an answer. */
+/** The fields that are used from a response. */
 const Page = v.object({
   entries: v.array(Entry),
   source: v.object({ url: v.string() }),
@@ -61,38 +64,32 @@ export class FreeDictionary implements DictionaryProvider {
   }
 
   private listBaseForms(entries: v.InferOutput<typeof Entry>[]): BaseForm[] {
-    return entries.flatMap(({ partOfSpeech, senses }) =>
-      senses
+    return entries.flatMap((entry) =>
+      entry.senses
         .filter((sense) => this.isForm(sense))
         .flatMap((sense) => BASE_FORM.exec(sense.definition)?.[1] ?? [])
-        .map((word) => ({ word, partOfSpeech })),
+        .map((word) => ({ word, partOfSpeech: entry.partOfSpeech })),
     )
   }
 
   private isForm(sense: v.InferOutput<typeof Sense>): boolean {
-    return [sense, ...sense.subsenses].some((item) => item.tags.includes(FORM_TAG))
+    return [sense, ...sense.subsenses].some((item) => item.tags.includes('form of'))
   }
 
-  private groupEntries(
-    word: string,
-    { entries, source }: v.InferOutput<typeof Page>,
-  ): DictionaryEntry[] {
-    const definitionsByPart = new Map<string, Set<string>>()
-    for (const entry of entries) {
-      const definitions = definitionsByPart.get(entry.partOfSpeech) ?? new Set()
-      for (const sense of entry.senses) {
-        if (!this.isForm(sense)) {
-          definitions.add(sense.definition)
-        }
-      }
-      definitionsByPart.set(entry.partOfSpeech, definitions)
-    }
-
-    return Array.from(definitionsByPart, ([partOfSpeech, definitions]) => ({
-      word,
-      partOfSpeech,
-      definitions: [...definitions].slice(0, this.options.maxDefinitions),
-      sourceUrl: source.url,
-    })).filter((entry) => entry.definitions.length > 0)
+  private groupEntries(word: string, page: v.InferOutput<typeof Page>): DictionaryEntry[] {
+    const parts = groupBy(page.entries, (entry) => entry.partOfSpeech)
+    return Object.entries(parts)
+      .map(([partOfSpeech, entries]) => ({
+        word,
+        partOfSpeech,
+        definitions: uniq(
+          entries
+            .flatMap((entry) => entry.senses)
+            .filter((sense) => !this.isForm(sense))
+            .map((sense) => sense.definition),
+        ).slice(0, this.options.maxDefinitions),
+        sourceUrl: page.source.url,
+      }))
+      .filter((entry) => entry.definitions.length > 0)
   }
 }

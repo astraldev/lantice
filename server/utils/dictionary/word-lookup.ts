@@ -1,22 +1,21 @@
+import { memoize, uniqBy } from 'es-toolkit'
 import type {
   BaseForm,
   DictionaryPage,
   DictionaryProvider,
 } from '~~/server/providers/dictionary-provider'
+import { listSpellings, normalizeSpelling } from '~~/server/utils/dictionary/spelling'
 
 import type { DictionaryEntry } from '#shared/types/dictionary'
-
-import { listSpellings, normalizeSpelling } from './spelling'
-
-/** `mangées` needs two: `mangé`, then `manger`. */
-const MAX_BASE_STEPS = 2
 
 /** Explains the words of one language as they appear in stories. */
 export class WordLookup {
   private readonly provider: DictionaryProvider
   private readonly language: string
-  /** Several forms can lead to the same word, which is asked for once. */
-  private readonly pages = new Map<string, Promise<DictionaryPage>>()
+  /** Several forms can lead to the same word, which is requested once. */
+  private readonly findPage = memoize((spelling: string): Promise<DictionaryPage> =>
+    this.provider.find(spelling, this.language),
+  )
 
   constructor(provider: DictionaryProvider, language: string) {
     this.provider = provider
@@ -26,13 +25,11 @@ export class WordLookup {
   /** List the meanings of a word, those of its base forms first. */
   async explain(word: string): Promise<DictionaryEntry[]> {
     for (const spelling of listSpellings(word, this.language)) {
-      const entries = await this.readEntries(spelling, MAX_BASE_STEPS)
+      // `mangées` needs two steps: `mangé`, then `manger`.
+      const entries = await this.readEntries(spelling, 2)
       if (entries.length > 0) {
         // Several forms can lead to the same base form.
-        const unique = new Map(
-          entries.map((entry) => [`${entry.word} ${entry.partOfSpeech}`, entry]),
-        )
-        return [...unique.values()]
+        return uniqBy(entries, (entry) => `${entry.word} ${entry.partOfSpeech}`)
       }
     }
     return []
@@ -49,13 +46,10 @@ export class WordLookup {
     return [...baseEntries.flat(), ...page.entries]
   }
 
-  private findPage(spelling: string): Promise<DictionaryPage> {
-    const page = this.pages.get(spelling) ?? this.provider.find(spelling, this.language)
-    this.pages.set(spelling, page)
-    return page
-  }
-
-  /** `suis` is a verb, so it takes the verb `être` and leaves out the noun, unless there is no verb. */
+  /**
+   * Look up a base form in the same part of speech, so the verb `suis` gives the verb `être`,
+   * not the noun.
+   */
   private async readBaseForm(form: BaseForm, stepsLeft: number): Promise<DictionaryEntry[]> {
     const entries = await this.readEntries(normalizeSpelling(form.word), stepsLeft)
     const matching = entries.filter((entry) => entry.partOfSpeech === form.partOfSpeech)

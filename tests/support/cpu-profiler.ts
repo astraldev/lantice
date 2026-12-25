@@ -4,7 +4,9 @@ import * as v from 'valibot'
 
 const CONNECT_TIMEOUT_MS = 10_000
 const SAMPLE_INTERVAL_US = 100
-/** Samples come up to twice as late as asked. A longer gap means that the Worker was waiting. */
+/**
+ * Samples come up to twice as late as asked. A longer gap means that the Worker was waiting.
+ */
 const MAX_STEP_US = 2 * SAMPLE_INTERVAL_US
 
 /** Time that the profiler spends waiting rather than running the Worker. */

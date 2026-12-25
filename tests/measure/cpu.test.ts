@@ -5,8 +5,8 @@ import { createServer } from 'node:http'
 import { afterAll, beforeAll, expect, inject, onTestFinished, test } from 'vitest'
 import { unstable_startWorker } from 'wrangler'
 
-import { CpuProfiler } from '../support/cpu-profiler'
-import { formatDictionaryPage } from '../support/dictionary-page'
+import { CpuProfiler } from '#tests/support/cpu-profiler.ts'
+import { formatDictionaryPage } from '#tests/support/dictionary-page.ts'
 
 const BUILD_CONFIG = '.output/server/wrangler.json'
 

@@ -1,28 +1,20 @@
 import * as v from 'valibot'
-import { formatReportLine } from '~~/server/utils/problem-report'
 
 import { PROBLEM_REPORT_LIMITS, ProblemReport } from '#shared/data/problem-report'
 
-/** Write a problem that someone found in a sentence to the log, and keep nothing else. */
+/** Write a report about a sentence to the log. Nothing else is stored. */
 export default defineEventHandler(async (event) => {
-  // Read as text first, so a long body is refused before it is parsed.
+  // Checks the length before parsing the body.
   const body = (await readRawBody(event)) ?? ''
   if (body.length > PROBLEM_REPORT_LIMITS.bodyBytes) {
     throw createError({ statusCode: 413, statusMessage: 'Report too long' })
   }
-  const result = v.safeParse(ProblemReport, safeParseJson(body))
+  const result = v.safeParse(v.pipe(v.string(), v.parseJson(), ProblemReport), body)
   if (!result.success) {
     throw createError({ statusCode: 400, statusMessage: 'Report not valid' })
   }
-  console.info(formatReportLine(result.output))
+  // One line, found in the log by searching for `problem-report`.
+  console.info(JSON.stringify({ event: 'problem-report', ...result.output }))
   setResponseStatus(event, 204)
   return null
 })
-
-function safeParseJson(text: string): unknown {
-  try {
-    return JSON.parse(text)
-  } catch {
-    return undefined
-  }
-}
