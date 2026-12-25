@@ -1,39 +1,49 @@
 <script setup lang="ts">
+import { millisecondsInMinute, minutesInHour } from 'date-fns/constants'
+import { sumBy, uniq } from 'es-toolkit'
 import { storeToRefs } from 'pinia'
 import { computed, shallowRef } from 'vue'
 
-import { usePageSeo } from '~/composables/usePageSeo'
-import { useCourseStore } from '~/stores/practice/course'
-import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
-import { useSkippedWordsStore } from '~/stores/practice/skipped-words'
-import { calculateAccuracyPercent } from '~/utils/practice/metrics'
-import { findSupportedLanguage, formatPracticePath } from '~/utils/practice/route'
-import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
-import { splitPracticeTime } from '~/utils/time'
+import type { Stat } from '~/components/ui/StatList.vue'
+import { usePageSeo } from '~/composables/page/usePageSeo'
+import { calculateAccuracyPercent } from '~/practice/core/measures'
+import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { useWordsStore } from '~/practice/stores/records/words'
+import { useContinuePractice } from '~/practice/useContinuePractice'
+import { useSettingsStore } from '~/stores/profile/settings'
+import { findSupportedLanguage } from '~/utils/languages'
 
-const WORD_PREVIEW_COUNT = 24
-const STORY_PREVIEW_COUNT = 6
-
-const courseStore = useCourseStore()
+const settings = useSettingsStore()
 const historyStore = usePracticeHistoryStore()
-const wordsStore = useSkippedWordsStore()
+const wordsStore = useWordsStore()
+const continuePractice = useContinuePractice()
 
 const { sessions, finishedKeys } = storeToRefs(historyStore)
-const { words } = storeToRefs(wordsStore)
+const { words, knownCounts } = storeToRefs(wordsStore)
 
 const showsAllWords = shallowRef(false)
 
 const isReady = computed(() => historyStore.isReady && wordsStore.isReady)
 
-const recentSessions = computed(() => sessions.value.slice(0, STORY_PREVIEW_COUNT))
+const recentSessions = computed(() => sessions.value.slice(0, 6))
+
+/**
+ * Split the total practice time into hours and minutes. Leaves out hours when there are none.
+ */
+function splitPracticeTime(durationMs: number): Stat['parts'] {
+  const totalMinutes = Math.round(durationMs / millisecondsInMinute)
+  const hours = Math.floor(totalMinutes / minutesInHour)
+  const minutes = { value: totalMinutes % minutesInHour, suffix: ' min' }
+  return hours > 0 ? [{ value: hours, suffix: ' h' }, minutes] : [minutes]
+}
 
 const stats = computed(() => {
-  const totalTypedChars = sumOf((item) => item.totalTypedChars ?? 0)
-  const correctChars = sumOf((item) => item.correctChars ?? 0)
+  const totalTypedChars = sumBy(sessions.value, (item) => item.totalTypedChars ?? 0)
+  const correctChars = sumBy(sessions.value, (item) => item.correctChars ?? 0)
   const accuracy = totalTypedChars
     ? calculateAccuracyPercent({ correctChars, totalTypedChars })
     : 0
-  const durationMs = sumOf((item) => item.activeDurationMs)
+  const durationMs = sumBy(sessions.value, (item) => item.activeDurationMs)
   return [
     {
       id: 'stories-finished',
@@ -45,38 +55,32 @@ const stats = computed(() => {
   ]
 })
 
+const knownWords = computed(() =>
+  Array.from(knownCounts.value, ([code, value]) => ({
+    id: code,
+    label: findSupportedLanguage(code)?.name ?? code,
+    parts: [{ value, suffix: '' }],
+  })),
+)
+
 const shareMeta = computed(() => {
-  const codes = new Set(sessions.value.map((item) => item.language))
-  const names = [...codes].map((code) => findSupportedLanguage(code)?.name ?? code)
+  const codes = uniq(sessions.value.map((item) => item.language))
+  const names = codes.map((code) => findSupportedLanguage(code)?.name ?? code)
   return `I practice ${new Intl.ListFormat('en-GB').format(names)}`
 })
 
-const continuePath = computed(() => {
-  const { language, level, direction } = courseStore.course
-  const latest = sessions.value.find(
-    (item) =>
-      item.language === language &&
-      item.level === level &&
-      (item.direction ?? 'from-english') === direction,
-  )
-  if (!latest || latest.completed) {
-    return '/practice'
-  }
-  return formatPracticePath(latest)
-})
-
 const visibleWords = computed(() =>
-  showsAllWords.value ? words.value : words.value.slice(0, WORD_PREVIEW_COUNT),
+  showsAllWords.value ? words.value : words.value.slice(0, 24),
+)
+/** The words page asks only for words of the chosen language. */
+const hasWordsToPractice = computed(
+  () => isReady.value && words.value.some((item) => item.language === settings.language.code),
 )
 const hasMoreWords = computed(() => visibleWords.value.length < words.value.length)
 
-function sumOf(read: (item: PracticeSessionRecord) => number) {
-  return sessions.value.reduce((sum, item) => sum + read(item), 0)
-}
-
 usePageSeo({
   title: 'Profile',
-  description: 'Your finished stories and skipped words.',
+  description: 'Your finished stories, the words you know and the words to practice.',
 })
 </script>
 
@@ -92,8 +96,11 @@ usePageSeo({
           illustration="reading-side"
         />
       </div>
-      <UiButton data-action="continue-reading" variant="primary" :to="continuePath"
-        >Continue reading</UiButton
+      <UiButton
+        data-action="continue-practice"
+        variant="primary"
+        :to="continuePractice.path.value"
+        >{{ continuePractice.label.value }}</UiButton
       >
     </SitePageHeader>
 
@@ -120,8 +127,33 @@ usePageSeo({
         </p>
       </section>
 
-      <section aria-labelledby="skipped-words" class="divider flex flex-col items-start gap-4">
-        <h2 id="skipped-words" class="text-xl font-semibold tracking-tight">Skipped words</h2>
+      <section aria-labelledby="known-words" class="divider flex flex-col gap-4">
+        <h2 id="known-words" class="text-xl font-semibold tracking-tight">Words you know</h2>
+        <UiSkeleton
+          v-if="!isReady"
+          :count="1"
+          shape-class="h-15 w-28 rounded-2xl"
+          class="flex"
+        />
+        <UiStatList
+          v-else-if="knownWords.length > 0"
+          data-view="known-words"
+          class="animate-appear grid-cols-2 sm:grid-cols-3"
+          :stats="knownWords"
+          is-ready
+        />
+        <p v-else class="animate-appear text-(--ink-secondary)">
+          The number of words you type without help shows up here.
+        </p>
+      </section>
+
+      <section
+        aria-labelledby="words-to-practice"
+        class="divider flex flex-col items-start gap-4"
+      >
+        <h2 id="words-to-practice" class="text-xl font-semibold tracking-tight">
+          Words to practice
+        </h2>
         <UiSkeleton
           v-if="!isReady"
           :count="6"
@@ -134,15 +166,24 @@ usePageSeo({
           class="animate-appear"
         />
         <p v-else class="animate-appear text-(--ink-secondary)">
-          Words you skip in a story show up here.
+          Words you skip or need a lot of help with show up here.
         </p>
-        <UiButton
-          v-if="hasMoreWords"
-          data-action="show-all-words"
-          @click="showsAllWords = true"
-        >
-          Show all {{ words.length }}
-        </UiButton>
+        <div class="flex flex-wrap gap-3">
+          <UiButton
+            v-if="hasWordsToPractice"
+            data-action="practice-words"
+            class="animate-appear"
+            to="/practice/words"
+            >Practice {{ settings.language.name }} words</UiButton
+          >
+          <UiButton
+            v-if="hasMoreWords"
+            data-action="show-all-words"
+            @click="showsAllWords = true"
+          >
+            Show all {{ words.length }}
+          </UiButton>
+        </div>
       </section>
     </div>
   </div>
