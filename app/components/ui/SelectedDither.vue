@@ -1,22 +1,29 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
+const PLACEMENTS = {
+  card: { pattern: 'wave', class: 'w-1/4 mask-l-from-10%' },
+  disc: {
+    pattern: 'sphere',
+    class:
+      'w-full mask-circle mask-radial-closest-side mask-radial-from-30% mask-radial-to-65%',
+  },
+} as const
+
 export interface SelectedDitherProps {
-  /** `card` fills a card's right quarter, `disc` the right half of a round mark. @default 'card' */
-  shape?: 'card' | 'disc'
+  /** `card` fills a card's right quarter, `disc` fades out from the center of a round mark. @default 'card' */
+  shape?: keyof typeof PLACEMENTS
 }
 
 const props = withDefaults(defineProps<SelectedDitherProps>(), { shape: 'card' })
 
-const placeClass = computed(() =>
-  props.shape === 'disc' ? 'w-full mask-l-from-50%' : 'w-1/4 mask-l-from-10%',
-)
+const placement = computed(() => PLACEMENTS[props.shape])
 </script>
 
 <template>
   <UiDither
-    shape="wave"
+    :shape="placement.pattern"
     class="absolute inset-y-0 right-0 -z-10 animate-appear"
-    :class="placeClass"
+    :class="placement.class"
   />
 </template>
