@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4.0 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/af6e82f...adbe1c3)
+
+### Features
+
+- **practice:** Add custom practice with 5 to 50 sentences ([adbe1c3](https://github.com/astraldev/lantice/commit/adbe1c3))
+  - The onboarding asks for a story or custom practice after the level.
+  - Sentences are mixed from the stories of the level, or follow a random story in order.
+  - The Stories page opens the setup from a button beside Start story.
+
 ## 1.3.3 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/ea2f9f0...beed0e9)
