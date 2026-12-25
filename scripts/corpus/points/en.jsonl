@@ -2873,8 +2873,8 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":25,"token":0,"text":"When","ext":{"alternatives":[{"words":"As"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":25,"token":3,"text":"served","ext":{"alternatives":[{"words":"brought out"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":25,"token":23,"text":"happy","ext":{"alternatives":[{"words":"glad"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":25,"token":27,"text":"Everyone","ext":{"alternatives":[{"words":"Everybody"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":4,"text":"laughter","ext":{"alternatives":[{"words":"laugh"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":0,"text":"Everyone","ext":{"alternatives":[{"words":"Everybody"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":6,"text":"laughter","ext":{"alternatives":[{"words":"laugh"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":8,"text":"stand","ext":{"alternatives":[{"words":"grow"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":10,"text":"dense","ext":{"alternatives":[{"words":"thick"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":18,"text":"reaches","ext":{"alternatives":[{"words":"hits"}]}}
@@ -2971,9 +2971,9 @@
 {"story":"de-der-testtag","sentence":4,"token":0,"text":"That's probably it","ext":{"alternatives":[{"words":"That is probably all"}]}}
 {"story":"de-der-testtag","sentence":4,"token":6,"text":"thinks","ext":{"alternatives":[{"words":"muses"}]}}
 {"story":"de-der-testtag","sentence":5,"token":6,"text":"strange","ext":{"alternatives":[{"words":"weird"},{"words":"odd"}]}}
-{"story":"de-der-testtag","sentence":6,"token":1,"text":"sends","ext":{"alternatives":[{"words":"is sending"}]}}
-{"story":"de-der-testtag","sentence":6,"token":13,"text":"walks","ext":{"alternatives":[{"words":"goes"}]}}
-{"story":"de-der-testtag","sentence":6,"token":20,"text":"handle","ext":{"alternatives":[{"words":"door handle"}]}}
+{"story":"de-der-testtag","sentence":5,"token":9,"text":"sends","ext":{"alternatives":[{"words":"is sending"}]}}
+{"story":"de-der-testtag","sentence":6,"token":1,"text":"walks","ext":{"alternatives":[{"words":"goes"}]}}
+{"story":"de-der-testtag","sentence":6,"token":8,"text":"handle","ext":{"alternatives":[{"words":"door handle"}]}}
 {"story":"de-der-testtag","sentence":7,"token":2,"text":"rises","ext":{"alternatives":[{"words":"quickens"},{"words":"goes up"}]}}
 {"story":"de-der-testtag","sentence":7,"token":15,"text":"down","ext":{"alternatives":[{"words":"pushed down"}]}}
 {"story":"de-der-testtag","sentence":8,"token":2,"text":"is reproducible","ext":{"alternatives":[{"words":"can be reproduced"}]}}
@@ -3037,25 +3037,25 @@
 {"story":"de-die-fusion","sentence":13,"token":1,"text":"began","ext":{"alternatives":[{"words":"started"}]}}
 {"story":"de-die-fusion","sentence":13,"token":3,"text":"want","ext":{"alternatives":[{"words":"would like"}]}}
 {"story":"de-die-fusion","sentence":13,"token":13,"text":"need","ext":{"alternatives":[{"words":"require"}]}}
-{"story":"de-die-fusion","sentence":13,"token":19,"text":"added","ext":{"alternatives":[{"words":"put in"}]}}
-{"story":"de-die-fusion","sentence":14,"token":2,"text":"drew","ext":{"alternatives":[{"words":"sketched"}]}}
-{"story":"de-die-fusion","sentence":15,"token":4,"text":"achieve","ext":{"alternatives":[{"words":"manage"},{"words":"reach"}]}}
-{"story":"de-die-fusion","sentence":16,"token":6,"text":"employee","ext":{"alternatives":[{"words":"staff member"},{"words":"worker"}]}}
-{"story":"de-die-fusion","sentence":16,"token":13,"text":"held back","ext":{"alternatives":[{"words":"kept quiet"}]}}
-{"story":"de-die-fusion","sentence":17,"token":3,"text":"developed","ext":{"alternatives":[{"words":"built"}]}}
-{"story":"de-die-fusion","sentence":17,"token":16,"text":"autonomously","ext":{"alternatives":[{"words":"independently"}]}}
-{"story":"de-die-fusion","sentence":17,"token":20,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
-{"story":"de-die-fusion","sentence":17,"token":26,"text":"autonomy","ext":{"alternatives":[{"words":"independence"}]}}
-{"story":"de-die-fusion","sentence":18,"token":6,"text":"contradict","ext":{"alternatives":[{"words":"object"},{"words":"disagree"}]}}
-{"story":"de-die-fusion","sentence":19,"token":7,"text":"finally","ext":{"alternatives":[{"words":"at last"},{"words":"eventually"}]}}
-{"story":"de-die-fusion","sentence":20,"token":7,"text":"team","ext":{"alternatives":[{"words":"group"}]}}
-{"story":"de-die-fusion","sentence":20,"token":13,"text":"joint","ext":{"alternatives":[{"words":"shared"},{"words":"common"}]}}
-{"story":"de-die-fusion","sentence":20,"token":26,"text":"criteria","ext":{"alternatives":[{"words":"standards"}]}}
-{"story":"de-die-fusion","sentence":22,"token":2,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
-{"story":"de-die-fusion","sentence":23,"token":9,"text":"Evaluation","ext":{"alternatives":[{"words":"Assessment"},{"words":"Review"}]}}
-{"story":"de-die-fusion","sentence":23,"token":22,"text":"extended","ext":{"alternatives":[{"words":"expanded"}]}}
-{"story":"de-die-fusion","sentence":24,"token":2,"text":"left","ext":{"alternatives":[{"words":"went"}]}}
-{"story":"de-die-fusion","sentence":25,"token":0,"text":"Perhaps","ext":{"alternatives":[{"words":"Maybe"}]}}
+{"story":"de-die-fusion","sentence":14,"token":2,"text":"added","ext":{"alternatives":[{"words":"put in"}]}}
+{"story":"de-die-fusion","sentence":15,"token":2,"text":"drew","ext":{"alternatives":[{"words":"sketched"}]}}
+{"story":"de-die-fusion","sentence":16,"token":4,"text":"achieve","ext":{"alternatives":[{"words":"manage"},{"words":"reach"}]}}
+{"story":"de-die-fusion","sentence":17,"token":6,"text":"employee","ext":{"alternatives":[{"words":"staff member"},{"words":"worker"}]}}
+{"story":"de-die-fusion","sentence":17,"token":13,"text":"held back","ext":{"alternatives":[{"words":"kept quiet"}]}}
+{"story":"de-die-fusion","sentence":18,"token":3,"text":"developed","ext":{"alternatives":[{"words":"built"}]}}
+{"story":"de-die-fusion","sentence":18,"token":16,"text":"autonomously","ext":{"alternatives":[{"words":"independently"}]}}
+{"story":"de-die-fusion","sentence":18,"token":20,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
+{"story":"de-die-fusion","sentence":18,"token":26,"text":"autonomy","ext":{"alternatives":[{"words":"independence"}]}}
+{"story":"de-die-fusion","sentence":19,"token":6,"text":"contradict","ext":{"alternatives":[{"words":"object"},{"words":"disagree"}]}}
+{"story":"de-die-fusion","sentence":20,"token":7,"text":"finally","ext":{"alternatives":[{"words":"at last"},{"words":"eventually"}]}}
+{"story":"de-die-fusion","sentence":21,"token":7,"text":"team","ext":{"alternatives":[{"words":"group"}]}}
+{"story":"de-die-fusion","sentence":21,"token":13,"text":"joint","ext":{"alternatives":[{"words":"shared"},{"words":"common"}]}}
+{"story":"de-die-fusion","sentence":21,"token":26,"text":"criteria","ext":{"alternatives":[{"words":"standards"}]}}
+{"story":"de-die-fusion","sentence":23,"token":2,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
+{"story":"de-die-fusion","sentence":24,"token":9,"text":"Evaluation","ext":{"alternatives":[{"words":"Assessment"},{"words":"Review"}]}}
+{"story":"de-die-fusion","sentence":24,"token":22,"text":"extended","ext":{"alternatives":[{"words":"expanded"}]}}
+{"story":"de-die-fusion","sentence":25,"token":2,"text":"left","ext":{"alternatives":[{"words":"went"}]}}
+{"story":"de-die-fusion","sentence":26,"token":0,"text":"Perhaps","ext":{"alternatives":[{"words":"Maybe"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":0,"token":4,"text":"was twenty minutes late","ext":{"alternatives":[{"words":"had a twenty minute delay"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":11,"text":"he","ext":{"alternatives":[{"words":"that he"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":12,"text":"missed","ext":{"alternatives":[{"words":"would miss"}]}}
@@ -3066,54 +3066,54 @@
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":1,"text":"phone","ext":{"alternatives":[{"words":"cellphone"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":8,"text":"Looking forward to","ext":{"alternatives":[{"words":"We are looking forward to"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":14,"text":"spot","ext":{"alternatives":[{"words":"space"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":4,"token":22,"text":"took a deep breath","ext":{"alternatives":[{"words":"breathed deeply"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":5,"token":3,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":5,"token":8,"text":"got","ext":{"alternatives":[{"words":"received"},{"words":"was given"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":6,"token":8,"text":"considered","ext":{"alternatives":[{"words":"wondered"},{"words":"thought about"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":0,"text":"Chance helped","ext":{"alternatives":[{"words":"Luck helped"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":3,"text":"older","ext":{"alternatives":[{"words":"elderly"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":4,"text":"gentleman","ext":{"alternatives":[{"words":"man"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":14,"text":"seat","ext":{"alternatives":[{"words":"place"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":19,"text":"to talking","ext":{"alternatives":[{"words":"into conversation"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":8,"text":"from","ext":{"alternatives":[{"words":"about"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":13,"text":"railway","ext":{"alternatives":[{"words":"railroad"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":2,"text":"come from","ext":{"alternatives":[{"words":"are caused by"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":5,"text":"switches","ext":{"alternatives":[{"words":"points"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":10,"token":1,"text":"listened","ext":{"alternatives":[{"words":"was listening"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":10,"token":4,"text":"man","ext":{"alternatives":[{"words":"gentleman"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":11,"token":0,"text":"Normally","ext":{"alternatives":[{"words":"Usually"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":11,"token":17,"text":"perhaps","ext":{"alternatives":[{"words":"maybe"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":12,"token":4,"text":"came","ext":{"alternatives":[{"words":"arrived"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":12,"token":8,"text":"said goodbye","ext":{"alternatives":[{"words":"took his leave"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":13,"token":5,"text":"remember","ext":{"alternatives":[{"words":"keep in mind"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":13,"token":11,"text":"truly","ext":{"alternatives":[{"words":"really"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":14,"token":2,"text":"exactly","ext":{"alternatives":[{"words":"entirely"},{"words":"quite"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":14,"token":13,"text":"stuck with him","ext":{"alternatives":[{"words":"stayed with him"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":15,"token":4,"text":"decided","ext":{"alternatives":[{"words":"chose"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":15,"token":12,"text":"walk","ext":{"alternatives":[{"words":"go on foot"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":16,"token":1,"text":"path","ext":{"alternatives":[{"words":"way"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":16,"token":10,"text":"whose","ext":{"alternatives":[{"words":"with its"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":17,"token":6,"text":"watched","ext":{"alternatives":[{"words":"observed"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":17,"token":12,"text":"giant","ext":{"alternatives":[{"words":"huge"},{"words":"enormous"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":18,"token":13,"text":"calming","ext":{"alternatives":[{"words":"soothing"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":19,"token":1,"text":"reached","ext":{"alternatives":[{"words":"arrived at"},{"words":"got to"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":19,"token":9,"text":"appointment","ext":{"alternatives":[{"words":"meeting"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":20,"token":1,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":20,"token":11,"text":"received","ext":{"alternatives":[{"words":"greeted"},{"words":"welcomed"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":21,"token":9,"text":"refreshed","ext":{"alternatives":[{"words":"rested"},{"words":"relaxed"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":21,"token":12,"text":"someone","ext":{"alternatives":[{"words":"somebody"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":22,"token":11,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":22,"token":17,"text":"satisfied","ext":{"alternatives":[{"words":"pleased"},{"words":"happy"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":23,"token":2,"text":"noticed","ext":{"alternatives":[{"words":"realized"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":23,"token":14,"text":"gone","ext":{"alternatives":[{"words":"turned out"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":24,"token":3,"text":"trip","ext":{"alternatives":[{"words":"journey"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":24,"token":14,"text":"notebook","ext":{"alternatives":[{"words":"laptop"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":25,"token":16,"text":"turbines","ext":{"alternatives":[{"words":"farms"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":25,"token":21,"text":"tile","ext":{"alternatives":[{"words":"tiled"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":1,"text":"thought about","ext":{"alternatives":[{"words":"remembered"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":7,"text":"sentence","ext":{"alternatives":[{"words":"words"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":15,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":33,"text":"really","ext":{"alternatives":[{"words":"truly"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":5,"token":5,"text":"took a deep breath","ext":{"alternatives":[{"words":"breathed deeply"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":6,"token":3,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":6,"token":8,"text":"got","ext":{"alternatives":[{"words":"received"},{"words":"was given"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":8,"text":"considered","ext":{"alternatives":[{"words":"wondered"},{"words":"thought about"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":0,"text":"Chance helped","ext":{"alternatives":[{"words":"Luck helped"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":3,"text":"older","ext":{"alternatives":[{"words":"elderly"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":4,"text":"gentleman","ext":{"alternatives":[{"words":"man"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":14,"text":"seat","ext":{"alternatives":[{"words":"place"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":19,"text":"to talking","ext":{"alternatives":[{"words":"into conversation"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":9,"token":8,"text":"from","ext":{"alternatives":[{"words":"about"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":9,"token":13,"text":"railway","ext":{"alternatives":[{"words":"railroad"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":10,"token":2,"text":"come from","ext":{"alternatives":[{"words":"are caused by"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":10,"token":5,"text":"switches","ext":{"alternatives":[{"words":"points"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":11,"token":1,"text":"listened","ext":{"alternatives":[{"words":"was listening"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":11,"token":4,"text":"man","ext":{"alternatives":[{"words":"gentleman"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":12,"token":0,"text":"Normally","ext":{"alternatives":[{"words":"Usually"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":12,"token":17,"text":"perhaps","ext":{"alternatives":[{"words":"maybe"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":13,"token":4,"text":"came","ext":{"alternatives":[{"words":"arrived"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":13,"token":8,"text":"said goodbye","ext":{"alternatives":[{"words":"took his leave"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":5,"text":"remember","ext":{"alternatives":[{"words":"keep in mind"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":11,"text":"truly","ext":{"alternatives":[{"words":"really"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":15,"token":2,"text":"exactly","ext":{"alternatives":[{"words":"entirely"},{"words":"quite"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":15,"token":13,"text":"stuck with him","ext":{"alternatives":[{"words":"stayed with him"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":16,"token":4,"text":"decided","ext":{"alternatives":[{"words":"chose"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":16,"token":12,"text":"walk","ext":{"alternatives":[{"words":"go on foot"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":17,"token":1,"text":"path","ext":{"alternatives":[{"words":"way"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":17,"token":10,"text":"whose","ext":{"alternatives":[{"words":"with its"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":18,"token":6,"text":"watched","ext":{"alternatives":[{"words":"observed"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":18,"token":12,"text":"giant","ext":{"alternatives":[{"words":"huge"},{"words":"enormous"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":19,"token":13,"text":"calming","ext":{"alternatives":[{"words":"soothing"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":20,"token":1,"text":"reached","ext":{"alternatives":[{"words":"arrived at"},{"words":"got to"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":20,"token":9,"text":"appointment","ext":{"alternatives":[{"words":"meeting"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":21,"token":1,"text":"client","ext":{"alternatives":[{"words":"customer"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":21,"token":11,"text":"received","ext":{"alternatives":[{"words":"greeted"},{"words":"welcomed"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":22,"token":9,"text":"refreshed","ext":{"alternatives":[{"words":"rested"},{"words":"relaxed"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":22,"token":12,"text":"someone","ext":{"alternatives":[{"words":"somebody"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":23,"token":11,"text":"noted","ext":{"alternatives":[{"words":"wrote down"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":23,"token":17,"text":"satisfied","ext":{"alternatives":[{"words":"pleased"},{"words":"happy"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":24,"token":2,"text":"noticed","ext":{"alternatives":[{"words":"realized"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":24,"token":14,"text":"gone","ext":{"alternatives":[{"words":"turned out"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":25,"token":3,"text":"trip","ext":{"alternatives":[{"words":"journey"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":25,"token":14,"text":"notebook","ext":{"alternatives":[{"words":"laptop"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":16,"text":"turbines","ext":{"alternatives":[{"words":"farms"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":21,"text":"tile","ext":{"alternatives":[{"words":"tiled"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":27,"token":1,"text":"thought about","ext":{"alternatives":[{"words":"remembered"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":27,"token":7,"text":"sentence","ext":{"alternatives":[{"words":"words"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":28,"token":0,"text":"Maybe","ext":{"alternatives":[{"words":"Perhaps"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":28,"token":18,"text":"really","ext":{"alternatives":[{"words":"truly"}]}}
 {"story":"de-gasp-0302-fire","sentence":7,"token":1,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
 {"story":"de-gasp-0231-weather-book","sentence":0,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
 {"story":"de-gasp-0231-weather-book","sentence":2,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
@@ -3169,16 +3169,16 @@
 {"story":"de-die-fusion","sentence":9,"token":12,"text":"we've","ext":{"alternatives":[{"words":"we have"}]}}
 {"story":"de-die-fusion","sentence":11,"token":4,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
 {"story":"de-die-fusion","sentence":11,"token":11,"text":"Let's","ext":{"alternatives":[{"words":"let us"}]}}
-{"story":"de-die-fusion","sentence":18,"token":5,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"de-die-fusion","sentence":23,"token":1,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
-{"story":"de-die-fusion","sentence":24,"token":10,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
+{"story":"de-die-fusion","sentence":19,"token":5,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"de-die-fusion","sentence":24,"token":1,"text":"let's","ext":{"alternatives":[{"words":"let us"}]}}
+{"story":"de-die-fusion","sentence":25,"token":10,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":2,"text":"wouldn't","ext":{"alternatives":[{"words":"would not"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":6,"token":19,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":6,"text":"They're","ext":{"alternatives":[{"words":"they are"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":14,"token":1,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":18,"token":1,"text":"he would","ext":{"alternatives":[{"words":"he'd"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":24,"token":10,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":31,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":19,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":10,"token":6,"text":"They're","ext":{"alternatives":[{"words":"they are"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":15,"token":1,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":19,"token":1,"text":"he would","ext":{"alternatives":[{"words":"he'd"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":25,"token":10,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":28,"token":16,"text":"what is","ext":{"alternatives":[{"words":"what's"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":4,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":7,"token":4,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":11,"token":0,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
@@ -3197,8 +3197,8 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":21,"token":21,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":21,"token":28,"text":"that's","ext":{"alternatives":[{"words":"that is"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":25,"token":22,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":0,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":8,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":2,"text":"It's","ext":{"alternatives":[{"words":"it is"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":10,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
 {"story":"de-der-kunstmarkt","sentence":10,"token":1,"text":"it's","ext":{"alternatives":[{"words":"it is"}]}}
 {"story":"de-der-kunstmarkt","sentence":13,"token":24,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
 {"story":"de-der-kunstmarkt","sentence":14,"token":6,"text":"wasn't","ext":{"alternatives":[{"words":"was not"}]}}
@@ -3603,7 +3603,7 @@
 {"story":"de-der-kunstmarkt","sentence":20,"token":14,"text":"the gallery owner asked","ext":{"alternatives":[{"words":"asked the gallery owner"}]}}
 {"story":"de-der-testtag","sentence":4,"token":5,"text":"Klara thinks","ext":{"alternatives":[{"words":"thinks Klara"},{"words":"muses Klara"}]}}
 {"story":"de-die-fusion","sentence":6,"token":8,"text":"said Dr Brenner","ext":{"alternatives":[{"words":"Dr Brenner said"}]}}
-{"story":"de-die-fusion","sentence":13,"token":17,"text":"Mr Krüger added","ext":{"alternatives":[{"words":"added Mr Krüger"}]}}
+{"story":"de-die-fusion","sentence":14,"token":0,"text":"Mr Krüger added","ext":{"alternatives":[{"words":"added Mr Krüger"}]}}
 {"story":"ar-gasp-0141-chicken-and-millipede","sentence":12,"token":10,"text":"cried the voice","ext":{"alternatives":[{"words":"the voice cried"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":8,"text":"said Eagle","ext":{"alternatives":[{"words":"Eagle said"}]}}
 {"story":"ar-gasp-0158-hen-and-eagle","sentence":14,"token":25,"text":"said Eagle","ext":{"alternatives":[{"words":"Eagle said"}]}}
@@ -4024,32 +4024,32 @@
 {"story":"de-book-0037-king-of-the-birds","sentence":13,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
 {"story":"de-book-0037-king-of-the-birds","sentence":14,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
 {"story":"de-book-0037-king-of-the-birds","sentence":14,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"de-book-0037-king-of-the-birds","sentence":16,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
-{"story":"de-book-0037-king-of-the-birds","sentence":16,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
-{"story":"de-book-0037-king-of-the-birds","sentence":17,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"de-book-0037-king-of-the-birds","sentence":17,"token":18,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"de-book-0037-king-of-the-birds","sentence":19,"token":10,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"de-book-0037-king-of-the-birds","sentence":19,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":17,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":17,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":18,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":18,"token":18,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":19,"token":20,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":19,"token":14,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
 {"story":"de-book-0062-nangila-s-courage","sentence":0,"token":16,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
 {"story":"de-book-0062-nangila-s-courage","sentence":8,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"de-book-0062-nangila-s-courage","sentence":12,"token":4,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
 {"story":"de-book-0062-nangila-s-courage","sentence":20,"token":15,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
 {"story":"de-book-0062-nangila-s-courage","sentence":20,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
-{"story":"de-book-0164-hare-and-elephant","sentence":8,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"de-book-0164-hare-and-elephant","sentence":10,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"de-book-0164-hare-and-elephant","sentence":11,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
-{"story":"de-book-0164-hare-and-elephant","sentence":16,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
-{"story":"de-book-0164-hare-and-elephant","sentence":17,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":9,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":12,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":13,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":19,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":20,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
 {"story":"de-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
 {"story":"de-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
 {"story":"de-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
 {"story":"de-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"de-book-0028-the-race","sentence":7,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"de-book-0028-the-race","sentence":7,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
-{"story":"de-book-0028-the-race","sentence":8,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0028-the-race","sentence":8,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0028-the-race","sentence":8,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0028-the-race","sentence":9,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
 {"story":"de-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"de-book-0132-no-pigs-allowed","sentence":10,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
-{"story":"de-book-0177-little-dog","sentence":2,"token":13,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"de-book-0132-no-pigs-allowed","sentence":11,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"de-book-0177-little-dog","sentence":2,"token":3,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
 {"story":"de-book-0177-little-dog","sentence":3,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
 {"story":"de-book-0177-little-dog","sentence":3,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
 {"story":"de-book-0177-little-dog","sentence":3,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}

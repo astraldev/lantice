@@ -74,6 +74,7 @@
     "crossws": "0.3.5",
     "giget": "^3.3.2",
     "lefthook": "^2.3.3",
+    "magic-regexp": "^0.11.3",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
     "tailwindcss": "^4.3.5",

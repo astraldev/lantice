@@ -334,7 +334,7 @@
 {"story":"de-das-abendessen-mit-freunden","sentence":24,"token":1,"text":"reden","ext":{"alternatives":[{"words":"sprechen"},{"words":"unterhalten sich"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":24,"token":16,"text":"aber","ext":{"alternatives":[{"words":"jedoch"}]}}
 {"story":"de-das-abendessen-mit-freunden","sentence":25,"token":25,"text":"gerne","ext":{"alternatives":[{"words":"gern"}]}}
-{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":3,"text":"das gleiche Lachen","ext":{"alternatives":[{"words":"dasselbe Lachen"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":26,"token":5,"text":"das gleiche Lachen","ext":{"alternatives":[{"words":"dasselbe Lachen"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":0,"token":0,"text":"Tief im Schwarzwald","ext":{"alternatives":[{"words":"Im tiefen Schwarzwald"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":1,"token":16,"text":"Bewohner","ext":{"alternatives":[{"words":"Einwohner"}]}}
 {"story":"de-das-dorf-im-schwarzwald","sentence":2,"token":10,"text":"gestoßen","ext":{"alternatives":[{"words":"aufmerksam geworden"}]}}
@@ -409,9 +409,9 @@
 {"story":"de-der-testtag","sentence":3,"token":16,"text":"gesendet","ext":{"alternatives":[{"words":"geschickt"},{"words":"übertragen"}]}}
 {"story":"de-der-testtag","sentence":4,"token":2,"text":"wohl","ext":{"alternatives":[{"words":"wahrscheinlich"},{"words":"vermutlich"}]}}
 {"story":"de-der-testtag","sentence":5,"token":7,"text":"Merkwürdiges","ext":{"alternatives":[{"words":"Seltsames"},{"words":"Komisches"}]}}
-{"story":"de-der-testtag","sentence":6,"token":1,"text":"schickt","ext":{"alternatives":[{"words":"sendet"}]}}
-{"story":"de-der-testtag","sentence":6,"token":13,"text":"geht","ext":{"alternatives":[{"words":"läuft"}]}}
-{"story":"de-der-testtag","sentence":6,"token":19,"text":"Klinke","ext":{"alternatives":[{"words":"Türklinke"}]}}
+{"story":"de-der-testtag","sentence":5,"token":9,"text":"schickt","ext":{"alternatives":[{"words":"sendet"}]}}
+{"story":"de-der-testtag","sentence":6,"token":1,"text":"geht","ext":{"alternatives":[{"words":"läuft"}]}}
+{"story":"de-der-testtag","sentence":6,"token":7,"text":"Klinke","ext":{"alternatives":[{"words":"Türklinke"}]}}
 {"story":"de-der-testtag","sentence":7,"token":14,"text":"runter","ext":{"alternatives":[{"words":"herunter"},{"words":"nach unten"}]}}
 {"story":"de-der-testtag","sentence":8,"token":3,"text":"reproduzierbar","ext":{"alternatives":[{"words":"wiederholbar"}]}}
 {"story":"de-der-testtag","sentence":9,"token":9,"text":"fälschlicherweise","ext":{"alternatives":[{"words":"fälschlich"},{"words":"irrtümlich"}]}}
@@ -452,25 +452,25 @@
 {"story":"de-die-fusion","sentence":9,"token":26,"text":"niemand","ext":{"alternatives":[{"words":"keiner"}]}}
 {"story":"de-die-fusion","sentence":11,"token":20,"text":"definieren","ext":{"alternatives":[{"words":"festlegen"}]}}
 {"story":"de-die-fusion","sentence":13,"token":10,"text":"brauchen","ext":{"alternatives":[{"words":"benötigen"}]}}
-{"story":"de-die-fusion","sentence":13,"token":17,"text":"ergänzte","ext":{"alternatives":[{"words":"fügte hinzu"}]}}
-{"story":"de-die-fusion","sentence":13,"token":28,"text":"Tempo","ext":{"alternatives":[{"words":"Geschwindigkeit"}]}}
-{"story":"de-die-fusion","sentence":14,"token":2,"text":"malte","ext":{"alternatives":[{"words":"zeichnete"}]}}
-{"story":"de-die-fusion","sentence":15,"token":5,"text":"erreichen","ext":{"alternatives":[{"words":"schaffen"}]}}
-{"story":"de-die-fusion","sentence":16,"token":13,"text":"bisher","ext":{"alternatives":[{"words":"bis dahin"}]}}
-{"story":"de-die-fusion","sentence":17,"token":10,"text":"entwickelt","ext":{"alternatives":[{"words":"gebaut"}]}}
-{"story":"de-die-fusion","sentence":17,"token":14,"text":"eigenverantwortlich","ext":{"alternatives":[{"words":"selbstständig"},{"words":"autonom"}]}}
-{"story":"de-die-fusion","sentence":17,"token":20,"text":"Vielleicht liegt","ext":{"alternatives":[{"words":"Womöglich liegt"}]}}
-{"story":"de-die-fusion","sentence":17,"token":26,"text":"Autonomie","ext":{"alternatives":[{"words":"Selbstständigkeit"},{"words":"Eigenständigkeit"}]}}
-{"story":"de-die-fusion","sentence":18,"token":8,"text":"widersprach","ext":{"alternatives":[{"words":"protestierte"}]}}
-{"story":"de-die-fusion","sentence":19,"token":7,"text":"schließlich","ext":{"alternatives":[{"words":"endlich"}]}}
-{"story":"de-die-fusion","sentence":20,"token":16,"text":"befristet","ext":{"alternatives":[{"words":"begrenzt"}]}}
-{"story":"de-die-fusion","sentence":21,"token":7,"text":"zu testen","ext":{"alternatives":[{"words":"auszuprobieren"}]}}
-{"story":"de-die-fusion","sentence":22,"token":2,"text":"notierte","ext":{"alternatives":[{"words":"schrieb"}]}}
-{"story":"de-die-fusion","sentence":23,"token":1,"text":"halten wir fest","ext":{"alternatives":[{"words":"legen wir fest"}]}}
-{"story":"de-die-fusion","sentence":23,"token":9,"text":"Evaluierung","ext":{"alternatives":[{"words":"Auswertung"},{"words":"Bewertung"}]}}
-{"story":"de-die-fusion","sentence":23,"token":25,"text":"ausgeweitet","ext":{"alternatives":[{"words":"erweitert"},{"words":"ausgedehnt"}]}}
-{"story":"de-die-fusion","sentence":24,"token":2,"text":"gingen","ext":{"alternatives":[{"words":"weggingen"},{"words":"aufbrachen"}]}}
-{"story":"de-die-fusion","sentence":25,"token":2,"text":"Beginn","ext":{"alternatives":[{"words":"Anfang"}]}}
+{"story":"de-die-fusion","sentence":14,"token":2,"text":"ergänzte","ext":{"alternatives":[{"words":"fügte hinzu"}]}}
+{"story":"de-die-fusion","sentence":14,"token":13,"text":"Tempo","ext":{"alternatives":[{"words":"Geschwindigkeit"}]}}
+{"story":"de-die-fusion","sentence":15,"token":2,"text":"malte","ext":{"alternatives":[{"words":"zeichnete"}]}}
+{"story":"de-die-fusion","sentence":16,"token":5,"text":"erreichen","ext":{"alternatives":[{"words":"schaffen"}]}}
+{"story":"de-die-fusion","sentence":17,"token":13,"text":"bisher","ext":{"alternatives":[{"words":"bis dahin"}]}}
+{"story":"de-die-fusion","sentence":18,"token":10,"text":"entwickelt","ext":{"alternatives":[{"words":"gebaut"}]}}
+{"story":"de-die-fusion","sentence":18,"token":14,"text":"eigenverantwortlich","ext":{"alternatives":[{"words":"selbstständig"},{"words":"autonom"}]}}
+{"story":"de-die-fusion","sentence":18,"token":20,"text":"Vielleicht liegt","ext":{"alternatives":[{"words":"Womöglich liegt"}]}}
+{"story":"de-die-fusion","sentence":18,"token":26,"text":"Autonomie","ext":{"alternatives":[{"words":"Selbstständigkeit"},{"words":"Eigenständigkeit"}]}}
+{"story":"de-die-fusion","sentence":19,"token":8,"text":"widersprach","ext":{"alternatives":[{"words":"protestierte"}]}}
+{"story":"de-die-fusion","sentence":20,"token":7,"text":"schließlich","ext":{"alternatives":[{"words":"endlich"}]}}
+{"story":"de-die-fusion","sentence":21,"token":16,"text":"befristet","ext":{"alternatives":[{"words":"begrenzt"}]}}
+{"story":"de-die-fusion","sentence":22,"token":7,"text":"zu testen","ext":{"alternatives":[{"words":"auszuprobieren"}]}}
+{"story":"de-die-fusion","sentence":23,"token":2,"text":"notierte","ext":{"alternatives":[{"words":"schrieb"}]}}
+{"story":"de-die-fusion","sentence":24,"token":1,"text":"halten wir fest","ext":{"alternatives":[{"words":"legen wir fest"}]}}
+{"story":"de-die-fusion","sentence":24,"token":9,"text":"Evaluierung","ext":{"alternatives":[{"words":"Auswertung"},{"words":"Bewertung"}]}}
+{"story":"de-die-fusion","sentence":24,"token":25,"text":"ausgeweitet","ext":{"alternatives":[{"words":"erweitert"},{"words":"ausgedehnt"}]}}
+{"story":"de-die-fusion","sentence":25,"token":2,"text":"gingen","ext":{"alternatives":[{"words":"weggingen"},{"words":"aufbrachen"}]}}
+{"story":"de-die-fusion","sentence":26,"token":2,"text":"Beginn","ext":{"alternatives":[{"words":"Anfang"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":0,"token":2,"text":"aus","ext":{"alternatives":[{"words":"von"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":0,"token":4,"text":"hatte zwanzig Minuten Verspätung","ext":{"alternatives":[{"words":"war zwanzig Minuten verspätet"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":1,"token":14,"text":"Anschlusszug","ext":{"alternatives":[{"words":"Anschluss"}]}}
@@ -479,37 +479,37 @@
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":1,"text":"Handy","ext":{"alternatives":[{"words":"Telefon"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":7,"text":"Freuen uns auf","ext":{"alternatives":[{"words":"Wir freuen uns auf"}]}}
 {"story":"de-die-reise-nach-hamburg","sentence":4,"token":11,"text":"Kommen","ext":{"alternatives":[{"words":"Eintreffen"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":4,"token":20,"text":"atmete tief durch","ext":{"alternatives":[{"words":"holte tief Luft"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":5,"token":9,"text":"bekam","ext":{"alternatives":[{"words":"erhielt"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":6,"token":8,"text":"überlegte","ext":{"alternatives":[{"words":"fragte sich"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":6,"token":15,"text":"anfangen","ext":{"alternatives":[{"words":"machen"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":7,"token":16,"text":"sei","ext":{"alternatives":[{"words":"wäre"},{"words":"war"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":8,"token":5,"text":"erzählte","ext":{"alternatives":[{"words":"berichtete"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":9,"token":3,"text":"kommt","ext":{"alternatives":[{"words":"stammt"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":10,"token":9,"text":"Ruhe","ext":{"alternatives":[{"words":"Gelassenheit"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":11,"token":0,"text":"Normalerweise","ext":{"alternatives":[{"words":"Sonst"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":11,"token":17,"text":"bereits","ext":{"alternatives":[{"words":"schon"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":13,"token":1,"text":"Reise","ext":{"alternatives":[{"words":"Fahrt"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":13,"token":3,"text":"denken Sie dran","ext":{"alternatives":[{"words":"vergessen Sie nicht"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":13,"token":8,"text":"versäumt","ext":{"alternatives":[{"words":"verpasst"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":15,"token":3,"text":"beschloss","ext":{"alternatives":[{"words":"entschied"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":15,"token":12,"text":"zu Fuß zur HafenCity zu gehen","ext":{"alternatives":[{"words":"zur HafenCity zu laufen"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":16,"token":1,"text":"Weg","ext":{"alternatives":[{"words":"Pfad"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":16,"token":18,"text":"spiegelten","ext":{"alternatives":[{"words":"reflektierten"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":17,"token":14,"text":"riesigen","ext":{"alternatives":[{"words":"gigantischen"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":18,"token":5,"text":"als chaotisch empfunden","ext":{"alternatives":[{"words":"für chaotisch gehalten"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":18,"token":14,"text":"irgendwie","ext":{"alternatives":[{"words":"seltsam"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":20,"token":7,"text":"empfing","ext":{"alternatives":[{"words":"begrüßte"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":21,"token":3,"text":"kommen","ext":{"alternatives":[{"words":"kämen"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":21,"token":9,"text":"erholt","ext":{"alternatives":[{"words":"ausgeruht"},{"words":"frisch"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":22,"token":2,"text":"verlief","ext":{"alternatives":[{"words":"lief"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":22,"token":16,"text":"zufrieden","ext":{"alternatives":[{"words":"erfreut"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":23,"token":2,"text":"merkte","ext":{"alternatives":[{"words":"bemerkte"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":23,"token":15,"text":"verlaufen","ext":{"alternatives":[{"words":"gelaufen"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":24,"token":10,"text":"Notebook","ext":{"alternatives":[{"words":"Laptop"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":25,"token":1,"text":"sah","ext":{"alternatives":[{"words":"schaute"},{"words":"blickte"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":4,"text":"Satz","ext":{"alternatives":[{"words":"Spruch"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":21,"text":"loslassen","ext":{"alternatives":[{"words":"aufgeben"}]}}
-{"story":"de-die-reise-nach-hamburg","sentence":26,"token":28,"text":"wirklich","ext":{"alternatives":[{"words":"tatsächlich"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":5,"token":5,"text":"atmete tief durch","ext":{"alternatives":[{"words":"holte tief Luft"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":6,"token":9,"text":"bekam","ext":{"alternatives":[{"words":"erhielt"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":8,"text":"überlegte","ext":{"alternatives":[{"words":"fragte sich"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":7,"token":15,"text":"anfangen","ext":{"alternatives":[{"words":"machen"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":8,"token":16,"text":"sei","ext":{"alternatives":[{"words":"wäre"},{"words":"war"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":9,"token":5,"text":"erzählte","ext":{"alternatives":[{"words":"berichtete"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":10,"token":3,"text":"kommt","ext":{"alternatives":[{"words":"stammt"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":11,"token":9,"text":"Ruhe","ext":{"alternatives":[{"words":"Gelassenheit"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":12,"token":0,"text":"Normalerweise","ext":{"alternatives":[{"words":"Sonst"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":12,"token":17,"text":"bereits","ext":{"alternatives":[{"words":"schon"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":1,"text":"Reise","ext":{"alternatives":[{"words":"Fahrt"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":3,"text":"denken Sie dran","ext":{"alternatives":[{"words":"vergessen Sie nicht"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":14,"token":8,"text":"versäumt","ext":{"alternatives":[{"words":"verpasst"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":16,"token":3,"text":"beschloss","ext":{"alternatives":[{"words":"entschied"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":16,"token":12,"text":"zu Fuß zur HafenCity zu gehen","ext":{"alternatives":[{"words":"zur HafenCity zu laufen"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":17,"token":1,"text":"Weg","ext":{"alternatives":[{"words":"Pfad"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":17,"token":18,"text":"spiegelten","ext":{"alternatives":[{"words":"reflektierten"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":18,"token":14,"text":"riesigen","ext":{"alternatives":[{"words":"gigantischen"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":19,"token":5,"text":"als chaotisch empfunden","ext":{"alternatives":[{"words":"für chaotisch gehalten"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":19,"token":14,"text":"irgendwie","ext":{"alternatives":[{"words":"seltsam"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":21,"token":7,"text":"empfing","ext":{"alternatives":[{"words":"begrüßte"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":22,"token":3,"text":"kommen","ext":{"alternatives":[{"words":"kämen"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":22,"token":9,"text":"erholt","ext":{"alternatives":[{"words":"ausgeruht"},{"words":"frisch"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":23,"token":2,"text":"verlief","ext":{"alternatives":[{"words":"lief"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":23,"token":16,"text":"zufrieden","ext":{"alternatives":[{"words":"erfreut"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":24,"token":2,"text":"merkte","ext":{"alternatives":[{"words":"bemerkte"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":24,"token":15,"text":"verlaufen","ext":{"alternatives":[{"words":"gelaufen"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":25,"token":10,"text":"Notebook","ext":{"alternatives":[{"words":"Laptop"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":26,"token":1,"text":"sah","ext":{"alternatives":[{"words":"schaute"},{"words":"blickte"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":27,"token":4,"text":"Satz","ext":{"alternatives":[{"words":"Spruch"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":28,"token":8,"text":"loslassen","ext":{"alternatives":[{"words":"aufgeben"}]}}
+{"story":"de-die-reise-nach-hamburg","sentence":28,"token":15,"text":"wirklich","ext":{"alternatives":[{"words":"tatsächlich"}]}}
 {"story":"de-gasp-0253-my-picture-book","sentence":0,"token":1,"text":"Mädchen","ext":{"alternatives":[{"words":"Mädel"}]}}
 {"story":"de-gasp-0253-my-picture-book","sentence":3,"token":0,"text":"Eine Katze","ext":{"alternatives":[{"words":"ein Kater"}]}}

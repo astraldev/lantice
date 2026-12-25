@@ -85,6 +85,30 @@ describe('sentence splitter', () => {
     ])
   })
 
+  it('leaves a closing German quote at the end of its sentence', () => {
+    const parts = splitPair(
+      'Ana asked, "Will you come with me?" Tom ran home fast.',
+      'Ana fragte: „Kommst du mit mir?“ Tom rannte schnell heim.',
+      'de',
+    )
+    expect(parts.map((part) => part.targetText)).toEqual([
+      'Ana fragte: „Kommst du mit mir?“',
+      'Tom rannte schnell heim.',
+    ])
+  })
+
+  it('leaves both marks of a nested quote at the end of their sentence', () => {
+    const parts = splitPair(
+      'Ana said, "He shouted, \'Stop!\'" Tom ran home fast.',
+      'Ana sagte: „Er rief: ‚Halt!‘“ Tom rannte schnell heim.',
+      'de',
+    )
+    expect(parts.map((part) => part.targetText)).toEqual([
+      'Ana sagte: „Er rief: ‚Halt!‘“',
+      'Tom rannte schnell heim.',
+    ])
+  })
+
   it('keeps a line whole when the two languages have different sentence counts', () => {
     const parts = splitPair(
       'The cat sleeps on the mat. The dog runs in the garden.',
