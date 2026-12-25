@@ -58,7 +58,7 @@ useCloseWatcher(isOpen)
         class="fixed inset-0 z-30 animate-appear bg-black/25 backdrop-blur data-[state=closed]:animate-disappear sm:hidden"
       />
       <DialogContent
-        class="fixed inset-y-2 right-2 z-40 flex w-80 max-w-[calc(100vw-4rem)] animate-slide-in flex-col overflow-y-auto panel px-2 pb-3 focus:outline-none data-[state=closed]:animate-slide-out sm:hidden"
+        class="fixed inset-y-2 right-4.5 z-40 flex w-80 max-w-[calc(100vw-4rem)] animate-slide-in flex-col overflow-y-auto panel px-4 pb-3 focus:outline-none data-[state=closed]:animate-slide-out sm:hidden standalone:inset-y-4"
       >
         <DialogTitle class="sr-only">Menu</DialogTitle>
         <DialogDescription class="sr-only">Site pages</DialogDescription>

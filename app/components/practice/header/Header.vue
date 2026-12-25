@@ -44,7 +44,7 @@ const ringLabel = computed(
 <template>
   <header class="sticky top-0 z-20 bg-(--surface-page)">
     <div
-      class="mx-auto flex w-full max-w-5xl items-center gap-2 px-5 pt-2 sm:gap-3 sm:px-8 sm:pt-3 standalone:pt-4"
+      class="mx-auto flex w-full max-w-5xl items-center gap-2 px-7.5 pt-2 sm:gap-3 sm:px-10.5 sm:pt-3 standalone:pt-4"
     >
       <UiButton
         data-action="leave-story"
@@ -105,7 +105,7 @@ const ringLabel = computed(
     </div>
     <h1
       data-view="page-title"
-      class="mx-auto w-full max-w-5xl px-5 pb-2 text-sm font-normal text-(--ink-secondary) sm:px-8 compact:sr-only"
+      class="mx-auto w-full max-w-5xl px-7.5 pb-2 text-sm font-normal text-(--ink-secondary) sm:px-10.5 compact:sr-only"
     >
       <bdi class="font-medium text-(--ink-primary)">{{ title }}</bdi>
       <span class="ml-2 whitespace-nowrap">{{ levelLabel }}</span>

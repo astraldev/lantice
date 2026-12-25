@@ -46,7 +46,7 @@ useEventListener(() => defaultWindow?.visualViewport, ['resize', 'scroll'], meas
     <slot name="header" />
     <main
       id="main-content"
-      class="mx-auto flex w-full max-w-5xl flex-1 flex-col px-5 py-8 sm:px-8 compact:min-h-0 compact:pt-4 compact:pb-3"
+      class="mx-auto flex w-full max-w-5xl flex-1 flex-col px-7.5 py-8 sm:px-10.5 compact:min-h-0 compact:pt-4 compact:pb-3"
     >
       <slot />
     </main>

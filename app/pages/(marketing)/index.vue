@@ -70,7 +70,7 @@ usePageSeo({
         </div>
       </div>
 
-      <div class="stage px-5 pt-4 pb-6 sm:px-8 sm:pb-8">
+      <div class="-mx-2.5 stage px-5 pt-4 pb-6 sm:mx-0 sm:px-8 sm:pb-8">
         <UiIllustration
           name="reading-side"
           alt="A person sitting on the ground reading a book beside a potted plant"

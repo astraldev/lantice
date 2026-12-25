@@ -25,7 +25,7 @@ const MENU_GROUPS: SiteLinkGroup[] = [
 
 <template>
   <header
-    class="mx-auto flex w-full max-w-5xl items-center gap-1 px-5 pt-4 sm:px-8 sm:pt-3 standalone:pt-6"
+    class="mx-auto flex w-full max-w-5xl items-center gap-1 px-7.5 pt-4 sm:px-10.5 sm:pt-3 standalone:pt-6"
   >
     <SiteLogo />
 
