@@ -11,7 +11,7 @@ import {
 } from 'reka-ui'
 import { shallowRef } from 'vue'
 
-import { useCloseWatcher } from '~/composables/useCloseWatcher'
+import { useCloseWatcher } from '~/composables/page/useCloseWatcher'
 
 export interface SiteLink {
   /** Visible link text. */
@@ -50,7 +50,7 @@ useCloseWatcher(isOpen)
         aria-label="Open menu"
         button-class="sm:hidden"
       >
-        <Icon name="lucide:panel-right" class="size-4.5" aria-hidden="true" />
+        <Icon name="lucide:panel-right" class="size-4.5" />
       </UiButton>
     </DialogTrigger>
     <DialogPortal>
@@ -69,7 +69,7 @@ useCloseWatcher(isOpen)
           </DialogClose>
           <DialogClose as-child>
             <UiButton data-action="close-menu" variant="icon" aria-label="Close menu">
-              <Icon name="lucide:panel-right" class="size-4.5" aria-hidden="true" />
+              <Icon name="lucide:panel-right" class="size-4.5" />
             </UiButton>
           </DialogClose>
         </div>
@@ -87,16 +87,16 @@ useCloseWatcher(isOpen)
                 :data-value="link.to"
                 :to="link.to"
                 exact-active-class="bg-(--accent-soft) text-(--accent)"
-                class="flex min-h-11 items-center gap-3 rounded-xl px-3 text-[0.9375rem]"
+                class="flex min-h-11 items-center gap-3 rounded-xl px-3 text-control"
               >
-                <Icon :name="link.icon" class="size-4 shrink-0" aria-hidden="true" />
+                <Icon :name="link.icon" class="size-4 shrink-0" />
                 <span>{{ link.label }}</span>
               </NuxtLink>
             </DialogClose>
           </section>
         </nav>
 
-        <SiteCredit class="mt-auto px-3 pt-6 pb-3 text-sm text-(--ink-secondary)" />
+        <SiteFooterCredit class="mt-auto px-3 pt-6 pb-3 text-sm text-(--ink-secondary)" />
       </DialogContent>
     </DialogPortal>
   </DialogRoot>

@@ -2,14 +2,14 @@
 import { useTemplateRef, watch } from 'vue'
 
 import { animate, stagger } from '#nanime/utils'
-import { useEffectsStore } from '~/stores/profile/effects'
+import { useSettingsStore } from '~/stores/profile/settings'
 
 const route = useRoute()
-const effects = useEffectsStore()
+const settings = useSettingsStore()
 const layerRef = useTemplateRef('layer')
 
 function wiggle() {
-  if (!layerRef.value || effects.isReduced) {
+  if (!layerRef.value || settings.isMotionReduced) {
     return
   }
   animate(layerRef.value.children, {

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { usePageSeo } from '~/composables/usePageSeo'
+import { usePageSeo } from '~/composables/page/usePageSeo'
 
 export interface LegalDocumentProps {
   /** File in `content/legal`, without its extension. */

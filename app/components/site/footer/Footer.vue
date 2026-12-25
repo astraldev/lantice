@@ -6,7 +6,7 @@
     <div
       class="mx-auto flex max-w-5xl flex-col gap-4 px-7.5 pt-7 pb-3 text-base text-(--ink-secondary) sm:flex-row sm:items-center sm:justify-between sm:px-8"
     >
-      <SiteCredit />
+      <SiteFooterCredit />
 
       <nav aria-label="Footer" class="flex flex-wrap items-center gap-6">
         <NuxtLink
@@ -32,12 +32,12 @@
           rel="noopener noreferrer"
           class="inline-flex min-h-11 items-center gap-1.5 hover:text-(--ink-primary)"
         >
-          <Icon name="lucide:github" class="size-4 shrink-0" aria-hidden="true" />
+          <Icon name="lucide:github" class="size-4 shrink-0" />
           <span>GitHub</span>
         </a>
       </nav>
     </div>
 
-    <SiteDitherBand />
+    <UiDither shape="wave" class="relative h-28 w-full dither-fade-mask sm:h-36" />
   </footer>
 </template>

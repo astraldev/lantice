@@ -1,7 +1,7 @@
 <template>
   <div>
     <div class="relative flex min-h-svh flex-col">
-      <SitePageAccents />
+      <SitePageDecoration />
       <SiteHeader />
       <main
         id="main-content"

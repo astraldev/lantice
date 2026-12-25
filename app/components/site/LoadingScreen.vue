@@ -14,7 +14,7 @@ onMounted(async () => {
   const animations = fill.value?.getAnimations() ?? []
   await Promise.allSettled([
     until(isPageReady).toBe(true),
-    ...animations.map(({ finished }) => finished),
+    ...animations.map((animation) => animation.finished),
   ])
   firstLoad.finish()
 })
@@ -40,7 +40,7 @@ onMounted(async () => {
 </template>
 
 <style scoped>
-/* Uncovers the page by itself when the scripts never start. */
+/* Removes the loading screen after a delay, in case the scripts never start. */
 .loading-screen:not(.animate-disappear) {
   animation: give-up 200ms 8s forwards !important;
 }
@@ -66,7 +66,7 @@ onMounted(async () => {
   mask: url('~/assets/icons/logo.svg') center / contain no-repeat;
 }
 
-/* Rises until the solid part under the wave covers the whole logo. */
+/* Rises until the filled part below the wave covers the whole logo. */
 .fill {
   display: block;
   height: 200%;
@@ -90,7 +90,7 @@ onMounted(async () => {
   overflow: hidden;
 }
 
-/* 24 drawings of a dithered wave, one under the other. */
+/* The image holds 24 frames of a dithered wave, one below the other. */
 .wave {
   display: block;
   height: 2400%;

@@ -7,6 +7,7 @@
   --color-white: #fff;
   --color-black: #000;
 
+  --text-control: 0.9375rem;
   --font-sans: 'Geom', system-ui, sans-serif;
   --animate-typo-shake: typo-shake 180ms ease-in-out;
   --animate-appear: appear 160ms ease-out;
@@ -99,7 +100,7 @@ body {
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
-/* A sheet above the page: a muted step up, with its controls one step up again. */
+/* Background of a dialog: one gray step above the page. Controls inside are one step above that. */
 @utility panel {
   --surface-subtle: light-dark(var(--gray-3), var(--gray-5));
   --border-subtle: light-dark(var(--gray-5), var(--gray-6));
@@ -116,7 +117,7 @@ body {
   }
 }
 
-/* A soft area behind a live demo. Controls inside step up one shade. */
+/* Background of a live demo. Controls inside are one gray step above it. */
 @utility stage {
   --surface-subtle: var(--gray-4);
   --border-subtle: var(--gray-6);
@@ -124,7 +125,7 @@ body {
   background-color: var(--gray-2);
 }
 
-/* A borderless block that can be pressed or stands apart from the page. */
+/* A block without a border that can be pressed, or that stands apart from the page. */
 @utility tile {
   border-radius: 1.5rem;
   background-color: var(--surface-subtle);
@@ -170,14 +171,14 @@ body {
   color: var(--ink-primary);
 }
 
-/* A small flat control that gives a little under the finger. Cards and wide rows change color instead. */
+/* A small flat control that shrinks slightly when pressed. Cards and wide rows change color instead. */
 @utility press {
   &:active:not(:disabled) {
     scale: 0.98;
   }
 }
 
-/* A phone with little height. An iPhone keyboard does not shorten the page, so it sets the attribute. */
+/* A phone with little height, such as with its keyboard open. An iPhone keyboard does not shorten the page, so `Screen.vue` sets the attribute. */
 @custom-variant compact {
   @media (width < 40rem) and (height < 40rem) {
     @slot;
@@ -186,6 +187,24 @@ body {
     &:where([data-keyboard-open], [data-keyboard-open] *) {
       @slot;
     }
+  }
+}
+
+/* The dark theme, picked by the person or by their system. */
+@custom-variant dark {
+  &:where(.dark, .dark *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not(.light), :root:not(.light) *) {
+      @slot;
+    }
+  }
+}
+
+@custom-variant standalone {
+  @media (display-mode: standalone) {
+    @slot;
   }
 }
 
@@ -201,7 +220,7 @@ body {
   }
 }
 
-/* The end of a filled bar breaks up into 2px blocks: solid, then half, then a quarter. */
+/* Dithers the end of a filled bar into 2px blocks: solid, then half, then a quarter. */
 @utility dither-end-mask {
   --half: conic-gradient(black 25%, transparent 0 50%, black 0 75%, transparent 0);
   --quarter: conic-gradient(black 25%, transparent 0);
@@ -215,30 +234,6 @@ body {
 
 @utility dither-fade-mask {
   mask-image: linear-gradient(to bottom, transparent 0%, black 55%, black 100%);
-}
-
-.theme-dark-only {
-  display: none;
-}
-
-:root.dark {
-  .theme-light-only {
-    display: none;
-  }
-  .theme-dark-only {
-    display: block;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not(.light) {
-    .theme-light-only {
-      display: none;
-    }
-    .theme-dark-only {
-      display: block;
-    }
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

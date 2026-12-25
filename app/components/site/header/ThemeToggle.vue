@@ -13,7 +13,7 @@ function toggle() {
     aria-label="Switch theme"
     @click="toggle"
   >
-    <Icon name="lucide:moon" class="theme-light-only size-4.5" aria-hidden="true" />
-    <Icon name="lucide:sun" class="theme-dark-only size-4.5" aria-hidden="true" />
+    <Icon name="lucide:moon" class="size-4.5 dark:hidden" />
+    <Icon name="lucide:sun" class="hidden size-4.5 dark:block" />
   </UiButton>
 </template>

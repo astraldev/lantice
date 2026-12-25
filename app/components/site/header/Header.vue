@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { SiteLink, SiteLinkGroup } from '~/components/site/MobileMenu.vue'
+import type { SiteLink, SiteLinkGroup } from '~/components/site/header/MobileMenu.vue'
 
 const LEGAL_LINKS: SiteLink[] = [
   { label: 'Privacy', to: '/privacy', icon: 'lucide:shield' },
@@ -24,7 +24,9 @@ const MENU_GROUPS: SiteLinkGroup[] = [
 </script>
 
 <template>
-  <header class="mx-auto flex w-full max-w-5xl items-center gap-1 px-5 pt-4 sm:px-8 sm:pt-3">
+  <header
+    class="mx-auto flex w-full max-w-5xl items-center gap-1 px-5 pt-4 sm:px-8 sm:pt-3 standalone:pt-6"
+  >
     <SiteLogo />
 
     <nav aria-label="Primary" class="ml-auto flex items-center max-sm:hidden">
@@ -40,7 +42,7 @@ const MENU_GROUPS: SiteLinkGroup[] = [
         {{ link.label }}
       </UiButton>
     </nav>
-    <SiteOfflineBadge class="px-2 max-sm:ml-auto" />
+    <SiteHeaderOfflineBadge class="px-2 max-sm:ml-auto" />
     <div class="-mr-2 flex pointer-coarse:-mr-3">
       <UiButton
         data-action="open-page"
@@ -50,10 +52,10 @@ const MENU_GROUPS: SiteLinkGroup[] = [
         :aria-label="SETTINGS_LINK.label"
         button-class="aria-[current=page]:text-(--accent) max-sm:hidden"
       >
-        <Icon :name="SETTINGS_LINK.icon" class="size-4.5" aria-hidden="true" />
+        <Icon :name="SETTINGS_LINK.icon" class="size-4.5" />
       </UiButton>
-      <SiteThemeToggle />
-      <SiteMobileMenu :groups="MENU_GROUPS" />
+      <SiteHeaderThemeToggle />
+      <SiteHeaderMobileMenu :groups="MENU_GROUPS" />
     </div>
   </header>
 </template>

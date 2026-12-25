@@ -4,15 +4,17 @@ import drawing from '~~/public/illustrations/reading-side.svg?raw'
 import logo from '~/assets/icons/logo.svg?raw'
 
 export interface PageImageProps {
+  /** Large line of the picture. @default 'Language practice' */
   title?: string
+  /** Line under it. @default '' */
   description?: string
 }
 
 const { title = 'Language practice', description = '' } = defineProps<PageImageProps>()
 
-// The red theme in `share-themes.ts`, as fixed colors.
-const RED = '#ce3126'
+// The colors of the red theme in `share-themes.ts`. CSS variables do not work in this picture.
 const CREAM = '#fcf8f1'
+const pageStyle = { backgroundColor: '#ce3126', color: CREAM, fontFamily: 'Geom' }
 const ART: Record<string, string> = { ink: '#24180c', paper: CREAM, accent: CREAM }
 
 const drawingUrl = toUrl(
@@ -20,7 +22,7 @@ const drawingUrl = toUrl(
 )
 const logoUrl = toUrl(logo.replace(/<style>.*<\/style>/, '').replaceAll('currentColor', CREAM))
 
-/** The picture is drawn outside a page, where a file or a CSS variable cannot be reached. */
+/** The picture is drawn without a browser, so an image has to be a data URL. */
 function toUrl(svg: string) {
   return `data:image/svg+xml,${encodeURIComponent(svg)}`
 }
@@ -29,7 +31,7 @@ function toUrl(svg: string) {
 <template>
   <div
     class="relative flex h-full w-full items-center justify-between p-18"
-    :style="{ backgroundColor: RED, color: CREAM, fontFamily: 'Geom' }"
+    :style="pageStyle"
   >
     <UiSquiggle :waves="4" class="absolute top-18 right-18 w-36 rotate-6" />
     <div class="flex h-full w-132 flex-col justify-between">

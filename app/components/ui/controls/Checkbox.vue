@@ -13,7 +13,6 @@ const model = defineModel<boolean>({ required: true })
       <Icon
         name="lucide:leaf"
         class="pointer-events-none relative size-3.5 scale-50 text-(--accent-ink) opacity-0 transition duration-200 ease-overshoot peer-checked:scale-100 peer-checked:opacity-100 motion-reduce:transition-none"
-        aria-hidden="true"
       />
     </span>
     <slot />

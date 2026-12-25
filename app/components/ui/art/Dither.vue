@@ -8,16 +8,16 @@ import {
 } from '@paper-design/shaders'
 import type { ShaderMountUniforms } from '@paper-design/shaders'
 import { useElementVisibility } from '@vueuse/core'
-import { computed, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, useTemplateRef, watch } from 'vue'
 
 import { createTimer } from '#nanime/utils'
-import { useEffectsStore } from '~/stores/profile/effects'
-import { readElementColors } from '~/utils/css-color'
+import { useSettingsStore } from '~/stores/profile/settings'
+import { readElementColors } from '~/utils/browser/css-color'
 
 const DITHER_CONFIG = {
   /** Animation speed when effects are on. */
   speed: 0.12,
-  /** The pattern moves slowly, and every frame makes the browser draw the page again. */
+  /** Every frame repaints the page, and the pattern moves slowly enough for 12 a second. */
   frameRate: 12,
 }
 /** Placement of each pattern inside its box. */
@@ -35,11 +35,11 @@ const props = defineProps<DitherProps>()
 
 const hostRef = useTemplateRef('host')
 const canvasBoxRef = useTemplateRef('canvasBox')
-const shaderMount = shallowRef<ShaderMount | null>(null)
-const timer = shallowRef<ReturnType<typeof createTimer> | null>(null)
-const effects = useEffectsStore()
+let shaderMount: ShaderMount | undefined
+let timer: ReturnType<typeof createTimer> | undefined
+const settings = useSettingsStore()
 const isVisible = useElementVisibility(hostRef)
-const isMoving = computed(() => isVisible.value && !effects.isReduced)
+const isMoving = computed(() => isVisible.value && !settings.isMotionReduced)
 
 function readColorUniforms(element: HTMLElement) {
   const { back, front } = readElementColors(element)
@@ -57,19 +57,22 @@ function createUniforms(element: HTMLElement): ShaderMountUniforms {
   }
 }
 
-/** Runs after the short color transition that every theme or accent change starts. */
+/**
+ * Read the colors of the theme. Called after a theme change, when its color transition has
+ * ended.
+ */
 function syncShaderColors() {
   const host = hostRef.value
   if (host) {
-    shaderMount.value?.setUniforms(readColorUniforms(host))
+    shaderMount?.setUniforms(readColorUniforms(host))
   }
 }
 
 watch(isMoving, (value) => {
   if (value) {
-    timer.value?.resume()
+    timer?.resume()
   } else {
-    timer.value?.pause()
+    timer?.pause()
   }
 })
 
@@ -90,8 +93,8 @@ onMounted(() => {
       0,
       1,
     )
-    shaderMount.value = mount
-    timer.value = createTimer({
+    shaderMount = mount
+    timer = createTimer({
       frameRate: DITHER_CONFIG.frameRate,
       autoplay: isMoving.value,
       onUpdate: ({ currentTime }) => {
@@ -99,13 +102,13 @@ onMounted(() => {
       },
     })
   } catch {
-    // Without WebGL the page has no pattern.
+    // Without WebGL, no pattern is drawn.
   }
 })
 
 onBeforeUnmount(() => {
-  timer.value?.revert()
-  shaderMount.value?.dispose()
+  timer?.revert()
+  shaderMount?.dispose()
 })
 </script>
 
@@ -116,7 +119,7 @@ onBeforeUnmount(() => {
     aria-hidden="true"
     @transitionend.self="syncShaderColors"
   >
-    <!-- Drawn at a third of its size, one pixel for each dot, then enlarged without blurring. -->
+    <!-- Drawn at a third of its size, one pixel per dot, and enlarged without smoothing. -->
     <div
       ref="canvasBox"
       class="size-1/3 origin-top-left scale-300 [image-rendering:pixelated]"

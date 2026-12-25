@@ -15,6 +15,7 @@ const commitLabel = commit ? ` (${commit.slice(0, 7)})` : ''
         name="lucide:heart"
         class="size-4 shrink-0 text-(--accent) transition-transform duration-200 group-hover:scale-110 [&_path]:transition-[fill] [&_path]:duration-200 group-hover:[&_path]:fill-current"
         aria-label="love"
+        :aria-hidden="false"
       />
       <span>by</span>
       <a

@@ -13,7 +13,10 @@ withDefaults(defineProps<PageHeaderProps>(), { lead: '' })
   <header class="flex flex-wrap items-start justify-between gap-x-6 gap-y-4">
     <div class="flex flex-col gap-1.5">
       <div class="flex flex-wrap items-center gap-x-4">
-        <h1 class="text-3xl leading-11 font-semibold tracking-tight text-balance sm:text-4xl">
+        <h1
+          data-view="page-title"
+          class="text-3xl leading-11 font-semibold tracking-tight text-balance sm:text-4xl"
+        >
           {{ title }}
         </h1>
         <SyncBadge />

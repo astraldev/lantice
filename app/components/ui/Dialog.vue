@@ -10,10 +10,11 @@ import {
   DialogTitle,
   DialogTrigger,
 } from 'reka-ui'
-import { computed, useTemplateRef } from 'vue'
+import { computed, onUnmounted, useId, useTemplateRef, watch } from 'vue'
 
-import { useAnimatedHeight } from '~/composables/useAnimatedHeight'
-import { useCloseWatcher } from '~/composables/useCloseWatcher'
+import { useAnimatedHeight } from '~/composables/page/useAnimatedHeight'
+import { useCloseWatcher } from '~/composables/page/useCloseWatcher'
+import { useDialogsStore } from '~/stores/dialogs'
 
 defineOptions({ inheritAttrs: false })
 
@@ -22,7 +23,7 @@ export interface DialogProps {
   title: string
   /** What the dialog is for. */
   description: string
-  /** Leave the description to screen readers. @default false */
+  /** Hides the description, except from screen readers. @default false */
   hidesDescription?: boolean
   /** Extra classes for the panel. @default '' */
   contentClass?: string
@@ -34,6 +35,9 @@ const props = withDefaults(defineProps<DialogProps>(), {
   hidesDescription: false,
   contentClass: '',
 })
+
+const id = useId()
+const dialogs = useDialogsStore()
 
 useAnimatedHeight(useTemplateRef('content'))
 useCloseWatcher(isOpen)
@@ -47,6 +51,20 @@ const panelClass = computed(() =>
 const descriptionClass = computed(() =>
   props.hidesDescription ? 'sr-only' : 'leading-relaxed text-(--ink-secondary)',
 )
+
+watch(
+  isOpen,
+  (opens) => {
+    if (!opens) {
+      dialogs.release(id)
+    } else if (!dialogs.request(id)) {
+      isOpen.value = false
+    }
+  },
+  { immediate: true },
+)
+
+onUnmounted(() => dialogs.release(id))
 </script>
 
 <template>
@@ -73,7 +91,7 @@ const descriptionClass = computed(() =>
               aria-label="Close"
               button-class="absolute top-5 right-4 sm:top-7 sm:right-6"
             >
-              <Icon name="lucide:x" class="size-5" aria-hidden="true" />
+              <Icon name="lucide:x" class="size-5" />
             </UiButton>
           </DialogClose>
         </div>

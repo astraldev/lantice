@@ -5,7 +5,7 @@ import { computed } from 'vue'
 const isMounted = useMounted()
 const isOnline = useOnline()
 
-// Every page is built as if online, so the badge waits until Vue has taken over.
+// Pages are built without the badge, so it can only appear after hydration.
 const isOffline = computed(() => isMounted.value && !isOnline.value)
 </script>
 
@@ -16,7 +16,7 @@ const isOffline = computed(() => isMounted.value && !isOnline.value)
       data-view="offline"
       class="flex animate-appear items-center gap-1.5 text-sm text-(--ink-secondary)"
     >
-      <Icon name="lucide:wifi-off" class="size-4" aria-hidden="true" />
+      <Icon name="lucide:wifi-off" class="size-4" />
       <span class="max-sm:sr-only">Offline</span>
     </span>
   </span>

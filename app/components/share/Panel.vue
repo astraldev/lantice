@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { shallowRef, useTemplateRef } from 'vue'
+import { computed, shallowRef, useTemplateRef } from 'vue'
 
 import type { ShareProgress } from '~/components/share/Card.vue'
 import { useShareImage } from '~/composables/useShareImage'
@@ -15,6 +15,7 @@ const { isReady, hasFailed, canShare, draw, share, save } = useShareImage(
   theme,
   'lantice-progress.png',
 )
+const saveVariant = computed(() => (canShare.value ? 'secondary' : 'primary'))
 </script>
 
 <template>
@@ -38,7 +39,7 @@ const { isReady, hasFailed, canShare, draw, share, save } = useShareImage(
       </UiButton>
       <UiButton
         data-action="save-picture"
-        :variant="canShare ? 'secondary' : 'primary'"
+        :variant="saveVariant"
         :disabled="!isReady"
         @click="save"
       >

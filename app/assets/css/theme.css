@@ -33,11 +33,11 @@
   );
   --ink-muted: light-dark(oklch(46% 0.022 var(--light-hue)), oklch(67% 0.008 var(--dark-hue)));
 
-  /* Actions, the current item, and words to look at. */
+  /* Actions, the current item and highlighted words. */
   --accent: light-dark(oklch(49% 0.18 var(--accent-hue)), oklch(74% 0.115 var(--accent-hue)));
-  /* Behind accent text. Stays gray on a dark page, where a tint turns brown. */
+  /* Background of accent text. Gray in the dark theme, where a tint looks brown. */
   --accent-soft: light-dark(oklch(95% 0.025 var(--accent-hue)), var(--gray-5));
-  /* The accent as a filled area, and the text on it. */
+  /* Filled areas in the accent color, and the text on them. */
   --accent-fill: light-dark(
     oklch(56% 0.195 var(--accent-hue)),
     oklch(55% 0.145 var(--accent-hue))
@@ -48,14 +48,14 @@
   );
   --accent-ink: oklch(98% 0.006 var(--accent-hue));
 
-  /* Right, done, and wrong keep their meaning in every theme. */
+  /* Colors for right, finished and wrong, which do not follow the accent. */
   --correct: light-dark(oklch(44% 0.12 145), oklch(79% 0.12 148));
   --correct-soft: light-dark(oklch(94% 0.05 145), oklch(27% 0.035 150));
   --error: light-dark(oklch(49% 0.19 25), oklch(73% 0.13 25));
 
   /*
-   * The drawings. On a light page the outline carries the picture.
-   * In the dark the parts are filled instead, and the outline sinks into the page.
+   * Colors of the drawings. The light theme draws dark outlines.
+   * The dark theme fills the parts instead, and the outline almost matches the page.
    */
   --art-ink: light-dark(var(--ink-primary), var(--gray-4));
   --art-skin: light-dark(transparent, oklch(56% 0.055 48));
@@ -66,10 +66,10 @@
   --art-pot: light-dark(transparent, oklch(50% 0.06 70));
   --art-accent: light-dark(var(--accent-fill), oklch(43% 0.11 var(--accent-hue)));
 
-  /* Faint circle behind an icon button under the pointer. */
+  /* Circle behind an icon button while the pointer is on it. */
   --hover-tint: light-dark(rgb(0 0 0 / 0.06), rgb(255 255 255 / 0.08));
 
-  /* Light on the top edge and shade under a raised control. */
+  /* Highlight on the top edge of a raised control, and the shade below it. */
   --raised-light: light-dark(rgb(255 255 255 / 0.24), rgb(255 255 255 / 0.05));
   --raised-shade: light-dark(rgb(0 0 0 / 0.08), rgb(0 0 0 / 0.28));
   --raised-drop: light-dark(rgb(0 0 0 / 0.12), rgb(0 0 0 / 0.35));

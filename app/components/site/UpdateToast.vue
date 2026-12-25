@@ -19,7 +19,7 @@ const { hasUpdate, update, postponeUpdate } = useAppVersion()
         aria-label="Not now"
         @click="postponeUpdate"
       >
-        <Icon name="lucide:x" class="size-5" aria-hidden="true" />
+        <Icon name="lucide:x" class="size-5" />
       </UiButton>
     </div>
   </div>

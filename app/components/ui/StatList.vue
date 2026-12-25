@@ -1,29 +1,30 @@
 <script setup lang="ts">
 import NumberFlow from '@number-flow/vue'
-import { computed, onMounted, shallowRef } from 'vue'
+import { useMounted } from '@vueuse/core'
+import { computed } from 'vue'
 
-import { useEffectsStore } from '~/stores/profile/effects'
+import { useSettingsStore } from '~/stores/profile/settings'
 
 export interface Stat {
   /** Stable name of the measure. */
   id: string
   /** What the numbers measure. */
   label: string
-  /** Numbers in reading order, each with the unit written after it. */
+  /** Numbers with the unit after each, such as `2 h` and `5 min`. */
   parts: { value: number; suffix: string }[]
 }
 
 export interface StatListProps {
   /** Measures in reading order. */
   stats: Stat[]
-  /** The digits stay at zero until this is true, then roll to their values. */
+  /** The numbers show zero until this is true, and then roll to their values. */
   isReady: boolean
 }
 
 const props = defineProps<StatListProps>()
 
-const effects = useEffectsStore()
-const isMounted = shallowRef(false)
+const settings = useSettingsStore()
+const isMounted = useMounted()
 
 const shownStats = computed(() => {
   const isRolling = isMounted.value && props.isReady
@@ -31,10 +32,6 @@ const shownStats = computed(() => {
     ...stat,
     parts: stat.parts.map((part) => ({ ...part, value: isRolling ? part.value : 0 })),
   }))
-})
-
-onMounted(() => {
-  isMounted.value = true
 })
 </script>
 
@@ -54,7 +51,7 @@ onMounted(() => {
           :key="part.suffix"
           :value="part.value"
           :data-amount="part.value"
-          :animated="!effects.isReduced"
+          :animated="!settings.isMotionReduced"
           :suffix="part.suffix"
           locales="en-GB"
         />

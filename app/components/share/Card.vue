@@ -1,17 +1,17 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
-import type { IllustrationProps } from '~/components/ui/Illustration.vue'
+import type { IllustrationProps } from '~/components/ui/art/Illustration.vue'
 import type { Stat } from '~/components/ui/StatList.vue'
 import { createShareThemeStyle } from '~/utils/share-themes'
 import type { ShareTheme } from '~/utils/share-themes'
 
 export interface ShareProgress {
-  /** Story title, or what the numbers are about. */
+  /** Heading of the card, such as the title of the story. */
   title: string
   /** ISO 639-1 language code of the title. */
   language: string
-  /** Line under the title, in the words of the person who shares it. */
+  /** Line under the title, written in the first person. */
   meta: string
   /** Measures in reading order. */
   stats: Stat[]
@@ -28,16 +28,13 @@ const props = defineProps<ShareCardProps>()
 
 const themeStyle = computed(() => createShareThemeStyle(props.theme))
 
-// A zero says nothing good, so it is left out.
 const shownStats = computed(() =>
-  props.stats
-    .filter((stat) => stat.parts.some((part) => part.value > 0))
-    .map((stat) => ({
-      ...stat,
-      amount: stat.parts
-        .map((part) => `${part.value.toLocaleString('en-GB')}${part.suffix}`)
-        .join(' '),
-    })),
+  props.stats.map((stat) => ({
+    ...stat,
+    amount: stat.parts
+      .map((part) => `${part.value.toLocaleString('en-GB')}${part.suffix}`)
+      .join(' '),
+  })),
 )
 </script>
 
@@ -48,7 +45,7 @@ const shownStats = computed(() =>
       class="card relative flex aspect-4/5 flex-col justify-between overflow-hidden p-[1.2em]"
     >
       <p class="flex items-center gap-[0.4em] text-[0.8em] font-semibold tracking-tight">
-        <Icon name="brand:logo" class="size-[1.4em] shrink-0" aria-hidden="true" />
+        <Icon name="brand:logo" class="size-[1.4em] shrink-0" />
         Lantice
       </p>
 
@@ -60,7 +57,6 @@ const shownStats = computed(() =>
         v-if="theme.icon"
         :name="theme.icon"
         class="absolute top-[24%] left-[9%] size-[1.6em] -rotate-12 text-(--share-accent)"
-        aria-hidden="true"
       />
 
       <UiIllustration :name="illustration" alt="" figure-class="w-[60%]" />
@@ -93,7 +89,7 @@ const shownStats = computed(() =>
 </template>
 
 <style scoped>
-/* Sizes follow the width of the card, so the picture is the same on every screen. */
+/* Sizes are relative to the card width, so the picture looks the same from every screen. */
 .card {
   font-size: calc(100cqw / 18);
 }

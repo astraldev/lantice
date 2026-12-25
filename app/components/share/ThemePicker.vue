@@ -8,7 +8,7 @@ const theme = defineModel<ShareTheme>({ required: true })
 
 const groupName = useId()
 
-const options = SHARE_THEMES.map((item: ShareTheme) => ({
+const options = SHARE_THEMES.map((item) => ({
   item,
   style: createShareThemeStyle(item),
 }))
@@ -36,12 +36,7 @@ const options = SHARE_THEMES.map((item: ShareTheme) => ({
         :style="style"
         class="flex size-9 items-center justify-center rounded-full inset-ring inset-ring-(--border-subtle) outline-offset-2 outline-(--accent) transition-[outline] peer-checked:outline-2 peer-focus-visible:outline-3"
       >
-        <Icon
-          v-if="item.icon"
-          :name="item.icon"
-          class="size-4 text-(--share-accent)"
-          aria-hidden="true"
-        />
+        <Icon v-if="item.icon" :name="item.icon" class="size-4 text-(--share-accent)" />
       </span>
     </label>
   </fieldset>
