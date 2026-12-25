@@ -12,7 +12,7 @@ test('an unfinished story can be continued from the profile', async ({ app }) =>
   await app.action('leave-story').click()
   await app.action('open-page', '/profile').click()
   await expect(app.action('open-recent-story', story.id)).toBeVisible()
-  await app.action('continue-reading').click()
+  await app.action('continue-practice').click()
 
   await expect(app.view('sentence-position')).toContainText('2 /')
 })
@@ -26,7 +26,7 @@ test('continuing after a change of level does not go back to the old one', async
   const [harderStory] = await app.listStories('fr', 'A1')
 
   await app.open('/profile')
-  await app.action('continue-reading').click()
+  await app.action('continue-practice').click()
 
   await expect(app.action('pick-story', harderStory?.id)).toBeVisible()
 })

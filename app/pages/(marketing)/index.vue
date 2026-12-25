@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
 
+import { useContinuePractice } from '~/composables/useContinuePractice'
 import { usePageSeo } from '~/composables/usePageSeo'
 
 const LANGUAGE_NAMES = new Intl.ListFormat('en-GB', { type: 'disjunction' }).format(
@@ -28,6 +30,18 @@ const FEATURES = [
   },
 ]
 
+const continuePractice = useContinuePractice()
+/** Someone who has practiced before goes back to their stories instead of the first steps. */
+const startButton = computed(() =>
+  continuePractice.hasPracticed.value
+    ? {
+        action: 'continue-practice',
+        to: continuePractice.path.value,
+        label: continuePractice.label.value,
+      }
+    : { action: 'get-started', to: '/onboarding', label: 'Get started' },
+)
+
 useHead({ titleTemplate: '%s' })
 usePageSeo({
   title: 'Lantice: language practice',
@@ -53,9 +67,9 @@ usePageSeo({
           <b>to or from English</b>.
         </p>
         <div class="flex flex-wrap items-center gap-2">
-          <UiButton data-action="get-started" variant="primary" to="/onboarding"
-            >Get started</UiButton
-          >
+          <UiButton :data-action="startButton.action" variant="primary" :to="startButton.to">{{
+            startButton.label
+          }}</UiButton>
           <CourseLanguagePicker />
         </div>
       </div>

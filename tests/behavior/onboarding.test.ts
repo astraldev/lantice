@@ -86,3 +86,15 @@ test('preferences checked before the first story apply to it', async ({ app }) =
   await expect(app.action('insert-accent', 'é')).toBeVisible()
   await expect(app.view('word-length')).toHaveCount(0)
 })
+
+test('someone who gave their details before starts at the language', async ({ app }) => {
+  await app.open('/settings')
+  await app.action('type-name').fill('Ada')
+  await app.action('save-details').click()
+  await expect(app.action('save-details')).toBeDisabled()
+
+  await app.open('/onboarding')
+
+  await expect(app.action('pick-language').first()).toBeVisible()
+  await expect(app.view('step-position')).toHaveText('Step 2 of 4')
+})

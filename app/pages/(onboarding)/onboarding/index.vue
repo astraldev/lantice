@@ -38,8 +38,10 @@ const isSaving = shallowRef(false)
 const formRef = useTemplateRef('form')
 const leaving = shallowRef<ReturnType<typeof fadeOut>>()
 
+const requestedStep = computed(() => Number(readQuery('step')))
+/** Someone who told us about themselves before starts at the language. */
 const stepIndex = computed(() => {
-  const requested = Number(readQuery('step')) || 1
+  const requested = requestedStep.value || (accountStore.hasSavedDetails ? 2 : 1)
   return Math.min(Math.max(requested, 1), STEPS.length) - 1
 })
 const step = computed(() => STEPS[stepIndex.value] ?? 'details')
@@ -54,12 +56,12 @@ const stepClass = computed(() =>
 )
 // The address says which step is open, and the static page is built without it.
 const formClass = computed(() => [
-  !isStepKnown.value && 'invisible',
+  (!isStepKnown.value || (!requestedStep.value && !accountStore.isHydrated)) && 'invisible',
   leaving.value && 'pointer-events-none',
 ])
 
 const hasAccents = computed(() => courseStore.language.accents.length > 0)
-const continueLabel = computed(() => (isLastStep.value ? 'Start reading' : 'Continue'))
+const continueLabel = computed(() => (isLastStep.value ? 'Start practicing' : 'Continue'))
 
 async function goToStep(index: number) {
   const form = formRef.value

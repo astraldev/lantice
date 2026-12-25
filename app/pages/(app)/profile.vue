@@ -2,6 +2,7 @@
 import { storeToRefs } from 'pinia'
 import { computed, shallowRef } from 'vue'
 
+import { useContinuePractice } from '~/composables/useContinuePractice'
 import { usePageSeo } from '~/composables/usePageSeo'
 import { useCourseStore } from '~/stores/practice/course'
 import { usePracticeHistoryStore } from '~/stores/practice/practice-history'
@@ -17,6 +18,7 @@ const STORY_PREVIEW_COUNT = 6
 const courseStore = useCourseStore()
 const historyStore = usePracticeHistoryStore()
 const wordsStore = useSkippedWordsStore()
+const continuePractice = useContinuePractice()
 
 const { sessions, finishedKeys } = storeToRefs(historyStore)
 const { words } = storeToRefs(wordsStore)
@@ -51,20 +53,6 @@ const shareMeta = computed(() => {
   return `I practice ${new Intl.ListFormat('en-GB').format(names)}`
 })
 
-const continuePath = computed(() => {
-  const { language, level, direction } = courseStore.course
-  const latest = sessions.value.find(
-    (item) =>
-      item.language === language &&
-      item.level === level &&
-      (item.direction ?? 'from-english') === direction,
-  )
-  if (!latest || latest.completed) {
-    return '/practice'
-  }
-  return formatPracticePath(latest)
-})
-
 const visibleWords = computed(() =>
   showsAllWords.value ? words.value : words.value.slice(0, WORD_PREVIEW_COUNT),
 )
@@ -92,8 +80,11 @@ usePageSeo({
           illustration="reading-side"
         />
       </div>
-      <UiButton data-action="continue-reading" variant="primary" :to="continuePath"
-        >Continue reading</UiButton
+      <UiButton
+        data-action="continue-practice"
+        variant="primary"
+        :to="continuePractice.path.value"
+        >{{ continuePractice.label.value }}</UiButton
       >
     </SitePageHeader>
 
