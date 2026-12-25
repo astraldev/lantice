@@ -7,7 +7,7 @@ import { computed, shallowRef } from 'vue'
 import type { Stat } from '~/components/ui/StatList.vue'
 import { usePageSeo } from '~/composables/page/usePageSeo'
 import { calculateAccuracyPercent } from '~/practice/core/measures'
-import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useWordsStore } from '~/practice/stores/records/words'
 import { useContinuePractice } from '~/practice/useContinuePractice'
 import { useSettingsStore } from '~/stores/profile/settings'
@@ -25,7 +25,9 @@ const showsAllWords = shallowRef(false)
 
 const isReady = computed(() => historyStore.isReady && wordsStore.isReady)
 
-const recentSessions = computed(() => sessions.value.slice(0, 6))
+const recentSessions = computed(() =>
+  sessions.value.filter((item) => item.completed || hasPlace(item)).slice(0, 6),
+)
 
 /**
  * Split the total practice time into hours and minutes. Leaves out hours when there are none.

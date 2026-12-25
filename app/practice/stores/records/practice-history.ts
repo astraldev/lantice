@@ -13,6 +13,13 @@ import { formatProgressKey } from '~/utils/storage/profile/record-keys'
 /** Progress to save. The store adds the rest of the record. */
 type SessionDraft = Omit<PracticeSessionRecord, 'id' | 'accountId' | 'finishedOnce'>
 
+/** True for an unfinished story with a place to go on from. One that was started over has none. */
+export function hasPlace(
+  session: PracticeSessionRecord | undefined,
+): session is PracticeSessionRecord {
+  return Boolean(session && !session.completed && (session.sentenceIndex || session.wordIndex))
+}
+
 /** The saved progress of every story. */
 export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
   const accountStore = useAccountStore()

@@ -2,7 +2,7 @@ import { shallowRef, watch } from 'vue'
 
 import type { PlayableStory } from '#shared/types/corpus'
 import type { PracticeExtension } from '~/practice/extensions/practice-extension'
-import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useTypingStore } from '~/practice/stores/typing'
 
 /** Save the place in the open story. */
@@ -40,8 +40,16 @@ export function createProgressExtension(): PracticeExtension {
       () => typing.isHeld,
     ],
     (progress) => {
-      if (isOpen.value && typing.story && progress.some(Boolean)) {
-        void saveStory(typing.story)
+      const story = typing.story
+      if (!isOpen.value || !story) {
+        return
+      }
+      // A story that is only opened is not saved. One that is started over replaces its old place.
+      const replacesPlace = hasPlace(
+        historyStore.findSession({ storyId: story.id, direction: story.direction }),
+      )
+      if (progress.some(Boolean) || replacesPlace) {
+        void saveStory(story)
       }
     },
   )

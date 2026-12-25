@@ -1,7 +1,7 @@
 import { computed } from 'vue'
 
 import { formatPracticePath } from '~/practice/route'
-import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useSettingsStore } from '~/stores/profile/settings'
 
 /**
@@ -20,7 +20,7 @@ export function useContinuePractice() {
         item.level === level &&
         (item.direction ?? 'from-english') === direction,
     )
-    return latest && !latest.completed ? latest : undefined
+    return hasPlace(latest) ? latest : undefined
   })
 
   const path = computed(() =>

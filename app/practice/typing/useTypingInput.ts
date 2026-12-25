@@ -58,10 +58,31 @@ export function useTypingInput(options: TypingInputOptions) {
     for (let count = shared; count < taken.length; count += 1) {
       options.onErase()
     }
-    for (const char of typed.slice(shared)) {
-      options.onType(char)
-    }
+    typeText(typed.slice(shared))
     syncField()
+  }
+
+  function typeText(text: string) {
+    const before = options.readText()
+    let isWordFinished = false
+    for (const [position, char] of [...text].entries()) {
+      // A keyboard may send letters after the word it suggests. They are not for the next word.
+      if (isWordFinished && char !== ' ' && options.takesComposed()) {
+        continue
+      }
+      options.onType(char)
+      const shown = options.readText()
+      isWordFinished = char !== ' ' && shown === ''
+
+      // A wrong letter blocks typing, so a suggestion after it replaces the whole word.
+      if (position === 0 && text.length > 1 && before && shown === before) {
+        for (const _ of before) {
+          options.onErase()
+        }
+        typeText(text)
+        return
+      }
+    }
   }
 
   function onCompositionStart() {
