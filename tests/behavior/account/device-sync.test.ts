@@ -1,7 +1,8 @@
 import type { Browser } from '@playwright/test'
 
-import { App, listWords } from '../support/app'
-import { expect, test } from '../support/behavior-test'
+import { App } from '#tests/support/browser/app.ts'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
+import { listWords } from '#tests/support/browser/story-words.ts'
 
 /** Peers can take a few seconds to find each other. */
 const CONNECT = { timeout: 30_000 }
@@ -149,4 +150,20 @@ test('a file that is not a backup is refused', async ({ app }) => {
   await restore(app, 'package.json')
 
   await expect(app.action('retry-sync')).toBeVisible()
+})
+
+test('opening the link of a scanned code connects without typing it', async ({
+  app: laptop,
+  browser,
+}) => {
+  const phone = await createDevice(browser)
+  await laptop.open('/settings')
+  await laptop.action('open-sync').click()
+  await laptop.action('send-progress').click()
+  const code = (await laptop.view('pairing-code').textContent()) ?? ''
+
+  await phone.open(`/settings#sync=${code.replace(/\s/g, '')}`)
+
+  await laptop.action('confirm-send').click(CONNECT)
+  await expect(phone.action('finish-sync')).toBeVisible(CONNECT)
 })

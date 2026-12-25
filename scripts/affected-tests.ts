@@ -1,6 +1,9 @@
 import { execFileSync } from 'node:child_process'
 
-/** Tests in `tests/behavior` to run when a path changes. `site` opens every page, so it always runs. */
+/**
+ * Tests in `tests/behavior` to run when a path changes. `site` opens every page, so it always
+ * runs.
+ */
 const TESTS_BY_PATH: Record<string, string[]> = {
   'app/app.config.ts': ['offline', 'practice'],
   'app/assets/css/': ['onboarding', 'practice'],
@@ -12,19 +15,18 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/components/profile/': ['onboarding', 'practice', 'profile', 'settings'],
   'app/components/share/': ['practice', 'profile', 'share'],
   'app/components/sync/': ['device-sync', 'settings'],
-  'app/components/ui/ChoiceCard.vue': ['onboarding', 'practice'],
-  'app/components/ui/Dither.vue': ['onboarding', 'settings'],
+  'app/components/ui/controls/ChoiceCard.vue': ['onboarding', 'practice'],
+  'app/components/ui/art/Dither.vue': ['onboarding', 'settings'],
   'app/components/ui/KeyHint.vue': ['practice'],
 
-  'app/composables/useConfetti.ts': ['practice', 'settings'],
-  'app/composables/useCorpus.ts': ['dictionary', 'offline', 'onboarding', 'practice'],
-  'app/composables/usePracticeRun.ts': ['offline', 'practice'],
-  'app/composables/useSessionTimer.ts': ['practice'],
-  'app/composables/useTileMotion.ts': ['practice'],
-  'app/composables/useTranslationSession.ts': ['offline', 'practice'],
-  'app/composables/useTypingInput.ts': ['practice'],
-  'app/composables/useTypingRoom.ts': ['practice'],
-  'app/composables/useWordWindow.ts': ['practice'],
+  'app/composables/useBrowserData.ts': ['dictionary', 'offline', 'onboarding', 'practice'],
+  'app/composables/page/useConfetti.ts': ['practice', 'settings'],
+  'app/composables/corpus/useCorpusLevel.ts': ['offline', 'onboarding', 'practice'],
+  'app/composables/corpus/useCorpusManifest.ts': ['onboarding', 'site'],
+  'app/composables/corpus/useStory.ts': ['offline', 'practice'],
+  'app/composables/corpus/useWordBrowser.ts': ['dictionary'],
+
+  'app/middleware/page-transition.global.ts': ['site'],
 
   'app/pages/(app)/dictionary.vue': ['dictionary'],
   'app/pages/(app)/practice/': ['offline', 'practice'],
@@ -33,12 +35,17 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/pages/(legal)/': ['site'],
   'app/pages/(marketing)/': ['site'],
   'app/pages/(onboarding)/': ['onboarding'],
-  'app/plugins/page-transition.client.ts': ['site'],
 
-  'app/utils/page-motion.ts': ['onboarding'],
-  'app/utils/practice/answer-route.ts': ['practice'],
-  'app/utils/practice/metrics.ts': ['practice', 'profile'],
-  'app/utils/practice/word-window.ts': ['practice'],
+  'app/practice/core/': ['offline', 'practice'],
+  'app/practice/extensions/': ['offline', 'practice', 'profile'],
+  'app/practice/extensions/records/demo-progress.ts': ['settings', 'site'],
+  'app/practice/stores/demo.ts': ['settings', 'site'],
+  'app/practice/stores/session/': ['offline', 'practice'],
+  'app/practice/stores/typing.ts': ['offline', 'practice', 'site'],
+  'app/practice/typing/': ['offline', 'practice'],
+  'app/practice/useContinuePractice.ts': ['profile', 'share', 'site'],
+
+  'app/utils/page-motion.ts': ['onboarding', 'site'],
   'app/utils/share-themes.ts': ['share'],
   'app/utils/sync/': ['device-sync'],
 
@@ -61,8 +68,8 @@ const IGNORED_PATHS = [
   'lefthook.yml',
   'package.json',
   'scripts/',
+  'todo.md',
   'tests/integration/',
-  'tests/unit/',
   'unlighthouse.config.ts',
 ]
 
@@ -75,7 +82,7 @@ function listChangedFiles(since: string): string[] {
 
 /** Names of the tests that cover a file. Empty when nothing is known about it. */
 function findTests(file: string): string[] {
-  const [, changedTest] = /^tests\/behavior\/(.+)\.test\.ts$/.exec(file) ?? []
+  const [, changedTest] = /^tests\/behavior\/(?:.+\/)?([^/]+)\.test\.ts$/.exec(file) ?? []
   if (changedTest) {
     return [changedTest]
   }
@@ -84,13 +91,14 @@ function findTests(file: string): string[] {
     .flatMap(([, tests]) => tests)
 }
 
-// Prints the behavior tests to run for the changes since a commit. Playwright runs them all when
-// this prints nothing, which it does without a commit or when it knows nothing about a changed file.
+// Prints the behavior tests to run for the changes since a commit. Playwright runs them all
+// when this prints nothing, which it does without a commit or when it knows nothing about a
+// changed file.
 const [since] = process.argv.slice(2)
 const testsByFile = since ? listChangedFiles(since).map(findTests) : []
 const isKnown = Boolean(since) && testsByFile.every((tests) => tests.length > 0)
 
 if (isKnown) {
   const names = new Set(['site', ...testsByFile.flat()])
-  process.stdout.write([...names].map((name) => `tests/behavior/${name}.test.ts`).join(' '))
+  process.stdout.write([...names].map((name) => `/${name}.test.ts`).join(' '))
 }

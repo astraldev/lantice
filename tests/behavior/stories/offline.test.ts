@@ -1,6 +1,6 @@
-import { listAllWords } from '../support/app'
-import type { App } from '../support/app'
-import { expect, test } from '../support/behavior-test'
+import type { App } from '#tests/support/browser/app.ts'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
+import { listAllWords } from '#tests/support/browser/story-words.ts'
 
 const STORIES_IN_A_ROW = 6
 
@@ -14,7 +14,10 @@ test.beforeEach(async ({ request }) => {
   test.skip(!isBuilt, 'Only a build works offline')
 })
 
-/** Wait until the last story of the default level is on the device, since they are saved in order. */
+/**
+ * Wait until the last story of the default level is on the device, since they are saved in
+ * order.
+ */
 async function waitUntilSaved(app: App) {
   const stories = await app.listStories('fr', 'A1')
   const path = `/corpus/fr/a1/${stories.at(-1)?.id}.json`
@@ -47,7 +50,8 @@ test('stories that were never opened can be finished in a row without a connecti
     }
   }
 
-  await app.open('/profile')
+  // Leaves like a person does. A reload this soon would stop the last save.
+  await app.action('open-page', '/profile').first().click()
   await expect.poll(() => app.readStat('stories-finished')).toEqual([STORIES_IN_A_ROW])
   await context.setOffline(false)
   await app.open('/profile')
@@ -63,7 +67,7 @@ test('every page opens without a connection and says so', async ({ app, context 
 
   for (const path of ['/', '/practice', '/languages', '/dictionary', '/profile', '/terms']) {
     await app.open(path)
-    await expect(app.page.locator('h1').first(), path).toBeVisible()
+    await expect(app.view('page-title').first(), path).toBeVisible()
     await expect(app.view('offline'), path).toBeVisible()
   }
 

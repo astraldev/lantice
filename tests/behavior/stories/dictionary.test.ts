@@ -1,4 +1,4 @@
-import { expect, test } from '../support/behavior-test'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
 
 test.beforeEach(async ({ page }) => {
   // The meanings come from an outside service.

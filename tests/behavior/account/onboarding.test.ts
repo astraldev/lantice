@@ -1,4 +1,4 @@
-import { expect, test } from '../support/behavior-test'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
 
 test('a new person gets from the home page into a story in the language they picked', async ({
   app,
@@ -80,9 +80,23 @@ test('preferences checked before the first story apply to it', async ({ app }) =
   await app.action('continue').click()
   await app.action('check-exact-accents').click()
   await app.action('check-word-lengths').click()
+  await app.action('check-timer').click()
 
   await app.action('continue').click()
 
   await expect(app.action('insert-accent', 'é')).toBeVisible()
   await expect(app.view('word-length')).toHaveCount(0)
+  await expect(app.view('timer')).toHaveCount(0)
+})
+
+test('someone who gave their details before starts at the language', async ({ app }) => {
+  await app.open('/settings')
+  await app.action('type-name').fill('Ada')
+  await app.action('save-details').click()
+  await expect(app.action('save-details')).toBeDisabled()
+
+  await app.open('/onboarding')
+
+  await expect(app.action('pick-language').first()).toBeVisible()
+  await expect(app.view('step-position')).toHaveAttribute('data-value', '2')
 })

@@ -1,7 +1,6 @@
-import { DEMO_PHRASES } from '~~/shared/data/demo-phrases'
-
-import { listAllWords } from '../support/app'
-import { expect, test } from '../support/behavior-test'
+import { DEMO_PHRASES } from '#shared/data/demo-phrases'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
+import { listAllWords } from '#tests/support/browser/story-words.ts'
 
 test('hiding word lengths removes them from stories', async ({ app }) => {
   await app.startStory('fr', 'A0')
@@ -40,7 +39,7 @@ test('keeping the profile leaves everything as it was', async ({ app }) => {
   await expect(app.action('save-details')).toBeDisabled()
 
   await app.action('delete-profile').click()
-  await app.action('keep-profile').click()
+  await app.action('keep').click()
   await app.page.reload()
 
   await expect(app.action('type-name')).toHaveValue('Ada')
@@ -55,7 +54,7 @@ test('deleting the profile removes the name and the progress', async ({ app }) =
   await expect(app.action('save-details')).toBeDisabled()
 
   await app.action('delete-profile').click()
-  await app.action('confirm-delete').click()
+  await app.action('confirm').click()
   await app.page.waitForURL('/')
 
   await app.open('/settings')
@@ -74,9 +73,13 @@ test('resetting the progress keeps the name', async ({ app }) => {
   await expect(app.action('save-details')).toBeDisabled()
 
   await app.action('reset-progress').click()
-  await app.action('confirm-reset').click()
-  await app.page.reload()
+  await app.action('confirm').click()
 
+  // Leaves like a person does. A reload this soon would stop the reset.
+  await app.action('open-page', '/profile').first().click()
+  await expect(app.view('stat', 'stories-finished')).toBeVisible()
+  await expect(app.action('open-recent-story')).toHaveCount(0)
+  await app.open('/settings')
   await expect(app.action('type-name')).toHaveValue('Ada')
   await app.open('/profile')
   await expect(app.view('stat', 'stories-finished')).toBeVisible()
@@ -84,7 +87,7 @@ test('resetting the progress keeps the name', async ({ app }) => {
 })
 
 test('turning effects off stops the confetti, also after a reload', async ({ app }) => {
-  const [first, second] = DEMO_PHRASES
+  const [first, second, third] = DEMO_PHRASES
   const confetti = app.page.locator('body > canvas')
   await app.open('/')
   await app.action('choose-language').selectOption('es')
@@ -98,8 +101,8 @@ test('turning effects off stops the confetti, also after a reload', async ({ app
     () => true,
     () => false,
   )
-  await app.type(first?.translations.es ?? '')
-  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+  await app.type(second?.translations.es ?? '')
+  await expect(app.view('demo-phrase')).toContainText(third?.sourceText ?? '')
 
   expect(await wasThrown).toBe(false)
   await expect(app.page.locator('html')).toHaveClass(/no-effects/)
@@ -117,4 +120,16 @@ test('the theme stays the way it was switched', async ({ app }) => {
   await app.page.reload()
 
   await expect(app.page.locator('html')).toHaveClass(/dark/)
+})
+
+test('turning the timer off takes the clock out of stories', async ({ app }) => {
+  await app.startStory('fr', 'A0')
+  await expect(app.view('timer')).toBeVisible()
+
+  await app.open('/settings')
+  await app.action('switch-timer').click()
+  await expect(app.action('switch-timer')).toHaveAttribute('data-state', 'unchecked')
+  await app.startStory('fr', 'A0')
+
+  await expect(app.view('timer')).toHaveCount(0)
 })

@@ -2,8 +2,8 @@ import { readFile } from 'node:fs/promises'
 
 import type { Download } from '@playwright/test'
 
-import { listAllWords } from '../support/app'
-import { expect, test } from '../support/behavior-test'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
+import { listAllWords } from '#tests/support/browser/story-words.ts'
 
 /** Width and height, which a PNG states at a fixed place near its start. */
 async function readImageSize(download: Download) {
@@ -40,7 +40,7 @@ test('the picture is saved in the theme that was picked', async ({ app }) => {
 
 test('the profile shares overall progress once a story is finished', async ({ app }) => {
   await app.open('/profile')
-  await expect(app.action('continue-reading')).toBeVisible()
+  await expect(app.action('continue-practice')).toBeVisible()
   await expect(app.action('open-share')).toHaveCount(0)
   const story = await app.startStory('fr', 'A0')
   await app.typeWords(listAllWords(story))

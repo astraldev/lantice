@@ -1,18 +1,11 @@
 import { expect } from '@playwright/test'
 import type { Locator, Page } from '@playwright/test'
-import type { CefrLevel, LanguageCode, Story, StoryListItem } from '~~/shared/types/corpus'
 
-/** Words to type in one sentence. */
-export function listWords(story: Story, sentenceIndex: number): string[] {
-  return story.sentences[sentenceIndex]?.tokens.map((token) => token.text) ?? []
-}
+import type { CefrLevel, LanguageCode, Story, StoryListItem } from '#shared/types/corpus'
 
-/** Words to type in the whole story. */
-export function listAllWords(story: Story): string[] {
-  return story.sentences.flatMap((_, index) => listWords(story, index))
-}
-
-/** Drives the app through its `data-action` and `data-view` tags, never its looks or wording. */
+/**
+ * Drives the app through its `data-action` and `data-view` tags, never its looks or wording.
+ */
 export class App {
   readonly page: Page
 
@@ -101,7 +94,9 @@ export class App {
     }
   }
 
-  /** Skip words with the keyboard. The last word of a sentence takes a second press to move on. */
+  /**
+   * Skip words with the keyboard. The last word of a sentence takes a second press to move on.
+   */
   async skipWords(count: number) {
     for (let skipped = 0; skipped < count; skipped += 1) {
       await this.action('type-word').press('Tab')

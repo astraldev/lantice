@@ -1,14 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
-import { DEFAULT_NAME, mergeSnapshots, parseSnapshot } from '~/utils/storage/snapshot'
-import type { ProfileSnapshot } from '~/utils/storage/snapshot'
+import { DEFAULT_NAME } from '~/utils/storage/profile/account-details'
+import { mergeSnapshots } from '~/utils/storage/profile/merge-snapshots'
+import { parseSnapshot } from '~/utils/storage/profile/profile-schema'
+import type { ProfileSnapshot } from '~/utils/storage/profile/profile-schema'
 
 function buildSnapshot(id: string, updatedAtMs: number, completed: boolean): ProfileSnapshot {
   return {
     account: {
       id,
       displayName: id,
-      preferences: { strictAccents: false, showWordSlots: true },
+      preferences: { strictAccents: false, showWordSlots: true, showTimer: true },
       createdAtMs: 1,
       updatedAtMs,
     },
@@ -37,6 +39,8 @@ function buildSnapshot(id: string, updatedAtMs: number, completed: boolean): Pro
         gloss: '',
         sourceSentence: 'A cat.',
         skipCount: updatedAtMs,
+        weakCount: 0,
+        typedCount: 0,
         updatedAtMs,
       },
     ],
@@ -63,6 +67,19 @@ describe('mergeSnapshots', () => {
     })
     expect(merged.skippedWords).toHaveLength(1)
     expect(merged.skippedWords[0]).toMatchObject({ id: 'laptop:fr:chat', skipCount: 5 })
+  })
+
+  it('joins the words typed on both devices, whichever is later', () => {
+    const [own] = laptop.sessions
+    const [other] = phone.sessions
+    if (!own || !other) {
+      throw new Error('The fixtures must have a session')
+    }
+    const merged = mergeSnapshots(
+      { ...laptop, sessions: [{ ...own, typedWords: ['un', 'chat'] }] },
+      { ...phone, sessions: [{ ...other, typedWords: ['chat', 'noir'] }] },
+    )
+    expect(merged.sessions[0]?.typedWords).toEqual(['un', 'chat', 'noir'])
   })
 
   it('keeps the two directions of a story apart', () => {
@@ -101,6 +118,15 @@ describe('parseSnapshot', () => {
     const account = { ...phone.account, place: 'At home', ageRange: '25 to 34' }
     const detailed = { ...phone, account }
     expect(parseSnapshot(JSON.stringify(detailed))).toEqual(detailed)
+  })
+
+  it('keeps the timer on for a profile saved before it could be switched off', () => {
+    const older = {
+      ...phone.account,
+      preferences: { strictAccents: false, showWordSlots: true },
+    }
+    const parsed = parseSnapshot(JSON.stringify({ ...phone, account: older }))
+    expect(parsed.account.preferences.showTimer).toBe(true)
   })
 
   it('rejects text that is not a profile', () => {

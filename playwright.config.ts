@@ -7,15 +7,15 @@ export default defineConfig({
   testMatch: '**/*.test.ts',
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
-  // Each worker opens its own Chrome, which is too much for a laptop in use.
+  // Each worker opens its own Chrome, which slows down a laptop that is in use.
   workers: process.env.CI ? undefined : 1,
   reporter: 'list',
-  // GitHub's machines are slower than a laptop. A check that passes does not wait any longer.
+  // High enough for GitHub's slower machines. A passing check does not wait for the timeout.
   timeout: 60_000,
   expect: { timeout: 20_000 },
   use: { baseURL, trace: 'retain-on-failure', serviceWorkers: 'block' },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'], channel: 'chrome' } }],
-  // Uses the app that is already running, and starts one only when there is none.
+  // Uses the running app, or starts one if there is none.
   webServer: {
     command: process.env.CI ? 'pnpm preview' : 'pnpm dev',
     url: baseURL,

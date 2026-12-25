@@ -1,12 +1,12 @@
-import { DEMO_PHRASES } from '~~/shared/data/demo-phrases'
-
-import { expect, test } from '../support/behavior-test'
+import { DEMO_PHRASES, DEMO_STORY } from '#shared/data/demo-phrases'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
 
 const PAGES = [
   '/',
   '/languages',
   '/onboarding',
   '/practice',
+  '/practice/words',
   '/dictionary',
   '/profile',
   '/settings',
@@ -57,6 +57,128 @@ test('finishing the phrase on the home page brings the next one', async ({ app }
   await app.type(first?.translations.es ?? '')
 
   await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+})
+
+test('the story on the home page opens where it was left and can start over', async ({
+  app,
+}) => {
+  const [first, second] = DEMO_PHRASES
+  await app.open('/')
+  await app.action('choose-language').selectOption('es')
+  await expect(app.action('restart-demo')).toHaveCount(0)
+  await app.type(first?.translations.es ?? '')
+  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+
+  await app.open('/')
+  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+
+  await app.action('restart-demo').click()
+  await expect(app.view('demo-phrase')).toContainText(first?.sourceText ?? '')
+  await expect(app.action('restart-demo')).toHaveCount(0)
+})
+
+test('the story on the home page opens where it was left after a visit to another page', async ({
+  app,
+}) => {
+  const [first, second] = DEMO_PHRASES
+  await app.open('/')
+  await app.action('choose-language').selectOption('es')
+  await app.type(first?.translations.es ?? '')
+  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+  await app.open('/privacy')
+
+  await app.action('open-home').click()
+
+  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+})
+
+test('words of the home page story fold again after an earlier phrase was shown whole', async ({
+  app,
+}) => {
+  const [current, last] = DEMO_PHRASES.slice(-2)
+  await app.page.setViewportSize({ width: 1280, height: 800 })
+  await app.open('/')
+  await app.action('choose-language').selectOption('de')
+  await app.page.evaluate(
+    (phraseIndex) =>
+      localStorage.setItem(
+        'demo-places',
+        JSON.stringify({ de: { phraseIndex, sentenceIndex: 0, wordIndex: 5 } }),
+      ),
+    DEMO_PHRASES.length - 2,
+  )
+  await app.open('/')
+  await app.action('show-earlier').click()
+
+  await app.typeWords(current?.translations.de.split(' ').slice(5) ?? [])
+  await expect(app.view('demo-phrase')).toContainText(last?.sourceText ?? '')
+  await app.typeWords(last?.translations.de.split(' ').slice(0, 5) ?? [])
+
+  await expect(app.action('show-earlier')).toBeVisible()
+})
+
+test('the home page story goes on with only the Show next letter button', async ({ app }) => {
+  const [, second, third] = DEMO_PHRASES
+  await app.open('/')
+  await app.action('choose-language').selectOption('es')
+  const phrase = app.view('demo-phrase')
+  const button = app.action('show-demo-letter')
+
+  for (const [current, next] of [
+    ['Hello', second],
+    [second?.sourceText ?? '', third],
+  ] as const) {
+    await expect(phrase).toContainText(current)
+    await expect(async () => {
+      await button.click()
+      await expect(phrase).toContainText(next?.sourceText ?? '', { timeout: 100 })
+    }).toPass()
+  }
+})
+
+test('a phrase finished with one shown letter brings the next one', async ({ app }) => {
+  const [first, second] = DEMO_PHRASES
+  await app.open('/')
+  await app.action('choose-language').selectOption('es')
+
+  await app.type(first?.translations.es.slice(0, -1) ?? '')
+  await app.action('show-demo-letter').click()
+
+  await expect(app.view('demo-phrase')).toContainText(second?.sourceText ?? '')
+})
+
+for (const viewport of [
+  { width: 360, height: 780 },
+  { width: 1280, height: 800 },
+]) {
+  test(`the story on the home page keeps its height at ${viewport.width} pixels`, async ({
+    app,
+  }) => {
+    await app.page.setViewportSize(viewport)
+    await app.open('/')
+    await app.action('choose-language').selectOption('de')
+    const demo = app.view('typing-demo')
+    const first = await demo.boundingBox()
+
+    await app.page.evaluate(
+      (phraseIndex) =>
+        localStorage.setItem(
+          'demo-places',
+          JSON.stringify({ de: { phraseIndex, sentenceIndex: 0, wordIndex: 4 } }),
+        ),
+      DEMO_PHRASES.length - 1,
+    )
+    await app.open('/')
+    await expect(app.view('demo-phrase')).toContainText(DEMO_PHRASES.at(-1)?.sourceText ?? '')
+    await expect(app.action('show-earlier')).toBeVisible()
+    expect((await demo.boundingBox())?.height).toBe(first?.height)
+  })
+}
+
+test('the info button on the home page names the author of the story', async ({ app }) => {
+  await app.open('/')
+  await app.action('open-demo-credit').click()
+  await expect(app.view('demo-credit')).toContainText(DEMO_STORY.author)
 })
 
 test('the next phrase on the home page appears without its word boxes sliding', async ({
@@ -152,4 +274,42 @@ test('a file that is missing during a deploy is not saved as missing', async ({ 
     expect(response.status(), path).toBe(404)
     expect(response.headers()['cache-control'], path).toMatch(/no-cache|no-store/)
   }
+})
+
+test('no page grows or shrinks as a phone hides its address bar on scroll', async ({
+  app,
+}) => {
+  // `dvh` changes while the address bar slides away, which moves the footer.
+  await app.page.setViewportSize({ width: 375, height: 667 })
+  const sized: string[] = []
+
+  for (const path of PAGES) {
+    await app.open(path)
+    const selectors = await app.page.evaluate(() => {
+      const found: string[] = []
+      function read(rules: CSSRuleList) {
+        for (const rule of rules) {
+          if (rule instanceof CSSStyleRule) {
+            const { height, minHeight } = rule.style
+            if (
+              /dvh/.test(`${height} ${minHeight}`) &&
+              document.querySelector(rule.selectorText)
+            ) {
+              found.push(rule.selectorText)
+            }
+          }
+          if ('cssRules' in rule && rule.cssRules instanceof CSSRuleList) {
+            read(rule.cssRules)
+          }
+        }
+      }
+      for (const sheet of document.styleSheets) {
+        read(sheet.cssRules)
+      }
+      return found
+    })
+    sized.push(...selectors.map((selector) => `${path} ${selector}`))
+  }
+
+  expect(sized).toEqual([])
 })

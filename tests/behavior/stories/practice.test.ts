@@ -1,13 +1,15 @@
 import type { Locator } from '@playwright/test'
-import type { CefrLevel, LanguageCode } from '~~/shared/types/corpus'
 
-import { listAllWords, listWords } from '../support/app'
-import type { App } from '../support/app'
-import { expect, test } from '../support/behavior-test'
+import type { CefrLevel, LanguageCode, Story } from '#shared/types/corpus'
+import type { App } from '#tests/support/browser/app.ts'
+import { expect, test } from '#tests/support/browser/behavior-test.ts'
+import { listAllWords, listWords } from '#tests/support/browser/story-words.ts'
 
 /** A narrow phone with its keyboard open. */
 const PHONE_WITH_KEYBOARD = { width: 350, height: 410 }
-/** An iPhone 11 Pro with Safari's bars showing, the shortest phone screen without a keyboard. */
+/**
+ * An iPhone 11 Pro with Safari's bars showing, the shortest phone screen without a keyboard.
+ */
 const SHORT_PHONE = { width: 375, height: 635 }
 
 interface StoryLevel {
@@ -50,6 +52,43 @@ test('typing every word finishes the story and leads to the next one', async ({ 
   await expect(app.view('read-sentence')).toHaveText(nextStory?.sentences[0]?.sourceText ?? '')
 })
 
+test('the place in a story is saved for each word, not for each letter', async ({ app }) => {
+  await app.page.addInitScript(() => {
+    const put = IDBObjectStore.prototype.put
+    IDBObjectStore.prototype.put = function (...args) {
+      if (this.name === 'sessions') {
+        performance.mark('session-saved')
+      }
+      return put.apply(this, args)
+    }
+  })
+  const countSaves = () =>
+    app.page.evaluate(() => performance.getEntriesByName('session-saved').length)
+  const story = await app.startStory('fr', 'A0')
+  const [first = '', second = ''] = listAllWords(story)
+  await app.typeWords([first])
+  await expect.poll(countSaves).toBeGreaterThan(0)
+  await app.page.waitForTimeout(500)
+  const saves = await countSaves()
+
+  await app.type(second)
+  await app.page.waitForTimeout(500)
+  expect(await countSaves()).toBe(saves)
+  await app.type(' ')
+  await expect.poll(countSaves).toBeGreaterThan(saves)
+})
+
+test('a story with every word skipped shows zeros in its summary', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+
+  await app.skipWords(listAllWords(story).length)
+
+  await expect(app.view('story-summary')).toBeVisible()
+  for (const id of ['words-typed', 'accuracy', 'speed']) {
+    expect(await app.readStat(id)).toEqual([0])
+  }
+})
+
 test('a finished story is marked on the stories page and counted in the profile', async ({
   app,
 }) => {
@@ -57,7 +96,7 @@ test('a finished story is marked on the stories page and counted in the profile'
   await app.typeWords(listAllWords(story))
   await expect(app.view('story-summary')).toBeVisible()
 
-  await app.action('leave-story').click()
+  await app.action('open-page', '/practice').click()
   await app.action('change-level').click()
   await app.action('pick-level', 'A0').click()
   await app.open('/practice')
@@ -109,8 +148,10 @@ test('a skipped word lowers accuracy and is kept in the profile with its meaning
 
 test('a half-finished story opens where it was left', async ({ app }) => {
   const story = await app.startStory('fr', 'A0')
-  await app.typeWords([...listWords(story, 0), listWords(story, 1)[0] ?? ''])
-  await expect(app.words('completed')).toHaveCount(1)
+  const [firstWord = ''] = listWords(story, 1)
+  await app.typeWords([...listWords(story, 0), firstWord])
+  // By its text, because the finished sentence is still fading out.
+  await expect(app.words('completed')).toHaveText([new RegExp(firstWord, 'i')])
 
   await app.page.reload()
 
@@ -130,6 +171,42 @@ test('the caret shows only while the field takes keys', async ({ app }) => {
 
   await app.action('pause').click()
   await expect(app.view('caret')).toBeHidden()
+})
+
+test('the clock leaves out the time spent on the pause screen', async ({ app }) => {
+  await app.page.clock.install()
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords([listWords(story, 0)[0] ?? ''])
+  await app.page.clock.fastForward('01:00')
+  await expect(app.view('timer')).toHaveText(/^1:/)
+
+  await app.action('pause').click()
+  await app.page.clock.fastForward('10:00')
+  await app.action('keep-playing').click()
+
+  await app.page.clock.fastForward('01:00')
+  await expect(app.view('timer')).toHaveText(/^2:/)
+})
+
+test('other correct wording is accepted in place of a word', async ({ app }) => {
+  const [item] = await app.listStories('fr', 'A0')
+  await app.page.route(`**/corpus/fr/a0/${item?.id}.json`, async (route) => {
+    const response = await route.fetch()
+    const story: Story = await response.json()
+    const word = story.sentences[0]?.tokens[0]
+    if (word) {
+      word.ext = { alternatives: [{ words: 'zut alors', span: 1 }] }
+    }
+    await route.fulfill({ response, json: story })
+  })
+  const story = await app.startStory('fr', 'A0')
+  const [, ...rest] = listWords(story, 0)
+
+  await app.typeWords(['zut', 'alors'])
+  await expect(app.words('completed')).toHaveText([/zut/i, /alors/])
+
+  await app.typeWords(rest)
+  await expect(app.view('sentence-position')).toContainText('2 /')
 })
 
 test('nothing can be typed while the story is paused', async ({ app }) => {
@@ -419,6 +496,7 @@ test('a problem with a sentence can be reported from the typing screen', async (
     storyId: story.id,
     sentence: 0,
     word: 0,
+    errors: [expect.stringContaining('Broken on purpose')],
   })
   await expect(app.action('report-problem')).toHaveAttribute('data-state', 'sent')
   await expect(app.action('type-word')).toBeFocused()
@@ -451,4 +529,90 @@ test('the next story opens at its top after a summary that was scrolled', async 
   await expect(app.action('type-word')).toBeFocused()
   await expect(app.view('read-sentence')).toBeInViewport({ ratio: 1 })
   expect(await app.page.evaluate(() => window.scrollY)).toBe(0)
+})
+
+test('a long story stops between its parts, and goes on from there', async ({ app }) => {
+  const story = await app.startStory('de', 'B2')
+  let finished = 0
+  while (!(await app.view('part-break').isVisible())) {
+    await app.skipWords(story.sentences[finished]?.tokens.length ?? 0)
+    finished += 1
+  }
+
+  await app.action('next-part').click()
+
+  await expect(app.view('sentence-position')).toHaveText(
+    `${finished + 1} / ${story.sentences.length}`,
+  )
+  await expect(app.action('type-word')).toBeFocused()
+})
+
+test('a finished English word opens the word whose meaning names it', async ({ app }) => {
+  const [item] = await app.listStories('fr', 'A1')
+  const story = item && (await app.readStory(item))
+  const [english = ''] = story?.sentences[0]?.sourceText.match(/[\w']+/) ?? []
+  const french = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
+  await app.page.route('**/api/dictionary/**', (route) => {
+    const word = new URL(route.request().url()).searchParams.get('word') ?? ''
+    const definition = word === french ? english : 'something else'
+    return route.fulfill({
+      json: [{ word, partOfSpeech: 'noun', definitions: [definition], sourceUrl: '' }],
+    })
+  })
+  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
+  await expect(app.action('type-word')).toBeFocused()
+
+  await app.typeWords([english])
+  await app.words('completed').first().click()
+
+  await expect(app.view('word-panel')).toHaveAttribute('data-value', french)
+  await expect(app.view('reference')).toContainText(english)
+})
+
+test('a meaning that arrives after the story was left opens nothing', async ({ app }) => {
+  const left = Promise.withResolvers<void>()
+  await app.page.route('**/api/dictionary/**', async (route) => {
+    await left.promise
+    await route.fulfill({ json: [] })
+  })
+  const [item] = await app.listStories('fr', 'A1')
+  const story = item && (await app.readStory(item))
+  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
+  await app.typeWords([story?.sentences[0]?.sourceText.match(/[\w']+/)?.[0] ?? ''])
+  await app.words('completed').first().click()
+
+  await app.action('pause').click()
+  await app.action('leave-paused-story').click()
+  await expect(app.action('choose-direction')).toBeVisible()
+  left.resolve()
+  await app.page.waitForLoadState('networkidle')
+
+  await expect(app.view('word-panel')).toHaveCount(0)
+})
+
+test('skipped and mostly shown words come back as gaps in story sentences', async ({
+  app,
+}) => {
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ json: [] }))
+  const story = await app.startStory('fr', 'A0')
+  const [skipped = '', shown = ''] = listWords(story, 0)
+  await app.skipWords(1)
+  for (const _ of shown) {
+    await app.action('type-word').press('Alt')
+  }
+  await app.type(' ')
+  await expect(app.view('sentence-position')).toContainText('2 /')
+  await expect(app.words('active')).toHaveCount(1)
+  await app.action('leave-story').click()
+  await app.action('open-page', '/profile').first().click()
+  await expect(app.action('open-skipped-word')).toHaveCount(2)
+
+  await app.action('practice-words').click()
+  await expect(app.action('type-word')).toBeFocused()
+  await expect(app.view('sentence-position')).toHaveText('1 / 2')
+  await expect(app.words('active')).toHaveCount(1)
+  await expect(app.words('pending')).toHaveCount(0)
+  await app.typeWords([skipped, shown])
+
+  await expect(app.view('words-summary')).toBeVisible()
 })
