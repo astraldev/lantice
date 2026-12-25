@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.1 (25 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/b6eb4d6...1fed519)
+
+### Features
+
+- **share:** Add a Christmas theme ([1fed519](https://github.com/astraldev/lantice/commit/1fed519))
+  - Snowflakes on dark green, with a red and gold drawing.
+
+### Fixes
+
+- **share:** Keep the colors of a shared picture on a dark page ([2b540bf](https://github.com/astraldev/lantice/commit/2b540bf))
+  - Each theme names its own colors. Yellow and Paper took theirs from the page, so yellow had pale text and Paper turned dark on a phone in dark mode.
+
 ## 1.3.0 (25 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/6b675cb...3c3a670)
