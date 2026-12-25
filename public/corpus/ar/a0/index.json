@@ -7,13 +7,7 @@
     "summary": "A girl",
     "dir": "rtl",
     "wordCount": 4,
-    "sentenceCount": 4,
-    "newWords": [
-      "فتاة",
-      "طير",
-      "أسد",
-      "قطة"
-    ]
+    "sentenceCount": 4
   },
   {
     "id": "ar-gasp-0231-weather-book",
@@ -23,21 +17,7 @@
     "summary": "It is dry.",
     "dir": "rtl",
     "wordCount": 18,
-    "sentenceCount": 8,
-    "newWords": [
-      "إنه",
-      "جاف",
-      "الشمس",
-      "حارة",
-      "الرياح",
-      "قوية",
-      "غائم",
-      "بارد",
-      "ماطر",
-      "هناك",
-      "رعد",
-      "أنا"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "ar-gasp-0120-hair",
@@ -47,21 +27,7 @@
     "summary": "Thuli has short hair.",
     "dir": "rtl",
     "wordCount": 27,
-    "sentenceCount": 8,
-    "newWords": [
-      "ثلي",
-      "لديها",
-      "شعر",
-      "قصير",
-      "آنا",
-      "طويل",
-      "كاثي",
-      "أطول",
-      "زاما",
-      "جدلت",
-      "شعرها",
-      "بابا"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "ar-gasp-0009-where-is-my-cat",
@@ -71,21 +37,7 @@
     "summary": "Where is my cat?",
     "dir": "rtl",
     "wordCount": 29,
-    "sentenceCount": 8,
-    "newWords": [
-      "أين",
-      "قطتي",
-      "هل",
-      "هي",
-      "تحت",
-      "السرير",
-      "فوق",
-      "الخزانة",
-      "وراء",
-      "الأريكة",
-      "بجانب",
-      "حاوية"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "ar-gasp-0112-my-body",
@@ -95,20 +47,6 @@
     "summary": "I can run with it.",
     "dir": "rtl",
     "wordCount": 33,
-    "sentenceCount": 8,
-    "newWords": [
-      "استطيع",
-      "به",
-      "أن",
-      "أركض",
-      "أقفز",
-      "أرقص",
-      "أسبح",
-      "أركل",
-      "أهرب",
-      "لكنني",
-      "لااستطيع",
-      "أطير"
-    ]
+    "sentenceCount": 8
   }
 ]

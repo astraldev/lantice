@@ -1,5 +1,6 @@
 # To do in person
 
+- Rebuild the corpus with `node scripts/corpus.ts`, so the A0 and A1 story lists get their new words.
 - Find a database of openly licensed stories.
 - Reorganize the story folders in `public/corpus` and `scripts/corpus`.
 - Write an optimal code-writing guide, especially for scripts.

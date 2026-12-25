@@ -7,15 +7,7 @@
     "summary": "A girl",
     "dir": "ltr",
     "wordCount": 8,
-    "sentenceCount": 4,
-    "newWords": [
-      "ein",
-      "mädchen",
-      "vogel",
-      "löwe",
-      "eine",
-      "katze"
-    ]
+    "sentenceCount": 4
   },
   {
     "id": "de-gasp-0302-fire",
@@ -25,20 +17,7 @@
     "summary": "Look, fire!",
     "dir": "ltr",
     "wordCount": 22,
-    "sentenceCount": 8,
-    "newWords": [
-      "guck",
-      "mal",
-      "feuer",
-      "brennt",
-      "kocht",
-      "spendet",
-      "wärme",
-      "licht",
-      "ist",
-      "wundervoll",
-      "mächtig"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0231-weather-book",
@@ -48,21 +27,7 @@
     "summary": "It is dry.",
     "dir": "ltr",
     "wordCount": 24,
-    "sentenceCount": 8,
-    "newWords": [
-      "es",
-      "trocken",
-      "die",
-      "sonne",
-      "heiß",
-      "windig",
-      "bewölkt",
-      "kalt",
-      "regnet",
-      "donnert",
-      "ich",
-      "sehe"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0003-school-clothes",
@@ -72,21 +37,7 @@
     "summary": "This dress is long.",
     "dir": "ltr",
     "wordCount": 31,
-    "sentenceCount": 8,
-    "newWords": [
-      "dieses",
-      "kleid",
-      "lang",
-      "dieser",
-      "pullover",
-      "groß",
-      "diese",
-      "tasche",
-      "gürtel",
-      "hut",
-      "klein",
-      "socken"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0067-cooking",
@@ -96,21 +47,7 @@
     "summary": "I peel the potatoes.",
     "dir": "ltr",
     "wordCount": 35,
-    "sentenceCount": 8,
-    "newWords": [
-      "schäle",
-      "kartoffeln",
-      "schneide",
-      "den",
-      "kohl",
-      "rasple",
-      "karotten",
-      "wasche",
-      "bohnen",
-      "butternusskürbis",
-      "hacke",
-      "spinat"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0215-breakfast",
@@ -120,21 +57,7 @@
     "summary": "Dad loves porridge.",
     "dir": "ltr",
     "wordCount": 36,
-    "sentenceCount": 8,
-    "newWords": [
-      "papa",
-      "isst",
-      "gerne",
-      "brei",
-      "esse",
-      "cornflakes",
-      "trinkt",
-      "kaffee",
-      "trinke",
-      "milch",
-      "mag",
-      "äpfel"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0009-where-is-my-cat",
@@ -144,21 +67,7 @@
     "summary": "Where is my cat?",
     "dir": "ltr",
     "wordCount": 37,
-    "sentenceCount": 8,
-    "newWords": [
-      "wo",
-      "unter",
-      "dem",
-      "bett",
-      "auf",
-      "schrank",
-      "hinter",
-      "sofa",
-      "neben",
-      "mülleimer",
-      "im",
-      "korb"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0120-hair",
@@ -168,21 +77,7 @@
     "summary": "Thuli has short hair.",
     "dir": "ltr",
     "wordCount": 37,
-    "sentenceCount": 8,
-    "newWords": [
-      "thuli",
-      "hat",
-      "kurze",
-      "haare",
-      "anna",
-      "lange",
-      "cathy",
-      "längsten",
-      "zama",
-      "ihre",
-      "geflochten",
-      "baba"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0002-look-at-the-animals",
@@ -192,21 +87,7 @@
     "summary": "Look at the animals.",
     "dir": "ltr",
     "wordCount": 38,
-    "sentenceCount": 8,
-    "newWords": [
-      "sieh",
-      "dir",
-      "tiere",
-      "an",
-      "kuh",
-      "macht",
-      "muh",
-      "ziege",
-      "meck",
-      "das",
-      "pferd",
-      "hühü"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "de-gasp-0271-two",
@@ -216,21 +97,7 @@
     "summary": "Two little hands to hold.",
     "dir": "ltr",
     "wordCount": 26,
-    "sentenceCount": 5,
-    "newWords": [
-      "zwei",
-      "kleine",
-      "hände",
-      "halten",
-      "füße",
-      "schießen",
-      "augen",
-      "sehen",
-      "ohren",
-      "hören",
-      "und",
-      "liebende"
-    ]
+    "sentenceCount": 5
   },
   {
     "id": "de-gasp-0112-my-body",
@@ -240,19 +107,6 @@
     "summary": "I can run with it.",
     "dir": "ltr",
     "wordCount": 42,
-    "sentenceCount": 8,
-    "newWords": [
-      "kann",
-      "mit",
-      "ihm",
-      "laufen",
-      "springen",
-      "tanzen",
-      "schwimmen",
-      "hüpfen",
-      "weglaufen",
-      "niemals",
-      "fliegen"
-    ]
+    "sentenceCount": 8
   }
 ]

@@ -7,21 +7,7 @@
     "summary": "I am singing.",
     "dir": "ltr",
     "wordCount": 26,
-    "sentenceCount": 8,
-    "newWords": [
-      "je",
-      "chante",
-      "elle",
-      "fait",
-      "un",
-      "signe",
-      "de",
-      "la",
-      "main",
-      "tape",
-      "des",
-      "mains"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "fr-gasp-0231-weather-book",
@@ -31,21 +17,7 @@
     "summary": "It is dry.",
     "dir": "ltr",
     "wordCount": 30,
-    "sentenceCount": 8,
-    "newWords": [
-      "sec",
-      "le",
-      "soleil",
-      "est",
-      "chaud",
-      "du",
-      "vent",
-      "y",
-      "a",
-      "nuages",
-      "froid",
-      "pleut"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "fr-gasp-0302-fire",
@@ -55,19 +27,7 @@
     "summary": "Look, fire!",
     "dir": "ltr",
     "wordCount": 32,
-    "sentenceCount": 8,
-    "newWords": [
-      "regardez",
-      "feu",
-      "brûle",
-      "cuit",
-      "donne",
-      "chaleur",
-      "lumière",
-      "merveilleux",
-      "et",
-      "puissant"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "fr-gasp-0002-look-at-the-animals",
@@ -77,21 +37,7 @@
     "summary": "Look at the animals.",
     "dir": "ltr",
     "wordCount": 33,
-    "sentenceCount": 8,
-    "newWords": [
-      "les",
-      "animaux",
-      "vache",
-      "dit",
-      "meuh",
-      "chèvre",
-      "bêê",
-      "cheval",
-      "hiiii",
-      "cochon",
-      "groin",
-      "poule"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "fr-gasp-0120-hair",
@@ -101,21 +47,7 @@
     "summary": "Thuli has short hair.",
     "dir": "ltr",
     "wordCount": 39,
-    "sentenceCount": 8,
-    "newWords": [
-      "thuli",
-      "cheveux",
-      "courts",
-      "anna",
-      "longs",
-      "cathy",
-      "plus",
-      "zama",
-      "tressé",
-      "ses",
-      "baba",
-      "une"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "fr-gasp-0067-cooking",
@@ -125,21 +57,7 @@
     "summary": "I peel the potatoes.",
     "dir": "ltr",
     "wordCount": 40,
-    "sentenceCount": 8,
-    "newWords": [
-      "pèle",
-      "pommes",
-      "terre",
-      "émince",
-      "chou",
-      "râpe",
-      "carottes",
-      "lave",
-      "fèves",
-      "coupe",
-      "courge",
-      "musquée"
-    ]
+    "sentenceCount": 8
   },
   {
     "id": "fr-gasp-0009-where-is-my-cat",
@@ -149,20 +67,6 @@
     "summary": "Where is my cat?",
     "dir": "ltr",
     "wordCount": 46,
-    "sentenceCount": 8,
-    "newWords": [
-      "où",
-      "mon",
-      "chat",
-      "sous",
-      "lit",
-      "sur",
-      "placard",
-      "derrière",
-      "canapé",
-      "à",
-      "côté",
-      "poubelle"
-    ]
+    "sentenceCount": 8
   }
 ]
