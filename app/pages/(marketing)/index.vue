@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import { SUPPORTED_LANGUAGES } from '~~/shared/data/languages'
+import { computed } from 'vue'
 
-import { usePageSeo } from '~/composables/usePageSeo'
-
-const LANGUAGE_NAMES = new Intl.ListFormat('en-GB', { type: 'disjunction' }).format(
-  SUPPORTED_LANGUAGES.map((entry) => entry.name),
-)
+import { usePageSeo } from '~/composables/page/usePageSeo'
+import { useContinuePractice } from '~/practice/useContinuePractice'
+import { LANGUAGE_NAMES } from '~/utils/languages'
 
 const FEATURES = [
   {
@@ -22,11 +20,22 @@ const FEATURES = [
   },
   {
     icon: 'lucide:bookmark',
-    title: 'Look up skipped words',
+    title: 'Look up missed words',
     detail:
-      'When you skip a word in a story, it is saved on your profile. Open it there to see what it means.',
+      'When you skip a word or need a lot of help with it, it is saved on your profile. Open it there to see what it means.',
   },
 ]
+
+const continuePractice = useContinuePractice()
+const startButton = computed(() =>
+  continuePractice.hasPracticed.value
+    ? {
+        action: 'continue-practice',
+        to: continuePractice.path.value,
+        label: continuePractice.label.value,
+      }
+    : { action: 'get-started', to: '/onboarding', label: 'Get started' },
+)
 
 useHead({ titleTemplate: '%s' })
 usePageSeo({
@@ -44,6 +53,7 @@ usePageSeo({
     >
       <div data-stagger class="flex flex-col items-start gap-8 sm:gap-6">
         <h1
+          data-view="page-title"
           class="text-4xl leading-[1.15] font-semibold tracking-tight text-balance sm:text-5xl sm:leading-[1.08] lg:text-6xl"
         >
           Practice with short stories
@@ -53,9 +63,9 @@ usePageSeo({
           <b>to or from English</b>.
         </p>
         <div class="flex flex-wrap items-center gap-2">
-          <UiButton data-action="get-started" variant="primary" to="/onboarding"
-            >Get started</UiButton
-          >
+          <UiButton :data-action="startButton.action" variant="primary" :to="startButton.to">{{
+            startButton.label
+          }}</UiButton>
           <CourseLanguagePicker />
         </div>
       </div>
@@ -77,7 +87,7 @@ usePageSeo({
       class="grid gap-8 max-sm:px-2.5 sm:grid-cols-3"
     >
       <li v-for="feature in FEATURES" :key="feature.title" class="flex flex-col gap-2">
-        <Icon :name="feature.icon" class="size-7 text-(--accent)" aria-hidden="true" />
+        <Icon :name="feature.icon" class="size-7 text-(--accent)" />
         <h2 class="text-xl font-semibold tracking-tight">{{ feature.title }}</h2>
         <p class="leading-relaxed text-(--ink-secondary)">{{ feature.detail }}</p>
       </li>
