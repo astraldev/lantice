@@ -19,9 +19,9 @@ As you practice, your browser keeps a small database called `language-practice-d
 - Your name, where you practice, and your age group, if you chose to fill them in
 - Your typing preferences
 - Your progress in each story
-- The words you skipped
+- Your words to practice, which are the ones you skipped or needed a lot of help with
 
-Your browser also remembers your language, level, color theme, and effects setting, so the site looks the way you left it. If you sync your devices, it keeps a secret that lets them recognize each other.
+Your browser also remembers how you left the site, such as your language, level and color theme, so that it looks the same when you come back. If you sync your devices, it keeps a secret that lets them recognize each other.
 
 None of this is sent to our server.
 
@@ -53,9 +53,9 @@ Like any website, Lantice needs a company to deliver its pages to you. That comp
 
 ## Deleting your data
 
-Since your data is on your device, you can erase it yourself, without asking us. Open [Settings](/settings) and select "Delete profile", which removes your details, your progress, and your skipped words. If you sync devices, do this on each one, because every device has its own copy.
+Since your data is on your device, you can erase it yourself, without asking us. Open [Settings](/settings) and select "Delete profile", which removes your details, your progress, and your words to practice. If you sync devices, do this on each one, because every device has its own copy.
 
-Your language and theme stay after that, since they are settings of the site and not part of your profile. To erase those as well, clear the data for this site in your browser settings.
+What the site remembers about how you left it, such as your language and theme, stays after that, since it is not part of your profile. To erase that as well, clear the data for this site in your browser settings.
 
 ## Changes and questions
 

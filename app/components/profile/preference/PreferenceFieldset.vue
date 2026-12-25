@@ -1,14 +1,16 @@
 <script setup lang="ts">
-import { usePreferences } from '~/composables/usePreferences'
+import { storeToRefs } from 'pinia'
 
-export interface PreferenceChecksProps {
+import { useSettingsStore } from '~/stores/profile/settings'
+
+export interface PreferenceFieldsetProps {
   /** False for languages without special characters. @default true */
   hasAccents?: boolean
 }
 
-withDefaults(defineProps<PreferenceChecksProps>(), { hasAccents: true })
+withDefaults(defineProps<PreferenceFieldsetProps>(), { hasAccents: true })
 
-const { showWordSlots, strictAccents } = usePreferences()
+const { showWordSlots, strictAccents, showTimer } = storeToRefs(useSettingsStore())
 </script>
 
 <template>
@@ -20,5 +22,6 @@ const { showWordSlots, strictAccents } = usePreferences()
     <UiCheckbox v-if="hasAccents" data-action="check-exact-accents" v-model="strictAccents"
       >Accents must be exact</UiCheckbox
     >
+    <UiCheckbox data-action="check-timer" v-model="showTimer">Show a timer</UiCheckbox>
   </fieldset>
 </template>

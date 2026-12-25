@@ -1,15 +1,17 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 
-import { usePageSeo } from '~/composables/usePageSeo'
+import { usePageSeo } from '~/composables/page/usePageSeo'
 import { useAccountStore } from '~/stores/profile/account'
-import { useEffectsStore } from '~/stores/profile/effects'
 import { usePairedDevicesStore } from '~/stores/profile/paired-devices'
+import { useProfileStore } from '~/stores/profile/profile'
+import { useSettingsStore } from '~/stores/profile/settings'
 
 const router = useRouter()
 const accountStore = useAccountStore()
-const effects = useEffectsStore()
+const settings = useSettingsStore()
 const pairedDevices = usePairedDevicesStore()
+const profileStore = useProfileStore()
 
 const name = ref('')
 const place = ref('')
@@ -29,21 +31,23 @@ const canSave = computed(
 )
 
 async function saveDetails() {
-  await accountStore.updateAccount({
+  const details = {
     displayName: name.value.trim(),
     place: place.value || undefined,
     ageRange: ageRange.value || undefined,
-  })
+  }
+  await accountStore.updateAccount(() => details)
 }
 
 async function deleteProfile() {
   // Otherwise a paired device would bring the profile back.
   pairedDevices.forgetAll()
-  await accountStore.deleteAccount()
+  await profileStore.deleteProfile()
   await router.push('/')
 }
 
-// Watched one by one, so changing a typing preference keeps unsaved text here.
+// Watches each value, because saving a preference replaces the account and would clear unsaved
+// text.
 watch(
   [() => saved.value.name, () => saved.value.place, () => saved.value.ageRange],
   () => {
@@ -70,7 +74,7 @@ usePageSeo({
         description="Add your name and a little about you."
       >
         <form class="flex w-full flex-col items-start gap-5" @submit.prevent="saveDetails">
-          <ProfileDetailFields
+          <ProfileDetailFieldset
             v-model:name="name"
             v-model:place="place"
             v-model:age-range="ageRange"
@@ -89,14 +93,15 @@ usePageSeo({
       </ProfileSettingsCard>
 
       <ProfileSettingsCard title="Preferences">
-        <ProfilePreferenceList />
-        <UiSwitch
-          data-action="switch-effects"
-          v-model="effects.isEnabled"
-          label="Effects"
-          description="Play animations as you type, and confetti when you finish"
-        />
-        <ProfileInstallRow />
+        <ProfilePreferenceList>
+          <UiSwitch
+            data-action="switch-effects"
+            v-model="settings.hasEffects"
+            label="Effects"
+            description="Play animations as you type, and confetti when you finish"
+          />
+        </ProfilePreferenceList>
+        <ProfileSettingsInstallRow />
       </ProfileSettingsCard>
 
       <ProfileSettingsCard
@@ -104,8 +109,24 @@ usePageSeo({
         description="Start your progress over, or delete your profile."
       >
         <div class="flex flex-wrap gap-3">
-          <ProfileResetDialog @confirmed="accountStore.resetProgress" />
-          <ProfileDeleteDialog @confirmed="deleteProfile" />
+          <ProfileConfirmDialog
+            title="Reset your progress?"
+            description="Your progress and your words to practice will be removed from this device and the devices synced to it. Your name and preferences stay. You can't undo this."
+            keep-label="Keep progress"
+            confirm-label="Reset progress"
+            @confirmed="profileStore.resetProgress"
+          >
+            <UiButton data-action="reset-progress">Reset progress</UiButton>
+          </ProfileConfirmDialog>
+          <ProfileConfirmDialog
+            title="Delete your profile?"
+            description="Your name, your progress and your words to practice will be removed from this device. You can't undo this."
+            keep-label="Keep profile"
+            confirm-label="Delete profile"
+            @confirmed="deleteProfile"
+          >
+            <UiButton data-action="delete-profile" variant="danger">Delete profile</UiButton>
+          </ProfileConfirmDialog>
         </div>
       </ProfileSettingsCard>
     </div>

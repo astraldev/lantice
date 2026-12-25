@@ -1,15 +1,15 @@
 <script setup lang="ts">
 import { until } from '@vueuse/core'
+import { clamp } from 'es-toolkit'
 import { computed, ref, shallowRef, useTemplateRef, watch } from 'vue'
 
-import { useCorpusLevel } from '~/composables/useCorpus'
-import { usePageQuery } from '~/composables/usePageQuery'
-import { usePageSeo } from '~/composables/usePageSeo'
-import { useCourseStore } from '~/stores/practice/course'
+import { useCorpusLevel } from '~/composables/corpus/useCorpusLevel'
+import { usePageQuery } from '~/composables/page/usePageQuery'
+import { usePageSeo } from '~/composables/page/usePageSeo'
+import { formatPracticePath } from '~/practice/route'
 import { useAccountStore } from '~/stores/profile/account'
-import { useEffectsStore } from '~/stores/profile/effects'
+import { useSettingsStore } from '~/stores/profile/settings'
 import { bringIn, fadeOut } from '~/utils/page-motion'
-import { formatPracticePath } from '~/utils/practice/route'
 
 const STEPS = ['details', 'language', 'level', 'story'] as const
 const TITLES = {
@@ -21,14 +21,10 @@ const TITLES = {
 
 const { isReady: isStepKnown, readQuery } = usePageQuery()
 const router = useRouter()
-const courseStore = useCourseStore()
+const settings = useSettingsStore()
 const accountStore = useAccountStore()
-const effects = useEffectsStore()
-// Loaded ahead, so the stories come in together with the rest of the last step.
-const { status: storiesStatus } = useCorpusLevel({
-  language: () => courseStore.language.code,
-  level: () => courseStore.course.level,
-})
+// Loads the stories early, so they are there when the last step opens.
+const { status: storiesStatus } = useCorpusLevel(() => settings.course)
 
 const name = ref('')
 const place = ref('')
@@ -38,9 +34,10 @@ const isSaving = shallowRef(false)
 const formRef = useTemplateRef('form')
 const leaving = shallowRef<ReturnType<typeof fadeOut>>()
 
+const requestedStep = computed(() => Number(readQuery('step')))
 const stepIndex = computed(() => {
-  const requested = Number(readQuery('step')) || 1
-  return Math.min(Math.max(requested, 1), STEPS.length) - 1
+  const requested = requestedStep.value || (accountStore.hasSavedDetails ? 2 : 1)
+  return clamp(requested, 1, STEPS.length) - 1
 })
 const step = computed(() => STEPS[stepIndex.value] ?? 'details')
 const isLastStep = computed(() => stepIndex.value === STEPS.length - 1)
@@ -48,25 +45,27 @@ const isLastStep = computed(() => stepIndex.value === STEPS.length - 1)
 const progressLabel = computed(() => `Step ${stepIndex.value + 1} of ${STEPS.length}`)
 const title = computed(() => TITLES[step.value])
 
-// Saved choices are only known in the browser, so they are not shown and then replaced.
+// The page is built without the saved choices. Hidden until they are read, so no other choice
+// flashes.
 const stepClass = computed(() =>
-  courseStore.isReady || step.value === 'details' ? '' : 'invisible',
+  settings.isCourseReady || step.value === 'details' ? '' : 'invisible',
 )
-// The address says which step is open, and the static page is built without it.
+// The URL names the step, and the page is built without a query. Hidden until the step is
+// known.
 const formClass = computed(() => [
-  !isStepKnown.value && 'invisible',
+  (!isStepKnown.value || (!requestedStep.value && !accountStore.isHydrated)) && 'invisible',
   leaving.value && 'pointer-events-none',
 ])
 
-const hasAccents = computed(() => courseStore.language.accents.length > 0)
-const continueLabel = computed(() => (isLastStep.value ? 'Start reading' : 'Continue'))
+const hasAccents = computed(() => settings.language.accents.length > 0)
+const continueLabel = computed(() => (isLastStep.value ? 'Start practicing' : 'Continue'))
 
 async function goToStep(index: number) {
   const form = formRef.value
   if (leaving.value) {
     return
   }
-  if (form && !effects.isReduced) {
+  if (form) {
     await new Promise<void>((resolve) => {
       leaving.value = fadeOut(form, resolve)
     })
@@ -89,29 +88,26 @@ function skipDetails() {
   goForward()
 }
 
-/** Save what was filled in. Blank fields leave an existing profile as it is. */
+/** Save the fields that were filled in. An empty field does not clear a saved value. */
 async function saveDetails() {
   const displayName = name.value.trim()
   if (!displayName && !place.value && !ageRange.value) {
     return
   }
-  await accountStore.updateAccount({
+  const details = {
     ...(displayName && { displayName }),
     ...(place.value && { place: place.value }),
     ...(ageRange.value && { ageRange: ageRange.value }),
-  })
-}
-
-function pickStory(id: string) {
-  storyId.value = id
+  }
+  await accountStore.updateAccount(() => details)
 }
 
 function enterStep() {
   leaving.value?.revert()
   leaving.value = undefined
-  // A long step leaves the page scrolled down, past the title of the next one.
+  // After a long step the page is scrolled down, below the title of the next step.
   window.scrollTo({ top: 0 })
-  if (formRef.value && !effects.isReduced) {
+  if (formRef.value) {
     bringIn(formRef.value)
   }
 }
@@ -125,7 +121,7 @@ async function submitStep() {
   isSaving.value = true
   try {
     await saveDetails()
-    await router.push(formatPracticePath({ ...courseStore.course, storyId: storyId.value }))
+    await router.push(formatPracticePath({ ...settings.course, storyId: storyId.value }))
   } finally {
     isSaving.value = false
   }
@@ -152,6 +148,7 @@ usePageSeo({
       />
       <p
         data-view="step-position"
+        :data-value="stepIndex + 1"
         class="text-sm text-(--ink-secondary) tabular-nums"
         role="status"
       >
@@ -161,7 +158,7 @@ usePageSeo({
 
     <div :key="step" :class="stepClass">
       <div v-if="step === 'details'" class="flex flex-col gap-5 sm:max-w-md">
-        <ProfileDetailFields
+        <ProfileDetailFieldset
           v-model:name="name"
           v-model:place="place"
           v-model:age-range="ageRange"
@@ -170,9 +167,9 @@ usePageSeo({
       <CourseLanguageStep v-else-if="step === 'language'" @picked="goForward" />
       <CourseLevelStep v-else-if="step === 'level'" @picked="goForward" />
       <div v-else data-stagger class="flex flex-col gap-6">
-        <CourseStoryStep :selected-id="storyId" @selected="pickStory" />
+        <CourseStoryStep :selected-id="storyId" @selected="storyId = $event" />
         <CourseDirectionPicker class="self-start" />
-        <ProfilePreferenceChecks :has-accents="hasAccents" />
+        <ProfilePreferenceFieldset :has-accents="hasAccents" />
       </div>
     </div>
 

@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { ENGLISH } from '~~/shared/data/languages'
 
-import { findSupportedLanguage, formatPracticePath } from '~/utils/practice/route'
-import type { PracticeSessionRecord } from '~/utils/storage/snapshot'
+import { ENGLISH } from '#shared/data/languages'
+import { formatPracticePath } from '~/practice/route'
+import { findSupportedLanguage } from '~/utils/languages'
+import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
 
 export interface StoryListProps {
   /** Saved story progress, most recent first. */

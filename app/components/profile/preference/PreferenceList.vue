@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { usePreferences } from '~/composables/usePreferences'
+import { storeToRefs } from 'pinia'
+
+import { useSettingsStore } from '~/stores/profile/settings'
 
 export interface PreferenceListProps {
   /** False for languages without special characters. @default true */
@@ -8,7 +10,7 @@ export interface PreferenceListProps {
 
 withDefaults(defineProps<PreferenceListProps>(), { hasAccents: true })
 
-const { showWordSlots, strictAccents } = usePreferences()
+const { showWordSlots, strictAccents, showTimer } = storeToRefs(useSettingsStore())
 </script>
 
 <template>
@@ -25,6 +27,13 @@ const { showWordSlots, strictAccents } = usePreferences()
       v-model="strictAccents"
       label="Exact accents"
       description="Typing e for é counts as a mistake"
+    />
+    <slot />
+    <UiSwitch
+      data-action="switch-timer"
+      v-model="showTimer"
+      label="Timer"
+      description="Show how long a story takes you"
     />
   </div>
 </template>

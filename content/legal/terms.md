@@ -12,7 +12,7 @@ You are welcome to read and practice as much as you like. The one limit comes fr
 
 ## Your progress and backups
 
-Your profile, your progress, and your skipped words are saved in your browser and nowhere else. That keeps them private, but it also means that we have no copy to give back to you if you lose your device or clear your browser data.
+Your profile, your progress, and your words to practice are saved in your browser and nowhere else. That keeps them private, but it also means that we have no copy to give back to you if you lose your device or clear your browser data.
 
 If you would be sorry to lose your progress, keep a second copy of it. You can sync another device or save a backup file, and both are in [Settings](/settings).
 
@@ -28,7 +28,8 @@ The code of Lantice is under the [Apache License 2.0](https://www.apache.org/lic
 
 Much of what you see here was made by other people, and their work keeps the license they gave it:
 
-- **Stories** come from the [MeloLingua dataset](https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories), licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), and from [Global Storybooks](https://github.com/global-asp/global-asp), an African Storybook project licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) or [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), depending on the story.
+- **Stories** come from the [MeloLingua dataset](https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories), licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), and from [Global Storybooks](https://github.com/global-asp/global-asp), an African Storybook project licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) or [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), depending on the story. AI models translated some of these books for Lantice, so those translations are not the work of Global Storybooks or the authors.
+- **Poems** are English poems in the public domain. The poetry data comes from [PoetryDB](https://poetrydb.org), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). AI models translated them for Lantice, so the translations are not the work of PoetryDB or the poets.
 - **Illustrations** are adapted from [Open Doodles](https://www.opendoodles.com) by Pablo Stanley, under the [CC0 1.0 Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
 - **Icons** are provided by [Lucide](https://github.com/lucide-icons/lucide) under the [ISC License](https://github.com/lucide-icons/lucide/blob/main/LICENSE).
 - **The logo** is adapted from Lucide's book icon, under the same license.

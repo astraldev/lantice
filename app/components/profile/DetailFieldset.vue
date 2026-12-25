@@ -1,5 +1,5 @@
 <script setup lang="ts">
-/** Clears the field when picked again. */
+/** First choice of each list, which clears the field. */
 const NOT_CHOSEN = { value: '', label: 'Choose' }
 
 const PLACE_OPTIONS = [
