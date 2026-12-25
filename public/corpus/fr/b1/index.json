@@ -10,6 +10,26 @@
     "sentenceCount": 9
   },
   {
+    "id": "fr-book-0361-the-man-and-the-lion",
+    "language": "fr",
+    "level": "B1",
+    "title": "L'homme et le lion",
+    "summary": "Once upon a time, there was a man walking in the bush. Suddenly he met a Lion!",
+    "dir": "ltr",
+    "wordCount": 179,
+    "sentenceCount": 11
+  },
+  {
+    "id": "fr-book-0028-the-race",
+    "language": "fr",
+    "level": "B1",
+    "title": "La course",
+    "summary": "One day the rabbit found a snail. He said to the snail, \"You can't run! All you know is how to crawl on the ground.\"",
+    "dir": "ltr",
+    "wordCount": 177,
+    "sentenceCount": 11
+  },
+  {
     "id": "fr-la-rencontre-au-marche",
     "language": "fr",
     "level": "B1",
@@ -17,6 +37,16 @@
     "summary": "Two strangers meet at a cheese stall in a Lyon market and discover they both want the last portion of Comté.",
     "dir": "ltr",
     "wordCount": 194,
+    "sentenceCount": 11
+  },
+  {
+    "id": "fr-book-0177-little-dog",
+    "language": "fr",
+    "level": "B1",
+    "title": "Petit Chien",
+    "summary": "One day Little Dog was playing with a ball.",
+    "dir": "ltr",
+    "wordCount": 179,
     "sentenceCount": 11
   },
   {
@@ -28,6 +58,16 @@
     "dir": "ltr",
     "wordCount": 183,
     "sentenceCount": 8
+  },
+  {
+    "id": "fr-book-0132-no-pigs-allowed",
+    "language": "fr",
+    "level": "B1",
+    "title": "Interdit aux cochons",
+    "summary": "Years ago, a group of horned animals decided to have a big party high up in the mountains. They only invited other animals with horns. No one else.",
+    "dir": "ltr",
+    "wordCount": 188,
+    "sentenceCount": 10
   },
   {
     "id": "fr-un-dimanche-en-provence",

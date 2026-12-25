@@ -1,0 +1,112 @@
+[
+  {
+    "id": "ru-poem-infant-joy",
+    "language": "ru",
+    "level": "A1",
+    "title": "Младенческая радость",
+    "summary": "A poem by William Blake.",
+    "dir": "ltr",
+    "wordCount": 48,
+    "sentenceCount": 12
+  },
+  {
+    "id": "ru-gasp-0087-i-like-to-read",
+    "language": "ru",
+    "level": "A1",
+    "title": "Я люблю читать!",
+    "summary": "I like to read.",
+    "dir": "ltr",
+    "wordCount": 37,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-book-0331-rain",
+    "language": "ru",
+    "level": "A1",
+    "title": "Дождь",
+    "summary": "I love water.",
+    "dir": "ltr",
+    "wordCount": 41,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-book-0241-accident",
+    "language": "ru",
+    "level": "A1",
+    "title": "Авария",
+    "summary": "I saw a big truck driving down the road.",
+    "dir": "ltr",
+    "wordCount": 42,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-gasp-0156-the-hungry-crocodile",
+    "language": "ru",
+    "level": "A1",
+    "title": "Голодный крокодил",
+    "summary": "Once there was a very hungry crocodile.",
+    "dir": "ltr",
+    "wordCount": 32,
+    "sentenceCount": 5
+  },
+  {
+    "id": "ru-a-snowy-walk",
+    "language": "ru",
+    "level": "A1",
+    "title": "Красная варежка на снегу",
+    "summary": "On the first snowy morning in Yekaterinburg, Lena follows a trail of small footprints to return a child’s red mitten.",
+    "dir": "ltr",
+    "wordCount": 60,
+    "sentenceCount": 7
+  },
+  {
+    "id": "ru-book-0193-two-hungry-boys",
+    "language": "ru",
+    "level": "A1",
+    "title": "Два голодных мальчика",
+    "summary": "Ben and Thabo are two hungry boys.",
+    "dir": "ltr",
+    "wordCount": 44,
+    "sentenceCount": 5
+  },
+  {
+    "id": "ru-the-metro-ticket",
+    "language": "ru",
+    "level": "A1",
+    "title": "Карта у Ленинградского вокзала",
+    "summary": "Maria arrives in Moscow with a suitcase and coins, but the metro machine offers more ticket choices than she expected.",
+    "dir": "ltr",
+    "wordCount": 66,
+    "sentenceCount": 7
+  },
+  {
+    "id": "ru-morning-at-the-bakery",
+    "language": "ru",
+    "level": "A1",
+    "title": "Последняя булочка с корицей",
+    "summary": "Anna reaches a bakery on Vasilyevsky Island just as another customer buys the cinnamon bun she came for.",
+    "dir": "ltr",
+    "wordCount": 67,
+    "sentenceCount": 7
+  },
+  {
+    "id": "ru-lunch-at-the-dacha",
+    "language": "ru",
+    "level": "A1",
+    "title": "Нет соли для помидоров",
+    "summary": "At a Sunday lunch outside Tula, a bowl of garden tomatoes is ready before anyone notices the empty salt jar.",
+    "dir": "ltr",
+    "wordCount": 71,
+    "sentenceCount": 7
+  },
+  {
+    "id": "ru-the-new-neighbor",
+    "language": "ru",
+    "level": "A1",
+    "title": "Ключ не поворачивается",
+    "summary": "Pavel’s first evening in a Kazan apartment begins with a basil plant, two heavy bags, and a stubborn front-door key.",
+    "dir": "ltr",
+    "wordCount": 71,
+    "sentenceCount": 7
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ru-book-0037-king-of-the-birds",
+    "language": "ru",
+    "level": "B2",
+    "title": "Король птиц",
+    "summary": "Once long ago, the birds had a meeting. They wanted a king, just like people and animals. Which bird should be king?",
+    "dir": "ltr",
+    "wordCount": 387,
+    "sentenceCount": 26
+  },
+  {
+    "id": "ru-book-0062-nangila-s-courage",
+    "language": "ru",
+    "level": "B2",
+    "title": "Смелость Нангилы",
+    "summary": "Long ago, there was a man who had a very serious wound on his leg. He could not stand or walk. This man lived in a village with his wife and their children.",
+    "dir": "ltr",
+    "wordCount": 351,
+    "sentenceCount": 25
+  },
+  {
+    "id": "ru-book-0164-hare-and-elephant",
+    "language": "ru",
+    "level": "B2",
+    "title": "Заяц и Слон",
+    "summary": "Long, long time ago, there lived Hare and Elephant. Hare was clever and cunning. Elephant was slow and vain.",
+    "dir": "ltr",
+    "wordCount": 362,
+    "sentenceCount": 24
+  }
+]

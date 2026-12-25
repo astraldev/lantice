@@ -10,6 +10,46 @@
     "sentenceCount": 16
   },
   {
+    "id": "ja-book-0216-the-day-the-sun-went-away",
+    "language": "ja",
+    "level": "B1",
+    "title": "太陽がいなくなった日",
+    "summary": "Mother Sun decided to visit her sister, the moon. Sister Moon lives on the other side of the sky. \"I will be back soon,\" said Sun to the clouds.",
+    "dir": "ltr",
+    "wordCount": 262,
+    "sentenceCount": 13
+  },
+  {
+    "id": "ja-book-0361-the-man-and-the-lion",
+    "language": "ja",
+    "level": "B1",
+    "title": "男とライオン",
+    "summary": "Once upon a time, there was a man walking in the bush. Suddenly he met a Lion!",
+    "dir": "ltr",
+    "wordCount": 245,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ja-book-0028-the-race",
+    "language": "ja",
+    "level": "B1",
+    "title": "競走",
+    "summary": "One day the rabbit found a snail. He said to the snail, \"You can't run! All you know is how to crawl on the ground.\"",
+    "dir": "ltr",
+    "wordCount": 235,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ja-book-0177-little-dog",
+    "language": "ja",
+    "level": "B1",
+    "title": "小さな犬",
+    "summary": "One day Little Dog was playing with a ball.",
+    "dir": "ltr",
+    "wordCount": 250,
+    "sentenceCount": 10
+  },
+  {
     "id": "ja-gasp-0141-chicken-and-millipede",
     "language": "ja",
     "level": "B1",
@@ -18,6 +58,26 @@
     "dir": "ltr",
     "wordCount": 371,
     "sentenceCount": 19
+  },
+  {
+    "id": "ja-book-0132-no-pigs-allowed",
+    "language": "ja",
+    "level": "B1",
+    "title": "ブタはお断り",
+    "summary": "Years ago, a group of horned animals decided to have a big party high up in the mountains. They only invited other animals with horns. No one else.",
+    "dir": "ltr",
+    "wordCount": 249,
+    "sentenceCount": 10
+  },
+  {
+    "id": "ja-book-0314-fox-and-rooster",
+    "language": "ja",
+    "level": "B1",
+    "title": "キツネとオンドリ",
+    "summary": "There was a time when all the animals lived together as friends. One day they decided to have a meeting to elect a king.",
+    "dir": "ltr",
+    "wordCount": 414,
+    "sentenceCount": 15
   },
   {
     "id": "ja-gasp-0234-andiswa-soccer-star",

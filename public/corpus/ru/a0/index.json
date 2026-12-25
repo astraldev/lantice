@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ru-gasp-0253-my-picture-book",
+    "language": "ru",
+    "level": "A0",
+    "title": "Моя книжка с картинками",
+    "summary": "A girl",
+    "dir": "ltr",
+    "wordCount": 4,
+    "sentenceCount": 4
+  },
+  {
+    "id": "ru-book-0223-domestic-animals",
+    "language": "ru",
+    "level": "A0",
+    "title": "Домашние животные",
+    "summary": "Ben keeps animals.",
+    "dir": "ltr",
+    "wordCount": 18,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-gasp-0008-what-are-you-doing",
+    "language": "ru",
+    "level": "A0",
+    "title": "Что ты делаешь?",
+    "summary": "I am singing.",
+    "dir": "ltr",
+    "wordCount": 18,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-gasp-0002-look-at-the-animals",
+    "language": "ru",
+    "level": "A0",
+    "title": "Посмотри на животных",
+    "summary": "Look at the animals.",
+    "dir": "ltr",
+    "wordCount": 24,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-book-0309-little-and-big",
+    "language": "ru",
+    "level": "A0",
+    "title": "Маленький и большой",
+    "summary": "Little hat, big hat.",
+    "dir": "ltr",
+    "wordCount": 21,
+    "sentenceCount": 6
+  },
+  {
+    "id": "ru-book-0240-pendo-our-cow",
+    "language": "ru",
+    "level": "A0",
+    "title": "Пендо, наша корова",
+    "summary": "This is Ndalo.",
+    "dir": "ltr",
+    "wordCount": 49,
+    "sentenceCount": 12
+  },
+  {
+    "id": "ru-book-0041-my-family",
+    "language": "ru",
+    "level": "A0",
+    "title": "Моя семья",
+    "summary": "My brother is reading a school book.",
+    "dir": "ltr",
+    "wordCount": 36,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-book-0364-houses",
+    "language": "ru",
+    "level": "A0",
+    "title": "Дома",
+    "summary": "Mzi lives in a thatched house.",
+    "dir": "ltr",
+    "wordCount": 38,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-book-0068-how-many",
+    "language": "ru",
+    "level": "A0",
+    "title": "Сколько?",
+    "summary": "How many legs do two ladybirds have?",
+    "dir": "ltr",
+    "wordCount": 41,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-book-0199-i-can-do-this",
+    "language": "ru",
+    "level": "A0",
+    "title": "Я умею это делать",
+    "summary": "I can do this. I can hop.",
+    "dir": "ltr",
+    "wordCount": 56,
+    "sentenceCount": 8
+  }
+]

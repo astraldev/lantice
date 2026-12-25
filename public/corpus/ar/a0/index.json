@@ -10,6 +10,16 @@
     "sentenceCount": 4
   },
   {
+    "id": "ar-book-0223-domestic-animals",
+    "language": "ar",
+    "level": "A0",
+    "title": "الحيوانات الأليفة",
+    "summary": "Ben keeps animals.",
+    "dir": "rtl",
+    "wordCount": 18,
+    "sentenceCount": 8
+  },
+  {
     "id": "ar-gasp-0231-weather-book",
     "language": "ar",
     "level": "A0",
@@ -40,6 +50,26 @@
     "sentenceCount": 8
   },
   {
+    "id": "ar-book-0041-my-family",
+    "language": "ar",
+    "level": "A0",
+    "title": "عائلتي",
+    "summary": "My brother is reading a school book.",
+    "dir": "rtl",
+    "wordCount": 32,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0240-pendo-our-cow",
+    "language": "ar",
+    "level": "A0",
+    "title": "بندو بقرتنا",
+    "summary": "This is Ndalo.",
+    "dir": "rtl",
+    "wordCount": 48,
+    "sentenceCount": 12
+  },
+  {
     "id": "ar-gasp-0112-my-body",
     "language": "ar",
     "level": "A0",
@@ -47,6 +77,26 @@
     "summary": "I can run with it.",
     "dir": "rtl",
     "wordCount": 33,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0364-houses",
+    "language": "ar",
+    "level": "A0",
+    "title": "بيوت",
+    "summary": "Mzi lives in a thatched house.",
+    "dir": "rtl",
+    "wordCount": 37,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0199-i-can-do-this",
+    "language": "ar",
+    "level": "A0",
+    "title": "أستطيع أن أفعل هذا",
+    "summary": "I can do this. I can hop.",
+    "dir": "rtl",
+    "wordCount": 56,
     "sentenceCount": 8
   }
 ]

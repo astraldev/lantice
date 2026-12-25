@@ -30,6 +30,11 @@
           "folder": "ar"
         },
         {
+          "language": "ru",
+          "repository": "global-asp",
+          "folder": "ru"
+        },
+        {
           "language": "es",
           "repository": "global-asp",
           "folder": "es",
@@ -46,6 +51,24 @@
           "repository": "sbc-source",
           "folder": "fr",
           "levels": ["A0", "A1"]
+        }
+      ]
+    },
+    "poetryDb": {
+      "dataset": "PoetryDB, translated by AI for Lantice",
+      "attributionUrl": "https://poetrydb.org",
+      "poems": [
+        {
+          "id": "infant-joy",
+          "title": "Infant Joy",
+          "author": "William Blake",
+          "level": "A1"
+        },
+        {
+          "id": "autumn-fires",
+          "title": "Autumn Fires",
+          "author": "Robert Louis Stevenson",
+          "level": "A2"
         }
       ]
     }
@@ -119,6 +142,29 @@
     "no-gasp-0111-why-hippos-have-no-hair",
     "no-gasp-0141-chicken-and-millipede",
     "no-gasp-0158-hen-and-eagle",
-    "no-gasp-0234-andiswa-soccer-star"
+    "no-gasp-0234-andiswa-soccer-star",
+    "ru-gasp-0003-school-clothes",
+    "ru-gasp-0004-goat-dog-and-cow",
+    "ru-gasp-0006-anansi-and-wisdom",
+    "ru-gasp-0009-where-is-my-cat",
+    "ru-gasp-0027-decision",
+    "ru-gasp-0030-feelings",
+    "ru-gasp-0052-simbegwire",
+    "ru-gasp-0066-nozibele-and-the-three-hairs",
+    "ru-gasp-0067-cooking",
+    "ru-gasp-0072-the-honeyguide-s-revenge",
+    "ru-gasp-0095-zama-is-great",
+    "ru-gasp-0112-my-body",
+    "ru-gasp-0120-hair",
+    "ru-gasp-0127-different-plays",
+    "ru-gasp-0129-lazy-little-brother",
+    "ru-gasp-0210-tingi-and-the-cows",
+    "ru-gasp-0231-weather-book",
+    "ru-gasp-0271-two",
+    "ru-gasp-0296-tom-the-banana-seller",
+    "ru-gasp-0302-fire",
+    "ru-gasp-0327-counting-animals",
+    "ru-gasp-0337-children-of-wax",
+    "ru-gasp-0342-punishment"
   ]
 }

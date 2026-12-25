@@ -3482,3 +3482,705 @@
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":23,"token":5,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":27,"token":1,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
 {"story":"ar-gasp-0294-grandma-s-bananas","sentence":27,"token":11,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"fr-le-matin-a-la-boulangerie","sentence":2,"token":3,"text":"Sophie says","ext":{"alternatives":[{"words":"says Sophie"}]}}
+{"story":"fr-le-matin-a-la-boulangerie","sentence":3,"token":5,"text":"the baker asks","ext":{"alternatives":[{"words":"asks the baker"},{"words":"says the baker"}]}}
+{"story":"fr-le-pique-nique-au-parc","sentence":3,"token":3,"text":"replies Camille","ext":{"alternatives":[{"words":"Camille replies"},{"words":"Camille answers"},{"words":"Camille responds"}]}}
+{"story":"fr-le-pique-nique-au-parc","sentence":6,"token":18,"text":"says Léa","ext":{"alternatives":[{"words":"Léa says"}]}}
+{"story":"fr-une-promenade-le-long-de-la-seine","sentence":7,"token":4,"text":"Lucas thinks","ext":{"alternatives":[{"words":"thinks Lucas"}]}}
+{"story":"fr-une-rencontre-au-cafe","sentence":2,"token":3,"text":"Marie replies","ext":{"alternatives":[{"words":"replies Marie"},{"words":"answers Marie"},{"words":"responds Marie"}]}}
+{"story":"fr-une-rencontre-au-cafe","sentence":4,"token":5,"text":"Marie replies","ext":{"alternatives":[{"words":"replies Marie"},{"words":"answers Marie"},{"words":"responds Marie"}]}}
+{"story":"fr-une-rencontre-au-cafe","sentence":6,"token":4,"text":"Marie says","ext":{"alternatives":[{"words":"says Marie"}]}}
+{"story":"fr-un-diner-entre-amis","sentence":1,"token":5,"text":"Julie suggests","ext":{"alternatives":[{"words":"suggests Julie"},{"words":"proposes Julie"}]}}
+{"story":"fr-un-diner-entre-amis","sentence":1,"token":12,"text":"Paul replies","ext":{"alternatives":[{"words":"replies Paul"},{"words":"answers Paul"},{"words":"responds Paul"}]}}
+{"story":"fr-un-diner-entre-amis","sentence":4,"token":4,"text":"Julie says","ext":{"alternatives":[{"words":"says Julie"}]}}
+{"story":"fr-un-diner-entre-amis","sentence":8,"token":10,"text":"Paul exclaims","ext":{"alternatives":[{"words":"exclaims Paul"}]}}
+{"story":"fr-au-marche","sentence":2,"token":9,"text":"Claire says","ext":{"alternatives":[{"words":"says Claire"}]}}
+{"story":"fr-au-marche","sentence":6,"token":4,"text":"the seller replies","ext":{"alternatives":[{"words":"replies the seller"},{"words":"replies the vendor"}]}}
+{"story":"fr-la-rencontre-au-marche","sentence":2,"token":8,"text":"the cheesemonger announced","ext":{"alternatives":[{"words":"announced the cheesemonger"},{"words":"declared the cheesemonger"},{"words":"announced the cheesemaker"},{"words":"declared the cheesemaker"}]}}
+{"story":"fr-la-rencontre-au-marche","sentence":4,"token":3,"text":"Hugo offered","ext":{"alternatives":[{"words":"offered Hugo"},{"words":"suggested Hugo"},{"words":"said Hugo"}]}}
+{"story":"fr-la-rencontre-au-marche","sentence":9,"token":14,"text":"asked Hugo","ext":{"alternatives":[{"words":"Hugo asked"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":6,"token":4,"text":"asked Sophie","ext":{"alternatives":[{"words":"Sophie asked"}]}}
+{"story":"fr-la-reunion-des-anciens","sentence":7,"token":5,"text":"Pierre murmured","ext":{"alternatives":[{"words":"murmured Pierre"},{"words":"whispered Pierre"}]}}
+{"story":"fr-la-carte-postale","sentence":16,"token":4,"text":"Mathilde said","ext":{"alternatives":[{"words":"said Mathilde"}]}}
+{"story":"fr-le-diner-de-la-discorde","sentence":15,"token":7,"text":"Clara replied","ext":{"alternatives":[{"words":"replied Clara"},{"words":"answered Clara"},{"words":"retorted Clara"},{"words":"responded Clara"}]}}
+{"story":"fr-le-stage-qui-change-tout","sentence":17,"token":16,"text":"the latter explained","ext":{"alternatives":[{"words":"explained the latter"}]}}
+{"story":"ja-gasp-0089-khalai-talks-to-plants","sentence":6,"token":16,"text":"asks Khalai","ext":{"alternatives":[{"words":"Khalai asks"}]}}
+{"story":"ja-gasp-0089-khalai-talks-to-plants","sentence":7,"token":5,"text":"sighs Khalai","ext":{"alternatives":[{"words":"Khalai sighs"}]}}
+{"story":"ja-gasp-0089-khalai-talks-to-plants","sentence":7,"token":14,"text":"says Khalai","ext":{"alternatives":[{"words":"Khalai says"}]}}
+{"story":"ja-gasp-0342-punishment","sentence":1,"token":14,"text":"says mama","ext":{"alternatives":[{"words":"mama says"},{"words":"mom says"}]}}
+{"story":"ja-gasp-0342-punishment","sentence":3,"token":5,"text":"shouts my little brother","ext":{"alternatives":[{"words":"my little brother shouts"},{"words":"my younger brother shouts"}]}}
+{"story":"ja-gasp-0342-punishment","sentence":6,"token":6,"text":"asks little brother","ext":{"alternatives":[{"words":"little brother asks"}]}}
+{"story":"ja-gasp-0342-punishment","sentence":7,"token":6,"text":"warns mama","ext":{"alternatives":[{"words":"mama warns"},{"words":"mom warns"},{"words":"mum warns"}]}}
+{"story":"ja-gasp-0342-punishment","sentence":9,"token":5,"text":"whispers Rahim","ext":{"alternatives":[{"words":"Rahim whispers"}]}}
+{"story":"ja-gasp-0141-chicken-and-millipede","sentence":12,"token":10,"text":"cried the voice","ext":{"alternatives":[{"words":"the voice cried"}]}}
+{"story":"ja-gasp-0072-the-honeyguide-s-revenge","sentence":28,"token":19,"text":"thought Gingile","ext":{"alternatives":[{"words":"Gingile thought"}]}}
+{"story":"ja-gasp-0243-holidays-with-grandmother","sentence":11,"token":18,"text":"said Odongo","ext":{"alternatives":[{"words":"Odongo said"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":18,"token":17,"text":"said the man","ext":{"alternatives":[{"words":"the man said"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":24,"token":23,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":25,"token":8,"text":"replied Magozwe","ext":{"alternatives":[{"words":"Magozwe replied"},{"words":"Magozwe answered"},{"words":"Magozwe responded"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":25,"token":14,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":26,"token":6,"text":"said Magozwe","ext":{"alternatives":[{"words":"Magozwe said"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":5,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":15,"text":"replied Magozwe","ext":{"alternatives":[{"words":"Magozwe replied"},{"words":"Magozwe answered"},{"words":"Magozwe responded"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":42,"token":21,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"ja-gasp-0262-magozwe","sentence":43,"token":4,"text":"said Magozwe","ext":{"alternatives":[{"words":"Magozwe said"}]}}
+{"story":"ja-gasp-0315-sakima-s-song","sentence":13,"token":5,"text":"Sakima asked","ext":{"alternatives":[{"words":"asked Sakima"}]}}
+{"story":"no-gasp-0089-khalai-talks-to-plants","sentence":6,"token":16,"text":"asks Khalai","ext":{"alternatives":[{"words":"Khalai asks"}]}}
+{"story":"no-gasp-0089-khalai-talks-to-plants","sentence":7,"token":5,"text":"sighs Khalai","ext":{"alternatives":[{"words":"Khalai sighs"}]}}
+{"story":"no-gasp-0089-khalai-talks-to-plants","sentence":7,"token":14,"text":"says Khalai","ext":{"alternatives":[{"words":"Khalai says"}]}}
+{"story":"no-gasp-0095-zama-is-great","sentence":2,"token":4,"text":"says Ma","ext":{"alternatives":[{"words":"Ma says"},{"words":"Mom says"},{"words":"Mum says"},{"words":"Mama says"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":4,"token":7,"text":"replied Mr Big Head","ext":{"alternatives":[{"words":"Mr Big Head replied"},{"words":"Mr Big Head answered"},{"words":"Mr Big Head responded"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":5,"token":2,"text":"said Mr Fly","ext":{"alternatives":[{"words":"Mr Fly said"}]}}
+{"story":"no-gasp-0287-mr-fly-and-mr-big-head","sentence":5,"token":9,"text":"said Mr Big Head","ext":{"alternatives":[{"words":"Mr Big Head said"}]}}
+{"story":"no-gasp-0342-punishment","sentence":1,"token":14,"text":"says mama","ext":{"alternatives":[{"words":"mama says"}]}}
+{"story":"no-gasp-0342-punishment","sentence":3,"token":5,"text":"shouts my little brother","ext":{"alternatives":[{"words":"my little brother shouts"}]}}
+{"story":"no-gasp-0342-punishment","sentence":6,"token":6,"text":"asks little brother","ext":{"alternatives":[{"words":"little brother asks"}]}}
+{"story":"no-gasp-0342-punishment","sentence":7,"token":6,"text":"warns mama","ext":{"alternatives":[{"words":"mama warns"},{"words":"mama says"}]}}
+{"story":"no-gasp-0342-punishment","sentence":9,"token":5,"text":"whispers Rahim","ext":{"alternatives":[{"words":"Rahim whispers"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":8,"token":9,"text":"said Nozibele","ext":{"alternatives":[{"words":"Nozibele said"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":8,"token":17,"text":"said the dog","ext":{"alternatives":[{"words":"the dog said"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":9,"token":22,"text":"said the dog","ext":{"alternatives":[{"words":"the dog said"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":11,"token":9,"text":"Nozibele answered","ext":{"alternatives":[{"words":"answered Nozibele"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":17,"token":20,"text":"said the first hair","ext":{"alternatives":[{"words":"the first hair said"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":18,"token":5,"text":"said the second hair","ext":{"alternatives":[{"words":"the second hair said"}]}}
+{"story":"no-gasp-0066-nozibele-and-the-three-hairs","sentence":18,"token":14,"text":"said the third hair","ext":{"alternatives":[{"words":"the third hair said"}]}}
+{"story":"no-gasp-0204-akatope","sentence":14,"token":4,"text":"the elderly woman wondered","ext":{"alternatives":[{"words":"wondered the elderly woman"},{"words":"thought the elderly woman"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":6,"token":10,"text":"said Anita","ext":{"alternatives":[{"words":"Anita said"}]}}
+{"story":"no-gasp-0052-simbegwire","sentence":19,"token":12,"text":"Anita shouted","ext":{"alternatives":[{"words":"shouted Anita"}]}}
+{"story":"no-gasp-0201-donkey-child","sentence":2,"token":17,"text":"the little girl's people decided","ext":{"alternatives":[{"words":"decided the little girl's people"}]}}
+{"story":"no-gasp-0201-donkey-child","sentence":6,"token":18,"text":"said some","ext":{"alternatives":[{"words":"some said"}]}}
+{"story":"no-gasp-0201-donkey-child","sentence":7,"token":7,"text":"said others","ext":{"alternatives":[{"words":"others said"}]}}
+{"story":"no-gasp-0243-holidays-with-grandmother","sentence":11,"token":18,"text":"said Odongo","ext":{"alternatives":[{"words":"Odongo said"}]}}
+{"story":"no-gasp-0243-holidays-with-grandmother","sentence":12,"token":4,"text":"said Apiyo","ext":{"alternatives":[{"words":"Apiyo said"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":18,"token":17,"text":"said the man","ext":{"alternatives":[{"words":"the man said"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":24,"token":23,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":25,"token":8,"text":"replied Magozwe","ext":{"alternatives":[{"words":"Magozwe replied"},{"words":"Magozwe answered"},{"words":"Magozwe responded"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":25,"token":14,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":26,"token":6,"text":"said Magozwe","ext":{"alternatives":[{"words":"Magozwe said"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":42,"token":5,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":42,"token":15,"text":"replied Magozwe","ext":{"alternatives":[{"words":"Magozwe replied"},{"words":"Magozwe answered"},{"words":"Magozwe responded"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":42,"token":21,"text":"asked Thomas","ext":{"alternatives":[{"words":"Thomas asked"}]}}
+{"story":"no-gasp-0262-magozwe","sentence":43,"token":4,"text":"said Magozwe","ext":{"alternatives":[{"words":"Magozwe said"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":2,"token":4,"text":"cried Vusi","ext":{"alternatives":[{"words":"Vusi cried"},{"words":"Vusi shouted"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":4,"token":22,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":6,"token":16,"text":"asked one","ext":{"alternatives":[{"words":"one asked"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":8,"token":4,"text":"cried Vusi","ext":{"alternatives":[{"words":"Vusi cried"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":11,"token":14,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":12,"token":18,"text":"asked the cow","ext":{"alternatives":[{"words":"the cow asked"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":14,"token":4,"text":"cried Vusi","ext":{"alternatives":[{"words":"Vusi cried"}]}}
+{"story":"no-gasp-0291-what-vusi-s-sister-said","sentence":19,"token":4,"text":"cried Vusi","ext":{"alternatives":[{"words":"Vusi cried"}]}}
+{"story":"no-gasp-0294-grandma-s-bananas","sentence":18,"token":5,"text":"Grandma asked","ext":{"alternatives":[{"words":"asked Grandma"}]}}
+{"story":"no-gasp-0315-sakima-s-song","sentence":13,"token":5,"text":"Sakima asked","ext":{"alternatives":[{"words":"asked Sakima"}]}}
+{"story":"es-el-cafe-de-la-manana","sentence":5,"token":8,"text":"María thinks","ext":{"alternatives":[{"words":"thinks María"}]}}
+{"story":"es-el-mercado","sentence":3,"token":3,"text":"Pedro says","ext":{"alternatives":[{"words":"says Pedro"}]}}
+{"story":"es-el-parque","sentence":3,"token":12,"text":"Sofía replies","ext":{"alternatives":[{"words":"replies Sofía"},{"words":"answers Sofía"},{"words":"responds Sofía"}]}}
+{"story":"es-la-cena","sentence":3,"token":5,"text":"Grandmother remarks","ext":{"alternatives":[{"words":"remarks Grandmother"},{"words":"says Grandmother"},{"words":"comments Grandmother"}]}}
+{"story":"es-la-cena","sentence":5,"token":7,"text":"the father says","ext":{"alternatives":[{"words":"says the father"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":2,"token":13,"text":"said Marcos","ext":{"alternatives":[{"words":"Marcos said"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":6,"token":3,"text":"said Carla","ext":{"alternatives":[{"words":"Carla said"}]}}
+{"story":"es-el-puente-de-septiembre","sentence":12,"token":8,"text":"said Marcos","ext":{"alternatives":[{"words":"Marcos said"}]}}
+{"story":"es-la-cola-en-el-banco","sentence":9,"token":13,"text":"said the lady","ext":{"alternatives":[{"words":"the lady said"}]}}
+{"story":"es-la-fila-en-la-farmacia","sentence":6,"token":10,"text":"the stranger advises","ext":{"alternatives":[{"words":"advises the stranger"},{"words":"recommends the stranger"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":6,"token":7,"text":"Paula said","ext":{"alternatives":[{"words":"said Paula"}]}}
+{"story":"es-el-ascensor-que-no-llega","sentence":13,"token":11,"text":"Paula said","ext":{"alternatives":[{"words":"said Paula"}]}}
+{"story":"es-el-juicio","sentence":5,"token":6,"text":"Andrea began","ext":{"alternatives":[{"words":"began Andrea"}]}}
+{"story":"es-el-juicio","sentence":7,"token":4,"text":"Andrea replied","ext":{"alternatives":[{"words":"replied Andrea"},{"words":"answered Andrea"},{"words":"responded Andrea"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":5,"token":5,"text":"Clara asked","ext":{"alternatives":[{"words":"asked Clara"}]}}
+{"story":"es-el-mercado-de-artesanos","sentence":11,"token":4,"text":"Clara asked","ext":{"alternatives":[{"words":"asked Clara"}]}}
+{"story":"es-el-vuelo-reprogramado","sentence":3,"token":7,"text":"said the agent","ext":{"alternatives":[{"words":"the agent said"}]}}
+{"story":"es-la-entrevista-final","sentence":6,"token":21,"text":"the woman asked","ext":{"alternatives":[{"words":"asked the woman"}]}}
+{"story":"es-la-entrevista-final","sentence":13,"token":2,"text":"said Valeria","ext":{"alternatives":[{"words":"Valeria said"}]}}
+{"story":"de-der-regentag-in-berlin","sentence":2,"token":18,"text":"says the sign","ext":{"alternatives":[{"words":"the sign says"},{"words":"the sign reads"},{"words":"the plaque says"},{"words":"the plaque reads"}]}}
+{"story":"de-ein-tag-im-schwarzwald","sentence":2,"token":5,"text":"says Maria","ext":{"alternatives":[{"words":"Maria says"},{"words":"Maria said"}]}}
+{"story":"de-ein-tag-im-schwarzwald","sentence":5,"token":6,"text":"says Jan","ext":{"alternatives":[{"words":"Jan says"}]}}
+{"story":"de-ein-tag-im-schwarzwald","sentence":6,"token":6,"text":"replies Maria","ext":{"alternatives":[{"words":"Maria replies"},{"words":"Maria answers"},{"words":"Maria responds"}]}}
+{"story":"de-im-biergarten","sentence":1,"token":16,"text":"Lisa asks","ext":{"alternatives":[{"words":"asks Lisa"}]}}
+{"story":"de-im-biergarten","sentence":2,"token":4,"text":"Felix replies","ext":{"alternatives":[{"words":"replies Felix"},{"words":"answers Felix"},{"words":"responds Felix"}]}}
+{"story":"de-im-biergarten","sentence":9,"token":15,"text":"Felix says","ext":{"alternatives":[{"words":"says Felix"}]}}
+{"story":"de-das-abendessen-mit-freunden","sentence":12,"token":2,"text":"Maria says","ext":{"alternatives":[{"words":"says Maria"}]}}
+{"story":"de-das-dorf-im-schwarzwald","sentence":7,"token":10,"text":"said Mrs Mösle","ext":{"alternatives":[{"words":"Mrs Mösle said"}]}}
+{"story":"de-der-kunstmarkt","sentence":16,"token":5,"text":"the gallery owner continued","ext":{"alternatives":[{"words":"continued the gallery owner"}]}}
+{"story":"de-der-kunstmarkt","sentence":20,"token":14,"text":"the gallery owner asked","ext":{"alternatives":[{"words":"asked the gallery owner"}]}}
+{"story":"de-der-testtag","sentence":4,"token":5,"text":"Klara thinks","ext":{"alternatives":[{"words":"thinks Klara"},{"words":"muses Klara"}]}}
+{"story":"de-die-fusion","sentence":6,"token":8,"text":"said Dr Brenner","ext":{"alternatives":[{"words":"Dr Brenner said"}]}}
+{"story":"de-die-fusion","sentence":13,"token":17,"text":"Mr Krüger added","ext":{"alternatives":[{"words":"added Mr Krüger"}]}}
+{"story":"ar-gasp-0141-chicken-and-millipede","sentence":12,"token":10,"text":"cried the voice","ext":{"alternatives":[{"words":"the voice cried"}]}}
+{"story":"ar-gasp-0158-hen-and-eagle","sentence":2,"token":8,"text":"said Eagle","ext":{"alternatives":[{"words":"Eagle said"}]}}
+{"story":"ar-gasp-0158-hen-and-eagle","sentence":14,"token":25,"text":"said Eagle","ext":{"alternatives":[{"words":"Eagle said"}]}}
+{"story":"ar-gasp-0294-grandma-s-bananas","sentence":17,"token":12,"text":"Grandma asked","ext":{"alternatives":[{"words":"asked Grandma"}]}}
+{"story":"ar-gasp-0315-sakima-s-song","sentence":13,"token":5,"text":"Sakima asked","ext":{"alternatives":[{"words":"asked Sakima"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":1,"token":2,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":1,"token":7,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":2,"token":13,"text":"said another","ext":{"alternatives":[{"words":"another said"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":3,"token":3,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":4,"token":2,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":5,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":5,"token":15,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":5,"token":6,"text":"said Peacock","ext":{"alternatives":[{"words":"Peacock said"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":5,"token":19,"text":"said Owl","ext":{"alternatives":[{"words":"Owl said"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":8,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":12,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":12,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":13,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":13,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":15,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":15,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":16,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":16,"token":7,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":17,"token":20,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0037-king-of-the-birds","sentence":17,"token":14,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ru-book-0062-nangila-s-courage","sentence":0,"token":16,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ru-book-0062-nangila-s-courage","sentence":8,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ru-book-0062-nangila-s-courage","sentence":12,"token":4,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0062-nangila-s-courage","sentence":20,"token":15,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ru-book-0062-nangila-s-courage","sentence":20,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"ru-book-0164-hare-and-elephant","sentence":9,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ru-book-0164-hare-and-elephant","sentence":12,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ru-book-0164-hare-and-elephant","sentence":13,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ru-book-0164-hare-and-elephant","sentence":18,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ru-book-0164-hare-and-elephant","sentence":19,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"ru-book-0024-the-sick-hyena","sentence":0,"token":25,"text":"couldn't","ext":{"alternatives":[{"words":"could not"}]}}
+{"story":"ru-book-0024-the-sick-hyena","sentence":6,"token":3,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ru-book-0024-the-sick-hyena","sentence":7,"token":11,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ru-book-0024-the-sick-hyena","sentence":7,"token":1,"text":"I'm","ext":{"alternatives":[{"words":"I am"}]}}
+{"story":"ru-book-0024-the-sick-hyena","sentence":9,"token":15,"text":"haven't","ext":{"alternatives":[{"words":"have not"}]}}
+{"story":"ru-book-0024-the-sick-hyena","sentence":9,"token":0,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ru-book-0024-the-sick-hyena","sentence":10,"token":13,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ru-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0028-the-race","sentence":8,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0028-the-race","sentence":8,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0028-the-race","sentence":9,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0045-the-clever-jackal-and-the-foolish-crow","sentence":3,"token":15,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ru-book-0045-the-clever-jackal-and-the-foolish-crow","sentence":6,"token":8,"text":"You're","ext":{"alternatives":[{"words":"you are"}]}}
+{"story":"ru-book-0054-how-tortoise-s-nose-became-crooked","sentence":3,"token":5,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0054-how-tortoise-s-nose-became-crooked","sentence":8,"token":4,"text":"shouted Tortoise","ext":{"alternatives":[{"words":"Tortoise shouted"}]}}
+{"story":"ru-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ru-book-0132-no-pigs-allowed","sentence":10,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ru-book-0177-little-dog","sentence":2,"token":3,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0177-little-dog","sentence":3,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0177-little-dog","sentence":3,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ru-book-0177-little-dog","sentence":3,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}
+{"story":"ru-book-0177-little-dog","sentence":4,"token":20,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ru-book-0177-little-dog","sentence":4,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ru-book-0177-little-dog","sentence":5,"token":14,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"ru-book-0177-little-dog","sentence":6,"token":9,"text":"said Little Cat","ext":{"alternatives":[{"words":"Little Cat said"}]}}
+{"story":"ru-book-0177-little-dog","sentence":7,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0177-little-dog","sentence":9,"token":8,"text":"let us","ext":{"alternatives":[{"words":"let's"}]}}
+{"story":"ru-book-0216-the-day-the-sun-went-away","sentence":1,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ru-book-0314-fox-and-rooster","sentence":2,"token":11,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ru-book-0314-fox-and-rooster","sentence":7,"token":10,"text":"replied Monkey","ext":{"alternatives":[{"words":"Monkey replied"}]}}
+{"story":"ru-book-0314-fox-and-rooster","sentence":8,"token":11,"text":"said Monkey","ext":{"alternatives":[{"words":"Monkey said"}]}}
+{"story":"ru-book-0314-fox-and-rooster","sentence":11,"token":20,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ru-book-0314-fox-and-rooster","sentence":12,"token":4,"text":"yelled Fox","ext":{"alternatives":[{"words":"Fox yelled"}]}}
+{"story":"ru-book-0314-fox-and-rooster","sentence":13,"token":2,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ru-book-0361-the-man-and-the-lion","sentence":2,"token":8,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ru-book-0043-fire-s-story","sentence":2,"token":0,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"ru-book-0043-fire-s-story","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0043-fire-s-story","sentence":7,"token":11,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ru-book-0136-hamisi-s-lucky-day","sentence":1,"token":8,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"ru-book-0136-hamisi-s-lucky-day","sentence":3,"token":1,"text":"she is","ext":{"alternatives":[{"words":"she's"}]}}
+{"story":"ru-book-0136-hamisi-s-lucky-day","sentence":5,"token":1,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"ru-book-0136-hamisi-s-lucky-day","sentence":6,"token":6,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ru-book-0136-hamisi-s-lucky-day","sentence":7,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ru-book-0339-new-shoes","sentence":7,"token":9,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ru-book-0350-a-house-for-mouse","sentence":2,"token":7,"text":"said Puppy","ext":{"alternatives":[{"words":"Puppy said"}]}}
+{"story":"ru-book-0350-a-house-for-mouse","sentence":2,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ru-book-0350-a-house-for-mouse","sentence":4,"token":7,"text":"said Parrot","ext":{"alternatives":[{"words":"Parrot said"}]}}
+{"story":"ru-book-0350-a-house-for-mouse","sentence":4,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ru-book-0350-a-house-for-mouse","sentence":6,"token":7,"text":"said Fish","ext":{"alternatives":[{"words":"Fish said"}]}}
+{"story":"ru-book-0350-a-house-for-mouse","sentence":6,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ru-book-0241-accident","sentence":3,"token":1,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"ru-book-0331-rain","sentence":2,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ru-book-0331-rain","sentence":5,"token":1,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ru-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0041-my-family","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ru-book-0041-my-family","sentence":7,"token":1,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":1,"token":2,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":1,"token":7,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":1,"token":22,"text":"said another","ext":{"alternatives":[{"words":"another said"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":2,"token":3,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":3,"token":2,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":4,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":4,"token":15,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":4,"token":6,"text":"said Peacock","ext":{"alternatives":[{"words":"Peacock said"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":4,"token":19,"text":"said Owl","ext":{"alternatives":[{"words":"Owl said"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":7,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":11,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":11,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":12,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":12,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":15,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":15,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":16,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":16,"token":7,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":17,"token":20,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0037-king-of-the-birds","sentence":17,"token":14,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"no-book-0164-hare-and-elephant","sentence":9,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"no-book-0164-hare-and-elephant","sentence":12,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"no-book-0164-hare-and-elephant","sentence":13,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"no-book-0164-hare-and-elephant","sentence":18,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"no-book-0164-hare-and-elephant","sentence":19,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"no-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"no-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"no-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0028-the-race","sentence":8,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0028-the-race","sentence":8,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0028-the-race","sentence":9,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0045-the-clever-jackal-and-the-foolish-crow","sentence":3,"token":10,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"no-book-0045-the-clever-jackal-and-the-foolish-crow","sentence":6,"token":8,"text":"You're","ext":{"alternatives":[{"words":"you are"}]}}
+{"story":"no-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"no-book-0132-no-pigs-allowed","sentence":9,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"no-book-0177-little-dog","sentence":1,"token":17,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"no-book-0177-little-dog","sentence":2,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"no-book-0177-little-dog","sentence":2,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"no-book-0177-little-dog","sentence":2,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}
+{"story":"no-book-0177-little-dog","sentence":3,"token":20,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"no-book-0177-little-dog","sentence":3,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"no-book-0177-little-dog","sentence":4,"token":14,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"no-book-0177-little-dog","sentence":5,"token":9,"text":"said Little Cat","ext":{"alternatives":[{"words":"Little Cat said"}]}}
+{"story":"no-book-0177-little-dog","sentence":6,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"no-book-0177-little-dog","sentence":8,"token":8,"text":"let us","ext":{"alternatives":[{"words":"let's"}]}}
+{"story":"no-book-0216-the-day-the-sun-went-away","sentence":1,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"no-book-0314-fox-and-rooster","sentence":2,"token":11,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"no-book-0314-fox-and-rooster","sentence":7,"token":10,"text":"replied Monkey","ext":{"alternatives":[{"words":"Monkey replied"}]}}
+{"story":"no-book-0314-fox-and-rooster","sentence":7,"token":23,"text":"said Monkey","ext":{"alternatives":[{"words":"Monkey said"}]}}
+{"story":"no-book-0314-fox-and-rooster","sentence":10,"token":20,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"no-book-0314-fox-and-rooster","sentence":11,"token":4,"text":"yelled Fox","ext":{"alternatives":[{"words":"Fox yelled"}]}}
+{"story":"no-book-0314-fox-and-rooster","sentence":12,"token":2,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"no-book-0361-the-man-and-the-lion","sentence":2,"token":8,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"no-book-0212-my-little-goat","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"no-book-0241-accident","sentence":3,"token":1,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"no-book-0331-rain","sentence":2,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"no-book-0331-rain","sentence":5,"token":1,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"no-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":1,"token":2,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":1,"token":7,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":1,"token":22,"text":"said another","ext":{"alternatives":[{"words":"another said"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":2,"token":3,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":3,"token":2,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":4,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":4,"token":15,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":4,"token":6,"text":"said Peacock","ext":{"alternatives":[{"words":"Peacock said"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":4,"token":19,"text":"said Owl","ext":{"alternatives":[{"words":"Owl said"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":6,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":10,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":10,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":11,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":11,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":13,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":13,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":14,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":14,"token":7,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":16,"token":10,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0037-king-of-the-birds","sentence":16,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ja-book-0062-nangila-s-courage","sentence":0,"token":16,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ja-book-0062-nangila-s-courage","sentence":8,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ja-book-0062-nangila-s-courage","sentence":12,"token":4,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ja-book-0062-nangila-s-courage","sentence":20,"token":15,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0062-nangila-s-courage","sentence":20,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"ja-book-0164-hare-and-elephant","sentence":9,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ja-book-0164-hare-and-elephant","sentence":12,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ja-book-0164-hare-and-elephant","sentence":13,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ja-book-0164-hare-and-elephant","sentence":18,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ja-book-0164-hare-and-elephant","sentence":19,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"ja-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ja-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ja-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0028-the-race","sentence":8,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0028-the-race","sentence":8,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0028-the-race","sentence":9,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-book-0132-no-pigs-allowed","sentence":9,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-book-0177-little-dog","sentence":1,"token":17,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ja-book-0177-little-dog","sentence":2,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ja-book-0177-little-dog","sentence":2,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ja-book-0177-little-dog","sentence":2,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}
+{"story":"ja-book-0177-little-dog","sentence":3,"token":20,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0177-little-dog","sentence":3,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ja-book-0177-little-dog","sentence":4,"token":14,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"ja-book-0177-little-dog","sentence":5,"token":9,"text":"said Little Cat","ext":{"alternatives":[{"words":"Little Cat said"}]}}
+{"story":"ja-book-0177-little-dog","sentence":6,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ja-book-0177-little-dog","sentence":8,"token":8,"text":"let us","ext":{"alternatives":[{"words":"let's"}]}}
+{"story":"ja-book-0216-the-day-the-sun-went-away","sentence":1,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ja-book-0314-fox-and-rooster","sentence":2,"token":11,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-book-0314-fox-and-rooster","sentence":7,"token":10,"text":"replied Monkey","ext":{"alternatives":[{"words":"Monkey replied"}]}}
+{"story":"ja-book-0314-fox-and-rooster","sentence":7,"token":23,"text":"said Monkey","ext":{"alternatives":[{"words":"Monkey said"}]}}
+{"story":"ja-book-0314-fox-and-rooster","sentence":10,"token":20,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ja-book-0314-fox-and-rooster","sentence":11,"token":4,"text":"yelled Fox","ext":{"alternatives":[{"words":"Fox yelled"}]}}
+{"story":"ja-book-0314-fox-and-rooster","sentence":12,"token":2,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ja-book-0361-the-man-and-the-lion","sentence":2,"token":8,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ja-book-0043-fire-s-story","sentence":2,"token":0,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"ja-book-0043-fire-s-story","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0043-fire-s-story","sentence":7,"token":11,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-book-0117-friendship-between-hyena-and-hare","sentence":4,"token":5,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0117-friendship-between-hyena-and-hare","sentence":5,"token":6,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ja-book-0117-friendship-between-hyena-and-hare","sentence":5,"token":5,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":0,"token":10,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":1,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":1,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":1,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":1,"token":6,"text":"said Squirrel","ext":{"alternatives":[{"words":"Squirrel said"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":2,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":2,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":2,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":2,"token":6,"text":"said Cat","ext":{"alternatives":[{"words":"Cat said"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":3,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":3,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":3,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":3,"token":6,"text":"said Hyena","ext":{"alternatives":[{"words":"Hyena said"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":4,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":4,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":4,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":4,"token":6,"text":"said Rhinoceros","ext":{"alternatives":[{"words":"Rhinoceros said"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":5,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":5,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":5,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":5,"token":6,"text":"said Elephant","ext":{"alternatives":[{"words":"Elephant said"}]}}
+{"story":"ja-book-0174-who-is-big","sentence":7,"token":1,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0284-come-back-cat","sentence":3,"token":3,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ja-book-0284-come-back-cat","sentence":4,"token":3,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"ja-book-0284-come-back-cat","sentence":6,"token":3,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"ja-book-0339-new-shoes","sentence":7,"token":9,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ja-book-0350-a-house-for-mouse","sentence":2,"token":7,"text":"said Puppy","ext":{"alternatives":[{"words":"Puppy said"}]}}
+{"story":"ja-book-0350-a-house-for-mouse","sentence":2,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ja-book-0350-a-house-for-mouse","sentence":4,"token":7,"text":"said Parrot","ext":{"alternatives":[{"words":"Parrot said"}]}}
+{"story":"ja-book-0350-a-house-for-mouse","sentence":4,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ja-book-0350-a-house-for-mouse","sentence":6,"token":7,"text":"said Fish","ext":{"alternatives":[{"words":"Fish said"}]}}
+{"story":"ja-book-0350-a-house-for-mouse","sentence":6,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ja-book-0212-my-little-goat","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0241-accident","sentence":3,"token":1,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"ja-book-0331-rain","sentence":2,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ja-book-0331-rain","sentence":5,"token":1,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ja-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0041-my-family","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ja-book-0041-my-family","sentence":7,"token":1,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":2,"token":2,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":2,"token":7,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":2,"token":22,"text":"said another","ext":{"alternatives":[{"words":"another said"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":3,"token":3,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":4,"token":2,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":5,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":5,"token":6,"text":"said Peacock","ext":{"alternatives":[{"words":"Peacock said"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":6,"token":0,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":6,"token":4,"text":"said Owl","ext":{"alternatives":[{"words":"Owl said"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":8,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":13,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":13,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":14,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":14,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":17,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":17,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":18,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":18,"token":18,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":20,"token":20,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0037-king-of-the-birds","sentence":20,"token":14,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"fr-book-0062-nangila-s-courage","sentence":0,"token":16,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"fr-book-0062-nangila-s-courage","sentence":8,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"fr-book-0062-nangila-s-courage","sentence":13,"token":4,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"fr-book-0062-nangila-s-courage","sentence":21,"token":15,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"fr-book-0062-nangila-s-courage","sentence":21,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":9,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":13,"token":3,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":14,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":19,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":20,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"fr-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"fr-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"fr-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0028-the-race","sentence":8,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0028-the-race","sentence":8,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0028-the-race","sentence":9,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"fr-book-0132-no-pigs-allowed","sentence":9,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"fr-book-0177-little-dog","sentence":2,"token":3,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"fr-book-0177-little-dog","sentence":3,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"fr-book-0177-little-dog","sentence":3,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"fr-book-0177-little-dog","sentence":3,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}
+{"story":"fr-book-0177-little-dog","sentence":4,"token":20,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"fr-book-0177-little-dog","sentence":4,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"fr-book-0177-little-dog","sentence":5,"token":14,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"fr-book-0177-little-dog","sentence":6,"token":9,"text":"said Little Cat","ext":{"alternatives":[{"words":"Little Cat said"}]}}
+{"story":"fr-book-0177-little-dog","sentence":7,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"fr-book-0177-little-dog","sentence":9,"token":8,"text":"let us","ext":{"alternatives":[{"words":"let's"}]}}
+{"story":"fr-book-0361-the-man-and-the-lion","sentence":2,"token":8,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"fr-book-0043-fire-s-story","sentence":2,"token":0,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"fr-book-0043-fire-s-story","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0043-fire-s-story","sentence":7,"token":11,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"fr-book-0136-hamisi-s-lucky-day","sentence":1,"token":8,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"fr-book-0136-hamisi-s-lucky-day","sentence":3,"token":1,"text":"she is","ext":{"alternatives":[{"words":"she's"}]}}
+{"story":"fr-book-0136-hamisi-s-lucky-day","sentence":5,"token":1,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"fr-book-0136-hamisi-s-lucky-day","sentence":6,"token":6,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"fr-book-0136-hamisi-s-lucky-day","sentence":7,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"fr-book-0339-new-shoes","sentence":7,"token":9,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"fr-book-0350-a-house-for-mouse","sentence":2,"token":7,"text":"said Puppy","ext":{"alternatives":[{"words":"Puppy said"}]}}
+{"story":"fr-book-0350-a-house-for-mouse","sentence":2,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"fr-book-0350-a-house-for-mouse","sentence":4,"token":7,"text":"said Parrot","ext":{"alternatives":[{"words":"Parrot said"}]}}
+{"story":"fr-book-0350-a-house-for-mouse","sentence":4,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"fr-book-0350-a-house-for-mouse","sentence":6,"token":7,"text":"said Fish","ext":{"alternatives":[{"words":"Fish said"}]}}
+{"story":"fr-book-0350-a-house-for-mouse","sentence":6,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"fr-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0041-my-family","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"fr-book-0041-my-family","sentence":7,"token":1,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":2,"token":2,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":2,"token":7,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":2,"token":22,"text":"said another","ext":{"alternatives":[{"words":"another said"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":3,"token":3,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":4,"token":2,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":5,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":5,"token":15,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":5,"token":6,"text":"said Peacock","ext":{"alternatives":[{"words":"Peacock said"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":5,"token":19,"text":"said Owl","ext":{"alternatives":[{"words":"Owl said"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":8,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":13,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":13,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":14,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":14,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":17,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":17,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":18,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":18,"token":7,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":19,"token":20,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0037-king-of-the-birds","sentence":19,"token":14,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"es-book-0062-nangila-s-courage","sentence":0,"token":16,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"es-book-0062-nangila-s-courage","sentence":8,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"es-book-0062-nangila-s-courage","sentence":12,"token":4,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"es-book-0062-nangila-s-courage","sentence":20,"token":15,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0062-nangila-s-courage","sentence":20,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"es-book-0164-hare-and-elephant","sentence":10,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"es-book-0164-hare-and-elephant","sentence":13,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"es-book-0164-hare-and-elephant","sentence":14,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"es-book-0164-hare-and-elephant","sentence":19,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"es-book-0164-hare-and-elephant","sentence":20,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"es-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"es-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"es-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0028-the-race","sentence":8,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0028-the-race","sentence":8,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0028-the-race","sentence":9,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"es-book-0132-no-pigs-allowed","sentence":9,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"es-book-0177-little-dog","sentence":1,"token":17,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"es-book-0177-little-dog","sentence":2,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"es-book-0177-little-dog","sentence":2,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"es-book-0177-little-dog","sentence":2,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}
+{"story":"es-book-0177-little-dog","sentence":3,"token":20,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0177-little-dog","sentence":3,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"es-book-0177-little-dog","sentence":4,"token":14,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"es-book-0177-little-dog","sentence":5,"token":9,"text":"said Little Cat","ext":{"alternatives":[{"words":"Little Cat said"}]}}
+{"story":"es-book-0177-little-dog","sentence":6,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"es-book-0177-little-dog","sentence":8,"token":8,"text":"let us","ext":{"alternatives":[{"words":"let's"}]}}
+{"story":"es-book-0361-the-man-and-the-lion","sentence":2,"token":8,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"es-book-0043-fire-s-story","sentence":2,"token":0,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"es-book-0043-fire-s-story","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0043-fire-s-story","sentence":7,"token":11,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"es-book-0117-friendship-between-hyena-and-hare","sentence":4,"token":5,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0117-friendship-between-hyena-and-hare","sentence":5,"token":6,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"es-book-0117-friendship-between-hyena-and-hare","sentence":5,"token":5,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0174-who-is-big","sentence":0,"token":10,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0174-who-is-big","sentence":1,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"es-book-0174-who-is-big","sentence":1,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0174-who-is-big","sentence":1,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0174-who-is-big","sentence":1,"token":6,"text":"said Squirrel","ext":{"alternatives":[{"words":"Squirrel said"}]}}
+{"story":"es-book-0174-who-is-big","sentence":2,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"es-book-0174-who-is-big","sentence":2,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0174-who-is-big","sentence":2,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0174-who-is-big","sentence":2,"token":6,"text":"said Cat","ext":{"alternatives":[{"words":"Cat said"}]}}
+{"story":"es-book-0174-who-is-big","sentence":3,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"es-book-0174-who-is-big","sentence":3,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0174-who-is-big","sentence":3,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0174-who-is-big","sentence":3,"token":6,"text":"said Hyena","ext":{"alternatives":[{"words":"Hyena said"}]}}
+{"story":"es-book-0174-who-is-big","sentence":4,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"es-book-0174-who-is-big","sentence":4,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0174-who-is-big","sentence":4,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0174-who-is-big","sentence":4,"token":6,"text":"said Rhinoceros","ext":{"alternatives":[{"words":"Rhinoceros said"}]}}
+{"story":"es-book-0174-who-is-big","sentence":5,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"es-book-0174-who-is-big","sentence":5,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0174-who-is-big","sentence":5,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"es-book-0174-who-is-big","sentence":5,"token":6,"text":"said Elephant","ext":{"alternatives":[{"words":"Elephant said"}]}}
+{"story":"es-book-0174-who-is-big","sentence":7,"token":1,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"es-book-0284-come-back-cat","sentence":3,"token":3,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"es-book-0284-come-back-cat","sentence":4,"token":3,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"es-book-0284-come-back-cat","sentence":6,"token":3,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"es-book-0339-new-shoes","sentence":7,"token":9,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"es-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":2,"token":2,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":2,"token":7,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":3,"token":13,"text":"said another","ext":{"alternatives":[{"words":"another said"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":4,"token":3,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":5,"token":2,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":6,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":6,"token":15,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":6,"token":6,"text":"said Peacock","ext":{"alternatives":[{"words":"Peacock said"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":6,"token":19,"text":"said Owl","ext":{"alternatives":[{"words":"Owl said"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":9,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":13,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":13,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":14,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":14,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":16,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":16,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":17,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":17,"token":18,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":19,"token":10,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0037-king-of-the-birds","sentence":19,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-book-0062-nangila-s-courage","sentence":0,"token":16,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"de-book-0062-nangila-s-courage","sentence":8,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0062-nangila-s-courage","sentence":12,"token":4,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"de-book-0062-nangila-s-courage","sentence":20,"token":15,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"de-book-0062-nangila-s-courage","sentence":20,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":8,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":10,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":11,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":16,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"de-book-0164-hare-and-elephant","sentence":17,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"de-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"de-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"de-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0028-the-race","sentence":7,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0028-the-race","sentence":7,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0028-the-race","sentence":8,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"de-book-0132-no-pigs-allowed","sentence":10,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"de-book-0177-little-dog","sentence":2,"token":13,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"de-book-0177-little-dog","sentence":3,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"de-book-0177-little-dog","sentence":3,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-book-0177-little-dog","sentence":3,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}
+{"story":"de-book-0177-little-dog","sentence":4,"token":20,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"de-book-0177-little-dog","sentence":4,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-book-0177-little-dog","sentence":5,"token":14,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"de-book-0177-little-dog","sentence":6,"token":9,"text":"said Little Cat","ext":{"alternatives":[{"words":"Little Cat said"}]}}
+{"story":"de-book-0177-little-dog","sentence":7,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"de-book-0177-little-dog","sentence":9,"token":8,"text":"let us","ext":{"alternatives":[{"words":"let's"}]}}
+{"story":"de-book-0361-the-man-and-the-lion","sentence":2,"token":8,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"de-book-0043-fire-s-story","sentence":2,"token":0,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"de-book-0043-fire-s-story","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"de-book-0043-fire-s-story","sentence":7,"token":11,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"de-book-0136-hamisi-s-lucky-day","sentence":1,"token":8,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"de-book-0136-hamisi-s-lucky-day","sentence":3,"token":1,"text":"she is","ext":{"alternatives":[{"words":"she's"}]}}
+{"story":"de-book-0136-hamisi-s-lucky-day","sentence":5,"token":1,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"de-book-0136-hamisi-s-lucky-day","sentence":6,"token":6,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"de-book-0136-hamisi-s-lucky-day","sentence":7,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-book-0339-new-shoes","sentence":7,"token":9,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"de-book-0331-rain","sentence":2,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-book-0331-rain","sentence":5,"token":1,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"de-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":1,"token":2,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":1,"token":7,"text":"said one","ext":{"alternatives":[{"words":"one said"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":1,"token":22,"text":"said another","ext":{"alternatives":[{"words":"another said"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":2,"token":3,"text":"he is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":3,"token":2,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":4,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":4,"token":15,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":4,"token":6,"text":"said Peacock","ext":{"alternatives":[{"words":"Peacock said"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":4,"token":19,"text":"said Owl","ext":{"alternatives":[{"words":"Owl said"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":6,"token":3,"text":"didn't","ext":{"alternatives":[{"words":"did not"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":10,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":10,"token":12,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":11,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":11,"token":17,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":13,"token":1,"text":"won't","ext":{"alternatives":[{"words":"will not"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":13,"token":5,"text":"said Vulture","ext":{"alternatives":[{"words":"Vulture said"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":14,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":14,"token":7,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":15,"token":20,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0037-king-of-the-birds","sentence":15,"token":14,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-book-0062-nangila-s-courage","sentence":0,"token":16,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ar-book-0062-nangila-s-courage","sentence":8,"token":13,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ar-book-0062-nangila-s-courage","sentence":12,"token":4,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ar-book-0062-nangila-s-courage","sentence":20,"token":15,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0062-nangila-s-courage","sentence":20,"token":0,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"ar-book-0164-hare-and-elephant","sentence":9,"token":11,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ar-book-0164-hare-and-elephant","sentence":12,"token":16,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ar-book-0164-hare-and-elephant","sentence":13,"token":19,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ar-book-0164-hare-and-elephant","sentence":18,"token":8,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ar-book-0164-hare-and-elephant","sentence":19,"token":23,"text":"cannot","ext":{"alternatives":[{"words":"can't"}]}}
+{"story":"ar-book-0028-the-race","sentence":0,"token":13,"text":"can't","ext":{"alternatives":[{"words":"cannot"}]}}
+{"story":"ar-book-0028-the-race","sentence":3,"token":23,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0028-the-race","sentence":5,"token":18,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ar-book-0028-the-race","sentence":6,"token":19,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0028-the-race","sentence":8,"token":9,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0028-the-race","sentence":8,"token":13,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0028-the-race","sentence":9,"token":11,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0045-the-clever-jackal-and-the-foolish-crow","sentence":3,"token":15,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ar-book-0045-the-clever-jackal-and-the-foolish-crow","sentence":6,"token":8,"text":"You're","ext":{"alternatives":[{"words":"you are"}]}}
+{"story":"ar-book-0132-no-pigs-allowed","sentence":2,"token":10,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ar-book-0132-no-pigs-allowed","sentence":9,"token":1,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ar-book-0177-little-dog","sentence":1,"token":17,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ar-book-0177-little-dog","sentence":2,"token":9,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ar-book-0177-little-dog","sentence":2,"token":4,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-book-0177-little-dog","sentence":2,"token":1,"text":"said Little Dog","ext":{"alternatives":[{"words":"Little Dog said"}]}}
+{"story":"ar-book-0177-little-dog","sentence":3,"token":20,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0177-little-dog","sentence":3,"token":17,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-book-0177-little-dog","sentence":4,"token":14,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"ar-book-0177-little-dog","sentence":5,"token":9,"text":"said Little Cat","ext":{"alternatives":[{"words":"Little Cat said"}]}}
+{"story":"ar-book-0177-little-dog","sentence":6,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ar-book-0177-little-dog","sentence":8,"token":8,"text":"let us","ext":{"alternatives":[{"words":"let's"}]}}
+{"story":"ar-book-0216-the-day-the-sun-went-away","sentence":1,"token":0,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"story":"ar-book-0314-fox-and-rooster","sentence":2,"token":11,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ar-book-0314-fox-and-rooster","sentence":7,"token":10,"text":"replied Monkey","ext":{"alternatives":[{"words":"Monkey replied"}]}}
+{"story":"ar-book-0314-fox-and-rooster","sentence":7,"token":23,"text":"said Monkey","ext":{"alternatives":[{"words":"Monkey said"}]}}
+{"story":"ar-book-0314-fox-and-rooster","sentence":10,"token":20,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ar-book-0314-fox-and-rooster","sentence":11,"token":4,"text":"yelled Fox","ext":{"alternatives":[{"words":"Fox yelled"}]}}
+{"story":"ar-book-0314-fox-and-rooster","sentence":12,"token":2,"text":"could not","ext":{"alternatives":[{"words":"couldn't"}]}}
+{"story":"ar-book-0361-the-man-and-the-lion","sentence":2,"token":8,"text":"did not","ext":{"alternatives":[{"words":"didn't"}]}}
+{"story":"ar-book-0043-fire-s-story","sentence":2,"token":0,"text":"We are","ext":{"alternatives":[{"words":"we're"}]}}
+{"story":"ar-book-0043-fire-s-story","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0043-fire-s-story","sentence":7,"token":11,"text":"don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ar-book-0117-friendship-between-hyena-and-hare","sentence":4,"token":5,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0117-friendship-between-hyena-and-hare","sentence":5,"token":6,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ar-book-0117-friendship-between-hyena-and-hare","sentence":5,"token":5,"text":"you are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0136-hamisi-s-lucky-day","sentence":1,"token":8,"text":"That is","ext":{"alternatives":[{"words":"that's"}]}}
+{"story":"ar-book-0136-hamisi-s-lucky-day","sentence":3,"token":1,"text":"she is","ext":{"alternatives":[{"words":"she's"}]}}
+{"story":"ar-book-0136-hamisi-s-lucky-day","sentence":5,"token":1,"text":"do not","ext":{"alternatives":[{"words":"don't"}]}}
+{"story":"ar-book-0136-hamisi-s-lucky-day","sentence":6,"token":6,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ar-book-0136-hamisi-s-lucky-day","sentence":7,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-book-0159-cow-with-one-horn","sentence":2,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-book-0159-cow-with-one-horn","sentence":3,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-book-0159-cow-with-one-horn","sentence":7,"token":4,"text":"They are","ext":{"alternatives":[{"words":"they're"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":0,"token":10,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":1,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":1,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":1,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":1,"token":6,"text":"said Squirrel","ext":{"alternatives":[{"words":"Squirrel said"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":2,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":2,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":2,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":2,"token":6,"text":"said Cat","ext":{"alternatives":[{"words":"Cat said"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":3,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":3,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":3,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":3,"token":6,"text":"said Hyena","ext":{"alternatives":[{"words":"Hyena said"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":4,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":4,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":4,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":4,"token":6,"text":"said Rhinoceros","ext":{"alternatives":[{"words":"Rhinoceros said"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":5,"token":3,"text":"are not","ext":{"alternatives":[{"words":"aren't"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":5,"token":8,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":5,"token":2,"text":"You are","ext":{"alternatives":[{"words":"you're"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":5,"token":6,"text":"said Elephant","ext":{"alternatives":[{"words":"Elephant said"}]}}
+{"story":"ar-book-0174-who-is-big","sentence":7,"token":1,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0284-come-back-cat","sentence":3,"token":3,"text":"Don't","ext":{"alternatives":[{"words":"do not"}]}}
+{"story":"ar-book-0284-come-back-cat","sentence":4,"token":3,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"ar-book-0284-come-back-cat","sentence":6,"token":3,"text":"That's","ext":{"alternatives":[{"words":"that is"}]}}
+{"story":"ar-book-0339-new-shoes","sentence":7,"token":9,"text":"He is","ext":{"alternatives":[{"words":"he's"}]}}
+{"story":"ar-book-0350-a-house-for-mouse","sentence":2,"token":7,"text":"said Puppy","ext":{"alternatives":[{"words":"Puppy said"}]}}
+{"story":"ar-book-0350-a-house-for-mouse","sentence":2,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ar-book-0350-a-house-for-mouse","sentence":4,"token":7,"text":"said Parrot","ext":{"alternatives":[{"words":"Parrot said"}]}}
+{"story":"ar-book-0350-a-house-for-mouse","sentence":4,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ar-book-0350-a-house-for-mouse","sentence":6,"token":7,"text":"said Fish","ext":{"alternatives":[{"words":"Fish said"}]}}
+{"story":"ar-book-0350-a-house-for-mouse","sentence":6,"token":11,"text":"said Mouse","ext":{"alternatives":[{"words":"Mouse said"}]}}
+{"story":"ar-book-0212-my-little-goat","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0241-accident","sentence":3,"token":1,"text":"was not","ext":{"alternatives":[{"words":"wasn't"}]}}
+{"story":"ar-book-0331-rain","sentence":2,"token":0,"text":"It is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-book-0331-rain","sentence":5,"token":1,"text":"it is","ext":{"alternatives":[{"words":"it's"}]}}
+{"story":"ar-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0041-my-family","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
+{"story":"ar-book-0041-my-family","sentence":7,"token":1,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}

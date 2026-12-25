@@ -5,14 +5,12 @@ import { basename, join, resolve } from 'node:path'
 import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
 
-import { ENGLISH } from '../shared/data/languages.ts'
-import type { Story, TargetWordToken } from '../shared/types/corpus.ts'
-import { SentenceTokenizer } from '../shared/utils/tokenizer/sentence-tokenizer.ts'
+import { ENGLISH } from '#shared/data/languages.ts'
+import type { Story, TargetWordToken } from '#shared/types/corpus.ts'
+import { SentenceTokenizer } from '#shared/utils/tokenizer/sentence-tokenizer.ts'
 
 const POINTS_FOLDER = resolve(import.meta.dirname, 'corpus/points')
 const CORPUS_FOLDER = resolve(import.meta.dirname, '../public/corpus')
-/** Longest text one batch prints, so an agent reads it whole. */
-const BATCH_MAX_CHARS = 20_000
 /** Words shown on each side of an alternative. */
 const CONTEXT_WORDS = 4
 
@@ -76,9 +74,9 @@ async function loadStories(): Promise<Story[]> {
 
 function listAnswers(file: PointFile): Answer[] {
   return file.lines.flatMap((line, number) =>
-    (line.ext.alternatives ?? []).map(({ words }, position) => ({
+    (line.ext.alternatives ?? []).map((alternative, position) => ({
       id: `${file.language}${number + 1}.${position}`,
-      words,
+      words: alternative.words,
       line,
     })),
   )
@@ -126,7 +124,8 @@ function buildBatches(stories: Story[], files: PointFile[]): Batch[] {
   for (const story of stories) {
     const part = describeStory(story, answers)
     const last = batches.at(-1)
-    if (last && last.text.length + part.text.length < BATCH_MAX_CHARS) {
+    // An agent reads up to this many characters in one piece.
+    if (last && last.text.length + part.text.length < 20_000) {
       last.text += `\n\n${part.text}`
       last.answers.push(...part.answers)
     } else {
@@ -162,7 +161,10 @@ function parseStrikes(input: string, batch: Batch): Strike[] {
   })
 }
 
-/** Throws when the points changed since the review, because the ids then name other answers. */
+/**
+ * Throws when the points changed since the review, because the ids then refer to other
+ * answers.
+ */
 function checkStrikes(strikes: Strike[], files: PointFile[]) {
   const wordsById = new Map(
     files.flatMap(listAnswers).map((answer) => [answer.id, answer.words]),

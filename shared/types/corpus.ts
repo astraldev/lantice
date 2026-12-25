@@ -1,12 +1,12 @@
-import type { TokenExtensions } from '../data/token-extensions'
+import type { TokenExtensions } from '#shared/data/corpus/token-extensions.ts'
 
 /** CEFR levels, after an easier `A0` for first words. */
 export type CefrLevel = 'A0' | 'A1' | 'A2' | 'B1' | 'B2'
 
 /** ISO 639-1 code of a language that has stories. */
-export type LanguageCode = 'fr' | 'ja' | 'no' | 'es' | 'de' | 'ar'
+export type LanguageCode = 'fr' | 'ja' | 'no' | 'es' | 'de' | 'ar' | 'ru'
 
-/** Whether people type the translation of the English text, or English itself. */
+/** `from-english` types the translation, and `to-english` types the English text. */
 export type StoryDirection = 'from-english' | 'to-english'
 
 /** Text reading direction. */
@@ -38,7 +38,10 @@ export interface AlignedSentence {
   targetText: string
   /** Words of the translation. */
   tokens: TargetWordToken[]
-  /** Extensions on the English words by position, since those words are not stored. */
+  /**
+   * Extra data on the English words, by position. The build does not store those words
+   * themselves.
+   */
   sourceExt?: Record<number, TokenExtensions>
 }
 
@@ -87,14 +90,30 @@ interface TextSide {
   dir: TextDirection
 }
 
-/** Story set up for one direction. `sourceText` is read and `tokens` are typed. */
-export interface PlayableStory extends Story {
-  /** Direction the sentences are in. */
-  direction: StoryDirection
-  /** Side shown to the reader. */
+/** A sentence in one direction. The person reads `sourceText` and types `tokens`. */
+export interface PlayableSentence extends AlignedSentence {
+  /** The words in the practiced language, whether they are read or typed. */
+  practiceTokens: TargetWordToken[]
+  /** Position of the only word to type, when the others are filled in. */
+  gapIndex?: number
+}
+
+/** Sentences to type, from one story or from several. */
+export interface PlayableText {
+  /** ISO 639-1 code of the language being practiced. */
+  language: string
+  /** The side to read. */
   read: TextSide
-  /** Side the reader types. */
+  /** The side to type. */
   typed: TextSide
+  /** Sentences in reading order. */
+  sentences: PlayableSentence[]
+}
+
+/** A story in one direction. */
+export interface PlayableStory extends Omit<Story, 'sentences'>, PlayableText {
+  /** Direction of the sentences. */
+  direction: StoryDirection
 }
 
 /** Story as listed in `public/corpus/<lang>/<level>/index.json`. */

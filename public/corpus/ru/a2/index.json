@@ -1,0 +1,112 @@
+[
+  {
+    "id": "ru-poem-autumn-fires",
+    "language": "ru",
+    "level": "A2",
+    "title": "Осенние костры",
+    "summary": "A poem by Robert Louis Stevenson.",
+    "dir": "ltr",
+    "wordCount": 42,
+    "sentenceCount": 9
+  },
+  {
+    "id": "ru-book-0339-new-shoes",
+    "language": "ru",
+    "level": "A2",
+    "title": "Новая обувь",
+    "summary": "Sipho goes to town with his sister.",
+    "dir": "ltr",
+    "wordCount": 53,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-gasp-0001-a-very-tall-man",
+    "language": "ru",
+    "level": "A2",
+    "title": "Очень высокий человек",
+    "summary": "His hoe was too short.",
+    "dir": "ltr",
+    "wordCount": 76,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ru-book-0043-fire-s-story",
+    "language": "ru",
+    "level": "A2",
+    "title": "История огня",
+    "summary": "Let me tell you my story. I start as a small spark.",
+    "dir": "ltr",
+    "wordCount": 56,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-book-0350-a-house-for-mouse",
+    "language": "ru",
+    "level": "A2",
+    "title": "Дом для Мышонка",
+    "summary": "Mouse was looking for a new house.",
+    "dir": "ltr",
+    "wordCount": 96,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ru-book-0136-hamisi-s-lucky-day",
+    "language": "ru",
+    "level": "A2",
+    "title": "Счастливый день Хамиси",
+    "summary": "Hamisi needs a new school uniform. His dad takes him to the market.",
+    "dir": "ltr",
+    "wordCount": 90,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-the-birthday-phone-call",
+    "language": "ru",
+    "level": "A2",
+    "title": "Все в одном экране",
+    "summary": "Olga comes home late on her birthday expecting one quiet call, but her brother fits the whole family into the frame.",
+    "dir": "ltr",
+    "wordCount": 100,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-the-cat-in-the-courtyard",
+    "language": "ru",
+    "level": "A2",
+    "title": "Звонок под ступеньками",
+    "summary": "When a familiar courtyard cat disappears in Kazan, three neighbors compare what they heard before opening the basement grille.",
+    "dir": "ltr",
+    "wordCount": 100,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-the-note-at-the-museum",
+    "language": "ru",
+    "level": "A2",
+    "title": "Записка на плане музея",
+    "summary": "At a Moscow exhibition, Denis loses sight of his friend and finds one penciled instruction clipped to the gallery map.",
+    "dir": "ltr",
+    "wordCount": 100,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-the-forgotten-gloves",
+    "language": "ru",
+    "level": "A2",
+    "title": "Чек в кармане пальто",
+    "summary": "Nina notices her gloves are missing only after a cold tram ride, and a café receipt becomes the first step back to them.",
+    "dir": "ltr",
+    "wordCount": 109,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ru-the-weekend-train",
+    "language": "ru",
+    "level": "A2",
+    "title": "Двенадцатое место, шестой вагон",
+    "summary": "On a weekend train from Moscow to Yaroslavl, two identical seat numbers expose Misha’s mistake and an unexpected shared book.",
+    "dir": "ltr",
+    "wordCount": 111,
+    "sentenceCount": 8
+  }
+]

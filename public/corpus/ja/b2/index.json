@@ -20,6 +20,36 @@
     "sentenceCount": 27
   },
   {
+    "id": "ja-book-0037-king-of-the-birds",
+    "language": "ja",
+    "level": "B2",
+    "title": "鳥の王様",
+    "summary": "Once long ago, the birds had a meeting. They wanted a king, just like people and animals. Which bird should be king?",
+    "dir": "ltr",
+    "wordCount": 690,
+    "sentenceCount": 24
+  },
+  {
+    "id": "ja-book-0062-nangila-s-courage",
+    "language": "ja",
+    "level": "B2",
+    "title": "ナンギラの勇気",
+    "summary": "Long ago, there was a man who had a very serious wound on his leg. He could not stand or walk. This man lived in a village with his wife and their children.",
+    "dir": "ltr",
+    "wordCount": 627,
+    "sentenceCount": 25
+  },
+  {
+    "id": "ja-book-0164-hare-and-elephant",
+    "language": "ja",
+    "level": "B2",
+    "title": "ウサギとゾウ",
+    "summary": "Long, long time ago, there lived Hare and Elephant. Hare was clever and cunning. Elephant was slow and vain.",
+    "dir": "ltr",
+    "wordCount": 642,
+    "sentenceCount": 24
+  },
+  {
     "id": "ja-gasp-0262-magozwe",
     "language": "ja",
     "level": "B2",

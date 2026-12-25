@@ -1,5 +1,35 @@
 [
   {
+    "id": "es-book-0361-the-man-and-the-lion",
+    "language": "es",
+    "level": "B1",
+    "title": "El hombre y el león",
+    "summary": "Once upon a time, there was a man walking in the bush. Suddenly he met a Lion!",
+    "dir": "ltr",
+    "wordCount": 185,
+    "sentenceCount": 11
+  },
+  {
+    "id": "es-book-0177-little-dog",
+    "language": "es",
+    "level": "B1",
+    "title": "Perrito",
+    "summary": "One day Little Dog was playing with a ball.",
+    "dir": "ltr",
+    "wordCount": 158,
+    "sentenceCount": 10
+  },
+  {
+    "id": "es-book-0028-the-race",
+    "language": "es",
+    "level": "B1",
+    "title": "La carrera",
+    "summary": "One day the rabbit found a snail. He said to the snail, \"You can't run! All you know is how to crawl on the ground.\"",
+    "dir": "ltr",
+    "wordCount": 195,
+    "sentenceCount": 11
+  },
+  {
     "id": "es-la-cola-en-el-banco",
     "language": "es",
     "level": "B1",
@@ -18,6 +48,16 @@
     "dir": "ltr",
     "wordCount": 151,
     "sentenceCount": 8
+  },
+  {
+    "id": "es-book-0132-no-pigs-allowed",
+    "language": "es",
+    "level": "B1",
+    "title": "No se admiten cerdos",
+    "summary": "Years ago, a group of horned animals decided to have a big party high up in the mountains. They only invited other animals with horns. No one else.",
+    "dir": "ltr",
+    "wordCount": 182,
+    "sentenceCount": 10
   },
   {
     "id": "es-la-fila-en-la-farmacia",

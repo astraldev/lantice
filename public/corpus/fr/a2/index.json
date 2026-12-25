@@ -1,5 +1,55 @@
 [
   {
+    "id": "fr-poem-autumn-fires",
+    "language": "fr",
+    "level": "A2",
+    "title": "Les feux d'automne",
+    "summary": "A poem by Robert Louis Stevenson.",
+    "dir": "ltr",
+    "wordCount": 60,
+    "sentenceCount": 9
+  },
+  {
+    "id": "fr-book-0043-fire-s-story",
+    "language": "fr",
+    "level": "A2",
+    "title": "L'histoire du feu",
+    "summary": "Let me tell you my story. I start as a small spark.",
+    "dir": "ltr",
+    "wordCount": 61,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-book-0339-new-shoes",
+    "language": "fr",
+    "level": "A2",
+    "title": "De nouvelles chaussures",
+    "summary": "Sipho goes to town with his sister.",
+    "dir": "ltr",
+    "wordCount": 67,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-book-0350-a-house-for-mouse",
+    "language": "fr",
+    "level": "A2",
+    "title": "Une maison pour Souris",
+    "summary": "Mouse was looking for a new house.",
+    "dir": "ltr",
+    "wordCount": 103,
+    "sentenceCount": 11
+  },
+  {
+    "id": "fr-book-0136-hamisi-s-lucky-day",
+    "language": "fr",
+    "level": "A2",
+    "title": "Le jour de chance de Hamisi",
+    "summary": "Hamisi needs a new school uniform. His dad takes him to the market.",
+    "dir": "ltr",
+    "wordCount": 104,
+    "sentenceCount": 8
+  },
+  {
     "id": "fr-un-diner-entre-amis",
     "language": "fr",
     "level": "A2",

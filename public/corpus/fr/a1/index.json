@@ -1,5 +1,15 @@
 [
   {
+    "id": "fr-poem-infant-joy",
+    "language": "fr",
+    "level": "A1",
+    "title": "La joie du nourrisson",
+    "summary": "A poem by William Blake.",
+    "dir": "ltr",
+    "wordCount": 50,
+    "sentenceCount": 12
+  },
+  {
     "id": "fr-gasp-0129-lazy-little-brother",
     "language": "fr",
     "level": "A1",

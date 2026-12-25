@@ -1,27 +1,27 @@
-import type { TargetWordToken } from '../../types/corpus.ts'
+import type { TargetWordToken } from '#shared/types/corpus.ts'
 
-/** Opens a quote, bracket, or question, so it belongs to the word after it. */
+/** Opening punctuation, which belongs to the word after it. */
 const OPENING_PUNCT = /[«“„‘‚"¿¡([「『（]/u
-/** Written with a space after it, even in front of a word. */
+/** Opening marks that have a space between them and the word. */
 const SPACED_OPENING = /^[«—–]$/u
 const HYPHEN = /^[-\u2010\u2011]$/u
 
-/** Collects the words of a sentence and gives each its share of the punctuation. */
+/** Collects the words of a sentence, and attaches each punctuation mark to a word. */
 export class TokenList {
   private readonly tokens: TargetWordToken[] = []
   private readonly hasSpaces: boolean
-  /** Punctuation that already belongs to the next word. */
+  /** Punctuation for the next word. */
   private leading = ''
-  /** Punctuation whose side is not known yet. */
+  /** Punctuation that may belong to the last word or to the next one. */
   private pending = ''
-  /** The last piece ended right where the next one starts. */
+  /** True when no space follows the last piece. */
   private touchesWord = false
 
   constructor(options: { hasSpaces: boolean }) {
     this.hasSpaces = options.hasSpaces
   }
 
-  /** Word that a new piece would continue, when nothing separates them. */
+  /** The last word, if a new piece would directly follow it. */
   get openWord(): string {
     return this.touchesWord && !this.pending ? (this.tokens.at(-1)?.text ?? '') : ''
   }
@@ -78,15 +78,15 @@ export class TokenList {
       this.appendTo(last, this.withSpace(this.leading.trim()))
     }
     // Empty fields are left out to keep story files small.
-    return this.tokens.map(({ index, text, leadingPunct, trailingPunct }) => ({
-      index,
-      text,
-      ...(leadingPunct && { leadingPunct }),
-      ...(trailingPunct && { trailingPunct }),
+    return this.tokens.map((token) => ({
+      index: token.index,
+      text: token.text,
+      ...(token.leadingPunct && { leadingPunct: token.leadingPunct }),
+      ...(token.trailingPunct && { trailingPunct: token.trailingPunct }),
     }))
   }
 
-  /** Give punctuation that no word follows directly to one side. */
+  /** Attach the pending punctuation to the last word or the next one. */
   private settlePending() {
     const punct = this.pending
     const previous = this.tokens.at(-1)

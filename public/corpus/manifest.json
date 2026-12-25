@@ -11,6 +11,21 @@
       "attributionUrl": "https://github.com/global-asp/global-asp"
     },
     {
+      "dataset": "PoetryDB, translated by AI for Lantice",
+      "license": "CC-BY-4.0",
+      "attributionUrl": "https://poetrydb.org"
+    },
+    {
+      "dataset": "Global Storybooks (African Storybook Project), translated by AI for Lantice",
+      "license": "CC-BY-4.0",
+      "attributionUrl": "https://github.com/global-asp/asp-source/tree/master/en"
+    },
+    {
+      "dataset": "Global Storybooks (African Storybook Project), translated by AI for Lantice",
+      "license": "CC-BY-NC-4.0",
+      "attributionUrl": "https://github.com/global-asp/asp-source/tree/master/en"
+    },
+    {
       "dataset": "MeloLingua CEFR-Graded Multilingual Stories",
       "license": "CC-BY-NC-4.0",
       "attributionUrl": "https://huggingface.co/datasets/ismaelfi/melolingua-cefr-graded-multilingual-stories"
@@ -19,59 +34,59 @@
   "languages": [
     {
       "code": "fr",
-      "storyCount": 35,
+      "storyCount": 51,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 7
-        },
-        {
-          "level": "A1",
           "storyCount": 10
         },
         {
+          "level": "A1",
+          "storyCount": 11
+        },
+        {
           "level": "A2",
-          "storyCount": 6
+          "storyCount": 11
         },
         {
           "level": "B1",
-          "storyCount": 6
+          "storyCount": 10
         },
         {
           "level": "B2",
-          "storyCount": 6
+          "storyCount": 9
         }
       ]
     },
     {
       "code": "ja",
-      "storyCount": 21,
+      "storyCount": 49,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 7
+          "storyCount": 10
         },
         {
           "level": "A1",
-          "storyCount": 2
+          "storyCount": 11
         },
         {
           "level": "A2",
-          "storyCount": 4
+          "storyCount": 11
         },
         {
           "level": "B1",
-          "storyCount": 4
+          "storyCount": 10
         },
         {
           "level": "B2",
-          "storyCount": 4
+          "storyCount": 7
         }
       ]
     },
     {
       "code": "no",
-      "storyCount": 41,
+      "storyCount": 58,
       "levels": [
         {
           "level": "A0",
@@ -79,25 +94,25 @@
         },
         {
           "level": "A1",
-          "storyCount": 4
+          "storyCount": 11
         },
         {
           "level": "A2",
-          "storyCount": 12
+          "storyCount": 13
         },
         {
           "level": "B1",
-          "storyCount": 3
+          "storyCount": 10
         },
         {
           "level": "B2",
-          "storyCount": 8
+          "storyCount": 10
         }
       ]
     },
     {
       "code": "es",
-      "storyCount": 39,
+      "storyCount": 53,
       "levels": [
         {
           "level": "A0",
@@ -105,25 +120,25 @@
         },
         {
           "level": "A1",
-          "storyCount": 10
+          "storyCount": 11
         },
         {
           "level": "A2",
-          "storyCount": 5
+          "storyCount": 11
         },
         {
           "level": "B1",
-          "storyCount": 6
+          "storyCount": 10
         },
         {
           "level": "B2",
-          "storyCount": 6
+          "storyCount": 9
         }
       ]
     },
     {
       "code": "de",
-      "storyCount": 38,
+      "storyCount": 52,
       "levels": [
         {
           "level": "A0",
@@ -131,45 +146,71 @@
         },
         {
           "level": "A1",
-          "storyCount": 8
+          "storyCount": 11
         },
         {
           "level": "A2",
-          "storyCount": 7
+          "storyCount": 11
         },
         {
           "level": "B1",
-          "storyCount": 6
+          "storyCount": 10
         },
         {
           "level": "B2",
-          "storyCount": 6
+          "storyCount": 9
         }
       ]
     },
     {
       "code": "ar",
-      "storyCount": 14,
+      "storyCount": 47,
       "levels": [
         {
           "level": "A0",
-          "storyCount": 5
+          "storyCount": 10
         },
         {
           "level": "A1",
-          "storyCount": 2
+          "storyCount": 11
         },
         {
           "level": "A2",
-          "storyCount": 2
+          "storyCount": 11
         },
         {
           "level": "B1",
-          "storyCount": 3
+          "storyCount": 10
         },
         {
           "level": "B2",
-          "storyCount": 2
+          "storyCount": 5
+        }
+      ]
+    },
+    {
+      "code": "ru",
+      "storyCount": 45,
+      "levels": [
+        {
+          "level": "A0",
+          "storyCount": 10
+        },
+        {
+          "level": "A1",
+          "storyCount": 11
+        },
+        {
+          "level": "A2",
+          "storyCount": 11
+        },
+        {
+          "level": "B1",
+          "storyCount": 10
+        },
+        {
+          "level": "B2",
+          "storyCount": 3
         }
       ]
     }

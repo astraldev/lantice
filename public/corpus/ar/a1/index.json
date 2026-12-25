@@ -10,6 +10,36 @@
     "sentenceCount": 8
   },
   {
+    "id": "ar-poem-infant-joy",
+    "language": "ar",
+    "level": "A1",
+    "title": "فرحة الرضيع",
+    "summary": "A poem by William Blake.",
+    "dir": "rtl",
+    "wordCount": 39,
+    "sentenceCount": 12
+  },
+  {
+    "id": "ar-book-0331-rain",
+    "language": "ar",
+    "level": "A1",
+    "title": "المطر",
+    "summary": "I love water.",
+    "dir": "rtl",
+    "wordCount": 29,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0248-my-trip-to-the-zoo",
+    "language": "ar",
+    "level": "A1",
+    "title": "رحلتي إلى حديقة الحيوان",
+    "summary": "Today I went to the Zoo",
+    "dir": "rtl",
+    "wordCount": 35,
+    "sentenceCount": 8
+  },
+  {
     "id": "ar-gasp-0129-lazy-little-brother",
     "language": "ar",
     "level": "A1",
@@ -18,5 +48,65 @@
     "dir": "rtl",
     "wordCount": 31,
     "sentenceCount": 7
+  },
+  {
+    "id": "ar-book-0241-accident",
+    "language": "ar",
+    "level": "A1",
+    "title": "حادث",
+    "summary": "I saw a big truck driving down the road.",
+    "dir": "rtl",
+    "wordCount": 39,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0316-i-enjoy-doing",
+    "language": "ar",
+    "level": "A1",
+    "title": "أستمتع بفعل هذا",
+    "summary": "I enjoy skipping with my friend.",
+    "dir": "rtl",
+    "wordCount": 39,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0323-the-sprouting-bean",
+    "language": "ar",
+    "level": "A1",
+    "title": "الفاصولياء النابتة",
+    "summary": "The root grows first.",
+    "dir": "rtl",
+    "wordCount": 36,
+    "sentenceCount": 7
+  },
+  {
+    "id": "ar-book-0310-silkworm",
+    "language": "ar",
+    "level": "A1",
+    "title": "دودة القز",
+    "summary": "The worms laid small eggs on the leaves.",
+    "dir": "rtl",
+    "wordCount": 43,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0212-my-little-goat",
+    "language": "ar",
+    "level": "A1",
+    "title": "عنزتي الصغيرة",
+    "summary": "Where are you going my little goat?",
+    "dir": "rtl",
+    "wordCount": 27,
+    "sentenceCount": 5
+  },
+  {
+    "id": "ar-book-0193-two-hungry-boys",
+    "language": "ar",
+    "level": "A1",
+    "title": "ولدان جائعان",
+    "summary": "Ben and Thabo are two hungry boys.",
+    "dir": "rtl",
+    "wordCount": 38,
+    "sentenceCount": 5
   }
 ]

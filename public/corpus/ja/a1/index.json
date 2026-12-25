@@ -10,6 +10,66 @@
     "sentenceCount": 7
   },
   {
+    "id": "ja-poem-infant-joy",
+    "language": "ja",
+    "level": "A1",
+    "title": "幼子の喜び",
+    "summary": "A poem by William Blake.",
+    "dir": "ltr",
+    "wordCount": 74,
+    "sentenceCount": 12
+  },
+  {
+    "id": "ja-book-0248-my-trip-to-the-zoo",
+    "language": "ja",
+    "level": "A1",
+    "title": "動物園へ行った日",
+    "summary": "Today I went to the Zoo",
+    "dir": "ltr",
+    "wordCount": 59,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ja-book-0212-my-little-goat",
+    "language": "ja",
+    "level": "A1",
+    "title": "わたしの小さなヤギ",
+    "summary": "Where are you going my little goat?",
+    "dir": "ltr",
+    "wordCount": 40,
+    "sentenceCount": 5
+  },
+  {
+    "id": "ja-book-0331-rain",
+    "language": "ja",
+    "level": "A1",
+    "title": "雨",
+    "summary": "I love water.",
+    "dir": "ltr",
+    "wordCount": 75,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ja-book-0323-the-sprouting-bean",
+    "language": "ja",
+    "level": "A1",
+    "title": "芽を出す豆",
+    "summary": "The root grows first.",
+    "dir": "ltr",
+    "wordCount": 67,
+    "sentenceCount": 7
+  },
+  {
+    "id": "ja-book-0316-i-enjoy-doing",
+    "language": "ja",
+    "level": "A1",
+    "title": "楽しいこと",
+    "summary": "I enjoy skipping with my friend.",
+    "dir": "ltr",
+    "wordCount": 79,
+    "sentenceCount": 8
+  },
+  {
     "id": "ja-gasp-0156-the-hungry-crocodile",
     "language": "ja",
     "level": "A1",
@@ -17,6 +77,36 @@
     "summary": "Once there was a very hungry crocodile.",
     "dir": "ltr",
     "wordCount": 50,
+    "sentenceCount": 5
+  },
+  {
+    "id": "ja-book-0241-accident",
+    "language": "ja",
+    "level": "A1",
+    "title": "事故",
+    "summary": "I saw a big truck driving down the road.",
+    "dir": "ltr",
+    "wordCount": 84,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ja-book-0310-silkworm",
+    "language": "ja",
+    "level": "A1",
+    "title": "カイコ",
+    "summary": "The worms laid small eggs on the leaves.",
+    "dir": "ltr",
+    "wordCount": 90,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ja-book-0193-two-hungry-boys",
+    "language": "ja",
+    "level": "A1",
+    "title": "おなかをすかせた二人の男の子",
+    "summary": "Ben and Thabo are two hungry boys.",
+    "dir": "ltr",
+    "wordCount": 102,
     "sentenceCount": 5
   }
 ]

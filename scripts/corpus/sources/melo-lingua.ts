@@ -1,13 +1,16 @@
 import * as v from 'valibot'
 
-import { CEFR_LEVELS, SUPPORTED_LANGUAGES } from '../../../shared/data/languages.ts'
-import type { Story } from '../../../shared/types/corpus.ts'
-import { buildStory, cleanText } from '../build-story.ts'
-import type { CorpusSource, SourceSettings } from '../corpus-source.ts'
+import type { CorpusSource } from '#scripts/corpus/corpus-source.ts'
+import { collectionEntries } from '#scripts/corpus/corpus-source.ts'
+import { httpsUrl, requiredText } from '#scripts/corpus/field-schemas.ts'
+import { buildStory, cleanText } from '#scripts/corpus/stories/build-story.ts'
+import { CEFR_LEVELS } from '#shared/data/cefr-levels.ts'
+import { SUPPORTED_LANGUAGES } from '#shared/data/languages.ts'
+import type { Story } from '#shared/types/corpus.ts'
 
 const LICENSE_PATTERN = /^(?:CC[ -]BY(?:-NC)?[ -]4\.0|CC0-1\.0)$/
 
-const requiredText = v.pipe(v.string(), v.trim(), v.minLength(1))
+const settingsSchema = v.strictObject({ ...collectionEntries, downloadUrl: httpsUrl })
 
 const datasetSchema = v.array(
   v.object({
@@ -45,10 +48,10 @@ type RawStory = v.InferOutput<typeof datasetSchema>[number]
 
 /** Graded stories that come as one JSON file. */
 export class MeloLingua implements CorpusSource {
-  readonly settings: SourceSettings['meloLingua']
+  readonly settings: v.InferOutput<typeof settingsSchema>
 
-  constructor(settings: SourceSettings['meloLingua']) {
-    this.settings = settings
+  constructor(settings: unknown) {
+    this.settings = v.parse(settingsSchema, settings)
   }
 
   async load(): Promise<Story[]> {

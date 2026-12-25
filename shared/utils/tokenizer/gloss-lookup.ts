@@ -15,7 +15,9 @@ function normalizeKey(text: string): string {
   return text.normalize('NFC').replaceAll('\u2019', "'").replace(OUTER_PUNCT, '').toLowerCase()
 }
 
-/** Finds the meaning of a word, including the main word of a phrase such as `the house`. */
+/**
+ * Finds the meaning of a word. A phrase such as `the house` also gives the meaning of `house`.
+ */
 export class GlossLookup {
   private readonly exact = new Map<string, string>()
   private readonly fromPhrases = new Map<string, string>()

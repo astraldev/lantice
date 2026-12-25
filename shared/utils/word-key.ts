@@ -1,9 +1,9 @@
-/** Build a stable lookup key for a word within a story, from the word's key in its sentence. */
+/** Format the key of a word in a text, such as `2:5`. */
 export function formatWordKey(sentenceIndex: number, wordKey: number | string): string {
   return `${sentenceIndex}:${wordKey}`
 }
 
-/** Key of the story's own word, when an alternative put several words in its place. */
+/** Return the key of the story's own word for a word that an alternative added. */
 export function readSourceKey(key: string): string {
   return key.split('.')[0] ?? key
 }

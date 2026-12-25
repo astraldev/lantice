@@ -460,3 +460,15 @@
 {"story":"fr-la-fabrique-du-souvenir","sentence":16,"token":6,"text":"montrées","ext":{"alternatives":[{"words":"exposées"},{"words":"présentées"}]}}
 {"story":"fr-la-fabrique-du-souvenir","sentence":17,"token":11,"text":"enfin","ext":{"alternatives":[{"words":"finalement"}]}}
 {"story":"fr-la-fabrique-du-souvenir","sentence":18,"token":0,"text":"Parfois","ext":{"alternatives":[{"words":"Quelquefois"}]}}
+{"story":"fr-book-0062-nangila-s-courage","sentence":20,"token":3,"text":"parce que","ext":{"alternatives":[{"words":"car"}]}}
+{"story":"fr-book-0062-nangila-s-courage","sentence":24,"token":18,"text":"de nouveau","ext":{"alternatives":[{"words":"à nouveau"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":9,"token":19,"text":"parce que","ext":{"alternatives":[{"words":"car"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":13,"token":15,"text":"commencèrent à","ext":{"alternatives":[{"words":"se mirent à"}]}}
+{"story":"fr-book-0164-hare-and-elephant","sentence":14,"token":20,"text":"se mit à","ext":{"alternatives":[{"words":"commença à"}]}}
+{"story":"fr-book-0132-no-pigs-allowed","sentence":5,"token":3,"text":"commença à","ext":{"alternatives":[{"words":"se mit à"}]}}
+{"story":"fr-book-0132-no-pigs-allowed","sentence":5,"token":8,"text":"se mit à","ext":{"alternatives":[{"words":"commença à"}]}}
+{"story":"fr-book-0177-little-dog","sentence":4,"token":5,"text":"se mirent à","ext":{"alternatives":[{"words":"commencèrent à"}]}}
+{"story":"fr-book-0177-little-dog","sentence":5,"token":10,"text":"se mit à","ext":{"alternatives":[{"words":"commença à"}]}}
+{"story":"fr-book-0177-little-dog","sentence":6,"token":12,"text":"se mit à","ext":{"alternatives":[{"words":"commença à"}]}}
+{"story":"fr-book-0361-the-man-and-the-lion","sentence":4,"token":10,"text":"se mit à","ext":{"alternatives":[{"words":"commença à"}]}}
+{"story":"fr-book-0361-the-man-and-the-lion","sentence":9,"token":1,"text":"se mit à","ext":{"alternatives":[{"words":"commença à"}]}}

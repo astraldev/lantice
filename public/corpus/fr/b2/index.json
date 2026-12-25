@@ -58,5 +58,35 @@
     "dir": "ltr",
     "wordCount": 340,
     "sentenceCount": 22
+  },
+  {
+    "id": "fr-book-0037-king-of-the-birds",
+    "language": "fr",
+    "level": "B2",
+    "title": "Le roi des oiseaux",
+    "summary": "Once long ago, the birds had a meeting. They wanted a king, just like people and animals. Which bird should be king?",
+    "dir": "ltr",
+    "wordCount": 494,
+    "sentenceCount": 31
+  },
+  {
+    "id": "fr-book-0062-nangila-s-courage",
+    "language": "fr",
+    "level": "B2",
+    "title": "Le courage de Nangila",
+    "summary": "Long ago, there was a man who had a very serious wound on his leg. He could not stand or walk. This man lived in a village with his wife and their children.",
+    "dir": "ltr",
+    "wordCount": 437,
+    "sentenceCount": 26
+  },
+  {
+    "id": "fr-book-0164-hare-and-elephant",
+    "language": "fr",
+    "level": "B2",
+    "title": "Le Lièvre et l'Éléphant",
+    "summary": "Long, long time ago, there lived Hare and Elephant. Hare was clever and cunning. Elephant was slow and vain.",
+    "dir": "ltr",
+    "wordCount": 460,
+    "sentenceCount": 25
   }
 ]

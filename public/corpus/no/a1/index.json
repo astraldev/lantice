@@ -1,5 +1,15 @@
 [
   {
+    "id": "no-poem-infant-joy",
+    "language": "no",
+    "level": "A1",
+    "title": "Spedbarnsglede",
+    "summary": "A poem by William Blake.",
+    "dir": "ltr",
+    "wordCount": 53,
+    "sentenceCount": 12
+  },
+  {
     "id": "no-gasp-0129-lazy-little-brother",
     "language": "no",
     "level": "A1",
@@ -8,6 +18,26 @@
     "dir": "ltr",
     "wordCount": 32,
     "sentenceCount": 7
+  },
+  {
+    "id": "no-book-0323-the-sprouting-bean",
+    "language": "no",
+    "level": "A1",
+    "title": "Bønnen som spirer",
+    "summary": "The root grows first.",
+    "dir": "ltr",
+    "wordCount": 39,
+    "sentenceCount": 7
+  },
+  {
+    "id": "no-book-0331-rain",
+    "language": "no",
+    "level": "A1",
+    "title": "Regn",
+    "summary": "I love water.",
+    "dir": "ltr",
+    "wordCount": 45,
+    "sentenceCount": 8
   },
   {
     "id": "no-gasp-0087-i-like-to-read",
@@ -20,6 +50,16 @@
     "sentenceCount": 8
   },
   {
+    "id": "no-book-0241-accident",
+    "language": "no",
+    "level": "A1",
+    "title": "Ulykke",
+    "summary": "I saw a big truck driving down the road.",
+    "dir": "ltr",
+    "wordCount": 48,
+    "sentenceCount": 8
+  },
+  {
     "id": "no-gasp-0156-the-hungry-crocodile",
     "language": "no",
     "level": "A1",
@@ -27,6 +67,36 @@
     "summary": "Once there was a very hungry crocodile.",
     "dir": "ltr",
     "wordCount": 36,
+    "sentenceCount": 5
+  },
+  {
+    "id": "no-book-0212-my-little-goat",
+    "language": "no",
+    "level": "A1",
+    "title": "Den lille geiten min",
+    "summary": "Where are you going my little goat?",
+    "dir": "ltr",
+    "wordCount": 38,
+    "sentenceCount": 5
+  },
+  {
+    "id": "no-book-0316-i-enjoy-doing",
+    "language": "no",
+    "level": "A1",
+    "title": "Ting jeg liker å gjøre",
+    "summary": "I enjoy skipping with my friend.",
+    "dir": "ltr",
+    "wordCount": 62,
+    "sentenceCount": 8
+  },
+  {
+    "id": "no-book-0193-two-hungry-boys",
+    "language": "no",
+    "level": "A1",
+    "title": "To sultne gutter",
+    "summary": "Ben and Thabo are two hungry boys.",
+    "dir": "ltr",
+    "wordCount": 50,
     "sentenceCount": 5
   },
   {

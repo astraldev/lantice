@@ -1,5 +1,45 @@
 [
   {
+    "id": "ar-poem-autumn-fires",
+    "language": "ar",
+    "level": "A2",
+    "title": "نيران الخريف",
+    "summary": "A poem by Robert Louis Stevenson.",
+    "dir": "rtl",
+    "wordCount": 42,
+    "sentenceCount": 9
+  },
+  {
+    "id": "ar-book-0043-fire-s-story",
+    "language": "ar",
+    "level": "A2",
+    "title": "قصة النار",
+    "summary": "Let me tell you my story. I start as a small spark.",
+    "dir": "rtl",
+    "wordCount": 40,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0284-come-back-cat",
+    "language": "ar",
+    "level": "A2",
+    "title": "عد يا قط",
+    "summary": "Come back, cat! Play with me.",
+    "dir": "rtl",
+    "wordCount": 52,
+    "sentenceCount": 10
+  },
+  {
+    "id": "ar-book-0339-new-shoes",
+    "language": "ar",
+    "level": "A2",
+    "title": "حذاء جديد",
+    "summary": "Sipho goes to town with his sister.",
+    "dir": "rtl",
+    "wordCount": 53,
+    "sentenceCount": 8
+  },
+  {
     "id": "ar-gasp-0327-counting-animals",
     "language": "ar",
     "level": "A2",
@@ -10,6 +50,26 @@
     "sentenceCount": 8
   },
   {
+    "id": "ar-book-0117-friendship-between-hyena-and-hare",
+    "language": "ar",
+    "level": "A2",
+    "title": "صداقة الضبع والأرنب",
+    "summary": "Hare and Hyena were friends. They decided to farm potatoes together.",
+    "dir": "rtl",
+    "wordCount": 55,
+    "sentenceCount": 7
+  },
+  {
+    "id": "ar-book-0350-a-house-for-mouse",
+    "language": "ar",
+    "level": "A2",
+    "title": "بيت للفأر",
+    "summary": "Mouse was looking for a new house.",
+    "dir": "rtl",
+    "wordCount": 92,
+    "sentenceCount": 11
+  },
+  {
     "id": "ar-gasp-0296-tom-the-banana-seller",
     "language": "ar",
     "level": "A2",
@@ -18,5 +78,35 @@
     "dir": "rtl",
     "wordCount": 102,
     "sentenceCount": 12
+  },
+  {
+    "id": "ar-book-0159-cow-with-one-horn",
+    "language": "ar",
+    "level": "A2",
+    "title": "بقرة بقرن واحد",
+    "summary": "Heeeee! There is a beautiful cow at home.",
+    "dir": "rtl",
+    "wordCount": 75,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0136-hamisi-s-lucky-day",
+    "language": "ar",
+    "level": "A2",
+    "title": "يوم حظ حميسي",
+    "summary": "Hamisi needs a new school uniform. His dad takes him to the market.",
+    "dir": "rtl",
+    "wordCount": 88,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ar-book-0174-who-is-big",
+    "language": "ar",
+    "level": "A2",
+    "title": "من هو الكبير؟",
+    "summary": "Ant looked at the little plants and pebbles around him. \"I am big!\" he said.",
+    "dir": "rtl",
+    "wordCount": 88,
+    "sentenceCount": 8
   }
 ]

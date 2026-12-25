@@ -1,5 +1,65 @@
 [
   {
+    "id": "ar-book-0216-the-day-the-sun-went-away",
+    "language": "ar",
+    "level": "B1",
+    "title": "يوم رحلت الشمس",
+    "summary": "Mother Sun decided to visit her sister, the moon. Sister Moon lives on the other side of the sky. \"I will be back soon,\" said Sun to the clouds.",
+    "dir": "rtl",
+    "wordCount": 133,
+    "sentenceCount": 13
+  },
+  {
+    "id": "ar-book-0361-the-man-and-the-lion",
+    "language": "ar",
+    "level": "B1",
+    "title": "الرجل والأسد",
+    "summary": "Once upon a time, there was a man walking in the bush. Suddenly he met a Lion!",
+    "dir": "rtl",
+    "wordCount": 122,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ar-book-0028-the-race",
+    "language": "ar",
+    "level": "B1",
+    "title": "السباق",
+    "summary": "One day the rabbit found a snail. He said to the snail, \"You can't run! All you know is how to crawl on the ground.\"",
+    "dir": "rtl",
+    "wordCount": 124,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ar-book-0177-little-dog",
+    "language": "ar",
+    "level": "B1",
+    "title": "الكلب الصغير",
+    "summary": "One day Little Dog was playing with a ball.",
+    "dir": "rtl",
+    "wordCount": 127,
+    "sentenceCount": 10
+  },
+  {
+    "id": "ar-book-0132-no-pigs-allowed",
+    "language": "ar",
+    "level": "B1",
+    "title": "ممنوع دخول الخنازير",
+    "summary": "Years ago, a group of horned animals decided to have a big party high up in the mountains. They only invited other animals with horns. No one else.",
+    "dir": "rtl",
+    "wordCount": 124,
+    "sentenceCount": 10
+  },
+  {
+    "id": "ar-book-0314-fox-and-rooster",
+    "language": "ar",
+    "level": "B1",
+    "title": "الثعلب والديك",
+    "summary": "There was a time when all the animals lived together as friends. One day they decided to have a meeting to elect a king.",
+    "dir": "rtl",
+    "wordCount": 195,
+    "sentenceCount": 15
+  },
+  {
     "id": "ar-gasp-0141-chicken-and-millipede",
     "language": "ar",
     "level": "B1",
@@ -8,6 +68,16 @@
     "dir": "rtl",
     "wordCount": 243,
     "sentenceCount": 19
+  },
+  {
+    "id": "ar-book-0045-the-clever-jackal-and-the-foolish-crow",
+    "language": "ar",
+    "level": "B1",
+    "title": "ابن آوى الذكي والغراب الأحمق",
+    "summary": "Once upon a time Jackal was walking around the bush. He was very hungry. He saw the crow flying above the trees. Crow had a huge piece of cheese in his mouth.",
+    "dir": "rtl",
+    "wordCount": 183,
+    "sentenceCount": 13
   },
   {
     "id": "ar-gasp-0158-hen-and-eagle",

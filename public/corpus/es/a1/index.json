@@ -1,5 +1,15 @@
 [
   {
+    "id": "es-poem-infant-joy",
+    "language": "es",
+    "level": "A1",
+    "title": "La alegría del niño",
+    "summary": "A poem by William Blake.",
+    "dir": "ltr",
+    "wordCount": 46,
+    "sentenceCount": 12
+  },
+  {
     "id": "es-gasp-0129-lazy-little-brother",
     "language": "es",
     "level": "A1",

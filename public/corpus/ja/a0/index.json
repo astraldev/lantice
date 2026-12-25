@@ -68,5 +68,35 @@
     "dir": "ltr",
     "wordCount": 40,
     "sentenceCount": 5
+  },
+  {
+    "id": "ja-book-0364-houses",
+    "language": "ja",
+    "level": "A0",
+    "title": "家",
+    "summary": "Mzi lives in a thatched house.",
+    "dir": "ltr",
+    "wordCount": 65,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ja-book-0041-my-family",
+    "language": "ja",
+    "level": "A0",
+    "title": "わたしの家族",
+    "summary": "My brother is reading a school book.",
+    "dir": "ltr",
+    "wordCount": 67,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ja-book-0240-pendo-our-cow",
+    "language": "ja",
+    "level": "A0",
+    "title": "わたしたちの牛ペンド",
+    "summary": "This is Ndalo.",
+    "dir": "ltr",
+    "wordCount": 108,
+    "sentenceCount": 12
   }
 ]

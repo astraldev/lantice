@@ -1,4 +1,5 @@
-import type { TargetWordToken } from '../../types/corpus.ts'
+import type { TargetWordToken } from '#shared/types/corpus.ts'
+
 import { GlossLookup } from './gloss-lookup.ts'
 import type { VocabGlossEntry } from './gloss-lookup.ts'
 import { findLanguageRules } from './language-rules.ts'
@@ -13,12 +14,12 @@ interface SentenceTokenizerOptions {
 }
 
 const CURLY_APOSTROPHE = /(?<=[\p{L}\p{N}])\u2019(?=[\p{L}\p{N}])/gu
-/** The segmenter keeps a colon between letters inside the word. */
+/** `Intl.Segmenter` does not split at a colon between two letters. */
 const COLON_IN_WORD = /:(?=\p{L})/gu
 
 /**
- * Splits sentences of one language into the words people type. `Intl.Segmenter` finds the words,
- * and `language-rules.ts` holds what it does not know about a language.
+ * Splits sentences of one language into the words people type. `Intl.Segmenter` finds the
+ * words, and `language-rules.ts` holds what it does not know about a language.
  */
 export class SentenceTokenizer {
   private readonly rules: LanguageRules

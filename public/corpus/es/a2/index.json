@@ -1,5 +1,65 @@
 [
   {
+    "id": "es-book-0284-come-back-cat",
+    "language": "es",
+    "level": "A2",
+    "title": "Vuelve, gato",
+    "summary": "Come back, cat! Play with me.",
+    "dir": "ltr",
+    "wordCount": 54,
+    "sentenceCount": 10
+  },
+  {
+    "id": "es-poem-autumn-fires",
+    "language": "es",
+    "level": "A2",
+    "title": "Hogueras de otoño",
+    "summary": "A poem by Robert Louis Stevenson.",
+    "dir": "ltr",
+    "wordCount": 56,
+    "sentenceCount": 9
+  },
+  {
+    "id": "es-book-0043-fire-s-story",
+    "language": "es",
+    "level": "A2",
+    "title": "La historia del fuego",
+    "summary": "Let me tell you my story. I start as a small spark.",
+    "dir": "ltr",
+    "wordCount": 53,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-book-0339-new-shoes",
+    "language": "es",
+    "level": "A2",
+    "title": "Zapatos nuevos",
+    "summary": "Sipho goes to town with his sister.",
+    "dir": "ltr",
+    "wordCount": 67,
+    "sentenceCount": 8
+  },
+  {
+    "id": "es-book-0117-friendship-between-hyena-and-hare",
+    "language": "es",
+    "level": "A2",
+    "title": "La amistad entre Hiena y Liebre",
+    "summary": "Hare and Hyena were friends. They decided to farm potatoes together.",
+    "dir": "ltr",
+    "wordCount": 68,
+    "sentenceCount": 7
+  },
+  {
+    "id": "es-book-0174-who-is-big",
+    "language": "es",
+    "level": "A2",
+    "title": "¿Quién es grande?",
+    "summary": "Ant looked at the little plants and pebbles around him. \"I am big!\" he said.",
+    "dir": "ltr",
+    "wordCount": 99,
+    "sentenceCount": 8
+  },
+  {
     "id": "es-una-tarde-en-la-biblioteca",
     "language": "es",
     "level": "A2",

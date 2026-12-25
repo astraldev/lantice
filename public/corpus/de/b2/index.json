@@ -10,6 +10,16 @@
     "sentenceCount": 28
   },
   {
+    "id": "de-book-0037-king-of-the-birds",
+    "language": "de",
+    "level": "B2",
+    "title": "Der König der Vögel",
+    "summary": "Once long ago, the birds had a meeting. They wanted a king, just like people and animals. Which bird should be king?",
+    "dir": "ltr",
+    "wordCount": 467,
+    "sentenceCount": 29
+  },
+  {
     "id": "de-die-fusion",
     "language": "de",
     "level": "B2",
@@ -18,6 +28,26 @@
     "dir": "ltr",
     "wordCount": 418,
     "sentenceCount": 26
+  },
+  {
+    "id": "de-book-0062-nangila-s-courage",
+    "language": "de",
+    "level": "B2",
+    "title": "Nangilas Mut",
+    "summary": "Long ago, there was a man who had a very serious wound on his leg. He could not stand or walk. This man lived in a village with his wife and their children.",
+    "dir": "ltr",
+    "wordCount": 424,
+    "sentenceCount": 25
+  },
+  {
+    "id": "de-book-0164-hare-and-elephant",
+    "language": "de",
+    "level": "B2",
+    "title": "Der Hase und der Elefant",
+    "summary": "Long, long time ago, there lived Hare and Elephant. Hare was clever and cunning. Elephant was slow and vain.",
+    "dir": "ltr",
+    "wordCount": 471,
+    "sentenceCount": 22
   },
   {
     "id": "de-die-reise-nach-hamburg",

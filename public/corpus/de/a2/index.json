@@ -1,5 +1,35 @@
 [
   {
+    "id": "de-poem-autumn-fires",
+    "language": "de",
+    "level": "A2",
+    "title": "Herbstfeuer",
+    "summary": "A poem by Robert Louis Stevenson.",
+    "dir": "ltr",
+    "wordCount": 53,
+    "sentenceCount": 9
+  },
+  {
+    "id": "de-book-0043-fire-s-story",
+    "language": "de",
+    "level": "A2",
+    "title": "Die Geschichte des Feuers",
+    "summary": "Let me tell you my story. I start as a small spark.",
+    "dir": "ltr",
+    "wordCount": 61,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-book-0339-new-shoes",
+    "language": "de",
+    "level": "A2",
+    "title": "Neue Schuhe",
+    "summary": "Sipho goes to town with his sister.",
+    "dir": "ltr",
+    "wordCount": 64,
+    "sentenceCount": 8
+  },
+  {
     "id": "de-ein-wochenende-am-see",
     "language": "de",
     "level": "A2",
@@ -8,6 +38,16 @@
     "dir": "ltr",
     "wordCount": 130,
     "sentenceCount": 10
+  },
+  {
+    "id": "de-book-0136-hamisi-s-lucky-day",
+    "language": "de",
+    "level": "A2",
+    "title": "Hamisis Glückstag",
+    "summary": "Hamisi needs a new school uniform. His dad takes him to the market.",
+    "dir": "ltr",
+    "wordCount": 108,
+    "sentenceCount": 8
   },
   {
     "id": "de-die-neue-kollegin",

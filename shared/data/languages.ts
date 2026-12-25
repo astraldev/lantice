@@ -1,4 +1,4 @@
-import type { CefrLevel, LanguageCode, TextDirection } from '../types/corpus'
+import type { LanguageCode, TextDirection } from '#shared/types/corpus.ts'
 
 /** Language that has stories. */
 export interface LanguageCatalogEntry {
@@ -12,35 +12,25 @@ export interface LanguageCatalogEntry {
   monogram: string
   /** Reading direction. */
   dir: TextDirection
-  /** Special characters offered while exact accents are on. */
+  /** Special characters to show as buttons while exact accents are on. */
   accents: string[]
 }
 
-interface CefrLevelDescriptor {
-  /** CEFR band. */
-  code: CefrLevel
-  /** Plain-language name. */
-  label: string
-  /** Reading difficulty in one sentence. */
-  summary: string
-}
-
-/** Other side of every story. */
+/** The language every story is translated from or to. */
 export const ENGLISH = { code: 'en', name: 'English', dir: 'ltr' } as const
 
-/** Language shown until one is picked. */
-export const DEFAULT_LANGUAGE: LanguageCatalogEntry = {
-  code: 'fr',
-  name: 'French',
-  nativeName: 'Français',
-  monogram: 'Fr',
-  dir: 'ltr',
-  accents: [...'éèêëàâçùûôîïœ'],
-}
-
-/** Languages in display order. Every one has stories at every level. */
-export const SUPPORTED_LANGUAGES: LanguageCatalogEntry[] = [
-  DEFAULT_LANGUAGE,
+/**
+ * Languages in display order, each with stories at every level. The first one is the default.
+ */
+export const SUPPORTED_LANGUAGES: [LanguageCatalogEntry, ...LanguageCatalogEntry[]] = [
+  {
+    code: 'fr',
+    name: 'French',
+    nativeName: 'Français',
+    monogram: 'Fr',
+    dir: 'ltr',
+    accents: [...'éèêëàâçùûôîïœ'],
+  },
   {
     code: 'ja',
     name: 'Japanese',
@@ -81,33 +71,12 @@ export const SUPPORTED_LANGUAGES: LanguageCatalogEntry[] = [
     dir: 'rtl',
     accents: [...'أإآةىئؤء'],
   },
-]
-
-/** Levels from easiest to hardest. */
-export const CEFR_LEVELS: CefrLevelDescriptor[] = [
   {
-    code: 'A0',
-    label: 'Starter',
-    summary: 'First words and very short sentences.',
-  },
-  {
-    code: 'A1',
-    label: 'Beginner',
-    summary: 'Short sentences with everyday words.',
-  },
-  {
-    code: 'A2',
-    label: 'Elementary',
-    summary: 'Stories about daily life, with simple past and future.',
-  },
-  {
-    code: 'B1',
-    label: 'Intermediate',
-    summary: 'Longer stories about familiar topics.',
-  },
-  {
-    code: 'B2',
-    label: 'Upper intermediate',
-    summary: 'The longest stories, with idioms.',
+    code: 'ru',
+    name: 'Russian',
+    nativeName: 'Русский',
+    monogram: 'Ру',
+    dir: 'ltr',
+    accents: [...'ёй'],
   },
 ]

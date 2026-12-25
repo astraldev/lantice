@@ -20,6 +20,26 @@
     "sentenceCount": 12
   },
   {
+    "id": "de-book-0361-the-man-and-the-lion",
+    "language": "de",
+    "level": "B1",
+    "title": "Der Mann und der Löwe",
+    "summary": "Once upon a time, there was a man walking in the bush. Suddenly he met a Lion!",
+    "dir": "ltr",
+    "wordCount": 177,
+    "sentenceCount": 11
+  },
+  {
+    "id": "de-book-0028-the-race",
+    "language": "de",
+    "level": "B1",
+    "title": "Das Rennen",
+    "summary": "One day the rabbit found a snail. He said to the snail, \"You can't run! All you know is how to crawl on the ground.\"",
+    "dir": "ltr",
+    "wordCount": 189,
+    "sentenceCount": 10
+  },
+  {
     "id": "de-lichtinstallation-im-museum",
     "language": "de",
     "level": "B1",
@@ -40,6 +60,16 @@
     "sentenceCount": 8
   },
   {
+    "id": "de-book-0177-little-dog",
+    "language": "de",
+    "level": "B1",
+    "title": "Kleiner Hund",
+    "summary": "One day Little Dog was playing with a ball.",
+    "dir": "ltr",
+    "wordCount": 182,
+    "sentenceCount": 10
+  },
+  {
     "id": "de-die-wohnungssuche",
     "language": "de",
     "level": "B1",
@@ -48,6 +78,16 @@
     "dir": "ltr",
     "wordCount": 267,
     "sentenceCount": 17
+  },
+  {
+    "id": "de-book-0132-no-pigs-allowed",
+    "language": "de",
+    "level": "B1",
+    "title": "Keine Schweine erlaubt",
+    "summary": "Years ago, a group of horned animals decided to have a big party high up in the mountains. They only invited other animals with horns. No one else.",
+    "dir": "ltr",
+    "wordCount": 189,
+    "sentenceCount": 11
   },
   {
     "id": "de-ein-besuch-im-pergamonmuseum",

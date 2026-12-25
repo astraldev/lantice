@@ -1,5 +1,35 @@
 [
   {
+    "id": "de-poem-infant-joy",
+    "language": "de",
+    "level": "A1",
+    "title": "Kinderfreude",
+    "summary": "A poem by William Blake.",
+    "dir": "ltr",
+    "wordCount": 50,
+    "sentenceCount": 12
+  },
+  {
+    "id": "de-book-0331-rain",
+    "language": "de",
+    "level": "A1",
+    "title": "Regen",
+    "summary": "I love water.",
+    "dir": "ltr",
+    "wordCount": 42,
+    "sentenceCount": 8
+  },
+  {
+    "id": "de-book-0323-the-sprouting-bean",
+    "language": "de",
+    "level": "A1",
+    "title": "Die keimende Bohne",
+    "summary": "The root grows first.",
+    "dir": "ltr",
+    "wordCount": 46,
+    "sentenceCount": 7
+  },
+  {
     "id": "de-gasp-0156-the-hungry-crocodile",
     "language": "de",
     "level": "A1",

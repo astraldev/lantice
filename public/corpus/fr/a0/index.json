@@ -60,6 +60,26 @@
     "sentenceCount": 8
   },
   {
+    "id": "fr-book-0240-pendo-our-cow",
+    "language": "fr",
+    "level": "A0",
+    "title": "Pendo, notre vache",
+    "summary": "This is Ndalo.",
+    "dir": "ltr",
+    "wordCount": 62,
+    "sentenceCount": 12
+  },
+  {
+    "id": "fr-book-0041-my-family",
+    "language": "fr",
+    "level": "A0",
+    "title": "Ma famille",
+    "summary": "My brother is reading a school book.",
+    "dir": "ltr",
+    "wordCount": 43,
+    "sentenceCount": 8
+  },
+  {
     "id": "fr-gasp-0009-where-is-my-cat",
     "language": "fr",
     "level": "A0",
@@ -67,6 +87,16 @@
     "summary": "Where is my cat?",
     "dir": "ltr",
     "wordCount": 46,
+    "sentenceCount": 8
+  },
+  {
+    "id": "fr-book-0364-houses",
+    "language": "fr",
+    "level": "A0",
+    "title": "Maisons",
+    "summary": "Mzi lives in a thatched house.",
+    "dir": "ltr",
+    "wordCount": 47,
     "sentenceCount": 8
   }
 ]

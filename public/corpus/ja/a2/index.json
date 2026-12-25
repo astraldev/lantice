@@ -1,5 +1,25 @@
 [
   {
+    "id": "ja-poem-autumn-fires",
+    "language": "ja",
+    "level": "A2",
+    "title": "秋のたき火",
+    "summary": "A poem by Robert Louis Stevenson.",
+    "dir": "ltr",
+    "wordCount": 74,
+    "sentenceCount": 9
+  },
+  {
+    "id": "ja-book-0284-come-back-cat",
+    "language": "ja",
+    "level": "A2",
+    "title": "戻っておいで、ネコ",
+    "summary": "Come back, cat! Play with me.",
+    "dir": "ltr",
+    "wordCount": 88,
+    "sentenceCount": 10
+  },
+  {
     "id": "ja-gasp-0001-a-very-tall-man",
     "language": "ja",
     "level": "A2",
@@ -8,6 +28,26 @@
     "dir": "ltr",
     "wordCount": 124,
     "sentenceCount": 11
+  },
+  {
+    "id": "ja-book-0339-new-shoes",
+    "language": "ja",
+    "level": "A2",
+    "title": "新しい靴",
+    "summary": "Sipho goes to town with his sister.",
+    "dir": "ltr",
+    "wordCount": 93,
+    "sentenceCount": 8
+  },
+  {
+    "id": "ja-book-0043-fire-s-story",
+    "language": "ja",
+    "level": "A2",
+    "title": "火の話",
+    "summary": "Let me tell you my story. I start as a small spark.",
+    "dir": "ltr",
+    "wordCount": 97,
+    "sentenceCount": 8
   },
   {
     "id": "ja-gasp-0210-tingi-and-the-cows",
@@ -20,6 +60,26 @@
     "sentenceCount": 11
   },
   {
+    "id": "ja-book-0350-a-house-for-mouse",
+    "language": "ja",
+    "level": "A2",
+    "title": "ネズミの家",
+    "summary": "Mouse was looking for a new house.",
+    "dir": "ltr",
+    "wordCount": 164,
+    "sentenceCount": 11
+  },
+  {
+    "id": "ja-book-0117-friendship-between-hyena-and-hare",
+    "language": "ja",
+    "level": "A2",
+    "title": "ハイエナとノウサギの友情",
+    "summary": "Hare and Hyena were friends. They decided to farm potatoes together.",
+    "dir": "ltr",
+    "wordCount": 116,
+    "sentenceCount": 7
+  },
+  {
     "id": "ja-gasp-0342-punishment",
     "language": "ja",
     "level": "A2",
@@ -28,6 +88,16 @@
     "dir": "ltr",
     "wordCount": 225,
     "sentenceCount": 12
+  },
+  {
+    "id": "ja-book-0174-who-is-big",
+    "language": "ja",
+    "level": "A2",
+    "title": "大きいのはだれ？",
+    "summary": "Ant looked at the little plants and pebbles around him. \"I am big!\" he said.",
+    "dir": "ltr",
+    "wordCount": 137,
+    "sentenceCount": 8
   },
   {
     "id": "ja-gasp-0089-khalai-talks-to-plants",

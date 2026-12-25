@@ -10,6 +10,36 @@
     "sentenceCount": 16
   },
   {
+    "id": "no-book-0361-the-man-and-the-lion",
+    "language": "no",
+    "level": "B1",
+    "title": "Mannen og løven",
+    "summary": "Once upon a time, there was a man walking in the bush. Suddenly he met a Lion!",
+    "dir": "ltr",
+    "wordCount": 164,
+    "sentenceCount": 11
+  },
+  {
+    "id": "no-book-0216-the-day-the-sun-went-away",
+    "language": "no",
+    "level": "B1",
+    "title": "Dagen da solen gikk bort",
+    "summary": "Mother Sun decided to visit her sister, the moon. Sister Moon lives on the other side of the sky. \"I will be back soon,\" said Sun to the clouds.",
+    "dir": "ltr",
+    "wordCount": 185,
+    "sentenceCount": 13
+  },
+  {
+    "id": "no-book-0028-the-race",
+    "language": "no",
+    "level": "B1",
+    "title": "Løpet",
+    "summary": "One day the rabbit found a snail. He said to the snail, \"You can't run! All you know is how to crawl on the ground.\"",
+    "dir": "ltr",
+    "wordCount": 174,
+    "sentenceCount": 11
+  },
+  {
     "id": "no-gasp-0204-akatope",
     "language": "no",
     "level": "B1",
@@ -20,6 +50,36 @@
     "sentenceCount": 18
   },
   {
+    "id": "no-book-0177-little-dog",
+    "language": "no",
+    "level": "B1",
+    "title": "Lille Hund",
+    "summary": "One day Little Dog was playing with a ball.",
+    "dir": "ltr",
+    "wordCount": 182,
+    "sentenceCount": 10
+  },
+  {
+    "id": "no-book-0314-fox-and-rooster",
+    "language": "no",
+    "level": "B1",
+    "title": "Reven og Hanen",
+    "summary": "There was a time when all the animals lived together as friends. One day they decided to have a meeting to elect a king.",
+    "dir": "ltr",
+    "wordCount": 246,
+    "sentenceCount": 15
+  },
+  {
+    "id": "no-book-0132-no-pigs-allowed",
+    "language": "no",
+    "level": "B1",
+    "title": "Ingen griser tillatt",
+    "summary": "Years ago, a group of horned animals decided to have a big party high up in the mountains. They only invited other animals with horns. No one else.",
+    "dir": "ltr",
+    "wordCount": 171,
+    "sentenceCount": 10
+  },
+  {
     "id": "no-gasp-0066-nozibele-and-the-three-hairs",
     "language": "no",
     "level": "B1",
@@ -28,5 +88,15 @@
     "dir": "ltr",
     "wordCount": 385,
     "sentenceCount": 21
+  },
+  {
+    "id": "no-book-0045-the-clever-jackal-and-the-foolish-crow",
+    "language": "no",
+    "level": "B1",
+    "title": "Den smarte sjakalen og den dumme kråka",
+    "summary": "Once upon a time Jackal was walking around the bush. He was very hungry. He saw the crow flying above the trees. Crow had a huge piece of cheese in his mouth.",
+    "dir": "ltr",
+    "wordCount": 247,
+    "sentenceCount": 13
   }
 ]
