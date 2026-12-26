@@ -90,7 +90,9 @@ function goForward() {
 }
 
 function goBack() {
-  void (chosenStoryId.value ? router.push('/practice') : goToStep(stepIndex.value - 1))
+  void (chosenStoryId.value
+    ? router.push({ path: '/practice', query: { story: chosenStoryId.value } })
+    : goToStep(stepIndex.value - 1))
 }
 
 function skipDetails() {

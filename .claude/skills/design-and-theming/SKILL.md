@@ -119,7 +119,8 @@ with color and a little confetti, not a sentence. Wording follows the
 - One dialog at a time. Every dialog is a `UiDialog`, which refuses to open over another one and
   blocks typing while it is open.
 - `UiStatList` takes `is-ready` and rolls from zero.
-- Animate size changes that would shift the layout (`useAnimatedHeight`).
+- Animate size changes that would shift the layout: `useAnimatedHeight` when content changes, and
+  `UiExpand` when content opens or closes.
 - Use `animate` from `#nanime/utils` for scripted motion. Check `useSettingsStore().isMotionReduced`
   first, so the effects setting and the system setting both work. Transitions, groups and composables
   of nanime need no check: `app.vue` passes the setting on to them.
@@ -132,6 +133,9 @@ with color and a little confetti, not a sentence. Wording follows the
 - Dither always takes the accent (`UiDither`). Use it sparingly, and keep the footer band.
 - A selected card is a `UiChoiceCard`, which draws the moving dither over the right 45% of the card. A
   selected story circle is solid accent instead. Never only a tint.
+- Custom practice on the Stories page is the one card that keeps the dither without being selected.
+- On phones a tapped story opens in place, in the list, with its buttons. Never make someone scroll
+  back up to act on what they tapped.
 - Icons are `<Icon name="lucide:...">`, with the full name written out.
 
 ## Shared pictures

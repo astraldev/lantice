@@ -17,10 +17,12 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/components/sync/': ['device-sync', 'settings'],
   'app/components/ui/controls/ChoiceCard.vue': ['onboarding', 'practice'],
   'app/components/ui/art/Dither.vue': ['onboarding', 'settings'],
+  'app/components/ui/Expand.vue': ['onboarding', 'practice'],
   'app/components/ui/KeyHint.vue': ['practice'],
 
   'app/composables/useBrowserData.ts': ['dictionary', 'offline', 'onboarding', 'practice'],
   'app/composables/page/useConfetti.ts': ['practice', 'settings'],
+  'app/composables/page/useSoftScroll.ts': ['onboarding', 'practice'],
   'app/composables/corpus/useCorpusLevel.ts': ['offline', 'onboarding', 'practice'],
   'app/composables/corpus/useCorpusManifest.ts': ['onboarding', 'site'],
   'app/composables/corpus/useStory.ts': ['offline', 'practice'],
@@ -45,6 +47,7 @@ const TESTS_BY_PATH: Record<string, string[]> = {
   'app/practice/stores/typing.ts': ['offline', 'practice', 'site'],
   'app/practice/typing/': ['offline', 'practice'],
   'app/practice/useContinuePractice.ts': ['profile', 'share', 'site'],
+  'app/practice/useStartPath.ts': ['onboarding', 'practice'],
   'app/practice/useTypingStats.ts': ['practice', 'share'],
 
   'app/utils/page-motion.ts': ['onboarding', 'site'],

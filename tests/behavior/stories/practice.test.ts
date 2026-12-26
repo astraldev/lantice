@@ -425,13 +425,103 @@ test('the last story of a level leads to the choice of a new one', async ({ app 
   await expect(app.action('pick-language', 'fr')).toBeVisible()
 })
 
-test('a story that no longer exists says so and leads back', async ({ app }) => {
-  await app.open('/practice/fr/a0?story=gone')
+test('a story can be read without practicing it', async ({ app }) => {
+  await app.pickLevel('A0')
+  const [first, second] = await app.listStories('fr', 'A0')
+  const sentence = first && (await app.readStory(first)).sentences[0]
+  await app.open('/practice')
+  await app.action('read-story').click()
 
-  await expect(app.view('story-error')).toBeVisible()
+  const english = app.view('sentence-english')
+  await expect(app.view('story-text')).toContainText(sentence?.targetText ?? '')
+  await expect(english.first()).toBeHidden()
+
+  await app.action('show-sentence-english').first().click()
+  await expect(english.first()).toBeVisible()
+  await expect(english.first()).toHaveText(sentence?.sourceText ?? '')
+  await expect(english.nth(1)).toBeHidden()
+
+  await app.action('toggle-english').locator('visible=true').click()
+  await expect(english.last()).toBeVisible()
+
+  await app.action('read-next-story').click()
+  await expect(app.view('page-title')).toHaveText(second?.title ?? '')
+
+  await app.open('/profile')
+  await expect(app.action('open-recent-story')).toHaveCount(0)
+})
+
+test('the picked story is still open after reading it or leaving its settings', async ({
+  app,
+}) => {
+  await app.pickLevel('A0')
+  const third = (await app.listStories('fr', 'A0'))[2]
+  await app.open('/practice')
+  await app.action('pick-story', third?.id).click()
+
+  await app.action('read-story').click()
   await app.action('back-to-stories').click()
+  await expect(app.view('story-preview')).toContainText(third?.title ?? '')
 
-  await expect(app.view('story-preview')).toBeVisible()
+  await app.action('open-story').click()
+  await app.action('back').click()
+  await expect(app.view('story-preview')).toContainText(third?.title ?? '')
+})
+
+test('practicing from the reading page goes on in a half-finished story', async ({ app }) => {
+  await app.pickLevel('A0')
+  const story = await app.startStory('fr', 'A0')
+  await app.typeWords(listWords(story, 0))
+  await app.open('/practice')
+
+  await app.action('read-story').click()
+  await app.action('practice-story').click()
+
+  await expect(app.view('sentence-position')).toContainText('2 /')
+})
+
+test('the custom practice card on the stories page opens its settings', async ({ app }) => {
+  await app.pickLevel('A0')
+  await app.open('/practice')
+
+  await app.action('open-custom-practice').click()
+
+  await expect(app.action('pick-sentence-count').first()).toBeVisible()
+})
+
+test('on a phone, the page moves to the next story by itself', async ({ app }) => {
+  await app.page.setViewportSize(PHONE_WITH_KEYBOARD)
+  await app.pickLevel('A0')
+  await app.open('/practice')
+
+  await expect(app.action('open-story')).toBeInViewport({ ratio: 1 })
+})
+
+test('on a phone, a tapped story opens in the list and closes again', async ({ app }) => {
+  await app.page.setViewportSize(SHORT_PHONE)
+  await app.pickLevel('A0')
+  const last = (await app.listStories('fr', 'A0')).at(-1)
+  await app.open('/practice')
+
+  await app.action('pick-story', last?.id).click()
+  await expect(app.action('pick-story', last?.id)).toHaveAttribute('aria-expanded', 'true')
+  await expect(app.view('story-preview')).toHaveCount(1)
+  await expect(app.action('open-story')).toBeInViewport({ ratio: 1 })
+  await expect(app.action('read-story')).toBeInViewport({ ratio: 1 })
+
+  await app.action('pick-story', last?.id).click()
+  await expect(app.view('story-preview')).toHaveCount(0)
+})
+
+test('a story that no longer exists says so and leads back', async ({ app }) => {
+  for (const path of ['/practice/fr/a0', '/practice/read']) {
+    await app.open(`${path}?story=gone`)
+
+    await expect(app.view('story-error')).toBeVisible()
+    await app.action('back-to-stories').click()
+
+    await expect(app.view('story-preview')).toBeVisible()
+  }
 })
 
 test('Arabic runs from right to left and can be finished', async ({ app }) => {

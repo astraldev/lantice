@@ -1,11 +1,15 @@
 <script setup lang="ts">
+import { useMediaQuery, useTimeoutFn, whenever } from '@vueuse/core'
 import { cva } from 'class-variance-authority'
 import { storeToRefs } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, shallowRef, useTemplateRef } from 'vue'
 
 import { useCorpusLevel } from '~/composables/corpus/useCorpusLevel'
-import { formatPracticePath } from '~/practice/route'
-import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { usePageQuery } from '~/composables/page/usePageQuery'
+import { useSoftScroll } from '~/composables/page/useSoftScroll'
+import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { useStartPath } from '~/practice/useStartPath'
+import { useFirstLoadStore } from '~/stores/first-load'
 import { useSettingsStore } from '~/stores/profile/settings'
 
 const nodeVariants = cva(
@@ -24,13 +28,20 @@ const nodeVariants = cva(
 const OFFSET_CLASSES = ['', 'sm:ml-10', 'sm:ml-16', 'sm:ml-10']
 
 const router = useRouter()
-const { course, language } = storeToRefs(useSettingsStore())
+const { readQuery } = usePageQuery()
+const { course, language, practice } = storeToRefs(useSettingsStore())
 const historyStore = usePracticeHistoryStore()
 const { isReady } = storeToRefs(historyStore)
+const firstLoad = useFirstLoadStore()
+const { hasInteracted, showElement } = useSoftScroll()
 
 const { stories, error } = useCorpusLevel(course)
 
-const pickedId = ref('')
+const isNarrow = useMediaQuery('(width < 48rem)')
+
+const listRef = useTemplateRef('list')
+/** On phones the selected story opens inside the list, and a tap closes it. */
+const isClosed = shallowRef(false)
 
 const hasStories = computed(() => isReady.value && stories.value.length > 0)
 const lead = computed(() => {
@@ -43,25 +54,11 @@ const lead = computed(() => {
 })
 const selected = computed(
   () =>
-    stories.value.find((item) => item.id === pickedId.value) ??
+    stories.value.find((item) => item.id === readQuery('story')) ??
     stories.value.find((item) => !isFinished(item.id)) ??
     stories.value[0],
 )
-const selectedSession = computed(
-  () =>
-    selected.value &&
-    historyStore.findSession({
-      storyId: selected.value.id,
-      direction: course.value.direction,
-    }),
-)
-/** An unfinished story goes on at once. Any other one opens its settings first. */
-const startPath = computed(() => {
-  const storyId = selected.value?.id
-  return hasPlace(selectedSession.value)
-    ? formatPracticePath({ ...course.value, storyId })
-    : `/onboarding?step=5&story=${storyId}`
-})
+const startPath = useStartPath(() => selected.value?.id ?? '')
 const nodes = computed(() =>
   stories.value.map((story, index) => {
     const isDone = isFinished(story.id)
@@ -73,6 +70,7 @@ const nodes = computed(() =>
       number: index + 1,
       isDone,
       isSelected,
+      isOpen: isNarrow.value ? isSelected && !isClosed.value : undefined,
       offsetClass: OFFSET_CLASSES[index % OFFSET_CLASSES.length],
       nodeClass: nodeVariants({ state: readState(isSelected, isDone) }),
     }
@@ -83,13 +81,27 @@ function isFinished(storyId: string) {
   return historyStore.isFinished({ storyId, direction: course.value.direction })
 }
 
-/** Select a story, or start it when it is already selected. */
-function pickStory(storyId: string) {
-  if (storyId === selected.value?.id) {
-    void router.push(startPath.value)
+/**
+ * Select a story. A second tap starts it, or closes it on phones. The URL names the story, so
+ * coming back to this page opens it again.
+ */
+async function pickStory(storyId: string) {
+  const isSelected = storyId === selected.value?.id
+  if (isSelected && !isNarrow.value) {
+    await router.push(startPath.value)
     return
   }
-  pickedId.value = storyId
+
+  await router.replace({ query: { story: storyId } })
+  isClosed.value = isSelected && !isClosed.value
+}
+
+/** Scroll until the open story shows, in the middle of the screen when `isCentered`. */
+function showOpenStory(isCentered = false) {
+  const item = listRef.value?.children[nodes.value.findIndex((node) => node.isOpen)]
+  if (item) {
+    showElement(item, isCentered)
+  }
 }
 
 function readState(isSelected: boolean, isDone: boolean) {
@@ -98,6 +110,20 @@ function readState(isSelected: boolean, isDone: boolean) {
   }
   return isDone ? 'finished' : 'open'
 }
+
+/** On phones the next story can be far down the list, so the page moves to it. */
+const { start: startScroll } = useTimeoutFn(
+  () => {
+    // A page opened with the back button already has its old scroll position.
+    if (!hasInteracted.value && window.scrollY === 0) {
+      showOpenStory(true)
+    }
+  },
+  350,
+  { immediate: false },
+)
+
+whenever(() => firstLoad.isDone && hasStories.value, startScroll, { immediate: true })
 </script>
 
 <template>
@@ -114,18 +140,25 @@ function readState(isSelected: boolean, isDone: boolean) {
     <div class="min-h-svh">
       <div
         v-if="hasStories"
-        class="grid animate-appear items-start gap-10 md:grid-cols-2 lg:gap-16"
+        class="grid animate-appear items-start gap-8 md:grid-cols-2 md:gap-10 lg:gap-16"
       >
-        <CourseStoryPreview
-          v-if="selected"
-          :story="selected"
-          :path="startPath"
-          :direction="course.direction"
-          :session="selectedSession"
-          class="md:sticky md:top-8 md:order-2"
-        />
+        <div class="flex flex-col gap-6 md:sticky md:top-8 md:order-2">
+          <CourseStoryPreview v-if="selected && !isNarrow" :story="selected" />
+          <UiChoiceCard
+            data-action="open-custom-practice"
+            is-selected
+            to="/onboarding?step=5"
+            @click="practice.kind = 'custom'"
+          >
+            <span class="flex flex-col gap-0.5">
+              <span class="font-medium">Custom practice</span>
+              <span class="text-(--ink-secondary)">Choose how many sentences</span>
+            </span>
+            <Icon name="lucide:arrow-right" class="size-5 shrink-0" />
+          </UiChoiceCard>
+        </div>
 
-        <ol data-stagger aria-label="Stories" class="flex flex-col gap-5">
+        <ol ref="list" data-stagger aria-label="Stories" class="flex flex-col gap-5">
           <li v-for="node in nodes" :key="node.id" :class="node.offsetClass">
             <button
               data-action="pick-story"
@@ -133,6 +166,7 @@ function readState(isSelected: boolean, isDone: boolean) {
               :data-finished="node.isDone || undefined"
               type="button"
               :aria-pressed="node.isSelected"
+              :aria-expanded="node.isOpen"
               class="group flex w-full items-center gap-4 rounded-full text-left transition"
               @click="pickStory(node.id)"
             >
@@ -148,6 +182,13 @@ function readState(isSelected: boolean, isDone: boolean) {
               </span>
               <bdi class="font-medium" :lang="node.language">{{ node.title }}</bdi>
             </button>
+            <UiExpand @after-enter="showOpenStory()">
+              <CourseStoryPreview
+                v-if="selected && node.isOpen"
+                :story="selected"
+                class="mt-3 tile p-4"
+              />
+            </UiExpand>
           </li>
         </ol>
       </div>
