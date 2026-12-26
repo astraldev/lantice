@@ -58,8 +58,8 @@ teaching: say "practice" in copy, not "learn".
 - Look for a maintained package before writing something by hand.
 - Before handing back, run typecheck, lint, `pnpm test --changed`, and the behavior test files for
   the screens you changed. Say what you did not run.
-- GitHub skips changes to docs, and runs the behavior tests that `scripts/affected-tests.ts` names.
-  Add a new screen or test file there.
+- GitHub skips changes to docs, and runs the folders of `tests/behavior` that `scripts/affected-tests.ts`
+  lists for the changed paths. Put a new test in the folder of its area, and add a new screen to the list.
 - Look at every visible change with Playwright's own command line, not with a script of your own. It keeps
   one Chrome open between commands. `pnpm exec playwright cli --help` lists them all.
 

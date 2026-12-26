@@ -30,5 +30,5 @@ renamed or removed, update its tag and tests together.
 - Stub outside services with `page.route`, as `dictionary.test.ts` does. For two devices, use two
   browser contexts, as `device-sync.test.ts` does.
 
-Run one file with `pnpm test:behavior tests/behavior/account/profile.test.ts`. It uses the server on port
+Run one file with `pnpm test:behavior tests/behavior/profile/profile.test.ts`. It uses the server on port
 3000, or the one in `BASE_URL`.
