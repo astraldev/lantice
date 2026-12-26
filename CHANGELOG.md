@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.5.0 (26 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/59d298c...2160fa5)
+
+### Features
+
+- **practice:** Read a whole story without typing it ([64b882f](https://github.com/astraldev/lantice/commit/64b882f))
+  - A tap on a sentence shows its English, and one button shows the English of all of them.
+  - An Arabic title keeps its punctuation at the correct end.
+- **stories:** Open a story in place on phones ([2160fa5](https://github.com/astraldev/lantice/commit/2160fa5))
+  - A tapped story opens in the list with its buttons, and the page moves to the next story by itself.
+  - Coming back to the Stories page opens the story that was picked.
+  - Custom practice is a card of its own.
+
 ## 1.4.2 (26 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/c7cbc9f...85acc4c)
