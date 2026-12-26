@@ -7,8 +7,8 @@ import {
   ditheringFragmentShader,
 } from '@paper-design/shaders'
 import type { ShaderMountUniforms } from '@paper-design/shaders'
-import { useElementVisibility } from '@vueuse/core'
-import { computed, onBeforeUnmount, onMounted, useTemplateRef, watch } from 'vue'
+import { useElementVisibility, whenever } from '@vueuse/core'
+import { computed, onBeforeUnmount, useTemplateRef, watch } from 'vue'
 
 import { createTimer } from '#nanime/utils'
 import { useSettingsStore } from '~/stores/profile/settings'
@@ -76,7 +76,8 @@ watch(isMoving, (value) => {
   }
 })
 
-onMounted(() => {
+/** Colors can be read only once the pattern is in the page, and a new page is built outside it. */
+function startPattern() {
   const host = hostRef.value
   const canvasBox = canvasBoxRef.value
   if (!host || !canvasBox) {
@@ -104,7 +105,9 @@ onMounted(() => {
   } catch {
     // Without WebGL, no pattern is drawn.
   }
-})
+}
+
+whenever(isVisible, startPattern, { once: true })
 
 onBeforeUnmount(() => {
   timer?.revert()
