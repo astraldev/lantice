@@ -8,6 +8,7 @@ const PAGES = [
   '/practice',
   '/practice/words',
   '/practice/custom',
+  '/practice/read',
   '/dictionary',
   '/profile',
   '/settings',

@@ -54,14 +54,6 @@ const sentences = computed(() => {
         </p>
       </li>
     </ol>
-    <p class="text-(--ink-secondary)">
-      Story from
-      <a
-        :href="story.source.attributionUrl"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="underline underline-offset-4"
-        >{{ story.source.dataset }}</a>, {{ story.source.license }}
-    </p>
+    <CourseStoryCredit :source="story.source" />
   </div>
 </template>

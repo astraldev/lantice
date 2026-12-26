@@ -17,7 +17,7 @@ withDefaults(defineProps<PageHeaderProps>(), { lead: '' })
           data-view="page-title"
           class="text-3xl leading-11 font-semibold tracking-tight text-balance sm:text-4xl"
         >
-          {{ title }}
+          <bdi>{{ title }}</bdi>
         </h1>
         <SyncBadge />
       </div>

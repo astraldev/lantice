@@ -28,6 +28,7 @@
   },
   "dependencies": {
     "@colordx/core": "^7.6.1",
+    "@morev/vue-transitions": "^4.0.0",
     "@number-flow/vue": "^0.5.2",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.5",
