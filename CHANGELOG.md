@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.1 (26 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/bfcd183...d0aa19c)
+
+### Features
+
+- **settings:** Download a whole language for offline practice ([d0aa19c](https://github.com/astraldev/lantice/commit/d0aa19c))
+  - Each language has a download button, and a bin once all its stories are saved.
+  - A ring counts the saved stories, and a dropped download goes on where it stopped.
+
 ## 1.5.0 (26 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/59d298c...2160fa5)
