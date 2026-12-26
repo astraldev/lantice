@@ -32,9 +32,12 @@ function findNamedWord(
 
 /** Looks up what words mean, and which word of a sentence an English word translates. */
 export const useMeaningsStore = defineStore('meanings', () => {
-  /** Requests each word once per visit. A failed request can be repeated. */
+  /** Requests each word once per visit, and no numbers. A failed request can be repeated. */
   const fetchMeanings = useMemoize(
     async (word: string, language: string): Promise<DictionaryEntry[]> => {
+      if (!/\p{L}/u.test(word)) {
+        return []
+      }
       try {
         return await $fetch(`/api/dictionary/${language}`, { query: { word } })
       } catch (error) {
@@ -45,7 +48,8 @@ export const useMeaningsStore = defineStore('meanings', () => {
   )
 
   /**
-   * Find the word of the sentence that an English word translates. Offline, nothing is found.
+   * Find the word of the sentence that an English word translates. Throws when a failed lookup
+   * could have named it.
    */
   async function findPracticedToken(
     english: Pick<TextWord, 'word' | 'sentenceIndex'>,
@@ -56,11 +60,23 @@ export const useMeaningsStore = defineStore('meanings', () => {
     const tokens = (text.sentences[english.sentenceIndex]?.practiceTokens ?? []).filter(
       (token) => !stopWords.has(token.text.toLocaleLowerCase(language)),
     )
-    const [entries, meanings] = await Promise.all([
-      fetchMeanings(english.word, ENGLISH.code).catch(() => []),
-      Promise.all(tokens.map((token) => fetchMeanings(token.text, language).catch(() => []))),
+    const lookups = await Promise.allSettled([
+      fetchMeanings(english.word, ENGLISH.code),
+      ...tokens.map((token) => fetchMeanings(token.text, language)),
     ])
-    return tokens[findNamedWord({ word: english.word, entries }, meanings)]
+    const [entries = [], ...meanings] = lookups.map((lookup) =>
+      lookup.status === 'fulfilled' ? lookup.value : [],
+    )
+    const position = findNamedWord({ word: english.word, entries }, meanings)
+
+    // The lookup of the English word comes first, then one for each token. Those after the match
+    // cannot change it.
+    const decidingLookups = position < 0 ? lookups : lookups.slice(0, position + 1)
+    const failure = decidingLookups.find((lookup) => lookup.status === 'rejected')
+    if (failure) {
+      throw failure.reason
+    }
+    return tokens[position]
   }
 
   /**

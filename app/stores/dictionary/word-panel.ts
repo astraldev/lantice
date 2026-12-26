@@ -26,7 +26,9 @@ export const useWordPanelStore = defineStore('word-panel', () => {
     lastTapped = tapped
     const { word } = tapped
     const isEnglish = text.typed.language !== text.language
-    const practiced = isEnglish ? await meanings.findPracticedToken(tapped, text) : undefined
+    const practiced = isEnglish
+      ? await meanings.findPracticedToken(tapped, text).catch(() => undefined)
+      : undefined
     // During the lookup, another word was tapped or the text was closed.
     if (lastTapped !== tapped) {
       return

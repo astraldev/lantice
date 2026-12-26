@@ -166,6 +166,20 @@ test('a finished English word opens the word whose meaning names it', async ({ a
   await expect(app.view('reference')).toContainText(english)
 })
 
+test('a tapped English word opens while the dictionary is down', async ({ app }) => {
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ status: 502 }))
+  const [item] = await app.listStories('fr', 'A1')
+  const story = item && (await app.readStory(item))
+  const [english = ''] = story?.sentences[0]?.sourceText.match(/[\w']+/) ?? []
+  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
+
+  await app.typeWords([english])
+  await app.words('completed').first().click()
+
+  await expect(app.view('word-panel')).toBeVisible()
+  await expect(app.action('retry-meaning')).toBeVisible()
+})
+
 test('a meaning that arrives after the story was left opens nothing', async ({ app }) => {
   const left = Promise.withResolvers<void>()
   await app.page.route('**/api/dictionary/**', async (route) => {

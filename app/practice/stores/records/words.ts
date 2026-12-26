@@ -6,6 +6,7 @@ import { computed } from 'vue'
 import { ENGLISH } from '#shared/data/languages'
 import type { PlayableText, WordIndex } from '#shared/types/corpus'
 import type { PracticeWord, WordOutcome } from '#shared/types/word'
+import { formatWordsPath } from '#shared/utils/corpus-paths'
 import { buildWordGaps } from '~/practice/core/word-gaps'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useAccountRecords } from '~/practice/stores/records/useAccountRecords'
@@ -99,7 +100,7 @@ export const useWordsStore = defineStore('words', () => {
       // Oldest first, so a word just practiced waits its turn.
       words: words.value.filter((item) => item.language === language.code).toReversed(),
       language,
-      index: await $fetch<WordIndex>(`/corpus/${language.code}/words.json`),
+      index: await $fetch<WordIndex>(formatWordsPath(language.code)),
       limit: wordsPerRound,
     })
   }
