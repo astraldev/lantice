@@ -128,6 +128,8 @@ export interface CorpusLanguage {
   code: string
   /** Stories across all levels. */
   storyCount: number
+  /** Size of the stories and the word list. */
+  byteCount: number
   /** Stories at each level, easiest first. */
   levels: { level: CefrLevel; storyCount: number }[]
 }

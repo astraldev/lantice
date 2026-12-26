@@ -67,7 +67,7 @@ const ringLabel = computed(
           :aria-label="ringLabel"
           class="hidden size-9 press place-items-center rounded-full compact:grid"
         >
-          <PracticeHeaderProgressRing :percent="progressPercent" />
+          <UiProgressRing :percent="progressPercent" />
         </PopoverTrigger>
         <PopoverPortal>
           <PopoverContent

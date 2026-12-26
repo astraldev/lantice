@@ -101,6 +101,7 @@ usePageSeo({
             description="Play animations as you type, and confetti when you finish"
           />
         </ProfilePreferenceList>
+        <ProfileSettingsOfflineRow />
         <ProfileSettingsInstallRow />
       </ProfileSettingsCard>
 

@@ -42,6 +42,7 @@ registerRoute(
 precacheAndRoute(self.__WB_MANIFEST, { parallel: { enabled: true, concurrency: 10 } })
 
 registerRoute(
-  ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/corpus/'),
+  ({ request, url, sameOrigin }) =>
+    sameOrigin && url.pathname.startsWith('/corpus/') && request.cache !== 'reload',
   new StaleWhileRevalidate({ cacheName: STORY_CACHE }),
 )

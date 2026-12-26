@@ -63,7 +63,7 @@ const arcs = computed(() => {
       :r="RADIUS"
       fill="none"
       :stroke-width="STROKE"
-      class="stroke-(--surface-subtle)"
+      class="stroke-current opacity-15"
     />
     <circle
       v-for="arc in arcs"

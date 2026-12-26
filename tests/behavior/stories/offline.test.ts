@@ -55,6 +55,34 @@ test('stories that were never opened can be finished in a row without a connecti
   await expect.poll(() => app.readStat('stories-finished')).toEqual([STORIES_IN_A_ROW])
 })
 
+test('a language saved in settings opens offline, and its saved stories can be removed', async ({
+  app,
+  context,
+}) => {
+  const [item] = await app.listStories('ru', 'B1')
+  const button = app.action('save-language', 'ru')
+  await app.open('/settings')
+  await app.action('open-offline-stories').click()
+  await expect(button).toHaveAttribute('data-state', 'missing')
+
+  await button.click()
+  // The download goes on after the dialog closes.
+  await app.action('close-dialog').click()
+  await app.action('open-offline-stories').click()
+  await expect(button).toHaveAttribute('data-state', 'saved', { timeout: 60_000 })
+
+  await context.setOffline(true)
+  await expect(button).toBeDisabled()
+  await app.open(`/practice/ru/b1?story=${item?.id}`)
+  await expect(app.view('read-sentence')).toBeVisible()
+
+  await context.setOffline(false)
+  await app.open('/settings')
+  await app.action('open-offline-stories').click()
+  await button.click()
+  await expect(button).toHaveAttribute('data-state', 'missing')
+})
+
 test('every page opens without a connection and says so', async ({ app, context }) => {
   await app.open('/')
   await waitUntilSaved(app)

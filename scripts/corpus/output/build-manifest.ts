@@ -9,6 +9,8 @@ import type {
   StorySource,
 } from '#shared/types/corpus.ts'
 
+import { buildWordIndex } from './word-index.ts'
+
 /** Count stories per language and level, and list the collections to credit. */
 export function buildManifest(
   stories: Story[],
@@ -29,7 +31,12 @@ export function buildManifest(
       level: entry.code,
       storyCount: own.filter((story) => story.level === entry.code).length,
     })).filter((entry) => entry.storyCount > 0)
-    languages.push({ code, storyCount: own.length, levels })
+    languages.push({
+      code,
+      storyCount: own.length,
+      byteCount: Buffer.byteLength(JSON.stringify([own, buildWordIndex(own, code)])),
+      levels,
+    })
     for (const { source } of own) {
       sources.set(`${source.dataset}:${source.license}`, {
         ...source,
