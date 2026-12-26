@@ -32,7 +32,7 @@ const showsPicker = computed(() => !route.meta.hasLanguageControl)
 
 <template>
   <header
-    class="mx-auto flex w-full max-w-5xl items-center gap-1 px-7.5 pt-4 sm:px-10.5 sm:pt-3 standalone:pt-6"
+    class="mx-auto flex w-full max-w-5xl items-center px-7.5 pt-4 sm:px-10.5 sm:pt-3 standalone:pt-6"
   >
     <SiteLogo />
 
@@ -65,8 +65,8 @@ const showsPicker = computed(() => !route.meta.hasLanguageControl)
         <CourseLanguagePicker data-action="choose-site-language" />
       </div>
     </AnimeTransitionGroup>
-    <SiteHeaderOfflineBadge class="px-2 max-md:ml-auto" />
-    <div class="-mr-2 flex pointer-coarse:-mr-3">
+    <SiteHeaderOfflineBadge class="max-md:ml-auto" />
+    <div class="-mr-2 ml-1 flex pointer-coarse:-mr-3">
       <UiButton
         data-action="open-page"
         :data-value="SETTINGS_LINK.to"

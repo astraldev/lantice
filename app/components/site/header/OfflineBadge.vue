@@ -14,7 +14,7 @@ const isOffline = computed(() => isMounted.value && !isOnline.value)
     <span
       v-if="isOffline"
       data-view="offline"
-      class="flex animate-appear items-center gap-1.5 text-sm text-(--ink-secondary)"
+      class="flex animate-appear items-center gap-1.5 px-2 text-sm text-(--ink-secondary)"
     >
       <Icon name="lucide:wifi-off" class="size-4" />
       <span class="max-sm:sr-only">Offline</span>
