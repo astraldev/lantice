@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.5.2 (26 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/1167051...9eb6545)
+
+### Features
+
+- **course:** Change language and level from anywhere ([8c74b6a](https://github.com/astraldev/lantice/commit/8c74b6a))
+  - The header and the phone menu have a language picker.
+  - Change level and the settings of a story have pages of their own, and lead back to the stories.
+  - A link to a story in another language asks before it opens.
+  - An open story stays open when the language changes, and the change can be undone.
+
+### Fixes
+
+- **offline:** Let the service worker own saved stories ([ca7d9e0](https://github.com/astraldev/lantice/commit/ca7d9e0))
+  - Story counts and word lists show without a connection.
+  - A download that stops halfway keeps the stories it saved.
+  - Removing the language a person practices keeps the level they are on.
+- **practice:** Keep missed English words until they are looked up ([e8a53cb](https://github.com/astraldev/lantice/commit/e8a53cb))
+- **ui:** Draw the dither on a page opened by a link ([20e4b72](https://github.com/astraldev/lantice/commit/20e4b72))
+- **ui:** Even out the space around the language picker ([9eb6545](https://github.com/astraldev/lantice/commit/9eb6545))
+
 ## 1.5.1 (26 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/bfcd183...d0aa19c)
