@@ -84,7 +84,9 @@ line under the logo.
   button in a toast, which must not compete with the page.
 - `danger` removes something, and always asks first in a `UiDialog`.
 - `icon` buttons need an `aria-label`.
-- A dialog is for something the person opened. The app itself never opens one.
+- A dialog is for something the person opened, or a warning about what they just did. The app never
+  opens one by itself.
+- A warning says what stays the same and what changes. Its buttons answer that: go on, or undo.
 - A toast is for news from the app that needs an answer, such as a new version. It never shows
   during a story, never acts by itself, and can be closed.
 - A lasting state, such as being offline, is a quiet icon and word in the header. On phones only
@@ -121,6 +123,8 @@ with color and a little confetti, not a sentence. Wording follows the
 - `UiStatList` takes `is-ready` and rolls from zero.
 - Animate size changes that would shift the layout: `useAnimatedHeight` when content changes, and
   `UiExpand` when content opens or closes.
+- When a control joins or leaves a row, the others slide to their new place (`AnimeTransitionGroup`), and
+  the control fades in after them.
 - Use `animate` from `#nanime/utils` for scripted motion. Check `useSettingsStore().isMotionReduced`
   first, so the effects setting and the system setting both work. Transitions, groups and composables
   of nanime need no check: `app.vue` passes the setting on to them.

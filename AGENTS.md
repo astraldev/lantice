@@ -5,19 +5,21 @@ teaching: say "practice" in copy, not "learn".
 
 ## Rules the code does not show
 
+- **Load the `architecture` skill before adding or moving data, a page or a link.** It says who owns
+  what, which parts may use each other, and where each screen leads.
 - **The server knows nothing about a user.** Progress stays in the browser and moves between
   devices encrypted, peer to peer. Requests carry only public things, such as a word.
 - **Everything a person sees is the same with or without a profile.**
 - **An outside package sits behind the app's own interface**, imported in one file. Server code
   never names a client package.
-- **One saved course** (language, level, direction) drives every screen. No component keeps its
-  own copy.
+- **One saved course** (language, level, direction) drives every screen, except an open story, whose
+  address names its own. No component keeps its own copy.
 - **Practice is a small core with extensions.** `app/practice/core` holds the rules of typing in plain
   code, without Vue or stores. The typing store runs it and tells the extensions in
   `app/practice/extensions` what happened. `session.ts` lists them, and they do not import each other. A store
   holds state and never acts as an extension: the extension connects a store to typing.
   An extension gets a file when it has rules of its own. One that only passes calls on is written in the list.
-- **No hydration flash.** `SiteLoadingScreen` covers the first page until `useFirstLoadStore` is done.
+- **No hydration flash.** `SiteLoadingScreen` covers the first page until `useLoadingScreen` hides it.
   Later pages start from a default: numbers roll from zero, sections show a skeleton.
 - **A test is either integration or behavior.** A behavior test drives the app in a browser. An integration
   test runs real modules together through their entry point, and only for what a browser cannot pin down.
