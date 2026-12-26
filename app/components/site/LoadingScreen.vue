@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import { until } from '@vueuse/core'
-import { storeToRefs } from 'pinia'
 import { onMounted, useTemplateRef } from 'vue'
 
-import { useFirstLoadStore } from '~/stores/first-load'
+import { useLoadingScreen } from '~/composables/page/useLoadingScreen'
 
-const firstLoad = useFirstLoadStore()
-const { isDone, isPageReady } = storeToRefs(firstLoad)
+const { isPageShown, isPageReady, showPage } = useLoadingScreen()
 
 const fill = useTemplateRef('fill')
 
@@ -16,14 +14,14 @@ onMounted(async () => {
     until(isPageReady).toBe(true),
     ...animations.map((animation) => animation.finished),
   ])
-  firstLoad.finish()
+  showPage()
 })
 </script>
 
 <template>
   <Transition leave-active-class="pointer-events-none animate-disappear">
     <div
-      v-if="!isDone"
+      v-if="!isPageShown"
       role="status"
       data-view="loading-screen"
       class="loading-screen fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 bg-(--surface-page)"

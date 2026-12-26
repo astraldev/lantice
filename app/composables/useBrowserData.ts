@@ -1,4 +1,6 @@
-import { useFirstLoadStore } from '~/stores/first-load'
+import { computed } from 'vue'
+
+import { useLoadingScreen } from '~/composables/page/useLoadingScreen'
 
 interface BrowserDataOptions {
   /**
@@ -14,7 +16,10 @@ const firstPageAddon = defineUseAsyncDataAddon<BrowserDataOptions>({
       return
     }
     return ({ status }) => {
-      useFirstLoadStore().waitFor(() => status.value === 'success' || status.value === 'error')
+      const isRequestSettled = computed(
+        () => status.value === 'success' || status.value === 'error',
+      )
+      useLoadingScreen(isRequestSettled)
     }
   },
 })

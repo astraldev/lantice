@@ -1,12 +1,12 @@
 import { computed, toValue } from 'vue'
 import type { MaybeRefOrGetter } from 'vue'
 
-import type { Story, StoryDirection } from '#shared/types/corpus'
+import type { CorpusLevel, Story, StoryDirection } from '#shared/types/corpus'
+import { formatLevelPath } from '#shared/utils/corpus-paths'
 import { orientStory } from '#shared/utils/orient-story'
-import { formatLevelPath, useCorpusLevel } from '~/composables/corpus/useCorpusLevel'
-import type { CorpusLevel } from '~/composables/corpus/useCorpusLevel'
+import { useCorpusLevel } from '~/composables/corpus/useCorpusLevel'
+import { useLoadingScreen } from '~/composables/page/useLoadingScreen'
 import { useBrowserData } from '~/composables/useBrowserData'
-import { useFirstLoadStore } from '~/stores/first-load'
 
 interface StoryOptions extends CorpusLevel {
   /** Story to open. @default the first story of the level */
@@ -38,6 +38,7 @@ export function useStory(options: MaybeRefOrGetter<StoryOptions>) {
     const isMissing = stories.value.length > 0 && !details.value
     return isMissing || Boolean(listError.value ?? storyError.value)
   })
-  useFirstLoadStore().waitFor(() => hasFailed.value || Boolean(story.value))
+  const isStorySettled = computed(() => hasFailed.value || Boolean(story.value))
+  useLoadingScreen(isStorySettled)
   return { stories, details, story, hasFailed }
 }

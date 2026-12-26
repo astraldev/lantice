@@ -134,6 +134,14 @@ export interface CorpusLanguage {
   levels: { level: CefrLevel; storyCount: number }[]
 }
 
+/** One level of a language, which has a folder of its own in `public/corpus`. */
+export interface CorpusLevel {
+  /** ISO 639-1 language code. */
+  language: string
+  /** CEFR level. */
+  level: CefrLevel
+}
+
 /** Catalog stored at `public/corpus/manifest.json`. */
 export interface CorpusManifest {
   /** Collections to credit. */
