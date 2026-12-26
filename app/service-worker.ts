@@ -8,7 +8,8 @@ import type { PrecacheEntry } from '@vite-pwa/workbox-swkit/precaching/types'
 import { registerRoute } from '@vite-pwa/workbox-swkit/routing'
 import { NetworkFirst, StaleWhileRevalidate } from '@vite-pwa/workbox-swkit/strategies'
 
-import { STORY_CACHE } from '~/utils/storage/story-cache'
+import { registerOfflineRoutes } from '~/service-worker/offline-routes'
+import { StoryCache } from '~/service-worker/story-cache'
 
 declare const self: ServiceWorkerGlobalScope & { __WB_MANIFEST: (PrecacheEntry | string)[] }
 
@@ -41,8 +42,11 @@ registerRoute(
 
 precacheAndRoute(self.__WB_MANIFEST, { parallel: { enabled: true, concurrency: 10 } })
 
+const storyCache = new StoryCache('stories')
+
 registerRoute(
-  ({ request, url, sameOrigin }) =>
-    sameOrigin && url.pathname.startsWith('/corpus/') && request.cache !== 'reload',
-  new StaleWhileRevalidate({ cacheName: STORY_CACHE }),
+  ({ sameOrigin, url }) => sameOrigin && url.pathname.startsWith('/corpus/'),
+  new StaleWhileRevalidate({ cacheName: storyCache.name }),
 )
+
+registerOfflineRoutes(storyCache)

@@ -130,3 +130,12 @@ test('turning the timer off takes the clock out of stories', async ({ app }) => 
 
   await expect(app.view('timer')).toHaveCount(0)
 })
+
+test('offline stories say that they are not ready without the service worker', async ({
+  app,
+}) => {
+  await app.open('/settings')
+  await app.action('open-offline-stories').click()
+
+  await expect(app.view('offline-not-ready')).toBeVisible()
+})

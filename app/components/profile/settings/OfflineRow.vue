@@ -3,8 +3,8 @@ import { useMounted, useOnline } from '@vueuse/core'
 import { computed, shallowRef, watch } from 'vue'
 
 import type { CorpusLanguage } from '#shared/types/corpus'
-import { useCorpusManifest } from '~/composables/corpus/useCorpusManifest'
-import { useSavedLanguagesStore } from '~/stores/saved-languages'
+import { useCorpusCatalog } from '~/composables/corpus/useCorpusCatalog'
+import { useOfflineStories } from '~/composables/corpus/useOfflineStories'
 import { findSupportedLanguage } from '~/utils/languages'
 
 const VERBS = { missing: 'Download', saving: 'Saving', saved: 'Remove' }
@@ -15,22 +15,23 @@ const megabytes = new Intl.NumberFormat('en-GB', {
   maximumFractionDigits: 1,
 })
 
-const { data: manifest } = useCorpusManifest()
-const savedLanguages = useSavedLanguagesStore()
+const { languages, error } = useCorpusCatalog()
+const { savedStories, savingLanguageCodes, loadSavedStories, saveLanguage, removeLanguage } =
+  useOfflineStories()
 const isOnline = useOnline()
 const isMounted = useMounted()
 const isSupported = computed(() => isMounted.value && 'serviceWorker' in navigator)
 
 const isOpen = shallowRef(false)
-const rows = computed(() => manifest.value.languages.map(describe))
+const rows = computed(() => languages.value.map(describe))
 
 function describe(language: CorpusLanguage) {
   const { code, storyCount, byteCount } = language
   const name = findSupportedLanguage(code)?.name ?? code
-  const savedCount = savedLanguages.savedCounts[code] ?? 0
+  const savedCount = savedStories.value?.[code]?.savedCount ?? 0
 
   let state: keyof typeof VERBS = savedCount < storyCount ? 'missing' : 'saved'
-  if (savedLanguages.savingCodes.has(code)) {
+  if (savingLanguageCodes.value.includes(code)) {
     state = 'saving'
   }
 
@@ -57,19 +58,19 @@ function describe(language: CorpusLanguage) {
 
 function press({ state, language }: (typeof rows.value)[number]) {
   if (state === 'missing') {
-    void savedLanguages.save(language)
+    void saveLanguage(language)
   } else if (state === 'saved') {
-    void savedLanguages.remove(language)
+    void removeLanguage(language.code)
   }
 }
 
-// Counts before the dialog opens, so its rows show the right state from the start. Counts again
-// when it opens, because the app saves the chosen level by itself.
+// Asks before the dialog opens, so its rows show the right state from the start. Asks again when it
+// opens, because reading a story saves it too.
 watch(
   [isSupported, isOpen],
   () => {
     if (isSupported.value) {
-      manifest.value.languages.forEach(savedLanguages.count)
+      loadSavedStories().catch(() => {})
     }
   },
   { immediate: true },
@@ -90,6 +91,12 @@ watch(
       <template #trigger>
         <UiButton data-action="open-offline-stories">Choose</UiButton>
       </template>
+      <p v-if="error" role="alert">
+        The languages did not load. Check your connection and reload the page.
+      </p>
+      <p v-else-if="!savedStories" data-view="offline-not-ready" class="mb-4" role="status">
+        Getting offline stories ready. If this takes long, close Lantice and open it again.
+      </p>
       <ul class="flex flex-col gap-4">
         <li
           v-for="row in rows"
@@ -100,7 +107,9 @@ watch(
             <span class="font-medium">{{ row.name }}</span>
             <span class="text-(--ink-secondary) tabular-nums">{{ row.text }}</span>
           </p>
+          <UiSkeleton v-if="!savedStories" :count="1" shape-class="size-11 rounded-full" />
           <UiButton
+            v-else
             data-action="save-language"
             :data-value="row.language.code"
             :data-state="row.state"

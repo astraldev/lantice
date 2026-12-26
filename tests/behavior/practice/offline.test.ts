@@ -14,17 +14,19 @@ test.beforeEach(async ({ request }) => {
   test.skip(!isBuilt, 'Only a build works offline')
 })
 
-/**
- * Wait until the last story of the default level is on the device, since they are saved in
- * order.
- */
+/** Wait until every story of the default level is on the device. */
 async function waitUntilSaved(app: App) {
   const stories = await app.listStories('fr', 'A1')
-  const path = `/corpus/fr/a1/${stories.at(-1)?.id}.json`
+  const paths = stories.map((story) => `/corpus/fr/a1/${story.id}.json`)
   await expect
-    .poll(() => app.page.evaluate(async (url) => Boolean(await caches.match(url)), path), {
-      timeout: 60_000,
-    })
+    .poll(
+      () =>
+        app.page.evaluate(async (urls) => {
+          const answers = await Promise.all(urls.map((url) => caches.match(url)))
+          return answers.every(Boolean)
+        }, paths),
+      { timeout: 60_000 },
+    )
     .toBe(true)
   return stories
 }
@@ -59,7 +61,7 @@ test('a language saved in settings opens offline, and its saved stories can be r
   app,
   context,
 }) => {
-  const [item] = await app.listStories('ru', 'B1')
+  const stories = await app.listStories('ru', 'B1')
   const button = app.action('save-language', 'ru')
   await app.open('/settings')
   await app.action('open-offline-stories').click()
@@ -73,7 +75,22 @@ test('a language saved in settings opens offline, and its saved stories can be r
 
   await context.setOffline(true)
   await expect(button).toBeDisabled()
-  await app.open(`/practice/ru/b1?story=${item?.id}`)
+  // Moves by links, because a page opened by its address brings its own data.
+  await app.action('close-dialog').click()
+  await app.action('open-page', '/languages').first().click()
+  await app.action('pick-language', 'ru').click()
+  await expect(app.view('level-story-count', 'B1')).toHaveAttribute(
+    'data-amount',
+    String(stories.length),
+  )
+  await app.action('pick-level', 'B1').click()
+  await app.action('read-story').click()
+  await expect(app.view('story-text')).toBeVisible()
+  await app.action('open-page', '/dictionary').click()
+  await expect(app.action('pick-word').first()).toBeVisible()
+  await app.action('open-page', '/practice').click()
+  await app.action('open-custom-practice').click()
+  await app.action('continue').click()
   await expect(app.view('read-sentence')).toBeVisible()
 
   await context.setOffline(false)
@@ -81,6 +98,25 @@ test('a language saved in settings opens offline, and its saved stories can be r
   await app.action('open-offline-stories').click()
   await button.click()
   await expect(button).toHaveAttribute('data-state', 'missing')
+})
+
+test('removing the language a person practices keeps the level they are on', async ({
+  app,
+  context,
+}) => {
+  const button = app.action('save-language', 'fr')
+  await app.open('/settings')
+  const [story] = await waitUntilSaved(app)
+  await app.action('open-offline-stories').click()
+  await button.click()
+  await expect(button).toHaveAttribute('data-state', 'saved', { timeout: 60_000 })
+
+  await button.click()
+  await expect(button).toHaveAttribute('data-state', 'missing')
+
+  await context.setOffline(true)
+  await app.open(`/practice/fr/a1?story=${story?.id}`)
+  await expect(app.view('read-sentence')).toBeVisible()
 })
 
 test('every page opens without a connection and says so', async ({ app, context }) => {
