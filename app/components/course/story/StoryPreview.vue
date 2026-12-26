@@ -3,8 +3,9 @@ import { storeToRefs } from 'pinia'
 import { computed } from 'vue'
 
 import type { StoryListItem } from '#shared/types/corpus'
+import { storyPaths } from '~/practice/routes/story-paths'
+import { useStartPath } from '~/practice/routes/useStartPath'
 import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
-import { useStartPath } from '~/practice/useStartPath'
 import { useSettingsStore } from '~/stores/profile/settings'
 
 export interface StoryPreviewProps {
@@ -16,7 +17,10 @@ const props = defineProps<StoryPreviewProps>()
 
 const { course } = storeToRefs(useSettingsStore())
 const historyStore = usePracticeHistoryStore()
-const startPath = useStartPath(() => props.story.id)
+const startPath = useStartPath(() => props.story)
+const readPath = computed(() =>
+  storyPaths.reading({ ...props.story, storyId: props.story.id }),
+)
 
 const session = computed(() =>
   historyStore.findSession({ storyId: props.story.id, direction: course.value.direction }),
@@ -73,10 +77,7 @@ const progressText = computed(() => {
         button-class="max-md:text-sm"
         >{{ actionLabel }}</UiButton
       >
-      <UiButton
-        data-action="read-story"
-        :to="`/practice/read?story=${story.id}`"
-        button-class="max-md:text-sm"
+      <UiButton data-action="read-story" :to="readPath" button-class="max-md:text-sm"
         >Read</UiButton
       >
     </div>

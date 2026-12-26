@@ -10,7 +10,7 @@ const emit = defineEmits<{
 const settings = useSettingsStore()
 
 function pick(code: LanguageCode) {
-  settings.course.language = code
+  settings.chooseCourse({ language: code })
   emit('picked')
 }
 </script>

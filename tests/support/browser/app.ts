@@ -2,6 +2,7 @@ import { expect } from '@playwright/test'
 import type { Locator, Page } from '@playwright/test'
 
 import type { CefrLevel, LanguageCode, Story, StoryListItem } from '#shared/types/corpus'
+import { formatLevelPath } from '#shared/utils/corpus-paths.ts'
 
 /**
  * Drives the app through its `data-action` and `data-view` tags, never its looks or wording.
@@ -53,15 +54,13 @@ export class App {
   /** Stories of a level, easiest first. */
   async listStories(language: LanguageCode, level: CefrLevel): Promise<StoryListItem[]> {
     const response = await this.page.request.get(
-      `/corpus/${language}/${level.toLowerCase()}/index.json`,
+      `${formatLevelPath({ language, level })}/index.json`,
     )
     return response.json()
   }
 
   async readStory(item: StoryListItem): Promise<Story> {
-    const response = await this.page.request.get(
-      `/corpus/${item.language}/${item.level.toLowerCase()}/${item.id}.json`,
-    )
+    const response = await this.page.request.get(`${formatLevelPath(item)}/${item.id}.json`)
     return response.json()
   }
 

@@ -4,7 +4,7 @@ import { computed } from 'vue'
 import { ENGLISH } from '#shared/data/languages'
 import type { ShareProgress } from '~/components/share/Card.vue'
 import { calculateAccuracyPercent, splitStoryTime } from '~/practice/core/measures'
-import { formatPracticePath } from '~/practice/route'
+import { storyPaths } from '~/practice/routes/story-paths'
 import { findSupportedLanguage } from '~/utils/languages'
 import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
 
@@ -40,7 +40,7 @@ function describeFinished(item: PracticeSessionRecord): ShareProgress {
       { id: 'time', label: 'Time', parts: splitStoryTime(item.activeDurationMs) },
     ],
     illustration: 'reading',
-    path: formatPracticePath(item),
+    path: storyPaths.typing(item),
   }
 }
 
@@ -50,7 +50,7 @@ const stories = computed(() =>
     storyId: item.storyId,
     title: item.storyTitle,
     language: item.language,
-    path: formatPracticePath(item),
+    path: storyPaths.typing(item),
     levelLabel: formatLevelLabel(item),
     shared: item.completed ? describeFinished(item) : undefined,
     progressLabel: item.completed

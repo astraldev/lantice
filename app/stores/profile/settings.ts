@@ -1,4 +1,9 @@
-import { tryOnMounted, useLocalStorage, usePreferredReducedMotion } from '@vueuse/core'
+import {
+  StorageSerializers,
+  tryOnMounted,
+  useLocalStorage,
+  usePreferredReducedMotion,
+} from '@vueuse/core'
 import { defineStore, skipHydrate } from 'pinia'
 import { computed, shallowRef } from 'vue'
 
@@ -19,6 +24,13 @@ interface Course {
   direction: StoryDirection
 }
 
+/** What a person sees before they choose a course. */
+const DEFAULT_COURSE: Course = {
+  language: SUPPORTED_LANGUAGES[0].code,
+  level: 'A1',
+  direction: 'from-english',
+}
+
 /** What the last onboarding step starts. */
 interface PracticeChoice {
   /** One whole story, or sentences taken from the stories of the level. */
@@ -36,12 +48,19 @@ interface PracticeChoice {
 export const useSettingsStore = defineStore('settings', () => {
   const accountStore = useAccountStore()
 
-  /** The chosen language, level and direction, which every page uses. */
-  const course = useLocalStorage<Course>(
-    'course',
-    { language: SUPPORTED_LANGUAGES[0].code, level: 'A1', direction: 'from-english' },
-    { initOnMounted: true, mergeDefaults: true },
+  const savedCourse = useLocalStorage<Partial<Course> | null>('course', null, {
+    initOnMounted: true,
+    serializer: StorageSerializers.object,
+  })
+  /** False for a new person, and when the app does not have the saved language. */
+  const hasCourse = computed(
+    () => findSupportedLanguage(savedCourse.value?.language ?? '') !== undefined,
   )
+  /** The language, level and direction that every page uses. */
+  const course = computed<Course>(() => ({
+    ...DEFAULT_COURSE,
+    ...(hasCourse.value && savedCourse.value),
+  }))
   const practice = useLocalStorage<PracticeChoice>(
     'practice',
     { kind: 'story', order: 'mixed', sentenceCount: 10 },
@@ -55,6 +74,11 @@ export const useSettingsStore = defineStore('settings', () => {
   tryOnMounted(() => {
     isCourseReady.value = true
   })
+
+  /** Save what the person chose. A choice equal to the default is saved too. */
+  function chooseCourse(choice: Partial<Course>) {
+    savedCourse.value = { ...course.value, ...choice }
+  }
 
   /** Animations and confetti. A script in `nuxt.config.ts` reads this key before the first paint. */
   const hasEffects = useLocalStorage(EFFECTS_KEY, true, { initOnMounted: true })
@@ -75,7 +99,9 @@ export const useSettingsStore = defineStore('settings', () => {
   }
 
   return {
-    course: skipHydrate(course),
+    course,
+    hasCourse,
+    chooseCourse,
     practice: skipHydrate(practice),
     language,
     isCourseReady: skipHydrate(isCourseReady),

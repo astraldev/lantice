@@ -170,13 +170,13 @@ test('a finished story can be played again from the start', async ({ app }) => {
   await expect(app.action('type-word')).toBeFocused()
 })
 
-test('the last story of a level leads to the choice of a new one', async ({ app }) => {
+test('the last story of a level leads to the choice of a new level', async ({ app }) => {
   const story = await app.startStory('fr', 'A0', -1)
   await app.skipWords(listAllWords(story).length)
 
   await app.action('pick-new-level').click()
 
-  await expect(app.action('pick-language', 'fr')).toBeVisible()
+  await expect(app.action('pick-level').first()).toBeVisible()
 })
 
 test('leaving the tab with a dialog open does not open the pause dialog over it', async ({

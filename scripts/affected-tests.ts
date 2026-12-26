@@ -26,12 +26,17 @@ const FOLDERS_BY_PATH: Record<string, TestFolder[]> = {
   'app/components/ui/art/Dither.vue': ['profile', 'stories'],
   'app/components/ui/controls/ChoiceCard.vue': ['practice', 'stories'],
 
+  'app/composables/corpus/useCorpusCatalog.ts': ['practice', 'profile', 'stories'],
   'app/composables/corpus/useCorpusLevel.ts': ['practice', 'stories'],
+  'app/composables/corpus/useOfflineStories.ts': ['practice', 'profile'],
   'app/composables/corpus/useStory.ts': ['practice', 'stories'],
   'app/composables/corpus/useWordBrowser.ts': ['dictionary'],
   'app/composables/page/useConfetti.ts': ['practice', 'profile'],
+  'app/composables/page/useLoadingScreen.ts': ['dictionary', 'practice', 'profile', 'stories'],
   'app/composables/page/useSoftScroll.ts': ['stories'],
   'app/composables/useBrowserData.ts': ['dictionary', 'practice', 'stories'],
+  'app/composables/course/useLanguageChange.ts': ['stories'],
+  'app/composables/course/useLanguageNotice.ts': ['practice', 'stories'],
 
   'app/middleware/page-transition.global.ts': [],
 
@@ -46,13 +51,17 @@ const FOLDERS_BY_PATH: Record<string, TestFolder[]> = {
   'app/practice/core/': ['practice'],
   'app/practice/custom-round.ts': ['practice'],
   'app/practice/extensions/': ['practice', 'profile'],
+  'app/practice/routes/': ['practice', 'profile', 'stories'],
   'app/practice/stores/demo.ts': ['profile'],
   'app/practice/stores/session/': ['practice'],
   'app/practice/stores/typing.ts': ['practice'],
   'app/practice/typing/': ['practice'],
-  'app/practice/useContinuePractice.ts': ['practice', 'profile'],
-  'app/practice/useStartPath.ts': ['stories'],
   'app/practice/useTypingStats.ts': ['practice'],
+  'app/practice/useWaitingWords.ts': ['practice'],
+
+  'app/service-worker': ['practice'],
+
+  'app/stores/profile/waiting-words.ts': ['practice'],
 
   'app/utils/page-motion.ts': ['stories'],
   'app/utils/share-themes.ts': ['practice'],

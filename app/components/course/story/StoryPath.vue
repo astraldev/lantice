@@ -5,11 +5,12 @@ import { storeToRefs } from 'pinia'
 import { computed, shallowRef, useTemplateRef } from 'vue'
 
 import { useCorpusLevel } from '~/composables/corpus/useCorpusLevel'
+import { useLoadingScreen } from '~/composables/page/useLoadingScreen'
 import { usePageQuery } from '~/composables/page/usePageQuery'
 import { useSoftScroll } from '~/composables/page/useSoftScroll'
+import { storyPaths } from '~/practice/routes/story-paths'
+import { useStartPath } from '~/practice/routes/useStartPath'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
-import { useStartPath } from '~/practice/useStartPath'
-import { useFirstLoadStore } from '~/stores/first-load'
 import { useSettingsStore } from '~/stores/profile/settings'
 
 const nodeVariants = cva(
@@ -29,10 +30,10 @@ const OFFSET_CLASSES = ['', 'sm:ml-10', 'sm:ml-16', 'sm:ml-10']
 
 const router = useRouter()
 const { readQuery } = usePageQuery()
-const { course, language, practice } = storeToRefs(useSettingsStore())
+const { course, language } = storeToRefs(useSettingsStore())
 const historyStore = usePracticeHistoryStore()
 const { isReady } = storeToRefs(historyStore)
-const firstLoad = useFirstLoadStore()
+const { isPageShown } = useLoadingScreen()
 const { hasInteracted, showElement } = useSoftScroll()
 
 const { stories, error } = useCorpusLevel(course)
@@ -58,7 +59,7 @@ const selected = computed(
     stories.value.find((item) => !isFinished(item.id)) ??
     stories.value[0],
 )
-const startPath = useStartPath(() => selected.value?.id ?? '')
+const startPath = useStartPath(selected)
 const nodes = computed(() =>
   stories.value.map((story, index) => {
     const isDone = isFinished(story.id)
@@ -92,7 +93,7 @@ async function pickStory(storyId: string) {
     return
   }
 
-  await router.replace({ query: { story: storyId } })
+  await router.replace(storyPaths.list(storyId))
   isClosed.value = isSelected && !isClosed.value
 }
 
@@ -123,14 +124,14 @@ const { start: startScroll } = useTimeoutFn(
   { immediate: false },
 )
 
-whenever(() => firstLoad.isDone && hasStories.value, startScroll, { immediate: true })
+whenever(() => isPageShown.value && hasStories.value, startScroll, { immediate: true })
 </script>
 
 <template>
   <div class="flex flex-col gap-8">
     <SitePageHeader title="Stories" :lead="lead">
-      <CourseDirectionPicker />
-      <UiButton data-action="change-level" to="/onboarding?step=3">Change level</UiButton>
+      <CourseDirectionPicker :language-name="language.name" />
+      <UiButton data-action="change-level" to="/practice/level">Change level</UiButton>
     </SitePageHeader>
 
     <p v-if="error" class="tile p-6" role="alert">
@@ -144,12 +145,7 @@ whenever(() => firstLoad.isDone && hasStories.value, startScroll, { immediate: t
       >
         <div class="flex flex-col gap-6 md:sticky md:top-8 md:order-2">
           <CourseStoryPreview v-if="selected && !isNarrow" :story="selected" />
-          <UiChoiceCard
-            data-action="open-custom-practice"
-            is-selected
-            to="/onboarding?step=5"
-            @click="practice.kind = 'custom'"
-          >
+          <UiChoiceCard data-action="open-custom-practice" is-selected to="/practice/setup">
             <span class="flex flex-col gap-0.5">
               <span class="font-medium">Custom practice</span>
               <span class="text-(--ink-secondary)">Choose how many sentences</span>

@@ -42,3 +42,19 @@ test('custom practice that follows a story stays within one story, in order', as
   await app.typeWords(story?.sentences[0]?.tokens.map((token) => token.text) ?? [])
   await expect(app.view('read-sentence')).toHaveText(story?.sentences[1]?.sourceText ?? '')
 })
+
+test('leaving the settings of custom practice returns to the stories', async ({ app }) => {
+  await app.open('/practice')
+  await app.action('open-custom-practice').click()
+  await app.action('back').click()
+
+  await expect(app.action('open-custom-practice')).toBeVisible()
+})
+
+test('the settings of custom practice open for a person who last chose a story', async ({
+  app,
+}) => {
+  await app.open('/practice/setup')
+
+  await expect(app.action('pick-sentence-count').first()).toBeVisible()
+})

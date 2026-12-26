@@ -3,6 +3,7 @@ import { defineStore } from 'pinia'
 import { useAccountStore } from '~/stores/profile/account'
 import { useSavedChangesStore } from '~/stores/profile/saved-changes'
 import { useSettingsStore } from '~/stores/profile/settings'
+import { useWaitingWordsStore } from '~/stores/profile/waiting-words'
 import { practiceDb } from '~/utils/storage/practice-db'
 import { parseSnapshot } from '~/utils/storage/profile/profile-schema'
 import type { ProfileSnapshot } from '~/utils/storage/profile/profile-schema'
@@ -12,6 +13,7 @@ export const useProfileStore = defineStore('profile', () => {
   const accountStore = useAccountStore()
   const settings = useSettingsStore()
   const savedChanges = useSavedChangesStore()
+  const waitingWords = useWaitingWordsStore()
 
   /**
    * Write the profile as JSON. `syncSecret` is only for a paired device, never for a backup
@@ -19,7 +21,8 @@ export const useProfileStore = defineStore('profile', () => {
    */
   async function exportProfile(extra: Pick<ProfileSnapshot, 'syncSecret'> = {}) {
     const profile = await practiceDb.readProfile(await accountStore.ensureAccount())
-    return JSON.stringify({ ...profile, ...extra, course: settings.course })
+    const course = settings.hasCourse ? settings.course : undefined
+    return JSON.stringify({ ...profile, ...extra, course })
   }
 
   /**
@@ -33,7 +36,7 @@ export const useProfileStore = defineStore('profile', () => {
 
     await practiceDb.mergeProfile(incoming)
     if (isFirstProfile && incoming.course) {
-      settings.course = { ...settings.course, ...incoming.course }
+      settings.chooseCourse(incoming.course)
     }
     await accountStore.reload()
     savedChanges.markReplaced()
@@ -46,6 +49,7 @@ export const useProfileStore = defineStore('profile', () => {
    */
   async function resetProgress() {
     const { id } = await accountStore.ensureAccount()
+    waitingWords.items = []
     await practiceDb.resetProgress(id)
     await accountStore.reload()
     savedChanges.markEdited()
@@ -53,6 +57,7 @@ export const useProfileStore = defineStore('profile', () => {
   }
 
   async function deleteProfile() {
+    waitingWords.items = []
     await accountStore.hydrate()
     if (accountStore.accountId) {
       await practiceDb.deleteProfile(accountStore.accountId)

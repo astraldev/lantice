@@ -94,6 +94,8 @@ export default defineNuxtConfig({
     '/_nuxt/**': { headers: { 'cache-control': 'no-cache' } },
     // These pages show nothing useful to someone who arrives from a search engine.
     '/onboarding': { robots: false },
+    '/practice/level': { robots: false },
+    '/practice/setup': { robots: false },
     '/profile': { robots: false },
     '/settings': { robots: false },
     '/api/reports': {
@@ -205,7 +207,15 @@ export default defineNuxtConfig({
   nitro: {
     preset: 'cloudflare-durable',
     cloudflare: { deployConfig: true },
-    prerender: { routes: ['/404.html', '/robots.txt', '/practice/custom', '/practice/read'] },
+    prerender: {
+      routes: [
+        '/404.html',
+        '/robots.txt',
+        '/practice/custom',
+        '/practice/read',
+        '/practice/setup',
+      ],
+    },
     serverAssets: [{ baseName: 'legal', dir: '../content/legal' }],
     experimental: {
       websocket: true,

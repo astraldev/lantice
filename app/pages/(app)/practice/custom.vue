@@ -5,8 +5,8 @@ import { storeToRefs } from 'pinia'
 import { computed } from 'vue'
 
 import type { PlayableText, Story, StoryListItem } from '#shared/types/corpus'
+import { formatLevelPath } from '#shared/utils/corpus-paths'
 import { orientStory } from '#shared/utils/orient-story'
-import { formatLevelPath } from '~/composables/corpus/useCorpusLevel'
 import { usePageSeo } from '~/composables/page/usePageSeo'
 import { useBrowserData } from '~/composables/useBrowserData'
 import { fitSentenceCount } from '~/practice/custom-round'
@@ -130,9 +130,7 @@ usePageSeo({
           <UiButton data-action="practice-more" variant="primary" @click="() => refresh()"
             >Practice more</UiButton
           >
-          <UiButton data-action="change-round" to="/onboarding?step=5"
-            >Change settings</UiButton
-          >
+          <UiButton data-action="change-round" to="/practice/setup">Change settings</UiButton>
         </div>
       </section>
 

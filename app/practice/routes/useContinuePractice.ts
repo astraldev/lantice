@@ -1,6 +1,6 @@
 import { computed } from 'vue'
 
-import { formatPracticePath } from '~/practice/route'
+import { storyPaths } from '~/practice/routes/story-paths'
 import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useSettingsStore } from '~/stores/profile/settings'
 
@@ -24,7 +24,7 @@ export function useContinuePractice() {
   })
 
   const path = computed(() =>
-    openSession.value ? formatPracticePath(openSession.value) : '/practice',
+    openSession.value ? storyPaths.typing(openSession.value) : '/practice',
   )
   const label = computed(() => (openSession.value ? 'Continue story' : 'Start practicing'))
   const hasPracticed = computed(() => historyStore.sessions.length > 0)

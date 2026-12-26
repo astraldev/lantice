@@ -3,27 +3,25 @@ import { computed } from 'vue'
 
 import { SUPPORTED_LANGUAGES } from '#shared/data/languages'
 import type { LanguageCode } from '#shared/types/corpus'
-import { useCorpusManifest } from '~/composables/corpus/useCorpusManifest'
+import { useCorpusCatalog } from '~/composables/corpus/useCorpusCatalog'
 import { usePageSeo } from '~/composables/page/usePageSeo'
 import { useSettingsStore } from '~/stores/profile/settings'
 import { LANGUAGE_NAMES } from '~/utils/languages'
 
+definePageMeta({ hasLanguageControl: true })
+
 const settings = useSettingsStore()
-const { data: manifest } = await useCorpusManifest()
+const { sources, findLanguage } = useCorpusCatalog()
 
 const languages = computed(() =>
-  SUPPORTED_LANGUAGES.map((entry) => {
-    const available = manifest.value.languages.find((item) => item.code === entry.code)
-    return {
-      language: entry,
-      storyCount: available?.storyCount ?? 0,
-    }
-  }),
+  SUPPORTED_LANGUAGES.map((entry) => ({
+    language: entry,
+    storyCount: findLanguage(entry.code)?.storyCount,
+  })),
 )
-const sources = computed(() => manifest.value.sources)
 
 function pick(code: LanguageCode) {
-  settings.course.language = code
+  settings.chooseCourse({ language: code })
 }
 
 usePageSeo({
@@ -42,12 +40,14 @@ usePageSeo({
           data-action="pick-language"
           :data-value="item.language.code"
           layout="cover"
-          to="/onboarding?step=3"
+          to="/practice/level"
           :is-selected="item.language.code === settings.language.code"
           @click="pick(item.language.code)"
         >
           <CourseLanguageCardFace :language="item.language">
-            <span class="text-(--ink-secondary)"> {{ item.storyCount }} stories </span>
+            <span v-if="item.storyCount" class="text-(--ink-secondary)">
+              {{ item.storyCount }} stories
+            </span>
           </CourseLanguageCardFace>
         </UiChoiceCard>
       </li>

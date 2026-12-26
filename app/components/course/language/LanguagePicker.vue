@@ -1,22 +1,24 @@
 <script setup lang="ts">
-import { storeToRefs } from 'pinia'
 import { computed } from 'vue'
 
 import { useSettingsStore } from '~/stores/profile/settings'
 import { LANGUAGE_OPTIONS } from '~/utils/languages'
 
-const { course, isCourseReady } = storeToRefs(useSettingsStore())
+defineOptions({ inheritAttrs: false })
 
-// The page is built without the saved language. Hidden until it is read, so no other language
-// flashes.
-const pickerClass = computed(() => (isCourseReady.value ? '' : 'invisible'))
+const settings = useSettingsStore()
+
+// The page is built without the saved language. The picker stays hidden until that is read, so the
+// default language does not flash first.
+const pickerClass = computed(() => (settings.isCourseReady ? '' : 'invisible'))
 </script>
 
 <template>
   <span :class="pickerClass">
     <UiSelect
-      data-action="choose-language"
-      v-model="course.language"
+      :model-value="settings.course.language"
+      @update:model-value="settings.chooseCourse({ language: $event })"
+      v-bind="$attrs"
       variant="ghost"
       icon="lucide:languages"
       aria-label="Language to practice"

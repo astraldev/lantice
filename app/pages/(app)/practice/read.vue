@@ -4,37 +4,55 @@ import { storeToRefs } from 'pinia'
 import { computed, watch } from 'vue'
 
 import { useStory } from '~/composables/corpus/useStory'
-import { usePageQuery } from '~/composables/page/usePageQuery'
+import { useLanguageNotice } from '~/composables/course/useLanguageNotice'
 import { usePageSeo } from '~/composables/page/usePageSeo'
-import { useStartPath } from '~/practice/useStartPath'
+import { storyPaths } from '~/practice/routes/story-paths'
+import { useStartPath } from '~/practice/routes/useStartPath'
+import { useStoryAddress } from '~/practice/routes/useStoryAddress'
 import { useSettingsStore } from '~/stores/profile/settings'
+import { findSupportedLanguage } from '~/utils/languages'
 
-const { readQuery } = usePageQuery()
-const { course, language } = storeToRefs(useSettingsStore())
+const { address } = useStoryAddress()
+const { language } = storeToRefs(useSettingsStore())
 
 const { stories, details, story, hasFailed } = useStory(() => ({
-  ...course.value,
+  ...address.value,
   direction: 'from-english',
-  storyId: readQuery('story'),
 }))
+const { isOtherLanguage, needsNotice, allowStoryLanguage, practiceStoryLanguage } =
+  useLanguageNotice(details)
 
-const startPath = useStartPath(() => details.value?.id ?? '')
+const startPath = useStartPath(details)
 const [showsEnglish, toggleEnglish] = useToggle()
 
 const englishLabel = computed(() => (showsEnglish.value ? 'Hide English' : 'Show English'))
+const storyLanguage = computed(() => findSupportedLanguage(details.value?.language ?? ''))
 // A space keeps the height of a line while the story loads.
 const title = computed(() => details.value?.title ?? '\u00A0')
 const lead = computed(() =>
   details.value
-    ? `${language.value.name} ${course.value.level}, ${details.value.sentenceCount} sentences`
+    ? `${storyLanguage.value?.name} ${details.value.level}, ${details.value.sentenceCount} sentences`
     : '\u00A0',
 )
+const storiesLabel = computed(() =>
+  isOtherLanguage.value ? `${language.value.name} stories` : 'All stories',
+)
 // The Stories page opens the story that was read.
-const storiesPath = computed(() => `/practice?story=${details.value?.id ?? ''}`)
-const nextStory = computed(() => {
+const storiesPath = computed(() => storyPaths.list(details.value?.id))
+const nextPath = computed(() => {
+  // The next story would not be in the chosen language either, so no button opens it.
+  if (isOtherLanguage.value) {
+    return undefined
+  }
   const position = stories.value.findIndex((item) => item.id === details.value?.id)
-  return stories.value[position + 1]
+  const next = stories.value[position + 1]
+  return next ? storyPaths.reading({ ...next, storyId: next.id }) : undefined
 })
+
+const languageWarning = computed(
+  () =>
+    `You can finish this ${storyLanguage.value?.name} story. The next stories you open will be in ${language.value.name}.`,
+)
 
 // The next story has the same path, so the router does not scroll back to the top.
 watch(story, () => window.scrollTo({ top: 0 }), { flush: 'post' })
@@ -56,11 +74,28 @@ usePageSeo({
     >
   </section>
 
+  <CourseLanguageNotice
+    v-else-if="details && needsNotice"
+    :story="details"
+    @kept="allowStoryLanguage"
+    @switched="practiceStoryLanguage"
+  />
+
   <div v-else class="flex flex-col gap-8">
+    <CourseLanguageWarning
+      v-if="details"
+      v-slot="{ close }"
+      :language="details.language"
+      :message="languageWarning"
+    >
+      <UiButton data-action="keep-reading" variant="primary" @click="close"
+        >Keep reading</UiButton
+      >
+    </CourseLanguageWarning>
     <SitePageHeader :title="title" :lead="lead">
       <UiButton data-action="back-to-stories" :to="storiesPath">
         <Icon name="lucide:arrow-left" class="size-4.5" />
-        All stories
+        {{ storiesLabel }}
       </UiButton>
       <UiButton
         data-action="toggle-english"
@@ -98,9 +133,9 @@ usePageSeo({
         >
         <div class="flex gap-3">
           <UiButton
-            v-if="nextStory"
+            v-if="nextPath"
             data-action="read-next-story"
-            :to="`/practice/read?story=${nextStory.id}`"
+            :to="nextPath"
             button-class="flex-1"
             >Next story</UiButton
           >

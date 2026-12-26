@@ -2,8 +2,10 @@
 import { computed } from 'vue'
 
 import { usePageSeo } from '~/composables/page/usePageSeo'
-import { useContinuePractice } from '~/practice/useContinuePractice'
+import { useContinuePractice } from '~/practice/routes/useContinuePractice'
 import { LANGUAGE_NAMES } from '~/utils/languages'
+
+definePageMeta({ hasLanguageControl: true })
 
 const FEATURES = [
   {
@@ -66,7 +68,7 @@ usePageSeo({
           <UiButton :data-action="startButton.action" variant="primary" :to="startButton.to">{{
             startButton.label
           }}</UiButton>
-          <CourseLanguagePicker />
+          <CourseLanguagePicker data-action="choose-language" />
         </div>
       </div>
 

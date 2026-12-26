@@ -38,3 +38,14 @@ test('practicing from the reading page goes on in a half-finished story', async 
 
   await expect(app.view('sentence-position')).toContainText('2 /')
 })
+
+test('leaving the settings of a story returns to the page it was read on', async ({ app }) => {
+  await app.pickLevel('A0')
+  await app.open('/practice')
+  await app.action('read-story').click()
+  await app.action('practice-story').click()
+
+  await app.action('back').click()
+
+  await expect(app.view('story-text')).toBeVisible()
+})

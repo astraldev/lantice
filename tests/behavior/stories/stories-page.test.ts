@@ -11,7 +11,7 @@ test('tapping a story selects it, and tapping it again opens its settings', asyn
   await app.action('pick-story', second?.id).click()
   await expect(app.view('story-preview')).toContainText(second?.title ?? '')
   await app.action('pick-story', second?.id).click()
-  await expect(app.action('pick-first-story')).toHaveCount(1)
+  await expect(app.view('setup-story')).toHaveCount(1)
   await app.action('check-timer').click()
   await app.action('continue').click()
 
@@ -71,7 +71,7 @@ test('on a phone, a tapped story opens in the list and closes again', async ({ a
 })
 
 test('a story that no longer exists says so and leads back', async ({ app }) => {
-  for (const path of ['/practice/fr/a0', '/practice/read']) {
+  for (const path of ['/practice/fr/a0', '/practice/read', '/practice/setup']) {
     await app.open(`${path}?story=gone`)
 
     await expect(app.view('story-error')).toBeVisible()

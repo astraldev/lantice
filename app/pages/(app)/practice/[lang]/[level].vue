@@ -5,9 +5,10 @@ import { computed, watch } from 'vue'
 import { CEFR_LEVELS } from '#shared/data/cefr-levels'
 import { ENGLISH } from '#shared/data/languages'
 import { useStory } from '~/composables/corpus/useStory'
-import { usePageQuery } from '~/composables/page/usePageQuery'
+import { useLanguageNotice } from '~/composables/course/useLanguageNotice'
 import { usePageSeo } from '~/composables/page/usePageSeo'
-import { formatPracticePath, readDirection } from '~/practice/route'
+import { readLevel, storyPaths } from '~/practice/routes/story-paths'
+import { useStoryAddress } from '~/practice/routes/useStoryAddress'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useRestsStore } from '~/practice/stores/session/rests'
 import { useSessionStore } from '~/practice/stores/session/session'
@@ -21,15 +22,11 @@ definePageMeta({
   layout: 'practice',
   validate(route) {
     const hasLanguage = findSupportedLanguage(String(route.params.lang)) !== undefined
-    return (
-      hasLanguage &&
-      CEFR_LEVELS.some((entry) => entry.code === String(route.params.level).toUpperCase())
-    )
+    return hasLanguage && readLevel(String(route.params.level)) !== undefined
   },
 })
 
-const route = useRoute()
-const { readQuery } = usePageQuery()
+const { address } = useStoryAddress()
 
 const settings = useSettingsStore()
 const historyStore = usePracticeHistoryStore()
@@ -40,24 +37,22 @@ const typing = useTypingStore('session')
 const { stage, isTyping } = storeToRefs(session)
 const { story } = storeToRefs(typing)
 
-const language = computed(() => findSupportedLanguage(String(route.params.lang)))
-const levelDetails = computed(() =>
-  CEFR_LEVELS.find((entry) => entry.code === String(route.params.level).toUpperCase()),
-)
-const level = computed(() => levelDetails.value?.code ?? 'A1')
-const direction = computed(() => readDirection(readQuery('to')))
+const language = computed(() => findSupportedLanguage(address.value.language))
+const level = computed(() => address.value.level)
+const levelDetails = computed(() => CEFR_LEVELS.find((entry) => entry.code === level.value))
+const direction = computed(() => address.value.direction)
 
-const {
-  stories,
-  details,
-  story: loadedStory,
-  hasFailed,
-} = useStory(() => ({
-  language: String(route.params.lang),
-  level: level.value,
-  direction: direction.value,
-  storyId: readQuery('story'),
-}))
+const { stories, details, story: loadedStory, hasFailed } = useStory(address)
+
+/** An address names a side only for typing English. */
+const linkedDirection = computed(() =>
+  direction.value === 'to-english' ? direction.value : undefined,
+)
+const { needsNotice, allowStoryLanguage, practiceStoryLanguage } = useLanguageNotice(
+  () => details.value && { ...details.value, direction: linkedDirection.value },
+)
+/** The notice asks before the story opens, and never interrupts typing. */
+const showsNotice = computed(() => needsNotice.value && !story.value)
 
 const languageName = computed(() => language.value?.name ?? '')
 const typedName = computed(() =>
@@ -87,12 +82,7 @@ const nextStoryPath = computed(() => {
   const position = stories.value.findIndex((item) => item.id === details.value?.id)
   const next = stories.value[position + 1]
   return next
-    ? formatPracticePath({
-        language: next.language,
-        level: next.level,
-        storyId: next.id,
-        direction: direction.value,
-      })
+    ? storyPaths.typing({ ...next, storyId: next.id, direction: direction.value })
     : ''
 })
 
@@ -107,7 +97,7 @@ const isLevelFinished = computed(() =>
 // The next story has the same path, so the router does not scroll back to the top.
 watch([story, stage], () => window.scrollTo({ top: 0 }), { flush: 'post' })
 
-useSessionText(loadedStory)
+useSessionText(computed(() => (showsNotice.value ? null : loadedStory.value)))
 
 usePageSeo({
   title: `${levelLabel.value} stories`,
@@ -118,7 +108,7 @@ usePageSeo({
 <template>
   <PracticeScreen :is-typing="isTyping">
     <template #header>
-      <SiteHeader v-if="stage === 'finished'" />
+      <SiteHeader v-if="showsNotice || stage === 'finished'" />
       <PracticeHeader
         v-else
         :title="storyTitle"
@@ -143,6 +133,13 @@ usePageSeo({
           >Back to stories</UiButton
         >
       </section>
+
+      <CourseLanguageNotice
+        v-else-if="details && showsNotice"
+        :story="details"
+        @kept="allowStoryLanguage"
+        @switched="practiceStoryLanguage"
+      />
 
       <p v-else-if="!story" class="text-(--ink-secondary)" role="status">Opening story…</p>
 

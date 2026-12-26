@@ -3,7 +3,7 @@ import { computed } from 'vue'
 
 import { CEFR_LEVELS } from '#shared/data/cefr-levels'
 import type { CefrLevel } from '#shared/types/corpus'
-import { useCorpusManifest } from '~/composables/corpus/useCorpusManifest'
+import { useCorpusCatalog } from '~/composables/corpus/useCorpusCatalog'
 import { useSettingsStore } from '~/stores/profile/settings'
 
 const emit = defineEmits<{
@@ -11,20 +11,18 @@ const emit = defineEmits<{
 }>()
 
 const settings = useSettingsStore()
-const { data: manifest } = useCorpusManifest()
+const { findLanguage } = useCorpusCatalog()
 
 const levels = computed(() => {
-  const language = manifest.value.languages.find(
-    (entry) => entry.code === settings.language.code,
-  )
+  const language = findLanguage(settings.language.code)
   return CEFR_LEVELS.map((entry) => ({
     ...entry,
-    storyCount: language?.levels.find((item) => item.level === entry.code)?.storyCount ?? 0,
+    storyCount: language?.levels.find((item) => item.level === entry.code)?.storyCount,
   }))
 })
 
 function pick(level: CefrLevel) {
-  settings.course.level = level
+  settings.chooseCourse({ level })
   emit('picked')
 }
 </script>
@@ -44,7 +42,14 @@ function pick(level: CefrLevel) {
         </span>
         <span class="flex shrink-0 flex-col items-end">
           <span>{{ item.code }}</span>
-          <span class="text-(--ink-secondary)">{{ item.storyCount }} stories</span>
+          <span
+            v-if="item.storyCount"
+            data-view="level-story-count"
+            :data-value="item.code"
+            :data-amount="item.storyCount"
+            class="text-(--ink-secondary)"
+            >{{ item.storyCount }} stories</span
+          >
         </span>
       </UiChoiceCard>
     </li>

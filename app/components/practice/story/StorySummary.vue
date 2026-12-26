@@ -5,11 +5,12 @@ import type { PlayableStory } from '#shared/types/corpus'
 import { useAnimatedHeight } from '~/composables/page/useAnimatedHeight'
 import { useConfetti } from '~/composables/page/useConfetti'
 import { useBrowserData } from '~/composables/useBrowserData'
-import { formatPracticePath } from '~/practice/route'
+import { storyPaths } from '~/practice/routes/story-paths'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useTypingStore } from '~/practice/stores/typing'
 import { useTypingStats } from '~/practice/useTypingStats'
 import { useMeaningsStore } from '~/stores/dictionary/meanings'
+import { useSettingsStore } from '~/stores/profile/settings'
 import { formatProgressKey } from '~/utils/storage/profile/record-keys'
 
 export interface StorySummaryProps {
@@ -30,6 +31,7 @@ const props = defineProps<StorySummaryProps>()
 const historyStore = usePracticeHistoryStore()
 const meanings = useMeaningsStore()
 const typing = useTypingStore('session')
+const settings = useSettingsStore()
 
 const heroRef = useTemplateRef('hero')
 const { celebrate } = useConfetti(heroRef)
@@ -46,8 +48,11 @@ const milestone = computed(() => {
 
 const { stats, isMostlyTyped } = useTypingStats()
 
+/** The next story would not be in the chosen language either, so the button leads to those. */
+const isOtherLanguage = computed(() => props.story.language !== settings.course.language)
+
 const sharePath = computed(() =>
-  formatPracticePath({ ...props.story, storyId: props.story.id }),
+  storyPaths.typing({ ...props.story, storyId: props.story.id }),
 )
 const shareMeta = computed(() => `I translated this ${props.levelLabel} story`)
 
@@ -55,7 +60,9 @@ const { data: wordsToPractice } = useBrowserData(
   () => `practice-words:${props.story.id}`,
   async () => {
     const found = await Promise.all(
-      typing.core.wordsToPractice.map((item) => meanings.findPracticeWord(item, props.story)),
+      typing.core.wordsToPractice.map((item) =>
+        meanings.findPracticeWord(item, props.story).catch(() => undefined),
+      ),
     )
     return found.filter((item) => item !== undefined)
   },
@@ -91,14 +98,25 @@ onMounted(() => {
 
           <div class="flex flex-wrap gap-3">
             <UiButton
-              v-if="nextStoryPath"
+              v-if="isOtherLanguage"
+              data-action="open-chosen-stories"
+              variant="primary"
+              to="/practice"
+              >{{ settings.language.name }} stories</UiButton
+            >
+            <UiButton
+              v-else-if="nextStoryPath"
               data-action="next-story"
               variant="primary"
               :to="nextStoryPath"
             >
               Next story
             </UiButton>
-            <UiButton v-else data-action="pick-new-level" variant="primary" to="/languages"
+            <UiButton
+              v-else
+              data-action="pick-new-level"
+              variant="primary"
+              to="/practice/level"
               >Pick a new level</UiButton
             >
             <ShareDialog

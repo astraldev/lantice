@@ -11,6 +11,7 @@ import {
 } from 'reka-ui'
 import { shallowRef } from 'vue'
 
+import { useLanguageChange } from '~/composables/course/useLanguageChange'
 import { useCloseWatcher } from '~/composables/page/useCloseWatcher'
 
 export interface SiteLink {
@@ -32,6 +33,8 @@ export interface SiteLinkGroup {
 export interface MobileMenuProps {
   /** Link groups in display order. */
   groups: SiteLinkGroup[]
+  /** Shows the language control above the links. */
+  hasPicker: boolean
 }
 
 defineProps<MobileMenuProps>()
@@ -39,6 +42,9 @@ defineProps<MobileMenuProps>()
 const isOpen = shallowRef(false)
 
 useCloseWatcher(isOpen)
+useLanguageChange(() => {
+  isOpen.value = false
+})
 </script>
 
 <template>
@@ -48,17 +54,17 @@ useCloseWatcher(isOpen)
         data-action="open-menu"
         variant="icon"
         aria-label="Open menu"
-        button-class="sm:hidden"
+        button-class="lg:hidden"
       >
         <Icon name="lucide:panel-right" class="size-4.5" />
       </UiButton>
     </DialogTrigger>
     <DialogPortal>
       <DialogOverlay
-        class="fixed inset-0 z-30 animate-appear bg-black/25 backdrop-blur data-[state=closed]:animate-disappear sm:hidden"
+        class="fixed inset-0 z-30 animate-appear bg-black/25 backdrop-blur data-[state=closed]:animate-disappear lg:hidden"
       />
       <DialogContent
-        class="fixed inset-y-2 right-4.5 z-40 flex w-80 max-w-[calc(100vw-4rem)] animate-slide-in flex-col overflow-y-auto panel px-4 pb-3 focus:outline-none data-[state=closed]:animate-slide-out sm:hidden standalone:inset-y-4"
+        class="fixed inset-y-2 right-4.5 z-40 flex w-80 max-w-[calc(100vw-4rem)] animate-slide-in flex-col overflow-y-auto panel px-4 pb-3 focus:outline-none data-[state=closed]:animate-slide-out lg:hidden standalone:inset-y-4"
       >
         <DialogTitle class="sr-only">Menu</DialogTitle>
         <DialogDescription class="sr-only">Site pages</DialogDescription>
@@ -74,6 +80,9 @@ useCloseWatcher(isOpen)
           </DialogClose>
         </div>
 
+        <div v-if="hasPicker" class="mt-3">
+          <CourseLanguagePicker data-action="choose-menu-language" />
+        </div>
         <nav aria-label="Menu" class="flex flex-col">
           <section
             v-for="group in groups"

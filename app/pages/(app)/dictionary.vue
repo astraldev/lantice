@@ -8,6 +8,8 @@ import { usePageSeo } from '~/composables/page/usePageSeo'
 import { useSettingsStore } from '~/stores/profile/settings'
 import { LANGUAGE_OPTIONS } from '~/utils/languages'
 
+definePageMeta({ hasLanguageControl: true })
+
 const settings = useSettingsStore()
 const {
   language,

@@ -3,6 +3,7 @@ import { uniq } from 'es-toolkit'
 import { computed, ref, shallowRef } from 'vue'
 
 import type { WordIndex } from '#shared/types/corpus'
+import { formatWordsPath } from '#shared/utils/corpus-paths'
 import { usePageQuery } from '~/composables/page/usePageQuery'
 import { useBrowserData } from '~/composables/useBrowserData'
 import { useSettingsStore } from '~/stores/profile/settings'
@@ -25,7 +26,7 @@ export function useWordBrowser() {
     get: () => linkedLanguage.value ?? settings.language.code,
     set(code) {
       followsLink.value = false
-      settings.course.language = code
+      settings.chooseCourse({ language: code })
       pickLetter('')
       pickWord('')
     },
@@ -35,7 +36,7 @@ export function useWordBrowser() {
   const pickedWord = ref<string>()
   const openedWord = computed(() => pickedWord.value ?? readQuery('word') ?? '')
 
-  const indexPath = computed(() => `/corpus/${language.value}/words.json`)
+  const indexPath = computed(() => formatWordsPath(language.value))
   const { data: index, status } = useBrowserData(
     indexPath,
     () => $fetch<WordIndex>(indexPath.value),
