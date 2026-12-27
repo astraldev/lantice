@@ -28,6 +28,8 @@
       - A word leaves "Words to practice" after it is typed 3 times in French without help
         (`typingsToClearSkip`). A miss starts the count again. A word that leaves should not count as
         known, but `knownCounts` in `words.ts` counts it today.
+      - Add a button that shows the history of words that left the list. Each saved word keeps
+        `practicedAtMs` when it leaves, so the data is already there.
       - Decide whether typing into English counts. A word missed there goes into "Words to
         practice", but a word typed right there counts for nothing.
 - [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
