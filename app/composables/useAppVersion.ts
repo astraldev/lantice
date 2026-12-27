@@ -1,8 +1,13 @@
-import { computed } from 'vue'
+import { createGlobalState } from '@vueuse/core'
+import { computed, shallowRef } from 'vue'
+
+/** True after the person closed the toast. The new version stays ready to load. */
+const useUpdatePostponed = createGlobalState(() => shallowRef(false))
 
 /** Install the app, and update it to a new version. No other file uses the PWA package. */
 export function useAppVersion() {
   const pwa = usePWA()
+  const isUpdatePostponed = useUpdatePostponed()
 
   const hasUpdate = computed(() => pwa?.needRefresh ?? false)
   const canInstall = computed(() => pwa?.showInstallPrompt ?? false)
@@ -20,13 +25,16 @@ export function useAppVersion() {
     await pwa?.updateServiceWorker()
   }
 
-  async function postponeUpdate() {
-    await pwa?.cancelPrompt()
-  }
-
   async function install() {
     await pwa?.install()
   }
 
-  return { hasUpdate, canInstall, canAddFromShareMenu, update, postponeUpdate, install }
+  return {
+    hasUpdate,
+    isUpdatePostponed,
+    canInstall,
+    canAddFromShareMenu,
+    update,
+    install,
+  }
 }

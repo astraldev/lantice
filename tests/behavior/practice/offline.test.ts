@@ -168,6 +168,48 @@ test('a new version waits for a reload, and never shows during a story', async (
   await reloaded
 })
 
+test('offline stories work after a forced reload', async ({ app, context }) => {
+  await app.open('/settings')
+  await waitUntilSaved(app)
+  const browser = await context.newCDPSession(app.page)
+  const reloaded = app.page.waitForEvent('load')
+  await browser.send('Page.reload', { ignoreCache: true })
+  await reloaded
+  await app.waitUntilReady()
+
+  await app.action('open-offline-stories').click()
+
+  await expect(app.action('save-language', 'fr')).toBeVisible()
+})
+
+test('offline stories offer the new version when an older service worker runs', async ({
+  app,
+  context,
+}) => {
+  // Stands in for a release from before offline stories: it runs the page and knows no requests.
+  const olderWorker = `
+    self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()))
+  `
+  await context.route('**/service-worker.js', (route) =>
+    route.fulfill({ contentType: 'text/javascript', body: olderWorker }),
+  )
+  await app.open('/settings')
+  await app.page.waitForFunction(() => navigator.serviceWorker.controller !== null)
+  await context.unroute('**/service-worker.js')
+  await app.open('/settings')
+  await app.action('open-offline-stories').click()
+
+  const reload = app.view('offline-not-ready').locator('[data-action="reload-app"]')
+  await expect(reload).toBeVisible({ timeout: 60_000 })
+  const reloaded = app.page.waitForEvent('load')
+  await reload.click()
+  await reloaded
+  await app.waitUntilReady()
+
+  await app.action('open-offline-stories').click()
+  await expect(app.action('save-language', 'fr')).toBeVisible()
+})
+
 test('settings offer to install the app when the browser can', async ({ app }) => {
   await app.open('/settings')
   await expect(app.view('install')).toHaveCount(0)

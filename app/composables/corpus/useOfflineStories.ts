@@ -14,28 +14,42 @@ const useSavedState = createGlobalState(() => {
   /** Undefined until the service worker has answered. */
   const savedStories = shallowRef<SavedStories>()
   const savingLanguageCodes = shallowRef<string[]>([])
-  return { savedStories, savingLanguageCodes }
+  /** True when the worker is older than the page and does not know these requests. */
+  const isWorkerOutdated = shallowRef(false)
+  return { savedStories, savingLanguageCodes, isWorkerOutdated }
 })
 
 /** Wait until the service worker answers this page. Before that, a request goes to the server. */
 async function waitForWorker(): Promise<void> {
   const { serviceWorker } = navigator
-  if (!serviceWorker.controller) {
-    await new Promise((resolve) => {
-      serviceWorker.addEventListener('controllerchange', resolve, { once: true })
-    })
+  if (serviceWorker.controller) {
+    return
   }
+  const controlled = new Promise((resolve) => {
+    serviceWorker.addEventListener('controllerchange', resolve, { once: true })
+  })
+  // A first worker claims the page by itself. After a forced reload, the running one has to be
+  // asked.
+  const registration = await serviceWorker.getRegistration()
+  registration?.active?.postMessage({ type: 'CLAIM_PAGES' })
+  await controlled
 }
 
 /** The stories saved on this device. A download goes on when the person opens another page. */
 export function useOfflineStories() {
   const settings = useSettingsStore()
-  const { savedStories, savingLanguageCodes } = useSavedState()
+  const { savedStories, savingLanguageCodes, isWorkerOutdated } = useSavedState()
 
   /** Every answer holds what is saved now, also after a change. */
   async function requestSavedStories(path: string, request: SavedStoriesRequest) {
     await waitForWorker()
-    savedStories.value = await $fetch<SavedStories>(`/offline/stories${path}`, request)
+    savedStories.value = await $fetch<SavedStories>(`/offline/stories${path}`, {
+      ...request,
+      // The worker never answers with an error status, so this one comes from the server.
+      onResponseError: () => {
+        isWorkerOutdated.value = true
+      },
+    })
   }
 
   async function loadSavedStories() {
@@ -72,6 +86,7 @@ export function useOfflineStories() {
   return {
     savedStories,
     savingLanguageCodes,
+    isWorkerOutdated,
     loadSavedStories,
     saveLevel,
     saveLanguage,

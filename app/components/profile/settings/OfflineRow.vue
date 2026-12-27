@@ -5,6 +5,7 @@ import { computed, shallowRef, watch } from 'vue'
 import type { CorpusLanguage } from '#shared/types/corpus'
 import { useCorpusCatalog } from '~/composables/corpus/useCorpusCatalog'
 import { useOfflineStories } from '~/composables/corpus/useOfflineStories'
+import { useAppVersion } from '~/composables/useAppVersion'
 import { findSupportedLanguage } from '~/utils/languages'
 
 const VERBS = { missing: 'Download', saving: 'Saving', saved: 'Remove' }
@@ -16,14 +17,32 @@ const megabytes = new Intl.NumberFormat('en-GB', {
 })
 
 const { languages, error } = useCorpusCatalog()
-const { savedStories, savingLanguageCodes, loadSavedStories, saveLanguage, removeLanguage } =
-  useOfflineStories()
+const {
+  savedStories,
+  savingLanguageCodes,
+  isWorkerOutdated,
+  loadSavedStories,
+  saveLanguage,
+  removeLanguage,
+} = useOfflineStories()
+const { hasUpdate, update } = useAppVersion()
 const isOnline = useOnline()
 const isMounted = useMounted()
 const isSupported = computed(() => isMounted.value && 'serviceWorker' in navigator)
 
 const isOpen = shallowRef(false)
 const rows = computed(() => languages.value.map(describe))
+
+const needsReload = computed(() => isWorkerOutdated.value && hasUpdate.value)
+const notReadyText = computed(() => {
+  if (needsReload.value) {
+    return 'Offline stories need the new version of Lantice. It is ready.'
+  }
+  const reason = isWorkerOutdated.value
+    ? 'Downloading a new version of Lantice, which offline stories need.'
+    : 'Getting offline stories ready.'
+  return `${reason} If this takes long, close Lantice and open it again.`
+})
 
 function describe(language: CorpusLanguage) {
   const { code, storyCount, byteCount } = language
@@ -86,7 +105,7 @@ watch(
     <UiDialog
       v-model:open="isOpen"
       title="Offline stories"
-      description="Download every story of a language. Your current level is always saved, and word meanings still need a connection."
+      description="Your current level is always saved. Word meanings still need a connection."
     >
       <template #trigger>
         <UiButton data-action="open-offline-stories">Choose</UiButton>
@@ -94,10 +113,16 @@ watch(
       <p v-if="error" role="alert">
         The languages did not load. Check your connection and reload the page.
       </p>
-      <p v-else-if="!savedStories" data-view="offline-not-ready" class="mb-4" role="status">
-        Getting offline stories ready. If this takes long, close Lantice and open it again.
-      </p>
-      <ul class="flex flex-col gap-4">
+      <div
+        v-else-if="!savedStories"
+        data-view="offline-not-ready"
+        class="flex flex-col items-start gap-4"
+        role="status"
+      >
+        <p>{{ notReadyText }}</p>
+        <UiButton v-if="needsReload" data-action="reload-app" @click="update">Reload</UiButton>
+      </div>
+      <ul v-else class="flex flex-col gap-2">
         <li
           v-for="row in rows"
           :key="row.language.code"
@@ -107,9 +132,7 @@ watch(
             <span class="font-medium">{{ row.name }}</span>
             <span class="text-(--ink-secondary) tabular-nums">{{ row.text }}</span>
           </p>
-          <UiSkeleton v-if="!savedStories" :count="1" shape-class="size-11 rounded-full" />
           <UiButton
-            v-else
             data-action="save-language"
             :data-value="row.language.code"
             :data-state="row.state"

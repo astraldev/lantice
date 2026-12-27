@@ -19,6 +19,10 @@ self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') {
     void self.skipWaiting()
   }
+  // A page loaded with a forced reload has no worker until one claims it.
+  if (event.data?.type === 'CLAIM_PAGES') {
+    event.waitUntil(self.clients.claim())
+  }
 })
 clientsClaim()
 cleanupOutdatedCaches()
