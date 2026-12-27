@@ -10,6 +10,9 @@
       and `OfflineRow.vue` drops the error, so the Offline stories dialog stays on "Getting offline
       stories ready". `waitForWorker` in `useOfflineStories.ts` also waits forever when no worker
       controls the page, such as after a hard reload.
+- [ ] Add to the `architecture` skill that after a deploy, a new page can run under the old service
+      worker until the person reloads. A page that asks the worker for something new, such as a new
+      `/offline/<kind>` route, handles an old worker that does not know it by showing the update prompt.
 
 ## Stories
 
