@@ -2,6 +2,9 @@ import { uniq } from 'es-toolkit'
 
 import type { Story, WordIndex, WordIndexEntry } from '#shared/types/corpus.ts'
 
+/** Sentences kept for each word, shortest first. */
+const MAX_EXAMPLES = 5
+
 const WORD_PATTERN = /^\p{L}[\p{L}\p{M}'’-]*$/u
 const KANA_PATTERN = /^[\u3041-\u3096\u30A1-\u30FA]/u
 /** Letters with marks that are their own entry in the alphabet. */
@@ -89,7 +92,7 @@ export function buildWordIndex(stories: Story[], language: string): WordIndex {
 
     const examples = uniq(uses.map((use) => use.sentenceIndex))
       .toSorted((a, b) => sentenceLength(sentences, a) - sentenceLength(sentences, b))
-      .slice(0, 2)
+      .slice(0, MAX_EXAMPLES)
       .map((index) => {
         const sentence = sentences[index]
         const known = newIndexes.get(index)

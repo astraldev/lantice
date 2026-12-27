@@ -60,10 +60,11 @@ export function useWordBrowser() {
   })
 
   const shownWord = computed(() => pickedEntry.value?.word ?? openedWord.value)
+  /** The two shortest. The others are only for practice rounds. */
   const examples = computed(() =>
-    (pickedEntry.value?.examples ?? []).flatMap(
-      (position) => index.value.sentences[position] ?? [],
-    ),
+    (pickedEntry.value?.examples ?? [])
+      .slice(0, 2)
+      .flatMap((position) => index.value.sentences[position] ?? []),
   )
 
   const search = ref('')
