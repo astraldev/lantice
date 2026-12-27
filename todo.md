@@ -26,10 +26,15 @@
       sections, "Words you know" reads like a list of every word already typed, growing with each
       story.
       - A word leaves "Words to practice" after it is typed 3 times in French without help
-        (`typingsToClearSkip`). A miss starts the count again. A word that leaves should not count as
-        known, but `knownCounts` in `words.ts` counts it today.
-      - Add a button that shows the history of words that left the list. Each saved word keeps
-        `practicedAtMs` when it leaves, so the data is already there.
+        (`typingsToClearSkip`). A word that leaves should not count as known, but `knownCounts` in
+        `words.ts` counts it today.
+      - Allow some mistakes. Today one miss (a skip, or letters shown) puts the count back to 0
+        (`addWord` sets `typedCount: 0`). Decide how many misses a word can have before the count
+        starts again, or take one off the count instead.
+- [ ] Add a button on the profile that opens story history: each story done, which way it was
+      typed, and when. The data is already saved: every story's progress is a record in the
+      `sessions` store in IndexedDB, with `updatedAtMs`, read through `usePracticeHistoryStore`.
+      No screen lists it yet.
       - Decide whether typing into English counts. A word missed there goes into "Words to
         practice", but a word typed right there counts for nothing.
 - [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
