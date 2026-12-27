@@ -13,11 +13,14 @@
 - [ ] In step 2 of "Before a change" in the `architecture` skill, also list older readers of the
       shape: the service worker, data saved in the browser, story files saved offline, the server for
       a page left open, and a paired device on an older version.
-- [ ] Open a word's meaning where the person is. The word chips in `SkippedWordList.vue`, on the
-      profile and the story summary, link to `/dictionary`, so tapping one leaves the page. The
-      typing page already opens `DictionaryWordDialog` in place, and the dictionary page has its own
-      `DictionaryEntryDialog`. Use one word dialog everywhere a word is shown, with a link to the
-      dictionary page for more.
+- [ ] Make one word chip and one word dialog. `SkippedWordList.vue` is the only chip component, but
+      it is named after its first use and sits in `components/dictionary`. The dictionary's
+      `WordList.vue` buttons, the highlighted words in `StoryReview.vue` and the word boxes in
+      `TypingCanvas.vue` each draw a word their own way. A chip on the profile or the story summary
+      links to `/dictionary` and leaves the page, while the typing page opens `DictionaryWordDialog`
+      in place and the dictionary page has its own `DictionaryEntryDialog`. A word chip named for
+      what it is, with no app data in it, opens the one dialog wherever a word is shown, with a link
+      to the dictionary page for more.
 - [ ] Cut the privacy and terms pages in `content/legal` to the facts a reader acts on: what leaves
       the browser, who receives it, how long it is kept and how to delete it, then the licences and
       limits. They hold 775 and 600 words today. They explain how things work, repeat reassurances
