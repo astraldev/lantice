@@ -29,9 +29,10 @@
         (`typingsToClearSkip`). A word that leaves should not count as known, but `knownCounts` in
         `words.ts` counts it today.
       - Allow some mistakes. Today one miss (a skip, or letters shown) puts the count back to 0
-        (`addWord` sets `typedCount: 0`). Take part of a typing off instead, never going below 0,
-        for example 0.5 for letters shown and 1.5 for a skip. Keep the amounts in the shared
-        config next to `typingsToClearSkip`. The saved count already allows fractions.
+        (`addWord` sets `typedCount: 0`). Take part of a typing off instead, never going below 0.
+        The amounts are still to be decided; one suggestion is 0.5 for letters shown and 1.5 for
+        a skip. Keep them in the shared config next to `typingsToClearSkip`. The saved count
+        already allows fractions.
       - Decide whether typing into English counts. A word missed there goes into "Words to
         practice", but a word typed right there counts for nothing.
 - [ ] Add a button on the profile that opens story history: each story done, which way it was
