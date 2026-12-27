@@ -144,7 +144,7 @@ onMounted(() => {
         <div ref="wordFrame">
           <div v-if="wordsToPractice.length > 0" class="flex flex-col gap-6 pb-16 sm:pb-24">
             <h3 class="text-2xl font-semibold tracking-tight">Words to practice</h3>
-            <DictionarySkippedWordList :words="wordsToPractice" />
+            <DictionaryWordChipList :words="wordsToPractice" />
           </div>
         </div>
       </div>

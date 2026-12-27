@@ -9,7 +9,7 @@ import { findSupportedLanguage } from '~/utils/languages'
 import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
 
 export interface StoryListProps {
-  /** Saved story progress, most recent first. */
+  /** Saved story progress, most recent first. Phones show the first three. */
   sessions: PracticeSessionRecord[]
 }
 
@@ -62,7 +62,7 @@ const stories = computed(() =>
 
 <template>
   <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-    <li v-for="story in stories" :key="story.id" class="relative">
+    <li v-for="story in stories" :key="story.id" class="relative max-sm:nth-[n+4]:hidden">
       <NuxtLink
         data-action="open-recent-story"
         :data-value="story.storyId"

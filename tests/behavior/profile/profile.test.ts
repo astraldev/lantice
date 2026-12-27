@@ -1,7 +1,7 @@
 import { expect, test } from '#tests/support/browser/behavior-test.ts'
 import { listWords } from '#tests/support/browser/story-words.ts'
 
-const WORD_PREVIEW_COUNT = 24
+const WORD_PREVIEW_COUNT = 12
 
 test('an unfinished story can be continued from the profile', async ({ app }) => {
   await app.pickLevel('A0')
@@ -50,15 +50,20 @@ test('a long list of skipped words opens in full on request', async ({ app }) =>
 
   await app.action('show-all-words').click()
 
-  await expect(app.action('show-all-words')).toHaveCount(0)
-  expect(await app.action('open-skipped-word').count()).toBeGreaterThan(WORD_PREVIEW_COUNT)
+  const list = app.view('word-list').locator('[data-action="open-skipped-word"]')
+  await expect(list.nth(WORD_PREVIEW_COUNT)).toBeAttached()
+  const word = (await list.last().getAttribute('data-value')) ?? ''
+  await app.action('search-word-list').fill(word)
+  await expect(list.first()).toHaveAttribute('data-value', word)
+  await app.action('close-dialog').click()
+  await expect(app.action('open-skipped-word')).toHaveCount(WORD_PREVIEW_COUNT)
 })
 
 test('words typed without help are counted for their language, and skipped ones are not', async ({
   app,
 }) => {
   const story = await app.startStory('fr', 'A0')
-  const [skipped = '', ...typed] = listWords(story, 0)
+  const typed = listWords(story, 0).slice(1)
   await app.skipWords(1)
   await app.typeWords(typed)
   await expect(app.view('sentence-position')).toContainText('2 /')
@@ -66,9 +71,67 @@ test('words typed without help are counted for their language, and skipped ones 
   await app.open('/profile')
 
   const known = new Set(typed.map((word) => word.toLowerCase()))
-  known.delete(skipped.toLowerCase())
   await expect(app.view('stat', 'fr').locator('[data-amount]')).toHaveAttribute(
     'data-amount',
     String(known.size),
   )
+
+  await expect(app.action('pick-words-language')).toHaveValue('fr')
+  await app.action('open-known-words', 'fr').click()
+  await expect(app.action('open-known-word')).toHaveCount(known.size)
+})
+
+test('the words to practice of another language are picked on the profile', async ({
+  app,
+}) => {
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ json: [] }))
+  await app.startStory('fr', 'A0')
+  await app.skipWords(2)
+  const [german] = await app.listStories('de', 'A0')
+  await app.open(`/practice/de/a0?story=${german?.id}`)
+  await app.action('keep-story').click()
+  await expect(app.action('type-word')).toBeFocused()
+  await app.skipWords(1)
+  await app.action('leave-story').click()
+  await app.action('open-page', '/profile').click()
+  const picker = app.action('pick-words-language')
+
+  await expect(picker).toHaveValue('fr')
+  await expect(app.action('open-skipped-word')).toHaveCount(2)
+  await picker.selectOption('de')
+  await expect(app.action('open-skipped-word')).toHaveCount(1)
+
+  await app.action('practice-words').click()
+  await expect(app.view('typed-sentence')).toHaveAttribute('lang', 'de')
+})
+
+test('known words saved by an older version are still counted', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  await app.skipWords(1)
+  // A new page could close before the progress is saved, so this goes by link.
+  await app.action('leave-story').click()
+  await app.action('open-page', '/profile').click()
+  await expect(app.action('open-recent-story', story.id)).toBeVisible()
+
+  // Older versions saved them in each story, and had no list of them.
+  await app.page.evaluate(async () => {
+    const opened = indexedDB.open('language-practice-db')
+    await new Promise((resolve) => opened.addEventListener('success', resolve))
+    const transaction = opened.result.transaction(['accounts', 'sessions'], 'readwrite')
+    const [accounts, sessions] = ['accounts', 'sessions'].map((name) =>
+      transaction.objectStore(name),
+    )
+    const saved = [accounts, sessions].map((store) => store?.getAll())
+    saved[1]?.addEventListener('success', () => {
+      const { knownWords: _, ...account } = saved[0]?.result[0] ?? {}
+      accounts?.put(account)
+      sessions?.put({ ...saved[1]?.result[0], typedWords: ['je', 'chat'] })
+    })
+    await new Promise((resolve) => transaction.addEventListener('complete', resolve))
+    opened.result.close()
+  })
+  await app.open('/profile')
+
+  await expect(app.action('open-known-words', 'fr')).toBeVisible()
+  await expect.poll(() => app.readStat('fr')).toEqual([2])
 })

@@ -10,7 +10,7 @@ export interface Stat {
   id: string
   /** What the numbers measure. */
   label: string
-  /** Numbers with the unit after each, such as `2 h` and `5 min`. */
+  /** Numbers with the unit after each, such as `2h` and `5m`. */
   parts: { value: number; suffix: string }[]
 }
 
@@ -22,6 +22,14 @@ export interface StatListProps {
 }
 
 const props = defineProps<StatListProps>()
+
+defineSlots<{
+  /**
+   * A control after the label, such as one that opens more about the measure. Its
+   * `after:absolute` layer can cover the whole measure, so all of it can be pressed.
+   */
+  action?: (props: { stat: Stat }) => unknown
+}>()
 
 const settings = useSettingsStore()
 const isMounted = useMounted()
@@ -42,10 +50,15 @@ const shownStats = computed(() => {
       :key="stat.id"
       data-view="stat"
       :data-value="stat.id"
-      class="flex flex-col-reverse justify-end"
+      class="relative flex flex-col-reverse justify-end"
     >
-      <dt class="text-(--ink-secondary)">{{ stat.label }}</dt>
-      <dd class="flex flex-wrap gap-x-2 text-2xl font-semibold tabular-nums sm:text-3xl">
+      <dt class="whitespace-nowrap text-(--ink-secondary)">
+        {{ stat.label }}
+        <slot name="action" :stat="stat" />
+      </dt>
+      <dd
+        class="flex gap-x-2 text-2xl font-semibold whitespace-nowrap tabular-nums sm:text-3xl"
+      >
         <NumberFlow
           v-for="part in stat.parts"
           :key="part.suffix"

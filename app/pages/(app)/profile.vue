@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { millisecondsInMinute, minutesInHour } from 'date-fns/constants'
-import { sumBy, uniq } from 'es-toolkit'
+import { countBy, sumBy, uniq } from 'es-toolkit'
 import { storeToRefs } from 'pinia'
-import { computed, shallowRef } from 'vue'
+import { computed } from 'vue'
 
 import type { Stat } from '~/components/ui/StatList.vue'
 import { usePageSeo } from '~/composables/page/usePageSeo'
@@ -11,7 +11,7 @@ import { useContinuePractice } from '~/practice/routes/useContinuePractice'
 import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useWordsStore } from '~/practice/stores/records/words'
 import { useSettingsStore } from '~/stores/profile/settings'
-import { findSupportedLanguage } from '~/utils/languages'
+import { findSupportedLanguage, LANGUAGE_OPTIONS } from '~/utils/languages'
 
 const settings = useSettingsStore()
 const historyStore = usePracticeHistoryStore()
@@ -20,8 +20,6 @@ const continuePractice = useContinuePractice()
 
 const { sessions, finishedKeys } = storeToRefs(historyStore)
 const { words, knownCounts } = storeToRefs(wordsStore)
-
-const showsAllWords = shallowRef(false)
 
 const isReady = computed(() => historyStore.isReady && wordsStore.isReady)
 
@@ -35,8 +33,8 @@ const recentSessions = computed(() =>
 function splitPracticeTime(durationMs: number): Stat['parts'] {
   const totalMinutes = Math.round(durationMs / millisecondsInMinute)
   const hours = Math.floor(totalMinutes / minutesInHour)
-  const minutes = { value: totalMinutes % minutesInHour, suffix: ' min' }
-  return hours > 0 ? [{ value: hours, suffix: ' h' }, minutes] : [minutes]
+  const minutes = { value: totalMinutes % minutesInHour, suffix: 'm' }
+  return hours > 0 ? [{ value: hours, suffix: 'h' }, minutes] : [minutes]
 }
 
 const stats = computed(() => {
@@ -49,7 +47,7 @@ const stats = computed(() => {
   return [
     {
       id: 'stories-finished',
-      label: 'Stories finished',
+      label: 'Stories',
       parts: [{ value: finishedKeys.value.size, suffix: '' }],
     },
     { id: 'practice-time', label: 'Practice time', parts: splitPracticeTime(durationMs) },
@@ -60,7 +58,7 @@ const stats = computed(() => {
 const knownWords = computed(() =>
   Array.from(knownCounts.value, ([code, value]) => ({
     id: code,
-    label: findSupportedLanguage(code)?.name ?? code,
+    label: `${findSupportedLanguage(code)?.name ?? code} known`,
     parts: [{ value, suffix: '' }],
   })),
 )
@@ -71,14 +69,29 @@ const shareMeta = computed(() => {
   return `I practice ${new Intl.ListFormat('en-GB').format(names)}`
 })
 
-const visibleWords = computed(() =>
-  showsAllWords.value ? words.value : words.value.slice(0, 24),
+const hasWords = computed(() => knownWords.value.length > 0 || words.value.length > 0)
+/** Words to practice in the chosen language, which are the ones that a round asks for. */
+const listedWords = computed(() =>
+  words.value.filter((item) => item.language === settings.language.code),
 )
-/** The words page asks only for words of the chosen language. */
-const hasWordsToPractice = computed(
-  () => isReady.value && words.value.some((item) => item.language === settings.language.code),
-)
-const hasMoreWords = computed(() => visibleWords.value.length < words.value.length)
+const { previewWordCount } = useAppConfig().profile
+const previewWords = computed(() => listedWords.value.slice(0, previewWordCount))
+
+/** Languages the person has words in and the chosen one, with the most words to practice first. */
+const languageOptions = computed(() => {
+  const counts = countBy(words.value, (item) => item.language)
+  const { code: chosen } = settings.language
+  return LANGUAGE_OPTIONS.map((option) => ({ ...option, count: counts[option.value] ?? 0 }))
+    .filter(
+      ({ value, count }) => count > 0 || knownCounts.value.has(value) || value === chosen,
+    )
+    .toSorted((a, b) => b.count - a.count)
+})
+/** The whole app follows this choice, because the person goes on in that language. */
+const pickedLanguage = computed({
+  get: () => settings.language.code,
+  set: (language) => settings.chooseCourse({ language }),
+})
 
 usePageSeo({
   title: 'Profile',
@@ -107,7 +120,11 @@ usePageSeo({
       >
     </SitePageHeader>
 
-    <UiStatList class="grid-cols-3" :stats="stats" :is-ready="isReady" />
+    <UiStatList
+      class="grid-cols-[1fr_auto_1fr] sm:grid-cols-3"
+      :stats="stats"
+      :is-ready="isReady"
+    />
 
     <div data-stagger class="flex flex-col gap-10">
       <section aria-labelledby="recent-stories" class="divider flex flex-col gap-4">
@@ -130,62 +147,74 @@ usePageSeo({
         </p>
       </section>
 
-      <section aria-labelledby="known-words" class="divider flex flex-col gap-4">
-        <h2 id="known-words" class="text-xl font-semibold tracking-tight">Words you know</h2>
+      <section aria-labelledby="your-words" class="divider flex flex-col gap-6">
+        <h2 id="your-words" class="text-xl font-semibold tracking-tight">Words</h2>
         <UiSkeleton
           v-if="!isReady"
           :count="1"
           shape-class="h-15 w-28 rounded-2xl"
           class="flex"
         />
+        <p v-else-if="!hasWords" class="animate-appear text-(--ink-secondary)">
+          Words you type without help are counted here, and words you miss wait here for
+          practice.
+        </p>
         <UiStatList
-          v-else-if="knownWords.length > 0"
+          v-if="isReady && knownWords.length > 0"
           data-view="known-words"
           class="animate-appear grid-cols-2 sm:grid-cols-3"
           :stats="knownWords"
           is-ready
-        />
-        <p v-else class="animate-appear text-(--ink-secondary)">
-          The number of words you type without help shows up here.
-        </p>
-      </section>
+        >
+          <template #action="{ stat }">
+            <ProfileKnownWordDialog :language="stat.id" />
+          </template>
+        </UiStatList>
 
-      <section
-        aria-labelledby="words-to-practice"
-        class="divider flex flex-col items-start gap-4"
-      >
-        <h2 id="words-to-practice" class="text-xl font-semibold tracking-tight">
-          Words to practice
-        </h2>
-        <UiSkeleton
-          v-if="!isReady"
-          :count="6"
-          shape-class="h-11 w-28 rounded-2xl"
-          class="flex flex-wrap gap-2"
-        />
-        <DictionarySkippedWordList
-          v-else-if="visibleWords.length > 0"
-          :words="visibleWords"
-          class="animate-appear"
-        />
-        <p v-else class="animate-appear text-(--ink-secondary)">
-          Words you skip or need a lot of help with show up here.
-        </p>
-        <div class="flex flex-wrap gap-3">
-          <UiButton
-            v-if="hasWordsToPractice"
-            data-action="practice-words"
-            class="animate-appear"
-            to="/practice/words"
-            >Practice {{ settings.language.name }} words</UiButton
-          >
-          <UiButton
-            v-if="hasMoreWords"
-            data-action="show-all-words"
-            @click="showsAllWords = true"
-          >
-            Show all {{ words.length }}
-          </UiButton>
+        <div
+          v-if="isReady && words.length > 0"
+          class="flex animate-appear flex-col items-start gap-4"
+        >
+          <div class="flex flex-col gap-1">
+            <h3 class="text-lg font-semibold tracking-tight">Words to practice</h3>
+            <p class="text-(--ink-secondary)">
+              Words you skipped or needed help with. They leave the list once you type them
+              without help a few times.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <UiSelect
+              data-action="pick-words-language"
+              v-model="pickedLanguage"
+              :options="languageOptions"
+              aria-label="Language to practice"
+            />
+            <UiButton
+              v-if="listedWords.length > 0"
+              data-action="practice-words"
+              to="/practice/words"
+              >Practice words</UiButton
+            >
+          </div>
+          <p v-if="listedWords.length === 0" class="text-(--ink-secondary)">
+            No {{ settings.language.name }} words to practice.
+          </p>
+          <template v-else>
+            <DictionaryWordChipList :words="previewWords" />
+            <ProfileWordListDialog
+              v-if="listedWords.length > previewWords.length"
+              :title="`${settings.language.name} words to practice`"
+              :language="settings.language.code"
+              :words="listedWords"
+              kind="missed"
+            >
+              <template #trigger>
+                <UiButton data-action="show-all-words"
+                  >Show all {{ listedWords.length }}</UiButton
+                >
+              </template>
+            </ProfileWordListDialog>
+          </template>
         </div>
       </section>
     </div>
