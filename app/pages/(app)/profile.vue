@@ -176,7 +176,14 @@ usePageSeo({
           class="flex animate-appear flex-col items-start gap-4"
         >
           <div class="flex flex-col gap-1">
-            <h3 class="text-lg font-semibold tracking-tight">Words to practice</h3>
+            <h3 class="text-lg font-semibold tracking-tight">
+              Words to practice
+              <span
+                v-if="listedWords.length > 0"
+                class="font-normal text-(--ink-secondary) tabular-nums"
+                >· {{ listedWords.length }}</span
+              >
+            </h3>
             <p class="text-(--ink-secondary)">
               Words you skipped or needed help with. They leave the list once you type them
               without help a few times.
@@ -209,9 +216,7 @@ usePageSeo({
               kind="missed"
             >
               <template #trigger>
-                <UiButton data-action="show-all-words"
-                  >Show all {{ listedWords.length }}</UiButton
-                >
+                <UiButton data-action="show-all-words">Show all</UiButton>
               </template>
             </ProfileWordListDialog>
           </template>
