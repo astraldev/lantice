@@ -3,6 +3,7 @@ import { defineStore } from 'pinia'
 import { useAccountStore } from '~/stores/profile/account'
 import { useSavedChangesStore } from '~/stores/profile/saved-changes'
 import { useSettingsStore } from '~/stores/profile/settings'
+import { useUnsavedProgressStore } from '~/stores/profile/unsaved-progress'
 import { useWaitingWordsStore } from '~/stores/profile/waiting-words'
 import { practiceDb } from '~/utils/storage/practice-db'
 import { parseSnapshot } from '~/utils/storage/profile/profile-schema'
@@ -14,6 +15,13 @@ export const useProfileStore = defineStore('profile', () => {
   const settings = useSettingsStore()
   const savedChanges = useSavedChangesStore()
   const waitingWords = useWaitingWordsStore()
+  const unsavedProgress = useUnsavedProgressStore()
+
+  /** Otherwise they would be saved again after the profile is gone. */
+  function discardUnsaved() {
+    waitingWords.items = []
+    unsavedProgress.drafts = {}
+  }
 
   /**
    * Write the profile as JSON. `syncSecret` is only for a paired device, never for a backup
@@ -49,7 +57,7 @@ export const useProfileStore = defineStore('profile', () => {
    */
   async function resetProgress() {
     const { id } = await accountStore.ensureAccount()
-    waitingWords.items = []
+    discardUnsaved()
     await practiceDb.resetProgress(id)
     await accountStore.reload()
     savedChanges.markEdited()
@@ -57,7 +65,7 @@ export const useProfileStore = defineStore('profile', () => {
   }
 
   async function deleteProfile() {
-    waitingWords.items = []
+    discardUnsaved()
     await accountStore.hydrate()
     if (accountStore.accountId) {
       await practiceDb.deleteProfile(accountStore.accountId)

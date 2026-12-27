@@ -1,4 +1,3 @@
-import { useLocalStorage } from '@vueuse/core'
 import { omit, union } from 'es-toolkit'
 import { defineStore } from 'pinia'
 import { computed } from 'vue'
@@ -6,12 +5,11 @@ import { computed } from 'vue'
 import type { PlayableStory } from '#shared/types/corpus'
 import { useAccountRecords } from '~/practice/stores/records/useAccountRecords'
 import { useAccountStore } from '~/stores/profile/account'
+import { useUnsavedProgressStore } from '~/stores/profile/unsaved-progress'
+import type { SessionDraft } from '~/stores/profile/unsaved-progress'
 import { practiceDb } from '~/utils/storage/practice-db'
 import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
 import { formatProgressKey } from '~/utils/storage/profile/record-keys'
-
-/** Progress to save. The store adds the rest of the record. */
-type SessionDraft = Omit<PracticeSessionRecord, 'id' | 'accountId' | 'finishedOnce'>
 
 /** True for an unfinished story with a place to go on from. One that was started over has none. */
 export function hasPlace(
@@ -23,6 +21,7 @@ export function hasPlace(
 /** The saved progress of every story. */
 export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
   const accountStore = useAccountStore()
+  const unsaved = useUnsavedProgressStore()
   const {
     records: sessions,
     isReady,
@@ -77,19 +76,10 @@ export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
     }))
   }
 
-  /**
-   * The newest progress of each story that is not in the database yet, by progress key. Local
-   * storage saves at once, so a page that is closed before the database is done loses nothing.
-   */
-  const unsaved = useLocalStorage<Record<string, SessionDraft>>(
-    'unsaved-progress',
-    {},
-    { shallow: true, flush: 'sync' },
-  )
   let isWriting = false
 
   function findUnsaved() {
-    return Object.entries(unsaved.value)[0]
+    return Object.entries(unsaved.drafts)[0]
   }
 
   /**
@@ -106,8 +96,8 @@ export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
         const [key, record] = next
         await writeSession(record)
         // A newer one may have come in during the write.
-        if (unsaved.value[key] === record) {
-          unsaved.value = omit(unsaved.value, [key])
+        if (unsaved.drafts[key] === record) {
+          unsaved.drafts = omit(unsaved.drafts, [key])
         }
       }
     } finally {
@@ -116,7 +106,7 @@ export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
   }
 
   async function saveSession(record: SessionDraft) {
-    unsaved.value = { ...unsaved.value, [formatProgressKey(record)]: record }
+    unsaved.drafts = { ...unsaved.drafts, [formatProgressKey(record)]: record }
     await writeUnsaved()
   }
 

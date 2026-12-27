@@ -64,6 +64,35 @@ test('deleting the profile removes the name and the progress', async ({ app }) =
   await expect(app.action('open-recent-story')).toHaveCount(0)
 })
 
+test('progress that could not be saved is gone with the profile', async ({ app }) => {
+  const story = await app.startStory('fr', 'A0')
+  const words = listAllWords(story)
+  const readUnsaved = () =>
+    app.page.evaluate(() => localStorage.getItem('unsaved-progress') ?? '{}')
+  await app.typeWords(words.slice(0, 1))
+  await expect.poll(readUnsaved).toBe('{}')
+  await app.page.evaluate(() => {
+    IDBObjectStore.prototype.put = () => {
+      throw new DOMException('The disk is full', 'QuotaExceededError')
+    }
+  })
+  await app.typeWords(words.slice(1, 2))
+  await expect.poll(readUnsaved).not.toBe('{}')
+
+  // Moves by links, because a reload would save the progress.
+  await app.action('leave-story').click()
+  await app.action('open-page', '/settings').first().click()
+  await app.action('delete-profile').click()
+  await app.action('confirm').click()
+  await app.page.waitForURL('/')
+  // The next page would save what is left here to a new profile.
+  await expect.poll(readUnsaved).toBe('{}')
+
+  await app.open('/profile')
+  await expect(app.view('stat', 'stories-finished')).toBeVisible()
+  await expect(app.action('open-recent-story')).toHaveCount(0)
+})
+
 test('resetting the progress keeps the name', async ({ app }) => {
   const story = await app.startStory('fr', 'A0')
   await app.typeWords(listAllWords(story).slice(0, 1))
