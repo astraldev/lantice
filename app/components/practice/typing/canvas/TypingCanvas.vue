@@ -148,8 +148,8 @@ function readState(position: number, isSkipped: boolean): WordTileState {
   if (isSkipped) {
     return 'skipped'
   }
-  const { activeSentence, isCompleted, wordIndex } = props.typing.core
-  if (activeSentence?.gapIndex !== undefined && position !== activeSentence.gapIndex) {
+  const { isCompleted, wordIndex } = props.typing.core
+  if (!props.typing.core.isAsked(position)) {
     return 'given'
   }
   if (isCompleted || position < wordIndex) {

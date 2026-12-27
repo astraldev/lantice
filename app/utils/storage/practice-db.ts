@@ -1,7 +1,9 @@
+import { isEqual } from 'es-toolkit'
 import type { DBSchema } from 'idb'
 
 import { LocalDb } from '~/utils/storage/local-db'
 import type { WriteTransaction } from '~/utils/storage/local-db'
+import { joinKnownWords } from '~/utils/storage/profile/known-words'
 import { mergeSnapshots } from '~/utils/storage/profile/merge-snapshots'
 import type {
   LocalAccount,
@@ -34,13 +36,45 @@ class PracticeDb extends LocalDb<PracticeSchema> {
     })
   }
 
+  /** Read the account, with the known words that an older version saved elsewhere. */
+  async readAccount(): Promise<LocalAccount | undefined> {
+    const [account] = await this.list('accounts')
+    if (!account) {
+      return undefined
+    }
+    const profile = await this.readProfile(account.id)
+    const knownWords = joinKnownWords([profile])
+    if (isEqual(knownWords, account.knownWords)) {
+      return account
+    }
+    try {
+      return await this.update(
+        'accounts',
+        account.id,
+        // Another tab can have saved a word since the read.
+        (current) =>
+          current && {
+            ...current,
+            knownWords: joinKnownWords([profile, { ...profile, account: current }]),
+          },
+      )
+    } catch {
+      // Without room to save, the profile still shows. The next visit tries again.
+      return { ...account, knownWords }
+    }
+  }
+
   /** Read an account with its progress and words. */
-  async readProfile(account: LocalAccount): Promise<ProfileSnapshot> {
-    const query = { index: 'by-account', value: account.id } as const
-    const [sessions, skippedWords] = await Promise.all([
+  async readProfile(accountId: string): Promise<ProfileSnapshot> {
+    const query = { index: 'by-account', value: accountId } as const
+    const [account, sessions, skippedWords] = await Promise.all([
+      this.find('accounts', accountId),
       this.listByIndex('sessions', query),
       this.listByIndex('skippedWords', query),
     ])
+    if (!account) {
+      throw new Error('The account was deleted, maybe in another tab')
+    }
     return { account, sessions, skippedWords }
   }
 
@@ -86,7 +120,12 @@ class PracticeDb extends LocalDb<PracticeSchema> {
         this.clearRecords(transaction, accountId),
       ])
       if (account) {
-        await accounts.put({ ...account, progressResetAtMs: now, updatedAtMs: now })
+        await accounts.put({
+          ...account,
+          knownWords: {},
+          progressResetAtMs: now,
+          updatedAtMs: now,
+        })
       }
     })
   }

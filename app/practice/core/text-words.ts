@@ -5,10 +5,8 @@ import { formatWordKey, readSourceKey } from '#shared/utils/word-key'
 interface TypingOptions {
   /** The word as it was typed. */
   typed: string
-  /** The text's own word at that position. */
-  expected: string
-  /** Number of letters that the Show letter button filled in. */
-  shownCount: number
+  /** Positions of the letters that the Show letter button filled in. */
+  shownPositions: readonly number[]
 }
 
 /**
@@ -33,13 +31,15 @@ export function listTextWords(
 }
 
 /**
- * Judge whether the person knows the word. Undefined after a little help, or for other
- * wording.
+ * Judge whether the person knows the word they typed. Undefined after a little help. Half of the
+ * letters is a lot of help, and so are the first three, which mostly give away a longer word.
  */
 export function judgeTyping(options: TypingOptions): WordOutcome | undefined {
-  const { typed, expected, shownCount } = options
-  if (shownCount * 2 >= typed.length) {
-    return 'weak'
+  const { typed, shownPositions } = options
+  if (shownPositions.length === 0) {
+    return 'typed'
   }
-  return shownCount === 0 && typed === expected ? 'typed' : undefined
+  const isHalfShown = shownPositions.length * 2 >= typed.length
+  const isStartShown = [0, 1, 2].every((position) => shownPositions.includes(position))
+  return isHalfShown || isStartShown ? 'weak' : undefined
 }

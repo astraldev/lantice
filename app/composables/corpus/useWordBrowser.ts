@@ -1,9 +1,9 @@
-import { useFuse } from '@vueuse/integrations/useFuse'
 import { uniq } from 'es-toolkit'
 import { computed, ref, shallowRef } from 'vue'
 
 import type { WordIndex } from '#shared/types/corpus'
 import { formatWordsPath } from '#shared/utils/corpus-paths'
+import { useWordSearch } from '~/composables/corpus/useWordSearch'
 import { usePageQuery } from '~/composables/page/usePageQuery'
 import { useBrowserData } from '~/composables/useBrowserData'
 import { useSettingsStore } from '~/stores/profile/settings'
@@ -69,16 +69,17 @@ export function useWordBrowser() {
 
   const search = ref('')
   const query = computed(() => search.value.trim())
-  const { results } = useFuse(query, () => index.value.words, {
-    fuseOptions: { keys: ['word'], threshold: 0.3, ignoreDiacritics: true },
-    resultLimit: 100,
+  const foundWords = useWordSearch({
+    query,
+    entries: () => index.value.words,
+    limit: 100,
   })
 
   /** The story word that equals the search text, if there is one. */
   const exactMatch = computed(
     () =>
-      results.value.find((result) => wordCollator.compare(result.item.word, query.value) === 0)
-        ?.item.word,
+      foundWords.value.find((entry) => wordCollator.compare(entry.word, query.value) === 0)
+        ?.word,
   )
   const canLookUpSearch = computed(() => query.value !== '' && !exactMatch.value)
 
@@ -96,7 +97,7 @@ export function useWordBrowser() {
 
   const words = computed(() => {
     const entries = query.value
-      ? results.value.map((result) => result.item)
+      ? foundWords.value
       : index.value.words.filter((entry) => entry.letter === activeLetter.value)
     return entries.map((entry) => entry.word)
   })

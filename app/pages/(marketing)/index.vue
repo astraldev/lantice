@@ -24,7 +24,7 @@ const FEATURES = [
     icon: 'lucide:bookmark',
     title: 'Look up missed words',
     detail:
-      'When you skip a word or need a lot of help with it, it is saved on your profile. Open it there to see what it means.',
+      'A word you miss is saved on your profile, where you can open it to see what it means. A word you already know is saved when you miss it twice in a row.',
   },
 ]
 

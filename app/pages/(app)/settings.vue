@@ -112,7 +112,7 @@ usePageSeo({
         <div class="flex flex-wrap gap-3">
           <ProfileConfirmDialog
             title="Reset your progress?"
-            description="Your progress and your words to practice will be removed from this device and the devices synced to it. Your name and preferences stay. You can't undo this."
+            description="Your progress, the words you know and your words to practice will be removed from this device and the devices synced to it. Your name and preferences stay. You can't undo this."
             keep-label="Keep progress"
             confirm-label="Reset progress"
             :confirm="profileStore.resetProgress"
@@ -121,7 +121,7 @@ usePageSeo({
           </ProfileConfirmDialog>
           <ProfileConfirmDialog
             title="Delete your profile?"
-            description="Your name, your progress and your words to practice will be removed from this device. You can't undo this."
+            description="Your name, your progress, the words you know and your words to practice will be removed from this device. You can't undo this."
             keep-label="Keep profile"
             confirm-label="Delete profile"
             :confirm="deleteProfile"

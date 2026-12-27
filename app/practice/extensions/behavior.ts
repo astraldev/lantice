@@ -1,5 +1,3 @@
-import { union } from 'es-toolkit'
-
 import { measureTyping } from '~/practice/core/measures'
 import type { PracticeExtension } from '~/practice/extensions/practice-extension'
 import { useBehaviorStore } from '~/practice/stores/session/behavior'
@@ -10,7 +8,6 @@ export function createBehaviorExtension(): PracticeExtension {
 
   return {
     onOpen(saved) {
-      behavior.typedWords = saved?.typedWords ?? []
       behavior.correctChars = saved?.correctChars ?? 0
       behavior.totalTypedChars = saved?.totalTypedChars ?? 0
       behavior.praisedSentence = undefined
@@ -19,11 +16,8 @@ export function createBehaviorExtension(): PracticeExtension {
       behavior.correctChars += isCorrect ? 1 : 0
       behavior.totalTypedChars += 1
     },
-    onWord({ outcome, typed, missedCount }) {
+    onWord({ missedCount }) {
       behavior.totalTypedChars += missedCount
-      if (outcome === 'typed') {
-        behavior.typedWords = union(behavior.typedWords, [typed.toLocaleLowerCase()])
-      }
     },
     onSentence(share) {
       if (measureTyping(share).isMostlyTyped) {
@@ -31,7 +25,6 @@ export function createBehaviorExtension(): PracticeExtension {
       }
     },
     save: () => ({
-      typedWords: behavior.typedWords,
       correctChars: behavior.correctChars,
       totalTypedChars: behavior.totalTypedChars,
     }),

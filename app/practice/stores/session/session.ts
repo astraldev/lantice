@@ -6,6 +6,7 @@ import { createBehaviorExtension } from '~/practice/extensions/behavior'
 import type { PracticeExtension } from '~/practice/extensions/practice-extension'
 import { createProgressExtension } from '~/practice/extensions/records/progress'
 import { createWordRecorderExtension } from '~/practice/extensions/records/word-recorder'
+import { createRepeatExtension } from '~/practice/extensions/repeat'
 import { createTimerExtension } from '~/practice/extensions/timer'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useRestsStore } from '~/practice/stores/session/rests'
@@ -33,14 +34,15 @@ export const useSessionStore = defineStore('session', () => {
   const typing = useTypingStore('session')
 
   // To add an extension, write its file in `practice/extensions` and list it here.
-  const roundExtensions: PracticeExtension[] = [
+  const sharedExtensions: PracticeExtension[] = [
     createBehaviorExtension(),
     createWordRecorderExtension(),
     { isHolding: () => dialogs.isAnyOpen },
   ]
+  const roundExtensions = [...sharedExtensions, createRepeatExtension()]
   const timerExtension = createTimerExtension()
   const storyExtensions: PracticeExtension[] = [
-    ...roundExtensions,
+    ...sharedExtensions,
     {
       onClose: rests.goOn,
       onSentence: rests.restBetweenParts,

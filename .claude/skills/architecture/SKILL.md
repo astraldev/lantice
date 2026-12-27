@@ -18,8 +18,8 @@ What the data is decides where it is saved:
 
 - **Personal data**, such as progress, words and details, goes in IndexedDB through `practiceDb`. Export,
   reset, delete and sync work on what is there.
-- **A choice for this device** goes in local storage. Its shape has a version, so a later release can
-  read what an older one saved.
+- **A choice for this device** goes in local storage. Give its shape a version, so a later release
+  can read what an older one saved.
 - **State that is not saved** goes in a composable, not a store.
 
 Some of the code is older than this rule. `todo.md` lists what still has to move. Until then, personal

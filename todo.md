@@ -48,7 +48,7 @@ The `architecture` skill says where each kind of data is saved. Some code is old
       in local storage. Nine Pinia stores hold only unpersisted state: `typing`, the four in
       `practice/stores/session`, `dialogs`, `meanings`, `word-panel` and `saved-changes`.
 - [ ] Give each shape in local storage a version. The course, the practice settings, the effects
-      switch, `demo-places` and `paired-devices` have none.
+      switch, `demo-places`, `paired-devices`, `waiting-words` and `unsaved-progress` have none.
 - [ ] Let export, reset and delete read the structure instead of naming stores by hand.
       `discardUnsaved` in `profile.ts` clears `waiting-words` and `unsaved-progress` one by one.
 

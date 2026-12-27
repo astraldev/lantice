@@ -57,7 +57,7 @@ interface TypedLetter {
   strictAccents: boolean
 }
 
-type RouteSentence = Pick<AlignedSentence, 'tokens'> & Pick<PlayableSentence, 'gapIndex'>
+type RouteSentence = Pick<AlignedSentence, 'tokens'> & Pick<PlayableSentence, 'gap'>
 
 /**
  * The words to type in one sentence. After the first word of an alternative, its other words
@@ -66,37 +66,39 @@ type RouteSentence = Pick<AlignedSentence, 'tokens'> & Pick<PlayableSentence, 'g
 export class AnswerRoute {
   readonly words: readonly RouteWord[]
 
-  /** Position of the only word to type, in a sentence where the others are filled in. */
-  private readonly gapIndex?: number
+  /** Position of the first word to type. The words before it are filled in. */
+  readonly start: number
 
-  private constructor(words: readonly RouteWord[], gapIndex?: number) {
+  /** Position after the last word to type. The words from here on are filled in. */
+  private readonly end: number
+
+  private constructor(words: readonly RouteWord[], range: { start: number; end: number }) {
     this.words = words
-    this.gapIndex = gapIndex
+    this.start = range.start
+    this.end = range.end
   }
 
   /** The route of a sentence before anything is typed. */
   static of(sentence: RouteSentence = { tokens: [] }): AnswerRoute {
     return new AnswerRoute(
       sentence.tokens.map((token) => ({ ...token, key: String(token.index), part: 0 })),
-      sentence.gapIndex,
+      sentence.gap ?? { start: 0, end: sentence.tokens.length },
     )
-  }
-
-  /** Position of the first word to type. */
-  get start(): number {
-    return this.gapIndex ?? 0
   }
 
   /** The words to type, without those already filled in. */
   get asked(): readonly RouteWord[] {
-    return this.words.filter(
-      (word) => this.gapIndex === undefined || word.index === this.gapIndex,
-    )
+    return this.words.slice(this.start, this.end)
+  }
+
+  /** Whether the word at `position` is one to type. */
+  isAsked(position: number): boolean {
+    return position >= this.start && position < this.end
   }
 
   /** Whether the word at `position` is the last one to type. */
   isLast(position: number): boolean {
-    return this.gapIndex !== undefined || position + 1 >= this.words.length
+    return position + 1 >= this.end
   }
 
   at(position: number): RouteWord | undefined {
@@ -192,17 +194,14 @@ export class AnswerRoute {
         ...added,
         ...this.words.slice(position + alternative.span),
       ],
-      this.gapIndex,
+      { start: this.start, end: this.end + texts.length - replaced.length },
     )
   }
 
   private endsWith(position: number, candidate: AnswerCandidate): boolean {
-    if (this.gapIndex !== undefined) {
-      return true
-    }
     const span = candidate.alternative?.span ?? 1
     const wordCount = candidate.alternative?.words.split(' ').length ?? 1
-    return wordCount === 1 && position + span >= this.words.length
+    return wordCount === 1 && position + span >= this.end
   }
 
   private readWords(word: RouteWord, alternative: TokenAlternative): string[] {

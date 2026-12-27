@@ -12,7 +12,7 @@ You are welcome to read and practice as much as you like. The one limit comes fr
 
 ## Your progress and backups
 
-Your profile, your progress, and your words to practice are saved in your browser and nowhere else. That keeps them private, but it also means that we have no copy to give back to you if you lose your device or clear your browser data.
+Your profile, your progress, the words you know, and your words to practice are saved in your browser and nowhere else. That keeps them private, but it also means that we have no copy to give back to you if you lose your device or clear your browser data.
 
 If you would be sorry to lose your progress, keep a second copy of it. You can sync another device or save a backup file, and both are in [Settings](/settings).
 

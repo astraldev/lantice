@@ -90,12 +90,22 @@ interface TextSide {
   dir: TextDirection
 }
 
+/** The part of a sentence to type, in a round of saved words. Positions are those of its tokens. */
+export interface SentenceGap {
+  /** Position of the first word to type. */
+  start: number
+  /** Position after the last word to type. */
+  end: number
+  /** Position of the word that is practiced. */
+  wordIndex: number
+}
+
 /** A sentence in one direction. The person reads `sourceText` and types `tokens`. */
 export interface PlayableSentence extends AlignedSentence {
   /** The words in the practiced language, whether they are read or typed. */
   practiceTokens: TargetWordToken[]
-  /** Position of the only word to type, when the others are filled in. */
-  gapIndex?: number
+  /** The part to type, when the other words are filled in. */
+  gap?: SentenceGap
 }
 
 /** Sentences to type, from one story or from several. */

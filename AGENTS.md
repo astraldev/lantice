@@ -7,9 +7,9 @@ teaching: say "practice" in copy, not "learn".
 
 A speaker of the source language practices a target language. Here the source language is English.
 
-- Typing either side is practice: the target language for writing, the source language for reading.
-- The source language is the person's own. It is never practiced, and none of its words is saved to
-  practice.
+- Typing either side practices the target language: typing it is for writing, and typing the source
+  language is for reading.
+- The source language is the person's own, so none of its words is saved to practice.
 - Code names the role, such as `sourceLanguage` or `targetWord`, and not `english`, so a fork can
   change the source language.
 
@@ -66,6 +66,10 @@ A speaker of the source language practices a target language. Here the source la
 - Load the `design-and-theming` skill before changing anything a person sees. When the owner
   settles a new visual rule, add it there in the same change.
 - Propose first for a redesign. For a clear fix, just do it.
+- Before a feature, ask whether a core already supports it: `app/practice/core`, `LocalDb` with
+  `useAccountRecords`, or the `ui/` components. If none does, look for the smallest addition to that core
+  that halves the code outside it. Then ask whether that addition names the feature it is for: the core
+  gets what any feature could use, and the rule of the feature stays with it. Show the answers in the plan.
 - One complaint usually means a pattern. Fix every instance at its shared source.
 - Look for a maintained package before writing something by hand.
 - Before handing back, run typecheck, lint, `pnpm test --changed`, and the behavior test files for

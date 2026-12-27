@@ -1,6 +1,5 @@
-import { union } from 'es-toolkit'
-
 import { hasDetails } from '~/utils/storage/profile/account-details'
+import { joinKnownWords } from '~/utils/storage/profile/known-words'
 import type { LocalAccount, ProfileSnapshot } from '~/utils/storage/profile/profile-schema'
 import { formatProgressKey, formatWordId } from '~/utils/storage/profile/record-keys'
 
@@ -28,7 +27,8 @@ function mergeAccounts(local: LocalAccount, incoming: LocalAccount): LocalAccoun
 }
 
 /**
- * Merge a profile into the local one. For a story or word in both, the latest version is kept.
+ * Merge a profile into the local one. For a story or a missed word in both,
+ * the latest version is kept. Known words are joined.
  */
 export function mergeSnapshots(
   local: ProfileSnapshot | null,
@@ -49,12 +49,18 @@ export function mergeSnapshots(
       id: `${accountId}:${key}`,
       accountId,
       finishedOnce: [own, item].some((entry) => entry?.completed || entry?.finishedOnce),
-      typedWords: union(own?.typedWords ?? [], item.typedWords ?? []),
     })
   }
 
-  const words = new Map(local.skippedWords.map((item) => [item.id, item]))
-  for (const item of incoming.skippedWords) {
+  const account = { ...mergeAccounts(local.account, incoming.account), id: accountId }
+  const resetAtMs = account.progressResetAtMs ?? 0
+
+  const words = new Map(
+    local.skippedWords
+      .filter((item) => item.updatedAtMs > resetAtMs)
+      .map((item) => [item.id, item]),
+  )
+  for (const item of incoming.skippedWords.filter((entry) => entry.updatedAtMs > resetAtMs)) {
     const id = formatWordId(accountId, item)
     const own = words.get(id)
     words.set(id, {
@@ -66,11 +72,9 @@ export function mergeSnapshots(
     })
   }
 
-  const account = { ...mergeAccounts(local.account, incoming.account), id: accountId }
-  const resetAtMs = account.progressResetAtMs ?? 0
   return {
-    account,
+    account: { ...account, knownWords: joinKnownWords([local, incoming]) },
     sessions: [...sessions.values()].filter((item) => item.updatedAtMs > resetAtMs),
-    skippedWords: [...words.values()].filter((item) => item.updatedAtMs > resetAtMs),
+    skippedWords: [...words.values()],
   }
 }

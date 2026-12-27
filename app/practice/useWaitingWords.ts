@@ -29,7 +29,7 @@ export function useWaitingWords() {
         continue
       }
       if (practiceWord) {
-        await wordsStore.addWord(practiceWord, missed.reason)
+        await wordsStore.addMiss(practiceWord, missed.reason)
       }
       waitingWords.items.shift()
     }

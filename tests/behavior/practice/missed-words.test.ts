@@ -21,6 +21,43 @@ test('a skipped word lowers accuracy and is kept in the profile with its meaning
   await expect(app.view('meaning')).toContainText(new RegExp(skipped, 'i'))
 })
 
+/** Positions of the first word of a story, each time it comes back. */
+function findUses(words: string[]) {
+  return words.flatMap((word, index) =>
+    word.toLowerCase() === words[0]?.toLowerCase() ? index : [],
+  )
+}
+
+test('a known word is practiced again only after its second miss, and stays known', async ({
+  app,
+}) => {
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ json: [] }))
+  const items = await app.listStories('fr', 'A0')
+  const stories = await Promise.all(items.map((item) => app.readStory(item)))
+  const texts = stories.map((story) => listAllWords(story))
+  const position = texts.findIndex((words) => findUses(words).length > 2)
+  const words = texts[position] ?? []
+  const [first = 0, second = 0, third = 0] = findUses(words)
+
+  await app.startStory('fr', 'A0', position)
+  const known = new Set(words.slice(0, third).map((word) => word.toLowerCase()))
+  await app.typeWords(words.slice(first, second))
+  await app.skipWords(1)
+  // A new page could close before the word is saved, so this goes by link.
+  await app.action('leave-story').click()
+  await app.action('open-page', '/profile').first().click()
+  await expect(app.action('open-known-words', 'fr')).toBeVisible()
+  await expect(app.action('open-skipped-word')).toHaveCount(0)
+
+  await app.startStory('fr', 'A0', position)
+  await app.typeWords(words.slice(second + 1, third))
+  await app.skipWords(1)
+  await app.action('leave-story').click()
+  await app.action('open-page', '/profile').first().click()
+  await expect(app.action('open-skipped-word')).toHaveCount(1)
+  expect(await app.readStat('fr')).toEqual([known.size])
+})
+
 test('skipped and mostly shown words come back as gaps in story sentences', async ({
   app,
 }) => {
@@ -40,12 +77,20 @@ test('skipped and mostly shown words come back as gaps in story sentences', asyn
 
   await app.action('practice-words').click()
   await expect(app.action('type-word')).toBeFocused()
-  await expect(app.view('sentence-position')).toHaveText('1 / 2')
+  await expect(app.view('sentence-position')).toHaveText('1 / 6')
   await expect(app.words('active')).toHaveCount(1)
   await expect(app.words('pending')).toHaveCount(0)
-  await app.typeWords([skipped, shown])
+  await app.typeWords([skipped])
+  await expect(app.view('sentence-position')).toHaveText('2 / 6')
+  // The sentence before could hold the answer.
+  await expect(app.view('previous-sentence')).toHaveCount(0)
+  await app.typeWords([shown, skipped, shown, skipped, shown])
 
-  await expect(app.view('words-summary')).toBeVisible()
+  await expect(app.view('round-result')).toHaveText(/^6 of 6 /)
+  await expect(app.view('cleared-words')).toContainText(shown)
+  await app.open('/profile')
+  await expect(app.action('open-known-words', 'fr')).toBeVisible()
+  await expect(app.action('open-skipped-word')).toHaveCount(0)
 })
 
 /** Open a story to type in English, with a dictionary that can be turned off. */

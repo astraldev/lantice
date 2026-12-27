@@ -13,12 +13,9 @@ export function createProgressExtension(): PracticeExtension {
   const isOpen = shallowRef(false)
 
   async function saveStory(current: PlayableStory) {
-    const saved = typing.save()
     await historyStore.saveSession({
       activeDurationMs: 0,
-      ...saved,
-      // Typed English words are not words of the practiced language.
-      typedWords: current.direction === 'from-english' ? saved.typedWords : [],
+      ...typing.save(),
       storyId: current.id,
       direction: current.direction,
       storyTitle: current.title,
@@ -30,11 +27,13 @@ export function createProgressExtension(): PracticeExtension {
     })
   }
 
-  // Saves after every word, and when typing is blocked, since the person may leave then.
+  // Saves after every word and shown letter, and when typing is blocked, since the person may
+  // leave then.
   watch(
     [
       () => typing.core.sentenceIndex,
       () => typing.core.wordIndex,
+      () => typing.core.shownPositions.length,
       () => typing.core.isRevealed,
       () => typing.core.isCompleted,
       () => typing.isHeld,

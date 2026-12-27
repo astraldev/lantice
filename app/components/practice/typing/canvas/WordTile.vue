@@ -35,7 +35,7 @@ const tileVariants = cva(
   },
 )
 
-/** A `given` word is already filled in, because the sentence asks for one other word. */
+/** A `given` word is already filled in, because the sentence asks for other words. */
 export type WordTileState = 'completed' | 'skipped' | 'given' | 'active' | 'pending'
 
 export interface WordTileProps {

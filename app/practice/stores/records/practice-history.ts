@@ -1,4 +1,4 @@
-import { omit, union } from 'es-toolkit'
+import { omit } from 'es-toolkit'
 import { defineStore } from 'pinia'
 import { computed } from 'vue'
 
@@ -70,8 +70,6 @@ export const usePracticeHistoryStore = defineStore('practiceHistory', () => {
       ...record,
       id,
       accountId,
-      // A restarted story keeps the words typed the first time.
-      typedWords: union(previous?.typedWords ?? [], record.typedWords ?? []),
       finishedOnce: record.completed || previous?.completed || previous?.finishedOnce,
     }))
   }

@@ -9,7 +9,7 @@ type TestFolder = 'dictionary' | 'practice' | 'profile' | 'stories'
  * time and never skips a test.
  */
 const FOLDERS_BY_PATH: Record<string, TestFolder[]> = {
-  'app/app.config.ts': ['practice'],
+  'app/app.config.ts': ['practice', 'profile'],
   'app/assets/css/': ['practice', 'stories'],
 
   'app/components/OgImage/': [],
@@ -31,6 +31,7 @@ const FOLDERS_BY_PATH: Record<string, TestFolder[]> = {
   'app/composables/corpus/useOfflineStories.ts': ['practice', 'profile'],
   'app/composables/corpus/useStory.ts': ['practice', 'stories'],
   'app/composables/corpus/useWordBrowser.ts': ['dictionary'],
+  'app/composables/corpus/useWordSearch.ts': ['dictionary', 'profile'],
   'app/composables/page/useConfetti.ts': ['practice', 'profile'],
   'app/composables/page/useLoadingScreen.ts': ['dictionary', 'practice', 'profile', 'stories'],
   'app/composables/page/useSoftScroll.ts': ['stories'],
@@ -58,6 +59,7 @@ const FOLDERS_BY_PATH: Record<string, TestFolder[]> = {
   'app/practice/typing/': ['practice'],
   'app/practice/useTypingStats.ts': ['practice'],
   'app/practice/useWaitingWords.ts': ['practice'],
+  'app/practice/word-round.ts': ['practice'],
 
   'app/service-worker': ['practice'],
 

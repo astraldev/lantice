@@ -9,12 +9,26 @@ export default defineAppConfig({
      * them.
      */
     maxPartWords: 120,
-    /** Times a missed word must be typed without help to leave the list. */
-    typingsToClearSkip: 3,
-    /** Number of sentences in one round on the words page. */
-    wordsPerRound: 10,
+    /** Times to type a missed word without help, in a row, before it leaves the list. */
+    typingsToClear: 3,
+    /** Size of one round on the words page. */
+    wordRound: {
+      wordCount: 3,
+      /** Most sentences at the start. A missed word comes back, which adds one or two. */
+      sentenceCount: 8,
+      sentencesPerWord: 3,
+      /** Words to type around a word whose only sentence comes back. */
+      wordsBefore: 3,
+      wordsAfter: 2,
+    },
     /** Numbers of sentences the person can pick for custom practice. */
     customSentenceCounts: [5, 10, 15, 20, 30, 50],
+  },
+  profile: {
+    /** Words to practice that show before the person opens the whole list. */
+    previewWordCount: 12,
+    /** A list with more words than this can be searched. */
+    searchableWordCount: 12,
   },
   sync: {
     /**

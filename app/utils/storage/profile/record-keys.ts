@@ -1,4 +1,5 @@
 import type { PracticeWord } from '#shared/types/word'
+import { formatSpelling } from '~/utils/storage/profile/known-words'
 import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-schema'
 
 /** Format the key of a story's progress. Each direction has its own. */
@@ -13,5 +14,5 @@ export function formatWordId(
   accountId: string,
   entry: Pick<PracticeWord, 'language' | 'word'>,
 ): string {
-  return `${accountId}:${entry.language}:${entry.word.toLocaleLowerCase()}`
+  return `${accountId}:${formatSpelling(entry)}`
 }

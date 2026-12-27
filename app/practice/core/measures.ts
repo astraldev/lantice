@@ -45,6 +45,6 @@ export function measureTyping(text: TypedText) {
 export function splitStoryTime(durationMs: number) {
   const totalSeconds = Math.floor(durationMs / millisecondsInSecond)
   const minutes = Math.floor(totalSeconds / secondsInMinute)
-  const seconds = { value: totalSeconds % secondsInMinute, suffix: ' s' }
-  return minutes > 0 ? [{ value: minutes, suffix: ' min' }, seconds] : [seconds]
+  const seconds = { value: totalSeconds % secondsInMinute, suffix: 's' }
+  return minutes > 0 ? [{ value: minutes, suffix: 'm' }, seconds] : [seconds]
 }

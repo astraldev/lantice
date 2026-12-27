@@ -47,6 +47,13 @@ function buildSnapshot(id: string, updatedAtMs: number, completed: boolean): Pro
   }
 }
 
+function withKnown(
+  snapshot: ProfileSnapshot,
+  knownWords: Record<string, number>,
+): ProfileSnapshot {
+  return { ...snapshot, account: { ...snapshot.account, knownWords } }
+}
+
 const phone = buildSnapshot('phone', 5, false)
 const laptop = buildSnapshot('laptop', 3, true)
 
@@ -69,17 +76,29 @@ describe('mergeSnapshots', () => {
     expect(merged.skippedWords[0]).toMatchObject({ id: 'laptop:fr:chat', skipCount: 5 })
   })
 
-  it('joins the words typed on both devices, whichever is later', () => {
-    const [own] = laptop.sessions
-    const [other] = phone.sessions
-    if (!own || !other) {
-      throw new Error('The fixtures must have a session')
+  it('joins the known words of both devices, without those from before a reset', () => {
+    const own = withKnown(laptop, { 'fr:un': 2, 'fr:chat': 5 })
+    const other = withKnown(phone, { 'fr:chat': 3, 'fr:noir': 6 })
+    const joined = { 'fr:un': 2, 'fr:chat': 5, 'fr:noir': 6 }
+    expect(mergeSnapshots(own, other).account.knownWords).toEqual(joined)
+    expect(mergeSnapshots(other, own).account.knownWords).toEqual(joined)
+
+    const reset = { ...own, account: { ...own.account, progressResetAtMs: 5 } }
+    expect(mergeSnapshots(reset, other).account.knownWords).toEqual({ 'fr:noir': 6 })
+  })
+
+  it('finds the known words of a device whose version has no list of them', () => {
+    const older = {
+      ...phone,
+      sessions: phone.sessions.map((item) => ({ ...item, typedWords: ['un'] })),
+      skippedWords: phone.skippedWords.map((item) => ({ ...item, practicedAtMs: 4 })),
     }
-    const merged = mergeSnapshots(
-      { ...laptop, sessions: [{ ...own, typedWords: ['un', 'chat'] }] },
-      { ...phone, sessions: [{ ...other, typedWords: ['chat', 'noir'] }] },
-    )
-    expect(merged.sessions[0]?.typedWords).toEqual(['un', 'chat', 'noir'])
+    const merged = mergeSnapshots(withKnown(laptop, { 'fr:noir': 2 }), older)
+    expect(merged.account.knownWords).toEqual({ 'fr:un': 5, 'fr:chat': 5, 'fr:noir': 2 })
+
+    // An open page of that version adds words to its stories, also once there is a list.
+    const mixed = mergeSnapshots(laptop, withKnown(older, { 'fr:noir': 2 }))
+    expect(mixed.account.knownWords).toEqual({ 'fr:un': 5, 'fr:chat': 5, 'fr:noir': 2 })
   })
 
   it('keeps the two directions of a story apart', () => {
@@ -115,7 +134,9 @@ describe('mergeSnapshots', () => {
 
 describe('parseSnapshot', () => {
   it('reads a profile with optional details', () => {
-    const account = { ...phone.account, place: 'At home', ageRange: '25 to 34' }
+    // The schema library leaves out a key named after a property of every object.
+    const knownWords = { 'es:constructor': 5 }
+    const account = { ...phone.account, place: 'At home', ageRange: '25 to 34', knownWords }
     const detailed = { ...phone, account }
     expect(parseSnapshot(JSON.stringify(detailed))).toEqual(detailed)
   })

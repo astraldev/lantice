@@ -2,7 +2,7 @@ import { refAutoReset, useMediaQuery } from '@vueuse/core'
 import { defineStore } from 'pinia'
 import { computed, shallowRef } from 'vue'
 
-import type { PlayableStory, PlayableText } from '#shared/types/corpus'
+import type { PlayableSentence, PlayableStory, PlayableText } from '#shared/types/corpus'
 import { TypingCore } from '~/practice/core/typing-core'
 import type { TypingStep } from '~/practice/core/typing-core'
 import type { PracticeExtension, SavedTyping } from '~/practice/extensions/practice-extension'
@@ -99,6 +99,20 @@ function setUpTyping() {
     play((current) => current.skip())
   }
 
+  /** Add sentences at the end of the open text. A completed text goes on with them. */
+  function add(sentences: PlayableSentence[]) {
+    if (!text.value) {
+      return
+    }
+    const { sentences: current } = text.value
+    const added = sentences.map((item, offset) => ({
+      ...item,
+      index: current.length + offset,
+    }))
+    text.value = { ...text.value, sentences: [...current, ...added] }
+    currentCore.value = currentCore.value.add(added)
+  }
+
   function save(): SavedTyping {
     const added = extensions.value.map((extension) => extension.save?.())
     return Object.assign(currentCore.value.place, ...added)
@@ -119,6 +133,7 @@ function setUpTyping() {
     backspace,
     peek,
     skip,
+    add,
     save,
   }
 }

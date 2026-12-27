@@ -3,12 +3,7 @@ import type { PracticeSessionRecord } from '~/utils/storage/profile/profile-sche
 
 /** The saved place in a text, with the values that extensions add in `save`. */
 export type SavedTyping = TypingPlace &
-  Partial<
-    Pick<
-      PracticeSessionRecord,
-      'typedWords' | 'correctChars' | 'totalTypedChars' | 'activeDurationMs'
-    >
-  >
+  Partial<Pick<PracticeSessionRecord, 'correctChars' | 'totalTypedChars' | 'activeDurationMs'>>
 
 /**
  * A feature that reacts to typing, such as the timer. It keeps its state in a store and only

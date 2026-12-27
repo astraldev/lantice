@@ -12,9 +12,10 @@ type Word = Omit<TargetWordToken, 'index'>
 const SUMMER: Word[] = [{ text: 'Un' }, { text: 'été', gloss: 'summer' }]
 const YES: Word[] = [{ text: 'Oui' }]
 
-/** Open sentences for typing, with what counts how the person types. */
+/** Open sentences for typing, and collect the words typed without help. */
 function openText(sentences: Word[][], saved?: SavedTyping) {
   const typing = useTypingStore('session')
+  const known: string[] = []
   typing.open(
     {
       language: 'fr',
@@ -25,7 +26,19 @@ function openText(sentences: Word[][], saved?: SavedTyping) {
         return { index, sourceText: '', targetText: '', tokens, practiceTokens: tokens }
       }),
     },
-    { extensions: [createBehaviorExtension()], saved },
+    {
+      extensions: [
+        createBehaviorExtension(),
+        {
+          onWord({ outcome, typed }) {
+            if (outcome === 'typed') {
+              known.push(typed)
+            }
+          },
+        },
+      ],
+      saved,
+    },
   )
 
   function type(text: string) {
@@ -34,7 +47,7 @@ function openText(sentences: Word[][], saved?: SavedTyping) {
     }
   }
 
-  return { typing, behavior: useBehaviorStore(), type }
+  return { typing, known, behavior: useBehaviorStore(), type }
 }
 
 function readWords(typing: ReturnType<typeof useTypingStore>) {
@@ -47,34 +60,83 @@ beforeEach(() => {
 
 describe('a typed word', () => {
   it('counts as known without help, and is practiced again when mostly shown or skipped', () => {
-    const { typing, behavior, type } = openText([SUMMER, YES])
+    const { typing, known, type } = openText([SUMMER, YES])
     typing.peek()
     type('n ')
     typing.skip()
     typing.skip()
     type('oui')
 
-    expect(behavior.typedWords).toEqual(['oui'])
+    expect(known).toEqual(['Oui'])
     expect(typing.core.wordsToPractice.map((item) => item.word)).toEqual(['Un', 'été'])
   })
 
   it('counts as neither with a little help', () => {
-    const { typing, behavior, type } = openText([SUMMER, YES])
+    const { typing, known, type } = openText([SUMMER, YES])
     type('un ')
     typing.peek()
     type('te ')
 
-    expect(behavior.typedWords).toEqual(['un'])
+    expect(known).toEqual(['Un'])
     expect(typing.core.wordsToPractice).toEqual([])
   })
 
-  it('counts as known when the shown letter was deleted and typed', () => {
-    const { typing, behavior, type } = openText([SUMMER])
+  it('still counts as shown when the shown letter was deleted and typed', () => {
+    const { typing, known, type } = openText([SUMMER])
     typing.peek()
     typing.backspace()
     type('un ')
 
-    expect(behavior.typedWords).toEqual(['un'])
+    expect(known).toEqual([])
+    expect(typing.core.wordsToPractice.map((item) => item.word)).toEqual(['Un'])
+  })
+
+  it('still counts as shown when the text was left and opened again', () => {
+    const first = openText([SUMMER])
+    first.typing.peek()
+    const { typing, known, type } = openText([SUMMER], first.typing.save())
+    type('un ')
+
+    expect(known).toEqual([])
+    expect(typing.core.wordsToPractice.map((item) => item.word)).toEqual(['Un'])
+  })
+
+  it('is not known when letters of its other wording were shown before the text was left', () => {
+    const sentences = [
+      [{ text: 'voiture', ext: { alternatives: [{ words: 'une auto', span: 1 }] } }],
+      YES,
+    ]
+    const first = openText(sentences)
+    first.type('une ')
+    first.typing.peek()
+    const { known, type } = openText(sentences, first.typing.save())
+    type('voiture ')
+
+    expect(known).not.toContain('voiture')
+  })
+
+  it('is practiced again when its first three letters were shown, but not its last two', () => {
+    const { typing, known, type } = openText([[{ text: 'histoires' }, { text: 'manger' }]])
+    typing.peek()
+    typing.peek()
+    typing.peek()
+    type('toires mang')
+    typing.peek()
+    typing.peek()
+
+    expect(typing.core.isCompleted).toBe(true)
+    expect(known).toEqual([])
+    expect(typing.core.wordsToPractice.map((item) => item.word)).toEqual(['histoires'])
+  })
+
+  it('counts as known in the wording that was typed, not in that of the story', () => {
+    const { known, type } = openText([
+      [{ text: 'voiture', ext: { alternatives: [{ words: 'auto', span: 1 }] } }],
+      YES,
+    ])
+    type('auto ')
+
+    expect(known).toEqual(['auto'])
   })
 
   it('takes a letter without its accent, also in Arabic', () => {

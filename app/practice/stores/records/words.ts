@@ -1,5 +1,5 @@
 import { until } from '@vueuse/core'
-import { countBy, differenceBy, uniqBy } from 'es-toolkit'
+import { countBy } from 'es-toolkit'
 import { defineStore } from 'pinia'
 import { computed } from 'vue'
 
@@ -7,31 +7,25 @@ import { ENGLISH } from '#shared/data/languages'
 import type { PlayableText, WordIndex } from '#shared/types/corpus'
 import type { PracticeWord, WordOutcome } from '#shared/types/word'
 import { formatWordsPath } from '#shared/utils/corpus-paths'
-import { buildWordGaps } from '~/practice/core/word-gaps'
-import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
+import { updateListing } from '~/practice/stores/records/practice-list'
 import { useAccountRecords } from '~/practice/stores/records/useAccountRecords'
+import { buildWordRound } from '~/practice/word-round'
 import { useAccountStore } from '~/stores/profile/account'
 import { useSettingsStore } from '~/stores/profile/settings'
 import { practiceDb } from '~/utils/storage/practice-db'
+import { formatSpelling } from '~/utils/storage/profile/known-words'
 import { formatWordId } from '~/utils/storage/profile/record-keys'
 
-/** Format a word so that capital letters make no difference. */
-function formatSpelling(item: Pick<PracticeWord, 'language' | 'word'>): string {
-  return `${item.language}:${item.word.toLocaleLowerCase()}`
-}
-
-/** The saved words to practice, and the number of known words in each language. */
+/** The saved words to practice, and the words the person knows. */
 export const useWordsStore = defineStore('words', () => {
   const accountStore = useAccountStore()
-  const historyStore = usePracticeHistoryStore()
   const settings = useSettingsStore()
   const { records, isReady, update } = useAccountRecords({
     list: (accountId) =>
       practiceDb.listByIndex('skippedWords', { index: 'by-account', value: accountId }),
     update: (id, change) => practiceDb.update('skippedWords', id, change),
   })
-
-  const { typingsToClearSkip, wordsPerRound } = useAppConfig().story
+  const { wordRound, typingsToClear } = useAppConfig().story
 
   // Version 1 of the app also saved English words, which are not practiced.
   const words = computed(() =>
@@ -40,70 +34,77 @@ export const useWordsStore = defineStore('words', () => {
     ),
   )
 
+  /** Every word ever typed without help. Numbers are typed like words, but do not count. */
+  const knownWords = computed(() =>
+    Object.keys(accountStore.account?.knownWords ?? {})
+      .map((spelling) => {
+        const [language = '', word = ''] = spelling.split(':')
+        return { language, word }
+      })
+      .filter((item) => item.language !== ENGLISH.code && /\p{L}/u.test(item.word)),
+  )
+
   /** Number of known words by language code, highest first. */
   const knownCounts = computed(() => {
-    const typed = historyStore.sessions.flatMap((item) =>
-      (item.typedWords ?? []).map((word) => ({ language: item.language, word })),
-    )
-    const cleared = records.value.filter((item) => item.practicedAtMs !== undefined)
-    // Numbers are typed like words, but do not count as known words.
-    const written = [...typed, ...cleared].filter((item) => /\p{L}/u.test(item.word))
-    const known = differenceBy(uniqBy(written, formatSpelling), words.value, formatSpelling)
-    const counts = Object.entries(countBy(known, (item) => item.language))
+    const counts = Object.entries(countBy(knownWords.value, (item) => item.language))
     return new Map(counts.toSorted((a, b) => b[1] - a[1]))
   })
 
-  /**
-   * Add a missed word to the list. For a word already on it, reset the count of correct
-   * typings.
-   */
-  async function addWord(word: PracticeWord, reason: Exclude<WordOutcome, 'typed'>) {
+  /** Save a miss, which puts the word on the list or uses up the one that is forgiven. */
+  async function addMiss(word: PracticeWord, outcome: Exclude<WordOutcome, 'typed'>) {
     const { id: accountId } = await accountStore.ensureAccount()
     const id = formatWordId(accountId, word)
-    await update(id, (previous) => ({
-      id,
-      accountId,
-      ...word,
-      skipCount: (previous?.skipCount ?? 0) + (reason === 'skipped' ? 1 : 0),
-      weakCount: (previous?.weakCount ?? 0) + (reason === 'weak' ? 1 : 0),
-      typedCount: 0,
-      updatedAtMs: Date.now(),
-    }))
-  }
+    // Read from the database, because another tab can have saved that the word is known.
+    const saved = await practiceDb.find('accounts', accountId)
+    const isKnown = Object.hasOwn(saved?.knownWords ?? {}, formatSpelling(word))
 
-  /** Count a word typed without help. After `typingsToClearSkip` times, it leaves the list. */
-  async function countTyping(entry: Pick<PracticeWord, 'language' | 'word'>) {
-    const accountId = accountStore.accountId
-    if (!accountId) {
-      return
-    }
-    await update(formatWordId(accountId, entry), (previous) => {
-      if (!previous || previous.practicedAtMs !== undefined) {
-        return undefined
-      }
-      const typedCount = (previous.typedCount ?? 0) + 1
-      const updatedAtMs = Date.now()
+    await update(id, (previous) => {
+      const nowMs = Date.now()
       return {
-        ...previous,
-        typedCount,
-        practicedAtMs: typedCount >= typingsToClearSkip ? updatedAtMs : undefined,
-        updatedAtMs,
+        ...word,
+        id,
+        accountId,
+        skipCount: (previous?.skipCount ?? 0) + (outcome === 'skipped' ? 1 : 0),
+        weakCount: (previous?.weakCount ?? 0) + (outcome === 'weak' ? 1 : 0),
+        typedCount: 0,
+        ...updateListing(previous, { outcome, isKnown, nowMs, typingsToClear }),
+        updatedAtMs: nowMs,
       }
     })
   }
 
-  /** Make a text of saved words in the chosen language, each left out of a story sentence. */
+  /** Save that a word was typed without help. */
+  async function addTyping(word: Pick<PracticeWord, 'language' | 'word'>) {
+    const nowMs = Date.now()
+    await accountStore.updateAccount((current) => ({
+      knownWords: { ...current.knownWords, [formatSpelling(word)]: nowMs },
+      // The time of the last change to the details, which a word is not.
+      updatedAtMs: current.updatedAtMs,
+    }))
+    const { id: accountId } = await accountStore.ensureAccount()
+    await update(formatWordId(accountId, word), (previous) => {
+      const listing = updateListing(previous, {
+        outcome: 'typed',
+        isKnown: true,
+        nowMs,
+        typingsToClear,
+      })
+      return previous && listing && { ...previous, ...listing, updatedAtMs: nowMs }
+    })
+  }
+
+  /** Make a round of saved words in the chosen language, in sentences from the stories. */
   async function createRound(): Promise<PlayableText> {
     await until(() => isReady.value && settings.isCourseReady).toBe(true)
     const { language } = settings
-    return buildWordGaps({
+    return buildWordRound({
       // Oldest first, so a word just practiced waits its turn.
       words: words.value.filter((item) => item.language === language.code).toReversed(),
       language,
       index: await $fetch<WordIndex>(formatWordsPath(language.code)),
-      limit: wordsPerRound,
+      sizes: wordRound,
     })
   }
 
-  return { words, knownCounts, isReady, addWord, countTyping, createRound }
+  return { words, knownWords, knownCounts, isReady, addMiss, addTyping, createRound }
 })

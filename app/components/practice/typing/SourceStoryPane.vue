@@ -18,7 +18,10 @@ const props = withDefaults(defineProps<SourceStoryPaneProps>(), {
 })
 
 const current = computed(() => props.text.sentences[props.activeSentenceIndex])
-const previous = computed(() => props.text.sentences[props.activeSentenceIndex - 1])
+/** The sentence before. A round of words hides it, because it can hold the answer. */
+const previous = computed(() =>
+  current.value?.gap ? undefined : props.text.sentences[props.activeSentenceIndex - 1],
+)
 const textClass = computed(() => (props.isLeaving ? 'opacity-0' : ''))
 const isLong = computed(() => (current.value?.sourceText.length ?? 0) > STORY_LINE_MAX_CHARS)
 </script>
@@ -27,6 +30,7 @@ const isLong = computed(() => (current.value?.sourceText.length ?? 0) > STORY_LI
   <div class="flex flex-col gap-6 compact:max-h-3/5 compact:shrink-0 compact:overflow-y-auto">
     <div
       v-if="previous"
+      data-view="previous-sentence"
       :class="textClass"
       class="flex flex-col gap-0.5 text-(--ink-muted) italic transition-opacity duration-300 compact:hidden"
     >

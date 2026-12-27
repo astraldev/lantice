@@ -28,7 +28,8 @@ export const useProfileStore = defineStore('profile', () => {
    * file.
    */
   async function exportProfile(extra: Pick<ProfileSnapshot, 'syncSecret'> = {}) {
-    const profile = await practiceDb.readProfile(await accountStore.ensureAccount())
+    const { id } = await accountStore.ensureAccount()
+    const profile = await practiceDb.readProfile(id)
     const course = settings.hasCourse ? settings.course : undefined
     return JSON.stringify({ ...profile, ...extra, course })
   }

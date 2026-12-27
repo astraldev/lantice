@@ -1,3 +1,5 @@
+import { union } from 'es-toolkit'
+
 import type { AlignedSentence, PlayableSentence } from '#shared/types/corpus'
 import type { TextWord, WordOutcome } from '#shared/types/word'
 import { formatWordKey } from '#shared/utils/word-key'
@@ -5,7 +7,7 @@ import { AnswerRoute } from '~/practice/core/answer-route'
 import type { AnswerReading, RouteWord } from '~/practice/core/answer-route'
 import { judgeTyping, listTextWords } from '~/practice/core/text-words'
 
-type TypedSentence = AlignedSentence & Pick<PlayableSentence, 'gapIndex'>
+type TypedSentence = AlignedSentence & Pick<PlayableSentence, 'gap'>
 
 /** Letters of the word being typed. */
 interface WordLetters {
@@ -13,8 +15,6 @@ interface WordLetters {
   typed: string
   /** The wrong letter after them. It blocks typing until it is deleted. */
   wrong: string
-  /** Positions of the letters that the Show letter button filled in. */
-  shown: readonly number[]
 }
 
 interface TypingState {
@@ -24,10 +24,17 @@ interface TypingState {
   route: AnswerRoute
   wordIndex: number
   letters: WordLetters
+  /**
+   * Positions of the letters of the active word that the Show letter button filled in. They stay
+   * when the letters are deleted.
+   */
+  shownPositions: readonly number[]
   /** Keys of the skipped words. */
   skippedKeys: readonly string[]
-  /** Keys of the words with at least half of their letters shown. */
+  /** Keys of the words that were mostly shown. */
   weakKeys: readonly string[]
+  /** Keys of the words that were typed without help. A saved place does not keep them. */
+  typedKeys: readonly string[]
   isCompleted: boolean
 }
 
@@ -41,6 +48,8 @@ export interface TypingPlace {
   skippedKeys?: string[]
   /** Keys of the mostly shown words. @default none */
   weakKeys?: string[]
+  /** Positions of the shown letters of the word at `wordIndex`. @default none */
+  shownPositions?: number[]
 }
 
 /** A word that was just typed or skipped. */
@@ -83,7 +92,16 @@ export interface TypingStep {
   share?: TypedShare
 }
 
-const NO_LETTERS: WordLetters = { typed: '', wrong: '', shown: [] }
+const NO_LETTERS: WordLetters = { typed: '', wrong: '' }
+
+/** The state at the first word to type of a sentence. */
+function startSentence(
+  sentences: readonly TypedSentence[],
+  sentenceIndex: number,
+): Pick<TypingState, 'sentenceIndex' | 'route' | 'wordIndex'> {
+  const route = AnswerRoute.of(sentences[sentenceIndex])
+  return { sentenceIndex, route, wordIndex: route.start }
+}
 
 /** The rules of typing a text word by word. Immutable: every keystroke returns a new core. */
 export class TypingCore {
@@ -95,16 +113,16 @@ export class TypingCore {
 
   /** Open a text at its start, or at `place`. */
   static open(sentences: readonly TypedSentence[] = [], place?: TypingPlace): TypingCore {
-    const sentenceIndex = place?.sentenceIndex ?? 0
-    const route = AnswerRoute.of(sentences[sentenceIndex])
+    const start = startSentence(sentences, place?.sentenceIndex ?? 0)
     return new TypingCore({
       sentences,
-      sentenceIndex,
-      route,
-      wordIndex: place?.wordIndex ?? route.start,
+      ...start,
+      wordIndex: place?.wordIndex ?? start.wordIndex,
       letters: NO_LETTERS,
+      shownPositions: place?.shownPositions ?? [],
       skippedKeys: place?.skippedKeys ?? [],
       weakKeys: place?.weakKeys ?? [],
+      typedKeys: [],
       isCompleted: false,
     })
   }
@@ -121,8 +139,16 @@ export class TypingCore {
     return this.state.letters
   }
 
+  get shownPositions(): readonly number[] {
+    return this.state.shownPositions
+  }
+
   get skippedKeys(): readonly string[] {
     return this.state.skippedKeys
+  }
+
+  get typedKeys(): readonly string[] {
+    return this.state.typedKeys
   }
 
   get isCompleted(): boolean {
@@ -151,12 +177,18 @@ export class TypingCore {
     return this.skippedKeys.includes(this.activeKey)
   }
 
+  /** Keys of the skipped and mostly shown words. */
+  get missedKeys(): string[] {
+    return [...this.skippedKeys, ...this.state.weakKeys]
+  }
+
   get place(): Required<TypingPlace> {
     return {
       sentenceIndex: this.sentenceIndex,
       wordIndex: this.activeToken?.index ?? this.wordIndex,
       skippedKeys: [...this.skippedKeys],
       weakKeys: [...this.state.weakKeys],
+      shownPositions: [...this.shownPositions],
     }
   }
 
@@ -166,7 +198,24 @@ export class TypingCore {
 
   /** Skipped words and mostly shown words, in reading order. */
   get wordsToPractice(): TextWord[] {
-    return listTextWords(this.state.sentences, [...this.skippedKeys, ...this.state.weakKeys])
+    return listTextWords(this.state.sentences, this.missedKeys)
+  }
+
+  /** Whether the word at `position` of the active sentence is one to type. */
+  isAsked(position: number): boolean {
+    return this.state.route.isAsked(position)
+  }
+
+  /** Add sentences at the end. A completed text goes on with them. */
+  add(added: readonly TypedSentence[]): TypingCore {
+    const sentences = [...this.state.sentences, ...added]
+    return this.with({
+      sentences,
+      ...(this.isCompleted && {
+        ...startSentence(sentences, this.sentenceIndex + 1),
+        isCompleted: false,
+      }),
+    })
   }
 
   type(char: string, rules: TypingRules): TypingStep {
@@ -198,14 +247,9 @@ export class TypingCore {
 
   /** Delete the wrong letter if there is one, otherwise the last correct letter. */
   erase(): TypingCore {
-    const { typed, wrong, shown } = this.letters
-    const kept = wrong ? typed : typed.slice(0, -1)
+    const { typed, wrong } = this.letters
     return this.with({
-      letters: {
-        typed: kept,
-        wrong: '',
-        shown: shown.filter((position) => position < kept.length),
-      },
+      letters: { typed: wrong ? typed : typed.slice(0, -1), wrong: '' },
     })
   }
 
@@ -214,13 +258,13 @@ export class TypingCore {
     if (this.isRevealed) {
       return { core: this }
     }
-    const { typed, wrong, shown } = this.letters
+    const { typed, wrong } = this.letters
     const letter = this.activeSpelling[typed.length]
     if (letter) {
-      const letters = { typed: typed + letter, wrong: '', shown: [...shown, typed.length] }
-      return this.settle(letters, rules.autoAdvance)
+      const shown = this.with({ shownPositions: union(this.shownPositions, [typed.length]) })
+      return shown.settle({ typed: typed + letter, wrong: '' }, rules.autoAdvance)
     }
-    return wrong ? this.settle({ typed, wrong: '', shown }, rules.autoAdvance) : this.advance()
+    return wrong ? this.settle({ typed, wrong: '' }, rules.autoAdvance) : this.advance()
   }
 
   /**
@@ -271,18 +315,18 @@ export class TypingCore {
 
   /** Leave the active word, which is complete or was skipped. */
   private advance(): TypingStep {
-    const { route, weakKeys } = this.state
+    const { route, weakKeys, typedKeys } = this.state
     const completed = this.reading?.completed
     const outcome =
       completed && this.activeToken && !this.isRevealed
         ? judgeTyping({
             typed: completed.text,
-            expected: this.activeToken.text,
-            shownCount: this.letters.shown.length,
+            shownPositions: this.shownPositions,
           })
         : undefined
     const step = this.moveOn({
       weakKeys: outcome === 'weak' ? [...weakKeys, this.activeKey] : weakKeys,
+      typedKeys: outcome === 'typed' ? [...typedKeys, this.activeKey] : typedKeys,
       route: completed?.alternative
         ? route.take(this.wordIndex, completed.alternative)
         : route,
@@ -294,22 +338,17 @@ export class TypingCore {
   /** Apply `changes` and go to the next word, the next sentence or the end. */
   private moveOn(changes: Partial<TypingState>): TypingStep {
     const { route, sentences, skippedKeys } = { ...this.state, ...changes }
+    const next = this.with({ ...changes, shownPositions: [] })
     if (!route.isLast(this.wordIndex)) {
-      return { core: this.with({ ...changes, wordIndex: this.wordIndex + 1 }) }
+      return { core: next.with({ wordIndex: this.wordIndex + 1 }) }
     }
     const sentenceIndex = this.sentenceIndex + 1
     if (sentenceIndex >= sentences.length) {
-      return { core: this.with({ ...changes, isCompleted: true }) }
+      return { core: next.with({ isCompleted: true }) }
     }
-    const nextRoute = AnswerRoute.of(sentences[sentenceIndex])
     const keys = route.asked.map((word) => formatWordKey(this.sentenceIndex, word.key))
     return {
-      core: this.with({
-        ...changes,
-        sentenceIndex,
-        route: nextRoute,
-        wordIndex: nextRoute.start,
-      }),
+      core: next.with(startSentence(sentences, sentenceIndex)),
       share: {
         wordCount: keys.length,
         skippedCount: keys.filter((key) => skippedKeys.includes(key)).length,

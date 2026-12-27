@@ -37,8 +37,7 @@ export const useAccountStore = defineStore('account', () => {
   async function reload() {
     await pageReady
     try {
-      const [saved] = await practiceDb.list('accounts')
-      account.value = saved ?? null
+      account.value = (await practiceDb.readAccount()) ?? null
     } finally {
       isHydrated.value = true
     }
@@ -102,7 +101,7 @@ export const useAccountStore = defineStore('account', () => {
     const changed = await practiceDb.update(
       'accounts',
       id,
-      (current) => current && { ...current, ...change(current), updatedAtMs: Date.now() },
+      (current) => current && { ...current, updatedAtMs: Date.now(), ...change(current) },
     )
     if (changed) {
       account.value = changed

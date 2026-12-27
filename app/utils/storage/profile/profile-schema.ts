@@ -28,6 +28,11 @@ const accountSchema = v.object({
   preferences: preferencesSchema,
   /** Time of the last reset. Every device deletes progress and words saved before it. */
   progressResetAtMs: v.optional(amount),
+  /**
+   * Each word that was ever typed without help, as `${language}:${lowercase word}`, with the last
+   * time. Missing in a profile that version 1.5.2 or older saved.
+   */
+  knownWords: v.optional(v.record(text, amount)),
   createdAtMs: amount,
   updatedAtMs: amount,
 })
@@ -52,12 +57,11 @@ const sessionSchema = v.object({
   finishedOnce: v.optional(v.boolean()),
   /** Skipped words as `${sentenceIndex}:${wordIndex}`. */
   skippedKeys: v.optional(v.array(text)),
-  /** Words with at least half of their letters shown, in the same form. */
+  /** Mostly shown words, in the same form. */
   weakKeys: v.optional(v.array(text)),
-  /**
-   * Each word of the practiced language that was ever typed without help in this story, in
-   * lower case.
-   */
+  /** Letters of the word at `wordIndex` that were shown, by position. */
+  shownPositions: v.optional(v.array(amount)),
+  /** Known words, which versions up to 1.5.2 saved here. */
   typedWords: v.optional(v.array(text)),
   correctChars: v.optional(amount),
   /** All keystrokes, typos included, and the missing letters of skipped words. */
@@ -74,11 +78,13 @@ const skippedWordSchema = v.object({
   gloss: text,
   sourceSentence: text,
   skipCount: amount,
-  /** Times the Show letter button filled in at least half of the letters. */
+  /** Times it was mostly shown. */
   weakCount: v.optional(amount, 0),
   /** Times typed without help since the word was last missed. */
   typedCount: v.optional(amount, 0),
-  /** Time it left the list, after enough typings without help. */
+  /** It was missed once while known. The next miss puts it on the list. */
+  missedOnce: v.optional(v.boolean()),
+  /** Time it left the list. A word without one is on the list. */
   practicedAtMs: v.optional(amount),
   updatedAtMs: amount,
 })
