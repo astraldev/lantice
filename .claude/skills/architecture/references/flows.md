@@ -32,6 +32,8 @@
   "Next story".
 - A setting that many screens need has a control in the header, and in the sidebar below 1024px. A page
   with a language control of its own sets `hasLanguageControl`, and the header and sidebar leave theirs out.
+  The profile keeps both, because its own control lists only the chosen language and the ones with
+  words to practice.
 
 ## Two languages
 

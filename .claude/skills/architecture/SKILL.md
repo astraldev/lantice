@@ -14,13 +14,28 @@ For a page, a link, Back, the level or the language, also read [`flows.md`](refe
 
 One part owns each kind of data. Others ask it and keep no copy.
 
+What the data is decides where it is saved:
+
+- **Personal data**, such as progress, words and details, goes in IndexedDB through `practiceDb`. Export,
+  reset, delete and sync work on what is there.
+- **A choice for this device** goes in local storage. Its shape has a version, so a later release can
+  read what an older one saved.
+- **State that is not saved** goes in a composable, not a store.
+
+Some of the code is older than this rule. `todo.md` lists what still has to move. Until then, personal
+data in local storage has to be cleared by hand in `discardUnsaved` in `profile.ts`.
+
 | Data                                      | Owner                    | Saved in          |
 | ----------------------------------------- | ------------------------ | ----------------- |
 | Course: chosen language, level, direction | `settings` store         | Local storage     |
 | Preferences and personal details          | `account` store          | IndexedDB, synced |
 | Finished stories and saved places         | `practice-history` store | IndexedDB, synced |
-| Words to practice                         | `words` store            | IndexedDB, synced |
+| Known words and words to practice         | `words` store            | IndexedDB, synced |
 | Missed English words not yet looked up    | `waiting-words` store    | Local storage     |
+| Progress not yet in the database          | `unsaved-progress` store | Local storage     |
+| Secrets of paired devices                 | `paired-devices` store   | Local storage     |
+| Place in the story on the home page       | `demo` store             | Local storage     |
+| Languages a link may open without asking  | `useLanguageNotice`      | Session storage   |
 | Language and level of the open story      | Its address              | The address       |
 | Text being typed                          | `typing` store           | Memory            |
 | Word meanings                             | `meanings` store         | Memory            |
@@ -53,7 +68,9 @@ One part owns each kind of data. Others ask it and keep no copy.
 ## Before a change
 
 1. Find the owner of the data. New data gets one owner and a row in the table.
-2. Search for every screen that shows it, and decide for each one whether the change is right there.
+2. Search for every screen that shows it, and decide for each one whether the change is right there. Then
+   check what may still read the old shape: the service worker, data saved in the browser, stories saved
+   offline, the server for a page left open, and a paired device on an older version.
 3. Check it without a connection, on a first visit, and opened by a link.
 
 If these files do not answer a question, ask the owner of the app, then add the answer.

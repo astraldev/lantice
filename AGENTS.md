@@ -3,6 +3,16 @@
 A Nuxt 4 app where people translate short stories word by word. It is for practice, not
 teaching: say "practice" in copy, not "learn".
 
+## What Lantice is
+
+A speaker of the source language practices a target language. Here the source language is English.
+
+- Typing either side is practice: the target language for writing, the source language for reading.
+- The source language is the person's own. It is never practiced, and none of its words is saved to
+  practice.
+- Code names the role, such as `sourceLanguage` or `targetWord`, and not `english`, so a fork can
+  change the source language.
+
 ## Rules the code does not show
 
 - **Load the `architecture` skill before adding or moving data, a page or a link.** It says who owns
