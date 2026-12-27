@@ -35,18 +35,18 @@ B2, by number in asp-source: 0299, 0092, 0254, 0289, 0170, 0195, 0168.
 
 ## Data stores
 
-Pinia stays for page and session state. Saved data has no rule for where it lives, so each store
-picks its own place: IndexedDB `language-practice-db` (accounts, sessions, skipped words), seven local
-storage keys opened one by one with `useLocalStorage` (`course`, `practice`, `effects`,
-`paired-devices`, `waiting-words`, `unsaved-progress`, `demo-places`), session storage
-`allowed-languages`, the service worker's `stories` cache, and `createGlobalState` in
-`useOfflineStories.ts` and `useLoadingScreen.ts`.
+The `architecture` skill gives each kind of data one owner, but no rule says which kind of data goes
+in which place, and its table has no rows for `unsaved-progress`, `paired-devices`, `demo-places` or
+`allowed-languages`.
 
-- [ ] Design the structure before building: personal data in IndexedDB behind `practiceDb`, device
-      choices through one typed local storage table with a version per key, and page state in Pinia.
-      `waiting-words` and `unsaved-progress` are personal data in local storage today, and only
-      `effects` goes through a shared key in `shared/utils/storage-keys.ts`.
-- [ ] Let export, reset and delete read that structure instead of naming stores by hand.
+- [ ] Add that rule above the table in the `architecture` skill: personal data in IndexedDB behind
+      `practiceDb`, device choices in local storage through one typed table with a version per key,
+      and unpersisted state in a composable, as `code-writing` `vue.md` says. Then fill in the
+      missing rows.
+- [ ] Move the data that breaks the rule. `waiting-words` and `unsaved-progress` are personal data
+      in local storage. Nine Pinia stores hold only unpersisted state: `typing`, the four in
+      `practice/stores/session`, `dialogs`, `meanings`, `word-panel` and `saved-changes`.
+- [ ] Let export, reset and delete read the structure instead of naming stores by hand.
       `deleteProfile` in `profile.ts` clears `waiting-words` but not `unsaved-progress`, so a draft
       not yet written can come back under a new account. Not checked in a browser.
 
