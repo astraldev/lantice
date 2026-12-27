@@ -10,9 +10,22 @@
       and `OfflineRow.vue` drops the error, so the Offline stories dialog stays on "Getting offline
       stories ready". `waitForWorker` in `useOfflineStories.ts` also waits forever when no worker
       controls the page, such as after a hard reload.
-- [ ] Add to the `architecture` skill that after a deploy, a new page can run under the old service
-      worker until the person reloads. A page that asks the worker for something new, such as a new
-      `/offline/<kind>` route, handles an old worker that does not know it by showing the update prompt.
+- [ ] Add version skew to the `architecture` skill. Parts of Lantice update at different times on
+      one device, so a page can meet a side that is older or newer than itself. Each place where two
+      parts share a shape says which version it speaks, and the reader migrates the data or offers the
+      update when they differ. It never fails silently, and the update prompt opens for this reason
+      wherever it happens. The places today:
+      - The page and the service worker: routes such as `/offline/stories` and the precached files.
+      - The page and the server: a page left open for days calls `/api/dictionary`, `/api/corpus` and
+        `/api/reports` after a deploy may have changed them.
+      - The page and data saved in the browser: IndexedDB has a schema version, but local storage has
+        none. `waiting-words` keeps whole texts, and `words.ts` filters out English words that version 1
+        saved.
+      - The page and story files saved offline: a corpus rebuild changes their fields while saved copies
+        keep the old ones.
+      - Two paired devices: a profile snapshot carries no version. `profile-schema.ts` drops fields it does
+        not know and rejects a language code it does not know, so a device on an older version can lose
+        new fields or stop syncing.
 
 ## Stories
 
