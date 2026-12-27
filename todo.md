@@ -19,6 +19,31 @@ B2, by number in asp-source: 0299, 0092, 0254, 0289, 0170, 0195, 0168.
 - [ ] Write alternative answers for the stories translated here. Arabic, German, Japanese and Norwegian
       accept nothing extra yet. French, Spanish and Russian have a few synonyms.
 
+## Tokenizer
+
+The tokenizer in `shared/utils/tokenizer` breaks the `code-writing` rules on parallel maps, made-up
+defaults, one source of truth, matching by position, one concern per file and word lists. Each step
+gets a design walked through before it is built, with tests written first.
+
+- [ ] Move the word rules of each language into its entry in `shared/data/languages.ts`, English
+      included. A language then has one table, and a language without rules fails the typecheck. Today
+      Norwegian and English get empty rules from `findLanguageRules` without an error.
+- [ ] Normalize apostrophes and marks in one shared function. The tokenizer, `gloss-lookup.ts`, the
+      server's `spelling.ts` and `meanings.ts` each do it now, and `meanings.ts` splits English words
+      with its own regex instead of the tokenizer.
+- [ ] Split the English sentence at build time and store its words in the story file, with their
+      extensions on each word, like the translated side. `orient-story.ts` splits it in the browser
+      today, and `sourceExt` points at words by position, so a tokenizer change without a corpus
+      rebuild moves English alternatives onto the wrong words. Story files grow, by an amount not
+      measured yet.
+- [ ] Move glosses out of `SentenceTokenizer` into a build step in `scripts/corpus`. The tokenizer then
+      only splits words, and build-only code stops shipping to the browser.
+- [ ] Compare the hand-typed stop words with a maintained list such as `stopwords-iso`, licence not
+      checked yet. A hand list stays only where the package list is too wide, with its source noted.
+- [ ] Group the punctuation constants of `TokenList` in one documented object, and replace its three
+      flags (`leading`, `pending`, `touchesWord`) with a second pass over the pieces of a sentence.
+- [ ] Rebuild the corpus locally once English words are stored.
+
 ## Other
 
 - [ ] Write a code-writing guide for scripts.
