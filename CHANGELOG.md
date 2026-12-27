@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.1 (27 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/d577838...63392bc)
+
+### Features
+
+- **profile:** Show the number of words to practice in their title ([63392bc](https://github.com/astraldev/lantice/commit/63392bc))
+
 ## 1.6.0 (27 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/39af9f9...89b49a1)
