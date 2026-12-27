@@ -22,15 +22,14 @@
       `StoryReview.vue`. Every chip opens the one dialog where the person is, with a link to the
       dictionary page for more. The dictionary page's `DictionaryEntryDialog` folds into it. Today a
       chip on the profile or the story summary links to `/dictionary` and leaves the page.
-- [ ] Merge "Words you know" into "Words to practice" on the profile, as one section about the
-      person's words. A word to practice leaves the list after `typingsToClearSkip` (3) typings
-      without help, in practice rounds or stories typed into French, and a miss resets the count.
-      It then counts as known in `knownCounts` (`words.ts`), which should stop: a cleared word only
-      leaves the list. As its own section with its own heading, the known count reads as a list of
-      words already typed that grows with every story. Decide in the design whether typing into English counts: a word missed there is mapped
-      to the French word it translates and lands in "Words to practice", but a word typed there adds
-      nothing to the known count, so six finished French to English stories still show an empty
-      section.
+- [ ] Merge "Words you know" and "Words to practice" into one section on the profile. As two
+      sections, "Words you know" reads like a list of every word already typed, growing with each
+      story.
+      - A word leaves "Words to practice" after it is typed 3 times in French without help
+        (`typingsToClearSkip`). A miss starts the count again. A word that leaves stops counting as
+        known, which `knownCounts` in `words.ts` does today.
+      - Decide whether typing into English counts. A word missed there goes into "Words to
+        practice", but a word typed right there counts for nothing.
 - [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
       matched "the" to French "a", because the dictionary's first sense of "a" reads "The first letter
       of the French alphabet". English has no stop words, since `findLanguageRules` gives it the empty
