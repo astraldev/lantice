@@ -31,12 +31,12 @@
       - Allow some mistakes. Today one miss (a skip, or letters shown) puts the count back to 0
         (`addWord` sets `typedCount: 0`). Decide how many misses a word can have before the count
         starts again, or take one off the count instead.
+      - Decide whether typing into English counts. A word missed there goes into "Words to
+        practice", but a word typed right there counts for nothing.
 - [ ] Add a button on the profile that opens story history: each story done, which way it was
       typed, and when. The data is already saved: every story's progress is a record in the
       `sessions` store in IndexedDB, with `updatedAtMs`, read through `usePracticeHistoryStore`.
       No screen lists it yet.
-      - Decide whether typing into English counts. A word missed there goes into "Words to
-        practice", but a word typed right there counts for nothing.
 - [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
       matched "the" to French "a", because the dictionary's first sense of "a" reads "The first letter
       of the French alphabet". English has no stop words, since `findLanguageRules` gives it the empty
