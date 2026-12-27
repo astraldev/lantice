@@ -13,6 +13,11 @@
 - [ ] In step 2 of "Before a change" in the `architecture` skill, also list older readers of the
       shape: the service worker, data saved in the browser, story files saved offline, the server for
       a page left open, and a paired device on an older version.
+- [ ] Cut the privacy and terms pages in `content/legal` to the facts a reader acts on: what leaves
+      the browser, who receives it, how long it is kept and how to delete it, then the licences and
+      limits. They hold 775 and 600 words today. They explain how things work, repeat reassurances
+      such as "None of this is sent to our server", and copy the credits from the README. Check the
+      rest of the app's copy for the same habit of explaining and reassuring in place of stating.
 
 ## Stories
 
