@@ -26,8 +26,8 @@
       sections, "Words you know" reads like a list of every word already typed, growing with each
       story.
       - A word leaves "Words to practice" after it is typed 3 times in French without help
-        (`typingsToClearSkip`). A miss starts the count again. A word that leaves stops counting as
-        known, which `knownCounts` in `words.ts` does today.
+        (`typingsToClearSkip`). A miss starts the count again. A word that leaves should not count as
+        known, but `knownCounts` in `words.ts` counts it today.
       - Decide whether typing into English counts. A word missed there goes into "Words to
         practice", but a word typed right there counts for nothing.
 - [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
