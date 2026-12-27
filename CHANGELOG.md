@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.6.0 (27 Dec 2026)
+
+[compare changes](https://github.com/astraldev/lantice/compare/39af9f9...89b49a1)
+
+### Features
+
+- **practice:** Count known words, and practice missed ones in rounds ([6e66efd](https://github.com/astraldev/lantice/commit/6e66efd))
+  - A word typed without help counts as known, in stories, custom practice and rounds.
+  - A round asks for three missed words in several sentences, and a word missed again comes back at the end.
+  - A known word is practiced again only after its second miss.
+  - Showing a few letters no longer sends a word to practice. Half of them, or the first three, does.
+- **profile:** Show known words, and words to practice by language ([89b49a1](https://github.com/astraldev/lantice/commit/89b49a1))
+  - Each language shows how many words are known, and opens a list that can be searched.
+  - A language picker beside the words to practice switches the whole app to that language.
+  - The profile is shorter on phones, and each statistic stays on one line.
+- **corpus:** Keep up to five sentences for each word ([05c6247](https://github.com/astraldev/lantice/commit/05c6247))
+
+### Fixes
+
+- **offline:** Keep the offline stories dialog from getting stuck ([d609d7e](https://github.com/astraldev/lantice/commit/d609d7e))
+- **profile:** Delete progress that is not saved yet with the profile ([c5eee11](https://github.com/astraldev/lantice/commit/c5eee11))
+
 ## 1.5.2 (26 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/1167051...9eb6545)
