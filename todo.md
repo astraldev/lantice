@@ -19,6 +19,26 @@ B2, by number in asp-source: 0299, 0092, 0254, 0289, 0170, 0195, 0168.
 - [ ] Write alternative answers for the stories translated here. Arabic, German, Japanese and Norwegian
       accept nothing extra yet. French, Spanish and Russian have a few synonyms.
 
+## Source and target language
+
+Lantice is a shell: a speaker of the source language practices a target language. Here the source
+language is English. Code names the role, never the language, so a fork changes the source language
+in one place.
+
+- [ ] Add a "What Lantice is" section at the top of `AGENTS.md`. Typing either side is practice, of
+      writing or of reading. The source language is the person's own, never practiced or saved as a
+      word to practice. Code names roles such as `sourceLanguage` and `targetWord`, not `english`.
+- [ ] Read the source language from one setting. 12 files import `ENGLISH` from
+      `shared/data/languages.ts` directly, and the directions are the literals `from-english` and
+      `to-english`, with `to=en` in story addresses.
+- [ ] Rename the missed-word lookup by role: `useWaitingWords` and its store to `usePendingLookups`,
+      `MissedWord` to `PendingLookup`, `isEnglish` in `word-recorder.ts` and `word-panel.ts` to
+      `isTypingSource`, and `findPracticedToken` and `findNamedWord` in `meanings.ts` to
+      `findTranslatedToken` and `findTokenByMeaning`. The old `waiting-words` storage key is read
+      once, so words already waiting are kept.
+- [ ] Reword the test titles in `tests/behavior/practice/missed-words.test.ts` and the
+      `waiting-words` row of the `architecture` skill by role, not by language.
+
 ## Tokenizer
 
 The tokenizer in `shared/utils/tokenizer` breaks the `code-writing` rules on parallel maps, made-up
