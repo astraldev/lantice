@@ -22,6 +22,15 @@
       `StoryReview.vue`. Every chip opens the one dialog where the person is, with a link to the
       dictionary page for more. The dictionary page's `DictionaryEntryDialog` folds into it. Today a
       chip on the profile or the story summary links to `/dictionary` and leaves the page.
+- [ ] Reword "Words you know" on the profile. It counts, per language, the words typed without help
+      in stories typed into that language, plus words that left "Words to practice" after
+      `typingsToClearSkip` (3) clean typings. Typing into English adds nothing, so someone who has
+      only typed into English sees an empty section with a line about "words you type without help"
+      that does not say which stories count or why it is empty.
+- [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
+      matched "the" to French "a", because the dictionary's first sense of "a" reads "The first letter
+      of the French alphabet". English has no stop words, since `findLanguageRules` gives it the empty
+      default (see the Tokenizer section).
 - [ ] Cut the privacy and terms pages in `content/legal` to the facts a reader acts on: what leaves
       the browser, who receives it, how long it is kept and how to delete it, then the licences and
       limits. They hold 775 and 600 words today. They explain how things work, repeat reassurances
