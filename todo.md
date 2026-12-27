@@ -13,14 +13,15 @@
 - [ ] In step 2 of "Before a change" in the `architecture` skill, also list older readers of the
       shape: the service worker, data saved in the browser, story files saved offline, the server for
       a page left open, and a paired device on an older version.
-- [ ] Make one word chip and one word dialog. `SkippedWordList.vue` is the only chip component, but
-      it is named after its first use and sits in `components/dictionary`. The dictionary's
-      `WordList.vue` buttons, the highlighted words in `StoryReview.vue` and the word boxes in
-      `TypingCanvas.vue` each draw a word their own way. A chip on the profile or the story summary
-      links to `/dictionary` and leaves the page, while the typing page opens `DictionaryWordDialog`
-      in place and the dictionary page has its own `DictionaryEntryDialog`. A word chip named for
-      what it is, with no app data in it, opens the one dialog wherever a word is shown, with a link
-      to the dictionary page for more.
+- [ ] Make one word chip and one word dialog. `WordTile.vue` in the typing canvas already draws a
+      word in each state (completed, skipped, given, active, pending) on the `word-box` utility, and a
+      finished tile opens `DictionaryWordDialog` in place. Split it into a word chip for the word, its
+      state and its gloss, and let the typing tile add the caret and the letter slots on top. Use the
+      chip for `SkippedWordList.vue` (named after its first use, in `components/dictionary`, with
+      classes of its own), the dictionary's `WordList.vue` buttons and the highlights in
+      `StoryReview.vue`. Every chip opens the one dialog where the person is, with a link to the
+      dictionary page for more. The dictionary page's `DictionaryEntryDialog` folds into it. Today a
+      chip on the profile or the story summary links to `/dictionary` and leaves the page.
 - [ ] Cut the privacy and terms pages in `content/legal` to the facts a reader acts on: what leaves
       the browser, who receives it, how long it is kept and how to delete it, then the licences and
       limits. They hold 775 and 600 words today. They explain how things work, repeat reassurances
