@@ -4,6 +4,12 @@
 
 - [ ] Sentence of the day on the home page, for people who have finished the story there. Everyone else
       still gets the story.
+- [ ] Show the update prompt when `/offline/stories` fails. After a deploy, the new page runs under
+      the old service worker until the new one has downloaded every precached file, about 4 MB.
+      The old worker has no `/offline/stories` route, the request reaches the server and gets a 404,
+      and `OfflineRow.vue` drops the error, so the Offline stories dialog stays on "Getting offline
+      stories ready". `waitForWorker` in `useOfflineStories.ts` also waits forever when no worker
+      controls the page, such as after a hard reload.
 
 ## Stories
 
