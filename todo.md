@@ -22,11 +22,14 @@
       `StoryReview.vue`. Every chip opens the one dialog where the person is, with a link to the
       dictionary page for more. The dictionary page's `DictionaryEntryDialog` folds into it. Today a
       chip on the profile or the story summary links to `/dictionary` and leaves the page.
-- [ ] Reword "Words you know" on the profile. It counts, per language, the words typed without help
-      in stories typed into that language, plus words that left "Words to practice" after
-      `typingsToClearSkip` (3) clean typings. Typing into English adds nothing, so someone who has
-      only typed into English sees an empty section with a line about "words you type without help"
-      that does not say which stories count or why it is empty.
+- [ ] Merge "Words you know" into "Words to practice" on the profile, as one section about the
+      person's words. They are two sides of one list: a word to practice leaves it after
+      `typingsToClearSkip` (3) clean typings and then counts as known. As its own section with its
+      own heading, the known count reads as a list of words already typed that grows with every
+      story. Decide in the design whether typing into English counts: a word missed there is mapped
+      to the French word it translates and lands in "Words to practice", but a word typed there adds
+      nothing to the known count, so six finished French to English stories still show an empty
+      section.
 - [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
       matched "the" to French "a", because the dictionary's first sense of "a" reads "The first letter
       of the French alphabet". English has no stop words, since `findLanguageRules` gives it the empty
