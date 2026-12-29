@@ -1,3 +1,5 @@
+import { devices } from '@playwright/test'
+
 import { DEMO_PHRASES } from '#shared/data/demo-phrases'
 import { expect, test } from '#tests/support/browser/behavior-test.ts'
 import { listAllWords } from '#tests/support/browser/story-words.ts'
@@ -167,4 +169,60 @@ test('offline stories say that they are not ready without the service worker', a
   await app.action('open-offline-stories').click()
 
   await expect(app.view('offline-not-ready')).toBeVisible()
+})
+
+test.describe('installing the app', () => {
+  test('the Install button opens the prompt that the browser offered', async ({ app }) => {
+    await app.open('/settings')
+    await app.page.evaluate(() => {
+      const offer = Object.assign(new Event('beforeinstallprompt'), {
+        prompt: () => {
+          document.documentElement.dataset.prompted = ''
+        },
+        userChoice: Promise.resolve({ outcome: 'dismissed' }),
+      })
+      window.dispatchEvent(offer)
+    })
+    await expect(app.view('install')).toHaveAttribute('data-state', 'ready')
+
+    await app.action('install-app').click()
+
+    await expect(app.page.locator('html')).toHaveAttribute('data-prompted')
+    await expect(app.view('install')).toHaveAttribute('data-state', 'browser-menu')
+  })
+
+  test('without an offer, Chrome points to its own menu', async ({ app }) => {
+    await app.open('/settings')
+
+    await expect(app.view('install')).toHaveAttribute('data-state', 'browser-menu')
+    await expect(app.action('install-app')).toHaveCount(0)
+  })
+
+  test.describe('on an iPhone', () => {
+    const iphone = devices['iPhone 15'].userAgent
+    test.use({ userAgent: iphone, hasTouch: true, isMobile: true })
+    test.beforeEach(async ({ page }) => {
+      // Only iPhones and iPads have it, and Chrome does not add it for their user agent.
+      await page.addInitScript(() => {
+        Object.defineProperty(Navigator.prototype, 'standalone', { value: false })
+      })
+    })
+
+    test('Safari points to the Share menu', async ({ app }) => {
+      await app.open('/settings')
+
+      await expect(app.view('install')).toHaveAttribute('data-state', 'share-menu')
+    })
+
+    test.describe('in the browser of another app', () => {
+      // Those browsers leave Safari out of their user agent.
+      test.use({ userAgent: iphone.replace(/ Safari\/\S+$/, '') })
+
+      test('asks to open the page in a browser', async ({ app }) => {
+        await app.open('/settings')
+
+        await expect(app.view('install')).toHaveAttribute('data-state', 'in-app-browser')
+      })
+    })
+  })
 })
