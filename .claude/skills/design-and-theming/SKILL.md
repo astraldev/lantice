@@ -5,8 +5,9 @@ description: The visual rules of this app and where colors, spacing and motion c
 
 # Design and theming
 
-Flat and calm. One red accent, soft fills, little text. General CSS, motion and accessibility
-rules are in [`code-writing/references/ui.md`](../code-writing/references/ui.md).
+Flat and calm. One red accent, soft fills, little text. General CSS and
+accessibility rules are in [`code-writing/references/writer/styles.md`](../code-writing/references/writer/styles.md),
+and motion rules in [`code-writing/references/writer/motion.md`](../code-writing/references/writer/motion.md).
 
 ## Color
 

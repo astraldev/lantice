@@ -6,7 +6,7 @@ description: How to write Playwright behavior tests and tag elements for them. U
 # Behavior tests
 
 They describe what a person can do and must survive a redesign and new copy, so they find elements
-by tags. What earns a test is in [`code-writing/references/tests.md`](../code-writing/references/tests.md).
+by tags. What earns a test is in [`code-writing/references/writer/tests.md`](../code-writing/references/writer/tests.md).
 
 ## Tags
 
