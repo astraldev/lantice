@@ -144,25 +144,26 @@ test('a problem with a sentence can be reported from the typing screen', async (
   await expect(app.action('type-word')).toBeFocused()
 })
 
+// German stories do not name the translation of each word, so these words need the dictionary.
 test('a finished English word opens the word whose meaning names it', async ({ app }) => {
-  const [item] = await app.listStories('fr', 'A1')
+  const [item] = await app.listStories('de', 'A1')
   const story = item && (await app.readStory(item))
   const [english = ''] = story?.sentences[0]?.sourceText.match(/[\w']+/) ?? []
-  const french = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
+  const translated = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
   await app.page.route('**/api/dictionary/**', (route) => {
     const word = new URL(route.request().url()).searchParams.get('word') ?? ''
-    const definition = word === french ? english : 'something else'
+    const definition = word === translated ? english : 'something else'
     return route.fulfill({
       json: [{ word, partOfSpeech: 'noun', definitions: [definition], sourceUrl: '' }],
     })
   })
-  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
+  await app.open(`/practice/de/a1?story=${item?.id}&to=en`)
   await expect(app.action('type-word')).toBeFocused()
 
   await app.typeWords([english])
   await app.words('completed').first().click()
 
-  await expect(app.view('word-panel')).toHaveAttribute('data-value', french)
+  await expect(app.view('word-panel')).toHaveAttribute('data-value', translated)
   await expect(app.view('reference')).toContainText(english)
 })
 
@@ -186,9 +187,9 @@ test('a meaning that arrives after the story was left opens nothing', async ({ a
     await left.promise
     await route.fulfill({ json: [] })
   })
-  const [item] = await app.listStories('fr', 'A1')
+  const [item] = await app.listStories('de', 'A1')
   const story = item && (await app.readStory(item))
-  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
+  await app.open(`/practice/de/a1?story=${item?.id}&to=en`)
   await app.typeWords([story?.sentences[0]?.sourceText.match(/[\w']+/)?.[0] ?? ''])
   await app.words('completed').first().click()
 
