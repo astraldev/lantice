@@ -50,7 +50,7 @@
     "html-to-image": "^2.3.2",
     "idb": "^8.0.4",
     "lru-cache": "^11.6.6",
-    "nanime": "^0.4.2",
+    "nanime": "0.5.0-beta.1",
     "nuxt": "^4.7.1",
     "nuxt-security": "^2.7.0",
     "pinia": "^4.1.1",

@@ -8,9 +8,8 @@ import {
 } from '@paper-design/shaders'
 import type { ShaderMountUniforms } from '@paper-design/shaders'
 import { useElementVisibility, whenever } from '@vueuse/core'
-import { computed, onBeforeUnmount, useTemplateRef, watch } from 'vue'
+import { computed, onBeforeUnmount, shallowRef, useTemplateRef, watch } from 'vue'
 
-import { createTimer } from '#nanime/utils'
 import { useSettingsStore } from '~/stores/profile/settings'
 import { readElementColors } from '~/utils/browser/css-color'
 
@@ -36,10 +35,19 @@ const props = defineProps<DitherProps>()
 const hostRef = useTemplateRef('host')
 const canvasBoxRef = useTemplateRef('canvasBox')
 let shaderMount: ShaderMount | undefined
-let timer: ReturnType<typeof createTimer> | undefined
+const hasShader = shallowRef(false)
 const settings = useSettingsStore()
 const isVisible = useElementVisibility(hostRef)
-const isMoving = computed(() => isVisible.value && !settings.isMotionReduced)
+const isMoving = computed(
+  () => hasShader.value && isVisible.value && !settings.isMotionReduced,
+)
+const timer = useAnimeTimer({
+  autoplay: false,
+  frameRate: DITHER_CONFIG.frameRate,
+  onUpdate: ({ currentTime }) => {
+    shaderMount?.setFrame(currentTime * DITHER_CONFIG.speed)
+  },
+})
 
 function readColorUniforms(element: HTMLElement) {
   const { back, front } = readElementColors(element)
@@ -70,9 +78,9 @@ function syncShaderColors() {
 
 watch(isMoving, (value) => {
   if (value) {
-    timer?.resume()
+    timer.resume()
   } else {
-    timer?.pause()
+    timer.pause()
   }
 })
 
@@ -85,7 +93,7 @@ function startPattern() {
   }
 
   try {
-    const mount = new ShaderMount(
+    shaderMount = new ShaderMount(
       canvasBox,
       ditheringFragmentShader,
       createUniforms(host),
@@ -94,14 +102,7 @@ function startPattern() {
       0,
       1,
     )
-    shaderMount = mount
-    timer = createTimer({
-      frameRate: DITHER_CONFIG.frameRate,
-      autoplay: isMoving.value,
-      onUpdate: ({ currentTime }) => {
-        mount.setFrame(currentTime * DITHER_CONFIG.speed)
-      },
-    })
+    hasShader.value = true
   } catch {
     // Without WebGL, no pattern is drawn.
   }
@@ -110,8 +111,8 @@ function startPattern() {
 whenever(isVisible, startPattern, { once: true })
 
 onBeforeUnmount(() => {
-  timer?.revert()
   shaderMount?.dispose()
+  shaderMount = undefined
 })
 </script>
 
