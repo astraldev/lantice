@@ -53,6 +53,11 @@ B2, by number in asp-source: 0299, 0092, 0254, 0289, 0170, 0195, 0168.
 - [ ] Russian B2: 3 of 10
 - [ ] Write alternative answers for the stories translated here. Arabic, German, Japanese and Norwegian
       accept nothing extra yet. French, Spanish and Russian have a few synonyms.
+- [ ] Let a story list wordings it accepts in every sentence, as word hints. Alternatives are
+      written for one spot in one sentence, so a fair wording nobody wrote there is marked wrong. In "Les
+      sentiments" (`fr-gasp-0030-feelings`), sentence 2 wants "I feel happy when my granny…", and "I am
+      happy" and "I'm happy" are refused, though "Je suis contente" says both. A hint such as
+      `feel = am, 'm` for the whole story would cover every sentence of it.
 
 ## Data stores
 
