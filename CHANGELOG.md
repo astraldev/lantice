@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.7.0 (1 Jan 2027)
+
+[compare changes](https://github.com/astraldev/lantice/compare/7561b18...c05e50d)
+
+### Features
+
+- **corpus:** Store which word each English word translates ([d31d312](https://github.com/astraldev/lantice/commit/d31d312))
+  - A tapped English word opens its translation right away in French, Spanish and Arabic stories.
+  - "Infant Joy" accepts modern English, "I like to read" accepts "occupied" for "busy", and "Une rencontre au café" accepts "Time passes quickly".
+- **dictionary:** Open every word in place, with one chip and one dialog ([fe35b75](https://github.com/astraldev/lantice/commit/fe35b75))
+  - Words look the same while typing, on the profile, after a story and in the dictionary.
+  - A word opens without leaving the page, and a skipped word in "Your story" can be opened too.
+  - Skipped words are yellow, and a word that Show letter filled in completely counts as skipped.
+- **practice:** Ring a bell for a finished sentence ([b6bf19a](https://github.com/astraldev/lantice/commit/b6bf19a))
+- **settings:** Sort settings into sections, and add colors, sounds and install ([c05e50d](https://github.com/astraldev/lantice/commit/c05e50d))
+  - The app can be red, blue or purple.
+  - The sound after a sentence can be a bell, a marimba, a soft note or off.
+  - The Install button always shows, and explains where to install the app when the browser does not open its own window.
+  - The name, the other details and deleting the profile are on the profile page.
+
+### Refactors
+
+- **ui:** Run the dither on nanime's timer ([6da4bc1](https://github.com/astraldev/lantice/commit/6da4bc1))
+
 ## 1.6.1 (27 Dec 2026)
 
 [compare changes](https://github.com/astraldev/lantice/compare/d577838...63392bc)
