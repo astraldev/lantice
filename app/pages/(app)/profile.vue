@@ -224,6 +224,8 @@ usePageSeo({
           </template>
         </div>
       </section>
+
+      <ProfileAboutYou />
     </div>
   </div>
 </template>

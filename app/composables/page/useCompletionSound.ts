@@ -1,27 +1,21 @@
-import { createGlobalState } from '@vueuse/core'
+import { createGlobalState, useMemoize } from '@vueuse/core'
 import { onMounted } from 'vue'
 
 import { useSettingsStore } from '~/stores/profile/settings'
-
-/** Quiet by itself, because phones can ignore a volume that the page sets. */
-const SOUND_PATH = '/sounds/sentence-finished.mp3'
+import type { Sound } from '~/utils/sounds'
 
 /** Outlives the typing screen, so the end of a story does not cut the sound off. */
 const usePlayer = createGlobalState(() => {
-  let loading: Promise<{ context: AudioContext; sound: AudioBuffer }> | undefined
+  let context: AudioContext | undefined
 
-  async function fetchSound() {
-    const context = new AudioContext()
-    const file = await $fetch<ArrayBuffer>(SOUND_PATH, {
+  /** The files are quiet by themselves, because phones can ignore a volume that the page sets. */
+  const load = useMemoize(async (name: Exclude<Sound, 'off'>) => {
+    context ??= new AudioContext()
+    const file = await $fetch<ArrayBuffer>(`/sounds/${name}.mp3`, {
       responseType: 'arrayBuffer',
     })
     return { context, sound: await context.decodeAudioData(file) }
-  }
-
-  function load() {
-    loading ??= fetchSound()
-    return loading
-  }
+  })
 
   return { load }
 })
@@ -32,10 +26,10 @@ export function useCompletionSound() {
   const player = usePlayer()
 
   async function playCompletion() {
-    if (!settings.hasSounds) {
+    if (settings.sound === 'off') {
       return
     }
-    const { context, sound } = await player.load()
+    const { context, sound } = await player.load(settings.sound)
     // A browser holds a page's sound back until the person has typed or tapped.
     await context.resume()
     const source = new AudioBufferSourceNode(context, { buffer: sound })
@@ -44,9 +38,9 @@ export function useCompletionSound() {
   }
 
   onMounted(() => {
-    if (settings.hasSounds) {
+    if (settings.sound !== 'off') {
       // Typing goes on without a sound when the file does not load.
-      player.load().catch(() => {})
+      player.load(settings.sound).catch(() => {})
     }
   })
 

@@ -5,7 +5,7 @@ description: The visual rules of this app and where colors, spacing and motion c
 
 # Design and theming
 
-Flat and calm. One red accent, soft fills, little text. General CSS and
+Flat and calm. One accent, soft fills, little text. General CSS and
 accessibility rules are in [`code-writing/references/writer/styles.md`](../code-writing/references/writer/styles.md),
 and motion rules in [`code-writing/references/writer/motion.md`](../code-writing/references/writer/motion.md).
 
@@ -13,9 +13,11 @@ and motion rules in [`code-writing/references/writer/motion.md`](../code-writing
 
 - Every color is a role in `app/assets/css/theme.css`, used as `text-(--ink-secondary)`. Tailwind's
   own colors are switched off, so `bg-blue-500` does nothing.
-- One accent, set by `--accent-hue`. Green (`--correct`) means correct or finished.
-  Yellow (`--skipped`) means a word that was skipped or needed help. No blue,
-  teal, purple or pink.
+- One accent at a time: red by default, or the blue or purple a person picks in Settings. `theme.css`
+  sets `--accent-hue` for each `data-accent`, and the tint of the light grays that goes with it. Never
+  write a red of your own, and check a new screen in all three. Green (`--correct`) means correct or
+  finished. Yellow (`--skipped`) means a word that was skipped or needed help. No teal, orange or pink.
+  The logo, the app icon and shared pictures stay red.
 - Dark mode is neutral charcoal with a slight cool tint and off-white text. No brown or red
   tint on dark surfaces, and no pure white.
 - No bright borders or rings. Separate with a soft fill or a tinted selection.
@@ -34,7 +36,9 @@ and motion rules in [`code-writing/references/writer/motion.md`](../code-writing
   `SitePageHeader` places the title. Do not add page-level padding of your own.
 - Nothing squeezed. A title gets its own line, with a back button above or below it. Space
   groups apart, and use a card grid instead of leaving a wide empty side.
-- Switch rows put the label left and the switch right, so switches line up.
+- A setting is a `UiLabeledRow`: the label left and one control right, so controls line up. A description is one
+  short line, and is left out when the label says enough.
+- Settings has sections of two or three rows. A new setting goes in the section it belongs to.
 - Headings are semibold, labels medium, everything else regular.
 
 ## Typing screen

@@ -19,6 +19,8 @@ const { saveLevel } = useOfflineStories()
 const colorMode = useColorMode()
 
 const rootClass = computed(() => (settings.hasEffects ? '' : 'no-effects'))
+/** A script sets the saved color before the first paint, and this leaves it alone until it is read. */
+const pageAccent = computed(() => (settings.isCourseReady ? settings.accent : undefined))
 
 /**
  * The build does not know the theme, so the page sends both colors until the person picks a
@@ -56,7 +58,7 @@ useAutoSync()
 useWaitingWords()
 useLoadingScreen(isSavedDataReady)
 useHead(() => ({
-  htmlAttrs: { class: rootClass.value },
+  htmlAttrs: { class: rootClass.value, 'data-accent': pageAccent.value },
   meta: themeColors.value,
 }))
 </script>

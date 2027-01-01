@@ -1,4 +1,5 @@
 import { DEMO_PHRASES } from '#shared/data/demo-phrases'
+import type { App } from '#tests/support/browser/app.ts'
 import { expect, test } from '#tests/support/browser/behavior-test.ts'
 import { listAllWords, listWords } from '#tests/support/browser/story-words.ts'
 
@@ -33,10 +34,10 @@ test('exact accents refuse a plain letter and offer the accented ones', async ({
 })
 
 test('keeping the profile leaves everything as it was', async ({ app }) => {
-  await app.open('/settings')
+  await app.open('/profile')
   await app.action('type-name').fill('Ada')
   await app.action('save-details').click()
-  await expect(app.action('save-details')).toBeDisabled()
+  await expect(app.action('save-details')).toHaveCount(0)
 
   await app.action('delete-profile').click()
   await app.action('keep').click()
@@ -48,18 +49,17 @@ test('keeping the profile leaves everything as it was', async ({ app }) => {
 test('deleting the profile removes the name and the progress', async ({ app }) => {
   const story = await app.startStory('fr', 'A0')
   await app.typeWords(listAllWords(story).slice(0, 1))
-  await app.open('/settings')
+  await app.open('/profile')
   await app.action('type-name').fill('Ada')
   await app.action('save-details').click()
-  await expect(app.action('save-details')).toBeDisabled()
+  await expect(app.action('save-details')).toHaveCount(0)
 
   await app.action('delete-profile').click()
   await app.action('confirm').click()
   await app.page.waitForURL('/')
 
-  await app.open('/settings')
-  await expect(app.action('type-name')).toHaveValue('')
   await app.open('/profile')
+  await expect(app.action('type-name')).toHaveValue('')
   await expect(app.view('stat', 'stories-finished')).toBeVisible()
   await expect(app.action('open-recent-story')).toHaveCount(0)
 })
@@ -81,7 +81,7 @@ test('progress that could not be saved is gone with the profile', async ({ app }
 
   // Moves by links, because a reload would save the progress.
   await app.action('leave-story').click()
-  await app.action('open-page', '/settings').first().click()
+  await app.action('open-page', '/profile').first().click()
   await app.action('delete-profile').click()
   await app.action('confirm').click()
   await app.page.waitForURL('/')
@@ -96,18 +96,18 @@ test('progress that could not be saved is gone with the profile', async ({ app }
 test('resetting the progress keeps the name', async ({ app }) => {
   const story = await app.startStory('fr', 'A0')
   await app.typeWords(listAllWords(story).slice(0, 1))
-  await app.open('/settings')
+  await app.open('/profile')
   await app.action('type-name').fill('Ada')
   await app.action('save-details').click()
-  await expect(app.action('save-details')).toBeDisabled()
+  await expect(app.action('save-details')).toHaveCount(0)
 
+  await app.open('/settings')
   await app.action('reset-progress').click()
   await app.action('confirm').click()
   await expect(app.action('confirm')).toHaveCount(0)
 
-  await app.open('/settings')
-  await expect(app.action('type-name')).toHaveValue('Ada')
   await app.open('/profile')
+  await expect(app.action('type-name')).toHaveValue('Ada')
   await expect(app.view('stat', 'stories-finished')).toBeVisible()
   await expect(app.action('open-recent-story')).toHaveCount(0)
 })
@@ -160,10 +160,8 @@ test('turning the timer off takes the clock out of stories', async ({ app }) => 
   await expect(app.view('timer')).toHaveCount(0)
 })
 
-test('a typed sentence ends with a sound, and none plays once sounds are off', async ({
-  app,
-}) => {
-  // Counts what the browser plays. The app has no other sound.
+/** Counts on the page what the browser plays. The app has no other sound. */
+async function countSounds(app: App) {
   await app.page.addInitScript(() => {
     const { start } = AudioBufferSourceNode.prototype
     AudioBufferSourceNode.prototype.start = function (...args) {
@@ -172,7 +170,13 @@ test('a typed sentence ends with a sound, and none plays once sounds are off', a
       start.apply(this, args)
     }
   })
-  const page = app.page.locator('html')
+  return app.page.locator('html')
+}
+
+test('a typed sentence ends with a sound, and none plays once the sound is off', async ({
+  app,
+}) => {
+  const page = await countSounds(app)
   const loaded = app.page.waitForResponse('**/sounds/*.mp3')
   const story = await app.startStory('fr', 'A0')
   await loaded
@@ -184,11 +188,80 @@ test('a typed sentence ends with a sound, and none plays once sounds are off', a
   await expect(page).toHaveAttribute('data-played-sounds', '2')
 
   await app.open('/settings')
-  await app.action('switch-sounds').click()
+  await app.action('pick-sound').selectOption('off')
   const quietStory = await app.startStory('fr', 'A0', 1)
   await app.typeWords(listWords(quietStory, 0))
   await expect(app.view('sentence-position')).toContainText('2 /')
   await expect(page).not.toHaveAttribute('data-played-sounds')
+})
+
+test('a sound plays when it is picked, and stays picked', async ({ app }) => {
+  const page = await countSounds(app)
+  await app.open('/settings')
+  const loaded = app.page.waitForResponse('**/sounds/marimba.mp3')
+
+  await app.action('pick-sound').selectOption('marimba')
+  await loaded
+  await expect(page).toHaveAttribute('data-played-sounds', '1')
+
+  await app.page.reload()
+  await app.waitUntilReady()
+  await expect(app.action('pick-sound')).toHaveValue('marimba')
+})
+
+test('the picked color stays, and is there before the app starts', async ({ app }) => {
+  const page = app.page.locator('html')
+  await app.open('/settings')
+  await expect(app.action('pick-accent', 'red')).toHaveAttribute('data-state', 'checked')
+
+  await app.action('pick-accent', 'blue').click()
+  await expect(page).toHaveAttribute('data-accent', 'blue')
+
+  // Without the app's own scripts, only the one in the page can set the color.
+  await app.page.route('**/_nuxt/**', (route) => route.abort())
+  await app.page.goto('/practice', { waitUntil: 'commit' })
+  await expect(page).toHaveAttribute('data-accent', 'blue')
+})
+
+test.describe('the Install button', () => {
+  test('opens the window of the browser each time', async ({ app }) => {
+    await app.page.addInitScript(() => {
+      // Someone closes the window without installing.
+      navigator.install = () => {
+        const { dataset } = document.documentElement
+        dataset.installs = String(Number(dataset.installs ?? 0) + 1)
+        return Promise.reject(new DOMException('Cancelled', 'AbortError'))
+      }
+    })
+    await app.open('/settings')
+
+    await app.action('install-app').click()
+    await app.action('install-app').click()
+
+    await expect(app.page.locator('html')).toHaveAttribute('data-installs', '2')
+    await expect(app.view('install-steps')).toHaveCount(0)
+  })
+
+  test('takes the offer of an older browser, then shows the steps', async ({ app }) => {
+    await app.page.addInitScript(() => {
+      navigator.install = undefined
+    })
+    await app.open('/settings')
+    await app.page.evaluate(() => {
+      const offer = Object.assign(new Event('beforeinstallprompt'), {
+        prompt: () => document.body.setAttribute('data-prompted', ''),
+        userChoice: Promise.resolve({ outcome: 'dismissed', platform: 'web' }),
+      })
+      window.dispatchEvent(offer)
+    })
+
+    await app.action('install-app').click()
+    await expect(app.page.locator('body[data-prompted]')).toHaveCount(1)
+    await expect(app.view('install-steps')).toHaveCount(0)
+
+    await app.action('install-app').click()
+    await expect(app.view('install-steps')).toBeVisible()
+  })
 })
 
 test('offline stories say that they are not ready without the service worker', async ({

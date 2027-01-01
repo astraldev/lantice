@@ -9,31 +9,29 @@ const { connectedCount, isPaired } = storeToRefs(pairedDevices)
 
 const isConnected = computed(() => connectedCount.value > 0)
 const statusText = computed(() =>
-  isConnected.value
-    ? 'Your devices are up to date with each other'
-    : 'Open Lantice on your other device to catch up',
+  isConnected.value ? 'Up to date with each other' : 'Open Lantice there to catch up',
 )
-const statusIcon = computed(() =>
-  isConnected.value ? 'lucide:circle-check' : 'lucide:circle-dashed',
-)
-const dialogLabel = computed(() => (isPaired.value ? 'Add a device' : 'Sync devices'))
+const dialogLabel = computed(() => (isPaired.value ? 'Add' : 'Sync'))
 </script>
 
 <template>
-  <p
-    v-if="isPaired"
-    data-view="sync-status"
-    :data-connected="isConnected || undefined"
-    class="flex items-center gap-2"
-    role="status"
-  >
-    <Icon :name="statusIcon" class="size-5 text-(--ink-secondary)" />
-    <span>{{ statusText }}</span>
-  </p>
-  <div class="flex flex-wrap gap-3">
+  <UiLabeledRow label="Other devices" description="Carry on where you left off">
+    <template v-if="isPaired" #description>
+      <span
+        data-view="sync-status"
+        :data-connected="isConnected || undefined"
+        class="text-(--ink-secondary)"
+        role="status"
+        >{{ statusText }}</span
+      >
+    </template>
     <SyncDialog :label="dialogLabel" />
-    <UiButton v-if="isPaired" data-action="stop-syncing" @click="pairedDevices.forgetAll"
-      >Stop syncing</UiButton
-    >
-  </div>
+  </UiLabeledRow>
+  <UiLabeledRow
+    v-if="isPaired"
+    label="Stop syncing"
+    description="Each device keeps its own progress"
+  >
+    <UiButton data-action="stop-syncing" @click="pairedDevices.forgetAll">Stop</UiButton>
+  </UiLabeledRow>
 </template>

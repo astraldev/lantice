@@ -52,10 +52,7 @@ onMounted(() => {
     content-class="max-w-2xl"
   >
     <template #trigger>
-      <UiButton data-action="open-sync" @click="reset">
-        <Icon name="lucide:refresh-cw" class="size-4" />
-        <span>{{ label }}</span>
-      </UiButton>
+      <UiButton data-action="open-sync" @click="reset">{{ label }}</UiButton>
     </template>
     <template #back>
       <UiButton

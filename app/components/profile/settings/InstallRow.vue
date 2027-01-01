@@ -1,25 +1,60 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { shallowRef } from 'vue'
 
 import { useAppVersion } from '~/composables/useAppVersion'
 
-const { canInstall, canAddFromShareMenu, install } = useAppVersion()
+const { canInstall, install } = useAppVersion()
 
-const installHint = computed(() =>
-  canInstall.value ? 'Open it like any other app' : 'Tap Share, then Add to Home Screen',
-)
+/** Shown when the browser has no install window that a page can open. */
+const steps = shallowRef('')
+const hasSteps = shallowRef(false)
+
+function describeSteps(): string {
+  // An iPad names itself a Mac, so touch tells it apart.
+  const isIphoneOrIpad = 'standalone' in navigator && navigator.maxTouchPoints > 0
+  if (isIphoneOrIpad) {
+    return 'Tap Share, then Add to Home Screen.'
+  }
+  const { userAgent } = navigator
+  if (userAgent.includes('Android')) {
+    return 'Tap ⋮ at the top right, then Add to Home screen.'
+  }
+  // Edge and Chrome both name Chrome and Safari too, so the order matters.
+  if (userAgent.includes('Edg/')) {
+    return 'Click … at the top right, then More tools, Apps, and Install this site as an app.'
+  }
+  if (userAgent.includes('Chrome/')) {
+    return 'Click ⋮ at the top right, then Cast, save and share, and Install page as app.'
+  }
+  if (userAgent.includes('Safari/')) {
+    return 'In the menu bar, click File, then Add to Dock.'
+  }
+  return 'Open Lantice in Chrome, Edge or Safari, and install it from there.'
+}
+
+async function handleInstall() {
+  const hasOpened = await install()
+  if (!hasOpened) {
+    steps.value = describeSteps()
+    hasSteps.value = true
+  }
+}
 </script>
 
 <template>
-  <div
-    v-if="canInstall || canAddFromShareMenu"
+  <UiLabeledRow
+    v-if="canInstall"
     data-view="install"
-    class="flex w-full items-center justify-between gap-4"
+    label="Lantice app"
+    description="Open it from your home screen"
   >
-    <p class="flex flex-col gap-0.5">
-      <span class="font-medium">Install Lantice</span>
-      <span class="text-(--ink-secondary)">{{ installHint }}</span>
-    </p>
-    <UiButton v-if="canInstall" data-action="install-app" @click="install">Install</UiButton>
-  </div>
+    <UiButton data-action="install-app" @click="handleInstall">Install</UiButton>
+    <UiDialog
+      v-model:open="hasSteps"
+      data-view="install-steps"
+      title="Install Lantice"
+      :description="steps"
+      content-class="max-sm:mb-4"
+    />
+  </UiLabeledRow>
 </template>

@@ -10,12 +10,8 @@ export function useAppVersion() {
   const isUpdatePostponed = useUpdatePostponed()
 
   const hasUpdate = computed(() => pwa?.needRefresh ?? false)
-  const canInstall = computed(() => pwa?.showInstallPrompt ?? false)
-  // Only iPhones and iPads have `navigator.standalone`. They install an app from the Share
-  // menu.
-  const canAddFromShareMenu = computed(
-    () => pwa?.isPWAInstalled === false && 'standalone' in navigator,
-  )
+  /** False inside the installed app, and until the browser has been read. */
+  const canInstall = computed(() => pwa?.isPWAInstalled === false)
 
   async function update() {
     // The package does not reload a tab that was open before the first service worker started.
@@ -25,15 +21,35 @@ export function useAppVersion() {
     await pwa?.updateServiceWorker()
   }
 
-  async function install() {
-    await pwa?.install()
+  /**
+   * Open the browser's install window. Returns `false` when the browser has none that a page can
+   * open now.
+   */
+  async function install(): Promise<boolean> {
+    if (navigator.install) {
+      try {
+        await navigator.install()
+        return true
+      } catch (error) {
+        const wasCancelled = error instanceof DOMException && error.name === 'AbortError'
+        if (wasCancelled) {
+          return true
+        }
+        // Refused, for example in a private window. The older way may still work.
+      }
+    }
+    // Chrome offers this window once, and again only after the page was loaded anew.
+    if (!pwa?.showInstallPrompt) {
+      return false
+    }
+    await pwa.install()
+    return true
   }
 
   return {
     hasUpdate,
     isUpdatePostponed,
     canInstall,
-    canAddFromShareMenu,
     update,
     install,
   }

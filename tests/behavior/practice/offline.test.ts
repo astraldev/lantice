@@ -209,20 +209,3 @@ test('offline stories offer the new version when an older service worker runs', 
   await app.action('open-offline-stories').click()
   await expect(app.action('save-language', 'fr')).toBeVisible()
 })
-
-test('settings offer to install the app when the browser can', async ({ app }) => {
-  await app.open('/settings')
-  await expect(app.view('install')).toHaveCount(0)
-  await app.page.evaluate(() => {
-    const event = Object.assign(new Event('beforeinstallprompt'), {
-      prompt: () => document.body.setAttribute('data-prompted', ''),
-      userChoice: Promise.resolve({ outcome: 'accepted', platform: 'web' }),
-    })
-    window.dispatchEvent(event)
-  })
-
-  await app.action('install-app').click()
-
-  await expect(app.page.locator('body[data-prompted]')).toHaveCount(1)
-  await expect(app.view('install')).toHaveCount(0)
-})

@@ -97,11 +97,11 @@ watch(
 </script>
 
 <template>
-  <div v-if="isSupported" class="flex w-full items-center justify-between gap-4">
-    <p class="flex flex-col gap-0.5">
-      <span class="font-medium">Offline stories</span>
-      <span class="text-(--ink-secondary)">Practice a language without a connection</span>
-    </p>
+  <UiLabeledRow
+    v-if="isSupported"
+    label="Offline stories"
+    description="Practice without a connection"
+  >
     <UiDialog
       v-model:open="isOpen"
       title="Offline stories"
@@ -149,5 +149,5 @@ watch(
         </li>
       </ul>
     </UiDialog>
-  </div>
+  </UiLabeledRow>
 </template>

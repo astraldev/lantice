@@ -28,7 +28,7 @@ data in local storage has to be cleared by hand in `discardUnsaved` in `profile.
 | Data                                      | Owner                    | Saved in          |
 | ----------------------------------------- | ------------------------ | ----------------- |
 | Course: chosen language, level, direction | `settings` store         | Local storage     |
-| Effects and sounds, on or off             | `settings` store         | Local storage     |
+| Effects, sound and color                  | `settings` store         | Local storage     |
 | Preferences and personal details          | `account` store          | IndexedDB, synced |
 | Finished stories and saved places         | `practice-history` store | IndexedDB, synced |
 | Known words and words to practice         | `words` store            | IndexedDB, synced |

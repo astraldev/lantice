@@ -19,21 +19,15 @@ const { showWordSlots, strictAccents, showTimer } = storeToRefs(useSettingsStore
       data-action="switch-word-lengths"
       v-model="showWordSlots"
       label="Word lengths"
-      description="Show how long each word is"
+      description="A line under each word shows how long it is"
     />
     <UiSwitch
       v-if="hasAccents"
       data-action="switch-exact-accents"
       v-model="strictAccents"
       label="Exact accents"
-      description="Typing e for é counts as a mistake"
+      description="Typing e for é is a mistake"
     />
-    <slot />
-    <UiSwitch
-      data-action="switch-timer"
-      v-model="showTimer"
-      label="Timer"
-      description="Show how long you practice"
-    />
+    <UiSwitch data-action="switch-timer" v-model="showTimer" label="Timer" />
   </div>
 </template>

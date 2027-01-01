@@ -29,7 +29,7 @@ test('details typed during onboarding are in settings afterwards', async ({ app 
   await app.action('continue').click()
   await expect(app.view('read-sentence')).toBeVisible()
 
-  await app.open('/settings')
+  await app.open('/profile')
 
   await expect(app.action('type-name')).toHaveValue('Ada')
   await expect(app.action('choose-place')).toHaveValue('At work')
@@ -59,7 +59,7 @@ test('skipping the details leaves them blank, even after typing', async ({ app }
   await app.action('continue').click()
   await expect(app.view('read-sentence')).toBeVisible()
 
-  await app.open('/settings')
+  await app.open('/profile')
 
   await expect(app.action('type-name')).toHaveValue('')
 })
@@ -94,10 +94,10 @@ test('preferences checked before the first story apply to it', async ({ app }) =
 })
 
 test('someone who gave their details before starts at the language', async ({ app }) => {
-  await app.open('/settings')
+  await app.open('/profile')
   await app.action('type-name').fill('Ada')
   await app.action('save-details').click()
-  await expect(app.action('save-details')).toBeDisabled()
+  await expect(app.action('save-details')).toHaveCount(0)
 
   await app.open('/onboarding')
 

@@ -13,10 +13,18 @@ async function createDevice(browser: Browser) {
   return new App(await context.newPage())
 }
 
+/** Go to a page by its link, which keeps the connection to the other device. */
+async function visit(app: App, path: '/profile' | '/settings') {
+  await app.action('open-page', path).first().click()
+}
+
+/** Save the name on the profile, and return to the settings. */
 async function saveName(app: App, name: string) {
+  await visit(app, '/profile')
   await app.action('type-name').fill(name)
   await app.action('save-details').click()
-  await expect(app.action('save-details')).toBeDisabled()
+  await expect(app.action('save-details')).toHaveCount(0)
+  await visit(app, '/settings')
 }
 
 /** Type the code of one device into the other. */
@@ -59,12 +67,14 @@ test.describe('two devices of one person', () => {
     await saveName(laptop, 'Ada')
 
     await pair(laptop, phone)
+    await visit(phone, '/profile')
     await expect(phone.action('type-name')).toHaveValue('Ada')
     await expect(laptop.view('sync-status')).toHaveAttribute('data-connected', 'true', CONNECT)
 
     await expect(laptop.view('sync-badge')).toBeVisible()
 
     await saveName(phone, 'Ada Lovelace')
+    await visit(laptop, '/profile')
     await expect(laptop.action('type-name')).toHaveValue('Ada Lovelace', CONNECT)
   })
 
@@ -104,6 +114,7 @@ test.describe('two devices of one person', () => {
     await saveName(laptop, 'Grace')
 
     await laptop.page.waitForTimeout(2000)
+    await visit(phone, '/profile')
     await expect(phone.action('type-name')).toHaveValue('Ada')
   })
 
@@ -117,8 +128,9 @@ test.describe('two devices of one person', () => {
     await laptop.action('refuse-send').click(CONNECT)
 
     await expect(phone.action('retry-sync')).toBeVisible(CONNECT)
-    await expect(phone.action('type-name')).toHaveValue('')
     await expect(phone.view('sync-status')).toHaveCount(0)
+    await phone.open('/profile')
+    await expect(phone.action('type-name')).toHaveValue('')
   })
 })
 
@@ -140,8 +152,9 @@ test('a backup file brings a profile to a browser that was never connected', asy
   await restore(phone, file)
   await phone.action('finish-sync').click()
 
-  await expect(phone.action('type-name')).toHaveValue('Ada')
   await expect(phone.view('sync-status')).toHaveCount(0)
+  await visit(phone, '/profile')
+  await expect(phone.action('type-name')).toHaveValue('Ada')
 })
 
 test('a file that is not a backup is refused', async ({ app }) => {

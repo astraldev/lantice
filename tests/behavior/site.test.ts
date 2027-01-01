@@ -38,7 +38,7 @@ test('a page opens even when the browser is never idle', async ({ app }) => {
 
   await app.open('/settings')
 
-  await expect(app.action('type-name')).toBeVisible()
+  await expect(app.action('switch-word-lengths')).toBeVisible()
 })
 
 test('the menu on a phone opens a page and closes', async ({ app }) => {
@@ -224,7 +224,7 @@ test('links in the legal pages lead to the author, the licenses, and the app', a
   await app.open('/privacy')
   await app.view('legal-text').locator('a[href="/settings"]').first().click()
 
-  await expect(app.action('type-name')).toBeVisible()
+  await expect(app.action('switch-word-lengths')).toBeVisible()
 })
 
 test('a page left open for hours does not reload by itself after a deploy', async ({

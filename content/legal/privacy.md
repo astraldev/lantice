@@ -34,7 +34,7 @@ Our server does have one part in this, which is to introduce the devices to each
 
 The devices also need to find a route to each other across the internet. For that, your browser contacts servers run by [Google](https://policies.google.com/privacy) and [Cloudflare](https://www.cloudflare.com/privacypolicy/), which see your IP address but not your pairing code or your progress.
 
-Once two devices are connected, they keep the shared secret and connect again whenever both have the app open. If you no longer want that, open [Settings](/settings) on the device and select "Stop syncing".
+Once two devices are connected, they keep the shared secret and connect again whenever both have the app open. If you no longer want that, open [Settings](/settings) on the device and stop syncing there.
 
 ## Looking up a word
 
@@ -54,7 +54,7 @@ Like any website, Lantice needs a company to deliver its pages to you. That comp
 
 ## Deleting your data
 
-Since your data is on your device, you can erase it yourself, without asking us. Open [Settings](/settings) and select "Delete profile", which removes your details, your progress, and your words. If you sync devices, do this on each one, because every device has its own copy.
+Since your data is on your device, you can erase it yourself, without asking us. Open your [Profile](/profile) and delete it at the bottom, which removes your details, your progress, and your words. If you sync devices, do this on each one, because every device has its own copy.
 
 What the site remembers about how you left it, such as your language and theme, stays after that, since it is not part of your profile. To erase that as well, clear the data for this site in your browser settings.
 

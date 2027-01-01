@@ -2,11 +2,44 @@
  * The whole color theme. Components only use the roles in this file.
  * Change the hues to recolor the app, drawings and dither included.
  */
+:root,
+[data-accent='red'] {
+  --accent-hue: 29;
+  --light-hue: 65;
+}
+
+[data-accent='blue'] {
+  --accent-hue: 255;
+  --light-hue: 255;
+}
+
+[data-accent='purple'] {
+  --accent-hue: 300;
+  --light-hue: 300;
+}
+
+/* Also set on a part of a page that shows another color, such as a swatch. */
+:root,
+[data-accent] {
+  /* Actions, the current item and highlighted words. */
+  --accent: light-dark(oklch(49% 0.18 var(--accent-hue)), oklch(74% 0.115 var(--accent-hue)));
+  /* Background of accent text. Gray in the dark theme, where a tint looks brown. */
+  --accent-soft: light-dark(oklch(95% 0.025 var(--accent-hue)), var(--gray-5));
+  /* Filled areas in the accent color, and the text on them. */
+  --accent-fill: light-dark(
+    oklch(56% 0.195 var(--accent-hue)),
+    oklch(55% 0.145 var(--accent-hue))
+  );
+  --accent-fill-hover: light-dark(
+    oklch(51% 0.185 var(--accent-hue)),
+    oklch(51% 0.14 var(--accent-hue))
+  );
+  --accent-ink: oklch(98% 0.006 var(--accent-hue));
+}
+
 :root {
   color-scheme: light dark;
 
-  --accent-hue: 29;
-  --light-hue: 65;
   --dark-hue: 200;
 
   /* Grays from the page upwards, as light and dark pairs. */
@@ -32,21 +65,6 @@
     oklch(74% 0.007 var(--dark-hue))
   );
   --ink-muted: light-dark(oklch(46% 0.022 var(--light-hue)), oklch(67% 0.008 var(--dark-hue)));
-
-  /* Actions, the current item and highlighted words. */
-  --accent: light-dark(oklch(49% 0.18 var(--accent-hue)), oklch(74% 0.115 var(--accent-hue)));
-  /* Background of accent text. Gray in the dark theme, where a tint looks brown. */
-  --accent-soft: light-dark(oklch(95% 0.025 var(--accent-hue)), var(--gray-5));
-  /* Filled areas in the accent color, and the text on them. */
-  --accent-fill: light-dark(
-    oklch(56% 0.195 var(--accent-hue)),
-    oklch(55% 0.145 var(--accent-hue))
-  );
-  --accent-fill-hover: light-dark(
-    oklch(51% 0.185 var(--accent-hue)),
-    oklch(51% 0.14 var(--accent-hue))
-  );
-  --accent-ink: oklch(98% 0.006 var(--accent-hue));
 
   /* Colors for right, finished and wrong, which do not follow the accent. */
   --correct: light-dark(oklch(44% 0.12 145), oklch(79% 0.12 148));

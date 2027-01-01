@@ -9,9 +9,11 @@ import { computed, shallowRef } from 'vue'
 
 import { SUPPORTED_LANGUAGES } from '#shared/data/languages'
 import type { CefrLevel, LanguageCode, StoryDirection } from '#shared/types/corpus'
-import { EFFECTS_KEY } from '#shared/utils/storage-keys'
+import { ACCENT_KEY, EFFECTS_KEY } from '#shared/utils/storage-keys'
 import { useAccountStore } from '~/stores/profile/account'
+import type { Accent } from '~/utils/accents'
 import { findSupportedLanguage } from '~/utils/languages'
+import type { Sound } from '~/utils/sounds'
 import { DEFAULT_PREFERENCES } from '~/utils/storage/profile/profile-schema'
 import type { AccountPreferences } from '~/utils/storage/profile/profile-schema'
 
@@ -43,7 +45,7 @@ interface PracticeChoice {
 
 /**
  * Everything the person can set. The typing preferences are saved in the account, which syncs.
- * The course, the practice choice, the effects and the sounds are saved on this device only.
+ * The course, the practice choice, the effects, the sound and the color are saved on this device only.
  */
 export const useSettingsStore = defineStore('settings', () => {
   const accountStore = useAccountStore()
@@ -82,8 +84,10 @@ export const useSettingsStore = defineStore('settings', () => {
 
   /** Animations and confetti. A script in `nuxt.config.ts` reads this key before the first paint. */
   const hasEffects = useLocalStorage(EFFECTS_KEY, true, { initOnMounted: true })
-  /** A bell when a sentence is finished. */
-  const hasSounds = useLocalStorage('sounds', true, { initOnMounted: true })
+  /** What plays when a sentence is finished. */
+  const sound = useLocalStorage<Sound>('sound', 'bell', { initOnMounted: true })
+  /** Color of the app. A script in `nuxt.config.ts` reads this key before the first paint. */
+  const accent = useLocalStorage<Accent>(ACCENT_KEY, 'red', { initOnMounted: true })
   const systemMotion = usePreferredReducedMotion()
   /** True when animations are off, in the app or in the system settings. */
   const isMotionReduced = computed(() => !hasEffects.value || systemMotion.value === 'reduce')
@@ -108,7 +112,8 @@ export const useSettingsStore = defineStore('settings', () => {
     language,
     isCourseReady: skipHydrate(isCourseReady),
     hasEffects: skipHydrate(hasEffects),
-    hasSounds: skipHydrate(hasSounds),
+    sound: skipHydrate(sound),
+    accent: skipHydrate(accent),
     isMotionReduced,
     showWordSlots: bindPreference('showWordSlots'),
     strictAccents: bindPreference('strictAccents'),

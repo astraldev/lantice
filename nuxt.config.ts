@@ -4,7 +4,7 @@ import { secondsInHour, secondsInWeek, secondsInYear } from 'date-fns/constants'
 
 import { version } from './package.json'
 import { PAGE_COLORS } from './shared/data/page-colors'
-import { EFFECTS_KEY } from './shared/utils/storage-keys'
+import { ACCENT_KEY, EFFECTS_KEY } from './shared/utils/storage-keys'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -52,6 +52,9 @@ export default defineNuxtConfig({
       script: [
         {
           innerHTML: `if(localStorage.getItem('${EFFECTS_KEY}')==='false')document.documentElement.classList.add('no-effects')`,
+        },
+        {
+          innerHTML: `document.documentElement.dataset.accent=localStorage.getItem('${ACCENT_KEY}')||'red'`,
         },
       ],
     },
