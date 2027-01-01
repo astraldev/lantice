@@ -140,3 +140,50 @@ test('known words saved by an older version are still counted', async ({ app }) 
   await expect(app.action('open-known-words', 'fr')).toBeVisible()
   await expect.poll(() => app.readStat('fr')).toEqual([2])
 })
+
+test('an English meaning that an older version guessed is cleared, and its word stays', async ({
+  app,
+}) => {
+  // Versions up to 1.7.1 guessed the meaning of a word missed in English, and saved the word with
+  // the sentence in its own language. A word missed in its own language keeps the English sentence.
+  await app.page.addInitScript(() => {
+    const opened = indexedDB.open('language-practice-db', 1)
+    opened.addEventListener('upgradeneeded', () => {
+      const db = opened.result
+      db.createObjectStore('accounts', { keyPath: 'id' })
+      for (const name of ['sessions', 'skippedWords']) {
+        db.createObjectStore(name, { keyPath: 'id' }).createIndex('by-account', 'accountId')
+      }
+      const nowMs = Date.now()
+      const preferences = { strictAccents: false, showWordSlots: true }
+      const account = { id: 'older', displayName: '', preferences, createdAtMs: nowMs }
+      const word = { accountId: 'older', language: 'fr', skipCount: 1, updatedAtMs: nowMs }
+      opened.transaction?.objectStore('accounts').put({ ...account, updatedAtMs: nowMs })
+      const words = opened.transaction?.objectStore('skippedWords')
+      words?.put({
+        ...word,
+        id: 'older:fr:veux',
+        word: 'veux',
+        gloss: 'Do',
+        sourceSentence: 'Tu veux ?',
+      })
+      words?.put({
+        ...word,
+        id: 'older:fr:chat',
+        word: 'chat',
+        gloss: 'cat',
+        sourceSentence: 'A cat.',
+      })
+    })
+    opened.addEventListener('success', () => opened.result.close())
+  })
+  await app.pickLevel('A0')
+  await app.open('/profile')
+  const [guessed, linked] = ['veux', 'chat'].map((word) =>
+    app.action('open-skipped-word', word),
+  )
+
+  await expect(guessed).toBeVisible()
+  await expect(guessed.locator(app.view('gloss'))).toHaveCount(0)
+  await expect(linked.locator(app.view('gloss'))).toBeVisible()
+})

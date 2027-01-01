@@ -45,7 +45,7 @@ const items = computed(() => uniqBy(props.words, (item) => `${item.language}:${i
         @click="emit('picked', item)"
       >
         <bdi :lang="item.language">{{ item.word }}</bdi>
-        <span v-if="item.gloss" class="font-normal text-(--ink-secondary)">{{
+        <span v-if="item.gloss" data-view="gloss" class="font-normal text-(--ink-secondary)">{{
           item.gloss
         }}</span>
       </DictionaryWordChip>

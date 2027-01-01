@@ -15,8 +15,12 @@ interface LocalDbOptions<TSchema extends DBSchema> {
   name: string
   /** Schema version. Raise it to run `upgrade` again. */
   version: number
-  /** Creates or changes the stores when the browser has an older version. */
-  upgrade: (db: IDBPDatabase<TSchema>, oldVersion: number) => void
+  /** Creates or changes the stores, and the records in them, when the browser has an older version. */
+  upgrade: (
+    db: IDBPDatabase<TSchema>,
+    oldVersion: number,
+    transaction: IDBPTransaction<TSchema, StoreNames<TSchema>[], 'versionchange'>,
+  ) => void
 }
 
 interface IndexQuery<
@@ -118,7 +122,8 @@ export class LocalDb<TSchema extends DBSchema> {
 
   private async open(): Promise<IDBPDatabase<TSchema>> {
     this.connection ??= openDB<TSchema>(this.options.name, this.options.version, {
-      upgrade: this.options.upgrade,
+      upgrade: (db, oldVersion, _newVersion, transaction) =>
+        this.options.upgrade(db, oldVersion, transaction),
     })
     try {
       return await this.connection

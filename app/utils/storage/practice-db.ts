@@ -1,5 +1,5 @@
 import { isEqual } from 'es-toolkit'
-import type { DBSchema } from 'idb'
+import type { DBSchema, IDBPObjectStore, StoreNames } from 'idb'
 
 import { LocalDb } from '~/utils/storage/local-db'
 import type { WriteTransaction } from '~/utils/storage/local-db'
@@ -20,17 +20,50 @@ interface PracticeSchema extends DBSchema {
 
 const RECORD_STORES: ('sessions' | 'skippedWords')[] = ['sessions', 'skippedWords']
 
+/**
+ * Versions up to 1.7.1 guessed the word that a missed English word translates, so the English meaning
+ * saved with it may be wrong. Those words are the ones saved with their own sentence, because a missed
+ * word of the practiced language keeps the English sentence. The word stays, and a new miss brings back
+ * the meaning that its story links.
+ */
+async function clearGuessedGlosses(
+  store: IDBPObjectStore<
+    PracticeSchema,
+    StoreNames<PracticeSchema>[],
+    'skippedWords',
+    'versionchange'
+  >,
+) {
+  let cursor = await store.openCursor()
+  while (cursor) {
+    const entry = cursor.value
+    const sentenceWords = entry.sourceSentence
+      .toLocaleLowerCase(entry.language)
+      .split(/[^\p{L}'’-]+/u)
+    if (entry.gloss && sentenceWords.includes(entry.word.toLocaleLowerCase(entry.language))) {
+      // One millisecond later keeps the order of the list, and wins over the copy on another device.
+      await cursor.update({ ...entry, gloss: '', updatedAtMs: entry.updatedAtMs + 1 })
+    }
+    cursor = await cursor.continue()
+  }
+}
+
 /** The database with everything the app saves in this browser. */
 class PracticeDb extends LocalDb<PracticeSchema> {
   constructor() {
     super({
       name: 'language-practice-db',
-      version: 1,
-      upgrade(db) {
-        db.createObjectStore('accounts', { keyPath: 'id' })
-        for (const name of RECORD_STORES) {
-          const store = db.createObjectStore(name, { keyPath: 'id' })
-          store.createIndex('by-account', 'accountId')
+      version: 2,
+      upgrade(db, oldVersion, transaction) {
+        if (oldVersion < 1) {
+          db.createObjectStore('accounts', { keyPath: 'id' })
+          for (const name of RECORD_STORES) {
+            const store = db.createObjectStore(name, { keyPath: 'id' })
+            store.createIndex('by-account', 'accountId')
+          }
+        }
+        if (oldVersion < 2) {
+          void clearGuessedGlosses(transaction.objectStore('skippedWords'))
         }
       },
     })
