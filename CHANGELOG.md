@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.8.0 (1 Jan 2027)
+
+[compare changes](https://github.com/astraldev/lantice/compare/4b799c4...4b0012a)
+
+### Features
+
+- **sounds:** Play the sentence sounds at half volume, up from 12% ([4b0012a](https://github.com/astraldev/lantice/commit/4b0012a))
+
+### Fixes
+
+- **dictionary:** List a letter's words in two columns again ([69455be](https://github.com/astraldev/lantice/commit/69455be))
+  - The dictionary page shows its words as two columns of plain rows, as before 1.7.0. Words still open in place everywhere else.
+
 ## 1.7.2 (1 Jan 2027)
 
 [compare changes](https://github.com/astraldev/lantice/compare/1f332cc...576b28b)
