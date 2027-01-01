@@ -9,9 +9,10 @@
       `sessions` store in IndexedDB, with `updatedAtMs`, read through `usePracticeHistoryStore`.
       No screen lists it yet.
 - [ ] Link the English words of the other stories too. French, Spanish and Arabic stories name the word
-      each English word translates (`scripts/word-links.ts`), and every other word is looked up in the
-      dictionary. German, Japanese, Norwegian and Russian are not in word-graph yet, and it finds only
-      19% of the words in Arabic, because `ال` and `و` are joined to the word.
+      each English word translates (`scripts/word-links.ts`). Since 1.7.2 an English word with no link
+      is not paired, listed or saved, because the dictionary could only guess. German, Japanese,
+      Norwegian and Russian are not in word-graph yet, and it finds only 19% of the words in Arabic,
+      because `ال` and `و` are joined to the word.
 - [ ] Refresh downloaded stories when a new version of the stories ships. The service worker serves
       `/corpus/` stale-while-revalidate from the same cache that offline stories are saved in, so
       the first open of a story after an update uses the old copy, and only the next open gets the
@@ -29,6 +30,11 @@
       limits. They hold 775 and 600 words today. They explain how things work, repeat reassurances
       such as "None of this is sent to our server", and copy the credits from the README. Check the
       rest of the app's copy for the same habit of explaining and reassuring in place of stating.
+- [ ] Delete the waiting-words queue: `useWaitingWords`, the `waiting-words` store, its call in `app.vue`,
+      its line in `discardUnsaved` and its row in the `architecture` skill. Since 1.7.2 a missed English
+      word is matched by its story's link alone, so nothing waits for the dictionary, and the `try` in
+      `saveWaitingWords` can no longer fail. Save the words still waiting in a browser once, then remove
+      the `waiting-words` key.
 
 ## Stories
 

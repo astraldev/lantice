@@ -36,7 +36,7 @@ const sentences = computed(() => {
 })
 
 function openWord(word: Omit<TextWord, 'gloss'>) {
-  void wordPanel.open(word, props.story)
+  wordPanel.open(word, props.story)
 }
 
 // Also drops a lookup that is still running, so its answer opens nothing on the next page.

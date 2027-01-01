@@ -4,7 +4,6 @@ import { computed, onMounted, useTemplateRef } from 'vue'
 import type { PlayableStory } from '#shared/types/corpus'
 import { useAnimatedHeight } from '~/composables/page/useAnimatedHeight'
 import { useConfetti } from '~/composables/page/useConfetti'
-import { useBrowserData } from '~/composables/useBrowserData'
 import { storyPaths } from '~/practice/routes/story-paths'
 import { usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useTypingStore } from '~/practice/stores/typing'
@@ -58,17 +57,10 @@ const sharePath = computed(() =>
 )
 const shareMeta = computed(() => `I translated this ${props.levelLabel} story`)
 
-const { data: wordsToPractice } = useBrowserData(
-  () => `practice-words:${props.story.id}`,
-  async () => {
-    const found = await Promise.all(
-      typing.core.wordsToPractice.map((item) =>
-        meanings.findPracticeWord(item, props.story).catch(() => undefined),
-      ),
-    )
-    return found.filter((item) => item !== undefined)
-  },
-  { default: () => [] },
+const wordsToPractice = computed(() =>
+  typing.core.wordsToPractice.flatMap(
+    (item) => meanings.findPracticeWord(item, props.story) ?? [],
+  ),
 )
 
 useAnimatedHeight(useTemplateRef('wordFrame'))

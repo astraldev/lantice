@@ -36,7 +36,7 @@ export function createWordRecorderExtension(): PracticeExtension {
       waitingWords.add({ word, text, reason: outcome })
       return
     }
-    const practiceWord = await meanings.findPracticeWord(word, text)
+    const practiceWord = meanings.findPracticeWord(word, text)
     if (practiceWord) {
       await wordsStore.addMiss(practiceWord, outcome)
     }

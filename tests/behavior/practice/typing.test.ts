@@ -144,27 +144,31 @@ test('a problem with a sentence can be reported from the typing screen', async (
   await expect(app.action('type-word')).toBeFocused()
 })
 
-// German stories do not name the translation of each word, so these words need the dictionary.
-test('a finished English word opens the word whose meaning names it', async ({ app }) => {
+// German stories name no translations yet, so a word that a meaning names would only be a guess.
+test('a tapped English word with no link opens itself, even when a meaning names a word', async ({
+  app,
+}) => {
   const [item] = await app.listStories('de', 'A1')
   const story = item && (await app.readStory(item))
-  const [english = ''] = story?.sentences[0]?.sourceText.match(/[\w']+/) ?? []
-  const translated = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
+  const sourceText = story?.sentences[0]?.sourceText ?? ''
+  const english = sourceText.match(/[\p{L}'’]+/gu)?.slice(0, 3) ?? []
   await app.page.route('**/api/dictionary/**', (route) => {
     const word = new URL(route.request().url()).searchParams.get('word') ?? ''
-    const definition = word === translated ? english : 'something else'
+    const definitions = [sourceText]
     return route.fulfill({
-      json: [{ word, partOfSpeech: 'noun', definitions: [definition], sourceUrl: '' }],
+      json: [{ word, partOfSpeech: 'noun', definitions, sourceUrl: '' }],
     })
   })
   await app.open(`/practice/de/a1?story=${item?.id}&to=en`)
   await expect(app.action('type-word')).toBeFocused()
+  await app.skipWords(english.length)
 
-  await app.typeWords([english])
-  await app.words('completed').first().click()
-
-  await expect(app.view('word-panel')).toHaveAttribute('data-value', translated)
-  await expect(app.view('reference')).toContainText(english)
+  for (const [position, word] of english.entries()) {
+    await app.words('skipped').nth(position).click()
+    await expect(app.view('word-panel')).toHaveAttribute('data-value', word)
+    await expect(app.view('reference')).toHaveCount(0)
+    await app.page.keyboard.press('Escape')
+  }
 })
 
 test('a tapped English word opens while the dictionary is down', async ({ app }) => {
@@ -179,25 +183,4 @@ test('a tapped English word opens while the dictionary is down', async ({ app })
 
   await expect(app.view('word-panel')).toBeVisible()
   await expect(app.action('retry-meaning')).toBeVisible()
-})
-
-test('a meaning that arrives after the story was left opens nothing', async ({ app }) => {
-  const left = Promise.withResolvers<void>()
-  await app.page.route('**/api/dictionary/**', async (route) => {
-    await left.promise
-    await route.fulfill({ json: [] })
-  })
-  const [item] = await app.listStories('de', 'A1')
-  const story = item && (await app.readStory(item))
-  await app.open(`/practice/de/a1?story=${item?.id}&to=en`)
-  await app.typeWords([story?.sentences[0]?.sourceText.match(/[\w']+/)?.[0] ?? ''])
-  await app.words('completed').first().click()
-
-  await app.action('pause').click()
-  await app.action('leave-paused-story').click()
-  await expect(app.action('choose-direction')).toBeVisible()
-  left.resolve()
-  await app.page.waitForLoadState('networkidle')
-
-  await expect(app.view('word-panel')).toHaveCount(0)
 })

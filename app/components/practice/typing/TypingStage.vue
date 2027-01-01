@@ -68,7 +68,7 @@ function insertAccent(char: string) {
 }
 
 function openWord(word: Pick<TextWord, 'key' | 'word'>) {
-  void wordPanel.open({ ...word, sentenceIndex: typing.core.sentenceIndex }, props.text)
+  wordPanel.open({ ...word, sentenceIndex: typing.core.sentenceIndex }, props.text)
 }
 
 function focusWords() {

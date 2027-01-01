@@ -1,3 +1,5 @@
+import { ENGLISH } from '#shared/data/languages'
+import { findLanguageRules } from '#shared/utils/tokenizer/language-rules'
 import type { App } from '#tests/support/browser/app.ts'
 import { expect, test } from '#tests/support/browser/behavior-test.ts'
 import { listAllWords, listWords } from '#tests/support/browser/story-words.ts'
@@ -97,60 +99,66 @@ test('skipped and mostly shown words come back as gaps in story sentences', asyn
 })
 
 /**
- * Open a story to type in English, with a dictionary that can be turned off. It is German, because
- * German stories do not name the translation of each word, so every word needs the dictionary.
+ * Open a French story to type in English. Its first English word has a link to the word it translates,
+ * and its second has none, though it is a word that could be practiced. The dictionary defines every
+ * French word with the whole English sentence, so a guess would name a word for both.
  */
-async function openEnglishStory(app: App) {
-  const [item] = await app.listStories('de', 'A1')
-  const story = item && (await app.readStory(item))
-  const [first = '', second = ''] = story?.sentences[0]?.sourceText.match(/[\w']+/g) ?? []
-  const translated = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
-  const dictionary = { isAvailable: true, brokenWord: '', firstWord: first }
-  await app.page.route('**/api/dictionary/**', (route) => {
-    const word = new URL(route.request().url()).searchParams.get('word') ?? ''
-    if (!dictionary.isAvailable || word === dictionary.brokenWord) {
-      return route.fulfill({ status: 502 })
+async function openHalfLinkedStory(app: App) {
+  const stopWords = findLanguageRules(ENGLISH.code).stopWords
+  for (const item of await app.listStories('fr', 'A1')) {
+    const story = await app.readStory(item)
+    const [sentence] = story.sentences
+    const [, unlinked = ''] = sentence?.sourceText.match(/[\p{L}'’]+/gu) ?? []
+    const [link] = sentence?.sourceExt?.[0]?.translates ?? []
+    if (
+      !link ||
+      sentence?.sourceExt?.[1]?.translates ||
+      stopWords.has(unlinked.toLowerCase())
+    ) {
+      continue
     }
-    const definition = word === translated ? `${first} ${second}` : 'something else'
-    return route.fulfill({
-      json: [{ word, partOfSpeech: 'noun', definitions: [definition], sourceUrl: '' }],
+    await app.page.route('**/api/dictionary/**', (route) => {
+      const word = new URL(route.request().url()).searchParams.get('word') ?? ''
+      const definitions = [sentence.sourceText]
+      return route.fulfill({
+        json: [{ word, partOfSpeech: 'noun', definitions, sourceUrl: '' }],
+      })
     })
-  })
-  await app.open(`/practice/de/a1?story=${item?.id}&to=en`)
-  await expect(app.action('type-word')).toBeFocused()
-  return dictionary
+    await app.open(`/practice/fr/a1?story=${item.id}&to=en`)
+    await expect(app.action('type-word')).toBeFocused()
+    return { linkedWord: link.words }
+  }
+  throw new Error(
+    'No French A1 story starts with a linked English word and then an unlinked one',
+  )
 }
+
+test('a word missed in English saves the word its link names, and one with no link saves nothing', async ({
+  app,
+}) => {
+  const { linkedWord } = await openHalfLinkedStory(app)
+  await app.skipWords(2)
+  await expect(app.words('skipped')).toHaveCount(2)
+  // A new page could close before the word is saved, so this goes by link.
+  await app.action('leave-story').click()
+  await app.action('open-page', '/profile').first().click()
+
+  await expect(app.action('open-skipped-word', linkedWord)).toBeVisible()
+  await expect(app.action('open-skipped-word')).toHaveCount(1)
+})
 
 test('a word missed in English without a connection is saved once there is one', async ({
   app,
   context,
 }) => {
-  const dictionary = await openEnglishStory(app)
-  dictionary.isAvailable = false
+  const { linkedWord } = await openHalfLinkedStory(app)
   await context.setOffline(true)
   await app.skipWords(1)
   await expect(app.words('skipped')).toHaveCount(1)
-  dictionary.isAvailable = true
   await context.setOffline(false)
   await app.open('/profile')
 
-  await expect(app.action('open-skipped-word')).toHaveCount(1)
-})
-
-test('a word missed in English while the dictionary is down is saved later', async ({
-  app,
-}) => {
-  const dictionary = await openEnglishStory(app)
-  dictionary.isAvailable = false
-  await app.skipWords(1)
-  await expect(app.words('skipped')).toHaveCount(1)
-  // A new page forgets what was not saved, so the word has to wait in the browser.
-  await app.open('/settings')
-
-  dictionary.isAvailable = true
-  await app.open('/profile')
-
-  await expect(app.action('open-skipped-word')).toHaveCount(1)
+  await expect(app.action('open-skipped-word', linkedWord)).toBeVisible()
 })
 
 test('a tapped English word opens the word it translates while the dictionary is down', async ({
@@ -170,19 +178,4 @@ test('a tapped English word opens the word it translates while the dictionary is
   await app.words('skipped').nth(Number(position)).click()
 
   await expect(app.view('word-panel', ext?.translates?.[0]?.words)).toBeVisible()
-})
-
-test('a missed word that can never be looked up does not hold up the next one', async ({
-  app,
-}) => {
-  const dictionary = await openEnglishStory(app)
-  dictionary.brokenWord = dictionary.firstWord
-  await app.skipWords(2)
-  await expect(app.words('skipped')).toHaveCount(2)
-
-  // Each visit tries the waiting words until one fails.
-  await expect(async () => {
-    await app.open('/profile')
-    await expect(app.action('open-skipped-word')).toHaveCount(1)
-  }).toPass()
 })

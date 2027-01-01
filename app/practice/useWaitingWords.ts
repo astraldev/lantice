@@ -18,7 +18,7 @@ export function useWaitingWords() {
       const missed = waitingWords.items[0]
       let practiceWord: PracticeWord | undefined
       try {
-        practiceWord = await meanings.findPracticeWord(missed.word, missed.text)
+        practiceWord = meanings.findPracticeWord(missed.word, missed.text)
       } catch {
         // The failed word goes last, so the next run starts with another one.
         waitingWords.items.push(...waitingWords.items.splice(0, 1))
