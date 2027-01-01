@@ -9,6 +9,8 @@ import { ENGLISH } from '#shared/data/languages.ts'
 import type { Story, TargetWordToken } from '#shared/types/corpus.ts'
 import { SentenceTokenizer } from '#shared/utils/tokenizer/sentence-tokenizer.ts'
 
+import { loadStories } from './corpus/output/load-corpus.ts'
+
 const POINTS_FOLDER = resolve(import.meta.dirname, 'corpus/points')
 const CORPUS_FOLDER = resolve(import.meta.dirname, '../public/corpus')
 /** Words shown on each side of an alternative. */
@@ -61,14 +63,6 @@ async function loadPointFiles(): Promise<PointFile[]> {
       language: basename(name, '.jsonl'),
       lines: parseLines<PointLine>(await readFile(join(POINTS_FOLDER, name), 'utf8')),
     })),
-  )
-}
-
-async function loadStories(): Promise<Story[]> {
-  const names = (await readdir(CORPUS_FOLDER, { recursive: true })).toSorted()
-  const paths = names.filter((name) => /^\w+\/\w+\/(?!index\.json).+\.json$/.test(name))
-  return Promise.all(
-    paths.map(async (path) => JSON.parse(await readFile(join(CORPUS_FOLDER, path), 'utf8'))),
   )
 }
 
@@ -203,7 +197,7 @@ const next = defineCommand({
     strike: { type: 'string', description: 'Such as "fr12.0 wrong article", or "none".' },
   },
   async run({ args }) {
-    const batches = buildBatches(await loadStories(), await loadPointFiles())
+    const batches = buildBatches(await loadStories(CORPUS_FOLDER), await loadPointFiles())
     let position = (await loadNotes(args.notes)).length
     const current = batches[position]
     if (current && args.strike !== undefined) {

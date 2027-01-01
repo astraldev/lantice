@@ -5,8 +5,12 @@ description: How to add extra data to the words of a story, such as other wordin
 
 # Token extensions
 
-A token extension is extra data on one word of a story. `alternatives` is the only one so far: other
-wording that counts as correct from that word on. The `alternative-answers` skill covers its data.
+A token extension is extra data on one word of a story. There are two:
+
+- `alternatives` is other wording that counts as correct from that word on. The `alternative-answers`
+  skill covers its data.
+- `translates` is the word of the translated sentence that an English word translates. The build adds it
+  from `scripts/corpus/links`. To correct a wrong one, pin a line with `translates` in `en.jsonl`.
 
 ## Add an extension
 

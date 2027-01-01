@@ -28,6 +28,13 @@ line, so that each English sentence has one sentence of its own.
 - **A poem** goes in `scripts/corpus/poems/<id>.json` with its English lines, and in `poetryDb` in
   the manifest, spelled as [PoetryDB](https://poetrydb.org) has it. Add it once every language has it.
 
+## Link the English words
+
+`node scripts/word-links.ts` reads `public/corpus` and asks a [word-graph](https://github.com/astraldev/word-graph)
+checkout next to this folder which words translate each other. It writes `scripts/corpus/links`, and the next
+build puts the links in the stories. Run it after adding stories, then build again. A language that word-graph
+does not have gets no links, and the app looks its words up in the dictionary.
+
 ## Leave a story out
 
 Add its id to `poorTranslations` in the manifest, and delete its lines from every file in

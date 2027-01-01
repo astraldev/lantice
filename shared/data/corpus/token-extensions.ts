@@ -35,6 +35,13 @@ export const TOKEN_EXTENSIONS = {
       return undefined
     },
   }),
+  /** The word of the translated sentence that an English word translates. */
+  translates: defineExtension({
+    entry: v.strictObject({
+      /** The word as the translated sentence writes it. */
+      words,
+    }),
+  }),
 }
 
 /** Whether `name` is registered in `TOKEN_EXTENSIONS`. */

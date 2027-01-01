@@ -21,6 +21,7 @@ browser. The stories also work without a connection.
 | Poems          | [PoetryDB][poetrydb]              | CC BY 4.0                 |
 | Word meanings  | [Wiktionary][wiktionary]          | CC BY-SA 4.0              |
 | Word lookups   | [Free Dictionary API][dictionary] | CC BY-SA 4.0              |
+| Word links     | [word-graph][word-graph]          | [Several][word-licenses]  |
 | Illustrations  | [Open Doodles][doodles]           | CC0 1.0                   |
 | Icons and logo | [Lucide][lucide]                  | ISC                       |
 | Font           | [Geom][geom]                      | SIL OFL 1.1               |
@@ -64,6 +65,8 @@ visual design, so give anything you publish from this code its own.
 
 [commits]: https://www.conventionalcommits.org
 [dictionary]: https://freedictionaryapi.com
+[word-graph]: https://github.com/astraldev/word-graph
+[word-licenses]: https://github.com/astraldev/word-graph/blob/main/data/LICENSE.md
 [doodles]: https://www.opendoodles.com
 [geom]: https://fonts.google.com/specimen/Geom
 [lucide]: https://github.com/lucide-icons/lucide

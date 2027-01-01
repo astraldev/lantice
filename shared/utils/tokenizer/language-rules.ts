@@ -26,6 +26,10 @@ const RULES: Partial<Record<string, LanguageRules>> = {
       ),
     ),
   },
+  en: {
+    hasSpaces: true,
+    stopWords: new Set('a an the of to in at and'.split(' ')),
+  },
   es: {
     hasSpaces: true,
     stopWords: new Set('el la los las un una de del al y en'.split(' ')),

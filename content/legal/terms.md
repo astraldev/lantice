@@ -34,6 +34,7 @@ Much of what you see here was made by other people, and their work keeps the lic
 - **Icons** are provided by [Lucide](https://github.com/lucide-icons/lucide) under the [ISC License](https://github.com/lucide-icons/lucide/blob/main/LICENSE).
 - **The logo** is adapted from Lucide's book icon, under the same license.
 - **Dictionary meanings** come from [Wiktionary](https://en.wiktionary.org) through the [Free Dictionary API](https://freedictionaryapi.com), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Links between English words and their translations** come from [word-graph](https://github.com/astraldev/word-graph), which builds on [WikDict](https://www.wikdict.com), [Open Multilingual Wordnet](https://github.com/omwn/omw-data), [PanLex](https://panlex.org), [UniMorph](https://unimorph.github.io) and the [Lemmatization lists](https://github.com/michmech/lemmatization-lists). Its [list of sources](https://github.com/astraldev/word-graph/blob/main/data/LICENSE.md) names their authors and licenses.
 - **The font** is [Geom](https://fonts.google.com/specimen/Geom), under the [SIL Open Font License 1.1](https://openfontlicense.org).
 
 ## Disclaimer and liability

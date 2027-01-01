@@ -15,6 +15,7 @@ import { writeCorpus } from './corpus/output/write-corpus.ts'
 import { GlobalStorybooks } from './corpus/sources/global-storybooks/global-storybooks.ts'
 import { MeloLingua } from './corpus/sources/melo-lingua.ts'
 import { PoetryDb } from './corpus/sources/poetry-db.ts'
+import { LinkedWords } from './corpus/stories/linked-words.ts'
 import { SentenceSplitter } from './corpus/stories/sentence-splitter.ts'
 import { TokenPoints } from './corpus/stories/token-points.ts'
 
@@ -57,6 +58,17 @@ async function addPoints(stories: Story[]): Promise<Story[]> {
   return result
 }
 
+/** Add the translation of each English word, for the languages that have a file of links. */
+async function addLinks(stories: Story[]): Promise<Story[]> {
+  const folder = resolve(import.meta.dirname, 'corpus/links')
+  let result = stories
+  for (const name of (await readdir(folder)).toSorted()) {
+    const json = await readFile(join(folder, name), 'utf8')
+    result = LinkedWords.parse(json, basename(name, '.json')).applyTo(result)
+  }
+  return result
+}
+
 /**
  * Compute the average number of words per sentence. Lists are sorted by it, easiest story
  * first.
@@ -82,7 +94,7 @@ const main = defineCommand({
     const split = leaveOut(loaded, settings.poorTranslations)
       .toSorted((a, b) => measureSentence(a) - measureSentence(b) || a.id.localeCompare(b.id))
       .map((story) => splitter.split(story))
-    const stories = await addPoints(split)
+    const stories = await addLinks(await addPoints(split))
 
     await writeCorpus({
       out: resolve(args.out),

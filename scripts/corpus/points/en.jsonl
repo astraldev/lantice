@@ -4184,3 +4184,29 @@
 {"story":"ar-poem-infant-joy","sentence":1,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
 {"story":"ar-book-0041-my-family","sentence":6,"token":0,"text":"I am","ext":{"alternatives":[{"words":"I'm"}]}}
 {"story":"ar-book-0041-my-family","sentence":7,"token":1,"text":"I will","ext":{"alternatives":[{"words":"I'll"}]}}
+{"text":"thee","ext":{"alternatives":[{"words":"you"}]}}
+{"text":"thou","ext":{"alternatives":[{"words":"you"}]}}
+{"story":"ar-poem-infant-joy","sentence":2,"token":1,"text":"shall","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"ar-poem-infant-joy","sentence":3,"token":1,"text":"happy am","ext":{"alternatives":[{"words":"am happy"}]}}
+{"story":"ar-poem-infant-joy","sentence":9,"token":1,"text":"dost smile","ext":{"alternatives":[{"words":"smile"}]}}
+{"story":"de-poem-infant-joy","sentence":2,"token":1,"text":"shall","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"de-poem-infant-joy","sentence":3,"token":1,"text":"happy am","ext":{"alternatives":[{"words":"am happy"}]}}
+{"story":"de-poem-infant-joy","sentence":9,"token":1,"text":"dost smile","ext":{"alternatives":[{"words":"smile"}]}}
+{"story":"es-poem-infant-joy","sentence":2,"token":1,"text":"shall","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"es-poem-infant-joy","sentence":3,"token":1,"text":"happy am","ext":{"alternatives":[{"words":"am happy"}]}}
+{"story":"es-poem-infant-joy","sentence":9,"token":1,"text":"dost smile","ext":{"alternatives":[{"words":"smile"}]}}
+{"story":"fr-gasp-0087-i-like-to-read","sentence":4,"token":5,"text":"busy","ext":{"alternatives":[{"words":"occupied"}]}}
+{"story":"fr-gasp-0087-i-like-to-read","sentence":6,"token":5,"text":"busy","ext":{"alternatives":[{"words":"occupied"}]}}
+{"story":"fr-poem-infant-joy","sentence":2,"token":1,"text":"shall","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"fr-poem-infant-joy","sentence":3,"token":1,"text":"happy am","ext":{"alternatives":[{"words":"am happy"}]}}
+{"story":"fr-poem-infant-joy","sentence":9,"token":1,"text":"dost smile","ext":{"alternatives":[{"words":"smile"}]}}
+{"story":"fr-une-rencontre-au-cafe","sentence":5,"token":8,"text":"flies by","ext":{"alternatives":[{"words":"passes quickly"}]}}
+{"story":"ja-poem-infant-joy","sentence":2,"token":1,"text":"shall","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"ja-poem-infant-joy","sentence":3,"token":1,"text":"happy am","ext":{"alternatives":[{"words":"am happy"}]}}
+{"story":"ja-poem-infant-joy","sentence":9,"token":1,"text":"dost smile","ext":{"alternatives":[{"words":"smile"}]}}
+{"story":"no-poem-infant-joy","sentence":2,"token":1,"text":"shall","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"no-poem-infant-joy","sentence":3,"token":1,"text":"happy am","ext":{"alternatives":[{"words":"am happy"}]}}
+{"story":"no-poem-infant-joy","sentence":9,"token":1,"text":"dost smile","ext":{"alternatives":[{"words":"smile"}]}}
+{"story":"ru-poem-infant-joy","sentence":2,"token":1,"text":"shall","ext":{"alternatives":[{"words":"will"}]}}
+{"story":"ru-poem-infant-joy","sentence":3,"token":1,"text":"happy am","ext":{"alternatives":[{"words":"am happy"}]}}
+{"story":"ru-poem-infant-joy","sentence":9,"token":1,"text":"dost smile","ext":{"alternatives":[{"words":"smile"}]}}

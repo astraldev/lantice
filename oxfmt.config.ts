@@ -17,6 +17,7 @@ export default defineConfig({
   },
   ignorePatterns: [
     'public/corpus',
+    'scripts/corpus/links',
     '.claude/skills/code-writing',
     '.claude/skills/writing',
     'skills-lock.json',
