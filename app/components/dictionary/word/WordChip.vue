@@ -7,7 +7,6 @@ const chipVariants = cva('border font-medium', {
     state: {
       completed: 'border-transparent bg-(--correct-soft) text-(--correct)',
       skipped: 'border-transparent bg-(--skipped-soft) text-(--skipped)',
-      selected: 'border-transparent bg-(--accent-soft) text-(--accent)',
       given: 'border-transparent text-(--ink-secondary)',
       active: 'border-(--border-strong) bg-(--surface-subtle)',
       pending: 'border-(--border-subtle)',
@@ -20,15 +19,8 @@ const chipVariants = cva('border font-medium', {
   },
 })
 
-/** A `given` word was filled in, and `selected` and `plain` have nothing to do with typing. */
-export type WordChipState =
-  | 'completed'
-  | 'skipped'
-  | 'given'
-  | 'active'
-  | 'pending'
-  | 'selected'
-  | 'plain'
+/** A `given` word was filled in, and `plain` has nothing to do with typing. */
+export type WordChipState = 'completed' | 'skipped' | 'given' | 'active' | 'pending' | 'plain'
 
 export interface WordChipProps {
   /** What is known about the word, which sets the colors. */

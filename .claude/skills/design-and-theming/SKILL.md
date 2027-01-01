@@ -95,8 +95,10 @@ line under the logo.
 - A warning says what stays the same and what changes. Its buttons answer that: go on, or undo.
 - A toast is for news from the app that needs an answer, such as a new version. It never shows
   during a story, never acts by itself, and can be closed.
-- A word that opens its meaning is a `DictionaryWordChip`, in a list, a sentence or while typing. It opens
-  where the person is, and never leads to the dictionary page.
+- A word that opens its meaning is a `DictionaryWordChip`, in a list of words the person met, a
+  sentence or while typing. It opens where the person is, and never leads to the dictionary page.
+- The dictionary page's own word list is an index, not chips: two columns of plain rows, so a
+  letter's words can be scanned top to bottom. A change to the chip leaves it alone.
 - A lasting state, such as being offline, is a quiet icon and word in the header. On phones only
   the icon shows, and the word stays for screen readers.
 - Something a browser may not support is a row in Settings that shows only where it works.

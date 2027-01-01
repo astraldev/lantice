@@ -34,7 +34,7 @@ const tileVariants = cva('text-xl compact:px-2.5 compact:text-lg', {
 })
 
 /** A `given` word is already filled in, because the sentence asks for other words. */
-export type WordTileState = Exclude<WordChipState, 'selected' | 'plain'>
+export type WordTileState = Exclude<WordChipState, 'plain'>
 
 export interface WordTileProps {
   /** Word to show. */
