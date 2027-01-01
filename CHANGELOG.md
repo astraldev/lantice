@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.2 (1 Jan 2027)
+
+[compare changes](https://github.com/astraldev/lantice/compare/1f332cc...576b28b)
+
+### Fixes
+
+- **practice:** Pair an English word only with the word its story links ([e7d4bdb](https://github.com/astraldev/lantice/commit/e7d4bdb))
+  - An English word with no link is left out of the words to practice, and opens itself when tapped.
+- **profile:** Clear the English meanings that older versions guessed ([576b28b](https://github.com/astraldev/lantice/commit/576b28b))
+
 ## 1.7.1 (1 Jan 2027)
 
 [compare changes](https://github.com/astraldev/lantice/compare/da8b451...17a76d2)
