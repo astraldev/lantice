@@ -100,6 +100,12 @@ usePageSeo({
             label="Effects"
             description="Play animations as you type, and confetti when you finish"
           />
+          <UiSwitch
+            data-action="switch-sounds"
+            v-model="settings.hasSounds"
+            label="Sounds"
+            description="Play a bell when you finish a sentence"
+          />
         </ProfilePreferenceList>
         <ProfileSettingsOfflineRow />
         <ProfileSettingsInstallRow />

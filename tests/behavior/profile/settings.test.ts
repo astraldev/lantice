@@ -1,6 +1,6 @@
 import { DEMO_PHRASES } from '#shared/data/demo-phrases'
 import { expect, test } from '#tests/support/browser/behavior-test.ts'
-import { listAllWords } from '#tests/support/browser/story-words.ts'
+import { listAllWords, listWords } from '#tests/support/browser/story-words.ts'
 
 test('hiding word lengths removes them from stories', async ({ app }) => {
   await app.startStory('fr', 'A0')
@@ -158,6 +158,37 @@ test('turning the timer off takes the clock out of stories', async ({ app }) => 
   await app.startStory('fr', 'A0')
 
   await expect(app.view('timer')).toHaveCount(0)
+})
+
+test('a typed sentence ends with a sound, and none plays once sounds are off', async ({
+  app,
+}) => {
+  // Counts what the browser plays. The app has no other sound.
+  await app.page.addInitScript(() => {
+    const { start } = AudioBufferSourceNode.prototype
+    AudioBufferSourceNode.prototype.start = function (...args) {
+      const { dataset } = document.documentElement
+      dataset.playedSounds = String(Number(dataset.playedSounds ?? 0) + 1)
+      start.apply(this, args)
+    }
+  })
+  const page = app.page.locator('html')
+  const loaded = app.page.waitForResponse('**/sounds/*.mp3')
+  const story = await app.startStory('fr', 'A0')
+  await loaded
+
+  await app.typeWords(listWords(story, 0))
+  await expect(page).toHaveAttribute('data-played-sounds', '1')
+  await app.skipWords(listWords(story, 1).length)
+  await app.typeWords(listWords(story, 2))
+  await expect(page).toHaveAttribute('data-played-sounds', '2')
+
+  await app.open('/settings')
+  await app.action('switch-sounds').click()
+  const quietStory = await app.startStory('fr', 'A0', 1)
+  await app.typeWords(listWords(quietStory, 0))
+  await expect(app.view('sentence-position')).toContainText('2 /')
+  await expect(page).not.toHaveAttribute('data-played-sounds')
 })
 
 test('offline stories say that they are not ready without the service worker', async ({

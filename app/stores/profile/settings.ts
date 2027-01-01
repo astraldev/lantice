@@ -43,7 +43,7 @@ interface PracticeChoice {
 
 /**
  * Everything the person can set. The typing preferences are saved in the account, which syncs.
- * The course, the practice choice and the effects are saved on this device only.
+ * The course, the practice choice, the effects and the sounds are saved on this device only.
  */
 export const useSettingsStore = defineStore('settings', () => {
   const accountStore = useAccountStore()
@@ -82,6 +82,8 @@ export const useSettingsStore = defineStore('settings', () => {
 
   /** Animations and confetti. A script in `nuxt.config.ts` reads this key before the first paint. */
   const hasEffects = useLocalStorage(EFFECTS_KEY, true, { initOnMounted: true })
+  /** A bell when a sentence is finished. */
+  const hasSounds = useLocalStorage('sounds', true, { initOnMounted: true })
   const systemMotion = usePreferredReducedMotion()
   /** True when animations are off, in the app or in the system settings. */
   const isMotionReduced = computed(() => !hasEffects.value || systemMotion.value === 'reduce')
@@ -106,6 +108,7 @@ export const useSettingsStore = defineStore('settings', () => {
     language,
     isCourseReady: skipHydrate(isCourseReady),
     hasEffects: skipHydrate(hasEffects),
+    hasSounds: skipHydrate(hasSounds),
     isMotionReduced,
     showWordSlots: bindPreference('showWordSlots'),
     strictAccents: bindPreference('strictAccents'),

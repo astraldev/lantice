@@ -167,7 +167,7 @@ export default defineNuxtConfig({
     client: { installPrompt: true, periodicSyncForUpdates: secondsInHour },
     buildSW: {
       swSrc: '~/service-worker.ts',
-      globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+      globPatterns: ['**/*.{js,css,html,svg,png,woff2,mp3}'],
       globIgnores: ['404.html', '_og/**', 'icons/**'],
     },
     manifest: {

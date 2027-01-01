@@ -5,6 +5,7 @@ import { computed, onMounted, onUnmounted, useTemplateRef, watch } from 'vue'
 import { ENGLISH } from '#shared/data/languages'
 import type { PlayableText } from '#shared/types/corpus'
 import type { TextWord } from '#shared/types/word'
+import { useCompletionSound } from '~/composables/page/useCompletionSound'
 import { useConfetti } from '~/composables/page/useConfetti'
 import { useBehaviorStore } from '~/practice/stores/session/behavior'
 import { useSessionStore } from '~/practice/stores/session/session'
@@ -37,6 +38,7 @@ const { praisedSentence } = storeToRefs(useBehaviorStore())
 
 const canvasRef = useTemplateRef('canvas')
 const { celebrate } = useConfetti(() => canvasRef.value?.findActiveTile())
+const { playCompletion } = useCompletionSound()
 
 // Undefined for English, which is not in the list of languages to practice.
 const typedLanguage = computed(() => findSupportedLanguage(props.text.typed.language))
@@ -84,6 +86,7 @@ watch(
   (sentence) => {
     if (sentence) {
       void celebrate({ particleCount: 6, spread: 70, startVelocity: 9, ticks: 70 })
+      playCompletion().catch(() => {})
     }
   },
   { flush: 'sync' },
