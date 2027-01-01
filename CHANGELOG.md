@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.1 (1 Jan 2027)
+
+[compare changes](https://github.com/astraldev/lantice/compare/da8b451...17a76d2)
+
+The first version to go live with the changes of 1.7.0, which a test stopped.
+
+### Tests
+
+- **practice:** Look up English words in a German story ([17a76d2](https://github.com/astraldev/lantice/commit/17a76d2))
+
 ## 1.7.0 (1 Jan 2027)
 
 [compare changes](https://github.com/astraldev/lantice/compare/7561b18...c05e50d)
