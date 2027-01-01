@@ -35,6 +35,10 @@
       word is matched by its story's link alone, so nothing waits for the dictionary, and the `try` in
       `saveWaitingWords` can no longer fail. Save the words still waiting in a browser once, then remove
       the `waiting-words` key.
+- [ ] Tell apart the words that 1.7.2 cleared. Its database upgrade clears the English meaning of each
+      saved word that appears in its own saved sentence, which marks a word missed in English. A word of
+      the practiced language spelled like an English word of its sentence, such as French "a", loses its
+      meaning too. A new miss brings it back, but saving the direction with each word would avoid this.
 
 ## Stories
 
