@@ -39,6 +39,12 @@
       saved word that appears in its own saved sentence, which marks a word missed in English. A word of
       the practiced language spelled like an English word of its sentence, such as French "a", loses its
       meaning too. A new miss brings it back, but saving the direction with each word would avoid this.
+- [ ] Keep each sentence's origin from load to the end. `index` is documented as the place in the story,
+      but keys and lookups read it as the place in the round, so three places renumber it by hand:
+      `custom.vue`, the end of `buildWordRound` and `add` in the typing store. That erases which story
+      and sentence it was. Give each sentence `{ storyId, index }` that nothing rewrites, and take the
+      place in the round from the typing core alone. Then the flag works in custom and word rounds, and
+      missed and waiting words keep their story sentence instead of matching by text.
 
 ## Stories
 
@@ -115,3 +121,11 @@ gets a design walked through before it is built, with tests written first.
 ## Other
 
 - [ ] Write a code-writing guide for scripts.
+- [ ] Add a rule to the code-writing skill, in `code.md` under "Types the compiler can check": A field
+      that means two things is right for only one of them. `toy.position` is the toy's place in the
+      catalogue, and the basket reuses it as the place in the basket, so every list that holds toys
+      renumbers it, and a review opens for the wrong toy when one list forgets. **What does each field
+      mean, and does every reader and writer take it the same way?** A field keeps the meaning its type
+      gives it for the life of the value. A second meaning gets its own field, or is worked out where
+      it lives, such as a position from the list itself. Code that copies a value into a new list never
+      rewrites the fields that say where it came from.
