@@ -72,6 +72,6 @@ useHead(() => ({
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>
-  <DictionaryWordDialog />
+  <DictionaryWordPanel />
   <SiteLoadingScreen />
 </template>

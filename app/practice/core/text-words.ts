@@ -1,3 +1,5 @@
+import { range } from 'es-toolkit'
+
 import type { AlignedSentence } from '#shared/types/corpus'
 import type { TextWord, WordOutcome } from '#shared/types/word'
 import { formatWordKey, readSourceKey } from '#shared/utils/word-key'
@@ -32,12 +34,16 @@ export function listTextWords(
 
 /**
  * Judge whether the person knows the word they typed. Undefined after a little help. Half of the
- * letters is a lot of help, and so are the first three, which mostly give away a longer word.
+ * letters is a lot of help, and so are the first three, which mostly give away a longer word. A word
+ * that was shown in full counts as skipped.
  */
 export function judgeTyping(options: TypingOptions): WordOutcome | undefined {
   const { typed, shownPositions } = options
   if (shownPositions.length === 0) {
     return 'typed'
+  }
+  if (range(typed.length).every((position) => shownPositions.includes(position))) {
+    return 'skipped'
   }
   const isHalfShown = shownPositions.length * 2 >= typed.length
   const isStartShown = [0, 1, 2].every((position) => shownPositions.includes(position))

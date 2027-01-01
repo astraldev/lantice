@@ -81,6 +81,16 @@ describe('a typed word', () => {
     expect(typing.core.wordsToPractice).toEqual([])
   })
 
+  it('counts as skipped when all of its letters were shown', () => {
+    const { typing, known, type } = openText([SUMMER, YES])
+    typing.peek()
+    typing.peek()
+    type(' ')
+
+    expect(known).toEqual([])
+    expect(typing.core.skippedWords.map((item) => item.word)).toEqual(['Un'])
+  })
+
   it('still counts as shown when the shown letter was deleted and typed', () => {
     const { typing, known, type } = openText([SUMMER])
     typing.peek()

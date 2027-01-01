@@ -4,6 +4,7 @@ import { computed, onMounted, onUnmounted, useTemplateRef, watch } from 'vue'
 
 import { ENGLISH } from '#shared/data/languages'
 import type { PlayableText } from '#shared/types/corpus'
+import type { TextWord } from '#shared/types/word'
 import { useConfetti } from '~/composables/page/useConfetti'
 import { useBehaviorStore } from '~/practice/stores/session/behavior'
 import { useSessionStore } from '~/practice/stores/session/session'
@@ -64,8 +65,8 @@ function insertAccent(char: string) {
   canvasRef.value?.focusInput()
 }
 
-function openWord(word: string) {
-  void wordPanel.open({ word, sentenceIndex: typing.core.sentenceIndex }, props.text)
+function openWord(word: Pick<TextWord, 'key' | 'word'>) {
+  void wordPanel.open({ ...word, sentenceIndex: typing.core.sentenceIndex }, props.text)
 }
 
 function focusWords() {

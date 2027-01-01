@@ -315,7 +315,7 @@ export class TypingCore {
 
   /** Leave the active word, which is complete or was skipped. */
   private advance(): TypingStep {
-    const { route, weakKeys, typedKeys } = this.state
+    const { route, skippedKeys, weakKeys, typedKeys } = this.state
     const completed = this.reading?.completed
     const outcome =
       completed && this.activeToken && !this.isRevealed
@@ -325,6 +325,7 @@ export class TypingCore {
           })
         : undefined
     const step = this.moveOn({
+      skippedKeys: outcome === 'skipped' ? [...skippedKeys, this.activeKey] : skippedKeys,
       weakKeys: outcome === 'weak' ? [...weakKeys, this.activeKey] : weakKeys,
       typedKeys: outcome === 'typed' ? [...typedKeys, this.activeKey] : typedKeys,
       route: completed?.alternative

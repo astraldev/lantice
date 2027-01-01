@@ -2,10 +2,11 @@ import { useMemoize } from '@vueuse/core'
 import { defineStore } from 'pinia'
 
 import { ENGLISH } from '#shared/data/languages'
-import type { PlayableText, TargetWordToken } from '#shared/types/corpus'
+import type { PlayableSentence, PlayableText, TargetWordToken } from '#shared/types/corpus'
 import type { DictionaryEntry } from '#shared/types/dictionary'
 import type { PracticeWord, TextWord } from '#shared/types/word'
 import { findLanguageRules } from '#shared/utils/tokenizer/language-rules'
+import { readWordIndex } from '#shared/utils/word-key'
 
 function splitWords(text: string): string[] {
   return text.toLocaleLowerCase(ENGLISH.code).split(/[^\p{L}'’-]+/u)
@@ -30,6 +31,19 @@ function findNamedWord(
   )
 }
 
+function isStopWord(word: string, language: string): boolean {
+  return findLanguageRules(language).stopWords.has(word.toLocaleLowerCase(language))
+}
+
+/** Find the word that the story file names as the translation of an English word. */
+function findLinkedToken(
+  wordKey: string,
+  sentence: PlayableSentence,
+): TargetWordToken | undefined {
+  const [link] = sentence.tokens[readWordIndex(wordKey)]?.ext?.translates ?? []
+  return sentence.practiceTokens.find((token) => token.text === link?.words)
+}
+
 /** Looks up what words mean, and which word of a sentence an English word translates. */
 export const useMeaningsStore = defineStore('meanings', () => {
   /** Requests each word once per visit, and no numbers. A failed request can be repeated. */
@@ -52,14 +66,19 @@ export const useMeaningsStore = defineStore('meanings', () => {
    * could have named it.
    */
   async function findPracticedToken(
-    english: Pick<TextWord, 'word' | 'sentenceIndex'>,
+    english: Omit<TextWord, 'gloss'>,
     text: PlayableText,
   ): Promise<TargetWordToken | undefined> {
     const { language } = text
-    const { stopWords } = findLanguageRules(language)
-    const tokens = (text.sentences[english.sentenceIndex]?.practiceTokens ?? []).filter(
-      (token) => !stopWords.has(token.text.toLocaleLowerCase(language)),
-    )
+    const sentence = text.sentences[english.sentenceIndex]
+    if (!sentence || isStopWord(english.word, ENGLISH.code)) {
+      return undefined
+    }
+    const linked = findLinkedToken(english.key, sentence)
+    if (linked) {
+      return linked
+    }
+    const tokens = sentence.practiceTokens.filter((token) => !isStopWord(token.text, language))
     const lookups = await Promise.allSettled([
       fetchMeanings(english.word, ENGLISH.code),
       ...tokens.map((token) => fetchMeanings(token.text, language)),

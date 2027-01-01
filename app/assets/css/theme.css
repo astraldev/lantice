@@ -52,6 +52,9 @@
   --correct: light-dark(oklch(44% 0.12 145), oklch(79% 0.12 148));
   --correct-soft: light-dark(oklch(94% 0.05 145), oklch(27% 0.035 150));
   --error: light-dark(oklch(49% 0.19 25), oklch(73% 0.13 25));
+  /* Skipped words. The fill is gray in the dark theme, where a tint looks brown. */
+  --skipped: light-dark(oklch(45% 0.095 80), oklch(86% 0.13 92));
+  --skipped-soft: light-dark(oklch(94% 0.085 95), var(--gray-5));
 
   /*
    * Colors of the drawings. The light theme draws dark outlines.
@@ -99,6 +102,8 @@
     --accent-fill-hover: Highlight;
     --accent-ink: HighlightText;
     --correct-soft: Canvas;
+    --skipped: CanvasText;
+    --skipped-soft: Canvas;
     --error: LinkText;
     --art-ink: CanvasText;
     --art-skin: Canvas;

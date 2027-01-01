@@ -3,6 +3,7 @@ import { useMediaQuery, useResizeObserver } from '@vueuse/core'
 import { computed, nextTick, shallowRef, useId, useTemplateRef, watch } from 'vue'
 
 import type { TextDirection } from '#shared/types/corpus'
+import type { TextWord } from '#shared/types/word'
 import { formatWordKey } from '#shared/utils/word-key'
 import type { WordTileState } from '~/components/practice/typing/canvas/WordTile.vue'
 import type { TypingStore } from '~/practice/stores/typing'
@@ -36,7 +37,7 @@ const emit = defineEmits<{
   peeked: []
   paused: []
   /** A finished word was tapped. */
-  picked: [word: string]
+  picked: [word: Pick<TextWord, 'key' | 'word'>]
 }>()
 
 const props = withDefaults(defineProps<TypingCanvasProps>(), {
@@ -109,6 +110,7 @@ const tiles = computed(() => {
     // tile still slides.
     return {
       key: `${key}:${state}`,
+      wordKey: key,
       'data-layout-id': `${sentenceKey.value}:${token.key}`,
       token: shown,
       state,
@@ -270,11 +272,11 @@ defineExpose({ focusInput, findActiveTile, shownSentenceIndex, isLeaving })
           See previous
         </button>
         <PracticeTypingCanvasWordTile
-          v-for="{ key, ...tile } in view.tiles"
+          v-for="{ key, wordKey, ...tile } in view.tiles"
           :key="key"
           v-bind="tile"
           :show-word-slots="showWordSlots"
-          @picked="emit('picked', $event)"
+          @picked="emit('picked', { key: wordKey, word: $event })"
         />
         <span
           v-if="view.wordsLeft > 0"

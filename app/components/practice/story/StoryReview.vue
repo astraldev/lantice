@@ -1,8 +1,10 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onUnmounted } from 'vue'
 
 import type { PlayableStory } from '#shared/types/corpus'
+import type { TextWord } from '#shared/types/word'
 import { formatWordKey, readSourceKey } from '#shared/utils/word-key'
+import { useWordPanelStore } from '~/stores/dictionary/word-panel'
 
 export interface StoryReviewProps {
   /** Finished story. */
@@ -13,21 +15,32 @@ export interface StoryReviewProps {
 
 const props = defineProps<StoryReviewProps>()
 
+const wordPanel = useWordPanelStore()
+
 const sentences = computed(() => {
   const skipped = new Set(props.skippedKeys.map(readSourceKey))
   return props.story.sentences.map((sentence) => ({
     index: sentence.index,
     sourceText: sentence.sourceText,
     words: sentence.tokens.map((token) => {
-      const isSkipped = skipped.has(formatWordKey(sentence.index, token.index))
+      const key = formatWordKey(sentence.index, token.index)
       return {
-        index: token.index,
+        key,
+        word: token.text,
+        sentenceIndex: sentence.index,
         text: `${token.leadingPunct ?? ''}${token.text}${token.trailingPunct ?? ''}`,
-        tag: isSkipped ? 'mark' : 'span',
+        isSkipped: skipped.has(key),
       }
     }),
   }))
 })
+
+function openWord(word: Omit<TextWord, 'gloss'>) {
+  void wordPanel.open(word, props.story)
+}
+
+// Also drops a lookup that is still running, so its answer opens nothing on the next page.
+onUnmounted(wordPanel.close)
 </script>
 
 <template>
@@ -35,13 +48,19 @@ const sentences = computed(() => {
     <h3 class="text-2xl font-semibold tracking-tight">Your story</h3>
     <ol class="flex max-w-[65ch] flex-col gap-8">
       <li v-for="sentence in sentences" :key="sentence.index" class="flex flex-col gap-2">
-        <p
-          class="text-lg leading-relaxed [&_mark]:rounded-md [&_mark]:bg-(--accent-soft) [&_mark]:px-1 [&_mark]:text-(--accent)"
-          :lang="story.typed.language"
-          :dir="story.typed.dir"
-        >
-          <template v-for="word in sentence.words" :key="word.index">
-            <component :is="word.tag">{{ word.text }}</component>
+        <p class="text-lg leading-relaxed" :lang="story.typed.language" :dir="story.typed.dir">
+          <template v-for="word in sentence.words" :key="word.key">
+            <DictionaryWordChip
+              v-if="word.isSkipped"
+              data-action="open-review-word"
+              :data-value="word.word"
+              state="skipped"
+              layout="inline"
+              is-pressable
+              @click="openWord(word)"
+              >{{ word.text }}</DictionaryWordChip
+            >
+            <template v-else>{{ word.text }}</template>
             {{ ' ' }}
           </template>
         </p>

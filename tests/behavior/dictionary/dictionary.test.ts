@@ -38,10 +38,10 @@ test('on a phone a word opens its meaning in a dialog that steps to the next wor
     .evaluateAll((buttons) => buttons.map((button) => button.getAttribute('data-value')))
   const next = words[words.indexOf('chat') + 1]
   await app.action('pick-word', 'chat').click()
-  await expect(app.view('word-entry')).toContainText('meaning of chat')
+  await expect(app.view('word-panel')).toContainText('meaning of chat')
   await app.action('next-word').click()
 
-  await expect(app.view('word-entry')).toContainText(`meaning of ${next}`)
+  await expect(app.view('word-panel')).toContainText(`meaning of ${next}`)
 })
 
 test('search finds accented words without accents, and looks up words no story uses', async ({

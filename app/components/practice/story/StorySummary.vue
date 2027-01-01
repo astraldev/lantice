@@ -10,6 +10,7 @@ import { usePracticeHistoryStore } from '~/practice/stores/records/practice-hist
 import { useTypingStore } from '~/practice/stores/typing'
 import { useTypingStats } from '~/practice/useTypingStats'
 import { useMeaningsStore } from '~/stores/dictionary/meanings'
+import { useWordPanelStore } from '~/stores/dictionary/word-panel'
 import { useSettingsStore } from '~/stores/profile/settings'
 import { formatProgressKey } from '~/utils/storage/profile/record-keys'
 
@@ -30,6 +31,7 @@ const props = defineProps<StorySummaryProps>()
 
 const historyStore = usePracticeHistoryStore()
 const meanings = useMeaningsStore()
+const wordPanel = useWordPanelStore()
 const typing = useTypingStore('session')
 const settings = useSettingsStore()
 
@@ -144,7 +146,7 @@ onMounted(() => {
         <div ref="wordFrame">
           <div v-if="wordsToPractice.length > 0" class="flex flex-col gap-6 pb-16 sm:pb-24">
             <h3 class="text-2xl font-semibold tracking-tight">Words to practice</h3>
-            <DictionaryWordChipList :words="wordsToPractice" />
+            <DictionaryWordChipList :words="wordsToPractice" @picked="wordPanel.show" />
           </div>
         </div>
       </div>

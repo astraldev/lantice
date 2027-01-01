@@ -13,7 +13,8 @@ and motion rules in [`code-writing/references/writer/motion.md`](../code-writing
 
 - Every color is a role in `app/assets/css/theme.css`, used as `text-(--ink-secondary)`. Tailwind's
   own colors are switched off, so `bg-blue-500` does nothing.
-- One accent, set by `--accent-hue`. Green (`--correct`) means correct or finished. No blue,
+- One accent, set by `--accent-hue`. Green (`--correct`) means correct or finished.
+  Yellow (`--skipped`) means a word that was skipped or needed help. No blue,
   teal, purple or pink.
 - Dark mode is neutral charcoal with a slight cool tint and off-white text. No brown or red
   tint on dark surfaces, and no pure white.
@@ -90,6 +91,8 @@ line under the logo.
 - A warning says what stays the same and what changes. Its buttons answer that: go on, or undo.
 - A toast is for news from the app that needs an answer, such as a new version. It never shows
   during a story, never acts by itself, and can be closed.
+- A word that opens its meaning is a `DictionaryWordChip`, in a list, a sentence or while typing. It opens
+  where the person is, and never leads to the dictionary page.
 - A lasting state, such as being offline, is a quiet icon and word in the header. On phones only
   the icon shows, and the word stays for screen readers.
 - Something a browser may not support is a row in Settings that shows only where it works.

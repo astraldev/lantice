@@ -43,6 +43,7 @@ test('a recent story opens the same story', async ({ app }) => {
 })
 
 test('a long list of skipped words opens in full on request', async ({ app }) => {
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ json: [] }))
   await app.startStory('fr', 'A1', -1)
   await app.skipWords(WORD_PREVIEW_COUNT * 2)
   await app.open('/profile')
@@ -55,6 +56,10 @@ test('a long list of skipped words opens in full on request', async ({ app }) =>
   const word = (await list.last().getAttribute('data-value')) ?? ''
   await app.action('search-word-list').fill(word)
   await expect(list.first()).toHaveAttribute('data-value', word)
+  await list.first().click()
+  await expect(app.view('word-panel', word)).toBeVisible()
+  await app.action('back-to-words').click()
+  await expect(app.action('search-word-list')).toHaveValue(word)
   await app.action('close-dialog').click()
   await expect(app.action('open-skipped-word')).toHaveCount(WORD_PREVIEW_COUNT)
 })

@@ -3,6 +3,7 @@ import { cva } from 'class-variance-authority'
 import { computed } from 'vue'
 
 import type { TargetWordToken } from '#shared/types/corpus'
+import type { WordChipState } from '~/components/dictionary/word/WordChip.vue'
 
 /** Room for a word of up to `maxLength` letters, kept from the start so typing moves nothing. */
 const WORD_SIZES = [
@@ -18,25 +19,22 @@ const slotVariants = cva('h-0.5 min-w-1.5 flex-1 translate-y-2.5 self-center rou
     active: { true: 'bg-(--accent)', false: 'bg-(--border-strong)' },
   },
 })
-const tileVariants = cva(
-  'word-box border text-xl font-medium compact:px-2.5 compact:text-lg',
-  {
-    variants: {
-      state: {
-        completed: 'animate-appear border-transparent bg-(--correct-soft) text-(--correct)',
-        skipped: 'animate-appear border-transparent bg-(--accent-soft) text-(--accent)',
-        given: 'border-transparent px-1 text-(--ink-secondary) compact:px-0.5',
-        active:
-          'border-(--border-strong) bg-(--surface-subtle) in-[.is-leaving]:border-transparent in-[.is-leaving]:bg-(--correct-soft) in-[.is-leaving]:text-(--correct)',
-        pending: 'border-(--border-subtle)',
-      },
-      typo: { true: 'animate-typo-shake bg-(--accent-soft)', false: '' },
+const tileVariants = cva('text-xl compact:px-2.5 compact:text-lg', {
+  variants: {
+    state: {
+      completed: 'animate-appear',
+      skipped: 'animate-appear',
+      given: 'px-1 compact:px-0.5',
+      active:
+        'in-[.is-leaving]:border-transparent in-[.is-leaving]:bg-(--correct-soft) in-[.is-leaving]:text-(--correct)',
+      pending: '',
     },
+    typo: { true: 'animate-typo-shake bg-(--accent-soft)', false: '' },
   },
-)
+})
 
 /** A `given` word is already filled in, because the sentence asks for other words. */
-export type WordTileState = 'completed' | 'skipped' | 'given' | 'active' | 'pending'
+export type WordTileState = Exclude<WordChipState, 'selected' | 'plain'>
 
 export interface WordTileProps {
   /** Word to show. */
@@ -74,7 +72,6 @@ const isActive = computed(() => props.state === 'active')
 const isDone = computed(() => props.state === 'completed' || props.state === 'skipped')
 const isRead = computed(() => isDone.value || props.state === 'given')
 
-const tag = computed(() => (isDone.value ? 'button' : 'span'))
 const tileClass = computed(() => tileVariants({ state: props.state, typo: props.hasTypo }))
 
 const shownText = computed(() =>
@@ -107,9 +104,10 @@ function handlePick() {
 </script>
 
 <template>
-  <component
-    :is="tag"
+  <DictionaryWordChip
     data-view="word"
+    :state="state"
+    :is-pressable="isDone"
     :data-state="state"
     :class="tileClass"
     :data-active="isActive || undefined"
@@ -136,5 +134,5 @@ function handlePick() {
     <span v-if="trailingPunct" class="whitespace-pre">{{ trailingPunct }}</span>
     <span v-if="state === 'skipped'" class="sr-only">(skipped)</span>
     <UiKeyHint v-if="showsSpaceHint" name="Space" lang="en" class="ml-2" />
-  </component>
+  </DictionaryWordChip>
 </template>

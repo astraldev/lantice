@@ -1,60 +1,54 @@
 <script setup lang="ts">
 import { uniqBy } from 'es-toolkit'
-import { stringify } from 'es-toolkit/query-string'
 import { computed } from 'vue'
 
 import type { PracticeWord } from '#shared/types/word'
+import type { WordChipState } from '~/components/dictionary/word/WordChip.vue'
 
-/** Looks and tag of each kind of word. */
-const KINDS = {
-  missed: {
-    chip: 'bg-(--accent-soft) hover:border-(--accent)',
-    word: 'text-(--accent)',
-    action: 'open-skipped-word',
-  },
-  known: {
-    chip: 'bg-(--surface-subtle) hover:border-(--border-strong)',
-    word: '',
-    action: 'open-known-word',
-  },
+/** Look and tag of each kind of word. */
+const KINDS: Record<'missed' | 'known', { state: WordChipState; action: string }> = {
+  missed: { state: 'skipped', action: 'open-skipped-word' },
+  known: { state: 'plain', action: 'open-known-word' },
 }
+
+export type ChipWord = Pick<PracticeWord, 'word' | 'language'> &
+  Partial<Pick<PracticeWord, 'gloss'>>
 
 export interface WordChipListProps {
-  /** Words to show. Each opens its meaning. */
-  words: (Pick<PracticeWord, 'word' | 'language'> & Partial<Pick<PracticeWord, 'gloss'>>)[]
+  /** Words to show. */
+  words: ChipWord[]
   /** Whether the person missed the words or knows them. @default 'missed' */
-  kind?: 'missed' | 'known'
+  kind?: keyof typeof KINDS
 }
+
+const emit = defineEmits<{
+  picked: [word: ChipWord]
+}>()
 
 const props = withDefaults(defineProps<WordChipListProps>(), {
   kind: 'missed',
 })
 
 const look = computed(() => KINDS[props.kind])
-
-const items = computed(() => {
-  const keyed = props.words.map((item) => ({
-    ...item,
-    key: `${item.language}:${item.word}`,
-    path: `/dictionary${stringify({ lang: item.language, word: item.word })}`,
-  }))
-  return uniqBy(keyed, (item) => item.key)
-})
+const items = computed(() => uniqBy(props.words, (item) => `${item.language}:${item.word}`))
 </script>
 
 <template>
   <ul class="flex flex-wrap gap-2">
-    <li v-for="item in items" :key="item.key">
-      <NuxtLink
+    <li v-for="item in items" :key="`${item.language}:${item.word}`">
+      <DictionaryWordChip
         :data-action="look.action"
         :data-value="item.word"
-        :to="item.path"
-        class="flex min-h-11 press items-center gap-2 rounded-2xl border border-transparent px-3 transition"
-        :class="look.chip"
+        :state="look.state"
+        is-pressable
+        class="press gap-2 transition hover:border-current"
+        @click="emit('picked', item)"
       >
-        <bdi class="font-medium" :class="look.word" :lang="item.language">{{ item.word }}</bdi>
-        <span v-if="item.gloss" class="text-(--ink-secondary)">{{ item.gloss }}</span>
-      </NuxtLink>
+        <bdi :lang="item.language">{{ item.word }}</bdi>
+        <span v-if="item.gloss" class="font-normal text-(--ink-secondary)">{{
+          item.gloss
+        }}</span>
+      </DictionaryWordChip>
     </li>
   </ul>
 </template>

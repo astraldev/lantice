@@ -10,12 +10,14 @@ import { calculateAccuracyPercent } from '~/practice/core/measures'
 import { useContinuePractice } from '~/practice/routes/useContinuePractice'
 import { hasPlace, usePracticeHistoryStore } from '~/practice/stores/records/practice-history'
 import { useWordsStore } from '~/practice/stores/records/words'
+import { useWordPanelStore } from '~/stores/dictionary/word-panel'
 import { useSettingsStore } from '~/stores/profile/settings'
 import { findSupportedLanguage, LANGUAGE_OPTIONS } from '~/utils/languages'
 
 const settings = useSettingsStore()
 const historyStore = usePracticeHistoryStore()
 const wordsStore = useWordsStore()
+const wordPanel = useWordPanelStore()
 const continuePractice = useContinuePractice()
 
 const { sessions, finishedKeys } = storeToRefs(historyStore)
@@ -207,7 +209,7 @@ usePageSeo({
             No {{ settings.language.name }} words to practice.
           </p>
           <template v-else>
-            <DictionaryWordChipList :words="previewWords" />
+            <DictionaryWordChipList :words="previewWords" @picked="wordPanel.show" />
             <ProfileWordListDialog
               v-if="listedWords.length > previewWords.length"
               :title="`${settings.language.name} words to practice`"

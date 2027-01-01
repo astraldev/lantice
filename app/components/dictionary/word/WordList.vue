@@ -1,15 +1,7 @@
 <script setup lang="ts">
-import { cva } from 'class-variance-authority'
 import { computed } from 'vue'
 
-const wordVariants = cva('min-h-11 w-full rounded-xl px-3 text-start transition', {
-  variants: {
-    selected: {
-      true: 'bg-(--accent-soft) text-(--accent)',
-      false: 'hover:bg-(--surface-subtle) active:bg-(--surface-subtle)',
-    },
-  },
-})
+import type { WordChipState } from '~/components/dictionary/word/WordChip.vue'
 
 export interface WordListProps {
   /** Words in alphabetical order. */
@@ -27,24 +19,26 @@ const props = defineProps<WordListProps>()
 const items = computed(() =>
   props.words.map((word) => {
     const isSelected = word === props.selected
-    return { word, isSelected, buttonClass: wordVariants({ selected: isSelected }) }
+    const state: WordChipState = isSelected ? 'selected' : 'plain'
+    return { word, isSelected, state }
   }),
 )
 </script>
 
 <template>
-  <ul aria-label="Words" class="-mx-3 grid animate-appear grid-cols-2">
+  <ul aria-label="Words" class="flex animate-appear flex-wrap gap-2">
     <li v-for="item in items" :key="item.word">
-      <button
+      <DictionaryWordChip
         data-action="pick-word"
         :data-value="item.word"
-        type="button"
         :aria-pressed="item.isSelected"
-        :class="item.buttonClass"
+        :state="item.state"
+        is-pressable
+        class="press transition hover:border-current"
         @click="emit('picked', item.word)"
       >
         {{ item.word }}
-      </button>
+      </DictionaryWordChip>
     </li>
   </ul>
 </template>

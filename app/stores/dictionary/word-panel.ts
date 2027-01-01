@@ -19,10 +19,10 @@ export const useWordPanelStore = defineStore('word-panel', () => {
 
   const shownWord = shallowRef<ShownWord | null>(null)
   const isOpen = computed(() => shownWord.value !== null)
-  let lastTapped: Pick<TextWord, 'word' | 'sentenceIndex'> | undefined
+  let lastTapped: Omit<TextWord, 'gloss'> | undefined
 
   /** Show a tapped word. For an English word, show the word it translates if one is found. */
-  async function open(tapped: Pick<TextWord, 'word' | 'sentenceIndex'>, text: PlayableText) {
+  async function open(tapped: Omit<TextWord, 'gloss'>, text: PlayableText) {
     lastTapped = tapped
     const { word } = tapped
     const isEnglish = text.typed.language !== text.language
@@ -38,10 +38,17 @@ export const useWordPanelStore = defineStore('word-panel', () => {
       : { word, language: text.typed.language }
   }
 
+  /** Show a word as it is. */
+  function show(shown: Pick<ShownWord, 'word' | 'language'>) {
+    const { word, language } = shown
+    lastTapped = undefined
+    shownWord.value = { word, language }
+  }
+
   function close() {
     lastTapped = undefined
     shownWord.value = null
   }
 
-  return { shownWord, isOpen, open, close }
+  return { shownWord, isOpen, open, show, close }
 })

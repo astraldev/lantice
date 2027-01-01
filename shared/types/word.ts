@@ -10,7 +10,7 @@ export interface TextWord {
   gloss: string
 }
 
-/** How a word was finished. A `weak` word was mostly shown, as `judgeTyping` decides. */
+/** How a word was finished. A `weak` word was mostly shown, and one shown in full is `skipped`. */
 export type WordOutcome = 'typed' | 'weak' | 'skipped'
 
 /** A word to practice, in the language being practiced. */

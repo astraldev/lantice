@@ -1,38 +1,48 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import type { WordExample } from '#shared/types/corpus'
 
-import { useWordPanelStore } from '~/stores/dictionary/word-panel'
+export interface WordDialogProps {
+  /** Word to explain. */
+  word: string
+  /** ISO 639-1 language code of the word. */
+  language: string
+  /** The English word that was tapped, when `word` is its translation. @default '' */
+  reference?: string
+  /** Sentences from the stories that use the word. @default [] */
+  examples?: WordExample[]
+}
 
-const wordPanel = useWordPanelStore()
+const isOpen = defineModel<boolean>('open', { required: true })
 
-const isOpen = computed({
-  get: () => wordPanel.isOpen,
-  set: wordPanel.close,
+withDefaults(defineProps<WordDialogProps>(), {
+  reference: '',
+  examples: () => [],
 })
-const lookup = computed(() => wordPanel.shownWord ?? { word: '', language: '' })
 </script>
 
 <template>
   <UiDialog
     v-model:open="isOpen"
-    :title="lookup.word"
+    :title="word"
     description="Dictionary entry"
     hides-description
     content-class="max-sm:mb-4"
   >
     <p
-      v-if="lookup.reference"
+      v-if="reference"
       data-view="reference"
       class="-mt-3 text-sm text-(--ink-secondary) italic"
     >
       From
-      <bdi class="font-semibold text-(--accent)" lang="en">{{ lookup.reference }}</bdi>
+      <bdi class="font-semibold text-(--accent)" lang="en">{{ reference }}</bdi>
     </p>
-    <DictionaryDefinition
+    <DictionaryEntry
       data-view="word-panel"
-      :data-value="lookup.word"
-      :word="lookup.word"
-      :language="lookup.language"
+      :data-value="word"
+      :word="word"
+      :language="language"
+      :examples="examples"
     />
+    <slot />
   </UiDialog>
 </template>

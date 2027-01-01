@@ -2,7 +2,7 @@ import type { App } from '#tests/support/browser/app.ts'
 import { expect, test } from '#tests/support/browser/behavior-test.ts'
 import { listAllWords, listWords } from '#tests/support/browser/story-words.ts'
 
-test('a skipped word lowers accuracy and is kept in the profile with its meaning', async ({
+test('a skipped word lowers accuracy, and opens its meaning in the story and in the profile', async ({
   app,
 }) => {
   await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ json: [] }))
@@ -16,9 +16,12 @@ test('a skipped word lowers accuracy and is kept in the profile with its meaning
   await expect(app.view('story-summary')).toBeVisible()
   const [accuracy] = await app.readStat('accuracy')
   expect(accuracy).toBeLessThan(100)
+  await app.action('open-review-word', skipped).click()
+  await expect(app.view('word-panel', skipped)).toBeVisible()
   await app.open('/profile')
   await app.action('open-skipped-word', skipped).click()
-  await expect(app.view('meaning')).toContainText(new RegExp(skipped, 'i'))
+  await expect(app.view('word-panel', skipped)).toBeVisible()
+  await expect(app.page).toHaveURL(/\/profile$/)
 })
 
 /** Positions of the first word of a story, each time it comes back. */
@@ -93,24 +96,27 @@ test('skipped and mostly shown words come back as gaps in story sentences', asyn
   await expect(app.action('open-skipped-word')).toHaveCount(0)
 })
 
-/** Open a story to type in English, with a dictionary that can be turned off. */
+/**
+ * Open a story to type in English, with a dictionary that can be turned off. It is German, because
+ * German stories do not name the translation of each word, so every word needs the dictionary.
+ */
 async function openEnglishStory(app: App) {
-  const [item] = await app.listStories('fr', 'A1')
+  const [item] = await app.listStories('de', 'A1')
   const story = item && (await app.readStory(item))
   const [first = '', second = ''] = story?.sentences[0]?.sourceText.match(/[\w']+/g) ?? []
-  const french = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
+  const translated = story?.sentences[0]?.tokens.at(-1)?.text ?? ''
   const dictionary = { isAvailable: true, brokenWord: '', firstWord: first }
   await app.page.route('**/api/dictionary/**', (route) => {
     const word = new URL(route.request().url()).searchParams.get('word') ?? ''
     if (!dictionary.isAvailable || word === dictionary.brokenWord) {
       return route.fulfill({ status: 502 })
     }
-    const definition = word === french ? `${first} ${second}` : 'something else'
+    const definition = word === translated ? `${first} ${second}` : 'something else'
     return route.fulfill({
       json: [{ word, partOfSpeech: 'noun', definitions: [definition], sourceUrl: '' }],
     })
   })
-  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
+  await app.open(`/practice/de/a1?story=${item?.id}&to=en`)
   await expect(app.action('type-word')).toBeFocused()
   return dictionary
 }
@@ -145,6 +151,25 @@ test('a word missed in English while the dictionary is down is saved later', asy
   await app.open('/profile')
 
   await expect(app.action('open-skipped-word')).toHaveCount(1)
+})
+
+test('a tapped English word opens the word it translates while the dictionary is down', async ({
+  app,
+}) => {
+  await app.page.route('**/api/dictionary/**', (route) => route.fulfill({ status: 502 }))
+  const [item] = await app.listStories('fr', 'A1')
+  const story = item && (await app.readStory(item))
+  const [position, ext] =
+    Object.entries(story?.sentences[0]?.sourceExt ?? {}).find(
+      ([, value]) => value.translates,
+    ) ?? []
+  await app.open(`/practice/fr/a1?story=${item?.id}&to=en`)
+  await expect(app.action('type-word')).toBeFocused()
+  await app.skipWords(Number(position) + 1)
+
+  await app.words('skipped').nth(Number(position)).click()
+
+  await expect(app.view('word-panel', ext?.translates?.[0]?.words)).toBeVisible()
 })
 
 test('a missed word that can never be looked up does not hold up the next one', async ({

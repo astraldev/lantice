@@ -1,18 +1,21 @@
 <script setup lang="ts">
-import type { TextDirection, WordExample } from '#shared/types/corpus'
+import { computed } from 'vue'
+
+import type { WordExample } from '#shared/types/corpus'
+import { findSupportedLanguage } from '~/utils/languages'
 
 export interface EntryProps {
   /** Word to explain. */
   word: string
   /** ISO 639-1 language code of the word. */
   language: string
-  /** Reading direction of the word's language. */
-  dir: TextDirection
   /** Sentences from the stories that use the word. */
   examples: WordExample[]
 }
 
-defineProps<EntryProps>()
+const props = defineProps<EntryProps>()
+
+const dir = computed(() => findSupportedLanguage(props.language)?.dir)
 </script>
 
 <template>

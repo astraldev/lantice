@@ -4,22 +4,26 @@
 
 - [ ] Sentence of the day on the home page, for people who have finished the story there. Everyone else
       still gets the story.
-- [ ] Make one word chip and one word dialog. `WordTile.vue` in the typing canvas already draws a
-      word in each state (completed, skipped, given, active, pending) on the `word-box` utility, and a
-      finished tile opens `DictionaryWordDialog` in place. Split it into a word chip for the word, its
-      state and its gloss, and let the typing tile add the caret and the letter slots on top. Use the
-      chip for `WordChipList.vue` (in `components/dictionary`, with classes of its own), the
-      dictionary's `WordList.vue` buttons and the highlights in `StoryReview.vue`. Every chip opens
-      the one dialog where the person is, with a link to the dictionary page for more. The dictionary page's `DictionaryEntryDialog` folds into it. Today a
-      chip on the profile or the story summary links to `/dictionary` and leaves the page.
 - [ ] Add a button on the profile that opens story history: each story done, which way it was
       typed, and when. The data is already saved: every story's progress is a record in the
       `sessions` store in IndexedDB, with `updatedAtMs`, read through `usePracticeHistoryStore`.
       No screen lists it yet.
-- [ ] Skip English function words when finding the word an English word translates. `meanings.ts`
-      matched "the" to French "a", because the dictionary's first sense of "a" reads "The first letter
-      of the French alphabet". English has no stop words, since `findLanguageRules` gives it the empty
-      default (see the Tokenizer section).
+- [ ] Link the English words of the other stories too. French, Spanish and Arabic stories name the word
+      each English word translates (`scripts/word-links.ts`), and every other word is looked up in the
+      dictionary. German, Japanese, Norwegian and Russian are not in word-graph yet, and it finds only
+      19% of the words in Arabic, because `ال` and `و` are joined to the word.
+- [ ] Refresh downloaded stories when a new version of the stories ships. The service worker serves
+      `/corpus/` stale-while-revalidate from the same cache that offline stories are saved in, so
+      the first open of a story after an update uses the old copy, and only the next open gets the
+      new one. `saveLevel` adds missing files only, so saving again changes nothing. On 1.6.1 with
+      French saved, "says Marie" and "responds Marie" were refused although the live story accepts
+      both, which this explains (not confirmed on the phone). Refresh the saved files whose ETag
+      changed when a new worker starts, or use network first with a short timeout for stories.
+- [ ] When the English side was typed, mark in each French line of "Your story" the words that the
+      skipped English words translate. `StoryReview.vue` marks only the typed line and prints the
+      other as plain text. `StorySummary.vue` already looks up those words for the word chips with
+      `findPracticeWord`, and `findPracticedToken` gives each one's position, so the line can be drawn
+      from its tokens. A word the lookup misses stays unmarked.
 - [ ] Cut the privacy and terms pages in `content/legal` to the facts a reader acts on: what leaves
       the browser, who receives it, how long it is kept and how to delete it, then the licences and
       limits. They hold 775 and 600 words today. They explain how things work, repeat reassurances

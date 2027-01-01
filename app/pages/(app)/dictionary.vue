@@ -41,6 +41,10 @@ const wordId = useId()
 const isEntryClosed = shallowRef(false)
 
 const languageClass = computed(() => (settings.isCourseReady ? '' : 'invisible'))
+const steps = computed(() => [
+  { action: 'previous-word', label: 'Previous', word: previousWord.value ?? '' },
+  { action: 'next-word', label: 'Next', word: nextWord.value ?? '' },
+])
 const isEntryOpen = computed({
   get: () =>
     isNarrow.value && shownWord.value !== '' && !isLoading.value && !isEntryClosed.value,
@@ -128,12 +132,7 @@ usePageSeo({
           <h2 class="text-2xl font-semibold tracking-tight" :lang="language" :dir="direction">
             {{ shownWord }}
           </h2>
-          <DictionaryEntry
-            :word="shownWord"
-            :language="language"
-            :dir="direction"
-            :examples="examples"
-          />
+          <DictionaryEntry :word="shownWord" :language="language" :examples="examples" />
         </template>
         <p v-else class="text-(--ink-secondary)">Pick a word to see what it means.</p>
       </section>
@@ -169,15 +168,24 @@ usePageSeo({
       </div>
     </div>
 
-    <DictionaryEntryDialog
+    <DictionaryWordDialog
       v-model:open="isEntryOpen"
       :word="shownWord"
       :language="language"
-      :dir="direction"
       :examples="examples"
-      :previous-word="previousWord"
-      :next-word="nextWord"
-      @picked="openWord"
-    />
+    >
+      <div class="flex gap-3">
+        <UiButton
+          v-for="step in steps"
+          :key="step.action"
+          :data-action="step.action"
+          button-class="flex-1"
+          :disabled="!step.word"
+          @click="openWord(step.word)"
+        >
+          {{ step.label }}
+        </UiButton>
+      </div>
+    </DictionaryWordDialog>
   </div>
 </template>
